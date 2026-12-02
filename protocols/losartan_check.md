@@ -1,0 +1,7 @@
+# Does the first-ranked drug transfer to a second osteoclast study?
+
+Post-hoc follow-up defined after the 14-drug pilot. Losartan was first in both draws even though the screen missed its repeatability threshold. Check whether that observation survives replacing both the input and the direction used to score it. The original decision stays in the record. A four-drug confirmation cannot qualify the original 14-drug ranking.
+
+Use the eight OC-like samples from GSE225974 as the average source. Use the OC-like minus PBMC group contrast from this study to score the generated signed genes. Restrict both to genes annotated as protein-coding in the original study. The independent dataset has already been examined for broad maturation direction agreement, but no drug predictions have been generated with it.
+
+Compare losartan, telmisartan (same pharmacological class), omeprazole (second in the screen) and zoledronic acid (established control). Use four new seeds, 71, 89, 107 and 131. Rotate the batch order once per seed so that each drug occupies each position once. Keep the model, nominal concentration, zero-shift reference, 256-token cap and scoring rule fixed. Report all four rankings. For a transferable first-place signal, require losartan to place first in at least three of four draws and to beat telmisartan in at least three. The decision concerns an RNA-ranking observation. Functional resorption and safety require separate measurements.
