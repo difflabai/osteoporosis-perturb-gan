@@ -17,9 +17,9 @@ STEPS = 300
 OUT = RESULTS / "generators"
 
 
-def build(seed):
+def build(seed, steps=STEPS):
     torch.manual_seed(seed)
-    recipe = get_recipe("gan", trainer="empf", total_steps=STEPS, z_dim=4,
+    recipe = get_recipe("gan", trainer="empf", total_steps=steps, z_dim=4,
                         num_particles=32, batch_size=16)
     generator = nn.Sequential(nn.Linear(4, 32), nn.Tanh(), nn.Linear(32, 32))
     critic = nn.Sequential(nn.Linear(32, 32), nn.Tanh(), nn.Linear(32, 1), nn.Flatten(0))

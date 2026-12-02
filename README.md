@@ -2,6 +2,28 @@
 
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. The first study trained networks on human osteoclast and blood-monocyte expression, then used Google DeepMind’s CellGemma to screen 14 marketed drugs. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md). The project keeps both the [original pilot protocol](protocols/pilot.md) and the [ParticleGAN comparison protocol](protocols/generative.md).
 
+## Extended neural training
+
+The [40,000-update study](results/long_training/REPORT.md) compares ParticleGAN, a variational autoencoder and a generator trained with the energy score. It also checks training duration for the osteoclast trajectory and BMD classifiers. The [protocol](protocols/long_training.md) sets the final checkpoint and external comparison in advance. All saved fits and individual donor scores are included.
+
+After installing the dependencies below and running `python scripts/fetch.py`, the following commands reproduce the extended study. Training uses CPU. The generator command resumes compatible checkpoints. To refit every generator from scratch, run in a fresh working copy with an empty `results/long_training/fits/` directory.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export OMP_PROC_BIND=false KMP_AFFINITY=disabled
+python scripts/long_generators.py train --workers 6
+python scripts/long_supervised.py --workers 3
+python scripts/score_long.py
+python scripts/plot_long_training.py
+python scripts/verify_long_training.py
+```
+
+With the saved fits, `score_long.py` recomputes all generator scores and paired intervals without training. To draw two low-BMD profiles from the 40,000-update energy-trained generator, run the following.
+
+```sh
+python scripts/long_generators.py sample --family energy_mlp --bmd low --step 40000 --n 2
+```
+
 ## Reproduce the pilot
 
 Use Python 3.11. Network fitting and evidence checks run on CPU. The recorded drug screen used an NVIDIA RTX A6000 with BF16 support, PyTorch 2.14.1+cu130 and the Google weights at revision `6212145e0131d3744171739ea5232afc6aaa7c76`. Install the PyTorch wheel appropriate for the machine before installing the other pinned dependencies. All commands run from the project root.
