@@ -1,0 +1,3 @@
+# Completing structural coverage
+
+During the catalogue build, 801 ChEMBL phase-4 records lacked a usable native structure. Several US-listed ingredients could nevertheless be linked to a single structure in PubChem. Apply the same exact-name PubChem lookup to the preferred parent and form of every remaining named, non-withdrawn ChEMBL record lacking a native structure. Keep the full candidate pool fixed before any compound rankings are inspected. Reuse first-pass scores for identical records and score every newly resolved structure under the frozen protocol. An exact registry match can describe a representative structure for a mixture or kit. Count it as a registry representation and disclose that limitation when reporting coverage or leads.
