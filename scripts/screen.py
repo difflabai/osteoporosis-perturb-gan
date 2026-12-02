@@ -40,12 +40,12 @@ def load_model(device):
     return model, tok
 
 
-def generate(model, tok, prompts, names, seed, draw_seed):
+def generate(model, tok, prompts, names, seed, draw_seed, *, cap=CAP, prefix_tokens=None):
     inputs = tok([prompts[name] for name in names], return_tensors="pt",
                  add_special_tokens=False, padding=True).to(model.device)
     torch.manual_seed(draw_seed)
     with torch.inference_mode():
-        ids = model.generate(**inputs, max_new_tokens=CAP, do_sample=True, temperature=0.7,
+        ids = model.generate(**inputs, max_new_tokens=cap, do_sample=True, temperature=0.7,
                              pad_token_id=tok.pad_token_id,
                              eos_token_id=[tok.eos_token_id, tok.convert_tokens_to_ids("<turn|>")])
     rows = []
@@ -53,7 +53,11 @@ def generate(model, tok, prompts, names, seed, draw_seed):
         stops = {tok.eos_token_id, tok.convert_tokens_to_ids("<turn|>"), tok.pad_token_id}
         length = next((i for i, t in enumerate(seq) if t in stops), len(seq))
         rows.append(dict(name=name, seed=seed, text=tok.decode(seq[:length], skip_special_tokens=True),
-                         n_tokens=length, hit_cap=length == CAP))
+                         n_tokens=length, hit_cap=length == cap))
+        if prefix_tokens is not None:
+            stop = min(length, prefix_tokens)
+            rows[-1].update(prefix_text=tok.decode(seq[:stop], skip_special_tokens=True),
+                            prefix_truncated=length > stop or length == cap)
     return rows
 
 
