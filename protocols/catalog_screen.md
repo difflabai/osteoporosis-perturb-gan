@@ -1,0 +1,19 @@
+# Broad osteoporosis drug search
+
+Frozen after inspecting catalogue schemas and timing model computation, before reading any compound scores from this experiment. The original 14-drug results are known.
+
+## Search universe
+
+Take every ChEMBL 37 molecule record at maximum phase 4 and every active prescription or OTC ingredient label in the openFDA Orange Book snapshot dated 2026-12-02. Reconcile exact preferred names/synonyms, chemical structure keys and ChEMBL parent IDs. Resolve unrecognized Orange Book ingredients with PubChem exact-name structures when possible. Preserve the source records and a reason for each exclusion. Use a named canonical parent structure where possible, retain separately identified forms when a parent structure is unavailable, and collapse identical full structure keys. Include a worldwide phase-4 parent with no recorded withdrawal, or a structure traced to an active US label. A US listing is evidence of regulatory listing, not pharmacy stock. ChEMBL worldwide approval history gives no guarantee of current availability. The model requires a defined name and structure. Multi-ingredient products contribute their individual ingredients when identifiable. No indication, treatment outcome, literature rank or target class is a selection feature.
+
+## First pass
+
+Apply the same frozen CellGemma model, full 1,000-gene source prompts, nominal 1 µM and two profiles as the previous panel across the entire eligible catalogue. At the first residual position, condition separately on the positive and negative sign tokens. Read the next-token distribution over every single-token gene symbol measured in both cohorts, normalized over those genes separately for each sign. Score one half of the expected maturation change under the negative-sign distribution minus one half under the positive-sign distribution. Subtract the identical untreated-prompt score in each profile. This measures which genes the model favors first for each sign. Full generated responses may give different rankings.
+
+Rank separately on the two input profiles crossed with the two measured signatures. Sort by worst rank, then mean rank, then compound identifier. Keep all scores and coverage. Compare the four rankings on the original 14 ingredients to their archived full-output mean scores. Require Spearman at least 0.50 in every combination before describing the first pass as a validated substitute for full generation. Retain failures. These checks cannot validate rankings across the rest of the catalogue.
+
+## Full-generation confirmation
+
+Take the first six US-listed candidates from the global first-pass order. Compare with six other US-listed candidates chosen by ascending SHA-256 of the string 'osteo-breadth-control-v1/' followed by the frozen candidate ID. Selection in the second group is independent of scores apart from excluding the six leads. Do the full test even if the first-pass calibration fails, and label that failure. Mix three leads, three comparison compounds and two identical untreated prompts in each of two batches per source and seed. Balance the drug positions across eight new seeds (401, 419, 431, 443, 457, 463, 479, 487). Use the original full 512-token protocol and measure the drug score minus the mean untreated score in the same batch.
+
+For an assay shortlist of at most two, require a lead to have positive mean margin and exceed untreated in at least six of eight draws in every combination and to rank in the top three of all 12 confirmation compounds in every combination. Require all full predictions to match at least ten measured genes and first-half/second-half rank correlations of at least 0.50 across all 12 compounds in each combination. Break ties for the two slots by worst rank, mean rank and ID. Give the six hash-selected comparators the same checks, report their group performance and any qualifying comparisons separately. All decisions concern a molecular retest.
