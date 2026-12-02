@@ -20,14 +20,14 @@ The model predicted a shift opposing osteoclast maturation for all 14 drugs on a
 
 ## Trained networks
 
-The [extended neural comparison](results/long_training/REPORT.md) is the current model benchmark. Twelve generative fits ran to 40,000 updates each. The energy-trained MLP had the lowest final energy score on both the development and external cohorts. [Training curves](results/long_training/learning_curves.png)
+The [ParticleGAN application audit](results/particlegan_usage/REPORT.md) is the current BMD generator benchmark. Eight new 40,000-update fits tested a bounded decoder and a shared, explicitly BMD-conditioned model with 512 learned particles. The shared bounded generator met the prespecified replacement rule and produced valid probe ranks. The earlier [extended comparison](results/long_training/REPORT.md) supplies the supervised results and the frozen generative comparators.
 
 | Question | Result | Decision |
 | --- | --- | --- |
 | Can a network predict osteoclast expression from culture day in a new donor? | After 20,000 updates across eight donor folds, the hidden-layer network reached 0.08718 MSE and the trained linear network reached 0.08717. | The additional hidden layer gave little improvement in this four-day task. |
 | Does the observed maturation signature transfer? | Across 16,724 shared genes, the discovery and external contrasts had Spearman correlation 0.396. Of the 512 shared genes with the largest absolute discovery changes, 425 agreed in direction (83.0%). The external contrast includes a change from mixed PBMCs to OC-like cultures. | The signature describes maturation and differences in cell composition. Direct resorption measurements remain necessary. |
 | Can blood monocytes identify low BMD in a second population? | The shallow and deep neural networks reached 0.792 and 0.777 AUROC during development. Both reached 0.536 externally. Both solvers converged within 91 iterations. | Increasing the iteration limit did not resolve transfer across these cohorts. |
-| Which trained generator best models BMD-group profiles? | At 40,000 updates, external energy scores were 8.303 for the energy-trained MLP, 8.412 for the VAE and 9.569 for ParticleGAN. Lower is better. | Use the energy-trained MLP for future comparisons on this score. Validate biological applications separately. |
+| Which trained generator best models BMD-group profiles? | The corrected ParticleGAN reduced raw development/external energy from 6.514/9.569 to 4.176/8.194. The energy MLP scored 4.090/8.303. With matched late mixing and calibration, ParticleGAN scored 4.036/8.101, the MLP 4.082/8.135 and the VAE 4.037/8.123. | Use the shared bounded ParticleGAN for profile generation. The MLP and VAE remain informative neural comparators. The calibrated ParticleGAN–VAE ordering varied with the evaluation draws. |
 
 [Extended training results](results/long_training/REPORT.md) · [Original supervised pilot](results/training.json) · [Historical 300-update generator scores](results/generators/summary.json)
 

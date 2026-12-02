@@ -2,6 +2,26 @@
 
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. The first study trained networks on human osteoclast and blood-monocyte expression, then used Google DeepMind’s CellGemma to screen 14 marketed drugs. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md). The project keeps both the [original pilot protocol](protocols/pilot.md) and the [ParticleGAN comparison protocol](protocols/generative.md).
 
+## ParticleGAN for bounded monocyte expression ranks
+
+The [application audit](results/particlegan_usage/REPORT.md) tests which aspects of the Alzheimer's ParticleGAN setup transfer to monocytes from people with low or high bone mineral density. The [frozen comparison](protocols/particlegan_usage.md) crosses a bounded output with a shared, BMD-conditioned model. It also evaluates the same three-checkpoint mixture and training-only calibration across all six generators. The report links the individual donor scores and the decision.
+
+From the project root, activate the environment and fetch the public data as described below. These commands reproduce the audit with the included checkpoints. To repeat training from initialization, use a working copy with an empty `results/particlegan_usage/fits/` directory.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_PROC_BIND=false
+python scripts/particlegan_host.py train --workers 8
+python scripts/score_particlegan_usage.py
+python scripts/verify_particlegan_usage.py
+python scripts/plot_particlegan_usage.py
+```
+
+The shared bounded generator is the default ParticleGAN. To draw two low-BMD profiles from its final checkpoint, run the following. The output contains a percentile rank per selected probe. Use `--readout late_calibrated` to apply the three-state mixture and saved training-only calibration.
+
+```sh
+python scripts/particlegan_host.py sample --bmd low --seed 11 --n 2
+```
+
 ## Extended neural training
 
 The [40,000-update study](results/long_training/REPORT.md) compares ParticleGAN, a variational autoencoder and a generator trained with the energy score. It also checks training duration for the osteoclast trajectory and BMD classifiers. The [protocol](protocols/long_training.md) sets the final checkpoint and external comparison in advance. All saved fits and individual donor scores are included.
@@ -44,7 +64,7 @@ python scripts/audit.py
 
 The repository includes all small trained checkpoints, generated drug responses, individual predictions and scores. With those artifacts and the six public inputs, skip training and GPU inference and run `scripts/score.py`, `scripts/losartan_check.py --rescore` and `scripts/audit.py`. The batch size and drug order affect the random draws. Completed batches can be resumed under the same settings. For an independent new screen, use a fresh checkout with an empty `results/generations/` directory. The published CellGemma weights are downloaded into the Hugging Face cache. [Google model card](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76)
 
-To sample two synthetic bulk-monocyte profiles from a retained low-BMD generator, run the following. Columns are the selected Affymetrix probe IDs. Values are model estimates on a within-sample percentile-rank scale. They can fall outside the physical range. The held-out comparison in the status report quantifies the model's fit.
+To reproduce two synthetic bulk-monocyte profiles from the original 300-update low-BMD generator, run the following. Columns are the selected Affymetrix probe IDs. Values are model estimates on a within-sample percentile-rank scale. They can fall outside the physical range. The held-out comparison in the status report quantifies the model's fit.
 
 ```sh
 python scripts/generator.py sample --bmd low --seed 11 --sample-seed 1981 --n 2

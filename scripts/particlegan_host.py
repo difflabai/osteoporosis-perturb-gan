@@ -220,7 +220,7 @@ def main():
     t = cmd.add_parser("train")
     t.add_argument("--workers", type=int, default=8)
     s = cmd.add_parser("sample")
-    s.add_argument("--arm", choices=ARMS, required=True)
+    s.add_argument("--arm", choices=ARMS, default="shared_bounded", help="Default: shared bounded ParticleGAN")
     s.add_argument("--bmd", choices=GROUPS, required=True)
     s.add_argument("--seed", choices=SEEDS, type=int, default=11)
     s.add_argument("--readout", choices=("final", "late", "late_calibrated"), default="final")

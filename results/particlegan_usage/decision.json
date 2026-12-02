@@ -1,0 +1,21 @@
+{
+  "prefer_shared_bounded_to_original": true,
+  "rank_roundoff_tolerance": 1e-06,
+  "reused_evaluation_cohorts": true,
+  "raw_shared_beats_energy_mlp_on_both": false,
+  "calibrated_shared_beats_energy_mlp_on_both": true,
+  "fit_seeds": [
+    11,
+    29
+  ],
+  "late_steps": [
+    20000,
+    30000,
+    40000
+  ],
+  "final_sample_seed": 3000,
+  "late_sample_seed": 6000,
+  "calibration_seed": 8000,
+  "samples_per_evaluation": 512,
+  "calibration_draws_per_stratum_seed": 3072
+}

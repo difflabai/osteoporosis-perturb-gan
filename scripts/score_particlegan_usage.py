@@ -95,8 +95,32 @@ def score():
                     late_sample_seed=6000, calibration_seed=8000, samples_per_evaluation=512,
                     calibration_draws_per_stratum_seed=3072)
     (OUT / "decision.json").write_text(json.dumps(decision, indent=2)+"\n")
+    sample_sensitivity(cfg, arrays, coefficients)
     print(summary.energy.unstack("readout").round(4))
     print(decision)
+
+
+def sample_sensitivity(cfg, arrays, coefficients):
+    """Secondary check of Monte Carlo variation with donors, fits and calibration held fixed."""
+    rows = []
+    for model in ("shared_bounded", "energy_mlp", "vae"):
+        for group in GROUPS:
+            for seed in SEEDS:
+                draws = [sampler(model, group, seed, step) for step in STATES]
+                cal = coefficients[f"{model}/{group}/{seed}"]
+                for replicate in range(8):
+                    stream = 10000 + 17*replicate
+                    final = draws[-1](512, stream)
+                    adjusted = calibrate(mixture(draws, 512, stream), cal, cfg)
+                    for readout, pred in (("final", final), ("late_calibrated", adjusted)):
+                        half_self = pdist(pred).sum() / len(pred)**2
+                        for cohort in ("dev", "external"):
+                            y = arrays[cohort, group]
+                            scores = cdist(y, pred).mean(axis=1) - half_self
+                            rows.append(dict(model=model, group=group, seed=seed, replicate=replicate,
+                                             readout=readout, cohort=cohort, people=len(y), total=scores.sum()))
+    sums = pd.DataFrame(rows).groupby(["cohort", "model", "readout", "replicate"])[["total", "people"]].sum()
+    (sums.total / sums.people).rename("energy").to_csv(OUT / "sample_sensitivity.csv")
 
 
 def score_contrasts(right):
