@@ -1,0 +1,7 @@
+source_a,signature_a,source_b,signature_b,rank_spearman,mean_absolute_rank_change
+day9,independent,day9,paired,0.1032967032967033,4.428571428571429
+day9,independent,oc_like,independent,0.47252747252747257,3.4285714285714284
+day9,independent,oc_like,paired,0.032967032967032975,4.142857142857143
+day9,paired,oc_like,independent,-0.4901098901098901,6.714285714285714
+day9,paired,oc_like,paired,0.5208791208791209,3.0
+oc_like,independent,oc_like,paired,-0.015384615384615385,4.857142857142857

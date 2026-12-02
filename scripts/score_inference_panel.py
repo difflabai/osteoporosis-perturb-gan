@@ -1,5 +1,6 @@
 """Cross-score CellGemma draws against two measured and one neural maturation contrasts."""
 import json
+from itertools import combinations
 
 import numpy as np
 import pandas as pd
@@ -69,7 +70,8 @@ def read_scores(sigs):
                                                score=part.sum()))
                             if length == "full" and kind in OBSERVED:
                                 contributions.append(pd.DataFrame(dict(source=source, signature=kind, seed=seed,
-                                                                       name=r["name"], gene=part.index, part=part.values)))
+                                                                       name=r["name"], gene=part.index, part=part.values,
+                                                                       direction=signed.loc[part.index].values)))
     return pd.DataFrame(scores), pd.concat(contributions, ignore_index=True)
 
 
@@ -116,7 +118,7 @@ def decide(frame, summary):
     return worst, stability, decision
 
 
-def gene_drivers(parts, summary):
+def gene_drivers(parts, summary, signatures):
     # Absent predicted genes contribute exactly zero to the projection of this draw.
     avg = parts.groupby(CELL+["name","gene"]).part.sum()/len(SEEDS)
     wide = avg.unstack(["source","signature","gene"]).fillna(0)
@@ -129,7 +131,15 @@ def gene_drivers(parts, summary):
             series = table[name].droplevel(CELL)
             for gene, value in pd.concat([series.nlargest(5),series.nsmallest(5)]).items():
                 top.append(dict(source=source,signature=kind,name=name,gene=gene,adjusted_contribution=value))
-    return pd.DataFrame(top)
+    keys = CELL+["gene"]
+    counts = parts.assign(down=parts.direction.lt(0), up=parts.direction.gt(0))
+    drug_counts = counts.groupby(keys+["name"])[["down","up"]].sum()
+    null_counts = counts[counts.name.isin(CONTROLS)].groupby(keys)[["down","up"]].sum().add_prefix("untreated_")
+    result = pd.DataFrame(top).join(drug_counts,on=keys+["name"]).join(null_counts,on=keys)
+    for col in ["down","up","untreated_down","untreated_up"]:
+        result[col] = result[col].fillna(0).astype(int)
+    result["measured_change"] = [signatures[r.signature].loc[r.gene] for r in result.itertuples()]
+    return result
 
 
 def historical(sigs):
@@ -165,7 +175,15 @@ def main():
     summary.to_csv(OUT / "by_context.csv",index=False)
     ranking.to_csv(OUT / "ranking.csv",index=False)
     stability.to_csv(OUT / "repeatability.csv",index=False)
-    gene_drivers(parts,summary).to_csv(OUT / "gene_contributions.csv",index=False)
+    primary = summary[summary.signature.isin(OBSERVED) & summary.length.eq("full")]
+    matrix = primary.pivot(index="name",columns=CELL,values="rank")
+    swaps = []
+    for a,b in combinations(matrix.columns,2):
+        swaps.append(dict(source_a=a[0],signature_a=a[1],source_b=b[0],signature_b=b[1],
+                          rank_spearman=matrix[a].corr(matrix[b],method="spearman"),
+                          mean_absolute_rank_change=(matrix[a]-matrix[b]).abs().mean()))
+    pd.DataFrame(swaps).to_csv(OUT/"context_comparisons.csv",index=False)
+    gene_drivers(parts,summary,sigs).to_csv(OUT / "gene_contributions.csv",index=False)
     (OUT/"decision.json").write_text(json.dumps(decision,indent=2,allow_nan=False)+"\n")
     print(ranking.to_string(index=False))
     print(stability.to_string(index=False))

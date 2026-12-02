@@ -2,6 +2,20 @@
 
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. The first study trained networks on human osteoclast and blood-monocyte expression, then used Google DeepMind’s CellGemma to screen 14 marketed drugs. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md). The project keeps both the [original pilot protocol](protocols/pilot.md) and the [ParticleGAN comparison protocol](protocols/generative.md).
 
+## Drug ranking from inference
+
+The [matched drug screen](results/inference_drug_panel/REPORT.md) evaluates the original 14 marketed drugs on two human osteoclast profiles. CellGemma predicts each perturbation, then the scoring code compares it against untreated prompts across both measured maturation signatures. A separate sensitivity uses the project's donor-held-out neural trajectory models. The [frozen decision rule](protocols/inference_drug_panel.md) uses only these project inputs and outputs.
+
+After installing the dependencies and fetching the expression data as described below, replay the completed study on CPU with the following commands.
+
+```sh
+python scripts/score_inference_panel.py
+python scripts/verify_inference_panel.py
+python scripts/plot_inference_panel.py
+```
+
+To generate predictions, run `python scripts/inference_panel.py prepare` followed by `python scripts/inference_panel.py generate --device cuda:0`. The generator resumes saved batches. For a full rerun, use a separate working copy and an empty `results/inference_drug_panel/generations/` directory. The recorded run used two RTX A6000s with seeds 211, 227, 233 and 241 on the first GPU and the alternating seeds on the second. Both input profiles for each seed ran on the same GPU.
+
 ## ParticleGAN for bounded monocyte expression ranks
 
 The [application audit](results/particlegan_usage/REPORT.md) tests which aspects of the Alzheimer's ParticleGAN setup transfer to monocytes from people with low or high bone mineral density. The [frozen comparison](protocols/particlegan_usage.md) crosses a bounded output with a shared, BMD-conditioned model. It also evaluates the same three-checkpoint mixture and training-only calibration across all six generators. The report links the individual donor scores and the decision.
