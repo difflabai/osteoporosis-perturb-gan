@@ -1,0 +1,21 @@
+{
+  "n_drugs": 14,
+  "n_draws": 28,
+  "paired_signature_donors": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "rank_spearman": 0.2,
+  "controls_in_top_half": 3,
+  "minimum_matched_genes": 118,
+  "outputs_hitting_cap": 28,
+  "gates": {
+    "repeatability": false,
+    "control_recovery": true,
+    "coverage": true
+  },
+  "advance_to_blinded_retest": false
+}

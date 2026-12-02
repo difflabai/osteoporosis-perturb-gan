@@ -1,0 +1,58 @@
+# Osteoporosis treatment research
+
+This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. The first study trained networks on human osteoclast and blood-monocyte expression, then used Google DeepMind’s CellGemma to screen 14 marketed drugs. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md). The project keeps both the [original pilot protocol](protocols/pilot.md) and the [ParticleGAN comparison protocol](protocols/generative.md).
+
+## Reproduce the pilot
+
+Use Python 3.11. Network fitting and evidence checks run on CPU. The recorded drug screen used an NVIDIA RTX A6000 with BF16 support, PyTorch 2.14.1+cu130 and the Google weights at revision `6212145e0131d3744171739ea5232afc6aaa7c76`. Install the PyTorch wheel appropriate for the machine before installing the other pinned dependencies. All commands run from the project root.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/fetch.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python scripts/train.py
+OPENBLAS_NUM_THREADS=1 python scripts/generator.py train
+python scripts/screen.py --batch-size 4
+python scripts/score.py
+python scripts/losartan_check.py
+python scripts/plot_ranks.py
+python scripts/audit.py
+```
+
+The repository includes all small trained checkpoints, generated drug responses, individual predictions and scores. With those artifacts and the six public inputs, skip training and GPU inference and run `scripts/score.py`, `scripts/losartan_check.py --rescore` and `scripts/audit.py`. The batch size and drug order affect the random draws. Completed batches can be resumed under the same settings. For an independent new screen, use a fresh checkout with an empty `results/generations/` directory. The published CellGemma weights are downloaded into the Hugging Face cache. [Google model card](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76)
+
+To sample two synthetic bulk-monocyte profiles from a retained low-BMD generator, run the following. Columns are the selected Affymetrix probe IDs. Values are model estimates on a within-sample percentile-rank scale. They can fall outside the physical range. The held-out comparison in the status report quantifies the model's fit.
+
+```sh
+python scripts/generator.py sample --bmd low --seed 11 --sample-seed 1981 --n 2
+```
+
+## Inputs and endpoints
+
+| Study | Biological material | Use |
+| --- | --- | --- |
+| [GSE246769](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246769) | 29 bulk RNA profiles from 8 human donors at up to four culture days | Predict the mean osteoclast maturation profile on a held-out donor. Five donors have both day 0 and day 9. Use their paired changes to score the drug predictions. |
+| [GSE225974](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225974) | 8 PBMC and 8 OC-like bulk profiles | Check agreement with the maturation signature using a group contrast. The precursor groups and culture conditions differ between studies. |
+| [GSE56815](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56815) | Circulating monocytes of 80 women selected for high or low hip BMD, balanced across menopausal status | Train donor-level BMD classifiers and high- and low-BMD profile generators. |
+| [GSE7158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE7158) | Monocytes of 26 younger Chinese women selected from the extremes of peak bone mass | External assessment of frozen high/low classification on a related Affymetrix platform. |
+
+[Six source URLs and SHA-256 hashes](protocols/sources.json) pin the inputs. The [drug manifest](protocols/drugs.csv) records each PubChem CID, structure and source. The manifest is frozen for this analysis. `scripts/drug_panel.py` can resolve the structures again for a new study.
+
+## Modeling details
+
+- **Osteoclast maturation.** Compute log1p counts per 10,000 across the full library. Keep protein-coding genes and select the 512 most variable inside each training fold. Predict expression from culture day with a 12-hidden-unit tanh network. Average error within a donor, then across donors. The comparator is the day-specific training mean. The independent signature check uses the observed day 9 minus day 0 contrast.
+- **BMD classification.** Rank intensities within each sample over shared non-control probes. In each training fold, select 32 probes by univariate F score and fit the scaler. Five folds balance BMD group and menopausal status. Average probabilities across three 8-hidden-unit networks. Logistic regression uses the same selected probes. Refit on all 80 women before scoring the external cohort. The reported stratified participant bootstrap intervals describe uncertainty conditional on the fitted predictions.
+- **BMD generation.** Train two seeded ParticleGAN EMPF models per BMD group and evaluate against the empirical distribution for that group on a 16-donor development holdout. Inputs are bulk expression ranks over 32 training-selected probes. The drug-screening model uses observed osteoclast profiles.
+- **Drug predictions.** Prompt CellGemma with the 1,000 top genes of the mean day 9 osteoclast profile and each drug's name, SMILES and hypothetical 1 µM concentration. Use the same source as its mean-shift reference because there are no matched drug-treated profiles in this assay. Score the leading signed residual genes directly. Positive scores indicate opposition to the measured maturation signature. The pretrained model was applied without bone-specific fine-tuning or an assay-calibrated decoder. [Google's input and output specification](https://gemma.ai/models/cellgemma/inference/)
+
+## Result files
+
+| Artifact | Contents |
+| --- | --- |
+| [Training summary](results/training.json) | Donor prediction errors, external signature agreement and BMD AUROCs |
+| [BMD predictions](results/bmd_predictions.csv) and [osteoclast prediction errors](results/profile_folds.csv) | Individual classifier scores and per-donor/sample prediction errors |
+| [ParticleGAN held-out study](results/generators/summary.json) | Generator and empirical energy scores for each group and seed |
+| [Losartan follow-up](results/losartan_check/decision.json) and [rank figure](results/drug_ranks.png) | Four new seeds, rotated positions, second-cohort input and scoring signature |
+| [Drug ranking](results/drug_ranking.csv) and [decision](results/screen_decision.json) | Compound scores, control recovery, repeatability and advancement decision |
+| [Draw-level readout](results/drug_draws.csv), [raw responses](results/generations/) and [prompts](results/prompts.json) | Signed gene coverage and provenance for each score |

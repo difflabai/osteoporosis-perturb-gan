@@ -1,0 +1,52 @@
+{
+  "profile": {
+    "n_profiles": 29,
+    "n_donors": 8,
+    "n_paired_donors": 5,
+    "network_mse": 0.08733776428347781,
+    "day_mean_mse": 0.08716940964311276,
+    "network_wins": 2,
+    "external_profiles": 16,
+    "external_shared_genes": 16724,
+    "external_signature_spearman": 0.3961818329156478,
+    "top512_sign_agreement": 0.830078125
+  },
+  "bmd": {
+    "development_oof": {
+      "n": 80,
+      "n_low": 40,
+      "neural": {
+        "auc": 0.791875,
+        "interval": [
+          0.68375,
+          0.8918906249999998
+        ]
+      },
+      "logistic": {
+        "auc": 0.8099999999999999,
+        "interval": [
+          0.7025000000000001,
+          0.9081406249999999
+        ]
+      }
+    },
+    "external": {
+      "n": 26,
+      "n_low": 12,
+      "neural": {
+        "auc": 0.5357142857142857,
+        "interval": [
+          0.30952380952380953,
+          0.7738095238095238
+        ]
+      },
+      "logistic": {
+        "auc": 0.5357142857142857,
+        "interval": [
+          0.3035714285714286,
+          0.7678571428571428
+        ]
+      }
+    }
+  }
+}
