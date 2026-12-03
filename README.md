@@ -4,7 +4,7 @@ This project asks whether models of human bone-cell biology can help select exis
 
 ## Searching approved drugs
 
-The first pass is complete. The 12-drug confirmation is running. [First-pass report and calibration](results/catalog_screen/REPORT.md)
+**The broad screen selected a group that ranked better than six comparison drugs, but no individual drug qualified for a resorption assay.** Technetium Tc-99m medronate ranked first in three of four settings and sixth in the fourth. The report includes the coverage, all 2,265 ranks and the 256 longer model responses. [Read the research report](results/catalog_screen/REPORT.md)
 
 The [catalogue report](results/catalog_screen/REPORT.md) accounts for every ChEMBL phase-4 record and every active US Orange Book ingredient label in our snapshots. CellGemma scores each eligible structure on two human osteoclast profiles. The [complete ranking](results/catalog_screen/ranking.csv) orders drugs by agreement across both profiles and two maturation signatures. The [confirmation panel](results/catalog_screen/confirmation_panel.csv) compares six US-listed leaders with six US-listed compounds selected independently of their scores. Registry inputs supply names, structures and listing status. The ranking and confirmation use our model predictions and expression data.
 
@@ -14,9 +14,10 @@ From the project environment, reproduce the ranking, score the saved full respon
 python scripts/catalog_rank.py
 python scripts/catalog_confirm.py score
 python scripts/verify_catalog_screen.py
+python scripts/plot_catalog_confirm.py
 ```
 
-The frozen library, prompt inputs and first-pass results are included. To rebuild the library from the pinned releases, run `python scripts/drug_catalog.py` followed by `python scripts/drug_catalog.py --extend`. The date and release checks protect against silently substituting newer source records. To regenerate the model outputs in a separate working copy, start with empty `first_pass`, `additional_pass` and `confirmation` subdirectories under `results/catalog_screen`. The commands below expose only GPU 0 and set a 12 GiB process budget. The recorded run began on two GPUs. After 1,456 structures it resumed on GPU 0 with the same batch shapes and frozen weights, staging decoder layers and looking up a 5.65 GiB embedding in system RAM. The confirmation uses the capped configuration.
+The frozen library, prompt inputs, first-pass results and all 256 confirmation responses are included. To rebuild the library from the pinned releases, run `python scripts/drug_catalog.py` followed by `python scripts/drug_catalog.py --extend`. The date and release checks protect against silently substituting newer source records. To regenerate the model outputs in a separate working copy, start with empty `first_pass`, `additional_pass` and `confirmation` subdirectories under `results/catalog_screen`. The commands below expose only GPU 0 and set a 12 GiB process budget. The recorded run began on two GPUs. After 1,456 structures it resumed on GPU 0 with the same batch shapes and frozen weights, staging decoder layers and looking up a 5.65 GiB embedding in system RAM. The confirmation uses the capped configuration.
 
 ```sh
 export CUDA_VISIBLE_DEVICES=0 PYTORCH_ALLOC_CONF=expandable_segments:True
