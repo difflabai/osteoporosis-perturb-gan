@@ -1,8 +1,36 @@
 # Osteoporosis treatment research
 
-This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. The first study trained networks on human osteoclast and blood-monocyte expression, then used Google DeepMind’s CellGemma to screen 14 marketed drugs. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md). The project keeps both the [original pilot protocol](protocols/pilot.md) and the [ParticleGAN comparison protocol](protocols/generative.md).
+This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. We trained networks on human osteoclast and blood-monocyte expression, piloted Google DeepMind’s CellGemma on 14 drugs, then expanded the search to two drug registries. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md).
 
-## Drug ranking from inference
+## Searching approved drugs
+
+The first pass is complete. The 12-drug confirmation is running. [First-pass report and calibration](results/catalog_screen/REPORT.md)
+
+The [catalogue report](results/catalog_screen/REPORT.md) accounts for every ChEMBL phase-4 record and every active US Orange Book ingredient label in our snapshots. CellGemma scores each eligible structure on two human osteoclast profiles. The [complete ranking](results/catalog_screen/ranking.csv) orders drugs by agreement across both profiles and two maturation signatures. The [confirmation panel](results/catalog_screen/confirmation_panel.csv) compares six US-listed leaders with six US-listed compounds selected independently of their scores. Registry inputs supply names, structures and listing status. The ranking and confirmation use our model predictions and expression data.
+
+From the project environment, reproduce the ranking, score the saved full responses and verify the decision on CPU.
+
+```sh
+python scripts/catalog_rank.py
+python scripts/catalog_confirm.py score
+python scripts/verify_catalog_screen.py
+```
+
+The frozen library, prompt inputs and first-pass results are included. To rebuild the library from the pinned releases, run `python scripts/drug_catalog.py` followed by `python scripts/drug_catalog.py --extend`. The date and release checks protect against silently substituting newer source records. To regenerate the model outputs in a separate working copy, start with empty `first_pass`, `additional_pass` and `confirmation` subdirectories under `results/catalog_screen`. The commands below expose only GPU 0 and set a 12 GiB process budget. The recorded run began on two GPUs. After 1,456 structures it resumed on GPU 0 with the same batch shapes and frozen weights, staging decoder layers and looking up a 5.65 GiB embedding in system RAM. The confirmation uses the capped configuration.
+
+```sh
+export CUDA_VISIBLE_DEVICES=0 PYTORCH_ALLOC_CONF=expandable_segments:True
+for shard in 0 1; do
+    python scripts/catalog_infer.py --shard "$shard" --device cuda:0 --vram-gib 12
+    python scripts/catalog_infer.py --shard "$shard" --additional --device cuda:0 --vram-gib 12
+done
+python scripts/catalog_rank.py
+python scripts/catalog_confirm.py generate --device cuda:0 --vram-gib 12
+python scripts/catalog_confirm.py score
+python scripts/verify_catalog_screen.py
+```
+
+## The original 14-drug inference panel
 
 The [matched drug screen](results/inference_drug_panel/REPORT.md) evaluates the original 14 marketed drugs on two human osteoclast profiles. CellGemma predicts each perturbation, then the scoring code compares it against untreated prompts across both measured maturation signatures. A separate sensitivity uses the project's donor-held-out neural trajectory models. The [frozen decision rule](protocols/inference_drug_panel.md) uses only these project inputs and outputs.
 
@@ -112,3 +140,9 @@ python scripts/generator.py sample --bmd low --seed 11 --sample-seed 1981 --n 2
 | [Losartan follow-up](results/losartan_check/decision.json) and [rank figure](results/drug_ranks.png) | Four new seeds, rotated positions, second-cohort input and scoring signature |
 | [Drug ranking](results/drug_ranking.csv) and [decision](results/screen_decision.json) | Compound scores, control recovery, repeatability and advancement decision |
 | [Draw-level readout](results/drug_draws.csv), [raw responses](results/generations/) and [prompts](results/prompts.json) | Signed gene coverage and provenance for each score |
+
+## Data and model attribution
+
+The drug catalogue adapts ChEMBL release 37, produced by the ChEMBL team at EMBL-EBI. We selected phase-4 records, reconciled parents and salts, and joined active US ingredient labels and PubChem structures. The ChEMBL-derived catalogue data are distributed under the Creative Commons Attribution-ShareAlike 3.0 Unported license. [ChEMBL](https://www.ebi.ac.uk/chembl/) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [FDA Orange Book](https://open.fda.gov/data/orangebook/) · [PubChem](https://pubchem.ncbi.nlm.nih.gov/)
+
+The four expression cohorts and their GEO accessions appear in the inputs table above. Google DeepMind provides CellGemma E4B under Apache 2.0. The scripts fetch the pinned Google weights separately. The small checkpoints in this repository are fits from this osteoporosis project. [CellGemma model and research-use guidance](https://huggingface.co/google/cellgemma-e4b) · [Expression input hashes](protocols/sources.json)

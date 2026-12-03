@@ -1,0 +1,45 @@
+# Screening 2,265 approved-drug structures for osteoporosis research
+
+**First-pass report.** The broad ranking is complete. The independent 12-drug model confirmation is in progress.
+
+## Catalogue inference
+
+CellGemma scored 2,265 structures on both osteoclast profiles, yielding 9,060 scores across the four profile/signature combinations. In 305 structures the score exceeded the matched untreated prompt in all four. The six highest US-listed structures were butoconazole (global rank 1), alpelisib (2), cobimetinib (4), carboplatin (6), technetium Tc-99m medronate (7) and sodium gluconate (8). The model used no therapeutic indication to make these selections. [All scores](first_pass_scores.csv) · [Global ordering](ranking.csv) · [Selection and calibration](first_pass_decision.json)
+
+The fast readout failed its calibration against the earlier full responses on all four comparisons. Across the same 14 drug identities, correlations ranged from −0.62 to 0.31. Thirteen of 14 names were identical between panels, and all 14 SMILES strings differed as text. With the exact original name and structure strings restored, correlations ranged from 0.17 to 0.40. The choice of prompt and the use of a first-gene readout therefore limit interpretation of the ranking. A low catalogue rank gives weak grounds for ruling a drug out. [Calibration by setting](pilot_calibration.csv)
+
+The US listing for butoconazole is vaginal. Sodium gluconate appears in injectable and irrigation products. The PubChem SMILES used for carboplatin and technetium Tc-99m medronate encode disconnected fragments. The model sees those text representations of the compounds, and its RNA score contains no measurement of systemic or bone exposure. [Structures used for the 12 drugs](confirmation_panel.csv) · [US listings and routes](us_listings.csv)
+
+## Catalogue and representation
+
+| Coverage question | Count |
+| --- | ---: |
+| Distinct structures eligible for CellGemma after reconciling both registries | 2,265 |
+| Structures linked to an active US ingredient label | 1,520 |
+| Other eligible structures from ChEMBL's worldwide phase-4 records | 745 |
+| Active US ingredient labels fully mapped to one or more structures | 1,653 of 1,730 (95.5%) |
+| ChEMBL phase-4 records represented after name and structure reconciliation | 3,315 of 4,225 (78.5%) |
+| ChEMBL records lacking a usable named structure | 608 |
+| ChEMBL records excluded for recorded withdrawal with no matching active US listing | 302 |
+
+The worldwide input is ChEMBL release 37, filtered at maximum development phase 4. The US input is the 2026-12-02 openFDA Orange Book snapshot. It contains 25,660 active prescription and OTC product listings and 1,730 distinct active-ingredient labels. These registries overlap. Brand names, strengths, routes, multiple approvals and salt forms explain why product counts differ from the number of inputs to the model. Ingredients of identifiable combinations were considered individually. [ChEMBL drug data](https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/drug-and-compound-questions) · [FDA Orange Book files and field definitions](https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files)
+
+The structural crosswalk prefers a named ChEMBL parent with a SMILES representation, retains a defined form where the parent structure is missing, and collapses identical full InChIKeys. Preferred names take precedence over synonyms. A unique PubChem exact-name structure can fill gaps. Some salts without curated parent links remain distinct structures. An active FDA label can retain a drug with a withdrawal elsewhere. A ChEMBL phase-4 record alone establishes historical development status. Current marketing across all countries and pharmacy stock are unknown. Registry structures for some mixtures and kits represent a component or reference form. Antibodies such as denosumab and romosozumab have no matching small-molecule representation here. [FDA ingredient crosswalk](fda_final.csv) · [ChEMBL record accounting](chembl_final.csv) · [PubChem lookup specification](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) · [Frozen structure list](library.csv)
+
+The US availability table records the active ingredient labels, routes and number of active product listings for each of the 1,520 US-linked structures. For a compound supplied in a combination, its listing count includes the combination product. The score uses the same nominal 1 µM concentration for every drug. A route such as ophthalmic or topical can therefore matter when interpreting a high score. [US labels and routes](us_listings.csv)
+
+The 95.5% figure uses active Orange Book ingredient labels as its denominator. A census of US-available drugs would also need biologics licensed in the Purple Book and products marketed under OTC monographs. An ingredient from these groups can still enter our library through ChEMBL. Investigational compounds fall outside the approved-drug search. [FDA Purple Book](https://purplebooksearch.fda.gov/) · [FDA description of OTC monograph coverage](https://www.fda.gov/media/184573/download)
+
+## What a model score measures
+
+Every included name and structure is inserted into the full 1,000-source-gene CellGemma prompts from our previous experiments. The only added information in the first pass is a plus or a minus sign at the first predicted residual position. We compute the probability of the next gene for each sign, normalizing over the 17,524 model tokens that individually encode genes measured in both datasets. The two distributions give an expected expression change against each measured maturation signature. Higher values indicate that genes that rise during maturation are preferentially predicted down and those that fall are preferentially predicted up. The margin subtracts the score produced by the same prompt with no drug. Every structure gets both input profiles and both scoring signatures, yielding four marginal scores. Sorting by worst rank, then average rank, gives preference to consistency across these four views. [Frozen study design](../../protocols/catalog_screen.md) · [Source-resolution supplement](../../protocols/catalog_resolution.md) · [Individual model outputs](first_pass_scores.csv)
+
+The first-pass computation uses direct forward evaluations on the full signed prompts. A test of a cache-reuse implementation disagreed with the direct evaluation by 0.036 score units on one pilot prompt and was discarded before ranking. The released first-pass files all use the direct implementation. The twelve-compound confirmation generates complete responses up to 512 tokens with independent random seeds, then scores each response against the two expression signatures. Three leading compounds, three comparison drugs and two identical untreated prompts share each batch. The comparison group is selected by a fixed hash of structure IDs from the remaining US-listed pool. [Implementation](../../scripts/catalog_infer.py) · [Confirmation panel](confirmation_panel.csv)
+
+After 1,456 structures, the remaining work moved to GPU 0 with a 12 GiB process budget. A model input scored one signed sequence at a time changed by as much as 0.081 compared with its original batch. We preserved the original batch shapes and staged weights from system RAM. On seven reference compounds, all 14 day-9 scores across the two maturation signatures matched the saved results exactly. The confirmation retains eight prompts per batch and processes the input in 128-token chunks before sampling. [Numerical checks](memory_parity.json) · [GPU memory measurements](gpu_usage.json)
+
+All drug rankings are computed from the frozen model and untreated human expression profiles. Catalogue information establishes chemical identity and listing status. We supplied no published treatment effects or indication labels to the scoring or selection code. The pretrained model can carry prior drug information in its weights. A favorable RNA prediction can reflect cellular stress. This experiment measures neither bone resorption nor fractures.
+
+Both model prompts represent averages of bulk human cultures. The paired signature measures day 9 against day 0 in five donors. The independent signature compares OC-like cultures with mixed peripheral blood mononuclear cells and includes a change in cell composition. Repeating a model draw tests sampling variability for the same input. It adds no new donors and no observed drug response. [Expression and prompt provenance](../inference_drug_panel/REPORT.md)
+
+Google defines its model output relative to a dataset-wide perturbation response. We had no matched osteoclast drug-response dataset for estimating that response or fitting the expression decoder. The prompts therefore repeat the untreated profile in the mean-global field, and the scores use signed residual genes. The 512-token cap reads the leading portion of the response. These choices limit what the score can say about a drug’s effect size. [Google’s model card](https://huggingface.co/google/cellgemma-e4b) · [Prompt construction](../../scripts/screen.py)
