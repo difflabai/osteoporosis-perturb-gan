@@ -31,11 +31,54 @@ def format_prompts(source, drugs):
     return prompts
 
 
-def load_model(device):
+class HostEmbedding(torch.nn.Module):
+    """Gather the required rows of CellGemma's per-layer embedding from system RAM."""
+    def __init__(self, embedding):
+        super().__init__()
+        self.embedding = embedding
+
+    def forward(self, token_ids):
+        return self.embedding(token_ids.cpu()).to(token_ids.device)
+
+
+class HostDecoderLayer(torch.nn.Module):
+    """Stage one unchanged decoder layer on the GPU for its forward call."""
+    def __init__(self, layer):
+        super().__init__()
+        self.layer = layer
+
+    def forward(self, hidden_states, *args, **kwargs):
+        state = {name: p.to(hidden_states.device) for name, p in self.layer.named_parameters()}
+        state.update({name: b.to(hidden_states.device) for name, b in self.layer.named_buffers()})
+        return torch.func.functional_call(self.layer, state, (hidden_states, *args), kwargs)
+
+
+def load_model(device, vram_gib=None, host_layers=0):
+    limited = vram_gib is not None and torch.device(device).type == "cuda"
+    if limited:
+        gpu = torch.device(device)
+        total = torch.cuda.get_device_properties(gpu).total_memory
+        # CUDA context and library workspaces also count toward the user's process limit.
+        usable = int((vram_gib - 1.25) * 1024**3)
+        if usable <= 0 or usable > total:
+            raise ValueError("A GPU memory limit must fit the device and leave room for the CUDA context")
+        torch.cuda.set_per_process_memory_fraction(usable / total, gpu)
     snapshot = snapshot_download(MODEL, revision=REVISION,
                                  allow_patterns=["config.json", "model*.safetensors*", "tokenizer*.json", "generation_config.json"])
     tok = AutoTokenizer.from_pretrained(snapshot, padding_side="left")
-    model = AutoModelForCausalLM.from_pretrained(snapshot, dtype=torch.bfloat16, use_kernels=False, device_map={"": device}).eval()
+    model = AutoModelForCausalLM.from_pretrained(snapshot, dtype=torch.bfloat16, use_kernels=False,
+                                                device_map={"": "cpu" if limited else device}).eval()
+    if limited:
+        embedding = model.model.embed_tokens_per_layer
+        model.model.embed_tokens_per_layer = torch.nn.Identity()
+        layers = model.model.layers
+        resident = len(layers) - host_layers
+        if not 0 <= resident <= len(layers):
+            raise ValueError("Invalid number of host decoder layers")
+        model.model.layers = layers[:resident]
+        model.to(device)
+        model.model.embed_tokens_per_layer = HostEmbedding(embedding)
+        model.model.layers.extend(HostDecoderLayer(layer) for layer in layers[resident:])
     print("Loaded CellGemma", flush=True)
     return model, tok
 

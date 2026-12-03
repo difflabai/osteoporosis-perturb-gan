@@ -1,0 +1,40 @@
+{
+  "model_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "dtype": "bfloat16",
+  "host_decoder_layers": 34,
+  "embedding_placement": "CPU",
+  "gpu": 0,
+  "vram_limit_gib": 12,
+  "allocator_budget_gib": 10.75,
+  "comparisons": [
+    {
+      "original_shard": 0,
+      "compound_ids": [
+        "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+        "AAQOQKQBGPPFNS-UHFFFAOYSA-N",
+        "ACCMWZWAEFYUGZ-UHFFFAOYSA-N",
+        "ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+        "ACTRVOBWPAIOHC-XIXRPRMCSA-N"
+      ],
+      "source": "day9",
+      "profiles_tested": 5,
+      "signature_scores_checked": 10,
+      "max_abs_difference": 0.0,
+      "elapsed_seconds": 8.15,
+      "pytorch_peak_reserved_gib": 9.1640625
+    },
+    {
+      "original_shard": 1,
+      "compound_ids": [
+        "AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+        "ABJKWBDEJIDSJZ-UHFFFAOYSA-N"
+      ],
+      "source": "day9",
+      "profiles_tested": 2,
+      "signature_scores_checked": 4,
+      "max_abs_difference": 0.0,
+      "elapsed_seconds": 4.38,
+      "pytorch_peak_reserved_gib": 5.35546875
+    }
+  ]
+}

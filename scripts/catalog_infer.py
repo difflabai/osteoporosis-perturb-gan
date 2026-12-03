@@ -2,6 +2,7 @@
 import argparse
 import gc
 import json
+import os
 
 import numpy as np
 import pandas as pd
@@ -29,9 +30,9 @@ def template(source, name, smiles):
 
 
 class Readout:
-    def __init__(self,device):
+    def __init__(self,device,vram_gib=None,host_layers=0):
         self.device = device
-        self.model,self.tok = load_model(device)
+        self.model,self.tok = load_model(device,vram_gib,host_layers)
         changes = pd.read_csv(MEASURED,index_col="gene")[list(READOUTS)].dropna()
         vocab = self.tok.get_vocab()
         genes = [g for g in changes.index if g in vocab and self.tok.encode(g,add_special_tokens=False)==[vocab[g]]]
@@ -96,7 +97,7 @@ def identity(catalog="catalog.csv"):
 
 
 def store(path,config,rows):
-    tmp = path.with_suffix(".tmp")
+    tmp = path.with_suffix(f".{os.getpid()}.tmp")
     tmp.write_text(json.dumps(dict(config=config,rows=rows),allow_nan=False)+"\n")
     tmp.replace(path)
 
@@ -104,10 +105,14 @@ def store(path,config,rows):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--device",default="cuda:0")
+    p.add_argument("--vram-gib",type=float,default=12,help="Process budget in GiB including CUDA overhead")
     p.add_argument("--shard",type=int,choices=(0,1),required=True)
-    p.add_argument("--batch",type=int,default=4)
+    p.add_argument("--batch",type=int)
     p.add_argument("--additional",action="store_true")
+    p.add_argument("--reverse",action="store_true",help="Resume missing chunks from the end when a second GPU assists the same shard")
     a=p.parse_args()
+    if a.batch is None:
+        a.batch = 5 if a.shard == 0 else 2
     if a.batch<1:
         p.error("batch must be positive")
     catalog="additional.csv" if a.additional else "catalog.csv"
@@ -116,13 +121,14 @@ def main():
     folder=OUT/("additional_pass" if a.additional else "first_pass")
     folder.mkdir(exist_ok=True)
     common=identity(catalog)
-    model=Readout(a.device)
-    if a.shard==0 and not a.additional:
+    model=Readout(a.device,a.vram_gib,34 if a.batch>2 else 18)
+    if a.shard==0 and not a.additional and not (OUT/"reference.json").exists():
         pilot=pd.read_csv(ROOT/"protocols"/"drugs.csv").to_dict("records")
         base=[dict(id="untreated",name=None,smiles="")]+[dict(id=r["name"],name=r["name"],smiles=r["smiles"]) for r in pilot]
         scores=[r for s in SOURCES for r in adaptive(model,base,s,a.batch)]
         store(OUT/"reference.json",dict(**common,genes=model.gene_count),scores)
-    for start in range(0,len(members),16):
+    starts=range(0,len(members),16)
+    for start in (reversed(starts) if a.reverse else starts):
         chunk=members[start:start+16]
         dest=folder/f"shard{a.shard}_{start:05d}.json"
         config=dict(**common,shard=a.shard,ids=[r["id"] for r in chunk],genes=model.gene_count)

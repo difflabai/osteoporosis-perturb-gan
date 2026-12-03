@@ -23,6 +23,8 @@ def coverage():
     registry=pd.read_csv(OUT/"fda_final.csv",keep_default_na=False)
     us=set(registry.loc[registry.id.ne(""),"id"])
     assert us==set(library.loc[library.fda_listed,"id"])
+    listings=pd.read_csv(OUT/"us_listings.csv",keep_default_na=False)
+    assert listings.id.is_unique and set(listings.id)==us and listings.active_product_listings.gt(0).all()
     fully=registry.assign(matched=registry.id.ne("")).groupby("ingredient_label").matched.all()
     assert len(fully)==cfg["orange_book_active_ingredient_labels"] and fully.sum()==cfg["fda_labels_fully_mapped"]
     ch=pd.read_csv(OUT/"chembl_final.csv",keep_default_na=False)
@@ -50,6 +52,17 @@ def selections(library):
     comparisons=sorted(remaining,key=lambda k:hashlib.sha256(f"osteo-breadth-control-v1/{k}".encode()).hexdigest())[:6]
     panel=pd.read_csv(OUT/"confirmation_panel.csv")
     assert panel.id.tolist()==shortlist+comparisons
+    pilot=pd.read_csv(OUT/"pilot_scores.csv")
+    assert len(pilot)==56 and not pilot.duplicated(["source","signature","name"]).any()
+    calibration=pd.read_csv(OUT/"pilot_calibration.csv").set_index(["source","signature"])
+    for key,cell in pilot.groupby(["source","signature"]):
+        assert len(cell)==14
+        for column,saved in [("margin","catalog_prompt_spearman"),("original_prompt","original_prompt_spearman")]:
+            correlation=cell[column].rank().corr(cell.mean_vs_untreated.rank())
+            np.testing.assert_allclose(correlation,calibration.loc[key,saved],atol=1e-12)
+    result=json.loads((OUT/"first_pass_decision.json").read_text())
+    assert result["scored"]==len(library) and result["us_listed"]==len(standard)
+    assert result["calibration_pass"]==bool(calibration.catalog_prompt_spearman.ge(.5).all())
     return panel
 
 

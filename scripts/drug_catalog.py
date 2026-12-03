@@ -107,6 +107,22 @@ def fda():
     return products,labels
 
 
+def us_listings(products, mapped, manifest):
+    by_label = mapped.loc[mapped.id.ne("")].groupby("ingredient_label").id.agg(set).to_dict()
+    counts, routes = defaultdict(int), defaultdict(set)
+    for product in products:
+        ids = set().union(*(by_label.get(i["name"], set()) for i in product["active_ingredients"]))
+        for key in ids:
+            counts[key] += 1
+            if product.get("route"):
+                routes[key].add(product["route"])
+    listed = manifest.loc[manifest.fda_listed, ["id","name","fda_labels"]].copy()
+    assert set(counts) == set(listed.id)
+    listed["active_product_listings"] = listed.id.map(counts)
+    listed["listed_routes"] = listed.id.map(lambda key: " | ".join(sorted(routes[key])))
+    listed.to_csv(OUT/"us_listings.csv", index=False)
+
+
 def assemble(extend=False):
     OUT.mkdir(exist_ok=True,parents=True)
     CACHE.mkdir(exist_ok=True,parents=True)
@@ -208,6 +224,8 @@ def assemble(extend=False):
     pd.DataFrame(audit).to_csv(OUT/("chembl_final.csv" if extend else "chembl_coverage.csv"),index=False)
     mapped = pd.DataFrame(cross)
     mapped.to_csv(OUT/("fda_final.csv" if extend else "fda_coverage.csv"),index=False)
+    if extend:
+        us_listings(products, mapped, manifest)
     count = dict(chembl_phase4_records=len(rows), chembl_dispositions=pd.Series([r["disposition"] for r in audit]).value_counts().to_dict(),
                  orange_book_active_products=len(products), orange_book_active_ingredient_labels=len(labels),
                  fda_labels_fully_mapped=int(mapped.assign(ok=mapped.id.ne("")).groupby("ingredient_label").ok.all().sum()),
@@ -220,5 +238,5 @@ def assemble(extend=False):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--extend",action="store_true",help="Also query PubChem for FDA names ChEMBL recognizes but cannot represent")
+    parser.add_argument("--extend",action="store_true",help="Resolve additional FDA and ChEMBL records using exact-name PubChem structures")
     assemble(parser.parse_args().extend)

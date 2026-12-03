@@ -46,7 +46,7 @@ def rows_from(cfg):
     return d["rows"]
 
 
-def generation(panel,seeds,device):
+def generation(panel,seeds,device,vram_gib):
     FOLDER.mkdir(exist_ok=True)
     model=tok=None
     for seed in seeds:
@@ -60,7 +60,8 @@ def generation(panel,seeds,device):
                     rows_from(cfg)
                     continue
                 if model is None:
-                    model,tok=load_model(device)
+                    model,tok=load_model(device,vram_gib)
+                    model.generation_config.prefill_chunk_size=128
                 rows=generate(model,tok,prompts,cfg["names"],seed,cfg["draw_seed"],cap=512)
                 tmp=path.with_suffix(".tmp")
                 tmp.write_text(json.dumps(dict(settings=cfg,rows=rows),indent=2)+"\n")
@@ -111,7 +112,13 @@ def score(panel):
                 reliable=reliable,coverage=adequate,min_matches=int(df.matched.min()),
                 split_half_min=float(rel.rho.min()),predictions=len(df)//2)
     df.to_csv(OUT/"confirmation_draws.csv",index=False)
-    means.merge(panel[["id","name","group"]],on="id").to_csv(OUT/"confirmation_by_context.csv",index=False)
+    by_context=means.merge(panel[["id","name","group"]],on="id",validate="many_to_one")
+    by_context.to_csv(OUT/"confirmation_by_context.csv",index=False)
+    by_group=by_context.groupby(["source","signature","group"]).agg(
+        drugs=("id","size"),mean_rank=("rank","mean"),median_margin=("margin","median"),
+        positive_drugs=("margin",lambda margins: int(margins.gt(0).sum())),
+        wins_in_48_draws=("wins","sum"))
+    by_group.to_csv(OUT/"confirmation_groups.csv")
     rel.to_csv(OUT/"confirmation_repeatability.csv",index=False)
     decides.to_csv(OUT/"confirmation_ranking.csv",index=False)
     (OUT/"decision.json").write_text(json.dumps(result,indent=2)+"\n")
@@ -123,9 +130,10 @@ if __name__=="__main__":
     p.add_argument("action",choices=["generate","score"])
     p.add_argument("--seeds",type=int,choices=SEEDS,nargs="+",default=list(SEEDS))
     p.add_argument("--device",default="cuda:0")
+    p.add_argument("--vram-gib",type=float,default=12,help="Process budget in GiB including CUDA overhead")
     a=p.parse_args()
     panel=pd.read_csv(OUT/"confirmation_panel.csv",keep_default_na=False)
     if a.action=="generate":
-        generation(panel,a.seeds,a.device)
+        generation(panel,a.seeds,a.device,a.vram_gib)
     else:
         score(panel)
