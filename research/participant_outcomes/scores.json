@@ -1,0 +1,129 @@
+{
+  "error": {
+    "mean": 0.06511339117155673,
+    "one_variable": 0.06317745676545393,
+    "ridge": 0.06316817032655357,
+    "empirical": 0.06326119182001469,
+    "primary": 0.06852403570479491,
+    "challenger": 0.06852403570479491,
+    "logistic": 0.06485196090432764
+  },
+  "best_reference": "ridge",
+  "comparisons": {
+    "primary": {
+      "error_difference": 0.005355865378241342,
+      "bootstrap95": [
+        0.003141578657665278,
+        0.007429861755857005
+      ],
+      "passes": false
+    },
+    "challenger": {
+      "error_difference": 0.005355865378241342,
+      "bootstrap95": [
+        0.003141578657665278,
+        0.007429861755857005
+      ],
+      "passes": false
+    }
+  },
+  "overall": {
+    "participants": 1208,
+    "observed_fractures": 81,
+    "censored_before_3y": 110,
+    "risk": 0.06994117471276728,
+    "approx95": [
+      0.0566325472079976,
+      0.08623155916254466
+    ]
+  },
+  "by_observed_therapy": {
+    "0": {
+      "participants": 604,
+      "observed_fractures": 46,
+      "censored_before_3y": 64,
+      "risk": 0.07996241851899877,
+      "approx95": [
+        0.0604869217055638,
+        0.10534806585693246
+      ]
+    },
+    "1": {
+      "participants": 604,
+      "observed_fractures": 35,
+      "censored_before_3y": 46,
+      "risk": 0.06003055992770212,
+      "approx95": [
+        0.043458585705357544,
+        0.082643386934945
+      ]
+    }
+  },
+  "mean_prediction": {
+    "mean": 0.06994303193638908,
+    "one_variable": 0.0699562191591395,
+    "ridge": 0.07001030973878994,
+    "empirical": 0.06812781780185402,
+    "primary": 0.10677044330189549,
+    "challenger": 0.10677044330189549,
+    "logistic": 0.07554871312498755
+  },
+  "referral": {
+    "mean": {
+      "assessed": 245,
+      "observed_fractures": 18,
+      "weighted_case_capture": 0.22317226497843898,
+      "observed_fractures_per_100_assessed": 7.346938775510205
+    },
+    "one_variable": {
+      "assessed": 245,
+      "observed_fractures": 34,
+      "weighted_case_capture": 0.4163910501033497,
+      "observed_fractures_per_100_assessed": 13.877551020408163
+    },
+    "ridge": {
+      "assessed": 245,
+      "observed_fractures": 33,
+      "weighted_case_capture": 0.4030590382838453,
+      "observed_fractures_per_100_assessed": 13.46938775510204
+    },
+    "empirical": {
+      "assessed": 245,
+      "observed_fractures": 32,
+      "weighted_case_capture": 0.3911865342712665,
+      "observed_fractures_per_100_assessed": 13.061224489795919
+    },
+    "primary": {
+      "assessed": 245,
+      "observed_fractures": 26,
+      "weighted_case_capture": 0.3172565676621159,
+      "observed_fractures_per_100_assessed": 10.612244897959183
+    },
+    "challenger": {
+      "assessed": 245,
+      "observed_fractures": 26,
+      "weighted_case_capture": 0.3172565676621159,
+      "observed_fractures_per_100_assessed": 10.612244897959183
+    },
+    "logistic": {
+      "assessed": 245,
+      "observed_fractures": 31,
+      "weighted_case_capture": 0.3803748418167262,
+      "observed_fractures_per_100_assessed": 12.653061224489795
+    },
+    "Age": {
+      "assessed": 245,
+      "observed_fractures": 34,
+      "weighted_case_capture": 0.4163910501033497,
+      "observed_fractures_per_100_assessed": 13.877551020408163
+    }
+  },
+  "exploratory_case_capture_difference_vs_age": {
+    "difference": -0.09913448244123382,
+    "bootstrap95": [
+      -0.1988337032944619,
+      -0.0019039180796218045
+    ]
+  },
+  "max_censoring_weight": 1.109040402084758
+}
