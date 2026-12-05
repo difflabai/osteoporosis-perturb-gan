@@ -33,7 +33,7 @@ def read_participants(path):
     )
     if set(df.group) != {1, 3} or set(df.fracture) != {0, 1} or not (df.time > 0).all():
         raise ValueError("unexpected exposure, fracture or follow-up coding")
-    return df.set_index("id").assign(arm=df.group.eq(3).astype(int))
+    return df.assign(arm=df.group.eq(3).astype(int)).set_index("id")
 
 
 def risk_sets(time, event, horizon):
