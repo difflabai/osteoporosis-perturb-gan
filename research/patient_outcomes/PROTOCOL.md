@@ -21,3 +21,7 @@ Score one absolute prediction error per trial, averaging errors across its eligi
 ## Treatment decision
 
 Use directly randomized contrasts to describe observed benefit, duration, baseline risk where available, harms and population. Prefer a documented direct comparison for a practical product choice. Seek a distinct trial for external calibration and screen for overlapping participants. Prediction failure is grounds to change the ranking method. It leaves the underlying clinical evidence intact. A clinical benefit on one endpoint does not establish repair or an individual treatment response.
+
+## Independent clinical check
+
+VERO (NCT01709110). Forecast teriparatide versus risedronate as PTH-receptor agonist minus bisphosphonate on the log-risk-ratio scale. Compare with new radiographic vertebral fractures over 24 months. Source definitions of vertebral fracture can differ across placebo-controlled trials. Examine the effect of baseline risk and record the two observed arm risks. Verify trial identity against every fitting and test study. For this external forecast reuse the frozen training-only fits, without test-driven refitting. If an intervention has fewer than two fitting trials, mark its conditional forecast unavailable. Retain the empirical estimate and the direct clinical evidence with explicit coverage.
