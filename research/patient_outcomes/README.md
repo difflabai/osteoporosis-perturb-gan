@@ -2,6 +2,8 @@
 
 The pooled trial median had the lowest held-out error. A class-specific empirical forecast came closer than ParticleGAN to the benefit of teriparatide over risedronate in VERO. A separate romosozumab comparison showed why a treatment ranking also needs cardiovascular outcomes.
 
+A separate same-drug replication study examines hip-fracture prevention across populations. [Replication results](../trial_replication/README.md)
+
 ## Trial-level validation
 
 We extracted all 34 active-versus-placebo comparisons in the appendix fracture plot. Four bisphosphonate contrasts had no vertebral fractures in either arm and supplied no relative-effect estimate. The AMG 162 study shared one placebo arm across two drug classes. It counts once as a study. Sums of the transcribed columns reproduce the forest plot totals, including the 46 shared controls in both rows. Twenty study clusters entered development and ten were reserved. Eight held-out studies had a supported class. Both denosumab studies fell in the reserved set. One romosozumab fitting study was insufficient for a conditional forecast. The remaining conditions were bisphosphonates (BP), parathyroid hormone receptor agonists (PTHR), and selective estrogen receptor modulators (SERM). [Händel et al.](https://doi.org/10.1136/bmj-2021-068033) · [Appendix, Figure S2, page 209](https://pmc-oa-opendata.s3.amazonaws.com/PMC10152340.1/hanm068033.ww.pdf#page=209) · [Arm counts](trials.csv) · [Exclusions](excluded.csv)

@@ -1,0 +1,43 @@
+{
+  "drug": "Risedronate",
+  "training_programs": [
+    "Alendronate",
+    "Ibandronate",
+    "Zoledronate"
+  ],
+  "training_trials": [
+    "FIT 1",
+    "IBAN IV",
+    "HORIZON PFT"
+  ],
+  "recipe": "unified_v17",
+  "variant": "challenger",
+  "seed": 251,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "epsilon": 0.45,
+  "rho": 7.5,
+  "center": 0.5908509110725294,
+  "scale": 0.0842055357119143,
+  "anchor": 0.2194557782350251,
+  "anchor_se": 0.3841112847097482,
+  "anchor_file_sha256": "871431d0ddd224085af3c5b9b4fc7842a63b5aa9036953c9a86bbace295fce60",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.00026626798252726847,
+    "1000": 0.0001058117558489687,
+    "3000": 0.0001570156800276834
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": 0.57321623406603
+}

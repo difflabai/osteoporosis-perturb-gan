@@ -1,0 +1,39 @@
+{
+  "drug_programs": 4,
+  "confirmation_trials": 7,
+  "mae": {
+    "anchor": 0.5763110236064029,
+    "no_effect": 0.37729429356989647,
+    "gaussian": 0.5699989173005137,
+    "empirical": 0.5807883300390135,
+    "primary": 0.5808007697107636,
+    "challenger": 0.5808007697107636
+  },
+  "directional_accuracy": {
+    "anchor": 0.5416666666666666,
+    "no_effect": 0.0,
+    "gaussian": 0.5416666666666666,
+    "empirical": 0.5416666666666666,
+    "primary": 0.5416666666666666,
+    "challenger": 0.5416666666666666
+  },
+  "best_reference": "no_effect",
+  "comparisons": {
+    "primary": {
+      "signed_mae_difference": 0.20350647614086706,
+      "paired_bootstrap95": [
+        0.025928335104012684,
+        0.389004579194144
+      ],
+      "passes_numerical_rule": false
+    },
+    "challenger": {
+      "signed_mae_difference": 0.20350647614086706,
+      "paired_bootstrap95": [
+        0.025928335104012684,
+        0.389004579194144
+      ],
+      "passes_numerical_rule": false
+    }
+  }
+}
