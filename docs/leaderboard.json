@@ -1,0 +1,84 @@
+{
+  "project": "osteoporosis-perturb-gan",
+  "pool": "12 US-listed drugs with full model confirmation",
+  "eligible": 12,
+  "endpoint": "Pass the full predicted-RNA confirmation rule in all four settings",
+  "evaluation": "Replay of the frozen six-versus-six comparison on longer model responses.",
+  "source": "results/catalog_screen/confirmation_ranking.csv",
+  "source_sha256": "051b9867376dc5b26330fb68a8589104a779d0b8368c4d3ff95188eb20f49f09",
+  "results": [
+    {
+      "method": "Catalogue leaders",
+      "hits": 0,
+      "budget": 6,
+      "unresolved": 0,
+      "yield_bounds": [
+        0.0,
+        0.0
+      ],
+      "picks": [
+        {
+          "id": "IUPNVOAUFBLQME-SGNQUONSSA-J",
+          "hit": false
+        },
+        {
+          "id": "MSXHSNHNTORCAW-GGLLEASOSA-M",
+          "hit": false
+        },
+        {
+          "id": "VSRXQHXAPYXROS-UHFFFAOYSA-N",
+          "hit": false
+        },
+        {
+          "id": "SWLMUYACZKCSHZ-UHFFFAOYSA-N",
+          "hit": false
+        },
+        {
+          "id": "STUWGJZDJHPWGZ-LBPRGKRZSA-N",
+          "hit": false
+        },
+        {
+          "id": "BSMCAPRUBJMWDF-KRWDZBQOSA-N",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "method": "Score-independent controls",
+      "hits": 0,
+      "budget": 6,
+      "unresolved": 0,
+      "yield_bounds": [
+        0.0,
+        0.0
+      ],
+      "picks": [
+        {
+          "id": "ILKJAFIWWBXGDU-MOGDOJJUSA-N",
+          "hit": false
+        },
+        {
+          "id": "QQHMKNYGKVVGCZ-UHFFFAOYSA-N",
+          "hit": false
+        },
+        {
+          "id": "FMJSMJQBSVNSBF-UHFFFAOYSA-N",
+          "hit": false
+        },
+        {
+          "id": "VSQQQLOSPVPRAZ-RRKCRQDMSA-N",
+          "hit": false
+        },
+        {
+          "id": "RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+          "hit": false
+        },
+        {
+          "id": "DPNNNPAKRZOSMO-UHFFFAOYSA-K",
+          "hit": false
+        }
+      ]
+    }
+  ],
+  "followups": []
+}

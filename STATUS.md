@@ -1,5 +1,7 @@
 # Osteoporosis research status
 
+[Current treatment report and leaderboards](RESEARCH.md)
+
 ## Drug selection
 
 **Current assay decision.** No compound qualified. In 256 longer CellGemma predictions, the six catalogue-selected drugs averaged rank 4.96 of 12 and the six score-independent comparison drugs averaged 8.04. Technetium Tc-99m medronate ranked first three times and sixth once. The model’s RNA signal has not been tested against osteoclast resorption. The first-gene catalogue readout also failed calibration on the archived 14-drug full responses. [Full study and figure](results/catalog_screen/REPORT.md) · [Confirmation ranks](results/catalog_screen/confirmation_ranking.csv)

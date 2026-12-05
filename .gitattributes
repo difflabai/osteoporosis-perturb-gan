@@ -1,2 +1,4 @@
 # The generation records identify the frozen PubChem CSV by its byte hash.
 protocols/drugs.csv -text whitespace=cr-at-eol
+# Preserve the official brand assets and font licenses.
+docs/brand/* -text whitespace=-blank-at-eol

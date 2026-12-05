@@ -1,5 +1,9 @@
 # Osteoporosis treatment research
 
+**Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
+
+[Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
+
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. We trained networks on human osteoclast and blood-monocyte expression, piloted Google DeepMind’s CellGemma on 14 drugs, then expanded the search to two drug registries. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md).
 
 ## Searching approved drugs

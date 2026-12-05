@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osteoporosis treatment research · DiffLab</title>
+<link rel="icon" href="brand/favicon-32.png">
+<link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="brand/fonts.css">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<a class="skip" href="#research-approach">Skip to research</a>
+<header><div class="wrap mast">
+<a href="https://difflab.ai/" aria-label="DiffLab home"><img class="logo" src="brand/lockup-dark.png" alt="difflab.ai"></a>
+<nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="./" aria-current="page">Osteoporosis</a><a href="https://difflabai.github.io/copd-perturb-gan/">COPD</a></nav>
+</div></header>
+<main>
+<div class="intro"><div class="wrap hero">
+<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Osteoporosis treatment research</h1><p>Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.</p>
+</div>
+<div class="count"><strong>2,265</strong><span>distinct drug structures screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
+</div></div>
+<div class="wrap layout">
+<nav class="contents" aria-label="Report sections"><a href="#research-approach">Research approach</a><a href="#candidate-leaderboard">Candidate leaderboard</a><a href="#benchmark-leaderboard">Benchmark leaderboard</a><a href="#next-experiment">Next experiment</a><a href="#evidence-and-reproduction">Evidence and reproduction</a></nav>
+<article><section id="research-approach" class="level2">
+<h2>Research approach</h2>
+<p>Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/REPORT.md">Catalogue and coverage</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/protocols/catalog_screen.md">Frozen protocol</a></p>
+<p>Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md">Shared candidate search and ranking protocol</a></p>
+</section>
+<section id="candidate-leaderboard" class="level2">
+<h2>Candidate leaderboard</h2>
+<p>The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">All 12 confirmations</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/ranking.csv">All 2,265 first-pass ranks</a></p>
+<table>
+<thead>
+<tr>
+<th>Confirmation order</th>
+<th>Candidate</th>
+<th>What determines the next decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Technetium Tc-99m medronate</td>
+<td>Ranked first in three settings and sixth in one. It is a diagnostic bone-imaging agent. Its registry representation includes disconnected fragments. The missed top-three criterion keeps it out of the assay shortlist.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sodium gluconate</td>
+<td>Worst rank 7 and as few as two wins over untreated. Its injectable and irrigation listings require formulation-specific interpretation.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Carboplatin</td>
+<td>Worst rank 7 and as few as three wins over untreated. The structure representation and cell toxicity complicate the interpretation of an RNA shift.</td>
+</tr>
+</tbody>
+</table>
+<section id="clinical-references-and-other-candidate-classes" class="level3">
+<h3>Clinical references and other candidate classes</h3>
+<ul>
+<li><strong>Available drug — zoledronic acid.</strong> In HORIZON, three-year hip fracture incidence in postmenopausal women with osteoporosis was 1.4% with zoledronic acid and 2.5% with placebo. Use an antiresorptive with human evidence as a positive reference. Losartan and telmisartan remain a repurposing comparison, with unknown free bone exposure, inconsistent RNA rankings and observational human evidence for telmisartan. <a href="https://pubmed.ncbi.nlm.nih.gov/17476007/">HORIZON</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STATUS.md#drug-selection">Repurposing evidence and harms</a></li>
+<li><strong>Custom peptide reference — OGP(10–14).</strong> The synthetic active fragment of osteogenic growth peptide has been studied in primary human osteoblast cultures. Use the published material as the parent comparator for a formation assay. Measure mineralized matrix, viability, stability and exposure before prioritizing an analogue. Fracture benefit and tolerable human bone exposure are open questions. <a href="https://pubmed.ncbi.nlm.nih.gov/16795077/">Human osteoblast study</a></li>
+<li><strong>Supplement — calcium plus vitamin D3.</strong> A randomized trial in elderly women found fewer hip fractures with the combination. VITAL found no reduction in total fractures with vitamin D3 alone in adults recruited without selection for deficiency, osteoporosis or low bone mass. Track baseline status, calcium intake, formulation and harms when choosing a population for a follow-up. <a href="https://doi.org/10.1056/NEJM199212033272305">Combination trial</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35939577/">VITAL fracture study</a></li>
+</ul>
+</section>
+</section>
+<section id="benchmark-leaderboard" class="level2">
+<h2>Benchmark leaderboard</h2>
+<p>A hit is a drug meeting the frozen full-response criteria across both profiles and both signatures. The table counts six slots in each arm. Eight stochastic draws per profile measure variation in the model output. Biological response to treatment remains unmeasured. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">Compound decisions</a></p>
+<!-- begin scored round -->
+
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Catalogue leaders</td>
+<td style="text-align: right;">0 / 6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Score-independent controls</td>
+<td style="text-align: right;">0 / 6</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<!-- end scored round -->
+
+<p>The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The original first-gene readout missed the required correlation of 0.50 with full responses in all four calibration settings. Even restoring the original prompts gave correlations of only 0.17–0.40. Keep the empty shortlist and use the confirmation data as development evidence for the next ranking rule. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_groups.csv">Group comparison</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/pilot_calibration.csv">Calibration by setting</a></p>
+<!-- begin follow-ups -->
+
+<!-- end follow-ups -->
+
+</section>
+<section id="next-experiment" class="level2">
+<h2>Next experiment</h2>
+<p>Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. <a href="https://www.nature.com/articles/s41413-023-00312-6">Human resorption comparator</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STATUS.md#what-evidence-would-change-the-decision">Current functional and exposure questions</a></p>
+</section>
+<section id="evidence-and-reproduction" class="level2">
+<h2>Evidence and reproduction</h2>
+<p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/REPORT.md">Full catalogue study</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STATUS.md#trained-networks">Trained networks</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/README.md#searching-approved-drugs">Reproduce the underlying screens</a></p>
+</section>
+</article>
+</div></main>
+<footer><div class="wrap"><a href="https://github.com/difflabai/osteoporosis-perturb-gan">Project repository ↗</a><a href="https://branding.difflab.ai/">DiffLab brand guide ↗</a></div></footer>
+
+</body></html>
