@@ -1,0 +1,32 @@
+{
+  "source_sha256": "b67b985f52f12403ad659b3fc217edc759ba5a1c5e1e6c4f706c5fdbc437eb60",
+  "fold": 2,
+  "variant": "challenger",
+  "seed": 251,
+  "release": "0.16.2",
+  "recipe": "unified_v17",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "training_patients": 966,
+  "rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_ids_sha256": "665b68abd184123cc44a4901528f6917dfc55437022ff896e272f92bacfb1d41",
+  "training_joint_sha256": "6e3f56b04430c50229d8f26e5431f0702659f5d7fd6f4d7bba098efae78d32ea",
+  "epsilon": 0.45,
+  "rho": 7.5,
+  "training_mean_distance": {
+    "300": 0.10594388674577529,
+    "1000": 0.08711739481628357,
+    "3000": 0.11729397707265728
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast_sha256": "801abfa9acc4b96a3c0b2077131e3a9252a1ea31666c69a90cd0e914760dd6ce"
+}
