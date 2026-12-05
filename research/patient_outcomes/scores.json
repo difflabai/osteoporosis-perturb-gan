@@ -1,0 +1,70 @@
+{
+  "internal": {
+    "fitting_trials": 20,
+    "reserved_trials": 10,
+    "scored_trials": 8,
+    "scored_arms": 8,
+    "reserved_arms": 10,
+    "unsupported_reserved_conditions": [
+      "DMAB"
+    ],
+    "mae_on_common_trials": {
+      "null": 0.5456479934164553,
+      "pooled": 0.4251578613548107,
+      "shrinkage": 0.4358080829386648,
+      "primary": 0.48537524617360056,
+      "challenger": 0.4867297317902974
+    },
+    "direction_on_common_trials": {
+      "null": 0.0,
+      "pooled": 0.75,
+      "shrinkage": 0.75,
+      "primary": 0.75,
+      "challenger": 0.75
+    },
+    "empirical_mae_on_all_reserved": {
+      "null": 0.6289573912418347,
+      "pooled": 0.432874152828645,
+      "shrinkage": 0.44139433009572826
+    },
+    "comparison": {
+      "primary": {
+        "relative_gain_vs_best": -0.1416353554580898,
+        "delta_vs_shrinkage": 0.049567163234935756,
+        "paired_95_percentile_interval": [
+          -0.021870992920708772,
+          0.10865213146754041
+        ],
+        "clears_gate": false
+      },
+      "challenger": {
+        "relative_gain_vs_best": -0.1448211970943718,
+        "delta_vs_shrinkage": 0.05092164885163258,
+        "paired_95_percentile_interval": [
+          -0.02202471780547205,
+          0.11098502886616951
+        ],
+        "clears_gate": false
+      }
+    }
+  },
+  "external": {
+    "trial": "VERO / NCT01709110",
+    "scale": "log risk ratio",
+    "observed": -0.7942639145001862,
+    "predictions": {
+      "null": 0.0,
+      "pooled": 0.0,
+      "shrinkage": -0.6197087140561247,
+      "primary": -0.40527981531791546,
+      "challenger": -0.43535836156283647
+    },
+    "absolute_errors": {
+      "null": 0.7942639145001862,
+      "pooled": 0.7942639145001862,
+      "shrinkage": 0.17455520044406148,
+      "primary": 0.3889840991822707,
+      "challenger": 0.3589055529373497
+    }
+  }
+}
