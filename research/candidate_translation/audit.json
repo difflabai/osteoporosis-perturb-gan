@@ -1,0 +1,76 @@
+{
+  "panel": [
+    {
+      "name": "technetium tc-99m medronate",
+      "role": "screen candidate",
+      "catalog_rank": "6.0",
+      "assay_rows": []
+    },
+    {
+      "name": "sodium gluconate",
+      "role": "screen candidate",
+      "catalog_rank": "7.0",
+      "assay_rows": []
+    },
+    {
+      "name": "carboplatin",
+      "role": "screen candidate",
+      "catalog_rank": "7.0",
+      "assay_rows": []
+    },
+    {
+      "name": "Zoledronic acid",
+      "role": "reference",
+      "catalog_rank": null,
+      "assay_rows": [
+        {
+          "table": "scored_forecasts.csv",
+          "compound": "Zoledronic acid",
+          "point": "Zoledronic acid",
+          "proxy": "2.2600714",
+          "target": "2.2380461",
+          "primary": "2.254684988",
+          "ridge": "2.106853667"
+        }
+      ]
+    }
+  ],
+  "clinical_contrasts": [
+    {
+      "id": "yunke_pain",
+      "unit": "percentage points",
+      "active_minus_control": 35.7,
+      "newcombe_95_percent": null
+    },
+    {
+      "id": "dtc_spine",
+      "unit": "percentage points",
+      "active_minus_control": -0.9,
+      "newcombe_95_percent": null
+    },
+    {
+      "id": "dtc_fractures",
+      "unit": "percentage points",
+      "active_minus_control": 0.0,
+      "newcombe_95_percent": [
+        -5.065,
+        5.202
+      ]
+    },
+    {
+      "id": "dtc_gi",
+      "unit": "percentage points",
+      "active_minus_control": -8.333,
+      "newcombe_95_percent": [
+        -17.012,
+        -1.482
+      ]
+    },
+    {
+      "id": "horizon_fractures",
+      "unit": "percentage points",
+      "active_minus_control": -5.3,
+      "newcombe_95_percent": null
+    }
+  ]
+}

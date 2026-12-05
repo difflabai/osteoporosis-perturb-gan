@@ -1,0 +1,6 @@
+id,study,active_product,comparator,endpoint,time,active,active_n,control,control_n,difference_unit,source
+yunke_pain,112-person randomized four-arm trial,99Tc-MDP plus PEMF (A),PEMF (D),Pain relief as reported by investigators,6 months,64.3,,28.6,,percentage points,https://pubmed.ncbi.nlm.nih.gov/38357942/
+dtc_spine,NCT02304757 nonrandomized,99Tc-MDP,Alendronate,Lumbar BMD mean change from baseline (%),12 months,4.2,,5.1,,percentage points,https://doi.org/10.2147/CMAR.S354471
+dtc_fractures,NCT02304757 nonrandomized,99Tc-MDP,Alendronate,People with observed fractures,12 months,0,70,0,72,percentage points,https://doi.org/10.2147/CMAR.S354471
+dtc_gi,NCT02304757 nonrandomized,99Tc-MDP,Alendronate,People with upper gastrointestinal adverse events,12 months,0,70,6,72,percentage points,https://doi.org/10.2147/CMAR.S354471
+horizon_fractures,HORIZON recurrent fracture trial,IV zoledronic acid,Placebo,Any new clinical fracture (Kaplan–Meier cumulative risk %),24 months,8.6,,13.9,,percentage points,https://pmc.ncbi.nlm.nih.gov/articles/PMC2324066/
