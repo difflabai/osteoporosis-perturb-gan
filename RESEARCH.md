@@ -8,10 +8,6 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
-### Fracture prevention by baseline risk
-
-A model trained on MORE predicted essentially no raloxifene benefit in a separate three-year trial. Untreated fracture risk differed substantially, especially among women with an existing vertebral fracture. [External subgroup comparison](research/subgroup_transfer/README.md)
-
 ### Treatment decisions across all six studies
 
 During the first year of ARCH, romosozumab was associated with about 15 fewer women with clinical fractures and 9 more with adjudicated major cardiovascular events per 1,000 compared with alendronate. [Clinical comparisons, model results and reproducible analysis](research/treatment_decisions/README.md)

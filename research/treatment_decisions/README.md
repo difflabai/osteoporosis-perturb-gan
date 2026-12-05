@@ -13,10 +13,6 @@ For secondary prevention following hip fracture, HORIZON found that IV zoledroni
 
 For new candidates, a 100 nM osteoclast-assay cutoff would have discarded zoledronic acid despite its randomized fracture benefit. The leading screened product was a Tc-99m diagnostic tracer. Human studies of therapeutic Tc-99 concern a different product. Retain a known fracture-preventing reference when qualifying a coupled resorption and formation assay. [Functional assay and baseline](../functional_transfer/README.md) · [Catalog identities and fracture comparison](../candidate_translation/README.md)
 
-## Fracture prevention by baseline risk
-
-A model trained on MORE predicted essentially no raloxifene benefit in a separate three-year trial. Untreated fracture risk differed substantially, especially among women with an existing vertebral fracture. [Subgroup forecasts and independent trial outcomes](../subgroup_transfer/README.md)
-
 ## How the comparisons can be checked
 
 Each risk difference is the active-arm event proportion minus the comparator-arm proportion, scaled to 1,000 people. The intervals use Newcombe’s independent-arm score method. They are marginal, unadjusted estimates. The source trials also report covariate-adjusted or time-to-event results. One row counts people with the stated outcome during the trial horizon. [Inputs and primary sources](arms.csv) · [Calculated differences](effects.csv) · [Calculation](effects.py)
