@@ -1,0 +1,131 @@
+{
+  "held_out_compounds": 4,
+  "held_out_points": 4,
+  "observed_positive_points": 2,
+  "observed_positive_compounds": 2,
+  "best_reference": "ridge",
+  "criterion": {
+    "threshold": 2,
+    "favorable": "lower",
+    "unit": "log10(nM)"
+  },
+  "methods": {
+    "identity": {
+      "mae": 0.30159742749999996,
+      "points": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compound_rank": {
+        "AAR494": 3.0,
+        "E-64": 1.0,
+        "Raloxifene": 2.0,
+        "Zoledronic acid": 4.0
+      }
+    },
+    "median": {
+      "mae": 0.41225072499999993,
+      "points": {
+        "tp": 2,
+        "tn": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 2,
+        "tn": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "compound_rank": {
+        "AAR494": 1.0,
+        "E-64": 1.0,
+        "Raloxifene": 1.0,
+        "Zoledronic acid": 1.0
+      }
+    },
+    "ridge": {
+      "mae": 0.21380854674999988,
+      "points": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compound_rank": {
+        "AAR494": 3.0,
+        "E-64": 1.0,
+        "Raloxifene": 2.0,
+        "Zoledronic acid": 4.0
+      }
+    },
+    "primary": {
+      "mae": 0.18962480874999998,
+      "points": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compound_rank": {
+        "AAR494": 2.0,
+        "E-64": 1.0,
+        "Raloxifene": 2.0,
+        "Zoledronic acid": 4.0
+      },
+      "difference": -0.0241837379999999,
+      "interval": [
+        -0.18002339974999998,
+        0.17528735025000008
+      ],
+      "passes": false
+    },
+    "challenger": {
+      "mae": 0.18962480874999998,
+      "points": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 2,
+        "tn": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "compound_rank": {
+        "AAR494": 2.0,
+        "E-64": 1.0,
+        "Raloxifene": 2.0,
+        "Zoledronic acid": 4.0
+      },
+      "difference": -0.0241837379999999,
+      "interval": [
+        -0.18002339974999998,
+        0.17528735025000008
+      ],
+      "passes": false
+    }
+  }
+}
