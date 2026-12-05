@@ -66,5 +66,26 @@
       "primary": 0.3889840991822707,
       "challenger": 0.3589055529373497
     }
+  },
+  "second_external": {
+    "trial": "ARCH / NCT01631214",
+    "scale": "log risk ratio",
+    "observed": -0.4462871026284195,
+    "predictions": {
+      "null": 0.0,
+      "pooled": 0.0,
+      "shrinkage": 0.0,
+      "primary": null,
+      "challenger": null,
+      "random_effects": -0.6941322011956909
+    },
+    "absolute_errors": {
+      "null": 0.4462871026284195,
+      "pooled": 0.4462871026284195,
+      "shrinkage": 0.4462871026284195,
+      "primary": null,
+      "challenger": null,
+      "random_effects": 0.24784509856727138
+    }
   }
 }
