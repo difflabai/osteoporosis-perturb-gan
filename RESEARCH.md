@@ -12,6 +12,10 @@ Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-ce
 
 On eight supported held-out trials, primary v17 had mean absolute log-risk-ratio error of 0.485, compared with 0.425 for the pooled median. In VERO, 5.4% on teriparatide and 12.0% on risedronate had a new vertebral fracture among women with evaluable radiographs at 24 months. [Two external comparisons, harms and replay](research/patient_outcomes/README.md)
 
+### Marketed candidates and clinical evidence
+
+The leading catalog entry is a Tc-99m diagnostic tracer. Studies of therapeutic Tc-99 measured a different product. Zoledronic acid missed the functional potency cutoff yet reduced estimated 24-month fracture risk after hip fracture from 13.9% to 8.6%. [Candidate identities, comparative outcomes and replay](research/candidate_translation/README.md)
+
 ### Functional measurements in held-out compounds
 
 ParticleGAN had lower mean error on four held-out compounds, with substantial uncertainty. Its 40 nM prediction for AAR494 missed the observed pit-area mean of 127 nM. Direct fracture trials establish the clinical benchmark for marketed comparators. [Experiments, treatment comparisons and replay](research/functional_transfer/README.md)
