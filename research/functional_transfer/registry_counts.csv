@@ -1,0 +1,5 @@
+compound,returned,posted_results,query
+AAR494,0,0,https://clinicaltrials.gov/api/v2/studies?query.cond=Osteoporosis&query.intr=AAR494+OR+AAR-494&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2COverallStatus%2CPrimaryOutcomeMeasure%2CSecondaryOutcomeMeasure%2CHasResults&pageSize=100&countTotal=true
+E-64,0,0,https://clinicaltrials.gov/api/v2/studies?query.cond=Osteoporosis&query.intr=E-64+OR+epoxysuccinylleucylamido&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2COverallStatus%2CPrimaryOutcomeMeasure%2CSecondaryOutcomeMeasure%2CHasResults&pageSize=100&countTotal=true
+Octreotide,0,0,https://clinicaltrials.gov/api/v2/studies?query.cond=Osteoporosis&query.intr=octreotide+OR+Sandostatin&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2COverallStatus%2CPrimaryOutcomeMeasure%2CSecondaryOutcomeMeasure%2CHasResults&pageSize=100&countTotal=true
+Odanacatib,14,9,https://clinicaltrials.gov/api/v2/studies?query.cond=Osteoporosis&query.intr=odanacatib+OR+MK-0822&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2COverallStatus%2CPrimaryOutcomeMeasure%2CSecondaryOutcomeMeasure%2CHasResults&pageSize=100&countTotal=true
