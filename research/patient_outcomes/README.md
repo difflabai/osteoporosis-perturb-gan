@@ -39,3 +39,7 @@ python research/patient_outcomes/reproduce.py --refit
 ```
 
 The release wheel SHA-256 is `5d5fe74b8c7f3c01897544f8018885e0a91a8e243bfc1c5ea2a017c58cef20a2`. Appendix PDF SHA-256 `39709b59f930b508186afe59c2bb19e8924e9ed6f78029b8b4a9426d653b47e7`. Each fit records its training-table hash, effective rates, three training-error checkpoints and per-condition forecasts. The fixed study split and trial tables allow independent rescoring. The external checks use published studies. None was a prospective clinical test. [Prespecified comparisons](PROTOCOL.md) · [Trial split](split.json) · [Fits and learning curves](fits) · [Second forecast](second_forecast.json)
+
+## When an established treatment is withdrawn
+
+The continuation study tests whether the initiation-trial forecasts carry over after patients have already received treatment. [Bisphosphonate extension and treatment-transition evidence](../treatment_withdrawal/README.md)
