@@ -1,0 +1,14 @@
+{
+  "condition": "BP",
+  "excluded_parent_studies": [
+    "FIT 1 (Black 1996)",
+    "HORIZON-PFT (Black 2007)"
+  ],
+  "withdrawal_trials": [
+    "FLEX",
+    "HORIZON extension 3–6"
+  ],
+  "scale": "log risk ratio of morphometric vertebral fracture, continuation over withdrawal",
+  "development_sha256": "2049026679b7258f3c284f3886326544ae778c7b9e3c8858bf9e86329ebabdf3",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+}
