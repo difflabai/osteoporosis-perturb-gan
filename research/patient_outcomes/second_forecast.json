@@ -1,0 +1,38 @@
+{
+  "target": {
+    "trial": "ARCH / NCT01631214",
+    "active_condition": "Romo",
+    "comparator_condition": "BP",
+    "endpoint": "Year-one incidence of new radiographic vertebral fracture, romosozumab versus alendronate, before the switch to open-label alendronate. Use analysis-specific denominators or published percentages where available. Preserve the v17 abstention for one fitting trial."
+  },
+  "development_by_condition": {
+    "BP": {
+      "studies": 11,
+      "estimate": -0.6105154516737535,
+      "tau_squared": 0.039938034766862564
+    },
+    "PTHR": {
+      "studies": 3,
+      "estimate": -1.4248241028619117,
+      "tau_squared": 0.09201268173476182
+    },
+    "Romo": {
+      "studies": 1,
+      "estimate": -1.3046476528694444,
+      "tau_squared": 0.0
+    },
+    "SERM": {
+      "studies": 5,
+      "estimate": -0.29518038467270696,
+      "tau_squared": 0.05320004862784021
+    }
+  },
+  "predictions": {
+    "null": 0.0,
+    "pooled": 0.0,
+    "shrinkage": 0.0,
+    "primary": null,
+    "challenger": null,
+    "random_effects": -0.6941322011956909
+  }
+}

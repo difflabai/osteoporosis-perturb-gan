@@ -2,7 +2,7 @@
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
-[Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
+[Treatment decisions across all six studies](research/treatment_decisions/README.md) · [Marketed candidates and clinical evidence](research/candidate_translation/README.md) · [Functional compound tests](research/functional_transfer/README.md) · [Randomized treatment outcomes and v17 replay](research/patient_outcomes/README.md) · [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
 
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. We trained networks on human osteoclast and blood-monocyte expression, piloted Google DeepMind’s CellGemma on 14 drugs, then expanded the search to two drug registries. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md).
 
@@ -98,7 +98,7 @@ Use Python 3.11. Network fitting and evidence checks run on CPU. The recorded dr
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-reproduce-0.10.0.txt
 python scripts/fetch.py
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python scripts/train.py
 OPENBLAS_NUM_THREADS=1 python scripts/generator.py train

@@ -1,0 +1,29 @@
+{
+  "catalog": "results/catalog_screen/confirmation_ranking.csv",
+  "catalog_sha256": "051b9867376dc5b26330fb68a8589104a779d0b8368c4d3ff95188eb20f49f09",
+  "name_column": "name",
+  "rank_column": "worst_rank",
+  "alz_formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "assay_tables": [
+    "development.csv",
+    "scored_forecasts.csv"
+  ],
+  "panel": [
+    {
+      "name": "technetium tc-99m medronate",
+      "role": "screen candidate"
+    },
+    {
+      "name": "sodium gluconate",
+      "role": "screen candidate"
+    },
+    {
+      "name": "carboplatin",
+      "role": "screen candidate"
+    },
+    {
+      "name": "Zoledronic acid",
+      "role": "reference"
+    }
+  ]
+}

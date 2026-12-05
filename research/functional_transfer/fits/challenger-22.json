@@ -1,0 +1,50 @@
+{
+  "variant": "challenger",
+  "seed": 22,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "classes": [
+    "CHEMBL288419",
+    "CHEMBL291117",
+    "CHEMBL39485",
+    "CHEMBL41588",
+    "CHEMBL434032",
+    "CHEMBL449696"
+  ],
+  "center": [
+    1.2719749200000001,
+    1.656984816666667
+  ],
+  "scale": [
+    0.507377033043756,
+    0.36983946204690576
+  ],
+  "sha256": {
+    "development.csv": "2947907b74c9576bd07c6f0fe6144d8522c6a0ff0e23c8cbbb545b8d77e6f435",
+    "reserved_inputs.csv": "b145eb9acc1d3b4ecc09167cf48440583c16444cdeee51ca339d521709edd910",
+    "formulation.json": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+  },
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.12293900865909234,
+    "1000": 0.10856947937644346,
+    "3000": 0.10816812114772023
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "predictions": {
+    "Zoledronic acid": 2.2551091068343294,
+    "Raloxifene": 1.602322015663235,
+    "E-64": 1.1297964841858215,
+    "AAR494": 1.602322015663235
+  }
+}

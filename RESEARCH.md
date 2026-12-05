@@ -8,6 +8,22 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Treatment decisions across all six studies
+
+During the first year of ARCH, romosozumab was associated with about 15 fewer women with clinical fractures and 9 more with adjudicated major cardiovascular events per 1,000 compared with alendronate. [Clinical comparisons, model results and reproducible analysis](research/treatment_decisions/README.md)
+
+### Randomized treatment outcomes
+
+On eight supported held-out trials, primary v17 had mean absolute log-risk-ratio error of 0.485, compared with 0.425 for the pooled median. In VERO, 5.4% on teriparatide and 12.0% on risedronate had a new vertebral fracture among women with evaluable radiographs at 24 months. [Two external comparisons, harms and replay](research/patient_outcomes/README.md)
+
+### Marketed candidates and clinical evidence
+
+The leading catalog entry is a Tc-99m diagnostic tracer. Studies of therapeutic Tc-99 measured a different product. Zoledronic acid missed the functional potency cutoff yet reduced estimated 24-month fracture risk after hip fracture from 13.9% to 8.6%. [Candidate identities, comparative outcomes and replay](research/candidate_translation/README.md)
+
+### Functional measurements in held-out compounds
+
+ParticleGAN had lower mean error on four held-out compounds, with substantial uncertainty. Its 40 nM prediction for AAR494 missed the observed pit-area mean of 127 nM. Direct fracture trials establish the clinical benchmark for marketed comparators. [Experiments, treatment comparisons and replay](research/functional_transfer/README.md)
+
 ## Candidate leaderboard
 
 The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. [All 12 confirmations](results/catalog_screen/confirmation_ranking.csv) · [All 2,265 first-pass ranks](results/catalog_screen/ranking.csv)

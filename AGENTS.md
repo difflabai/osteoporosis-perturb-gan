@@ -5,3 +5,5 @@ Find interventions that prevent fragility fractures and preserve mobility and ev
 Write the candidate set, baselines and advancement rule before inspecting outcomes. Split people across folds and hold out entire interventions in drug-response studies. Retain negative comparisons, input hashes, trained weights and individual predictions. Compare a frozen drug shortlist with the simplest evidence-based list at the same retest budget. Start with the current decisions in [STATUS.md](STATUS.md).
 
 Use [RESEARCH.md](RESEARCH.md) for the cross-project treatment report. Follow the [shared research format](research/PROTOCOL.md) when adding candidates or comparing a new ranking rule.
+
+For new patient-outcome attempts, use `research/patient_outcomes/reproduce.py` and its [pinned ALZ Unified v17 configuration](research/patient_outcomes/formulation.json). The [clinical report](research/patient_outcomes/README.md) documents the fitting, scoring and replay paths.

@@ -1,6 +1,6 @@
 # Osteoporosis research status
 
-[Current treatment report and leaderboards](RESEARCH.md)
+[Current treatment report and leaderboards](RESEARCH.md) · [Randomized treatment outcomes and v17 comparison](research/patient_outcomes/README.md)
 
 ## Drug selection
 
