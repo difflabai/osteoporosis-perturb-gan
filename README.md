@@ -2,6 +2,8 @@
 
 [Which fracture outcomes matter after hip repair, and which did the model identify?](research/replication_priorities/README.md)
 
+[Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/PROTOCOL.md)
+
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
@@ -100,7 +102,7 @@ Use Python 3.11. Network fitting and evidence checks run on CPU. The recorded dr
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-reproduce-0.10.0.txt
 python scripts/fetch.py
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python scripts/train.py
 OPENBLAS_NUM_THREADS=1 python scripts/generator.py train
