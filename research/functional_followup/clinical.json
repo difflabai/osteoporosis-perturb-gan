@@ -1,0 +1,46 @@
+{
+  "arms": [
+    {
+      "arm": "Adaptability treadmill",
+      "n": 24,
+      "complete": 17,
+      "mean_baseline": 2.6470588235294117,
+      "mean_current": 3.823529411764706,
+      "mean_final": 4.0,
+      "mean_change_from_baseline": 1.3529411764705883,
+      "mean_change_after_current": 0.17647058823529413,
+      "baseline_assessed": 23,
+      "initially_dependent": 21,
+      "initially_dependent_independent_both": 12,
+      "initially_dependent_both_unknown": 6
+    },
+    {
+      "arm": "Conventional treadmill",
+      "n": 23,
+      "complete": 17,
+      "mean_baseline": 2.176470588235294,
+      "mean_current": 4.0588235294117645,
+      "mean_final": 4.0588235294117645,
+      "mean_change_from_baseline": 1.8823529411764706,
+      "mean_change_after_current": 0.0,
+      "baseline_assessed": 23,
+      "initially_dependent": 22,
+      "initially_dependent_independent_both": 15,
+      "initially_dependent_both_unknown": 6
+    },
+    {
+      "arm": "Usual physical therapy",
+      "n": 23,
+      "complete": 17,
+      "mean_baseline": 2.7058823529411766,
+      "mean_current": 3.764705882352941,
+      "mean_final": 4.0588235294117645,
+      "mean_change_from_baseline": 1.3529411764705883,
+      "mean_change_after_current": 0.29411764705882354,
+      "baseline_assessed": 23,
+      "initially_dependent": 18,
+      "initially_dependent_independent_both": 7,
+      "initially_dependent_both_unknown": 5
+    }
+  ]
+}
