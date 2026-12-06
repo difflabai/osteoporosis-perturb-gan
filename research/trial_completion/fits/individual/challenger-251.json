@@ -1,0 +1,84 @@
+{
+  "context": {
+    "source_sha256": "f214825839c7fb178e2ff3f034f2af0603103decb799fd01b3be11b12179aa4c",
+    "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+    "input_sha256": "93286a553265d6a6f62c61e0f292f335e9c075bebaf364632707ec8092495d11",
+    "variant": "challenger",
+    "seed": 251,
+    "recipe": "unified_v17",
+    "release": "0.16.2",
+    "group_size": 1,
+    "categories": [
+      "completed",
+      "adverse_exit",
+      "other_exit"
+    ],
+    "arms": [
+      "simpler",
+      "reference"
+    ],
+    "torch": "2.14.1+cu130",
+    "numpy": "1.26.4",
+    "initial_rates": {
+      "generator": 0.014,
+      "critic": 0.021,
+      "particles": 0.0406
+    }
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "learning_curve": {
+    "300": {
+      "soft": 0.0950390999437315,
+      "hard": 0.09942741477824446
+    },
+    "1000": {
+      "soft": 0.011209442220583501,
+      "hard": 0.009640736612660043
+    },
+    "3000": {
+      "soft": 0.007403860727842247,
+      "hard": 0.010193648241033028
+    }
+  },
+  "forecast": {
+    "soft": [
+      [
+        0.7748741610848815,
+        0.12234685545627154,
+        0.10277898345884745
+      ],
+      [
+        0.7748761568012328,
+        0.12235063208330144,
+        0.10277321111546656
+      ]
+    ],
+    "hard": [
+      [
+        0.777587890625,
+        0.1181640625,
+        0.104248046875
+      ],
+      [
+        0.777587890625,
+        0.1181640625,
+        0.104248046875
+      ]
+    ],
+    "outside": [
+      3224,
+      3227
+    ],
+    "mean_projection_l1": [
+      0.014246713464672212,
+      0.014245710550312651
+    ],
+    "paired_class_changes": 0,
+    "mean_paired_soft_l1": 6.125944249409486e-05
+  }
+}
