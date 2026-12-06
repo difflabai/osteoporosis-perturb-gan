@@ -1,0 +1,15 @@
+key,study,method,forecast_ratio,ratio,abs_log_error,inside_published_ci
+overall,D-Health diaries,zero,1.0000000000,1.1300000000,0.1222176327,True
+overall,Colorado long-term care,zero,1.0000000000,2.3300000000,0.8458682676,False
+overall,D-Health diaries,same,1.1500000000,1.1300000000,0.0175443097,True
+overall,Colorado long-term care,same,1.1500000000,2.3300000000,0.7061063252,False
+overall,D-Health diaries,half,1.0723805295,1.1300000000,0.0523366615,True
+overall,Colorado long-term care,half,1.0723805295,2.3300000000,0.7759872964,False
+overall,D-Health diaries,linear,0.9473539021,1.1300000000,0.1763001797,True
+overall,Colorado long-term care,linear,0.9473539021,2.3300000000,0.8999508146,False
+overall,D-Health diaries,empirical,0.8513919252,1.1300000000,0.2831003425,False
+overall,Colorado long-term care,empirical,0.8513919252,2.3300000000,1.0067509773,False
+overall,D-Health diaries,primary,0.8677692650,1.1300000000,0.2640470561,False
+overall,Colorado long-term care,primary,0.8677692650,2.3300000000,0.9876976909,False
+overall,D-Health diaries,challenger,0.8677692650,1.1300000000,0.2640470561,False
+overall,Colorado long-term care,challenger,0.8677692650,2.3300000000,0.9876976909,False
