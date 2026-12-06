@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does monthly risedronate help more women finish two years of follow-up?
+
+In the trial of a single 150 mg monthly dose, 137/650 women left before two years, compared with 144/642 on 5 mg daily. The difference was −1.35 per 100 women (95% CI −5.85 to +3.15). Monthly dosing may suit a patient’s preferences, but these trials leave its effect on persistence uncertain. [Trial completion and model predictions](research/trial_completion/README.md)
+
 ### What does switching oral risedronate from daily to monthly dosing change?
 
 Monthly and daily risedronate produced similar lumbar-spine bone density gains. In the single-day monthly trial, 28/650 versus 25/642 women reported a nonvertebral fracture. Both monthly schedules had more patients with serious adverse events. Fracture equivalence and the cause of the safety difference remain uncertain. [Randomized outcomes and model forecasts](research/regimen_delivery/README.md)
