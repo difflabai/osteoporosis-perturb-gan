@@ -32,7 +32,7 @@ Errors are absolute and expressed in percentage points. Each arm contributes equ
 The four saved models use ParticleGAN 0.16.2, the shared ALZ Unified v17 formulation, two fixed seeds per variant and 3,000 updates per fit. From the repository root, install the research dependencies and replay the comparisons.
 
 ```sh
-python -m pip install -r research/participant_outcomes/requirements.txt
+python -m pip install -r research/functional_response/requirements.txt
 python -B research/replay_treatment.py
 ```
 

@@ -36,6 +36,10 @@ STUDIES = {
         [["score.py"], ["diagnose.py"]],
         ["predictions.csv", "errors.csv", "baseline_risk.csv"],
     ),
+    "functional_response": (
+        [["audit.py"], ["outcomes.py"], ["compare.py"]],
+        ["outcomes.json", "rules.csv", "scores.csv"],
+    ),
     "treatment_decisions": ([["effects.py"]], ["effects.csv"]),
 }
 

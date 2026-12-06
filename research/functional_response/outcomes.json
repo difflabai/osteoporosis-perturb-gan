@@ -1,0 +1,107 @@
+{
+  "arms": {
+    "Adaptability treadmill": {
+      "randomized": 24,
+      "measured": 19,
+      "responded": 16,
+      "missing": 5,
+      "rate_measured": 0.8421052631578947,
+      "rate_bounds": [
+        0.6666666666666666,
+        0.875
+      ]
+    },
+    "Conventional treadmill": {
+      "randomized": 23,
+      "measured": 17,
+      "responded": 17,
+      "missing": 6,
+      "rate_measured": 1.0,
+      "rate_bounds": [
+        0.7391304347826086,
+        1.0
+      ]
+    },
+    "Usual physical therapy": {
+      "randomized": 23,
+      "measured": 21,
+      "responded": 14,
+      "missing": 2,
+      "rate_measured": 0.6666666666666666,
+      "rate_bounds": [
+        0.6086956521739131,
+        0.6956521739130435
+      ]
+    }
+  },
+  "effects": {
+    "Adaptability treadmill": {
+      "measured_difference": 0.17543859649122806,
+      "missing_outcome_bounds": [
+        -0.02898550724637683,
+        0.2663043478260869
+      ],
+      "measured_score_ci95": [
+        -0.09560531747860729,
+        0.41183939914452516
+      ],
+      "completion_score_envelope95": [
+        -0.2776553592075422,
+        0.4830723488856583
+      ]
+    },
+    "Conventional treadmill": {
+      "measured_difference": 0.33333333333333337,
+      "missing_outcome_bounds": [
+        0.04347826086956519,
+        0.3913043478260869
+      ],
+      "measured_score_ci95": [
+        0.08834648943071666,
+        0.5462654802574476
+      ],
+      "completion_score_envelope95": [
+        -0.2085971338253524,
+        0.5921447760861829
+      ]
+    }
+  },
+  "additional": {
+    "Adaptability treadmill": {
+      "fall_records": 14,
+      "fallers": 4,
+      "falls": 11,
+      "person_years": 13.510000000000002,
+      "falls_per_person_year": 0.8142116950407104,
+      "initially_dependent": 21,
+      "dependent_reassessed": 17,
+      "dependent_reached_independence": 14,
+      "later_measured": 17,
+      "later_independent": 15
+    },
+    "Conventional treadmill": {
+      "fall_records": 16,
+      "fallers": 5,
+      "falls": 11,
+      "person_years": 15.14,
+      "falls_per_person_year": 0.726552179656539,
+      "initially_dependent": 22,
+      "dependent_reassessed": 16,
+      "dependent_reached_independence": 16,
+      "later_measured": 17,
+      "later_independent": 16
+    },
+    "Usual physical therapy": {
+      "fall_records": 16,
+      "fallers": 9,
+      "falls": 20,
+      "person_years": 15.499999999999998,
+      "falls_per_person_year": 1.2903225806451615,
+      "initially_dependent": 18,
+      "dependent_reassessed": 16,
+      "dependent_reached_independence": 10,
+      "later_measured": 17,
+      "later_independent": 14
+    }
+  }
+}
