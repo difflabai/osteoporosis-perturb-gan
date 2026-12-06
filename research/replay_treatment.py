@@ -684,6 +684,18 @@ STUDIES = {
         [["freeze.py"], ["evaluate.py"], ["clinical.py"]],
         ["forecasts.csv", "scores.csv", "results.csv", "count_results.csv"],
     ),
+    "nutrition_outcomes": (
+        [["analyze.py", "freeze"], ["analyze.py", "score"]],
+        [
+            "seed_risks.csv",
+            "frozen.csv",
+            "metrics.csv",
+            "comparisons.csv",
+            "effects.csv",
+            "decision.json",
+            "weighted_scores.csv",
+        ],
+    ),
 }
 
 
