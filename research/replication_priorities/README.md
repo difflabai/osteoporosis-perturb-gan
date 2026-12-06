@@ -8,6 +8,10 @@ In HORIZON RFT, participants started yearly zoledronic acid or placebo within 90
 
 In the three-year HIP trial, women aged 70–79 recruited for osteoporosis had hip-fracture risks of 1.9% with risedronate and 3.2% with placebo. In women aged 80 or older recruited mainly for nonskeletal risks, the estimates were 4.2% and 5.1% and the difference was uncertain. Eligibility changed with age. For post-repair studies, retain all clinical fractures and ability to walk independently alongside the hip-specific outcome, and measure healing complications by treatment group. [HIP trial](https://doi.org/10.1056/NEJM200102013440503)
 
+## Does age alone identify who benefits from risedronate?
+
+Using each cohort’s observed placebo risk, the model projected 14 and 22 hip fractures prevented per 1,000 over three years. HIP observed 13 and 9. An overlapping subgroup selected for low bone density and a prior vertebral fracture had 36 fewer hip fractures per 1,000. [Patient selection and fracture estimates](subgroups/README.md)
+
 ## What fits in two review slots
 
 The table counts programs with at least one separate trial whose lower 95% benefit limit cleared zero. Each drug counts once. Each column selects two of four drugs using only the anchor data. Expected counts average ties uniformly. A program with several trials has more opportunities to qualify. [Trial-by-trial counts and all-trials criterion](programs.csv)
