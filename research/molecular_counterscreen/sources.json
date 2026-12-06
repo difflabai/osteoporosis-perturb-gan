@@ -1,0 +1,15 @@
+{
+  "release": "PRISM Repurposing 19Q4 v4",
+  "doi": "https://doi.org/10.6084/m9.figshare.9393293.v4",
+  "source_catalogue_commit": "35488ee05220d8b395a3d3a8d240f2a87e04f2cb",
+  "catalogue_sha256": {
+    "results/catalog_screen/ranking.csv": "39b4119fb74dc0650fbcd47655467b7e82eb0d94a06c80fe53f491bfe81efe6b",
+    "results/catalog_screen/confirmation_ranking.csv": "051b9867376dc5b26330fb68a8589104a779d0b8368c4d3ff95188eb20f49f09"
+  },
+  "software_for_extraction": {
+    "python": "3.11",
+    "rdkit": "2025.9.6",
+    "pandas": "1.5.3",
+    "numpy": "1.26.4"
+  }
+}
