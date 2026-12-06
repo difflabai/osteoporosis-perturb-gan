@@ -1,0 +1,54 @@
+{
+  "variant": "challenger",
+  "seed": 251,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "classes": [
+    "alendronate",
+    "arzoxifene",
+    "bazedoxifene",
+    "denosumab",
+    "ibandronate",
+    "lasofoxifene",
+    "odanacatib",
+    "raloxifene",
+    "risedronate",
+    "teriparatide",
+    "zoledronic acid"
+  ],
+  "center": [
+    3.2927272727272725,
+    0.7162178541655518
+  ],
+  "scale": [
+    1.366076604461184,
+    0.3245641488051059
+  ],
+  "sha256": {
+    "development.csv": "b871215b28781e34e8f965c1c96b2fc8fff26c5866072469e15a2c0482bc9f3a",
+    "reserved_inputs.csv": "dc2838a6087ad87326d2aa389bb9cf74125f725962413211cf74308a3c1d536a",
+    "formulation.json": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+  },
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.13262930928679909,
+    "1000": 0.09179248058260508,
+    "3000": 0.055320837984913114
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "predictions": {
+    "FRAME": 1.1826559932978655,
+    "ARCH": 0.6590109480648971,
+    "ACTIVE": 0.8040546697584089
+  }
+}
