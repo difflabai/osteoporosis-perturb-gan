@@ -1,0 +1,18 @@
+{
+  "source": "source",
+  "active": "Strength plus usual PT",
+  "control": "Usual PT",
+  "randomized": {
+    "Strength plus usual PT": 45,
+    "Usual PT": 45
+  },
+  "available": {
+    "Strength plus usual PT": 45,
+    "Usual PT": 45
+  },
+  "unit": "percentage points of contralateral knee-extension strength",
+  "companion": "prefracture New Mobility Score",
+  "direction": 1,
+  "planning_effect": 10,
+  "endpoint": "fractured-limb strength at discharge or postoperative day ten"
+}

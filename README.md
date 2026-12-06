@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does extra knee-extension training improve recovery after hip fracture?](research/prognostic_adjustment/README.md)
+
 [Does lighter sedation during hip-fracture repair prevent delirium?](research/replication_intervals/README.md)
 
 [Can resting pain identify who will hurt during rehabilitation after hip fracture?](research/symptom_assessment/README.md)
