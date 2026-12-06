@@ -2,6 +2,8 @@
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
+[Can a four-dose bone-cell screen identify sustained loss of abundance?](research/dose_window/README.md)
+
 [Does the RNA shortlist suppress osteosarcoma cell abundance?](research/molecular_counterscreen/README.md)
 
 [How much fracture protection persists when zoledronate replaces denosumab?](research/medication_reduction/README.md)
