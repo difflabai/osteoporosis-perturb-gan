@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Did oral clodronate prevent hip fractures in older community-dwelling women?
+
+In a three-year community trial, 56 women on clodronate and 58 on placebo sustained a hip fracture. ParticleGAN forecast a 41% relative reduction. The trial found a lower incidence of any clinical fracture, while its hip-specific estimate remained uncertain. [External drug-program test](research/external_program/README.md)
+
 ### Who is still walking independently after hip-fracture rehabilitation?
 
 Ten weeks after starting rehabilitation, 16 of 23 people assigned conventional treadmill training and 14 of 23 assigned usual physical therapy had documented independent walking on level ground. Six in each arm lacked that assessment. The resulting 9-percentage-point difference is too uncertain to establish which program preserves independence better. [Participant outcomes and forecasts](research/functional_followup/README.md)
