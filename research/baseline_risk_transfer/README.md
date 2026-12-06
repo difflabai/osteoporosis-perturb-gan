@@ -33,7 +33,7 @@ The count log loss is the negative log probability of the exact observed count. 
 
 The predictive ranges allow for sampling in the three known arms and binomial variation among the later treated participants. They omit differences in treatment effect between settings beyond those represented by each rule. For an illustrative five-per-100 absolute benefit, ParticleGAN assigned 100.0% probability, conditional on its assumptions. That number can be overconfident. The separate clinical intervals use the actual randomized groups. [Model-based threshold probabilities](forecasts.csv) · [Thresholds against the observed contrast](thresholds.csv)
 
-The original integration used 2,048 Sobol points. After the hip-fracture tail miss, we independently integrated the same predictions with increasing orders of Gauss–Jacobi quadrature in all three projects. At 64 nodes per arm, the primary count log loss was 32.361, compared with the frozen approximation of 34.062. The model comparison on the two prespecified scores gave the same decision. [Numerical sensitivity](quadrature.csv) · [Advancement result](decision.json)
+The original integration used 2,048 Sobol points. After the hip-fracture tail miss, we independently integrated the same predictions with increasing orders of Gauss–Jacobi quadrature in all three projects. At 64 nodes per arm, the primary count log loss was 32.361, compared with the frozen approximation of 34.062. The source-only score moved by 0.031 between orders 32 and 64, so this trial also includes an order-96 check. The numerical sensitivity preserved the model comparison on the two prespecified scores. [Numerical sensitivity](quadrature.csv) · [Advancement result](decision.json)
 
 ## Reproduce
 

@@ -13,3 +13,5 @@ Freeze the predictions before scoring. Compare the probability of the observed t
 Before scoring, add a sensitivity that removes the destination control count from the calculation. Apply each log odds forecast to the same earlier control draw used to compute its effect. In that setting, exact transport of any unmodified risk contrast recovers the earlier treated draw. Compare the two predictions using the same held-out treated count.
 
 After observing a tail miss, check the numerical integration separately. Integrate the same rules at the realized treated count with 16-, 32- and 64-node Gauss–Jacobi rules on each of the three beta distributions. Report convergence and distinguish numerical error from uncertainty about transferring a treatment effect. Keep the original predictions and advancement rule.
+
+For the large hip-fracture trial, extend the check to order 96 because the source-only ParticleGAN log score moved by 0.031 between orders 32 and 64. Compare the two highest orders.

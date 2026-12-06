@@ -93,7 +93,7 @@ def main():
     plan = json.loads((ROOT / "design.json").read_text())
     events = json.loads((ROOT / "observed.json").read_text())["treated_events"]
     rows = []
-    for order in (16, 32, 64):
+    for order in (16, 32, 64, 96):
         rows.extend(integrate(plan, events, order))
     pd.DataFrame(rows).to_csv(
         ROOT / "quadrature.csv", index=False, float_format="%.12g"
