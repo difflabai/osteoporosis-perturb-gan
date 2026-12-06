@@ -1,6 +1,6 @@
 # How much fracture prevention does a second zoledronate infusion add?
 
-In women aged 50–60 with bone density T scores between −2.5 and 0, the ten-year randomized comparison of zoledronate at baseline and year five versus baseline alone yielded **21 fewer women with a fragility fracture per 1,000** (unadjusted 95% interval from 40 more to 81 fewer). Two infusions versus placebo yielded 80 fewer per 1,000 (17 to 143 fewer). The direct one-versus-two comparison leaves the value of returning for a second infusion uncertain. [Bolland et al., Table 2](https://doi.org/10.1056/NEJMoa2407031)
+In women aged 50–60 with bone density T scores between −2.5 and 0, the ten-year randomized comparison of intravenous zoledronate (5 mg at baseline and at year five) versus 5 mg at baseline alone yielded **21 fewer women with a fragility fracture per 1,000** (unadjusted 95% interval from 40 more to 81 fewer). Two infusions versus placebo yielded 80 fewer per 1,000 (17 to 143 fewer). The direct one-versus-two comparison leaves the value of returning for a second infusion uncertain. [Bolland et al., Table 2](https://doi.org/10.1056/NEJMoa2407031)
 
 | Women with at least one fracture by year 10 | Placebo, n=351 | Baseline infusion only, n=351 | Baseline and year-five infusion, n=352 |
 |---|---:|---:|---:|
