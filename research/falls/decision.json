@@ -1,0 +1,11 @@
+{
+  "primary_beats_all_baselines": {
+    "community": false,
+    "disease": false
+  },
+  "best_baseline": {
+    "community": "ridge",
+    "disease": "mean_log_ratio"
+  },
+  "passes_both": false
+}
