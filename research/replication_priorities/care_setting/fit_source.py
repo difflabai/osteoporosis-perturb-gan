@@ -22,7 +22,10 @@ def main():
     arms = [r["arm"] for r in source]
     totals = np.asarray([int(r["evaluable"]) for r in source])
     events = np.asarray([int(r["events"]) for r in source])
-    if arms != ["active", "comparator"] or not ((events >= 0) & (events <= totals) & (totals >= 2)).all():
+    if (
+        arms != ["active", "comparator"]
+        or not ((events >= 0) & (events <= totals) & (totals >= 2)).all()
+    ):
         raise ValueError("Expected one valid count for each randomized arm")
     torch.set_num_threads(1)
     rows = []
@@ -31,7 +34,12 @@ def main():
             hard, soft = fit(spec, setting, seed, totals, events)
             for arm, h, s in zip(arms, hard, soft, strict=True):
                 rows.append([setting, seed, arm, h, f"{s:.10f}"])
-    table(ROOT / "draws.csv", ["setting", "seed", "arm", "hard", "continuous"], rows, args.write)
+    table(
+        ROOT / "draws.csv",
+        ["setting", "seed", "arm", "hard", "continuous"],
+        rows,
+        args.write,
+    )
 
 
 if __name__ == "__main__":
