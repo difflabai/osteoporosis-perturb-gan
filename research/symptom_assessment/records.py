@@ -19,6 +19,8 @@ def decode(path):
             "Independent mobility": "independent",
             "Completed ST sessions": "sessions",
             "Pain": "pain_limited",
+            "Pain rest ST follow-up": "last_rest",
+            "Pain ST follow-up": "last_training",
         }
     )
     d["key"] = d.index.map(lambda k: f"row-{k + 27}")
@@ -34,5 +36,7 @@ def decode(path):
             "independent",
             "sessions",
             "pain_limited",
+            "last_rest",
+            "last_training",
         ]
     ]

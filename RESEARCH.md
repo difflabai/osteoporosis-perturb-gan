@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can resting pain identify who will hurt during rehabilitation after hip fracture?
+
+At the final strength-training session, **10 of 32 people reporting no pain at rest** had moderate or worse pain while exercising. The follow-up laboratory strength test detected a different burden from the actual training session. [Trial results and model comparison](research/symptom_assessment/README.md)
+
 ### Does offering hip protectors prevent fractures in residential care?
 
 An early Finnish study reported fewer hip fractures with protectors. In an independently randomized Australian trial, **eight hip fractures occurred among 86 women offered protectors and seven among 88 controls**. A 72-week facility-wide offer in Belfast also showed little difference. Whether residents wear the protector during a fall matters to the implementation decision. [Study and forecast evaluation](research/forecast_support/README.md)
