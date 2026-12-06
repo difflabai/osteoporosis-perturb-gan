@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Did intermittent vitamin D prevent a first fracture across community trials?
+
+The UK four-monthly vitamin D trial reported fewer first fractures. The larger Australian D-Health trial found little absolute difference over five years with monthly supplementation. Its crude 95% interval included both a small benefit and a small harm. [Randomized outcomes and rare-event forecasts](research/event_enrichment/README.md)
+
 ### Did calcium and vitamin D change hip-fracture risk during hormone therapy?
 
 In the Women’s Health Initiative, 31/4,039 women assigned both hormone therapy and supplements had a hip fracture, compared with 52/4,078 assigned hormone therapy alone. The adjusted hazard ratio for adding supplements was 0.59 (95% CI 0.38–0.93). The interaction was sensitive to when follow-up ended. [Randomized outcomes and held-out forecasts](research/calibrated_combination/README.md)
