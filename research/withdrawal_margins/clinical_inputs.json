@@ -1,0 +1,134 @@
+{
+  "counts": [
+    {
+      "outcome": "HORIZON new vertebral fracture on imaging",
+      "stop": [
+        30,
+        486,
+        617
+      ],
+      "continue": [
+        14,
+        469,
+        616
+      ],
+      "source": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=3662"
+    },
+    {
+      "outcome": "HORIZON new or worsening vertebral fracture on imaging",
+      "stop": [
+        34,
+        486,
+        617
+      ],
+      "continue": [
+        16,
+        469,
+        616
+      ],
+      "source": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=3662"
+    },
+    {
+      "outcome": "FLEX documented clinical vertebral fracture",
+      "stop": [
+        23,
+        437,
+        437
+      ],
+      "continue": [
+        16,
+        662,
+        662
+      ],
+      "source": "https://jamanetwork.com/journals/jama/fullarticle/204789"
+    },
+    {
+      "outcome": "FLEX documented hip fracture",
+      "stop": [
+        13,
+        437,
+        437
+      ],
+      "continue": [
+        20,
+        662,
+        662
+      ],
+      "source": "https://jamanetwork.com/journals/jama/fullarticle/204789"
+    }
+  ],
+  "contrasts": [
+    {
+      "outcome": "HORIZON time to first clinical fracture, stopping vs continuing",
+      "unit": "hazard ratio",
+      "estimate": 0.9615384615384615,
+      "lower": 0.6493506493506493,
+      "upper": 1.4084507042253522,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=3662"
+    },
+    {
+      "outcome": "FLEX clinical vertebral fracture, stopping vs continuing",
+      "unit": "risk ratio",
+      "estimate": 2.2222222222222223,
+      "lower": 1.1764705882352942,
+      "upper": 4.166666666666667,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://jamanetwork.com/journals/jama/fullarticle/204789"
+    },
+    {
+      "outcome": "FLEX nonspine fracture, stopping vs continuing",
+      "unit": "risk ratio",
+      "estimate": 1.0,
+      "lower": 0.7575757575757576,
+      "upper": 1.3157894736842106,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://jamanetwork.com/journals/jama/fullarticle/204789"
+    },
+    {
+      "outcome": "FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score at most -2.5",
+      "unit": "risk ratio",
+      "estimate": 2.0,
+      "lower": 1.0416666666666667,
+      "upper": 3.846153846153846,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20200926/"
+    },
+    {
+      "outcome": "FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.5 through -2.0",
+      "unit": "risk ratio",
+      "estimate": 1.2658227848101264,
+      "lower": 0.6024096385542169,
+      "upper": 2.7027027027027026,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20200926/"
+    },
+    {
+      "outcome": "FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.0",
+      "unit": "risk ratio",
+      "estimate": 0.7092198581560284,
+      "lower": 0.37593984962406013,
+      "upper": 1.3333333333333333,
+      "thresholds": [
+        1.25,
+        1.5
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20200926/"
+    }
+  ]
+}
