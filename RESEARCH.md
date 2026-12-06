@@ -10,7 +10,7 @@ Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-ce
 
 ### Can baseline independence guide selection for robotic walking after hip fracture?
 
-The available records cannot support that selection. Only one of ten SWalker recipients entered with a Barthel Index above 30. Each training fold had zero or one recipient above the cutoff. Both fits therefore pooled baseline groups. Allocation was nonrandomized. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+The available records cannot support that selection. Only one of ten SWalker recipients entered with a Barthel Index above 30. Each training fold had zero or one recipient above the cutoff. Both fits therefore pooled baseline groups. Allocation was nonrandomized. A separate in-hospital study found a 12.5-point larger Barthel improvement with a smart walker than with a conventional walker (95% CI 2.7 to 22.3). Patients chose the device. This supports a randomized test of early daily function and leaves device selection by baseline independence unresolved. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
 
 ### Does robot-assisted walking after hip fracture lead to independence from walking aids?
 

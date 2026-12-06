@@ -24,6 +24,16 @@ The model learned observed change in each treatment arm. The baseline cutoff and
 
 At the middle trade-off of five Barthel points, the primary model did not beat both uniform choices in both folds. The two folds come from one cohort. Independent data would be needed to validate a choice of treatment. [Decision rule](PROTOCOL.md) · [Checks by fold](decision.json)
 
+## Independent early rehabilitation cohort
+
+A separate in-hospital study found a 12.5-point larger Barthel improvement with a smart walker than with a conventional walker (95% CI 2.7 to 22.3). Patients chose the device. This supports a randomized test of early daily function and leaves device selection by baseline independence unresolved.
+
+Participants received standard rehabilitation after hip-fracture surgery in Taiwan. They selected a smart or conventional walker and trained during their hospital stay. Of 41 enrolled, 32 supplied complete measurements, 16 per group. Four withdrew, three had surgical complications and two needed intensive care. The smart-walker group improved 39.06 Barthel points and the conventional group 26.56. At discharge their raw difference was +7.81 points (95% CI −4.48 to +20.10). Adjusting for baseline Barthel using the arm-level paired measurements gave +11.06 points (+1.67 to +20.45). Self-selection, the omitted patients and unmeasured differences in prognosis limit the comparison. [Primary study, Tables 2 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13769956/) · [Measured outcomes](smart_walker.json) · [Reconstructed estimates](external_effects.csv)
+
+The frozen SWalker ParticleGAN predicted a between-arm change difference of +3.37 points. The empirical arm means predicted +8.67. Their absolute errors against +12.50 were 9.13 and 3.83 points, respectively. Both approaches substantially underestimated recovery within each arm. These studies used different devices and follow-up. The external report provides arm-level summaries, so the original baseline cutoff cannot be evaluated independently. [External forecasts](external_forecasts.csv)
+
+The change in walking category favored the smart walker by 0.50 categories (unadjusted 95% CI −0.06 to +1.06). The authors’ sex-adjusted estimate was +0.71 (+0.10 to +1.32). Gait speed improved by a nominal 0.05 m/s more, and its association was uncertain after adjustment for sex. Quality of life also had a wide interval. Continued unaided walking after discharge would be a more direct endpoint for the independence decision. [Functional outcomes and sensitivity analyses](https://pmc.ncbi.nlm.nih.gov/articles/PMC13769956/)
+
 ## Why the two ParticleGAN settings previously produced identical weights
 
 The shared ALZ configuration uses ParticleGAN 0.16.2, Unified v17, and positive prior noise. In the prior prognosis study the generator produced three values together. On the checksum-matched training inputs the released trainer took its vector pullback update on all four traced steps of each fold. This bypassed the generator operation where the two configurations use different transport constants. The prior 3,000-step fits yielded bit-identical generator, critic and prior tensors at each matched seed.
@@ -40,6 +50,7 @@ export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -B research/conditioned_benefit/evaluate.py
 python -B research/conditioned_benefit/routing.py
 python -B research/conditioned_benefit/interactions.py
+python -B research/conditioned_benefit/external.py
 python -B research/verify_formulation.py --check-pypi
 ```
 
