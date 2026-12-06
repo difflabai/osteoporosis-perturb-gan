@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much fracture protection did 20 micrograms of teriparatide retain?
+
+On follow-up spine films, 22/444 women on 20 micrograms and 19/434 on 40 micrograms had a new vertebral fracture. Calcium elevations were much less frequent at 20 micrograms. The retained fraction was estimated at 94%, with substantial uncertainty. [Trial evidence and held-out dose forecasts](research/dose_retention/README.md)
+
 ### Does a treadmill with projected obstacles improve daily activity after hip fracture?
 
 At ten weeks, the baseline-adjusted daily-activity difference for adaptability versus conventional treadmill training was −5.4 points (95% CI −16.5 to +5.7). Only 34 of 47 people in these two groups supplied the outcome. [Patient records and model comparison](research/everyday_function/README.md)
