@@ -1,0 +1,13 @@
+key,comparator,lower95,delta_squared_error,upper95
+accelerated hip surgery,same,0,0,0
+accelerated hip surgery,tuned_shrinkage,0.986472108539,1.66173240748,2.33454463618
+accelerated hip surgery,empirical,-0.843148150969,-0.736141952005,-0.628746404154
+light sedation,same,0,0,0
+light sedation,tuned_shrinkage,-4.52195305817,3.34565217391,11.3594027964
+light sedation,empirical,0.109705021063,1.74159455903,3.40379740411
+vitamin D,same,-0,-0,-0
+vitamin D,tuned_shrinkage,-21.0100829592,-3.82078713915,13.6090304865
+vitamin D,empirical,-57.8277432669,-20.8515122992,16.6421098362
+zoledronic acid,same,0,0,0
+zoledronic acid,tuned_shrinkage,-94.9843372198,-17.4814572399,54.5902875418
+zoledronic acid,empirical,-31.4812374623,13.3196438324,54.9810334931

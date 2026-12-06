@@ -1,0 +1,56 @@
+[
+  {
+    "key": "vitamin D",
+    "study": "D-Health diaries",
+    "endpoint": "recurrent falls, monthly 60000 IU vs placebo, three-month diaries",
+    "source": "https://doi.org/10.1002/jcsm.12759",
+    "units": "−log(IRR)",
+    "ratio": 1.13,
+    "ci": [
+      0.89,
+      1.43
+    ]
+  },
+  {
+    "key": "light sedation",
+    "study": "STRIDE",
+    "endpoint": "Postoperative delirium",
+    "source": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2695519",
+    "units": "per 100",
+    "events": [
+      34,
+      100,
+      39,
+      100
+    ],
+    "direction": -1
+  },
+  {
+    "key": "accelerated hip surgery",
+    "study": "HIP ATTACK",
+    "endpoint": "Delirium within seven days of randomization, seven days",
+    "source": "https://doi.org/10.1016/S0140-6736(20)30058-1",
+    "units": "per 100",
+    "events": [
+      132,
+      1487,
+      175,
+      1483
+    ],
+    "direction": -1
+  },
+  {
+    "key": "zoledronic acid",
+    "study": "Boonen et al., men",
+    "endpoint": "New morphometric vertebral fracture over two years",
+    "source": "https://doi.org/10.1056/NEJMoa1204061",
+    "units": "per 100",
+    "events": [
+      9,
+      553,
+      28,
+      574
+    ],
+    "direction": -1
+  }
+]
