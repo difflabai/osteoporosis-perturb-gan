@@ -1,0 +1,18 @@
+{
+  "key": "light sedation",
+  "study": "Sieber 2010",
+  "scale": "percentage_points",
+  "scale_range": 100,
+  "active": {
+    "n": 57,
+    "events": 11
+  },
+  "control": {
+    "n": 57,
+    "events": 23
+  },
+  "endpoint": "Postoperative delirium during admission after hip-fracture repair under spinal anesthesia",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/20042557/",
+  "location": "Results",
+  "threshold": 10
+}
