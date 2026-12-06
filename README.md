@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Do statins prevent fractures in cardiovascular trial populations?](research/statin_repurposing/README.md)
+
 [Does vertebroplasty give lasting pain relief beyond the sham procedure?](research/symptom_relief/README.md)
 
 [Can nutrition prevent hip fractures in residential care?](research/nutrition_outcomes/README.md)
