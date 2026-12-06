@@ -8,6 +8,18 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much independence did people regain with comparison care after hip fracture?
+
+At three months, the home-exercise trial reported a 12-point Barthel gain with extra exercise and 7 points under comparison care. An external ParticleGAN forecast of about 4 control points would overstate the added gain. At six months the measured gains were 13 and 9 points, and the difference remained uncertain. [Trial evidence and historical-control test](research/historical_controls/README.md)
+
+### Does adaptability treadmill training increase independent walking after hip fracture?
+
+At ten weeks, 15/17 after adaptability treadmill training and 16/17 after conventional treadmill training could walk without another person’s help. Pretreatment walking categories overlapped with the independent source cohort at a single level, preventing useful external adjustment. In a separate trial, a weight-bearing robot improved the one-month three-minute walk by 5.8 metres. [Trial outcomes and forecast comparison](research/active_rehabilitation/README.md)
+
+### Can baseline independence guide selection for robotic walking after hip fracture?
+
+The available records cannot support that selection. Only one of ten SWalker recipients entered with a Barthel Index above 30. Each training fold had zero or one recipient above the cutoff. Both fits therefore pooled baseline groups. Allocation was nonrandomized. A separate in-hospital study found a 12.5-point larger Barthel improvement with a smart walker than with a conventional walker (95% CI 2.7 to 22.3). Patients chose the device. This supports a randomized test of early daily function and leaves device selection by baseline independence unresolved. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+
 ### Does robot-assisted walking after hip fracture lead to independence from walking aids?
 
 In the nonrandomized SWalker cohort, 9/10 people in robotic rehabilitation and 18/24 in conventional rehabilitation recovered some walking. None of the 10 SWalker participants and 2 of 24 controls recovered walking without a recorded aid. Adjusting for age and initial function left a 4.5-point Barthel Index difference with a wide 95% interval (−8.1 to 17.0). [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)

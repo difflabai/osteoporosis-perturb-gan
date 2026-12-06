@@ -1,0 +1,9 @@
+group,seed,identical_tensors,generator,critic,prior
+baseline_prognosis/fits/fold-0,22,True,0,0,0
+baseline_prognosis/fits/fold-0,251,True,0,0,0
+baseline_prognosis/fits/fold-1,22,True,0,0,0
+baseline_prognosis/fits/fold-1,251,True,0,0,0
+conditioned_benefit/fits/fold-0,22,False,1.18828320503,3.6387925148,2.24685716629
+conditioned_benefit/fits/fold-0,251,False,1.42006266117,2.27421426773,2.60082769394
+conditioned_benefit/fits/fold-1,22,False,1.14161729813,3.0246553421,2.13695287704
+conditioned_benefit/fits/fold-1,251,False,1.47864973545,1.28496623039,2.36746573448

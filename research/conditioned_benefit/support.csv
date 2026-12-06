@@ -1,0 +1,9 @@
+fold,oriented_cut,band,arm,train_n,test_n,fit_uses_bands
+0,30,lower,control,4,5,False
+0,30,lower,SWalker,5,4,False
+0,30,higher,control,8,7,False
+0,30,higher,SWalker,0,1,False
+1,30,lower,control,5,4,False
+1,30,lower,SWalker,4,5,False
+1,30,higher,control,7,8,False
+1,30,higher,SWalker,1,0,False

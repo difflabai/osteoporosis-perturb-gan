@@ -1,0 +1,40 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 251,
+  "epsilon": 0.45,
+  "rho": 7.5,
+  "center": 5.0,
+  "scale": 18.79133275878034,
+  "conditions": [
+    "SWalker/pooled",
+    "control/pooled"
+  ],
+  "fit_studies_by_condition": {
+    "SWalker/pooled": 5,
+    "control/pooled": 12
+  },
+  "development_sha256": "a54413f0f1a501a2c59f4d1b1eccc20ce9edbe60c262bc5590436f2a267379c5",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 10.21003268925032,
+    "1000": 10.233776331379856,
+    "3000": 10.160257651994016
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "SWalker/pooled": 7.275619916101738,
+    "control/pooled": 3.849969168609296
+  }
+}

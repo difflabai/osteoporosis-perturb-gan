@@ -750,6 +750,19 @@ STUDIES = {
             "support.csv",
         ],
     ),
+    "historical_controls": (
+        [["train.py", "replay"], ["evaluate.py"]],
+        ["source_summary.csv", "curves.csv", "feasibility.csv", "forecast_bounds.csv", "target_comparisons.csv"],
+    ),
+    "active_rehabilitation": (
+        [["response.py"]], ["support.csv", "randomized_response.csv", "adjustment.csv"],
+    ),
+    "conditioned_benefit": (
+        [["evaluate.py"], ["routing.py"], ["interactions.py"], ["external.py"]],
+        ["support.csv", "contrasts.csv", "scores.csv", "policies.csv", "decision.json",
+         "route_probe.csv", "paired_fits.csv", "interactions.csv", "functional_events.csv",
+         "external_effects.csv", "external_forecasts.csv"],
+    ),
     "baseline_prognosis": (
         [["clinical.py"], ["patient_events.py"], ["evaluate.py"], ["compare_fits.py"]],
         [

@@ -1,0 +1,17 @@
+{
+  "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769956/",
+  "location": "Tables 2 and 3, two complete-case groups, 16 per arm. SDs shown after the corresponding means.",
+  "allocation": "Device chosen by participant",
+  "enrolled": 41,
+  "n_active": 16,
+  "n_comparator": 16,
+  "barthel": {
+    "active": {"before": 30.63, "before_sd": 12.76, "after": 69.69, "after_sd": 11.18, "change": 39.06, "change_sd": 16.04},
+    "comparator": {"before": 35.31, "before_sd": 18.66, "after": 61.88, "after_sd": 20.97, "change": 26.56, "change_sd": 10.44}
+  },
+  "other_changes": {
+    "Walking category (FAC)": {"active": 1.31, "active_sd": 0.79, "comparator": 0.81, "comparator_sd": 0.75},
+    "Gait speed (m/s)": {"active": 0.08, "active_sd": 0.07, "comparator": 0.03, "comparator_sd": 0.03},
+    "Quality of life (EQ-5D-5L)": {"active": 0.80, "active_sd": 0.45, "comparator": 0.45, "comparator_sd": 0.79}
+  }
+}
