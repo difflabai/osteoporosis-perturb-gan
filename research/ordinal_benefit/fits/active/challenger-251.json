@@ -1,0 +1,57 @@
+{
+  "context": {
+    "source_sha256": "03e687841eec2daa67567be036a2abcc09ff93f76dd92f77b15af605a41ba741",
+    "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+    "input_sha256": "f3a1aeaa3b4f451332fdaed218407aefa4fc6a8b1f01c5ef4832a977975f03c4",
+    "variant": "challenger",
+    "seed": 251,
+    "recipe": "unified_v17",
+    "release": "0.16.2",
+    "arm": "active",
+    "categories": [
+      "hip_fracture",
+      "other_clinical_fracture_only",
+      "no_recorded_clinical_fracture"
+    ],
+    "torch": "2.14.1+cu130",
+    "numpy": "1.26.4",
+    "initial_rates": {
+      "generator": 0.014,
+      "critic": 0.021,
+      "particles": 0.0406
+    }
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "learning_curve": {
+    "300": {
+      "soft": 0.006664958150892765,
+      "hard": 0.002284232190860228
+    },
+    "1000": {
+      "soft": 0.007935193800416246,
+      "hard": 0.002284232190860228
+    },
+    "3000": {
+      "soft": 0.018872327906332146,
+      "hard": 0.002284232190860228
+    }
+  },
+  "forecast": {
+    "soft": [
+      0.015492280213948106,
+      0.09230008261329203,
+      0.8922076371727599
+    ],
+    "hard": [
+      0.016845703125,
+      0.0654296875,
+      0.917724609375
+    ],
+    "outside": 412
+  }
+}
