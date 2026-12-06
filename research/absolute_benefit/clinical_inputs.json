@@ -1,0 +1,82 @@
+{
+  "active_n": 5044,
+  "control_n": 5057,
+  "scale": 1000,
+  "outcomes": [
+    {
+      "name": "Clinical vertebral fracture",
+      "active": 64,
+      "control": 97,
+      "direction": -1,
+      "source": "https://doi.org/10.1056/NEJMoa062462"
+    },
+    {
+      "name": "Invasive breast cancer",
+      "active": 40,
+      "control": 70,
+      "direction": -1,
+      "source": "https://doi.org/10.1056/NEJMoa062462"
+    },
+    {
+      "name": "Venous thromboembolism",
+      "active": 103,
+      "control": 71,
+      "direction": -1,
+      "source": "https://doi.org/10.1056/NEJMoa062462"
+    },
+    {
+      "name": "Fatal stroke",
+      "active": 59,
+      "control": 39,
+      "direction": -1,
+      "source": "https://doi.org/10.1056/NEJMoa062462"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "Fracture alone",
+      "weights": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Fracture and thromboembolism equally weighted",
+      "weights": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "All four equally weighted",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Fatal stroke weighted twice",
+      "weights": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Fatal stroke weighted fivefold",
+      "weights": [
+        1,
+        1,
+        1,
+        5
+      ]
+    }
+  ]
+}
