@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[What does home rehabilitation add after a hip fracture?](research/home_program/README.md)
+
 [Do the same osteosarcoma lines confirm a favorable abundance measurement?](research/assay_confirmation/README.md)
 
 [How much fracture prevention with alendronate transfers across baseline fracture risk?](research/clinical_response_replication/README.md)

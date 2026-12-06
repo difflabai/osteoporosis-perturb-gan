@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### What does home rehabilitation add after a hip fracture?
+
+Functional exercise delivered at home improved physical performance by 0.8 points versus nutrition education. Against active home physical therapy, a different, more intensive package gave a −0.3-point difference and an uncertain increase in the chance of regaining a 300 m walk. [Trial comparisons and model forecasts](research/home_program/README.md)
+
 ### How often do matched bone-lineage screens disagree on cell abundance?
 
 At 2.5 µM, eight of 193 proposed omissions showed low osteosarcoma abundance in the primary screen and six in the matched-line secondary screen. Only one crossed in both. With 47 retests, direct ranking found 13 later losses and ParticleGAN found seven. [Matched measurements and functional evidence](research/assay_confirmation/README.md)
