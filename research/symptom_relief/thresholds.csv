@@ -1,0 +1,15 @@
+method,threshold,forecast_fraction,observed_estimate_crossed,brier,observation_lower95,observation_upper95
+unchanged,0,0.941,1,0.003481,-0.37,1.15
+unchanged,1.5,0.285,0,0.081225,-0.37,1.15
+empirical,0,1,1,0,-0.37,1.15
+empirical,1.5,0.25,0,0.0625,-0.37,1.15
+predictive_t,0,0.961,1,0.001521,-0.37,1.15
+predictive_t,1.5,0.412,0,0.169744,-0.37,1.15
+primary,0,1,1,0,-0.37,1.15
+primary,1.5,0.25,0,0.0625,-0.37,1.15
+challenger,0,1,1,0,-0.37,1.15
+challenger,1.5,0.235,0,0.055225,-0.37,1.15
+zero_effect,0,0.5,1,0.25,-0.37,1.15
+zero_effect,1.5,0,0,0,-0.37,1.15
+half_effect,0,0.871,1,0.016641,-0.37,1.15
+half_effect,1.5,0.025,0,0.000625,-0.37,1.15
