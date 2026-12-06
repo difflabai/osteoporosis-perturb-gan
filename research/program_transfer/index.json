@@ -1,0 +1,63 @@
+{
+  "exclude_calibration": [
+    "Zoledronate"
+  ],
+  "programs": [
+    {
+      "key": "vitamin D",
+      "study": "Vital D",
+      "endpoint": "recurrent falls",
+      "source": "https://doi.org/10.1001/jama.2010.594",
+      "units": "−log(IRR)",
+      "ratio": 1.15,
+      "ci": [
+        1.02,
+        1.3
+      ]
+    },
+    {
+      "key": "light sedation",
+      "study": "Sieber 2010",
+      "endpoint": "Postoperative delirium during admission after hip-fracture repair under spinal anesthesia",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20042557/",
+      "units": "per 100",
+      "events": [
+        11,
+        57,
+        23,
+        57
+      ],
+      "direction": -1
+    },
+    {
+      "key": "accelerated hip surgery",
+      "study": "HIP ATTACK pilot",
+      "endpoint": "Delirium within seven days of randomization, seven days",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3883849/",
+      "units": "per 100",
+      "events": [
+        4,
+        30,
+        9,
+        30
+      ],
+      "direction": -1
+    },
+    {
+      "key": "zoledronic acid",
+      "study": "HORIZON-PFT, postmenopausal women",
+      "endpoint": "New morphometric vertebral fracture over two years",
+      "source": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5a9b3737-9ce6-4a89-b76e-6aab79eba9cf&type=display",
+      "units": "per 100",
+      "benefit": 5.5,
+      "ci": [
+        4.4,
+        6.6
+      ],
+      "adverse_risks": [
+        0.022,
+        0.077
+      ]
+    }
+  ]
+}
