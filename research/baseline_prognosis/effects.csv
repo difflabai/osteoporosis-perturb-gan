@@ -1,0 +1,7 @@
+active,comparator,analysis,estimate,lower95,upper95,baseline,within_treated_baseline_range
+SWalker,control,follow-up,-4.375,-17.0041786606,8.25417866056,,
+SWalker,control,change,8.66666666667,-3.23003803589,20.5633713692,,
+SWalker,control,ANCOVA,4.49437698343,-8.05009497984,17.0388489467,,
+SWalker,control,interaction per baseline point,-0.215111975472,-1.6960556425,1.26583169156,,
+SWalker,control,contrast at comparison-arm quantile 0.25,4.48095241108,-8.34002869985,17.301933522,28.75,True
+SWalker,control,contrast at comparison-arm quantile 0.75,-0.0901770677111,-30.1174461645,29.9370920291,50,False
