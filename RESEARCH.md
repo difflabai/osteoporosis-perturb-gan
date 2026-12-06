@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does alpelisib have a bone-selective effect at plausible exposure?
+
+At 5 µM, alpelisib reduced resorbed dentine area by 8.6 percentage points in selected regions. Bone formation and cell viability also declined in the source experiments. The nominal dentine concentration was eight times the estimated unbound human plasma peak. [Assay and exposure comparison](research/assay_exposure/README.md)
+
 ### Can total hip BMD predict vertebral fracture protection for a new drug?
 
 Hip bone density anticipated the direction of vertebral fracture prevention in FRAME, ARCH and ACTIVE. ParticleGAN underpredicted the magnitude for abaloparatide. At the observed ACTIVE placebo risk its forecast corresponds to 23 fewer fractures per 1,000 versus 36 fewer observed. A regression through zero had the lowest drug-weighted error. [Held-out trial evidence](research/clinical_surrogates/README.md)

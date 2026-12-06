@@ -1,0 +1,21 @@
+panel,coverage_percent,method,compound,point,n_calibration,prediction,lower,upper,observed,call,observed_pass,covered
+leave_one_compound_out,75,identity,Zoledronic acid,Zoledronic acid,3,2.2600714,1.63168249,2.88846031,2.2380461,measure,False,True
+leave_one_compound_out,75,identity,Raloxifene,Raloxifene,3,1.6627578,1.03436889,2.29114671,1.462398,measure,True,True
+leave_one_compound_out,75,identity,E-64,E-64,3,0.60205999,0.24644429,0.95767569,1.2304489,pass,True,False
+leave_one_compound_out,75,identity,AAR494,AAR494,3,1.748188,1.11979909,2.37657691,2.1038037,measure,False,True
+leave_one_compound_out,75,median,Zoledronic acid,Zoledronic acid,3,1.53959065,0.9753776,2.1038037,2.2380461,measure,False,False
+leave_one_compound_out,75,median,Raloxifene,Raloxifene,3,1.53959065,0.8411352,2.2380461,1.462398,measure,True,True
+leave_one_compound_out,75,median,E-64,E-64,3,1.53959065,0.8411352,2.2380461,1.2304489,measure,True,True
+leave_one_compound_out,75,median,AAR494,AAR494,3,1.53959065,0.8411352,2.2380461,2.1038037,measure,False,True
+leave_one_compound_out,75,ridge,Zoledronic acid,Zoledronic acid,3,2.106853667,1.734347944,2.47935939,2.2380461,measure,False,True
+leave_one_compound_out,75,ridge,Raloxifene,Raloxifene,3,1.834903723,1.604899123,2.064908323,1.462398,measure,True,False
+leave_one_compound_out,75,ridge,E-64,E-64,3,1.351980331,0.979474608,1.724486054,1.2304489,pass,True,True
+leave_one_compound_out,75,ridge,AAR494,AAR494,3,1.8737991,1.501293377,2.246304823,2.1038037,measure,False,True
+leave_one_compound_out,75,primary,Zoledronic acid,Zoledronic acid,3,2.254684988,1.752779406,2.75659057,2.2380461,measure,False,True
+leave_one_compound_out,75,primary,Raloxifene,Raloxifene,3,1.601898118,1.099992536,2.1038037,1.462398,measure,True,True
+leave_one_compound_out,75,primary,E-64,E-64,3,1.129994253,0.628088671,1.631899835,1.2304489,pass,True,True
+leave_one_compound_out,75,primary,AAR494,AAR494,3,1.601898118,1.462398,1.741398236,2.1038037,pass,False,False
+leave_one_compound_out,75,challenger,Zoledronic acid,Zoledronic acid,3,2.254684988,1.752779406,2.75659057,2.2380461,measure,False,True
+leave_one_compound_out,75,challenger,Raloxifene,Raloxifene,3,1.601898118,1.099992536,2.1038037,1.462398,measure,True,True
+leave_one_compound_out,75,challenger,E-64,E-64,3,1.129994253,0.628088671,1.631899835,1.2304489,pass,True,True
+leave_one_compound_out,75,challenger,AAR494,AAR494,3,1.601898118,1.462398,1.741398236,2.1038037,pass,False,False
