@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does robot-assisted walking after hip fracture lead to independence from walking aids?
+
+In the nonrandomized SWalker cohort, 9/10 people in robotic rehabilitation and 18/24 in conventional rehabilitation recovered some walking. None of the 10 SWalker participants and 2 of 24 controls recovered walking without a recorded aid. Adjusting for age and initial function left a 4.5-point Barthel Index difference with a wide 95% interval (−8.1 to 17.0). [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)
+
 ### How much does zoledronic acid reduce vertebral fractures in men?
 
 In men with osteoporosis, 9 of 553 assigned zoledronic acid and 28 of 574 assigned placebo had a new radiographic vertebral fracture over two years. That is 3.3 fewer men per 100 (95% CI 1.2–5.5). For clinically apparent fractures the estimated reduction was 0.8 per 100 (95% CI −0.6 to 2.3). [Randomized outcomes and model comparison](research/program_transfer/README.md)

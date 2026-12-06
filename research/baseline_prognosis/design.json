@@ -1,0 +1,87 @@
+{
+  "filename": "RawData_hipfracture.xlsx",
+  "sha256": "7e1482ed5335aaf0fd5b08152c3040bfe6df69ce0b709d5604c0047ad6a61397",
+  "download": "https://zenodo.org/records/4549307/files/RawData_hipfracture.xlsx?download=1",
+  "source": "https://doi.org/10.5281/zenodo.4549307",
+  "id": "id",
+  "arms": {
+    "0": "SWalker",
+    "1": "control"
+  },
+  "columns": {
+    "arm": "Group (1=control;0=intervention)",
+    "before": "BARTHEL B",
+    "after": "BARTHEL I",
+    "covariate": "Age",
+    "any_walk": "Recover ambulation (1=yes;2=no)",
+    "independent_walk": "Recover independent ambulation (1=yes;2=no)",
+    "sessions": "Nº of physiotherapy sessions",
+    "aid": "Technical aid (0=None;1=Conventional walker;2=Wheelchair;3=Conventional Walker + wheelchair for long distances)"
+  },
+  "reverse": false,
+  "endpoint": "Barthel Index at the second assessment",
+  "covariate": "age in years",
+  "secondary": [
+    {
+      "outcome": "Recovered any walking",
+      "end": "any_walk",
+      "event": 1
+    },
+    {
+      "outcome": "Recovered independent walking",
+      "end": "independent_walk",
+      "event": 1
+    },
+    {
+      "outcome": "Recorded therapy sessions",
+      "end": "sessions"
+    }
+  ],
+  "events": [
+    {
+      "outcome": "Recovered any walking",
+      "all": [
+        {
+          "column": "any_walk",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    },
+    {
+      "outcome": "Coded as walking independently",
+      "all": [
+        {
+          "column": "independent_walk",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    },
+    {
+      "outcome": "Walking recovered without a recorded aid",
+      "all": [
+        {
+          "column": "any_walk",
+          "op": "eq",
+          "threshold": 1
+        },
+        {
+          "column": "aid",
+          "op": "eq",
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "outcome": "Conventional walker only",
+      "all": [
+        {
+          "column": "aid",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    }
+  ]
+}
