@@ -1,0 +1,15 @@
+{
+  "brier": {
+    "best_reference": "historical_arm",
+    "primary": 0.02033625730994152,
+    "reference": 0.020275186217302336,
+    "primary_better": false
+  },
+  "risk_difference_rmse": {
+    "best_reference": "historical_arm",
+    "primary": 0.053070495269784836,
+    "reference": 0.05141795146854096,
+    "primary_better": false
+  },
+  "passes_both": false
+}

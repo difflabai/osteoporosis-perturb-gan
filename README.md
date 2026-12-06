@@ -2,6 +2,8 @@
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
+[How much fracture protection persists when zoledronate replaces denosumab?](research/medication_reduction/README.md)
+
 [Can community fall forecasts identify effective exercise programs in osteoporosis?](research/falls/README.md)
 
 [Does hip-fracture prevention with calcium and vitamin D transfer from residential care to the community?](research/treatment_setting/README.md)
