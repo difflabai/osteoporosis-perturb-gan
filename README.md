@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Can nutrition prevent hip fractures in residential care?](research/nutrition_outcomes/README.md)
+
 [What does home rehabilitation add after a hip fracture?](research/home_program/README.md)
 
 [Do the same osteosarcoma lines confirm a favorable abundance measurement?](research/assay_confirmation/README.md)
