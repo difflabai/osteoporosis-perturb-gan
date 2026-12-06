@@ -1,0 +1,20 @@
+{
+  "trial": "ARCH",
+  "active": "romosozumab",
+  "comparator": "alendronate",
+  "efficacy_kind": "risk_ratio",
+  "active_efficacy": 79,
+  "comparator_efficacy": 110,
+  "active_efficacy_n": 2046,
+  "comparator_efficacy_n": 2047,
+  "reported_effect": null,
+  "reported_ci95": null,
+  "efficacy_source": "https://clinicaltrials.gov/study/NCT01631214?tab=results",
+  "harm": "Adjudicated MACE",
+  "active_harm_events": 41,
+  "active_harm_n": 2040,
+  "comparator_harm_events": 22,
+  "comparator_harm_n": 2014,
+  "harm_source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761062Orig1s000MultidisciplineR.pdf#page=784",
+  "efficacy_count_source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761062Orig1s000MultidisciplineR.pdf#page=93"
+}

@@ -1,0 +1,31 @@
+drug,first,next,method,absolute_error
+Alendronate,FIT 1,FIT 2,zero,0.6323362596
+Alendronate,FIT 1,FIT 2,carry_forward,1.304203435
+Alendronate,FIT 1,FIT 2,half,0.3359335875
+Alendronate,FIT 1,FIT 2,ridge,0.5530815343
+Alendronate,FIT 1,FIT 2,empirical,1.641158465
+Ibandronate,IBAN IV,BONE,zero,1.843614342
+Ibandronate,IBAN IV,BONE,carry_forward,3.150608699
+Ibandronate,IBAN IV,BONE,half,2.49711152
+Ibandronate,IBAN IV,BONE,ridge,2.179967187
+Ibandronate,IBAN IV,BONE,empirical,2.266215376
+Risedronate,VERT North America,VERT Europe,zero,0.5224285343
+Risedronate,VERT North America,VERT Europe,carry_forward,1.093762382
+Risedronate,VERT North America,VERT Europe,half,0.8080954581
+Risedronate,VERT North America,VERT Europe,ridge,0.5778958285
+Risedronate,VERT North America,VERT Europe,empirical,1.249878163
+Risedronate,VERT North America,HIP,zero,0.821769988
+Risedronate,VERT North America,HIP,carry_forward,0.2504361403
+Risedronate,VERT North America,HIP,half,0.5361030641
+Risedronate,VERT North America,HIP,ridge,0.7663026938
+Risedronate,VERT North America,HIP,empirical,2.594076686
+Zoledronate,HORIZON PFT,ZEST,zero,0.1911581114
+Zoledronate,HORIZON PFT,ZEST,carry_forward,3.245520315
+Zoledronate,HORIZON PFT,ZEST,half,1.718339213
+Zoledronate,HORIZON PFT,ZEST,ridge,0.1911350485
+Zoledronate,HORIZON PFT,ZEST,empirical,0.8227035662
+Zoledronate,HORIZON PFT,HORIZON RFT,zero,2.097895384
+Zoledronate,HORIZON PFT,HORIZON RFT,carry_forward,0.9564668192
+Zoledronate,HORIZON PFT,HORIZON RFT,half,0.5707142825
+Zoledronate,HORIZON PFT,HORIZON RFT,ridge,2.480188544
+Zoledronate,HORIZON PFT,HORIZON RFT,empirical,1.466349929
