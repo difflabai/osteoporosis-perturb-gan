@@ -36,6 +36,22 @@ STUDIES = {
         [["score.py"], ["diagnose.py"]],
         ["predictions.csv", "errors.csv", "baseline_risk.csv"],
     ),
+    "benefit_harm_transfer": (
+        [
+            ["pair_trials.py"],
+            ["compare.py", "freeze"],
+            ["compare.py", "score"],
+            ["clinical.py"],
+        ],
+        [
+            "history.csv",
+            "historical_errors.csv",
+            "locked.json",
+            "scores.csv",
+            "effects.json",
+            "clinical_results.json",
+        ],
+    ),
     "treatment_policy": (
         [
             ["split_trial.py"],

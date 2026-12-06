@@ -1,0 +1,57 @@
+[
+  {
+    "comparison": "FRAME romosozumab versus placebo",
+    "endpoint": "First-year clinical fracture",
+    "active_minus_comparator_per_1000": -8.902166254309497,
+    "lower95_per_1000": -15.615857338924632,
+    "upper95_per_1000": -2.325859804561155
+  },
+  {
+    "comparison": "ARCH romosozumab versus alendronate",
+    "endpoint": "First-year clinical fracture",
+    "active_minus_comparator_per_1000": -15.125250646942499,
+    "lower95_per_1000": -28.14754891325969,
+    "upper95_per_1000": -2.2477269406866123
+  },
+  {
+    "comparison": "ARCH sequences at primary analysis",
+    "endpoint": "Clinical fracture",
+    "active_minus_comparator_per_1000": -33.17206927525726,
+    "lower95_per_1000": -52.6272713121415,
+    "upper95_per_1000": -13.759088474031275
+  },
+  {
+    "comparison": "ARCH sequences at primary analysis",
+    "endpoint": "Hip fracture",
+    "active_minus_comparator_per_1000": -12.203205129123466,
+    "lower95_per_1000": -22.245759956985772,
+    "upper95_per_1000": -2.4078515863720575
+  },
+  {
+    "fracture_units_per_MACE": 0,
+    "net_per_1000": 15.125250646942499,
+    "simultaneous_lower_per_1000": 0.3750882026335254,
+    "simultaneous_upper_per_1000": 30.06360462688172
+  },
+  {
+    "fracture_units_per_MACE": 1,
+    "net_per_1000": 5.950746684483631,
+    "simultaneous_lower_per_1000": -18.001529681488755,
+    "simultaneous_upper_per_1000": 29.68313414190237
+  },
+  {
+    "fracture_units_per_MACE": 2,
+    "net_per_1000": -3.2237572779752375,
+    "simultaneous_lower_per_1000": -36.378147565611044,
+    "simultaneous_upper_per_1000": 29.302663656923023
+  },
+  {
+    "fracture_units_per_MACE": 3,
+    "net_per_1000": -12.398261240434104,
+    "simultaneous_lower_per_1000": -54.75476544973333,
+    "simultaneous_upper_per_1000": 28.922193171943672
+  },
+  {
+    "point_break_even_fracture_units_per_MACE": 1.6486178118003412
+  }
+]

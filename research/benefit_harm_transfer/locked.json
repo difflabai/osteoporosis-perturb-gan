@@ -1,0 +1,36 @@
+{
+  "anchor": "FRAME",
+  "anchor_z": 2.632023195663217,
+  "historical_x_range": [
+    0.571333847692,
+    3.05436220346
+  ],
+  "baseline_selected": "zero",
+  "historical_macro_mae": {
+    "zero": 1.073144152643625,
+    "half": 1.162417779195375,
+    "ridge": 1.1852024446463907,
+    "empirical": 1.743469503459242,
+    "carry_forward": 1.806976240361625
+  },
+  "predicted_oriented_effect": {
+    "zero": 0.0,
+    "carry_forward": 0.43880955670537003,
+    "half": 0.21940477835268501,
+    "ridge": 0.04160813039766104,
+    "empirical": 0.11978919137058323,
+    "primary": 0.10744154266822528,
+    "challenger": 0.10744154266822528
+  },
+  "forecasts_by_seed": {
+    "primary": [
+      0.13168386022145134,
+      0.08319922511499923
+    ],
+    "challenger": [
+      0.13168386022145134,
+      0.08319922511499923
+    ]
+  },
+  "earlier_harm_difference": 0.00026792848410108795
+}
