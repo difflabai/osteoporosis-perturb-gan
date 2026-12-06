@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How many people recovered independent walking one year after hip-fracture rehabilitation?
+
+At one year, walking recovery was documented in 11/22 conventional treadmill, 6/21 adaptability treadmill and 11/18 usual-therapy participants with baseline dependence. Missing assessments and four deaths limit the comparison. [Treatment evidence and arm-specific forecasts](research/arm_specific_response/README.md)
+
 ### Did people walk independently at both rehabilitation follow-ups?
 
 After hip fracture, 16/23 people assigned treadmill rehabilitation and 11/23 assigned usual physical therapy walked independently at both visits. The documented difference was +21.7 percentage points (95% CI −6.3 to +45.5). [Linked outcomes and held-out model results](research/paired_response/README.md)

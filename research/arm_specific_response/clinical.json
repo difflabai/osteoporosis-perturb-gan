@@ -1,0 +1,218 @@
+{
+  "arms": {
+    "Adaptability treadmill": {
+      "total": 21,
+      "documented": 6,
+      "measured_failure": 0,
+      "unknown": 15
+    },
+    "Conventional treadmill": {
+      "total": 22,
+      "documented": 11,
+      "measured_failure": 0,
+      "unknown": 11
+    },
+    "Usual physical therapy": {
+      "total": 18,
+      "documented": 11,
+      "measured_failure": 0,
+      "unknown": 7
+    }
+  },
+  "contrasts_vs_control": {
+    "Conventional treadmill": {
+      "missing_response_tipping_points": [
+        {
+          "additional_treated_responses": 0,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 1,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 2,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 3,
+          "minimum_additional_control_responses_to_match": 1
+        },
+        {
+          "additional_treated_responses": 4,
+          "minimum_additional_control_responses_to_match": 2
+        },
+        {
+          "additional_treated_responses": 5,
+          "minimum_additional_control_responses_to_match": 3
+        },
+        {
+          "additional_treated_responses": 6,
+          "minimum_additional_control_responses_to_match": 3
+        },
+        {
+          "additional_treated_responses": 7,
+          "minimum_additional_control_responses_to_match": 4
+        },
+        {
+          "additional_treated_responses": 8,
+          "minimum_additional_control_responses_to_match": 5
+        },
+        {
+          "additional_treated_responses": 9,
+          "minimum_additional_control_responses_to_match": 6
+        },
+        {
+          "additional_treated_responses": 10,
+          "minimum_additional_control_responses_to_match": 7
+        },
+        {
+          "additional_treated_responses": 11,
+          "minimum_additional_control_responses_to_match": 7
+        }
+      ],
+      "documented_difference_and_95ci": [
+        -0.11111111111111116,
+        -0.3788776042123828,
+        0.18512028110003453
+      ],
+      "two_sided_fisher_p_documented": 0.5371284627956292,
+      "sample_missingness_bounds": [
+        -0.5,
+        0.38888888888888884
+      ],
+      "alive_and_independent_missingness_bounds": [
+        -0.5,
+        0.2979797979797979
+      ]
+    },
+    "Adaptability treadmill": {
+      "missing_response_tipping_points": [
+        {
+          "additional_treated_responses": 0,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 1,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 2,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 3,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 4,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 5,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 6,
+          "minimum_additional_control_responses_to_match": 0
+        },
+        {
+          "additional_treated_responses": 7,
+          "minimum_additional_control_responses_to_match": 1
+        },
+        {
+          "additional_treated_responses": 8,
+          "minimum_additional_control_responses_to_match": 1
+        },
+        {
+          "additional_treated_responses": 9,
+          "minimum_additional_control_responses_to_match": 2
+        },
+        {
+          "additional_treated_responses": 10,
+          "minimum_additional_control_responses_to_match": 3
+        },
+        {
+          "additional_treated_responses": 11,
+          "minimum_additional_control_responses_to_match": 4
+        },
+        {
+          "additional_treated_responses": 12,
+          "minimum_additional_control_responses_to_match": 5
+        },
+        {
+          "additional_treated_responses": 13,
+          "minimum_additional_control_responses_to_match": 6
+        },
+        {
+          "additional_treated_responses": 14,
+          "minimum_additional_control_responses_to_match": 7
+        },
+        {
+          "additional_treated_responses": 15,
+          "minimum_additional_control_responses_to_match": 7
+        }
+      ],
+      "documented_difference_and_95ci": [
+        -0.32539682539682546,
+        -0.5627020096562758,
+        -0.015040680134442208
+      ],
+      "two_sided_fisher_p_documented": 0.056573021248747905,
+      "sample_missingness_bounds": [
+        -0.7142857142857143,
+        0.38888888888888884
+      ],
+      "alive_and_independent_missingness_bounds": [
+        -0.7142857142857143,
+        0.34126984126984117
+      ]
+    }
+  },
+  "screening": {
+    "Adaptability treadmill": {
+      "randomized": 24,
+      "already_independent": 2,
+      "unknown_baseline": 1
+    },
+    "Conventional treadmill": {
+      "randomized": 23,
+      "already_independent": 1,
+      "unknown_baseline": 0
+    },
+    "Usual physical therapy": {
+      "randomized": 23,
+      "already_independent": 5,
+      "unknown_baseline": 0
+    }
+  },
+  "mortality": {
+    "Adaptability treadmill": {
+      "reported_deaths": 1,
+      "eligible_deaths_minimum": 1,
+      "eligible_deaths_maximum": 1,
+      "alive_and_independent_rate_bounds": [
+        0.2857142857142857,
+        0.9523809523809523
+      ]
+    },
+    "Conventional treadmill": {
+      "reported_deaths": 2,
+      "eligible_deaths_minimum": 2,
+      "eligible_deaths_maximum": 2,
+      "alive_and_independent_rate_bounds": [
+        0.5,
+        0.9090909090909091
+      ]
+    },
+    "Usual physical therapy": {
+      "reported_deaths": 1,
+      "eligible_deaths_minimum": 0,
+      "eligible_deaths_maximum": 1,
+      "alive_and_independent_rate_bounds": [
+        0.6111111111111112,
+        1.0
+      ]
+    }
+  }
+}
