@@ -1,0 +1,169 @@
+pool,margin,target,method,se_multiplier,budget,positive_programs,min_found,max_found,mean_found,mean_missed,probability_find_all
+original,0,effect,same drug,,1,1,0,0,0.0,1.0,0.0
+original,0,effect,same drug,,2,1,0,0,0.0,1.0,0.0
+original,0,effect,same drug,,3,1,0,0,0.0,1.0,0.0
+original,0,effect,same drug,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,same drug,0.5,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,0.5,2,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,0.5,3,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,same drug,1.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,1.0,2,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,1.0,3,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,same drug,2.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,2.0,2,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,2.0,3,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,same drug,2.0,4,1,1,1,1.0,0.0,1.0
+original,0,effect,zero,,1,1,0,1,0.25,0.75,0.25
+original,0,effect,zero,,2,1,0,1,0.5,0.5,0.5
+original,0,effect,zero,,3,1,0,1,0.75,0.25,0.75
+original,0,effect,zero,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,zero,0.5,1,1,0,1,0.25,0.75,0.25
+original,0,confirmation probability,zero,0.5,2,1,0,1,0.5,0.5,0.5
+original,0,confirmation probability,zero,0.5,3,1,0,1,0.75,0.25,0.75
+original,0,confirmation probability,zero,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,zero,1.0,1,1,0,1,0.25,0.75,0.25
+original,0,confirmation probability,zero,1.0,2,1,0,1,0.5,0.5,0.5
+original,0,confirmation probability,zero,1.0,3,1,0,1,0.75,0.25,0.75
+original,0,confirmation probability,zero,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,zero,2.0,1,1,0,1,0.25,0.75,0.25
+original,0,confirmation probability,zero,2.0,2,1,0,1,0.5,0.5,0.5
+original,0,confirmation probability,zero,2.0,3,1,0,1,0.75,0.25,0.75
+original,0,confirmation probability,zero,2.0,4,1,1,1,1.0,0.0,1.0
+original,0,effect,Gaussian,,1,1,1,1,1.0,0.0,1.0
+original,0,effect,Gaussian,,2,1,1,1,1.0,0.0,1.0
+original,0,effect,Gaussian,,3,1,1,1,1.0,0.0,1.0
+original,0,effect,Gaussian,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,0.5,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,Gaussian,0.5,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,0.5,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,1.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,Gaussian,1.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,1.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,2.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,Gaussian,2.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,2.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,Gaussian,2.0,4,1,1,1,1.0,0.0,1.0
+original,0,effect,empirical,,1,1,1,1,1.0,0.0,1.0
+original,0,effect,empirical,,2,1,1,1,1.0,0.0,1.0
+original,0,effect,empirical,,3,1,1,1,1.0,0.0,1.0
+original,0,effect,empirical,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,0.5,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,empirical,0.5,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,0.5,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,1.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,empirical,1.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,1.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,2.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,empirical,2.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,2.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,empirical,2.0,4,1,1,1,1.0,0.0,1.0
+original,0,effect,primary,,1,1,1,1,1.0,0.0,1.0
+original,0,effect,primary,,2,1,1,1,1.0,0.0,1.0
+original,0,effect,primary,,3,1,1,1,1.0,0.0,1.0
+original,0,effect,primary,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,0.5,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,primary,0.5,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,0.5,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,1.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,primary,1.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,1.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,2.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,primary,2.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,2.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,primary,2.0,4,1,1,1,1.0,0.0,1.0
+original,0,effect,challenger,,1,1,1,1,1.0,0.0,1.0
+original,0,effect,challenger,,2,1,1,1,1.0,0.0,1.0
+original,0,effect,challenger,,3,1,1,1,1.0,0.0,1.0
+original,0,effect,challenger,,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,0.5,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,challenger,0.5,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,0.5,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,0.5,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,1.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,challenger,1.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,1.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,1.0,4,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,2.0,1,1,0,0,0.0,1.0,0.0
+original,0,confirmation probability,challenger,2.0,2,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,2.0,3,1,1,1,1.0,0.0,1.0
+original,0,confirmation probability,challenger,2.0,4,1,1,1,1.0,0.0,1.0
+original,0.1,effect,same drug,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,same drug,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,same drug,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,same drug,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,effect,zero,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,zero,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,zero,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,zero,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,effect,Gaussian,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,Gaussian,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,Gaussian,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,Gaussian,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,effect,empirical,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,empirical,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,empirical,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,empirical,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,effect,primary,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,primary,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,primary,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,primary,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,effect,challenger,,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,challenger,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,challenger,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.1,confirmation probability,challenger,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,same drug,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,same drug,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,same drug,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,same drug,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,zero,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,zero,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,zero,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,zero,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,Gaussian,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,Gaussian,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,Gaussian,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,Gaussian,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,empirical,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,empirical,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,empirical,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,empirical,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,primary,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,primary,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,primary,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,primary,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,effect,challenger,,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,challenger,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,challenger,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.2,confirmation probability,challenger,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,same drug,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,same drug,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,same drug,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,same drug,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,zero,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,zero,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,zero,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,zero,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,Gaussian,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,Gaussian,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,Gaussian,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,Gaussian,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,empirical,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,empirical,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,empirical,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,empirical,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,primary,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,primary,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,primary,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,primary,2.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,effect,challenger,,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,challenger,0.5,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,challenger,1.0,2,0,0,0,0.0,0.0,1.0
+original,0.3,confirmation probability,challenger,2.0,2,0,0,0,0.0,0.0,1.0

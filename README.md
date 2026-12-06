@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Which fracture outcomes matter after hip repair, and which did the model identify?](research/replication_priorities/README.md)
+
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
