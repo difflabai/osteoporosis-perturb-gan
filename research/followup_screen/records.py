@@ -10,7 +10,7 @@ def read(path, action):
         .dropna(subset=["Participant code"])
         .set_index("Participant code")
     )
-    if d[["FAC_T1", "FAC_T3"]].stack().isin(range(6)).all() == False:
+    if not d[["FAC_T1", "FAC_T3"]].stack().isin(range(6)).all():
         raise ValueError("FAC outside its scale")
     first = d.FAC_T1
     late = d.FAC_T3
