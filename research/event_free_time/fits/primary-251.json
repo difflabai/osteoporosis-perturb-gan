@@ -1,0 +1,40 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 251,
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": 0.00771242253975,
+  "scale": 0.0014339348180585235,
+  "conditions": [
+    "active",
+    "control"
+  ],
+  "fit_studies_by_condition": {
+    "active": 8,
+    "control": 8
+  },
+  "development_sha256": "46fd0124adb49b196b1ca733fab3828c40b1bb5f4d4e55d0a30185272ccd3d37",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 0.0019223086976316837,
+    "1000": 0.0019320483857020404,
+    "3000": 0.001863484579687206
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "active": 0.007080425978154653,
+    "control": 0.007566353582157008
+  }
+}

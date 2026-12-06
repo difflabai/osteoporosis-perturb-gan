@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[How much fracture-free time does zoledronic acid add after hip-fracture repair?](research/event_free_time/README.md)
+
 [Do statins prevent fractures in cardiovascular trial populations?](research/statin_repurposing/README.md)
 
 [Does vertebroplasty give lasting pain relief beyond the sham procedure?](research/symptom_relief/README.md)

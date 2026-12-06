@@ -1,0 +1,25 @@
+{
+  "figure": "HORIZON Recurrent Fracture Trial Figure 2A",
+  "event": "first new clinical fracture",
+  "unit": "months",
+  "horizon": 24,
+  "days_per_unit": 30.4375,
+  "x_axis": [
+    145.5,
+    571.5,
+    36
+  ],
+  "y_axis": [
+    62.5,
+    313.5,
+    0.2
+  ],
+  "incidence": true,
+  "weekly_steps": false,
+  "colors": {
+    "active": "orange",
+    "control": "blue"
+  },
+  "source_url": "https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/f4dd952929206bad6d80b596c1f0a33f8f041455/7-Figure2-1.png",
+  "image_sha256": "317eef6fa31e8bffa06600fd50e0da162557374407f3158bfd1578a520ad4761"
+}
