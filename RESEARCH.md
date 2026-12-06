@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does extra strength training restore independent mobility sooner after hip fracture?
+
+After hip-fracture surgery, 33 of 45 patients in each randomized arm achieved documented mobility independence by day seven. Adding knee-extension training to standard physiotherapy had an uncertain effect in patients who began dependent. Targeting the extra sessions by predicted risk showed no clear advantage. [Participant analysis and sources](research/activity_outcomes/README.md)
+
 ### How much does zoledronic acid reduce the burden of fracture?
 
 After hip-fracture repair, 92 of 1,065 patients assigned zoledronic acid and 139 of 1,062 assigned placebo had another clinical fracture during follow-up. The two-year time-to-event estimates were 8.6% and 13.9%. Preventing further fracture has stronger support here than any claim of recovering lost mobility. [Ordered outcomes and external validation](research/ordinal_benefit/README.md)
