@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[What fracture risk can be ruled out during a bisphosphonate holiday?](research/withdrawal_margins/README.md)
+
 [Can walking at six weeks rule out mobility restrictions a year after hip fracture?](research/followup_screen/README.md)
 
 [Does accelerating hip-fracture surgery reduce delirium or mortality?](research/baseline_risk_transfer/README.md)

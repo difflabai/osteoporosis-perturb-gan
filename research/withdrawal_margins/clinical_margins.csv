@@ -1,0 +1,13 @@
+outcome,unit,estimate,lower95,upper95,margin,clears,above_margin
+"HORIZON time to first clinical fracture, stopping vs continuing",hazard ratio,0.961538461538,0.649350649351,1.40845070423,1.25,False,False
+"HORIZON time to first clinical fracture, stopping vs continuing",hazard ratio,0.961538461538,0.649350649351,1.40845070423,1.5,True,False
+"FLEX clinical vertebral fracture, stopping vs continuing",risk ratio,2.22222222222,1.17647058824,4.16666666667,1.25,False,False
+"FLEX clinical vertebral fracture, stopping vs continuing",risk ratio,2.22222222222,1.17647058824,4.16666666667,1.5,False,False
+"FLEX nonspine fracture, stopping vs continuing",risk ratio,1,0.757575757576,1.31578947368,1.25,False,False
+"FLEX nonspine fracture, stopping vs continuing",risk ratio,1,0.757575757576,1.31578947368,1.5,True,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score at most -2.5",risk ratio,2,1.04166666667,3.84615384615,1.25,False,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score at most -2.5",risk ratio,2,1.04166666667,3.84615384615,1.5,False,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.5 through -2.0",risk ratio,1.26582278481,0.602409638554,2.7027027027,1.25,False,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.5 through -2.0",risk ratio,1.26582278481,0.602409638554,2.7027027027,1.5,False,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.0",risk ratio,0.709219858156,0.375939849624,1.33333333333,1.25,False,False
+"FLEX nonvertebral fracture, no baseline vertebral fracture, femoral neck T-score above -2.0",risk ratio,0.709219858156,0.375939849624,1.33333333333,1.5,True,False
