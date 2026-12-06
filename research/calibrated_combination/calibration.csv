@@ -1,0 +1,11 @@
+rule,model_weight,prior_log_loss,selected
+additive,0,0.455431859479855,False
+additive,0.25,0.455333267378124,True
+additive,0.5,0.455872127478706,False
+additive,0.75,0.457129881055397,False
+additive,1,0.45920788659635,False
+multiplicative odds,0,0.456144807754167,True
+multiplicative odds,0.25,0.61096420588108,False
+multiplicative odds,0.5,0.82935194706431,False
+multiplicative odds,0.75,1.12082838800855,False
+multiplicative odds,1,1.54764070484226,False
