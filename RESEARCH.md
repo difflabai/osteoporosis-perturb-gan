@@ -10,7 +10,7 @@ Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-ce
 
 ### Which concentrations can a bone-cell screen omit before testing resorption?
 
-At 2.5 µM tipiracil, ParticleGAN predicted about 77% of vehicle abundance in osteosarcoma cells. The measured value was about 25%. After calibration, simple interpolation would have skipped 220 of 300 intermediate measurements with zero observed threshold errors. The model supported no omissions. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
+On 741 additional compounds, calibrated linear interpolation would have skipped 1,459 of 2,223 intermediate bone-cell abundance measurements and overlooked five losses. The calibrated ParticleGAN supported no omissions. Keep the direct abundance measurement when it determines entry into a primary human bone-function assay. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
 
 ### How large is the vertebral fracture benefit of raloxifene when vascular risk is high?
 
