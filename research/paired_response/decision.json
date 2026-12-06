@@ -1,0 +1,31 @@
+{
+  "arms": {
+    "active": {
+      "total": 23,
+      "first": 17,
+      "second": 16,
+      "both": 16,
+      "unresolved": 6
+    },
+    "comparator": {
+      "total": 23,
+      "first": 14,
+      "second": 14,
+      "both": 11,
+      "unresolved": 5
+    }
+  },
+  "difference_newcombe95": [
+    0.21739130434782605,
+    -0.06305369146158235,
+    0.45519367794927396
+  ],
+  "missing_outcome_bounds": [
+    0.0,
+    0.4782608695652174
+  ],
+  "advance_to_external_validation": {
+    "primary": false,
+    "challenger": false
+  }
+}

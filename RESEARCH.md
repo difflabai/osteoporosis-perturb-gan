@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Did people walk independently at both rehabilitation follow-ups?
+
+After hip fracture, 16/23 people assigned treadmill rehabilitation and 11/23 assigned usual physical therapy walked independently at both visits. The documented difference was +21.7 percentage points (95% CI −6.3 to +45.5). [Linked outcomes and held-out model results](research/paired_response/README.md)
+
 ### Can a four-dose bone-cell screen identify sustained loss of abundance?
 
 Alpelisib stayed above half of vehicle abundance in five osteosarcoma lines across seven concentrations, while separate human bone assays showed impaired mineralization and osteoclast formation. The tumor assay cannot clear this drug for osteoporosis. [Study and reproduction](research/dose_window/README.md)

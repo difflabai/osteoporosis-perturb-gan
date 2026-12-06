@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Did people walk independently at both rehabilitation follow-ups?](research/paired_response/README.md)
+
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
 [Can a four-dose bone-cell screen identify sustained loss of abundance?](research/dose_window/README.md)
