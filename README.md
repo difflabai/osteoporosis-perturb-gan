@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does vertebroplasty give lasting pain relief beyond the sham procedure?](research/symptom_relief/README.md)
+
 [Can nutrition prevent hip fractures in residential care?](research/nutrition_outcomes/README.md)
 
 [What does home rehabilitation add after a hip fracture?](research/home_program/README.md)

@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does vertebroplasty give lasting pain relief beyond the sham procedure?
+
+VAPOUR found earlier pain relief in a selected severe-fracture population. In VERTOS IV the six-month advantage over sham was 0.39/10 (95% CI −0.37 to +1.15), below the 1.5-point planning target even at the upper confidence limit. [Trial contrasts, functional outcomes and forecast checks](research/symptom_relief/README.md)
+
 ### Can nutrition prevent hip fractures in residential care?
 
 In a randomized food-service trial in residential care, facilities that increased dairy foods recorded 42 hip fractures versus 93 under usual menus. The cluster-adjusted hip-fracture hazard ratio was 0.54 (95% CI 0.35–0.83). A separate tablet trial estimated 4.2 fewer hip fractures per 100 women, with uncertainty spanning no difference. In community-dwelling women, WHI recorded 1.4 fewer hip fractures and 3.7 more women reporting urinary stones per 1,000 assigned calcium plus vitamin D over seven years. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
