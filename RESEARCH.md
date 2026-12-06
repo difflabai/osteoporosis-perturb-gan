@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How large is the vertebral fracture benefit of raloxifene when vascular risk is high?
+
+In RUTH, raloxifene was associated with 6.5 fewer clinical vertebral fractures and 6.4 more venous thromboembolic events per 1,000 randomized women over median follow-up of 5.6 years. Invasive breast cancer and fatal stroke also changed in opposite directions. [Clinical evidence and forecast results](research/absolute_benefit/README.md)
+
 ### Does starting with teriparatide prevent further vertebral fractures?
 
 Starting once-weekly teriparatide and then switching to alendronate reduced the rate of new vertebral fractures on imaging over 120 weeks versus continuous alendronate. JOINT-05 had more discontinuations and fewer evaluable radiographs with teriparatide. ParticleGAN overestimated the reduction in the fraction of people with a fracture. [Trials and forecast comparison](research/confirmation_drift/README.md)
