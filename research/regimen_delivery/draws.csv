@@ -1,0 +1,17 @@
+endpoint,setting,seed,arm,positive,draws
+primary,primary,22,simpler,0,4096
+primary,primary,22,reference,0,4096
+primary,primary,251,simpler,0,4096
+primary,primary,251,reference,0,4096
+primary,challenger,22,simpler,0,4096
+primary,challenger,22,reference,0,4096
+primary,challenger,251,simpler,131,4096
+primary,challenger,251,reference,131,4096
+secondary,primary,22,simpler,1141,4096
+secondary,primary,22,reference,1141,4096
+secondary,primary,251,simpler,1145,4096
+secondary,primary,251,reference,1145,4096
+secondary,challenger,22,simpler,1075,4096
+secondary,challenger,22,reference,1075,4096
+secondary,challenger,251,simpler,1145,4096
+secondary,challenger,251,reference,1145,4096
