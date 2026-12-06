@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How often did hip-fracture prevention replicate for the same bisphosphonate?
+
+Hip fractures were uncommon in several trials. None of the four bisphosphonate programs met the two-trial hip-specific test after adjustment across drugs. Direct randomized evidence supports clinically important fracture prevention in particular settings, including zoledronic acid after a recent hip fracture. [Replication evidence and forecast accuracy](research/replicated_benefit/README.md)
+
 ### Does monthly risedronate help more women finish two years of follow-up?
 
 In the trial of a single 150 mg monthly dose, 137/650 women left before two years, compared with 144/642 on 5 mg daily. The difference was −1.35 per 100 women (95% CI −5.85 to +3.15). Monthly dosing may suit a patient’s preferences, but these trials leave its effect on persistence uncertain. [Trial completion and model predictions](research/trial_completion/README.md)
