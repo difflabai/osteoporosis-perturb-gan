@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can community fall forecasts identify effective exercise programs in osteoporosis?
+
+A short program reduced recurrent falls in an osteoporosis trial. At a lower comparator rate, the primary model predicted the wrong direction in another trial. Neither study establishes the size of a fracture benefit. [Study and reproduction](research/falls/README.md)
+
 ### Does hip-fracture prevention with calcium and vitamin D transfer from residential care to the community?
 
 Hip-fracture counts with calcium plus vitamin D were 27/393 versus 21/190 in Decalyos II and 175/18,176 versus 199/18,106 in WHI. Community trial estimates were substantially smaller in absolute terms. A separate residential food-service trial reduced all fractures. [Study and reproduction](research/treatment_setting/README.md)
