@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Forecasts of hip fractures in osteopenia and after hip repair](background_risk/README.md)
+
 [One-year raloxifene benefit for painful vertebral fractures](care_setting/README.md) · [Source-only calibration and later trial results](risk_readout/README.md)
 
 The model’s two-place shortlist captured risedronate, the only program with a favorable hip-specific interval in a separate trial in this panel. A simple Gaussian model did equally well. A narrow focus on repeat hip fracture also misses an important result for zoledronic acid after surgical repair.

@@ -1,0 +1,76 @@
+background,effect,scale,omitted_drug,programs,trials,control_mae,active_mae,benefit_mae,benefit_mae_with_observed_control
+same program,anchor,ratio,none,4,7,12.82135365,7.12610016,9.15197766,4.57955147
+same program,anchor,ratio,Alendronate,3,6,11.00852937,7.59594089,8.02155404,5.01891269
+same program,anchor,ratio,Ibandronate,3,6,14.59894337,8.86900646,9.07398163,4.00861817
+same program,anchor,ratio,Risedronate,3,5,14.50152036,6.24953265,10.01810540,4.19260041
+same program,anchor,ratio,Zoledronate,3,4,11.17642148,5.78992065,9.49426956,5.09807463
+same program,no_effect,ratio,none,4,7,12.82135365,11.33179631,4.50111748,4.50111748
+same program,no_effect,ratio,Alendronate,3,6,11.00852937,8.27618407,5.25522112,5.25522112
+same program,no_effect,ratio,Ibandronate,3,6,14.59894337,14.14537968,4.46897723,4.46897723
+same program,no_effect,ratio,Risedronate,3,5,14.50152036,13.06598847,3.81695850,3.81695850
+same program,no_effect,ratio,Zoledronate,3,4,11.17642148,9.83963305,4.46331309,4.46331309
+same program,empirical,ratio,none,4,7,12.82135365,9.11587458,8.20311046,5.28197276
+same program,empirical,ratio,Alendronate,3,6,11.00852937,8.97475071,8.03062052,6.42960163
+same program,empirical,ratio,Ibandronate,3,6,14.59894337,11.58736638,7.87415272,4.96830182
+same program,empirical,ratio,Risedronate,3,5,14.50152036,7.43439432,8.75294914,3.78440187
+same program,empirical,ratio,Zoledronate,3,4,11.17642148,8.46698692,8.15471946,5.94558573
+same program,primary,ratio,none,4,7,12.82135365,9.11576130,8.20326195,5.28209124
+same program,primary,ratio,Alendronate,3,6,11.00852937,8.97458030,8.03084187,6.42976681
+same program,primary,ratio,Ibandronate,3,6,14.59894337,11.58723034,7.87436973,4.96846510
+same program,primary,ratio,Risedronate,3,5,14.50152036,7.43432231,8.75315113,3.78467229
+same program,primary,ratio,Zoledronate,3,4,11.17642148,8.46691223,8.15468508,5.94546077
+same program,challenger,ratio,none,4,7,12.82135365,9.11576130,8.20326195,5.28209124
+same program,challenger,ratio,Alendronate,3,6,11.00852937,8.97458030,8.03084187,6.42976681
+same program,challenger,ratio,Ibandronate,3,6,14.59894337,11.58723034,7.87436973,4.96846510
+same program,challenger,ratio,Risedronate,3,5,14.50152036,7.43432231,8.75315113,3.78467229
+same program,challenger,ratio,Zoledronate,3,4,11.17642148,8.46691223,8.15468508,5.94546077
+other programs,anchor,ratio,none,4,7,12.65464545,6.28880888,9.33457691,4.57955147
+other programs,anchor,ratio,Alendronate,3,6,12.32494984,7.23610416,9.04716614,5.01891269
+other programs,anchor,ratio,Ibandronate,3,6,10.94353288,7.00266996,7.89918337,4.00861817
+other programs,anchor,ratio,Risedronate,3,5,15.44112253,6.06608221,10.26157107,4.19260041
+other programs,anchor,ratio,Zoledronate,3,4,11.90897655,4.85037920,10.13038706,5.09807463
+other programs,no_effect,ratio,none,4,7,12.65464545,11.16508812,4.50111748,4.50111748
+other programs,no_effect,ratio,Alendronate,3,6,12.32494984,9.59260454,5.25522112,5.25522112
+other programs,no_effect,ratio,Ibandronate,3,6,10.94353288,10.48996919,4.46897723,4.46897723
+other programs,no_effect,ratio,Risedronate,3,5,15.44112253,14.00559063,3.81695850,3.81695850
+other programs,no_effect,ratio,Zoledronate,3,4,11.90897655,10.57218811,4.46331309,4.46331309
+other programs,empirical,ratio,none,4,7,12.65464545,8.48029690,8.81994498,5.28197276
+other programs,empirical,ratio,Alendronate,3,6,12.32494984,9.08613003,9.43294838,6.42960163
+other programs,empirical,ratio,Ibandronate,3,6,10.94353288,9.80127954,7.33638191,4.96830182
+other programs,empirical,ratio,Risedronate,3,5,15.44112253,7.24184376,9.12644593,3.78440187
+other programs,empirical,ratio,Zoledronate,3,4,11.90897655,7.79193428,9.38400369,5.94558573
+other programs,primary,ratio,none,4,7,12.65464545,8.48021325,8.81998447,5.28209124
+other programs,primary,ratio,Alendronate,3,6,12.32494984,9.08600221,9.43301732,6.42976681
+other programs,primary,ratio,Ibandronate,3,6,10.94353288,9.80113965,7.33646292,4.96846510
+other programs,primary,ratio,Risedronate,3,5,15.44112253,7.24182622,9.12659258,3.78467229
+other programs,primary,ratio,Zoledronate,3,4,11.90897655,7.79188492,9.38386505,5.94546077
+other programs,challenger,ratio,none,4,7,12.65464545,8.48021325,8.81998447,5.28209124
+other programs,challenger,ratio,Alendronate,3,6,12.32494984,9.08600221,9.43301732,6.42976681
+other programs,challenger,ratio,Ibandronate,3,6,10.94353288,9.80113965,7.33646292,4.96846510
+other programs,challenger,ratio,Risedronate,3,5,15.44112253,7.24182622,9.12659258,3.78467229
+other programs,challenger,ratio,Zoledronate,3,4,11.90897655,7.79188492,9.38386505,5.94546077
+external,anchor,ratio,none,4,7,9.57296937,7.25011890,6.46423156,4.57955147
+external,anchor,ratio,Alendronate,3,6,11.48705382,9.20750188,6.88274674,5.01891269
+external,anchor,ratio,Ibandronate,3,6,10.46191235,8.92042139,5.57052478,4.00861817
+external,anchor,ratio,Risedronate,3,5,7.70494019,4.43528315,6.43444393,4.19260041
+external,anchor,ratio,Zoledronate,3,4,8.63797114,6.43726918,6.96921077,5.09807463
+external,no_effect,ratio,none,4,7,9.57296937,8.14447701,4.50111748,4.50111748
+external,no_effect,ratio,Alendronate,3,6,11.48705382,8.83612848,5.25522112,5.25522112
+external,no_effect,ratio,Ibandronate,3,6,10.46191235,10.08976862,4.46897723,4.46897723
+external,no_effect,ratio,Risedronate,3,5,7.70494019,6.35082826,3.81695850,3.81695850
+external,no_effect,ratio,Zoledronate,3,4,8.63797114,7.30118270,4.46331309,4.46331309
+external,empirical,ratio,none,4,7,9.57296937,7.64580959,5.96332416,5.28197276
+external,empirical,ratio,Alendronate,3,6,11.48705382,10.01175742,6.85684890,6.42960163
+external,empirical,ratio,Ibandronate,3,6,10.46191235,9.51005370,4.96469297,4.96830182
+external,empirical,ratio,Risedronate,3,5,7.70494019,4.08469958,5.76656740,3.78440187
+external,empirical,ratio,Zoledronate,3,4,8.63797114,6.97672767,6.26518736,5.94558573
+external,primary,ratio,none,4,7,9.57296937,7.64574247,5.96339228,5.28209124
+external,primary,ratio,Alendronate,3,6,11.48705382,10.01165817,6.85694949,6.42976681
+external,primary,ratio,Ibandronate,3,6,10.46191235,9.50997847,4.96479806,4.96846510
+external,primary,ratio,Risedronate,3,5,7.70494019,4.08465735,5.76665823,3.78467229
+external,primary,ratio,Zoledronate,3,4,8.63797114,6.97667590,6.26516334,5.94546077
+external,challenger,ratio,none,4,7,9.57296937,7.64574247,5.96339228,5.28209124
+external,challenger,ratio,Alendronate,3,6,11.48705382,10.01165817,6.85694949,6.42976681
+external,challenger,ratio,Ibandronate,3,6,10.46191235,9.50997847,4.96479806,4.96846510
+external,challenger,ratio,Risedronate,3,5,7.70494019,4.08465735,5.76665823,3.78467229
+external,challenger,ratio,Zoledronate,3,4,8.63797114,6.97667590,6.26516334,5.94546077
