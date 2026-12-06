@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does a faster mobility test after hip fracture identify independent walking?
+
+Only **7/51** assessed people reduced their Timed Up and Go time by more than 31% from week six to week ten. Three of those seven still needed supervision or physical assistance to walk on level ground. Of the 44 below the improvement threshold, 41 walked independently on level ground. [Clinical outcomes and model comparison](research/meaningful_change/README.md)
+
 ### Can an early mobility test identify who needs reassessment after hip-fracture rehabilitation?
 
 When 35 of 70 hip-fracture rehabilitation participants could be reassessed, the original ParticleGAN forecast found **19 of 27 documented shortfalls**. Prioritizing worse earlier function found 19. The most accurate simple score forecast had a mean absolute error of 4.8 seconds, compared with 5.5 for ParticleGAN. [External validation and treatment outcomes](research/functional_transport/README.md)
