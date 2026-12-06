@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does starting zoledronic acid with letrozole prevent more fractures?
+
+Starting zoledronic acid with letrozole preserved more bone density than waiting for a treatment trigger. Across Z-FAST and N03CC, the estimated five-year fracture risk ratio was 0.90 (95% CI 0.63 to 1.29). These trials leave the additional fracture benefit of immediate treatment unresolved. [Treatment timing study](research/treatment_timing/README.md)
+
 ### What fracture benefit transfers to men starting or continuing androgen deprivation?
 
 In men receiving androgen-deprivation therapy, there were 24 fewer new radiographic vertebral fractures per 1,000 on denosumab. The empirical forecast predicted treated risk more accurately than ParticleGAN. Evidence on symptomatic fractures was less precise. [Local control risks and clinical outcomes](research/local_risk/README.md)
