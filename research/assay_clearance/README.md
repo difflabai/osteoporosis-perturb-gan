@@ -2,6 +2,8 @@
 
 On 741 additional compounds, calibrated linear interpolation would have skipped 1,459 of 2,223 intermediate bone-cell abundance measurements and overlooked five losses. The calibrated ParticleGAN supported no omissions. Keep the direct abundance measurement when it determines entry into a primary human bone-function assay.
 
+At 2.5 µM, eight of 193 proposed omissions showed low osteosarcoma abundance in the primary screen and six in the matched-line secondary screen. Only one crossed in both. With 47 retests, direct ranking found 13 later losses and ParticleGAN found seven. [Follow-up in the earlier screening phase](../assay_confirmation/README.md)
+
 At 2.5 µM tipiracil, ParticleGAN predicted about 77% of vehicle abundance in osteosarcoma cells. The measured value was about 25%. After calibration, simple interpolation would have skipped 220 of 300 intermediate measurements with zero observed threshold errors. The model supported no omissions.
 
 The original PRISM readout combines at least three of five osteosarcoma lines at each eligible concentration. The response floor is half of vehicle barcode abundance. Slower proliferation and cell loss can both lower the readout. Tipiracil crossed the floor at 2.5 µM. The full alpelisib series stayed above it through 10 µM even though a separate primary human bone-cell experiment found impaired mineralization. [Seven-dose measurements and human-cell results](../dose_window/README.md)

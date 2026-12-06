@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How often do matched bone-lineage screens disagree on cell abundance?
+
+At 2.5 µM, eight of 193 proposed omissions showed low osteosarcoma abundance in the primary screen and six in the matched-line secondary screen. Only one crossed in both. With 47 retests, direct ranking found 13 later losses and ParticleGAN found seven. [Matched measurements and functional evidence](research/assay_confirmation/README.md)
+
 ### Which concentrations can a bone-cell screen omit before testing resorption?
 
 On 741 additional compounds, calibrated linear interpolation would have skipped 1,459 of 2,223 intermediate bone-cell abundance measurements and overlooked five losses. The calibrated ParticleGAN supported no omissions. Keep the direct abundance measurement when it determines entry into a primary human bone-function assay. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
