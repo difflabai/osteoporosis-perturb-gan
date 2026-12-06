@@ -1,0 +1,111 @@
+drug,trial,background,effect,scale,control,active,benefit,proportion_averted
+Alendronate,FIT 2,same program,anchor,ratio,29.0803855396,14.2983304635,14.7820550761,0.50831702544
+Alendronate,FIT 2,same program,no_effect,ratio,29.0803855396,29.0803855396,0,0
+Alendronate,FIT 2,same program,empirical,ratio,29.0803855396,18.1209986839,10.9593868557,0.376865253068
+Alendronate,FIT 2,same program,primary,ratio,29.0803855396,18.1210567665,10.9593287731,0.376863255758
+Alendronate,FIT 2,same program,challenger,ratio,29.0803855396,18.1210567665,10.9593287731,0.376863255758
+Alendronate,FIT 2,other programs,anchor,ratio,24.4642913429,12.028675538,12.4356158049,0.50831702544
+Alendronate,FIT 2,other programs,no_effect,ratio,24.4642913429,24.4642913429,0,0
+Alendronate,FIT 2,other programs,empirical,ratio,24.4642913429,15.2445499948,9.21974134805,0.376865253068
+Alendronate,FIT 2,other programs,primary,ratio,24.4642913429,15.2445988576,9.21969248527,0.376863255758
+Alendronate,FIT 2,other programs,challenger,ratio,24.4642913429,15.2445988576,9.21969248527,0.376863255758
+Alendronate,FIT 2,external,anchor,ratio,14.6512750929,7.20378251877,7.44749257413,0.50831702544
+Alendronate,FIT 2,external,no_effect,ratio,14.6512750929,14.6512750929,0,0
+Alendronate,FIT 2,external,empirical,ratio,14.6512750929,9.12971859725,5.52155649565,0.376865253068
+Alendronate,FIT 2,external,primary,ratio,14.6512750929,9.12974786039,5.52152723251,0.376863255758
+Alendronate,FIT 2,external,challenger,ratio,14.6512750929,9.12974786039,5.52152723251,0.376863255758
+Risedronate,VERT Europe,same program,anchor,ratio,18.4049079755,14.7783251232,3.62658285231,0.197044334975
+Risedronate,VERT Europe,same program,no_effect,ratio,18.4049079755,18.4049079755,0,0
+Risedronate,VERT Europe,same program,empirical,ratio,18.4049079755,10.3738124766,8.03109549891,0.436356188774
+Risedronate,VERT Europe,same program,primary,ratio,18.4049079755,10.3740495769,8.0308583986,0.436343306324
+Risedronate,VERT Europe,same program,challenger,ratio,18.4049079755,10.3740495769,8.0308583986,0.436343306324
+Risedronate,VERT Europe,other programs,anchor,ratio,21.8905472637,17.5771389359,4.31340832782,0.197044334975
+Risedronate,VERT Europe,other programs,no_effect,ratio,21.8905472637,21.8905472637,0,0
+Risedronate,VERT Europe,other programs,empirical,ratio,21.8905472637,12.3384714895,9.55207577416,0.436356188774
+Risedronate,VERT Europe,other programs,primary,ratio,21.8905472637,12.3387534934,9.55179377028,0.436343306324
+Risedronate,VERT Europe,other programs,challenger,ratio,21.8905472637,12.3387534934,9.55179377028,0.436343306324
+Risedronate,VERT Europe,external,anchor,ratio,11.0087045571,8.8395016887,2.16920286839,0.197044334975
+Risedronate,VERT Europe,external,no_effect,ratio,11.0087045571,11.0087045571,0,0
+Risedronate,VERT Europe,external,empirical,ratio,11.0087045571,6.20498819322,4.80371636387,0.436356188774
+Risedronate,VERT Europe,external,primary,ratio,11.0087045571,6.2051300123,4.80357454479,0.436343306324
+Risedronate,VERT Europe,external,challenger,ratio,11.0087045571,6.2051300123,4.80357454479,0.436343306324
+Risedronate,HIP,same program,anchor,ratio,18.4049079755,14.7783251232,3.62658285231,0.197044334975
+Risedronate,HIP,same program,no_effect,ratio,18.4049079755,18.4049079755,0,0
+Risedronate,HIP,same program,empirical,ratio,18.4049079755,10.3738124766,8.03109549891,0.436356188774
+Risedronate,HIP,same program,primary,ratio,18.4049079755,10.3740495769,8.0308583986,0.436343306324
+Risedronate,HIP,same program,challenger,ratio,18.4049079755,10.3740495769,8.0308583986,0.436343306324
+Risedronate,HIP,other programs,anchor,ratio,21.8905472637,17.5771389359,4.31340832782,0.197044334975
+Risedronate,HIP,other programs,no_effect,ratio,21.8905472637,21.8905472637,0,0
+Risedronate,HIP,other programs,empirical,ratio,21.8905472637,12.3384714895,9.55207577416,0.436356188774
+Risedronate,HIP,other programs,primary,ratio,21.8905472637,12.3387534934,9.55179377028,0.436343306324
+Risedronate,HIP,other programs,challenger,ratio,21.8905472637,12.3387534934,9.55179377028,0.436343306324
+Risedronate,HIP,external,anchor,ratio,11.0087045571,8.8395016887,2.16920286839,0.197044334975
+Risedronate,HIP,external,no_effect,ratio,11.0087045571,11.0087045571,0,0
+Risedronate,HIP,external,empirical,ratio,11.0087045571,6.20498819322,4.80371636387,0.436356188774
+Risedronate,HIP,external,primary,ratio,11.0087045571,6.2051300123,4.80357454479,0.436343306324
+Risedronate,HIP,external,challenger,ratio,11.0087045571,6.2051300123,4.80357454479,0.436343306324
+Risedronate,HIP,population sensitivity,anchor,ratio,23,18.4679802956,4.53201970443,0.197044334975
+Risedronate,HIP,population sensitivity,no_effect,ratio,23,23,0,0
+Risedronate,HIP,population sensitivity,empirical,ratio,23,12.9638076582,10.0361923418,0.436356188774
+Risedronate,HIP,population sensitivity,primary,ratio,23,12.9641039545,10.0358960455,0.436343306324
+Risedronate,HIP,population sensitivity,challenger,ratio,23,12.9641039545,10.0358960455,0.436343306324
+Zoledronate,ZEST,same program,anchor,ratio,15.2529940315,8.98056926008,6.2724247714,0.411225806452
+Zoledronate,ZEST,same program,no_effect,ratio,15.2529940315,15.2529940315,0,0
+Zoledronate,ZEST,same program,empirical,ratio,15.2529940315,8.75394868369,6.49904534779,0.426083255155
+Zoledronate,ZEST,same program,primary,ratio,15.2529940315,8.75322865586,6.49976537561,0.426130460826
+Zoledronate,ZEST,same program,challenger,ratio,15.2529940315,8.75322865586,6.49976537561,0.426130460826
+Zoledronate,ZEST,other programs,anchor,ratio,12.3078877215,7.24656666752,5.06132105399,0.411225806452
+Zoledronate,ZEST,other programs,no_effect,ratio,12.3078877215,12.3078877215,0,0
+Zoledronate,ZEST,other programs,empirical,ratio,12.3078877215,7.06370285705,5.24418486446,0.426083255155
+Zoledronate,ZEST,other programs,primary,ratio,12.3078877215,7.06312185494,5.24476586657,0.426130460826
+Zoledronate,ZEST,other programs,challenger,ratio,12.3078877215,7.06312185494,5.24476586657,0.426130460826
+Zoledronate,ZEST,external,anchor,ratio,7.35266841284,4.3290614152,3.02360699764,0.411225806452
+Zoledronate,ZEST,external,no_effect,ratio,7.35266841284,7.35266841284,0,0
+Zoledronate,ZEST,external,empirical,ratio,7.35266841284,4.21981952143,3.13284889142,0.426083255155
+Zoledronate,ZEST,external,primary,ratio,7.35266841284,4.21947243378,3.13319597907,0.426130460826
+Zoledronate,ZEST,external,challenger,ratio,7.35266841284,4.21947243378,3.13319597907,0.426130460826
+Zoledronate,Reid 2018,same program,anchor,ratio,45.0645692811,26.5328554361,18.531713845,0.411225806452
+Zoledronate,Reid 2018,same program,no_effect,ratio,45.0645692811,45.0645692811,0,0
+Zoledronate,Reid 2018,same program,empirical,ratio,45.0645692811,25.8633109097,19.2012583714,0.426083255155
+Zoledronate,Reid 2018,same program,primary,ratio,45.0645692811,25.8611836064,19.2033856747,0.426130460826
+Zoledronate,Reid 2018,same program,challenger,ratio,45.0645692811,25.8611836064,19.2033856747,0.426130460826
+Zoledronate,Reid 2018,other programs,anchor,ratio,36.4710753133,21.4732279555,14.9978473579,0.411225806452
+Zoledronate,Reid 2018,other programs,no_effect,ratio,36.4710753133,36.4710753133,0,0
+Zoledronate,Reid 2018,other programs,empirical,ratio,36.4710753133,20.9313608248,15.5397144885,0.426083255155
+Zoledronate,Reid 2018,other programs,primary,ratio,36.4710753133,20.9296391832,15.5414361301,0.426130460826
+Zoledronate,Reid 2018,other programs,challenger,ratio,36.4710753133,20.9296391832,15.5414361301,0.426130460826
+Zoledronate,Reid 2018,external,anchor,ratio,21.8962175382,12.8919278228,9.00428971537,0.411225806452
+Zoledronate,Reid 2018,external,no_effect,ratio,21.8962175382,21.8962175382,0,0
+Zoledronate,Reid 2018,external,empirical,ratio,21.8962175382,12.5666058939,9.32961164423,0.426083255155
+Zoledronate,Reid 2018,external,primary,ratio,21.8962175382,12.5655722683,9.33064526989,0.426130460826
+Zoledronate,Reid 2018,external,challenger,ratio,21.8962175382,12.5655722683,9.33064526989,0.426130460826
+Zoledronate,HORIZON RFT,same program,anchor,ratio,15.2529940315,8.98056926008,6.2724247714,0.411225806452
+Zoledronate,HORIZON RFT,same program,no_effect,ratio,15.2529940315,15.2529940315,0,0
+Zoledronate,HORIZON RFT,same program,empirical,ratio,15.2529940315,8.75394868369,6.49904534779,0.426083255155
+Zoledronate,HORIZON RFT,same program,primary,ratio,15.2529940315,8.75322865586,6.49976537561,0.426130460826
+Zoledronate,HORIZON RFT,same program,challenger,ratio,15.2529940315,8.75322865586,6.49976537561,0.426130460826
+Zoledronate,HORIZON RFT,other programs,anchor,ratio,12.3078877215,7.24656666752,5.06132105399,0.411225806452
+Zoledronate,HORIZON RFT,other programs,no_effect,ratio,12.3078877215,12.3078877215,0,0
+Zoledronate,HORIZON RFT,other programs,empirical,ratio,12.3078877215,7.06370285705,5.24418486446,0.426083255155
+Zoledronate,HORIZON RFT,other programs,primary,ratio,12.3078877215,7.06312185494,5.24476586657,0.426130460826
+Zoledronate,HORIZON RFT,other programs,challenger,ratio,12.3078877215,7.06312185494,5.24476586657,0.426130460826
+Zoledronate,HORIZON RFT,external,anchor,ratio,7.35266841284,4.3290614152,3.02360699764,0.411225806452
+Zoledronate,HORIZON RFT,external,no_effect,ratio,7.35266841284,7.35266841284,0,0
+Zoledronate,HORIZON RFT,external,empirical,ratio,7.35266841284,4.21981952143,3.13284889142,0.426083255155
+Zoledronate,HORIZON RFT,external,primary,ratio,7.35266841284,4.21947243378,3.13319597907,0.426130460826
+Zoledronate,HORIZON RFT,external,challenger,ratio,7.35266841284,4.21947243378,3.13319597907,0.426130460826
+Ibandronate,BONE,same program,anchor,ratio,11.5911485774,6.80272108844,4.78842748901,0.413110698825
+Ibandronate,BONE,same program,no_effect,ratio,11.5911485774,11.5911485774,0,0
+Ibandronate,BONE,same program,empirical,ratio,11.5911485774,6.99870316081,4.59244541664,0.396202790945
+Ibandronate,BONE,same program,primary,ratio,11.5911485774,6.99874820334,4.59240037411,0.396198905003
+Ibandronate,BONE,same program,challenger,ratio,11.5911485774,6.99874820334,4.59240037411,0.396198905003
+Ibandronate,BONE,other programs,anchor,ratio,21.8905472637,12.8473279859,9.04321927776,0.413110698825
+Ibandronate,BONE,other programs,no_effect,ratio,21.8905472637,21.8905472637,0,0
+Ibandronate,BONE,other programs,empirical,ratio,21.8905472637,13.2174513425,8.67309592118,0.396202790945
+Ibandronate,BONE,other programs,primary,ratio,21.8905472637,13.2175364079,8.67301085578,0.396198905003
+Ibandronate,BONE,other programs,challenger,ratio,21.8905472637,13.2175364079,8.67301085578,0.396198905003
+Ibandronate,BONE,external,anchor,ratio,11.0087045571,6.46089092435,4.54781363274,0.413110698825
+Ibandronate,BONE,external,no_effect,ratio,11.0087045571,11.0087045571,0,0
+Ibandronate,BONE,external,empirical,ratio,11.0087045571,6.64702508689,4.36167947021,0.396202790945
+Ibandronate,BONE,external,primary,ratio,11.0087045571,6.64706786607,4.36163669102,0.396198905003
+Ibandronate,BONE,external,challenger,ratio,11.0087045571,6.64706786607,4.36163669102,0.396198905003
