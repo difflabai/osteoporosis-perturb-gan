@@ -12,6 +12,8 @@ In the three-year HIP trial, women aged 70–79 recruited for osteoporosis had h
 
 Using each cohort’s observed placebo risk, the model projected 14 and 22 hip fractures prevented per 1,000 over three years. HIP observed 13 and 9. An overlapping subgroup selected for low bone density and a prior vertebral fracture had 36 fewer hip fractures per 1,000. [Patient selection and fracture estimates](subgroups/README.md)
 
+In a Canadian propensity-matched cohort, assuming equal effects for weekly risedronate and alendronate beat the primary model’s hip-fracture projection in both groups of women. The model was closer for Ontario men. [External comparison of the two oral drugs](external/README.md)
+
 ## What fits in two review slots
 
 The table counts programs with at least one separate trial whose lower 95% benefit limit cleared zero. Each drug counts once. Each column selects two of four drugs using only the anchor data. Expected counts average ties uniformly. A program with several trials has more opportunities to qualify. [Trial-by-trial counts and all-trials criterion](programs.csv)
