@@ -1,0 +1,28 @@
+{
+  "trial": "STRIDE",
+  "primary": "Postoperative delirium",
+  "contrasts": [
+    {
+      "endpoint": "Postoperative delirium",
+      "events": [
+        34,
+        100,
+        39,
+        100
+      ],
+      "scale": "percentage_points",
+      "source": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2695519"
+    },
+    {
+      "endpoint": "One-year mortality",
+      "events": [
+        14,
+        100,
+        14,
+        100
+      ],
+      "scale": "percentage_points",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6435903/"
+    }
+  ]
+}

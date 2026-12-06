@@ -1,0 +1,25 @@
+key,study,method,covered,absolute_error,interval_score
+overall,D-Health diaries,zero,True,1.9751397041,4.1964215984
+Hip protector,Cameron 2001 unadjusted,zero,True,1.0700980034,4.1964215984
+overall,D-Health diaries,same,True,0.2835307951,6.3012173975
+Hip protector,Cameron 2001 unadjusted,same,False,3.6610770694,11.4059011038
+overall,D-Health diaries,half,True,0.8458044545,4.9942230407
+Hip protector,Cameron 2001 unadjusted,half,True,2.3655875364,4.9942230407
+overall,D-Health diaries,linear,True,2.8491591353,7.8609095624
+Hip protector,Cameron 2001 unadjusted,linear,True,3.5936714762,7.8609095624
+overall,D-Health diaries,empirical,False,4.5751395619,15.8930629820
+Hip protector,Cameron 2001 unadjusted,empirical,True,3.1308193049,7.4645831592
+overall,D-Health diaries,primary,False,4.2672224340,12.9565043976
+Hip protector,Cameron 2001 unadjusted,primary,True,3.1431092468,7.4289299856
+overall,D-Health diaries,challenger,False,4.2672224340,12.9565043976
+Hip protector,Cameron 2001 unadjusted,challenger,True,3.1431092468,7.4289299856
+overall,D-Health diaries,primary_with_fallback,True,0.2835307951,7.4289299856
+Hip protector,Cameron 2001 unadjusted,primary_with_fallback,True,3.1431092468,7.4289299856
+light sedation,STRIDE,zero,True,0.5995485491,4.1964215984
+light sedation,STRIDE,same,True,1.9248663945,6.3012173975
+light sedation,STRIDE,half,True,0.6626589227,4.9942230408
+light sedation,STRIDE,linear,True,1.9013838822,7.8609095624
+light sedation,STRIDE,empirical,True,1.4012551793,7.4645831592
+light sedation,STRIDE,primary,True,1.4383334692,7.4289299856
+light sedation,STRIDE,challenger,True,1.4383334692,7.4289299856
+light sedation,STRIDE,primary_with_fallback,True,1.4383334692,7.4289299856

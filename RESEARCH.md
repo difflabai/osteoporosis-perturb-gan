@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does lighter sedation during hip-fracture repair prevent delirium?
+
+In STRIDE, delirium occurred in **34/100** people assigned lighter propofol sedation and **39/100** assigned heavier sedation. The difference was five fewer cases per 100, compared with 21 fewer in the pilot. One-year mortality was 14/100 in each arm. [Trial evidence and model comparison](research/replication_intervals/README.md)
+
 ### Can resting pain identify who will hurt during rehabilitation after hip fracture?
 
 At the final strength-training session, **10 of 32 people reporting no pain at rest** had moderate or worse pain while exercising. The follow-up laboratory strength test detected a different burden from the actual training session. [Trial results and model comparison](research/symptom_assessment/README.md)
