@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does offering hip protectors prevent fractures in residential care?](research/forecast_support/README.md)
+
 [Can intermittent high-dose vitamin D prevent recurrent falls?](research/vitamin_d_transfer/README.md)
 
 [Does a faster mobility test after hip fracture identify independent walking?](research/meaningful_change/README.md)
