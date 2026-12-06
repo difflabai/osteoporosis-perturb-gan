@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can an early mobility test identify who needs reassessment after hip-fracture rehabilitation?
+
+When 35 of 70 hip-fracture rehabilitation participants could be reassessed, the original ParticleGAN forecast found **19 of 27 documented shortfalls**. Prioritizing worse earlier function found 19. The most accurate simple score forecast had a mean absolute error of 4.8 seconds, compared with 5.5 for ParticleGAN. [External validation and treatment outcomes](research/functional_transport/README.md)
+
 ### How much fracture-free time does zoledronic acid add after hip-fracture repair?
 
 Over 24 months, the published HORIZON curves give **14.5 additional days before a first new clinical fracture** with annual zoledronic acid compared with placebo. The separate mortality curve gives about 5.1 additional days alive. The fracture result and survival result overlap in time and cannot be added. [Trial curves and forecast results](research/event_free_time/README.md)
