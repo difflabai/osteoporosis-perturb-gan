@@ -1,0 +1,21 @@
+{
+  "index": "MORE",
+  "target": "RUTH",
+  "measure": "person",
+  "direction": -1,
+  "scale": 1000,
+  "unit": "fewer people with clinical vertebral fractures per 1,000 randomized over the trial",
+  "thresholds": [
+    5,
+    10,
+    15
+  ],
+  "active_events": 47,
+  "active_n": 2557,
+  "control_events": 81,
+  "control_n": 2576,
+  "target_control_events": 97,
+  "target_control_n": 5057,
+  "index_source": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/211433",
+  "target_source": "https://doi.org/10.1056/NEJMoa062462"
+}
