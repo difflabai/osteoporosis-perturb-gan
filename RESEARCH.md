@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does the RNA shortlist suppress osteosarcoma cell abundance?
+
+The structure ranked under sodium gluconate differs from the registered drug. On 358 held-out compounds, ALZ v17 detected 3 of 11 large osteosarcoma abundance drops. The direct other-tissue median detected 10. [Study and reproduction](research/molecular_counterscreen/README.md)
+
 ### How much fracture protection persists when zoledronate replaces denosumab?
 
 After a zoledronate switch, three of 76 had a documented vertebral fracture versus none of 25 continuing denosumab. The trial could not exclude 10 additional fractures per 100. A duration-only follow-up rule would miss five of 11 substantial lumbar BMD losses. [Study and reproduction](research/medication_reduction/README.md)
@@ -107,7 +111,7 @@ The table shows the first three candidates in the longer confirmation, ordered b
 | Confirmation order | Candidate | What determines the next decision |
 | --- | --- | --- |
 | 1 | Technetium Tc-99m medronate | Ranked first in three settings and sixth in one. It is a diagnostic bone-imaging agent. Its registry representation includes disconnected fragments. The missed top-three criterion keeps it out of the assay shortlist. |
-| 2 | Sodium gluconate | Worst rank 7 and as few as two wins over untreated. Its injectable and irrigation listings require formulation-specific interpretation. |
+| 2 | Sodium gluconate | The historical rank used a structure with a different molecular formula from registered sodium gluconate. Withhold attribution to the marketed drug. [Structure audit](research/molecular_counterscreen/README.md) |
 | 3 | Carboplatin | Worst rank 7 and as few as three wins over untreated. The structure representation and cell toxicity complicate the interpretation of an RNA shift. |
 
 ### Clinical references and other candidate classes

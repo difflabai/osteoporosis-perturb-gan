@@ -1,0 +1,28 @@
+name,group,stage,catalog_parent,status,sample,prism_parent,prism_name,lines_measured,log2_abundance
+butoconazole,lead,primary,SWLMUYACZKCSHZ-UHFFFAOYSA-N,same full parent,BRD-A16665823-001-02-0::2.5::HTS,SWLMUYACZKCSHZ-UHFFFAOYSA-N,butoconazole,5,0.178743515617
+alpelisib,lead,primary,STUWGJZDJHPWGZ-LBPRGKRZSA-N,same full parent,BRD-K54997624-001-06-0::2.5::HTS,STUWGJZDJHPWGZ-LBPRGKRZSA-N,alpelisib,5,-0.148619647369
+cobimetinib,lead,primary,BSMCAPRUBJMWDF-KRWDZBQOSA-N,same full parent,BRD-K03390685-001-01-7::2.5::HTS,BSMCAPRUBJMWDF-KRWDZBQOSA-N,cobimetinib,5,0.541428688487
+carboplatin,lead,primary,,parent identity unresolved,BRD-K90947825-001-02-7::2.5::HTS,YAYRGNWWLMLWJE-UHFFFAOYSA-L,carboplatin,5,-0.147091675062
+technetium tc-99m medronate,lead,primary,,no exact name at dose,,,,,
+sodium gluconate,lead,primary,AEMOLEFTQBMNLQ-WAXACMCWSA-N,parent identity unresolved,BRD-M54096567-001-01-9::2.5::HTS,,sodium-gluconate,5,0.219775031931
+amcinonide,comparison,primary,ILKJAFIWWBXGDU-MOGDOJJUSA-N,different full parent,BRD-A36010170-001-04-0::2.5::HTS,ILKJAFIWWBXGDU-ZYDCGBIBSA-N,amcinonide,5,-0.205400349119
+octocrylene,comparison,primary,FMJSMJQBSVNSBF-UHFFFAOYSA-N,different full parent,BRD-K39023557-001-01-7::2.5::HTS,FMJSMJQBSVNSBF-LJQANCHMSA-N,octocrylene,5,-0.109297959687
+axitinib,comparison,primary,RITAVMQDGBJQJZ-FMIVXFBMSA-N,same full parent,BRD-K29905972-001-06-3::2.5::HTS,RITAVMQDGBJQJZ-FMIVXFBMSA-N,axitinib,5,-1.39602558152
+gadoteridol,comparison,primary,,no exact name at dose,,,,,
+tipiracil,comparison,primary,QQHMKNYGKVVGCZ-UHFFFAOYSA-N,same full parent,BRD-K11973162-003-01-8::2.5::HTS,QQHMKNYGKVVGCZ-UHFFFAOYSA-N,tipiracil,5,-1.24471008908
+trifluridine,comparison,primary,VSQQQLOSPVPRAZ-RRKCRQDMSA-N,same full parent,BRD-K03243820-001-25-3::2.5::HTS,VSQQQLOSPVPRAZ-RRKCRQDMSA-N,trifluridine,5,0.223725933729
+butoconazole,lead,secondary,SWLMUYACZKCSHZ-UHFFFAOYSA-N,no exact name at dose,,,,,
+alpelisib,lead,secondary,STUWGJZDJHPWGZ-LBPRGKRZSA-N,same full parent,BRD-K54997624-001-06-0::2.5::MTS010::PROS002_PR500,STUWGJZDJHPWGZ-LBPRGKRZSA-N,alpelisib,5,0.0179003561285
+alpelisib,lead,secondary,STUWGJZDJHPWGZ-LBPRGKRZSA-N,same full parent,BRD-K54997624-001-06-0::2.5::HTS002,STUWGJZDJHPWGZ-LBPRGKRZSA-N,alpelisib,4,-1.24311210703
+cobimetinib,lead,secondary,BSMCAPRUBJMWDF-KRWDZBQOSA-N,same full parent,BRD-K03390685-001-01-7::2.5::MTS010::PROS001_PR500,BSMCAPRUBJMWDF-KRWDZBQOSA-N,cobimetinib,5,0.246207325521
+cobimetinib,lead,secondary,BSMCAPRUBJMWDF-KRWDZBQOSA-N,same full parent,BRD-K03390685-001-01-7::2.5::HTS002,BSMCAPRUBJMWDF-KRWDZBQOSA-N,cobimetinib,4,-1.82562069029
+carboplatin,lead,secondary,,parent identity unresolved,BRD-K90947825-001-02-7::2.5::HTS002,YAYRGNWWLMLWJE-UHFFFAOYSA-L,carboplatin,4,-1.58586334626
+technetium tc-99m medronate,lead,secondary,,no exact name at dose,,,,,
+sodium gluconate,lead,secondary,AEMOLEFTQBMNLQ-WAXACMCWSA-N,no exact name at dose,,,,,
+amcinonide,comparison,secondary,ILKJAFIWWBXGDU-MOGDOJJUSA-N,no exact name at dose,,,,,
+octocrylene,comparison,secondary,FMJSMJQBSVNSBF-UHFFFAOYSA-N,no exact name at dose,,,,,
+axitinib,comparison,secondary,RITAVMQDGBJQJZ-FMIVXFBMSA-N,same full parent,BRD-K29905972-001-06-3::2.5::MTS010::PROS001_PR500,RITAVMQDGBJQJZ-FMIVXFBMSA-N,axitinib,5,-0.0246151088906
+axitinib,comparison,secondary,RITAVMQDGBJQJZ-FMIVXFBMSA-N,same full parent,BRD-K29905972-001-06-3::2.5::HTS002,RITAVMQDGBJQJZ-FMIVXFBMSA-N,axitinib,5,-1.35755310563
+gadoteridol,comparison,secondary,,no exact name at dose,,,,,
+tipiracil,comparison,secondary,QQHMKNYGKVVGCZ-UHFFFAOYSA-N,same full parent,BRD-K11973162-003-01-8::2.5::HTS002,QQHMKNYGKVVGCZ-UHFFFAOYSA-N,tipiracil,5,-2.00094218226
+trifluridine,comparison,secondary,VSQQQLOSPVPRAZ-RRKCRQDMSA-N,no exact name at dose,,,,,

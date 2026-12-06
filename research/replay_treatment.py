@@ -81,6 +81,17 @@ STUDIES = {
         ["forecasts.csv", "scored_trials.csv", "clinical_effects.csv", "scores.json"],
     ),
     "participant_outcomes": ([["check.py"], ["reproduce.py"]], ["scores.json"]),
+    "molecular_counterscreen": (
+        [["model.py", "freeze"], ["score.py"]],
+        [
+            "forecasts.csv",
+            "scored.csv",
+            "comparison.csv",
+            "decision.json",
+            "panel.csv",
+            "secondary_scores.csv",
+        ],
+    ),
     "medication_reduction": (
         [["forecast.py", "freeze"], ["score.py"], ["clinical.py"], ["additional.py"]],
         [
