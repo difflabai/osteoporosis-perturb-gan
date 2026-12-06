@@ -1,0 +1,10 @@
+trial,category,active_n,control_n,active_count,control_count,active_at_or_above,control_at_or_above,difference_at_or_above
+HORIZON PFT,hip_fracture,3875,3861,52,88,1,1,0
+HORIZON PFT,other_clinical_fracture_only,3875,3861,256,368,0.98658064516129,0.977207977207977,0.00937266795331304
+HORIZON PFT,no_recorded_clinical_fracture,3875,3861,3567,3405,0.920516129032258,0.881895881895882,0.0386202471363762
+HORIZON RFT,hip_fracture,1065,1062,23,33,1,1,0
+HORIZON RFT,other_clinical_fracture_only,1065,1062,69,106,0.978403755868545,0.968926553672316,0.00947720219622816
+HORIZON RFT,no_recorded_clinical_fracture,1065,1062,973,923,0.913615023474178,0.869114877589454,0.0445001458847246
+Reid 2018,hip_fracture,1000,1000,8,12,1,1,0
+Reid 2018,other_clinical_fracture_only,1000,1000,155,202,0.992,0.988,0.004
+Reid 2018,no_recorded_clinical_fracture,1000,1000,837,786,0.837,0.786,0.0509999999999999

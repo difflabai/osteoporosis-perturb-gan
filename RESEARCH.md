@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much does zoledronic acid reduce the burden of fracture?
+
+After hip-fracture repair, 92 of 1,065 patients assigned zoledronic acid and 139 of 1,062 assigned placebo had another clinical fracture during follow-up. The two-year time-to-event estimates were 8.6% and 13.9%. Preventing further fracture has stronger support here than any claim of recovering lost mobility. [Ordered outcomes and external validation](research/ordinal_benefit/README.md)
+
 ### How often did hip-fracture prevention replicate for the same bisphosphonate?
 
 Hip fractures were uncommon in several trials. None of the four bisphosphonate programs met the two-trial hip-specific test after adjustment across drugs. Direct randomized evidence supports clinically important fracture prevention in particular settings, including zoledronic acid after a recent hip fracture. [Replication evidence and forecast accuracy](research/replicated_benefit/README.md)
