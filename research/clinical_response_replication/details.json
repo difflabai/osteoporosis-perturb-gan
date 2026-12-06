@@ -1,0 +1,38 @@
+[
+  {
+    "cohort": 0,
+    "vertebral_fractures_averted_per_100_with_films": {
+      "first": 7.074836399359858,
+      "beyond_first": 9.029065192016184,
+      "all": 16.10390159137604
+    },
+    "multiple_vertebral_risk_difference_and_95ci": [
+      -0.04360782325320995,
+      -0.05934165963802241,
+      -0.029928065865379147
+    ],
+    "any_clinical_risk_difference_and_95ci": [
+      -0.046081724450156264,
+      -0.0779284498392136,
+      -0.014248321053625675
+    ]
+  },
+  {
+    "cohort": 1,
+    "vertebral_fractures_averted_per_100_with_films": {
+      "first": 1.6649935200188937,
+      "beyond_first": 0.33515206597526587,
+      "all": 2.0001455859941593
+    },
+    "multiple_vertebral_risk_difference_and_95ci": [
+      -0.0028700570102581954,
+      -0.00706736212384328,
+      0.0008848761402140437
+    ],
+    "any_clinical_risk_difference_and_95ci": [
+      -0.017812705929884667,
+      -0.03774713376647017,
+      0.002116204287267158
+    ]
+  }
+]

@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much fracture prevention with alendronate transfers across baseline fracture risk?
+
+Alendronate prevented about seven people per 100 from having a new radiographic vertebral fracture in women with a baseline vertebral fracture and about two per 100 in women without one. Preventing repeat fractures accounted for much of the burden reduction in the higher-risk cohort. The two ParticleGAN settings produced identical fitted tensors at each seed, and a simple method predicted the treated rate more accurately in each direction. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
+
 ### Does teriparatide help people regain walking after femoral neck fracture fixation?
 
 Prefracture walking returned in 49/73 versus 43/74 assessed at one year. Exactly 46 participants in each arm met the four-part healing endpoint. The walking difference remains uncertain after sampling error. [Treatment evidence and held-out test](research/outcome_overlap/README.md)
