@@ -1,0 +1,43 @@
+panel,key,study,method,observed,eligible,audit_error,returned_error,fallback_error
+holdout,Alendronate,Alendronate,zero,0.6323362596,True,0.6323362596,0.6323362596,0.6323362596
+holdout,Alendronate,Alendronate,same,0.6323362596,True,1.3042034346,1.3042034346,1.3042034346
+holdout,Alendronate,Alendronate,half,0.6323362596,True,0.3359335875,0.3359335875,0.3359335875
+holdout,Alendronate,Alendronate,linear,0.6323362596,True,1.6686369827,1.6686369827,1.6686369827
+holdout,Alendronate,Alendronate,empirical,0.6323362596,True,1.2088337866,1.2088337866,1.2088337866
+holdout,Alendronate,Alendronate,primary,0.6323362596,True,1.2665329114,1.2665329114,1.2665329114
+holdout,Alendronate,Alendronate,challenger,0.6323362596,True,1.2665329114,1.2665329114,1.2665329114
+holdout,Risedronate,Risedronate,zero,0.7130553581,True,0.7130553581,0.7130553581,0.7130553581
+holdout,Risedronate,Risedronate,same,0.7130553581,True,0.1417215104,0.1417215104,0.1417215104
+holdout,Risedronate,Risedronate,half,0.7130553581,True,0.4273884343,0.4273884343,0.4273884343
+holdout,Risedronate,Risedronate,linear,0.7130553581,True,1.1235583895,1.1235583895,1.1235583895
+holdout,Risedronate,Risedronate,empirical,0.7130553581,True,1.4861741928,1.4861741928,1.4861741928
+holdout,Risedronate,Risedronate,primary,0.7130553581,True,1.3037852296,1.3037852296,1.3037852296
+holdout,Risedronate,Risedronate,challenger,0.7130553581,True,1.3037852296,1.3037852296,1.3037852296
+holdout,Zoledronate,Zoledronate,zero,2.0982107992,True,2.0982107992,2.0982107992,2.0982107992
+holdout,Zoledronate,Zoledronate,same,2.0982107992,True,0.9561514043,0.9561514043,0.9561514043
+holdout,Zoledronate,Zoledronate,half,2.0982107992,True,0.5710296975,0.5710296975,0.5710296975
+holdout,Zoledronate,Zoledronate,linear,2.0982107992,True,0.5829772634,0.5829772634,0.5829772634
+holdout,Zoledronate,Zoledronate,empirical,2.0982107992,True,0.9043933181,0.9043933181,0.9043933181
+holdout,Zoledronate,Zoledronate,primary,2.0982107992,True,0.4742650856,0.4742650856,0.4742650856
+holdout,Zoledronate,Zoledronate,challenger,2.0982107992,True,0.4742650856,0.4742650856,0.4742650856
+holdout,Ibandronate,Ibandronate,zero,-1.8436143420,True,1.8436143420,1.8436143420,1.8436143420
+holdout,Ibandronate,Ibandronate,same,-1.8436143420,True,3.1506086988,3.1506086988,3.1506086988
+holdout,Ibandronate,Ibandronate,half,-1.8436143420,True,2.4971115204,2.4971115204,2.4971115204
+holdout,Ibandronate,Ibandronate,linear,-1.8436143420,True,3.9304547812,3.9304547812,3.9304547812
+holdout,Ibandronate,Ibandronate,empirical,-1.8436143420,True,3.7322915796,3.7322915796,3.7322915796
+holdout,Ibandronate,Ibandronate,primary,-1.8436143420,True,3.7144649928,3.7144649928,3.7144649928
+holdout,Ibandronate,Ibandronate,challenger,-1.8436143420,True,3.7144649928,3.7144649928,3.7144649928
+supplement,overall,D-Health diaries,zero,-1.9751397041,False,1.9751397041,,0.2835307950
+supplement,overall,D-Health diaries,same,-1.9751397041,False,0.2835307950,,0.2835307950
+supplement,overall,D-Health diaries,half,-1.9751397041,False,0.8458044546,,0.2835307950
+supplement,overall,D-Health diaries,linear,-1.9751397041,False,2.8491591353,,0.2835307950
+supplement,overall,D-Health diaries,empirical,-1.9751397041,False,4.5751395619,,0.2835307950
+supplement,overall,D-Health diaries,primary,-1.9751397041,False,4.2672224341,,0.2835307950
+supplement,overall,D-Health diaries,challenger,-1.9751397041,False,4.2672224341,,0.2835307950
+clinical,Hip protector,Cameron 2001 unadjusted,zero,-1.0700980034,True,1.0700980034,1.0700980034,1.0700980034
+clinical,Hip protector,Cameron 2001 unadjusted,same,-1.0700980034,True,3.6610770694,3.6610770694,3.6610770694
+clinical,Hip protector,Cameron 2001 unadjusted,half,-1.0700980034,True,2.3655875364,2.3655875364,2.3655875364
+clinical,Hip protector,Cameron 2001 unadjusted,linear,-1.0700980034,True,3.5936714762,3.5936714762,3.5936714762
+clinical,Hip protector,Cameron 2001 unadjusted,empirical,-1.0700980034,True,3.1308193049,3.1308193049,3.1308193049
+clinical,Hip protector,Cameron 2001 unadjusted,primary,-1.0700980034,True,3.1431092469,3.1431092469,3.1431092469
+clinical,Hip protector,Cameron 2001 unadjusted,challenger,-1.0700980034,True,3.1431092469,3.1431092469,3.1431092469
