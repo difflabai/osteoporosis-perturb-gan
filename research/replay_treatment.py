@@ -34,6 +34,10 @@ STUDIES = {
             "destinations.csv",
         ],
     ),
+    "recovery_targets": (
+        [["evaluate.py"]],
+        ["recovery.csv", "priority.csv", "priority_overlap.csv", "allocation.csv"],
+    ),
     "ordinal_benefit": (
         [
             ["forecast.py"],

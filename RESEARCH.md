@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Who regains basic mobility and goes home after hip-fracture surgery?
+
+In the 90-person trial, 9/45 with extra knee extensions and 4/45 with usual therapy recovered basic mobility and returned home by day seven. By discharge the counts were 36/45 and 33/45. Both differences were uncertain. Two separate randomized trials suggest a more promising approach for early recovery through more frequent supervised practice of functional tasks. [Clinical analysis and model comparison](research/recovery_targets/README.md)
+
 ### Does extra strength training restore independent mobility sooner after hip fracture?
 
 After hip-fracture surgery, 33 of 45 patients in each randomized arm achieved documented mobility independence by day seven. Adding knee-extension training to standard physiotherapy had an uncertain effect in patients who began dependent. Targeting the extra sessions by predicted risk showed no clear advantage. [Participant analysis and sources](research/activity_outcomes/README.md)
