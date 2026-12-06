@@ -1,0 +1,64 @@
+{
+  "treated_events": 132,
+  "source_randomized": [
+    30,
+    30
+  ],
+  "target_randomized": [
+    1487,
+    1483
+  ],
+  "secondary": [
+    {
+      "outcome": "HIP ATTACK, death by 90 days",
+      "treated": [
+        140,
+        1487
+      ],
+      "control": [
+        154,
+        1483
+      ],
+      "direction": -1,
+      "randomized": [
+        1487,
+        1483
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32050090/"
+    },
+    {
+      "outcome": "HIP ATTACK, major complication or death by 90 days",
+      "treated": [
+        321,
+        1487
+      ],
+      "control": [
+        331,
+        1483
+      ],
+      "direction": -1,
+      "randomized": [
+        1487,
+        1483
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32050090/"
+    },
+    {
+      "outcome": "HIP ATTACK, 90-day death in post-hoc elevated troponin subgroup",
+      "treated": [
+        17,
+        163
+      ],
+      "control": [
+        36,
+        159
+      ],
+      "direction": -1,
+      "randomized": [
+        163,
+        159
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39052767/"
+    }
+  ]
+}

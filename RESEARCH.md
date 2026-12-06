@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does accelerating hip-fracture surgery reduce delirium or mortality?
+
+In HIP ATTACK, surgery at a median of 6 hours after diagnosis versus 24 hours led to 2.9 fewer delirium cases per 100 by day seven (95% CI 0.7 to 5.1). Ninety-day mortality and major complications were similar between groups. [Trial evidence and forecast comparison](research/baseline_risk_transfer/README.md)
+
 ### Does extra knee-extension training improve recovery after hip fracture?
 
 Adding knee-extension training to usual physiotherapy produced a larger average gain in the fractured-to-other-leg strength ratio. Independent mobility by day seven occurred in 33 of 45 people in each group. [Trial evidence and model comparison](research/prognostic_adjustment/README.md)
