@@ -1,0 +1,11 @@
+panel,method,programs,mean_crps,mean_absolute_median_error,coverage80
+historical,unchanged,4,0.663976207512,0.995356452998,0.75
+historical,empirical,4,0.948290504619,1.26801216045,0.5
+historical,predictive_t,4,0.908380046226,1.34909219836,0.5
+historical,primary,4,0.987198488425,1.30785122553,0.25
+historical,challenger,4,0.962730606619,1.20950860634,0.5
+clinical,unchanged,1,0.866713381423,1.34891520453,0
+clinical,empirical,1,1.25695473124,1.62157091198,0
+clinical,predictive_t,1,1.17141063562,1.70265094989,0
+clinical,primary,1,1.30472799129,1.66140997706,0
+clinical,challenger,1,1.27903381628,1.56306735787,0

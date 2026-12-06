@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does starting with teriparatide prevent further vertebral fractures?
+
+Starting once-weekly teriparatide and then switching to alendronate reduced the rate of new vertebral fractures on imaging over 120 weeks versus continuous alendronate. JOINT-05 had more discontinuations and fewer evaluable radiographs with teriparatide. ParticleGAN overestimated the reduction in the fraction of people with a fracture. [Trials and forecast comparison](research/confirmation_drift/README.md)
+
 ### Who regains basic mobility and goes home after hip-fracture surgery?
 
 In the 90-person trial, 9/45 with extra knee extensions and 4/45 with usual therapy recovered basic mobility and returned home by day seven. By discharge the counts were 36/45 and 33/45. Both differences were uncertain. Two separate randomized trials suggest a more promising approach for early recovery through more frequent supervised practice of functional tasks. [Clinical analysis and model comparison](research/recovery_targets/README.md)
