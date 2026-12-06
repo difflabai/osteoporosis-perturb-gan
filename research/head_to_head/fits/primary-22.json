@@ -1,0 +1,47 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 22,
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": -0.5177334978553714,
+  "scale": 0.5908005290370607,
+  "conditions": [
+    "BP",
+    "DMAB",
+    "PTHR",
+    "SERM"
+  ],
+  "fit_studies_by_condition": {
+    "BP": 18,
+    "DMAB": 2,
+    "PTHR": 3,
+    "Romo": 1,
+    "SERM": 6
+  },
+  "development_sha256": "ebf265f53fb579d179157c478125eb285bacf688646a6dcba39fc5ae293e5c0b",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 0.39060822462678135,
+    "1000": 0.3761937263452132,
+    "3000": 0.4015786289293128
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "BP": -0.7212013725824629,
+    "DMAB": -0.902568197145419,
+    "PTHR": -1.1940672634074065,
+    "SERM": -0.6180747211045402
+  }
+}

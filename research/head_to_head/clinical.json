@@ -1,0 +1,27 @@
+{
+  "common_effect_crude_rr": [
+    0.4586888521171954,
+    0.3252660642864961,
+    0.6468411130380722
+  ],
+  "Hadji_acceptable_radiographs_sensitivity": {
+    "difference": -0.05632293038498055,
+    "lower95": -0.10013139912101736,
+    "upper95": -0.014130198527138857
+  },
+  "Hadji_AE_discontinuation": {
+    "difference": 0.017222222222222222,
+    "lower95": -0.02524136460743342,
+    "upper95": 0.059693093047725396
+  },
+  "Hadji_six_month_back_pain_responder_percent": [
+    59,
+    57
+  ],
+  "VERO_randomized_per_group": 680,
+  "VERO_extra_active_minus_control_unobserved_events_to_equalize_counts": 36,
+  "VERO_missing_imaging_worst_best_rd": [
+    -0.2691176470588235,
+    0.18823529411764706
+  ]
+}

@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does teriparatide prevent more vertebral fractures than risedronate?
+
+Daily teriparatide reduced new radiographic vertebral fractures relative to weekly risedronate in two trials of postmenopausal women with established vertebral fractures. The observed absolute differences were 50 and 66 fewer per 1,000 over 18 and 24 months. A simple model fitted to placebo trials predicted the relative effects more accurately than ParticleGAN. [Head-to-head trials and forecasts](research/head_to_head/README.md)
+
 ### What fracture benefit can a patient on an aromatase inhibitor expect?
 
 ABCSG-18 estimated 5.0% versus 9.6% three-year clinical fracture risk on denosumab versus placebo. The fracture advantage of immediate over delayed zoledronic acid remained uncertain. The calibrated ParticleGAN estimated the wrong direction for the Z-FAST source contrast. [Treatment benefit and model readout](research/event_readout/README.md)
