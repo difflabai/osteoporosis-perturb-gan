@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can baseline independence guide selection for robotic walking after hip fracture?
+
+The available records cannot support that selection. Only one of ten SWalker recipients entered with a Barthel Index above 30. Each training fold had zero or one recipient above the cutoff. Both fits therefore pooled baseline groups. Allocation was nonrandomized. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+
 ### Does robot-assisted walking after hip fracture lead to independence from walking aids?
 
 In the nonrandomized SWalker cohort, 9/10 people in robotic rehabilitation and 18/24 in conventional rehabilitation recovered some walking. None of the 10 SWalker participants and 2 of 24 controls recovered walking without a recorded aid. Adjusting for age and initial function left a 4.5-point Barthel Index difference with a wide 95% interval (−8.1 to 17.0). [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)

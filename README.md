@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Can baseline independence guide selection for robotic walking after hip fracture?](research/conditioned_benefit/README.md)
+
 [Does robot-assisted walking after hip fracture lead to independence from walking aids?](research/baseline_prognosis/README.md)
 
 [How much does zoledronic acid reduce vertebral fractures in men?](research/program_transfer/README.md)
