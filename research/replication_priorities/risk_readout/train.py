@@ -110,6 +110,17 @@ def fit(spec, variant, seed, totals, events):
         return readouts(model, len(totals), seed, spec)
 
 
+def load_formulation():
+    spec = json.loads(SPEC_FILE.read_text())
+    if hashlib.sha256(SPEC_FILE.read_bytes()).hexdigest() != ALZ_SPEC_SHA256:
+        raise ValueError(
+            "The stored formulation differs from the reference ALZ formulation"
+        )
+    if version("particlegan") != spec["release"]:
+        raise RuntimeError(f"Install ParticleGAN {spec['release']} before training")
+    return spec
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -119,13 +130,7 @@ def main():
         "--check-pypi", action="store_true", help="Verify the current wheel and exit"
     )
     args = parser.parse_args()
-    spec = json.loads(SPEC_FILE.read_text())
-    if hashlib.sha256(SPEC_FILE.read_bytes()).hexdigest() != ALZ_SPEC_SHA256:
-        raise ValueError(
-            "The stored formulation differs from the reference ALZ formulation"
-        )
-    if version("particlegan") != spec["release"]:
-        raise RuntimeError(f"Install ParticleGAN {spec['release']} before training")
+    spec = load_formulation()
     if args.check_pypi:
         check_pypi(spec)
         print(f"Verified ParticleGAN {spec['release']} against the latest PyPI wheel")
