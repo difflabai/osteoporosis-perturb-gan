@@ -36,6 +36,24 @@ STUDIES = {
         [["score.py"], ["diagnose.py"]],
         ["predictions.csv", "errors.csv", "baseline_risk.csv"],
     ),
+    "clinical_decision_transfer": (
+        [
+            ["policy.py", "freeze"],
+            ["policy.py", "score"],
+            ["clinical.py"],
+            ["readout.py"],
+        ],
+        [
+            "source_estimates.csv",
+            "frozen_rules.csv",
+            "policy_values.csv",
+            "direct_effects.csv",
+            "clinical_details.json",
+            "effect_transfer.csv",
+            "uniform_comparisons.csv",
+            "readout.csv",
+        ],
+    ),
     "benefit_harm_transfer": (
         [
             ["pair_trials.py"],

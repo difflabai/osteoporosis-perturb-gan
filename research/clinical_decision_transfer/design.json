@@ -1,0 +1,32 @@
+{
+  "title": "Does an older osteopenia trial identify how often to give zoledronate in early postmenopause?",
+  "orientation": -1,
+  "thresholds": [
+    0,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "primary_threshold": 0.02,
+  "stratum_sizes": {
+    "all": 1054
+  },
+  "actions": [
+    {
+      "name": "placebo",
+      "source_arm": "placebo",
+      "burden": 0
+    },
+    {
+      "name": "one_infusion",
+      "source_arm": "zoledronate",
+      "burden": 1
+    },
+    {
+      "name": "two_infusions",
+      "source_arm": "zoledronate",
+      "burden": 2
+    }
+  ]
+}

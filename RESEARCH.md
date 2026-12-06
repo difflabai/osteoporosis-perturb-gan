@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much fracture prevention does a second zoledronate infusion add?
+
+An independent ten-year trial found 80 fewer women with a fragility fracture per 1,000 assigned two infusions versus placebo. The incremental estimate for a second infusion was 21 fewer per 1,000, with an interval from 40 more to 81 fewer. [Randomized treatment decisions](research/clinical_decision_transfer/README.md)
+
 ### Fracture prevention and cardiovascular risk with romosozumab
 
 Against alendronate, ARCH recorded 15 fewer clinical fractures and 9 additional major cardiovascular events per 1,000 in year one. The earlier placebo-controlled result did not capture the cardiovascular difference. [Trial evidence and forecasts](research/benefit_harm_transfer/README.md)
