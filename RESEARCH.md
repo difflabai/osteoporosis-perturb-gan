@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Did inviting older women to fracture-risk screening prevent hip fractures?
+
+In the Danish ROSE trial, 534 women assigned to screening and 532 assigned to usual care had a hip fracture over five years. The zero-effect forecast was closest. Differences among women who attended a scan cannot establish the benefit of mailing the offer. [Trial counts and model comparisons](research/prevention_offers/README.md)
+
 ### Did oral clodronate prevent hip fractures in older community-dwelling women?
 
 In a three-year community trial, 56 women on clodronate and 58 on placebo sustained a hip fracture. ParticleGAN forecast a 41% relative reduction. The trial found a lower incidence of any clinical fracture, while its hip-specific estimate remained uncertain. [External drug-program test](research/external_program/README.md)
