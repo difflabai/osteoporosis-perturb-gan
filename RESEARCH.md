@@ -10,7 +10,7 @@ Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-ce
 
 ### How much fracture prevention with alendronate transfers across baseline fracture risk?
 
-Alendronate prevented about seven people per 100 from having a new radiographic vertebral fracture in women with a baseline vertebral fracture and about two per 100 in women without one. Preventing repeat fractures accounted for much of the burden reduction in the higher-risk cohort. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
+Alendronate prevented about seven people per 100 from having a new radiographic vertebral fracture in women with a baseline vertebral fracture and about two per 100 in women without one. Preventing repeat fractures accounted for much of the burden reduction in the higher-risk cohort. The two ParticleGAN settings produced identical fitted tensors at each seed, and a simple method predicted the treated rate more accurately in each direction. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
 
 ### Does teriparatide help people regain walking after femoral neck fracture fixation?
 
