@@ -14,6 +14,18 @@ from verify_formulation import verify
 RESEARCH = Path(__file__).resolve().parent
 # Each entry specifies the replay commands and the result files they must recreate.
 STUDIES = {
+    "calibrated_combination": (
+        [["calibrate.py"], ["validate.py", "freeze"], ["validate.py", "score"]],
+        [
+            "calibration.csv",
+            "whi/draws.csv",
+            "whi/source_checks.csv",
+            "whi/frozen.csv",
+            "whi/scores.csv",
+            "whi/matched.csv",
+            "whi/contrasts.csv",
+        ],
+    ),
     "combination": (
         [["forecast.py"], ["score.py"], ["thresholds.py"], ["replicate.py"]],
         [
