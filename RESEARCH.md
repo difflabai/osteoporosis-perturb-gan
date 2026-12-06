@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How well does preventing clinical fractures predict a second hip fracture?
+
+After hip-fracture repair, annual zoledronic acid reduced the estimated two-year risk of any new clinical fracture from 13.9% to 8.6%. The hip-specific hazard ratio was 0.70 (95% CI 0.41 to 1.19). This trial supports secondary fracture prevention and leaves the size of protection against another hip fracture uncertain. [Trial outcomes and external forecasts](research/severe_outcomes/README.md)
+
 ### Did intermittent vitamin D prevent a first fracture across community trials?
 
 The UK four-monthly vitamin D trial reported fewer first fractures. The larger Australian D-Health trial found little absolute difference over five years with monthly supplementation. Its crude 95% interval included both a small benefit and a small harm. [Randomized outcomes and rare-event forecasts](research/event_enrichment/README.md)
