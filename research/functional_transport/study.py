@@ -9,7 +9,11 @@ def read_source(path):
 
 def read_target(path, outcomes):
     fields = ["TUG_T2", "FAC_T2"] if outcomes else ["Intervention", "TUG_T1"]
-    d = pd.read_excel(path, usecols=["Participant code", *fields]).dropna(subset=["Participant code"]).set_index("Participant code")
+    d = (
+        pd.read_excel(path, usecols=["Participant code", *fields])
+        .dropna(subset=["Participant code"])
+        .set_index("Participant code")
+    )
     if outcomes:
-        return d.rename(columns={"TUG_T2":"later", "FAC_T2":"ambulation"})
-    return d.rename(columns={"Intervention":"arm", "TUG_T1":"earlier"})
+        return d.rename(columns={"TUG_T2": "later", "FAC_T2": "ambulation"})
+    return d.rename(columns={"Intervention": "arm", "TUG_T1": "earlier"})
