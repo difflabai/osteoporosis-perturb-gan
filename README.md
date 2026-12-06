@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[How much independence did people regain with comparison care after hip fracture?](research/historical_controls/README.md)
+
 [Does adaptability treadmill training increase independent walking after hip fracture?](research/active_rehabilitation/README.md)
 
 [Can baseline independence guide selection for robotic walking after hip fracture?](research/conditioned_benefit/README.md)

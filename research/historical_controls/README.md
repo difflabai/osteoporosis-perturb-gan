@@ -1,0 +1,25 @@
+# How much independence did people regain with comparison care after hip fracture?
+
+A Córdoba pilot randomized 35 people before discharge after a fragility hip fracture. Sixteen received an additional home walking and sit-to-stand program tailored to baseline walking capacity. Nineteen received optimized medical treatment and advice to stay active, with additional rehabilitation as clinically needed. At three months, the published gains were **12 versus 7 Barthel points**, a five-point difference (P = .046). At the six-month assessment the gains were 13 versus 9, a four-point difference (P = .087). Baseline means differed by five points, so follow-up means alone would overstate the difference in improvement. The trial used multiple imputation. It screened 524 people for 35 randomized places. [Primary trial, Tables 3 and 4](https://doi.org/10.1038/s41598-026-55826-w)
+
+The earlier SWalker cohort contained 24 nursing-home controls receiving conventional rehabilitation. Their Barthel score increased by 3.33 points on average. When baseline weights matched the newer controls’ reported mean of 66 and SD of 11, ParticleGAN predicted only **3.90–3.92 points** of control improvement. Using that prediction would suggest an added exercise gain of about **8.1 points at three months** and **9.1 at six months**. The recorded control gains were 7 and 9. Weighting the original source pairs directly allowed a substantially wider range (−0.33 to +5.98). The source population had lower initial independence (mean 41) and a different setting and follow-up schedule. [Source study data](https://doi.org/10.5281/zenodo.4549307) · [Source forecast ranges](forecast_bounds.csv) · [Treatment comparisons](target_comparisons.csv)
+
+The patient-rated EQ-5D visual analogue scale improved by 13 versus 3 points at three months and by 19 versus 3 at six months. No exercise participant reported a fall or other adverse effect related to a training session. These observations support another study of the accessible home program and its burden. The trial does not establish prevention of recurrent fractures. [Primary report](https://doi.org/10.1038/s41598-026-55826-w)
+
+The US Community Ambulation Project tested a different, therapist-intensive program against an active control with therapist contact. At 16 weeks, 22/96 versus 18/101 adjudicated or assessed participants could walk 300 metres in six minutes. There were 105 randomized per group. The five-percentage-point difference did not meet the trial’s superiority criterion. A short-term improvement against lifestyle advice cannot establish that higher-intensity training beats another supported program. [Magaziner et al., randomized comparison](https://jamanetwork.com/journals/jama/fullarticle/2749599)
+
+## How the historical comparison was tested
+
+Train on paired baseline and follow-up measurements in the earlier comparison arm only. Predict the change score using baseline as the sole feature. Scale the source data and replay the released ParticleGAN 0.16.2 ALZ Unified v17 joint model with two configurations, seeds 22 and 251, and 3,000 updates per fit. Average the seed forecasts. The two configurations gave the same forecasts on these inputs. The references predict zero change, the observed source mean change, a linear fit, or a Gaussian-kernel estimate on the original observations using the model’s bandwidth. The source mean has a descriptive participant-level t interval. [Source statistics](source_summary.csv) · [Forecast curves](curves.csv) · [Shared training configuration](../patient_outcomes/formulation.json)
+
+The newer trial supplies its comparator baseline mean and sample SD. Assign nonnegative weights to distinct observed source baseline values. Constrain the weights to sum to one and reproduce the target mean. Then also require them to reproduce the target variance, using the sample-size correction. Two linear programs give the smallest and largest possible weighted mean change for each fixed forecast curve. The calculation treats the printed baseline moments as exact and allows fractional weights. Feasibility is a necessary check under this discrete-support model. It cannot establish that the actual participants, care, or follow-up schedules were comparable.
+
+The forecast ranges express uncertainty about the distribution of baselines. They omit model fitting uncertainty, sampling error and unmeasured differences in care. A narrow range can result from a nearly constant model. The exercise-arm change minus the forecast control change illustrates the consequence of substitution. The trial’s own comparison is the evidence for its treatment effect. This retrospective analysis used published outcomes and provides one external comparator cohort per disease. [Support check](feasibility.csv) · [Target estimates and sign conventions](target.json) · [Results by method and visit](target_comparisons.csv)
+
+Use the participant-outcomes environment from the repository root.
+
+```sh
+python -B research/historical_controls/train.py replay
+python -B research/historical_controls/evaluate.py
+python -B research/verify_formulation.py --check-pypi
+```

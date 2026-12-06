@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much independence did people regain with comparison care after hip fracture?
+
+At three months, the home-exercise trial reported a 12-point Barthel gain with extra exercise and 7 points under comparison care. An external ParticleGAN forecast of about 4 control points would overstate the added gain. At six months the measured gains were 13 and 9 points, and the difference remained uncertain. [Trial evidence and historical-control test](research/historical_controls/README.md)
+
 ### Does adaptability treadmill training increase independent walking after hip fracture?
 
 At ten weeks, 15/17 after adaptability treadmill training and 16/17 after conventional treadmill training could walk without another person’s help. Pretreatment walking categories overlapped with the independent source cohort at a single level, preventing useful external adjustment. In a separate trial, a weight-bearing robot improved the one-month three-minute walk by 5.8 metres. [Trial outcomes and forecast comparison](research/active_rehabilitation/README.md)

@@ -1,0 +1,30 @@
+{
+  "trial": "Cordoba post-fracture home exercise trial",
+  "source": "https://doi.org/10.1038/s41598-026-55826-w",
+  "table": "Tables 3 and 4, Barthel Index",
+  "control": "Usual care",
+  "active": "Tailored home exercise",
+  "control_n": 19,
+  "control_baseline_mean": 66,
+  "control_baseline_sd": 11,
+  "unit": "Barthel points (0–100)",
+  "comparison_basis": "Multiple-imputation intention-to-treat table. Subtract the printed changes. Between-group P=.046 and .087, respectively. Between-group intervals are unreported.",
+  "visits": [
+    {
+      "visit": "3 months",
+      "control_change": 7,
+      "active_change": 12,
+      "trial_contrast": 5,
+      "trial_low95": null,
+      "trial_high95": null
+    },
+    {
+      "visit": "6 months",
+      "control_change": 9,
+      "active_change": 13,
+      "trial_contrast": 4,
+      "trial_low95": null,
+      "trial_high95": null
+    }
+  ]
+}
