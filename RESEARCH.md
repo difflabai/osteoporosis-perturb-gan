@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can a four-dose bone-cell screen identify sustained loss of abundance?
+
+Alpelisib stayed above half of vehicle abundance in five osteosarcoma lines across seven concentrations, while separate human bone assays showed impaired mineralization and osteoclast formation. The tumor assay cannot clear this drug for osteoporosis. [Study and reproduction](research/dose_window/README.md)
+
 ### Does the RNA shortlist suppress osteosarcoma cell abundance?
 
 The structure ranked under sodium gluconate differs from the registered drug. On 358 held-out compounds, ALZ v17 detected 3 of 11 large osteosarcoma abundance drops. The direct other-tissue median detected 10. [Study and reproduction](research/molecular_counterscreen/README.md)
