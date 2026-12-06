@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Do statins prevent fractures in cardiovascular trial populations?
+
+Rosuvastatin reduced cardiovascular events in JUPITER, but first fractures occurred in 221 of 8,901 participants versus 210 of 8,901 on placebo. The trial excluded a 20% reduction in fracture hazard. [Trial results, harms and forecast performance](research/statin_repurposing/README.md)
+
 ### Does vertebroplasty give lasting pain relief beyond the sham procedure?
 
 VAPOUR found earlier pain relief in a selected severe-fracture population. In VERTOS IV the six-month advantage over sham was 0.39/10 (95% CI −0.37 to +1.15), below the 1.5-point planning target even at the upper confidence limit. [Trial contrasts, functional outcomes and forecast checks](research/symptom_relief/README.md)

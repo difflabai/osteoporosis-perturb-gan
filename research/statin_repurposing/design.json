@@ -1,0 +1,13 @@
+{
+  "disease": "osteo",
+  "question": "Do statins prevent fractures in cardiovascular trial populations?",
+  "endpoint": "negative natural log hazard ratio for a first fracture",
+  "benchmark": 0.2231435513142097,
+  "training_diseases": [
+    "alz",
+    "copd"
+  ],
+  "development": "8ee5e0634dd816cac4954795d71ccf5d2c6514e2e90bc005b1740487b5a591b1",
+  "snapshot": "418c1d2d94c41cfb101c8e101d3b6b17e57473c4fd8e1b502b8f8a9c92a93998",
+  "formulation": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+}
