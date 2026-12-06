@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Who is still walking independently after hip-fracture rehabilitation?
+
+Ten weeks after starting rehabilitation, 16 of 23 people assigned conventional treadmill training and 14 of 23 assigned usual physical therapy had documented independent walking on level ground. Six in each arm lacked that assessment. The resulting 9-percentage-point difference is too uncertain to establish which program preserves independence better. [Participant outcomes and forecasts](research/functional_followup/README.md)
+
 ### Does teriparatide prevent more vertebral fractures than risedronate?
 
 Daily teriparatide reduced new radiographic vertebral fractures relative to weekly risedronate in two trials of postmenopausal women with established vertebral fractures. The observed absolute differences were 50 and 66 fewer per 1,000 over 18 and 24 months. A simple model fitted to placebo trials predicted the relative effects more accurately than ParticleGAN. [Head-to-head trials and forecasts](research/head_to_head/README.md)

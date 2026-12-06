@@ -1,0 +1,43 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 22,
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": 0.0,
+  "scale": 0.4705882352941178,
+  "conditions": [
+    "Adaptability treadmill",
+    "Conventional treadmill",
+    "Usual physical therapy"
+  ],
+  "fit_studies_by_condition": {
+    "Adaptability treadmill": 13,
+    "Conventional treadmill": 11,
+    "Usual physical therapy": 10
+  },
+  "development_sha256": "c71072258beb20b33aed74b991612fab29ccd199969b9ea51d3e65b70017165e",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 0.2587684831198524,
+    "1000": 0.25129100860815146,
+    "3000": 0.23996001657317667
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "Adaptability treadmill": 0.006524885402006264,
+    "Conventional treadmill": -0.013158696539261766,
+    "Usual physical therapy": 0.0034759149831884058
+  }
+}
