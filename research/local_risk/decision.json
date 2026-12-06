@@ -1,0 +1,9 @@
+{
+  "setting": "HALT",
+  "model": "separate_primary/odds_ratio",
+  "passes_against": {
+    "separate_primary/unanchored": true,
+    "empirical/odds_ratio": false
+  },
+  "predictive_advantage": false
+}

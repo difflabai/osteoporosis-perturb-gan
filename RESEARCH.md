@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### What fracture benefit transfers to men starting or continuing androgen deprivation?
+
+In men receiving androgen-deprivation therapy, there were 24 fewer new radiographic vertebral fractures per 1,000 on denosumab. The empirical forecast predicted treated risk more accurately than ParticleGAN. Evidence on symptomatic fractures was less precise. [Local control risks and clinical outcomes](research/local_risk/README.md)
+
 ### How well does vertebral fracture protection with denosumab transfer?
 
 In DIRECT, denosumab reduced new radiographic vertebral fractures by 58 per 1,000 over two years. Clinical vertebral fractures were also fewer. The study examines where fracture forecasts transfer and how advanced kidney disease or delayed injections change the decision. [Independent trials and forecasts](research/arm_transport/README.md)
