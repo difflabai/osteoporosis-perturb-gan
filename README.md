@@ -2,7 +2,7 @@
 
 [Which fracture outcomes matter after hip repair, and which did the model identify?](research/replication_priorities/README.md)
 
-[Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/PROTOCOL.md)
+[Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/README.md)
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
