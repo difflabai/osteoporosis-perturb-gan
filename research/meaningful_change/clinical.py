@@ -62,7 +62,7 @@ def collateral(trial, forecasts):
                     "group": label,
                     "people": len(g),
                     "diaries": g.faller.count(),
-                    "fallers": g.faller.sum(),
+                    "fallers": g.faller.sum(min_count=1),
                     "falls": falls,
                     "person_years": years,
                     "falls_per_year": falls / years,
