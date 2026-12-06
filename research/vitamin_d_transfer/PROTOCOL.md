@@ -13,3 +13,7 @@ Compare recurrent fall rates across dosing schedules. Use the D-Health diary est
 For each published comparison, calculate the target-to-anchor ratio of ratios with an approximate interval from independent log estimates. Within a study, overlapping follow-ups and subgroups remain separate. Report the amount of information required for 80% power at two-sided 0.05 to detect ratios of 0.80, 0.90 or 1.10. Scale the target study count by the square of its achieved log-ratio standard error divided by the required one. Planning numbers assume the same design, allocation, follow-up, ascertainment, dispersion, event rate and missingness. They have no force as treatment thresholds.
 
 Apply the frozen overall prediction a second time to the Ginde long-term care trial. That safety endpoint used monthly high doses versus a standard-dose regimen in frail residents.
+
+## Exploratory clinical comparison after scoring
+
+In the Colorado care trial, compare the fraction of residents who fell and the number of falls beyond each resident’s first. The confidence interval on the crude risk difference uses Newcombe’s method. Repeated events in one person do not create independent people.

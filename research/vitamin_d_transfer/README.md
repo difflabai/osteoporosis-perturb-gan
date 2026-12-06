@@ -10,6 +10,10 @@ D-Health assigned 60,000 IU monthly or placebo in community-dwelling Australians
 
 In 107 Colorado long-term care residents, the 100,000-IU monthly group recorded 70 falls in 20/55 residents versus 27 in 15/52 residents on standard-dose vitamin D. The fall rate ratio was 2.33 (1.49–3.63). Falls were a safety outcome in a trial designed for respiratory infection prevention. Baseline fall history was unmeasured, so an imbalance in people prone to repeated falls could have contributed to the large rate difference. There were five versus eight fractures and no recorded kidney stones or hypercalcemia. The comparison of monthly high dose with standard dose differs from the community placebo trials. At the control rate, the adjusted interval corresponds to approximately 31 to 166 more falls per 100 person-years. These results argue against a large bolus as a fall-prevention intervention in comparable high-risk people. [Ginde et al.](https://pubmed.ncbi.nlm.nih.gov/27861708/) · [Absolute rates](absolute_rates.csv)
 
+## Did more residents fall, or did falls recur?
+
+The long-term care trial’s crude difference in the proportion of residents with at least one fall was **+7.5 percentage points** (95% CI −10.1 to +24.4). Subtracting one first fall per faller leaves **50 additional falls after the first in the high-dose arm versus 12** on standard dosing. The event-rate signal is consequential for care, while the trial is much less precise about how many additional residents would fall. The available totals cannot identify which individuals had repeated falls. [Person and episode counts](clinical_contrast.csv) · [Trial safety table](https://pubmed.ncbi.nlm.nih.gov/27861708/)
+
 ## A prevention program with a measured fall outcome
 
 In a separate trial, adults aged 70 or older who had fallen and attended a fall-prevention clinic received usual care with or without a physiotherapist-delivered home strength and balance program. The groups of 172 recorded 236 and 366 falls respectively over approximately one year (IRR 0.64, 95% CI 0.46–0.90). This provides a tested option for follow-up research in community-dwelling patients with previous falls. Its applicability to frail long-term care residents requires direct evidence. [Liu-Ambrose et al.](https://pubmed.ncbi.nlm.nih.gov/31162569/)
@@ -42,6 +46,7 @@ python -B research/vitamin_d_transfer/snapshots.py
 python -B research/vitamin_d_transfer/forecast.py
 python -B research/vitamin_d_transfer/score.py
 python -B research/vitamin_d_transfer/rates.py
+python -B research/vitamin_d_transfer/clinical_contrast.py
 python -B research/verify_formulation.py --check-pypi
 ```
 
