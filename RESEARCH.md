@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can nutrition prevent hip fractures in residential care?
+
+In a randomized food-service trial in residential care, facilities that increased dairy foods recorded 42 hip fractures versus 93 under usual menus. The cluster-adjusted hip-fracture hazard ratio was 0.54 (95% CI 0.35–0.83). A separate tablet trial estimated 4.2 fewer hip fractures per 100 women, with uncertainty spanning no difference. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
+
 ### What does home rehabilitation add after a hip fracture?
 
 Functional exercise delivered at home improved physical performance by 0.8 points versus nutrition education. Against active home physical therapy, a different, more intensive package gave a −0.3-point difference and an uncertain increase in the chance of regaining a 300 m walk. [Trial comparisons and model forecasts](research/home_program/README.md)
