@@ -1,0 +1,72 @@
+{
+  "variant": "challenger",
+  "seed": 251,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "classes": [
+    "Blood and lymphatic system disorders",
+    "Cardiac disorders",
+    "Ear and labyrinth disorders",
+    "Eye disorders",
+    "Gastrointestinal disorders",
+    "General disorders",
+    "Hepatobiliary disorders",
+    "Infections and infestations",
+    "Investigations",
+    "Metabolism and nutrition disorders",
+    "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+    "Nervous system disorders",
+    "Psychiatric disorders",
+    "Renal and urinary disorders",
+    "Reproductive system and breast disorders",
+    "Respiratory, thoracic and mediastinal disorders",
+    "Skin and subcutaneous tissue disorders",
+    "Social circumstances",
+    "Surgical and medical procedures",
+    "Vascular disorders"
+  ],
+  "center": [
+    0.0676867364072666,
+    0.011578207764566768
+  ],
+  "scale": [
+    0.45754069856787954,
+    0.6488836377182162
+  ],
+  "sha256": {
+    "development.csv": "a39225d13ec456755394a0427f1455fbc5e41e7fcdc86cf700be2ed3d07e7e18",
+    "reserved_inputs.csv": "6514e06e9021da14f0d3f6351b33f449bc2612567169bc14bfb59ef6cb9eb4ff",
+    "formulation.json": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+  },
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.5103263943532584,
+    "1000": 0.4863414682251774,
+    "3000": 0.4808636126639495
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "predictions": {
+    "Ankle fracture": -0.06625905655556477,
+    "Facial bones fracture": 0.1510516332530555,
+    "Femur fracture": 0.19234376355962496,
+    "Fibula fracture": 0.16173614586899784,
+    "Hand fracture": -0.024442415182742424,
+    "Hip fracture": 0.004886142349031773,
+    "Humerus fracture": -0.04531388685404668,
+    "Lower limb fracture": -0.21427200681892952,
+    "Rib fracture": -0.1413849256727963,
+    "Spinal fracture": -0.200135773182539,
+    "Tibia fracture": 0.1510516332530555,
+    "Upper limb fracture": -0.18003674814436554
+  }
+}
