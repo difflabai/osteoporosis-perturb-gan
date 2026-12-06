@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Do the same osteosarcoma lines confirm a favorable abundance measurement?](research/assay_confirmation/README.md)
+
 [How much fracture prevention with alendronate transfers across baseline fracture risk?](research/clinical_response_replication/README.md)
 
 [Does teriparatide help people regain walking after femoral neck fracture fixation?](research/outcome_overlap/README.md)
