@@ -637,6 +637,8 @@ STUDIES = {
             ["score.py"],
             ["test_prefix.py"],
             ["figures.py"],
+            ["transfer.py", "freeze"],
+            ["transfer.py", "score"],
         ],
         [
             "calibration_0.csv",
@@ -647,6 +649,11 @@ STUDIES = {
             "evaluated.csv",
             "performance.csv",
             "functional_measurements.csv",
+            "external_margins.csv",
+            "external_forecasts.csv",
+            "external_prefixes.csv",
+            "external_evaluated.csv",
+            "external_performance.csv",
         ],
     ),
 }
