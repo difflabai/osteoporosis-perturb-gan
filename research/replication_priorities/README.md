@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Prospective BONE ZONE forecast for vertebral fractures after intensive care](prospective/README.md)
+
 [Forecasts of hip fractures in osteopenia and after hip repair](background_risk/README.md)
 
 [One-year raloxifene benefit for painful vertebral fractures](care_setting/README.md) · [Source-only calibration and later trial results](risk_readout/README.md)

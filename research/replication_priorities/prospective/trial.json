@@ -1,0 +1,33 @@
+{
+  "trial": "BONE ZONE",
+  "registration": "NCT04608630",
+  "registry_url": "https://clinicaltrials.gov/study/NCT04608630",
+  "registry_api": "https://clinicaltrials.gov/api/v2/studies/NCT04608630",
+  "registry_response_sha256": "12c9547e1993b451ac0c6a9517ff332ff96dfb8369bf7c850556736b2594cd82",
+  "checked_utc": "2026-12-06T23:53:15+00:00",
+  "record_last_posted": "2026-03-04",
+  "overall_status": "RECRUITING",
+  "registry_has_results": false,
+  "primary_completion": {
+    "date": "2027-02-28",
+    "type": "ESTIMATED"
+  },
+  "population": "Bone Loss Prevention With Zoledronic Acid or Denosumab in Critically Ill Adults - A Randomised Controlled Trial",
+  "enrollment": {
+    "count": 450,
+    "type": "ESTIMATED"
+  },
+  "randomized_arms": [
+    "Denosumab",
+    "Zoledronic acid",
+    "Placebo"
+  ],
+  "registered_outcome_role": "secondaryOutcomes",
+  "registered_outcome": {
+    "measure": "Vertebral fracture",
+    "description": "Incident vertebral fracture obtained during lateral BMD study",
+    "timeFrame": "12 months"
+  },
+  "contrast": "Zoledronic acid vs placebo",
+  "forecast_unit": "risk ratio for incident vertebral fracture at 12 months"
+}
