@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Do calcium and vitamin D together prevent another low-trauma fracture?
+
+Adding vitamin D to calcium changed documented low-trauma fractures by −0.03 (95% CI −2.6 to +2.5) per 100. A second trial in primary care also found little difference in confirmed fractures when both supplements were offered. [Four-arm trial and held-out predictions](research/combination/README.md)
+
 ### How much fracture protection did 20 micrograms of teriparatide retain?
 
 On follow-up spine films, 22/444 women on 20 micrograms and 19/434 on 40 micrograms had a new vertebral fracture. Calcium elevations were much less frequent at 20 micrograms. The retained fraction was estimated at 94%, with substantial uncertainty. [Trial evidence and held-out dose forecasts](research/dose_retention/README.md)
