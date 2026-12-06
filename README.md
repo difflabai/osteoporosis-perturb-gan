@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[How much fracture prevention with alendronate transfers across baseline fracture risk?](research/clinical_response_replication/README.md)
+
 [Does teriparatide help people regain walking after femoral neck fracture fixation?](research/outcome_overlap/README.md)
 
 [How many people recovered independent walking one year after hip-fracture rehabilitation?](research/arm_specific_response/README.md)
