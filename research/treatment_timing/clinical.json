@@ -1,0 +1,31 @@
+{
+  "clinical_differences": {
+    "Grade 3\u20134 adverse events in N03CC": {
+      "difference": 0.031884898152784,
+      "lower95": -0.041427246367590154,
+      "upper95": 0.10483236618890515
+    },
+    "Z-FAST registry month 36 clinical fracture": {
+      "difference": -0.010000000000000009,
+      "lower95": -0.050879517690936356,
+      "upper95": 0.030535317305993098
+    }
+  },
+  "empirical_source_sensitivity": {
+    "upfront": {
+      "paper_empirical_60": 0.09234722295019226,
+      "paper_empirical_61": 0.09381179912244308,
+      "registry_empirical_60": 0.09798639227481398
+    },
+    "delayed": {
+      "paper_empirical_60": 0.10297539742946382,
+      "paper_empirical_61": 0.10459861780344859,
+      "registry_empirical_60": 0.11392276077747177
+    }
+  },
+  "common_five_year_risk_ratio": {
+    "estimate": 0.9006234086787115,
+    "lower95": 0.6307568487681408,
+    "upper95": 1.285951196319425
+  }
+}
