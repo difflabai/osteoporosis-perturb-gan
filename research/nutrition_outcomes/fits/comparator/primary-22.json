@@ -1,0 +1,36 @@
+{
+  "context": {
+    "source_sha256": "b13e83dd2f4e917577b1a3645708226411746ecea9a0c0338494abf5cba53dfe",
+    "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+    "variant": "primary",
+    "seed": 22,
+    "conditions": [
+      [
+        "Decalyos I",
+        "placebo"
+      ]
+    ],
+    "release": "0.16.2",
+    "torch": "2.14.1+cu130",
+    "numpy": "1.26.4",
+    "initial_rates": {
+      "generator": 0.014,
+      "critic": 0.021,
+      "particles": 0.0406
+    }
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_probability_mae": {
+    "300": 0.04337226849022005,
+    "1000": 0.04337226849022005,
+    "3000": 0.04337226849022005
+  },
+  "forecast": [
+    0.0654296875
+  ]
+}
