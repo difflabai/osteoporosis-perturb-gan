@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[How many people recovered independent walking one year after hip-fracture rehabilitation?](research/arm_specific_response/README.md)
+
 [Did people walk independently at both rehabilitation follow-ups?](research/paired_response/README.md)
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
