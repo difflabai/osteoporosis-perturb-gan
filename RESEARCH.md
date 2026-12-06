@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does telmisartan prevent hip fractures?
+
+PRoFESS recorded 26 serious hip fractures among 10,013 telmisartan recipients and 27 among 10,047 controls. Across 12 fracture terms, equal risks forecast the external trial slightly better than Unified v17. Chlorthalidone provides a blood-pressure comparator with separate randomized fracture evidence. [Telmisartan study](research/telmisartan/README.md)
+
 ### Does alpelisib have a bone-selective effect at plausible exposure?
 
 At 5 µM, alpelisib reduced resorbed dentine area by 8.6 percentage points in selected regions. Bone formation and cell viability also declined in the source experiments. The nominal dentine concentration was eight times the estimated unbound human plasma peak. [Assay and exposure comparison](research/assay_exposure/README.md)

@@ -81,6 +81,20 @@ STUDIES = {
         ["forecasts.csv", "scored_trials.csv", "clinical_effects.csv", "scores.json"],
     ),
     "participant_outcomes": ([["check.py"], ["reproduce.py"]], ["scores.json"]),
+    "telmisartan": (
+        [["model.py", "freeze"], ["score.py"], ["sensitivity.py"], ["fractures.py"]],
+        [
+            "development.csv",
+            "reserved_inputs.csv",
+            "forecasts.csv",
+            "scored.csv",
+            "comparison.csv",
+            "clinical.csv",
+            "availability.csv",
+            "sensitivity.csv",
+            "hip_bounds.csv",
+        ],
+    ),
     "assay_exposure": (
         [["calibrate.py"], ["exposure.py"]],
         ["radii.csv", "decisions.csv", "validation.csv", "case.json"],
@@ -228,7 +242,10 @@ def copy_inputs(workspace):
             ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
         )
     panel = json.loads((RESEARCH / "candidate_translation/panel.json").read_text())
-    for relative in [panel["catalog"], "results/catalog_screen/confirmation_by_context.csv"]:
+    for relative in [
+        panel["catalog"],
+        "results/catalog_screen/confirmation_by_context.csv",
+    ]:
         target = workspace / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(RESEARCH.parent / relative, target)
