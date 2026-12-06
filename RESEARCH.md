@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does a treadmill with projected obstacles improve daily activity after hip fracture?
+
+At ten weeks, the baseline-adjusted daily-activity difference for adaptability versus conventional treadmill training was −5.4 points (95% CI −16.5 to +5.7). Only 34 of 47 people in these two groups supplied the outcome. [Patient records and model comparison](research/everyday_function/README.md)
+
 ### How much fracture prevention with alendronate transfers across baseline fracture risk?
 
 Alendronate prevented about seven people per 100 from having a new radiographic vertebral fracture in women with a baseline vertebral fracture and about two per 100 in women without one. Preventing repeat fractures accounted for much of the burden reduction in the higher-risk cohort. The two ParticleGAN settings produced identical fitted tensors at each seed, and a simple method predicted the treated rate more accurately in each direction. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
