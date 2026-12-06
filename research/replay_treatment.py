@@ -36,6 +36,25 @@ STUDIES = {
         [["score.py"], ["diagnose.py"]],
         ["predictions.csv", "errors.csv", "baseline_risk.csv"],
     ),
+    "treatment_policy": (
+        [
+            ["split_trial.py"],
+            ["evaluate.py", "freeze"],
+            ["evaluate.py", "score"],
+            ["secondary.py"],
+            ["decision.py"],
+        ],
+        [
+            "development0.csv",
+            "development1.csv",
+            "frozen_rules.csv",
+            "evaluation_counts.csv",
+            "policy_values.csv",
+            "secondary_counts.csv",
+            "secondary_values.csv",
+            "decision.json",
+        ],
+    ),
     "functional_response": (
         [["audit.py"], ["outcomes.py"], ["compare.py"]],
         ["outcomes.json", "rules.csv", "scores.csv"],

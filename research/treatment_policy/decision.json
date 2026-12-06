@@ -1,0 +1,64 @@
+{
+  "promotion": [
+    {
+      "method": "challenger",
+      "threshold": 0.0,
+      "improved_over_both_in_both_halves": false
+    },
+    {
+      "method": "challenger",
+      "threshold": 0.05,
+      "improved_over_both_in_both_halves": false
+    },
+    {
+      "method": "empirical",
+      "threshold": 0.0,
+      "improved_over_both_in_both_halves": false
+    },
+    {
+      "method": "empirical",
+      "threshold": 0.05,
+      "improved_over_both_in_both_halves": false
+    },
+    {
+      "method": "primary",
+      "threshold": 0.0,
+      "improved_over_both_in_both_halves": false
+    },
+    {
+      "method": "primary",
+      "threshold": 0.05,
+      "improved_over_both_in_both_halves": false
+    }
+  ],
+  "possible_rules": [
+    {
+      "half_trained": 0,
+      "best_observed_gain_over_best_uniform": 0.136363636,
+      "simultaneous_upper_for_best_gain": 0.272300803
+    },
+    {
+      "half_trained": 1,
+      "best_observed_gain_over_best_uniform": 0.034722222,
+      "simultaneous_upper_for_best_gain": 0.207790317
+    }
+  ],
+  "uniform_trial_planning": [
+    {
+      "control": 0.6086956521739131,
+      "active": 0.7086956521739131,
+      "absolute_difference": 0.1,
+      "per_arm": 380,
+      "total": 760,
+      "power": 0.8114264679942971
+    },
+    {
+      "control": 0.6086956521739131,
+      "active": 0.7586956521739131,
+      "absolute_difference": 0.15,
+      "per_arm": 170,
+      "total": 340,
+      "power": 0.8220726333939508
+    }
+  ]
+}
