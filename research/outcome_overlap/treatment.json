@@ -1,0 +1,202 @@
+{
+  "prefracture_ambulation": {
+    "assessed_difference_and_95ci": [
+      0.09015179563124776,
+      -0.06525184390297636,
+      0.2394745748732633
+    ],
+    "unassessed_counts": [
+      5,
+      7
+    ],
+    "full_cohort_difference_bounds": [
+      0.010921177587844277,
+      0.16144349477682807
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.1372368738287095,
+      0.30260349712528795
+    ],
+    "all_randomized_difference_bounds": [
+      0.0016991041087426328,
+      0.17423540315106578
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.14517070943152194,
+      0.31410219879770973
+    ]
+  },
+  "gait_speed_preserved": {
+    "assessed_difference_and_95ci": [
+      0.16036184210526316,
+      0.019597251767862534,
+      0.2921147052791564
+    ],
+    "unassessed_counts": [
+      21,
+      17
+    ],
+    "full_cohort_difference_bounds": [
+      -0.13627730294396956,
+      0.3428300094966762
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.2695851746929979,
+      0.459083023771253
+    ],
+    "all_randomized_difference_bounds": [
+      -0.14133456904541242,
+      0.3568118628359592
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.27370850042522277,
+      0.4716592141367557
+    ]
+  },
+  "radiographic_healing": {
+    "assessed_difference_and_95ci": [
+      -0.022317188983855707,
+      -0.1569543545332992,
+      0.11250005208871239
+    ],
+    "unassessed_counts": [
+      0,
+      0
+    ],
+    "full_cohort_difference_bounds": [
+      -0.022317188983855707,
+      -0.022317188983855707
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.1569543545332992,
+      0.11250005208871239
+    ],
+    "all_randomized_difference_bounds": [
+      -0.028266913809082528,
+      -0.0041705282669138866
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.1618322993750871,
+      0.13054834759147182
+    ]
+  },
+  "central_four_component_healing": {
+    "assessed_difference_and_95ci": [
+      0.007465108730931536,
+      -0.14349011276929452,
+      0.15783906515952523
+    ],
+    "unassessed_counts": [
+      0,
+      2
+    ],
+    "full_cohort_difference_bounds": [
+      -0.002849002849002802,
+      0.021842355175688555
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.15244688632079054,
+      0.17107872249938016
+    ],
+    "all_randomized_difference_bounds": [
+      -0.012666048810627162,
+      0.03552672227371023
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.160965944042357,
+      0.18363238533919188
+    ]
+  },
+  "investigator_four_component_healing": {
+    "assessed_difference_and_95ci": [
+      0.021842355175688555,
+      -0.12906045079107853,
+      0.17107872249938016
+    ],
+    "unassessed_counts": [
+      0,
+      0
+    ],
+    "full_cohort_difference_bounds": [
+      0.021842355175688555,
+      0.021842355175688555
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.12906045079107853,
+      0.17107872249938016
+    ],
+    "all_randomized_difference_bounds": [
+      0.01143033673154159,
+      0.03552672227371023
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.1381755831546676,
+      0.18363238533919188
+    ]
+  },
+  "revision_surgery_reported": {
+    "assessed_difference_and_95ci": [
+      0.030864197530864196,
+      -0.08208608998557505,
+      0.14477242083808367
+    ],
+    "unassessed_counts": [
+      0,
+      0
+    ],
+    "full_cohort_difference_bounds": [
+      0.030864197530864196,
+      0.030864197530864196
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.08208608998557505,
+      0.14477242083808367
+    ],
+    "all_randomized_difference_bounds": [
+      0.010040160642570267,
+      0.034136546184738936
+    ],
+    "all_randomized_newcombe95_envelope": [
+      -0.10444750769358276,
+      0.14735496419724814
+    ]
+  },
+  "any_treatment_period_ae": {
+    "assessed_difference_and_95ci": [
+      -0.0451092117758784,
+      -0.19504635867534692,
+      0.10786123856837054
+    ],
+    "unassessed_counts": [
+      0,
+      0
+    ],
+    "full_cohort_difference_bounds": [
+      -0.0451092117758784,
+      -0.0451092117758784
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.19504635867534692,
+      0.10786123856837054
+    ]
+  },
+  "treatment_period_ae_discontinuation": {
+    "assessed_difference_and_95ci": [
+      0.014245014245014245,
+      -0.059000150887643696,
+      0.09147294066527033
+    ],
+    "unassessed_counts": [
+      0,
+      0
+    ],
+    "full_cohort_difference_bounds": [
+      0.014245014245014245,
+      0.014245014245014245
+    ],
+    "full_cohort_newcombe95_envelope": [
+      -0.059000150887643696,
+      0.09147294066527033
+    ]
+  }
+}

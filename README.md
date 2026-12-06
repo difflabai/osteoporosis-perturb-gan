@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does teriparatide help people regain walking after femoral neck fracture fixation?](research/outcome_overlap/README.md)
+
 [How many people recovered independent walking one year after hip-fracture rehabilitation?](research/arm_specific_response/README.md)
 
 [Did people walk independently at both rehabilitation follow-ups?](research/paired_response/README.md)

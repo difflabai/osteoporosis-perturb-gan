@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Does teriparatide help people regain walking after femoral neck fracture fixation?
+
+Prefracture walking returned in 49/73 versus 43/74 assessed at one year. Exactly 46 participants in each arm met the four-part healing endpoint. The walking difference remains uncertain after sampling error. [Treatment evidence and held-out test](research/outcome_overlap/README.md)
+
 ### How many people recovered independent walking one year after hip-fracture rehabilitation?
 
 At one year, walking recovery was documented in 11/22 conventional treadmill, 6/21 adaptability treadmill and 11/18 usual-therapy participants with baseline dependence. Missing assessments and four deaths limit the comparison. [Treatment evidence and arm-specific forecasts](research/arm_specific_response/README.md)
