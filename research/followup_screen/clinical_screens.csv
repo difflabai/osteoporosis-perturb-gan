@@ -1,0 +1,7 @@
+panel,rule,people,skipped,true_positive,false_positive,true_negative,false_negative,unknown_skipped,unknown_flagged,sensitivity_lower95,npv_lower95,worst_sensitivity_lower95,worst_npv_lower95,additional_detected_events,additional_correct_skips,qualifies
+full cohort,FAC < 4 at both visits,70,47,0,6,28,0,19,17,,0.8985342644,0,0.465370984,256,228,False
+held out,FAC < 4 at both visits,35,26,0,2,16,0,10,7,,0.829250277,0,0.4356626939,157,141,False
+full cohort,FAC < 5 at both visits,70,4,17,13,4,0,0,36,0.8384338887,0.4728708045,0.8384338887,0.4728708045,12,25,False
+held out,FAC < 5 at both visits,35,2,10,6,2,0,0,17,0.7411344491,0.2236067977,0.7411344491,0.2236067977,19,27,False
+full cohort,Six-week FAC < 4 vs one-year FAC < 5,70,47,5,1,16,12,19,17,0.1237709148,0.4000443721,0.05636166798,0.2265424076,377,366,False
+held out,Six-week FAC < 4 vs one-year FAC < 5,35,26,2,0,8,8,10,7,0.03677143789,0.2786026855,0.01806520309,0.1632818914,243,237,False

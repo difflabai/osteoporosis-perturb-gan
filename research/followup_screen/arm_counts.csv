@@ -1,0 +1,4 @@
+arm,measured,people,skipped,true_positive,false_positive,true_negative,false_negative,unknown_skipped,unknown_flagged,sensitivity_lower95,npv_lower95,worst_sensitivity_lower95,worst_npv_lower95,additional_detected_events,additional_correct_skips,qualifies
+Adaptability treadmill,8,24,0,4,4,0,0,0,16,0.4728708045,,0.4728708045,,25,29,False
+Conventional treadmill,12,23,1,7,4,1,0,0,11,0.6518363449,0.05,0.6518363449,0.05,22,28,False
+Usual physical therapy,14,23,3,6,5,3,0,0,9,0.606962231,0.3684031499,0.606962231,0.3684031499,23,26,False
