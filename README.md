@@ -2,6 +2,8 @@
 
 **Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
 
+[Does alpelisib have a bone-selective effect at plausible exposure?](research/assay_exposure/README.md)
+
 [Can total hip BMD predict vertebral fracture protection for a new drug?](research/clinical_surrogates/README.md)
 
 [Did inviting older women to fracture-risk screening prevent hip fractures?](research/prevention_offers/README.md)
