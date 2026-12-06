@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### What fracture benefit can a patient on an aromatase inhibitor expect?
+
+ABCSG-18 estimated 5.0% versus 9.6% three-year clinical fracture risk on denosumab versus placebo. The fracture advantage of immediate over delayed zoledronic acid remained uncertain. The calibrated ParticleGAN estimated the wrong direction for the Z-FAST source contrast. [Treatment benefit and model readout](research/event_readout/README.md)
+
 ### Does starting zoledronic acid with letrozole prevent more fractures?
 
 Starting zoledronic acid with letrozole preserved more bone density than waiting for a treatment trigger. Across Z-FAST and N03CC, the estimated five-year fracture risk ratio was 0.90 (95% CI 0.63 to 1.29). These trials leave the additional fracture benefit of immediate treatment unresolved. [Treatment timing study](research/treatment_timing/README.md)
