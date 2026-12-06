@@ -36,6 +36,24 @@ STUDIES = {
         [["score.py"], ["diagnose.py"]],
         ["predictions.csv", "errors.csv", "baseline_risk.csv"],
     ),
+    "arm_transport": (
+        [
+            ["split_arms.py"],
+            ["score.py", "freeze"],
+            ["score.py", "score"],
+            ["clinical.py"],
+        ],
+        [
+            "active.csv",
+            "control.csv",
+            "seed_forecasts.csv",
+            "forecasts.csv",
+            "external_scores.csv",
+            "comparisons.csv",
+            "decision.json",
+            "clinical_effects.csv",
+        ],
+    ),
     "clinical_decision_transfer": (
         [
             ["policy.py", "freeze"],

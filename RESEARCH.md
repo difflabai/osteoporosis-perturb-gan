@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How well does vertebral fracture protection with denosumab transfer?
+
+In DIRECT, denosumab reduced new radiographic vertebral fractures by 58 per 1,000 over two years. Clinical vertebral fractures were also fewer. The study examines where fracture forecasts transfer and how advanced kidney disease or delayed injections change the decision. [Independent trials and forecasts](research/arm_transport/README.md)
+
 ### How much fracture prevention does a second zoledronate infusion add?
 
 An independent ten-year trial found 80 fewer women with a fragility fracture per 1,000 assigned two infusions versus placebo. The incremental estimate for a second infusion was 21 fewer per 1,000, with an interval from 40 more to 81 fewer. [Randomized treatment decisions](research/clinical_decision_transfer/README.md)
