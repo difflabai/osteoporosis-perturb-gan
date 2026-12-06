@@ -751,7 +751,7 @@ STUDIES = {
         ],
     ),
     "vitamin_d_transfer": (
-        [["forecast.py"], ["score.py"]],
+        [["forecast.py"], ["score.py"], ["rates.py"]],
         [
             "forecasts.csv",
             "holdout.csv",
@@ -759,6 +759,7 @@ STUDIES = {
             "compatibility.csv",
             "precision.csv",
             "decision.csv",
+            "absolute_rates.csv",
         ],
     ),
     "meaningful_change": (
