@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Can intermittent high-dose vitamin D prevent recurrent falls?](research/vitamin_d_transfer/README.md)
+
 [Does a faster mobility test after hip fracture identify independent walking?](research/meaningful_change/README.md)
 
 [Can an early mobility test identify who needs reassessment after hip-fracture rehabilitation?](research/functional_transport/README.md)

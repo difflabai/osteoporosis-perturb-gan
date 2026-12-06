@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can intermittent high-dose vitamin D prevent recurrent falls?
+
+High-dose vitamin D increased falls in two high-risk settings. Annual 500,000 IU produced **83.4 versus 72.7 falls per 100 person-years** in older women. In a separate long-term care trial, monthly 100,000 IU produced **147 versus 63**. The larger community D-Health study found a less precise rate ratio of 1.13 (95% CI 0.89–1.43) in its fall diaries. [Independent trials and model comparison](research/vitamin_d_transfer/README.md)
+
 ### Does a faster mobility test after hip fracture identify independent walking?
 
 Only **7/51** assessed people reduced their Timed Up and Go time by more than 31% from week six to week ten. Three of those seven still needed supervision or physical assistance to walk on level ground. Of the 44 below the improvement threshold, 41 walked independently on level ground. [Clinical outcomes and model comparison](research/meaningful_change/README.md)
