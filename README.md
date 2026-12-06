@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does lighter sedation during hip-fracture repair prevent delirium?](research/replication_intervals/README.md)
+
 [Can resting pain identify who will hurt during rehabilitation after hip fracture?](research/symptom_assessment/README.md)
 
 [Does offering hip protectors prevent fractures in residential care?](research/forecast_support/README.md)
