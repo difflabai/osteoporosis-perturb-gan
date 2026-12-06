@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much fracture protection persists when zoledronate replaces denosumab?
+
+After a zoledronate switch, three of 76 had a documented vertebral fracture versus none of 25 continuing denosumab. The trial could not exclude 10 additional fractures per 100. A duration-only follow-up rule would miss five of 11 substantial lumbar BMD losses. [Study and reproduction](research/medication_reduction/README.md)
+
 ### Can community fall forecasts identify effective exercise programs in osteoporosis?
 
 A short program reduced recurrent falls in an osteoporosis trial. At a lower comparator rate, the primary model predicted the wrong direction in another trial. Neither study establishes the size of a fracture benefit. [Study and reproduction](research/falls/README.md)
