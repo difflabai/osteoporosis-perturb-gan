@@ -1,0 +1,8 @@
+method,n,observed_below_floor,mae,tp,fp,fn,tn
+median,98,15,0.664934723196,0,0,15,83
+direct,98,15,0.632631265445,9,6,6,77
+ridge,98,15,0.621381634904,7,2,8,81
+local_median,98,15,0.643042181272,8,5,7,78
+primary,98,15,0.652507402606,3,0,12,83
+challenger,98,15,0.652507402606,3,0,12,83
+same_line_primary_measurement,98,15,0.650948451479,7,3,8,80

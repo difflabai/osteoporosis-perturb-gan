@@ -1,0 +1,43 @@
+[
+  {
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20gluconate/property/MolecularFormula,InChIKey,Title/JSON",
+    "query": "sodium gluconate",
+    "properties": [
+      {
+        "CID": 23672301,
+        "MolecularFormula": "C6H11NaO7",
+        "InChIKey": "UPMFZISCCZSDND-JJKGCWMISA-M",
+        "Title": "Sodium Gluconate"
+      }
+    ]
+  },
+  {
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/MSXHSNHNTORCAW-GGLLEASOSA-M/property/MolecularFormula,InChIKey,Title/JSON",
+    "query": "MSXHSNHNTORCAW-GGLLEASOSA-M",
+    "properties": [
+      {
+        "CID": 13592241,
+        "MolecularFormula": "C6H9NaO7",
+        "InChIKey": "MSXHSNHNTORCAW-GGLLEASOSA-M"
+      },
+      {
+        "CID": 23664049,
+        "MolecularFormula": "C6H9NaO7",
+        "InChIKey": "MSXHSNHNTORCAW-GGLLEASOSA-M",
+        "Title": "Sodium (2S,3S,4S,5R,6S)-3,4,5,6-tetrahydroxytetrahydro-2H-pyran-2-carboxylate"
+      }
+    ]
+  },
+  {
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carboplatin/property/MolecularFormula,InChIKey,Title/JSON",
+    "query": "carboplatin",
+    "properties": [
+      {
+        "CID": 426756,
+        "MolecularFormula": "C6H12N2O4Pt",
+        "InChIKey": "VSRXQHXAPYXROS-UHFFFAOYSA-N",
+        "Title": "Platinum(II),1-cyclobutanedicarboxylato)diammine-, cis-"
+      }
+    ]
+  }
+]
