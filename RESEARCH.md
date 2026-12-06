@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### What does switching oral risedronate from daily to monthly dosing change?
+
+Monthly and daily risedronate produced similar lumbar-spine bone density gains. In the single-day monthly trial, 28/650 versus 25/642 women reported a nonvertebral fracture. Both monthly schedules had more patients with serious adverse events. Fracture equivalence and the cause of the safety difference remain uncertain. [Randomized outcomes and model forecasts](research/regimen_delivery/README.md)
+
 ### How well does preventing clinical fractures predict a second hip fracture?
 
 After hip-fracture repair, annual zoledronic acid reduced the estimated two-year risk of any new clinical fracture from 13.9% to 8.6%. The hip-specific hazard ratio was 0.70 (95% CI 0.41 to 1.19). This trial supports secondary fracture prevention and leaves the size of protection against another hip fracture uncertain. [Trial outcomes and external forecasts](research/severe_outcomes/README.md)

@@ -1,0 +1,9 @@
+study,endpoint,method,reference,loss_change,error_change_pp,passes
+replication,primary,robust primary,robust empirical,0.0068389652864014,0.655828744830852,False
+replication,primary,robust primary,local only,-0.000377850560226795,-0.844542575548911,True
+replication,primary,robust challenger,robust empirical,0.00150110007779466,0.253318085100112,False
+replication,primary,robust challenger,local only,-0.00571571576883353,-1.24705323527965,True
+replication,secondary,robust primary,robust empirical,0.000211800645406712,-0.0588328747398306,False
+replication,secondary,robust primary,local only,-0.0101447271704842,-2.95352842695702,True
+replication,secondary,robust challenger,robust empirical,-9.26043287617917e-05,-0.102538396130225,True
+replication,secondary,robust challenger,local only,-0.0104491321446527,-2.99723394834741,True
