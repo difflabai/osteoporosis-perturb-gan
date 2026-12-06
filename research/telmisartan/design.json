@@ -1,0 +1,19 @@
+{
+  "primary": "Hip fracture",
+  "excluded_systems": [
+    "Injury, poisoning and procedural complications",
+    "Musculoskeletal and connective tissue disorders"
+  ],
+  "term_filter": "fracture",
+  "focus": [
+    "Hip fracture",
+    "Femoral neck fracture",
+    "Pelvic fracture"
+  ],
+  "harm_terms": [
+    "Hypotension",
+    "Syncope",
+    "Hyperkalaemia",
+    "Renal failure"
+  ]
+}
