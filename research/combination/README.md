@@ -38,6 +38,8 @@ The fits generated 0 draws in the unused category out of 49,152. Predictions exc
 
 The estimated benefit of adding the second agent was +0.03 events prevented per 100 (95% CI −2.5 to +2.6). The decision analysis shows which rules would choose the combination if it had to prevent more than 0, 1, 2 or 5 events per 100. The thresholds illustrate how the decision changes with the value placed on an extra treatment. [Threshold-specific choices and observed shortfall](thresholds.csv)
 
+The model missed a small but real outcome category. Seventeen of 1,332 placebo participants had a new fracture without a low-trauma fracture, but neither model seed generated that category in the 8,192 pooled primary placebo draws. Dividing by its near-zero smoothed probability gave the multiplicative model a 69.2% forecast for this category on combined supplements. The observed rate was 19/1,306 (1.5%). The model consequently predicted 9.7 low-trauma fractures prevented per 100 when vitamin D was added to calcium. The upper limit of the direct 95% interval was 2.6 prevented per 100. With the same additive rule, observed frequencies missed the primary rate by 0.61 points and ParticleGAN by 2.69. [Model draws](draws.csv) · [Decision thresholds](thresholds.csv)
+
 ## Reproduce
 
 Use the [shared study environment](../clinical_response_replication/README.md) and run from the repository root.
