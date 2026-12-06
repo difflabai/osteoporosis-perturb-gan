@@ -1,0 +1,99 @@
+{
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12023344/",
+  "assets": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12023344.1/JME-24-0143fig5.jpg",
+      "sha256": "7f44b475aa95a785c9335a0441eda6fd8a87ae6ac6476640c1819b06e1663260"
+    }
+  ],
+  "panels": [
+    {
+      "panel": "5 upper right (B in image)",
+      "asset_index": 0,
+      "context": "GIPR",
+      "endpoint": "eroded bone surface (%)",
+      "summary": "median",
+      "axis_y": [
+        118.5,
+        16
+      ],
+      "top_value": 8,
+      "arms": [
+        {
+          "name": "vehicle",
+          "dose": 0,
+          "x": 562,
+          "y": 68.5
+        },
+        {
+          "name": "GIP",
+          "dose": 0.01,
+          "x": 600,
+          "y": 105
+        },
+        {
+          "name": "GIP plus receptor antagonist",
+          "dose": 0.01,
+          "x": 638,
+          "y": 72.5
+        }
+      ]
+    },
+    {
+      "panel": "5 lower right (D in image)",
+      "asset_index": 0,
+      "context": "other GPCRs",
+      "endpoint": "eroded bone surface (%)",
+      "summary": "median",
+      "axis_y": [
+        524,
+        423.5
+      ],
+      "top_value": 8,
+      "arms": [
+        {
+          "name": "vehicle",
+          "dose": 0,
+          "x": 316,
+          "y": 473.5
+        },
+        {
+          "name": "4-CMTB (FFAR2)",
+          "dose": 10,
+          "x": 349,
+          "y": 509
+        },
+        {
+          "name": "4-CMTB plus antagonist",
+          "dose": 10,
+          "x": 380,
+          "y": 488.5
+        },
+        {
+          "name": "TUG-891 (FFAR4)",
+          "dose": 10,
+          "x": 410,
+          "y": 512.5
+        },
+        {
+          "name": "fMLF (FPR)",
+          "dose": 1,
+          "x": 473,
+          "y": 517.5
+        },
+        {
+          "name": "zaprinast (GPR35)",
+          "dose": 10,
+          "x": 570,
+          "y": 501.5
+        },
+        {
+          "name": "DL-175 (GPR84)",
+          "dose": 10,
+          "x": 630,
+          "y": 498
+        }
+      ]
+    }
+  ]
+}

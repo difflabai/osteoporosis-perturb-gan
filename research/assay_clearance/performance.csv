@@ -1,0 +1,14 @@
+method,policy,parents,scaffolds,interior_doses,skipped,below_floor_skipped,overextended_parents,overextended_scaffolds,covered_scaffolds,largest_scaffold
+challenger,adjusted,100,61,300,0,0,0,0,56,22
+challenger,point,100,61,300,290,7,7,7,6,22
+linear,adjusted,100,61,300,220,0,0,0,55,22
+linear,point,100,61,300,265,1,1,1,9,22
+lower_flank,adjusted,100,61,300,220,0,0,0,55,22
+lower_flank,point,100,61,300,243,0,0,0,24,22
+measure,measured_only,100,61,300,0,0,0,0,61,22
+pchip,adjusted,100,61,300,203,0,0,0,55,22
+pchip,point,100,61,300,284,3,3,3,6,22
+primary,adjusted,100,61,300,0,0,0,0,56,22
+primary,point,100,61,300,290,7,7,7,6,22
+ridge,adjusted,100,61,300,172,0,0,0,56,22
+ridge,point,100,61,300,287,5,5,5,9,22

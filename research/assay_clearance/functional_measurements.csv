@@ -1,0 +1,11 @@
+panel,endpoint,summary,context,arm,nominal_uM,plotted_n,value_approx,difference_from_first_arm_pp_approx,one_pixel_pp
+5 upper right (B in image),eroded bone surface (%),median,GIPR,vehicle,0,,3.9,0.0,0.078
+5 upper right (B in image),eroded bone surface (%),median,GIPR,GIP,0.01,,1.05,-2.85,0.078
+5 upper right (B in image),eroded bone surface (%),median,GIPR,GIP plus receptor antagonist,0.01,,3.59,-0.31,0.078
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,vehicle,0,,4.02,0.0,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,4-CMTB (FFAR2),10,,1.19,-2.83,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,4-CMTB plus antagonist,10,,2.83,-1.19,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,TUG-891 (FFAR4),10,,0.92,-3.1,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,fMLF (FPR),1,,0.52,-3.5,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,zaprinast (GPR35),10,,1.79,-2.23,0.08
+5 lower right (D in image),eroded bone surface (%),median,other GPCRs,DL-175 (GPR84),10,,2.07,-1.95,0.08
