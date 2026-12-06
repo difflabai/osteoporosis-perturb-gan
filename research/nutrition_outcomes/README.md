@@ -14,6 +14,18 @@ In the independent Decalyos II trial, 27/393 women receiving the two active prep
 
 Training on the three-year Decalyos I participant counts, ParticleGAN forecast a two-year recorded hip-fracture risk of 6.2% in both groups. Observed risks in Decalyos II were 6.9% and 11.1%. Direct extrapolation predicted a treatment advantage of 1.7 percentage points, and carrying forward the source risks predicted 2.5 points. The primary model produced no treatment difference and missed the prespecified score criterion. The independent menu trial above used a different intervention and was never entered into the individual-level scoring model. [Model and baseline results](metrics.csv) · [Observed effects](effects.csv)
 
+## What changes outside residential care?
+
+The Women’s Health Initiative randomized 36,282 postmenopausal women aged 50–79 to 1,000 mg/day of elemental calcium plus 400 IU/day of vitamin D3 or placebo. Over a mean seven years, 175 versus 199 hip fractures were recorded, or 1.4 fewer per 1,000 women assigned supplements. The trial's hip-fracture hazard ratio was 0.88 (95% CI 0.72–1.08). Clinically diagnosed urinary stones were reported by 449 versus 381 women, or 3.7 more per 1,000 assigned supplements (HR 1.17, 95% CI 1.02–1.34). Each absolute frequency uses the original arm size. The hazard ratios incorporate follow-up. The two outcomes have different consequences and may overlap within a participant. [Fracture trial](https://doi.org/10.1056/NEJMoa055218) · [Stone outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3127502/) · [Absolute frequencies](setting_effects.csv)
+
+The facility menu trial supports correcting low calcium and protein intake in comparable residents. WHI gives little support for extending a routine pill-based fracture-prevention strategy to community-dwelling women irrespective of intake, and it documents a stone excess. WHI used a different calcium source and lower vitamin D dose than Decalyos. Cross-trial differences cannot identify which feature explains the outcomes. [Residential-care food trial](https://www.bmj.com/content/375/bmj.n2364) · [WHI](https://doi.org/10.1056/NEJMoa055218)
+
+## Does fitting the two arms separately help?
+
+Separate models trained on Decalyos I predicted 1.7 fewer hip fractures per 100 women in Decalyos II. The shared model predicted equal risk. The observed difference was 4.2 fewer per 100. Direct extrapolation also predicted 1.7 fewer, and carrying forward the original arm risks predicted 2.5 fewer. The separate model had worse Brier loss than each baseline and missed the retention criterion despite improving the treatment contrast relative to the shared fit. [Forecasts](arm_forecasts.csv) · [Comparisons](arm_comparisons.csv)
+
+This follow-up used the original source counts and eight fresh arm-specific fits. Each arm received 3,000 updates per variant and seed, doubling the total updates for a two-arm comparison. The subgroup and later trial outcomes were already public and the original forecast had already been scored when this comparison was designed. [Follow-up protocol](PROTOCOL.md) · [Model decision](arm_decision.json)
+
 ## Reproduction
 
 The primary and challenger models use the ALZ Unified v17 recipe in ParticleGAN 0.16.2, 3,000 updates each and seeds 22 and 251. Changing the treatment arm changed the continuous generator scores in every fit. With the same random inputs for both arms, none of the 4,096 paired draws per fit changed its binary event classification. [Matched-draw check](arm_diagnostics.csv) For a same-cohort forecast the already recorded events can still produce different cumulative probabilities. The clinical comparisons use published counts. These retrospective forecasts use the source counts and duration alone. [Design](PROTOCOL.md) · [Formulation](../patient_outcomes/formulation.json) · [Fit receipts and learning curves](fits/) · [Per-seed probabilities](seed_risks.csv)
@@ -25,5 +37,10 @@ python -B research/verify_formulation.py --check-pypi
 python -B research/nutrition_outcomes/analyze.py freeze
 python -B research/nutrition_outcomes/analyze.py score
 python -B research/nutrition_outcomes/diagnostics.py
+python -B research/nutrition_outcomes/arm_models.py freeze
+python -B research/nutrition_outcomes/arm_comparison.py
+python -B research/nutrition_outcomes/setting_effects.py
 python -B research/replay_treatment.py
 ```
+
+To refit one arm from its original study counts, run `python -B research/nutrition_outcomes/arm_models.py fit active primary 22` in a fresh checkout. Use `comparator` for the control arm, `challenger` for the second variant, and `251` for the second seed.

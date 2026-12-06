@@ -685,7 +685,14 @@ STUDIES = {
         ["forecasts.csv", "scores.csv", "results.csv", "count_results.csv"],
     ),
     "nutrition_outcomes": (
-        [["analyze.py", "freeze"], ["analyze.py", "score"], ["diagnostics.py"]],
+        [
+            ["analyze.py", "freeze"],
+            ["analyze.py", "score"],
+            ["diagnostics.py"],
+            ["arm_models.py", "freeze"],
+            ["arm_comparison.py"],
+            ["setting_effects.py"],
+        ],
         [
             "seed_risks.csv",
             "frozen.csv",
@@ -695,6 +702,13 @@ STUDIES = {
             "decision.json",
             "weighted_scores.csv",
             "arm_diagnostics.csv",
+            "arm_seed_risks.csv",
+            "arm_forecasts.csv",
+            "arm_metrics.csv",
+            "arm_comparisons.csv",
+            "arm_weighted_scores.csv",
+            "arm_decision.json",
+            "setting_effects.csv",
         ],
     ),
 }
