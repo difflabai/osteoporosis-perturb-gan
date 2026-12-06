@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### How much does zoledronic acid reduce vertebral fractures in men?
+
+In men with osteoporosis, 9 of 553 assigned zoledronic acid and 28 of 574 assigned placebo had a new radiographic vertebral fracture over two years. That is 3.3 fewer men per 100 (95% CI 1.2–5.5). For clinically apparent fractures the estimated reduction was 0.8 per 100 (95% CI −0.6 to 2.3). [Randomized outcomes and model comparison](research/program_transfer/README.md)
+
 ### What fracture risk can be ruled out during a bisphosphonate holiday?
 
 After three annual zoledronic acid infusions, 30/486 women who stopped and 14/469 who continued had a new vertebral fracture on follow-up imaging. That is 3.2 more per 100 assessed over the next three years (95% CI 0.5 to 6.0). [Randomized outcomes and model comparison](research/withdrawal_margins/README.md)

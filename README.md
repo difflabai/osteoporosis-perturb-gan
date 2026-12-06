@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[How much does zoledronic acid reduce vertebral fractures in men?](research/program_transfer/README.md)
+
 [What fracture risk can be ruled out during a bisphosphonate holiday?](research/withdrawal_margins/README.md)
 
 [Can walking at six weeks rule out mobility restrictions a year after hip fracture?](research/followup_screen/README.md)
