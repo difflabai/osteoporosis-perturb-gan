@@ -1,0 +1,13 @@
+source,rule,error_change_pp,loss_change,lower95,upper95,beats_matched
+primary raw,additive,0.0401874572102,0.0273662907421,0.0125296433668,0.0422029381174,False
+primary calibrated,additive,-0.370660106397,-0.00152920371301,-0.00231000729296,-0.000748400133068,True
+primary guarded,additive,0,0,0,0,False
+primary raw,multiplicative odds,0.0742943215099,0.027531914648,0.012758584141,0.042305245155,False
+primary calibrated,multiplicative odds,0,0,0,0,False
+primary guarded,multiplicative odds,0,0,0,0,False
+challenger raw,additive,0.0401874572102,0.0273662907421,0.0125296433668,0.0422029381174,False
+challenger calibrated,additive,-0.370660106397,-0.00152920371301,-0.00231000729296,-0.000748400133068,True
+challenger guarded,additive,0,0,0,0,False
+challenger raw,multiplicative odds,0.0742943215099,0.027531914648,0.012758584141,0.042305245155,False
+challenger calibrated,multiplicative odds,0,0,0,0,False
+challenger guarded,multiplicative odds,0,0,0,0,False
