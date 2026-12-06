@@ -1,0 +1,20 @@
+{
+  "source_duration": 36,
+  "units": "months",
+  "active": "upfront",
+  "comparator": "delayed",
+  "evaluations": [
+    {
+      "setting": "Z-FAST final",
+      "duration": 60,
+      "cohort": "same_cohort",
+      "role": "primary"
+    },
+    {
+      "setting": "N03CC",
+      "duration": 60,
+      "cohort": "external",
+      "role": "secondary"
+    }
+  ]
+}
