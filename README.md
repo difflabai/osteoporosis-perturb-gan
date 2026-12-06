@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+[Does accelerating hip-fracture surgery reduce delirium or mortality?](research/baseline_risk_transfer/README.md)
+
 [Does extra knee-extension training improve recovery after hip fracture?](research/prognostic_adjustment/README.md)
 
 [Does lighter sedation during hip-fracture repair prevent delirium?](research/replication_intervals/README.md)
