@@ -24,7 +24,7 @@ Each risk difference is the active-arm event proportion minus the comparator-arm
 All six study attempts use ParticleGAN 0.16.2 and the ALZ Unified v17 formulation. From the repository root, the following commands install the pinned research dependencies and replay the models, simple baselines and clinical comparisons.
 
 ```sh
-python -m pip install -r research/participant_outcomes/requirements.txt
+python -m pip install -r research/functional_response/requirements.txt
 python -B research/replay_treatment.py
 ```
 

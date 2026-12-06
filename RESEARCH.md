@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Walking recovery after hip fracture
+
+After six weeks, 16 of 16 reassessed participants who initially needed help walking regained independence with conventional treadmill training, compared with 10 of 16 receiving usual care. Attrition and the small sample leave substantial uncertainty. [Randomized functional outcomes and model comparison](research/functional_response/README.md)
+
 ### Fracture prevention by baseline risk
 
 A model trained on MORE predicted essentially no raloxifene benefit in a separate three-year trial. Untreated fracture risk differed substantially, especially among women with an existing vertebral fracture. [External subgroup comparison](research/subgroup_transfer/README.md)
