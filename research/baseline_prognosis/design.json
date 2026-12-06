@@ -15,9 +15,73 @@
     "covariate": "Age",
     "any_walk": "Recover ambulation (1=yes;2=no)",
     "independent_walk": "Recover independent ambulation (1=yes;2=no)",
-    "sessions": "Nº of physiotherapy sessions"
+    "sessions": "Nº of physiotherapy sessions",
+    "aid": "Technical aid (0=None;1=Conventional walker;2=Wheelchair;3=Conventional Walker + wheelchair for long distances)"
   },
   "reverse": false,
   "endpoint": "Barthel Index at the second assessment",
-  "covariate": "age in years"
+  "covariate": "age in years",
+  "secondary": [
+    {
+      "outcome": "Recovered any walking",
+      "end": "any_walk",
+      "event": 1
+    },
+    {
+      "outcome": "Recovered independent walking",
+      "end": "independent_walk",
+      "event": 1
+    },
+    {
+      "outcome": "Recorded therapy sessions",
+      "end": "sessions"
+    }
+  ],
+  "events": [
+    {
+      "outcome": "Recovered any walking",
+      "all": [
+        {
+          "column": "any_walk",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    },
+    {
+      "outcome": "Coded as walking independently",
+      "all": [
+        {
+          "column": "independent_walk",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    },
+    {
+      "outcome": "Walking recovered without a recorded aid",
+      "all": [
+        {
+          "column": "any_walk",
+          "op": "eq",
+          "threshold": 1
+        },
+        {
+          "column": "aid",
+          "op": "eq",
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "outcome": "Conventional walker only",
+      "all": [
+        {
+          "column": "aid",
+          "op": "eq",
+          "threshold": 1
+        }
+      ]
+    }
+  ]
 }
