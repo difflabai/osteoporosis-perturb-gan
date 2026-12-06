@@ -18,7 +18,7 @@ An alternative blood-pressure drug with direct comparative fracture evidence was
 
 ### What the model predicted
 
-The primary model forecast 2.63 serious hip-fracture reports per 1,000 telmisartan recipients in PRoFESS. The observed rate was 2.60. Across all 12 eligible fracture terms the mean absolute error was 0.306 per 1,000, versus 0.290 for equal risks and 0.295 for ridge. The primary model improved six terms and worsened six relative to equal risks. The close hip estimate gives no reason to promote this method for predicting benefit in individual patients. [Frozen estimates and observations](scored.csv) · [All comparators](comparison.csv) · [Stratum sensitivity](sensitivity.csv)
+The primary model forecast 2.63 serious hip-fracture reports per 1,000 telmisartan recipients in PRoFESS. The observed rate was 2.60. Across all 12 eligible fracture terms the mean absolute error was 0.306 per 1,000, versus 0.290 for equal risks and 0.295 for ridge. The primary model improved six terms and worsened six relative to equal risks. Using raw placebo rates gave errors of 0.300 for the model and 0.283 for equal risks per 1,000. The close hip estimate gives no reason to promote this method for predicting benefit in individual patients. [Frozen estimates and observations](scored.csv) · [All comparators](comparison.csv) · [Stratum sensitivity](sensitivity.csv)
 
 ### Forecast design and safety
 
@@ -31,7 +31,7 @@ Serious hypotension in PRoFESS occurred in 45 of 10,013 telmisartan recipients a
 From the repository root, install the reference environment and verify the release. The study replays the fitted weights locally and scores the public counts. To retrain, run `model.py prepare`, then `model.py fit VARIANT SEED` for each primary or challenger setting and seeds 22 and 251 before replaying. To refresh the count tables into a separate directory, run `python research/telmisartan/registry.py OUTPUT_DIRECTORY`. The export selects the randomized arms by exact title and retains separate denominators for every term.
 
 ```sh
-python -m pip install -r research/patient_outcomes/requirements.txt
+python -m pip install -r research/patient_outcomes/requirements.txt scipy==1.16.0
 python research/verify_formulation.py --check-pypi
 python research/telmisartan/model.py freeze
 python research/telmisartan/score.py
