@@ -1,0 +1,23 @@
+{
+  "filename": "RawData_hipfracture.xlsx",
+  "sha256": "7e1482ed5335aaf0fd5b08152c3040bfe6df69ce0b709d5604c0047ad6a61397",
+  "download": "https://zenodo.org/records/4549307/files/RawData_hipfracture.xlsx?download=1",
+  "source": "https://doi.org/10.5281/zenodo.4549307",
+  "id": "id",
+  "arms": {
+    "0": "SWalker",
+    "1": "control"
+  },
+  "columns": {
+    "arm": "Group (1=control;0=intervention)",
+    "before": "BARTHEL B",
+    "after": "BARTHEL I",
+    "covariate": "Age",
+    "any_walk": "Recover ambulation (1=yes;2=no)",
+    "independent_walk": "Recover independent ambulation (1=yes;2=no)",
+    "sessions": "Nº of physiotherapy sessions"
+  },
+  "reverse": false,
+  "endpoint": "Barthel Index at the second assessment",
+  "covariate": "age in years"
+}
