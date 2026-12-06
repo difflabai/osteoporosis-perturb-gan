@@ -1,0 +1,35 @@
+{
+  "observed_threshold_ranges": [
+    {
+      "subgroup": "all",
+      "action": "placebo",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.05982905982905984,
+      "upper": null
+    },
+    {
+      "subgroup": "all",
+      "action": "one_infusion",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.020517676767676768,
+      "upper": 0.05982905982905984
+    },
+    {
+      "subgroup": "all",
+      "action": "two_infusions",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.0,
+      "upper": 0.020517676767676768
+    }
+  ],
+  "second_planned_infusion_incremental_fragility_fractures_prevented_per_1000": [
+    20.517676767676768,
+    -39.95353361231113,
+    80.8476541643508
+  ],
+  "older_trial_fragility_fractures_prevented_per_1000": [
+    68.0,
+    36.26800108176505,
+    99.69809827304732
+  ]
+}

@@ -1,0 +1,11 @@
+method,subgroup,action,predicted_gain_per_1000,observed_gain_per_1000,absolute_error_per_1000
+empirical,all,one_infusion,68.0,59.82905982905984,8.170940170940167
+empirical,all,two_infusions,68.0,80.3467365967366,12.346736596736601
+primary,all,one_infusion,-0.0,59.82905982905984,59.82905982905984
+primary,all,two_infusions,-0.0,80.3467365967366,80.3467365967366
+challenger,all,one_infusion,-0.0,59.82905982905984,59.82905982905984
+challenger,all,two_infusions,-0.0,80.3467365967366,80.3467365967366
+half_effect,all,one_infusion,34.0,59.82905982905984,25.829059829059837
+half_effect,all,two_infusions,34.0,80.3467365967366,46.346736596736605
+no_benefit,all,one_infusion,-0.0,59.82905982905984,59.82905982905984
+no_benefit,all,two_infusions,-0.0,80.3467365967366,80.3467365967366
