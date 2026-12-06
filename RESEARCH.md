@@ -8,6 +8,10 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
+### Can walking at six weeks rule out mobility restrictions a year after hip fracture?
+
+Among 34 people assessed one year after hip-fracture rehabilitation, all could walk independently on level ground, but 17 still needed help or supervision on stairs or uneven surfaces. A six-week screen based only on level-ground walking would have missed 12 of those 17. Another 36 randomized people lacked the one-year assessment. [Screening results and treatment evidence](research/followup_screen/README.md)
+
 ### Does accelerating hip-fracture surgery reduce delirium or mortality?
 
 In HIP ATTACK, surgery at a median of 6 hours after diagnosis versus 24 hours led to 2.9 fewer delirium cases per 100 by day seven (95% CI 0.7 to 5.1). Ninety-day mortality and major complications were similar between groups. [Trial evidence and forecast comparison](research/baseline_risk_transfer/README.md)

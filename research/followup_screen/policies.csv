@@ -1,0 +1,9 @@
+panel,method,people,skipped,true_positive,false_positive,true_negative,false_negative,unknown_skipped,unknown_flagged,sensitivity_lower95,npv_lower95,worst_sensitivity_lower95,worst_npv_lower95,additional_detected_events,additional_correct_skips,qualifies
+held out,direct,35,2,10,6,2,0,0,17,0.7411344491,0.2236067977,0.7411344491,0.2236067977,19,27,False
+held out,prevalence,35,0,10,8,0,0,0,17,0.7411344491,,0.7411344491,,19,29,False
+held out,stratified,35,0,10,8,0,0,0,17,0.7411344491,,0.7411344491,,19,29,False
+held out,logistic,35,0,10,8,0,0,0,17,0.7411344491,,0.7411344491,,19,29,False
+held out,kernel,35,2,10,6,2,0,0,17,0.7411344491,0.2236067977,0.7411344491,0.2236067977,19,27,False
+held out,primary,35,2,10,6,2,0,0,17,0.7411344491,0.2236067977,0.7411344491,0.2236067977,19,27,False
+held out,challenger,35,2,10,6,2,0,0,17,0.7411344491,0.2236067977,0.7411344491,0.2236067977,19,27,False
+full cohort,direct,70,4,17,13,4,0,0,36,0.8384338887,0.4728708045,0.8384338887,0.4728708045,12,25,False
