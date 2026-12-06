@@ -1,0 +1,19 @@
+arm,primary,endpoint,people,known,yes,unknown
+Adaptability treadmill,favorable,needs_supervision,1,1,1,0
+Adaptability treadmill,adverse,needs_supervision,16,16,1,0
+Adaptability treadmill,unknown,needs_supervision,7,0,0,7
+Conventional treadmill,favorable,needs_supervision,1,1,0,0
+Conventional treadmill,adverse,needs_supervision,16,16,1,0
+Conventional treadmill,unknown,needs_supervision,6,0,0,6
+Usual physical therapy,favorable,needs_supervision,5,5,2,0
+Usual physical therapy,adverse,needs_supervision,12,12,1,0
+Usual physical therapy,unknown,needs_supervision,6,0,0,6
+Adaptability treadmill,favorable,faller,1,1,1,0
+Adaptability treadmill,adverse,faller,16,13,3,3
+Adaptability treadmill,unknown,faller,7,0,0,7
+Conventional treadmill,favorable,faller,1,1,0,0
+Conventional treadmill,adverse,faller,16,15,5,1
+Conventional treadmill,unknown,faller,6,0,0,6
+Usual physical therapy,favorable,faller,5,5,3,0
+Usual physical therapy,adverse,faller,12,9,4,3
+Usual physical therapy,unknown,faller,6,2,2,4

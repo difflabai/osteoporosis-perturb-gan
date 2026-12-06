@@ -750,6 +750,18 @@ STUDIES = {
             "support.csv",
         ],
     ),
+    "meaningful_change": (
+        [["forecast.py"], ["score.py"]],
+        [
+            "forecasts.csv",
+            "scores.csv",
+            "comparisons.csv",
+            "arms.csv",
+            "contrasts.csv",
+            "collateral.csv",
+            "diaries.csv",
+        ],
+    ),
     "event_free_time": (
         [
             ["model.py", "prepare"],
