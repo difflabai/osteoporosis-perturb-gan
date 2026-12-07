@@ -1,0 +1,42 @@
+{
+  "setting": "challenger",
+  "seed": 251,
+  "source_sha256": "82b15e8384ced09bba45b40d86c573be9e60f3e9bfd4b9227a8520be12804d8f",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "group_size": 16,
+  "draw_count": 4096,
+  "binary": {
+    "hard_hits": [
+      0,
+      0
+    ],
+    "continuous_arm_means": [
+      0.017162816162453964,
+      0.01529398886486888
+    ],
+    "outside_fraction": [
+      0.382568359375,
+      0.42578125
+    ],
+    "paired_raw_mean_absolute_change": 0.006732257010298781,
+    "paired_raw_mean_signed_change": -0.003040415802388452,
+    "paired_switched_class": 0
+  },
+  "grouped": {
+    "hard_hits": [
+      0,
+      0
+    ],
+    "continuous_arm_means": [
+      0.10382944418597617,
+      0.10186148981301812
+    ],
+    "outside_fraction": [
+      0.349365234375,
+      0.38134765625
+    ],
+    "paired_raw_mean_absolute_change": 0.0035610754530353006,
+    "paired_raw_mean_signed_change": -0.0033036024651664775,
+    "paired_switched_class": 0
+  }
+}
