@@ -1,0 +1,277 @@
+{
+  "focus": {
+    "30": {
+      "liberal": {
+        "assessed": 995,
+        "composite": 459,
+        "walking": 536,
+        "dependent": 407,
+        "dead": 52
+      },
+      "restrictive": {
+        "assessed": 1000,
+        "composite": 481,
+        "walking": 519,
+        "dependent": 438,
+        "dead": 43
+      }
+    },
+    "60": {
+      "liberal": {
+        "assessed": 998,
+        "composite": 351,
+        "walking": 647,
+        "dependent": 275,
+        "dead": 76
+      },
+      "restrictive": {
+        "assessed": 1001,
+        "composite": 347,
+        "walking": 654,
+        "dependent": 281,
+        "dead": 66
+      }
+    },
+    "safety": {
+      "mi": [
+        [
+          23,
+          1005
+        ],
+        [
+          38,
+          1008
+        ]
+      ],
+      "acs_death": [
+        [
+          43,
+          1005
+        ],
+        [
+          52,
+          1008
+        ]
+      ],
+      "chf": [
+        [
+          27,
+          1005
+        ],
+        [
+          35,
+          1007
+        ]
+      ],
+      "hospital_death": [
+        [
+          20,
+          1005
+        ],
+        [
+          14,
+          1008
+        ]
+      ]
+    },
+    "blood": [
+      {
+        "units": 1866,
+        "assessed": 1003,
+        "received": 970,
+        "categories": [
+          33,
+          420,
+          346,
+          132,
+          72
+        ]
+      },
+      {
+        "units": 652,
+        "assessed": 1007,
+        "received": 413,
+        "categories": [
+          594,
+          246,
+          127,
+          24,
+          16
+        ]
+      }
+    ],
+    "randomized": [
+      1007,
+      1009
+    ]
+  },
+  "coronary": {
+    "30": {
+      "liberal": {
+        "assessed": 396,
+        "composite": 201,
+        "walking": 195,
+        "dependent": 174,
+        "dead": 27
+      },
+      "restrictive": {
+        "assessed": 399,
+        "composite": 203,
+        "walking": 196,
+        "dependent": 185,
+        "dead": 19
+      }
+    },
+    "60": {
+      "liberal": {
+        "assessed": 399,
+        "composite": 159,
+        "walking": 240,
+        "dependent": 121,
+        "dead": 38
+      },
+      "restrictive": {
+        "assessed": 401,
+        "composite": 154,
+        "walking": 247,
+        "dependent": 125,
+        "dead": 29
+      }
+    },
+    "safety": {
+      "mi": [
+        [
+          13,
+          401
+        ],
+        [
+          25,
+          403
+        ]
+      ],
+      "acs_death": [
+        [
+          20,
+          401
+        ],
+        [
+          30,
+          402
+        ]
+      ],
+      "chf": [
+        [
+          19,
+          401
+        ],
+        [
+          12,
+          402
+        ]
+      ],
+      "hospital_death": [
+        [
+          13,
+          401
+        ],
+        [
+          6,
+          402
+        ]
+      ]
+    },
+    "blood": [
+      {
+        "units": 750,
+        "assessed": 400,
+        "received": 392,
+        "categories": [
+          8,
+          171,
+          136,
+          52,
+          33
+        ]
+      },
+      {
+        "units": 268,
+        "assessed": 402,
+        "received": 170,
+        "categories": [
+          232,
+          100,
+          52,
+          12,
+          6
+        ]
+      }
+    ],
+    "randomized": [
+      402,
+      403
+    ]
+  },
+  "trife": {
+    "all": {
+      "n": [
+        140,
+        144
+      ],
+      "death_30": [
+        12,
+        21
+      ],
+      "death_90": [
+        30,
+        40
+      ],
+      "barthel_independent_or_moderately_dependent": [
+        32,
+        38
+      ]
+    },
+    "nursing": {
+      "n": [
+        90,
+        89
+      ],
+      "death_30": [
+        9,
+        16
+      ],
+      "death_90": [
+        18,
+        32
+      ],
+      "barthel_independent_or_moderately_dependent": [
+        15,
+        18
+      ]
+    },
+    "sheltered": {
+      "n": [
+        50,
+        55
+      ],
+      "death_30": [
+        3,
+        5
+      ],
+      "death_90": [
+        12,
+        8
+      ],
+      "barthel_independent_or_moderately_dependent": [
+        17,
+        20
+      ]
+    }
+  },
+  "extended": {
+    "overall": "1\u00b709 (0\u00b795\u20131\u00b725)",
+    "coronary": "1\u00b726 (1\u00b704\u20131\u00b754)",
+    "coronary_interaction_p": "0\u00b706",
+    "nursing": "1\u00b705 (0\u00b775\u20131\u00b746)",
+    "nursing_interaction_p": "0\u00b784"
+  }
+}

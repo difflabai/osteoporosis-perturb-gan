@@ -1,4 +1,4 @@
-"""Fit three recovery states to the randomized pilot and verify archived draws."""
+"""Fit the pilot recovery states or FOCUS secondary outcomes and verify archived draws."""
 
 import argparse
 import hashlib
@@ -20,18 +20,32 @@ from train import (
 )
 
 
-def run(variant, seed, write):
+def run(variant, seed, write, result_hip=False):
     spec = load_formulation()
     check_pypi(spec)
     config = spec["variants"][variant].copy()
     lr = config.pop("lr")
-    table = counts(load("pilot"))
+    if result_hip:
+        source, folder = "focus_training", "result_hip_weights"
+        records = load(source)
+        table = np.array(
+            [
+                [n - k, k]
+                for outcome in ("death30", "transfused")
+                for k, n in records[outcome]
+            ]
+        )
+        levels = [-1.0, 1.0]
+    else:
+        source, folder = "pilot", "weights"
+        table = counts(load(source))
+        levels = [-1.0, 0.0, 1.0]
     n = table.sum(axis=1)
-    y = np.repeat(np.tile([-1.0, 0.0, 1.0], len(n)), table.ravel())[:, None]
+    y = np.repeat(np.tile(levels, len(n)), table.ravel())[:, None]
     label = np.repeat(np.arange(len(n)), n)
     data = {
         "source_sha256": np.array(
-            hashlib.sha256((ROOT / "pilot.json").read_bytes()).hexdigest()
+            hashlib.sha256((ROOT / f"{source}.json").read_bytes()).hexdigest()
         )
     }
     with seeded_cpu_rng(seed):
@@ -61,9 +75,11 @@ def run(variant, seed, write):
                 )
             finally:
                 noise.sigma = config["prior_sigma"]
-            if draws.shape != (2, 4096, 1) or not np.isfinite(draws).all():
+            if draws.shape != (len(n), 4096, 1) or not np.isfinite(draws).all():
                 raise ValueError("Incomplete or invalid draws")
-            data[f"rates_{step}"] = decode(draws)
+            data[f"rates_{step}"] = (
+                (draws > 0).mean(axis=(1, 2)) if result_hip else decode(draws)
+            )
             if step == spec["updates"]:
                 data["draws"] = draws
 
@@ -81,7 +97,7 @@ def run(variant, seed, write):
                     if torch.is_tensor(v)
                     else np.array(json.dumps(v, sort_keys=True))
                 )
-    archive = ROOT / "weights" / f"{variant}-{seed}.npz"
+    archive = ROOT / folder / f"{variant}-{seed}.npz"
     if write:
         archive.parent.mkdir(exist_ok=True)
         np.savez_compressed(archive, **data)
@@ -99,5 +115,8 @@ if __name__ == "__main__":
     p.add_argument("variant", choices=["primary", "challenger"])
     p.add_argument("seed", type=int, choices=[22, 251])
     p.add_argument("--write", action="store_true")
+    p.add_argument(
+        "--result-hip", action="store_true", help="fit FOCUS for the prospective trial"
+    )
     torch.set_num_threads(1)
     run(**vars(p.parse_args()))
