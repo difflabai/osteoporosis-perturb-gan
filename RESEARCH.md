@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+Pre-fracture dementia identified higher delirium risk after hip fracture, but it gave little guidance on who could safely forgo geriatric care. An ALZ-formulation ParticleGAN trained on Boston or Oslo would withhold the service from patients with dementia in both external tests. Simple subgroup frequencies gave more accurate risk forecasts across 439 assessed patients. In Umeå, people with dementia spent a mean of 3.2 days with postoperative delirium on the multidisciplinary ward and 12.8 days with usual care. Compare how care teams reduce persistent delirium and support mobility at fixed follow-up times. [Geriatric care, source tables and external forecasts](research/hip_fracture_delirium/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
