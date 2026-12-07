@@ -10,7 +10,6 @@ from itertools import pairwise
 from pathlib import Path
 
 import numpy as np
-
 from data import ARMS, ROOT, STRATA, record
 
 MANUSCRIPT_SHA = "f455ca0c29986ae48bd3e7d90c50a22a1454a9c5cc69031673dd4ed297e98b6e"
