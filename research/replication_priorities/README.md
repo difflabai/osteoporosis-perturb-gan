@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does gait speed add to age and bone density when prioritising fracture review?](participant_decisions/README.md)
+
 [How well do fracture forecasts transfer between bisphosphonate extensions?](marker_replication/README.md)
 
 [Who had fewer fractures after continuing alendronate beyond five years?](pretreatment/README.md)
