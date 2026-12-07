@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Did extra knee-strength training restore independence with tolerable movement pain?](paired_rehabilitation/README.md)
+
 [How many women avoided both a clinical fracture and a major cardiovascular event?](joint_outcomes/README.md)
 
 [Can a small safety sample resolve cardiovascular risk with romosozumab?](local_outcomes/README.md)

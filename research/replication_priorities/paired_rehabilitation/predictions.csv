@@ -1,0 +1,41 @@
+training_fold,test_fold,arm,stratum,method,people,joint_responses,predicted_probability
+0,1,active,0,arm only,9,6,0.7291666667
+0,1,active,0,cell joint frequency,9,6,0.8500000000
+0,1,active,0,product of cell frequencies,9,6,0.8075000000
+0,1,active,0,joint ParticleGAN,9,6,1.0000000000
+0,1,active,0,product of ParticleGAN margins,9,6,1.0000000000
+0,1,active,1,arm only,13,9,0.7291666667
+0,1,active,1,cell joint frequency,13,9,0.6333333333
+0,1,active,1,product of cell frequencies,13,9,0.4433333333
+0,1,active,1,joint ParticleGAN,13,9,1.0000000000
+0,1,active,1,product of ParticleGAN margins,13,9,1.0000000000
+0,1,control,0,arm only,10,9,0.7291666667
+0,1,control,0,cell joint frequency,10,9,0.9545454545
+0,1,control,0,product of cell frequencies,10,9,0.9111570248
+0,1,control,0,joint ParticleGAN,10,9,1.0000000000
+0,1,control,0,product of ParticleGAN margins,10,9,1.0000000000
+0,1,control,1,arm only,12,8,0.7291666667
+0,1,control,1,cell joint frequency,12,8,0.5357142857
+0,1,control,1,product of cell frequencies,12,8,0.4400510204
+0,1,control,1,joint ParticleGAN,12,8,1.0000000000
+0,1,control,1,product of ParticleGAN margins,12,8,1.0000000000
+1,0,active,0,arm only,9,8,0.6739130435
+1,0,active,0,cell joint frequency,9,8,0.6500000000
+1,0,active,0,product of cell frequencies,9,8,0.6175000000
+1,0,active,0,joint ParticleGAN,9,8,0.8896769110
+1,0,active,0,product of ParticleGAN margins,9,8,0.9381667756
+1,0,active,1,arm only,14,9,0.6739130435
+1,0,active,1,cell joint frequency,14,9,0.6785714286
+1,0,active,1,product of cell frequencies,14,9,0.6160714286
+1,0,active,1,joint ParticleGAN,14,9,0.8896769110
+1,0,active,1,product of ParticleGAN margins,14,9,0.9381667756
+1,0,control,0,arm only,10,10,0.7608695652
+1,0,control,0,cell joint frequency,10,10,0.8636363636
+1,0,control,0,product of cell frequencies,10,10,0.8243801653
+1,0,control,0,joint ParticleGAN,10,10,0.8948207172
+1,0,control,0,product of ParticleGAN margins,10,10,0.9381667756
+1,0,control,1,arm only,13,7,0.7608695652
+1,0,control,1,cell joint frequency,13,7,0.6538461538
+1,0,control,1,product of cell frequencies,13,7,0.4275147929
+1,0,control,1,joint ParticleGAN,13,7,0.8896769110
+1,0,control,1,product of ParticleGAN margins,13,7,0.9381667756
