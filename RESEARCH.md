@@ -63,6 +63,10 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+In VERO, severe-risk women assigned teriparatide had a 4.8% two-year clinical-fracture risk versus 9.8% with risedronate. The result directly addresses symptomatic outcomes. [Independent trials and decision analysis](research/late_outcome_transfer/clinical_decisions/README.md)
+
+During the alendronate extension, women previously assigned to abaloparatide had fewer new radiographic vertebral fractures than women previously assigned to placebo (0.37% versus 2.82%). Clinical fractures were 23 versus 24. The primary ParticleGAN forecast missed the later intervention outcome by 1.60 percentage points, compared with 0.01 for the best simple comparator. [Earlier and later trial outcomes](research/late_outcome_transfer/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction

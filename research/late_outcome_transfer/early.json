@@ -1,0 +1,21 @@
+{
+  "description": "ACTIVE vertebral fractures on radiographs during the 18-month initial treatment period",
+  "publication": "https://jamanetwork.com/journals/jama/fullarticle/2544640",
+  "columns": [
+    "arm",
+    "events",
+    "observed"
+  ],
+  "arms": [
+    [
+      "placebo",
+      30,
+      711
+    ],
+    [
+      "abaloparatide",
+      4,
+      690
+    ]
+  ]
+}

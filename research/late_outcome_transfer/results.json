@@ -1,0 +1,70 @@
+{
+  "early_log_odds_differences": {
+    "abaloparatide": -2.022218342118638
+  },
+  "late_rates": {
+    "placebo": 0.0282,
+    "abaloparatide": 0.0037
+  },
+  "source_ratios_by_seed": {
+    "binary_primary": {
+      "abaloparatide": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "binary_challenger": {
+      "abaloparatide": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "spread_primary": {
+      "abaloparatide": [
+        0.08514243944976739,
+        0.27717213034928395
+      ]
+    },
+    "spread_challenger": {
+      "abaloparatide": [
+        0.0886758615793297,
+        0.2660617285971316
+      ]
+    }
+  },
+  "forecast": {
+    "direct": {
+      "abaloparatide": 0.0038262122375672908
+    },
+    "half": {
+      "abaloparatide": 0.010447012974756881
+    },
+    "no_contrast": {
+      "abaloparatide": 0.0282
+    },
+    "binary_primary": {
+      "abaloparatide": 0.0282
+    },
+    "binary_challenger": {
+      "abaloparatide": 0.0282
+    },
+    "spread_primary": {
+      "abaloparatide": 0.019720720437543814
+    },
+    "spread_challenger": {
+      "abaloparatide": 0.019869370661234814
+    }
+  },
+  "mean_absolute_error": {
+    "direct": 0.0001262122375672906,
+    "half": 0.006747012974756881,
+    "no_contrast": 0.0245,
+    "binary_primary": 0.0245,
+    "binary_challenger": 0.0245,
+    "spread_primary": 0.016020720437543816,
+    "spread_challenger": 0.016169370661234812
+  },
+  "passes_source": false,
+  "beats_baselines": false,
+  "prioritize_replication": false
+}
