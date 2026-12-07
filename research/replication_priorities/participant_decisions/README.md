@@ -16,6 +16,14 @@ An exploratory comparison added gait to the age-and-density rule after seeing th
 
 EPIDOS enrolled independently ambulatory French women aged 75 or over. The publication followed them for a mean 3.8 years and released a binary fracture indicator for 7,547 women with complete covariates. Individual follow-up and competing-death times are unavailable in this extract. The holdout comes from the same cohort. These results measure which subsequent fractures would fall within a review list. In the separate SCOOP randomized trial, offering FRAX-based screening to women aged 70–85 reduced hip fracture incidence (HR 0.72, 95% CI 0.59 to 0.89). The primary outcome of all osteoporosis-related fractures was uncertain (0.94, 0.85 to 1.03). SCOOP tested its own assessment and treatment pathway. [EPIDOS methods and table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4378915/) · [SCOOP randomized trial](https://pubmed.ncbi.nlm.nih.gov/29254858/)
 
+## What changed in an independent Swedish cohort?
+
+In a Swedish study enrolling 351 women aged 69–79, the published reclassification table contains 347 women and 38 subsequent hip fractures. Adding measured gait speed to FRAX moved 14 future cases up and one down across the study’s 15% risk threshold. It also moved 42 women without a subsequent hip fracture up and ten down. The high-risk group grew from **26 women with 5 cases** to **71 women with 18 cases**. Finding 13 additional future cases required a net 45 additional reviews. The table cells give a positive predictive value of 18/71 (25.4%) after adding gait. The paper’s footnote prints 18.5% for that same fraction. [Lundin et al., table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5206249/) · [Source counts](swedish_gait.csv) · [Reconstructed referrals](swedish_review.csv)
+
+If only the original 26 women can be reviewed, a lottery among the 71 newly classified as high risk would capture **6.6 cases on average**, compared with five under FRAX alone. The exact yield from ranking the 71 by continuous risk cannot be recovered from their published categories. Depending on their ordering, anywhere from zero to 18 cases could be in the first 26. The Swedish investigators used a timed fast 30-metre walk with a turn and fitted the gait extension in their own cohort. This is independent evidence about gait as a marker. It leaves the French EPIDOS cutoff, trained probabilities and equal-capacity review rule externally untested.
+
+A second Swedish cohort, SUPERB, analysed 2,321 older women with complete physical tests. A one-standard-deviation lower walking speed predicted hip fracture even after adjustment for clinical risk factors, femoral-neck density and the other functional tests (hazard ratio 1.37, 95% CI 1.06 to 1.77). A useful next test would freeze age, density and gait rules and compare fractures captured at equal review capacity in another cohort with individual scores. These referral comparisons do not measure fractures prevented by treatment. [SUPERB, table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11294044/)
+
 ## Reproduction
 
 The cohort script retrieves the published supplement, verifies its SHA-256 digest and rebuilds aggregate cells. Pass `--source PATH` to verify a local copy. The original workbook reader was verified with `xlrd==2.0.1`, and the exploratory bootstrap uses NumPy. The scoring script reproduces the metrics from the saved development fits. Use the [pinned environment](../risk_readout/requirements.txt) for training. Both ALZ Unified v17 settings, seeds 22 and 251, 3,000 updates, and all four readouts are retained. Each development event is sampled eightfold, with generated odds corrected before combining seeds. [Design](PROTOCOL.md) · [Formulation](../inputs/formulation.json) · [Development counts](development.csv)
@@ -26,6 +34,7 @@ From the repository root, run the first checks for the cohort and results. The l
 root=research/replication_priorities
 python3 -B "$root/participant_decisions/cohort.py"
 python3 -B "$root/participant_decisions/evaluate.py"
+python3 -B "$root/participant_decisions/swedish_review.py"
 python3 -B "$root/participant_decisions/referral.py"
 python3 -B "$root/participant_decisions/age_and_gait.py"
 for setting in primary challenger; do

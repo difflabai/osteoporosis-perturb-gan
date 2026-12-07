@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[How many extra fracture reviews does adding gait require?](participant_decisions/README.md#what-changed-in-an-independent-swedish-cohort)
+
 [Does gait speed add to age and bone density when prioritising fracture review?](participant_decisions/README.md)
 
 [How well do fracture forecasts transfer between bisphosphonate extensions?](marker_replication/README.md)
