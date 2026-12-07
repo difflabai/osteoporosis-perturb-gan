@@ -1,0 +1,37 @@
+{
+  "stratum": "lower",
+  "variant": "challenger",
+  "seed": 251,
+  "release": "0.16.2",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "training_sha256": "98893f23d859821bf6a8909ed29987ca41364c788fac75c46c9a7e9f389cf952",
+  "draws_per_arm": 4096,
+  "draw_counts": [
+    [
+      74,
+      150,
+      168,
+      3704
+    ],
+    [
+      74,
+      142,
+      176,
+      3704
+    ]
+  ],
+  "training_mass_units_per_arm": [
+    [
+      284,
+      522,
+      170,
+      9024
+    ],
+    [
+      176,
+      153,
+      262,
+      9409
+    ]
+  ]
+}
