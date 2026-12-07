@@ -1,6 +1,7 @@
 """Train on a single trial and verify its frozen probabilities and network weights."""
 
 import argparse
+import json
 import sys
 
 import numpy as np
@@ -25,7 +26,11 @@ def fit_source(trial, variant, seed, write):
                 ("prior", model.prior),
             ]:
                 for key, tensor in module.state_dict().items():
-                    weights[f"{part}.{key}"] = tensor.detach().cpu().numpy().copy()
+                    weights[f"{part}.{key}"] = (
+                        tensor.detach().cpu().numpy().copy()
+                        if torch.is_tensor(tensor)
+                        else np.asarray(json.dumps(tensor, sort_keys=True))
+                    )
 
     risk, _ = fit(spec, variant, seed, n, events, after_step=keep_weights)
     name = f"{trial}-{variant}-{seed}"
