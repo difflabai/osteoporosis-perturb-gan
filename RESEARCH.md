@@ -6,6 +6,8 @@ After hip fracture, HORIZON measured subsequent clinical fractures directly. For
 
 In ARCH, a random sample of 25 romosozumab recipients had a 60% chance of containing no major cardiovascular events. The full trial recorded 41 among 2,040 treated women. [Local outcomes and forecasts](research/replication_priorities/local_outcomes/README.md)
 
+The first-year ARCH counts identify separate fracture and cardiovascular risks. The possible difference in women avoiding both recorded events ranges from −0.88 to +4.20 per 100 after reconciling safety populations. [Joint treatment outcomes](research/replication_priorities/joint_outcomes/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
