@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does concern about healing justify delaying zoledronic acid after hip-fracture repair?](regimen_decisions/README.md)
+
 [Can a post-hip-fracture trial predict clinical fractures in other men with osteoporosis?](clinical_events/README.md)
 
 [Can a rare-fracture forecast from women transfer to men?](external_populations/README.md)
