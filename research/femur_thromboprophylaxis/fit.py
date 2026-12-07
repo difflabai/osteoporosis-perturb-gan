@@ -26,14 +26,15 @@ from train import (
 OUTCOMES = ("death", "pe", "proximal_dvt", "distal_dvt", "bleeding", "any_dvt")
 
 
-def run(outcome, variant, seed, write):
+def run(outcome, variant, seed, write, complement=False):
     spec = json.loads(SPEC_FILE.read_text())
     if hashlib.sha256(SPEC_FILE.read_bytes()).hexdigest() != ALZ_SPEC_SHA256:
         raise ValueError("ALZ reference formulation mismatch")
     if version("particlegan") != spec["release"]:
         raise ValueError("Installed release differs from ALZ")
     check_pypi(spec)
-    with (ROOT / "development.csv").open() as stream:
+    data_name = "complement.csv" if complement else "development.csv"
+    with (ROOT / data_name).open() as stream:
         rows = [r for r in csv.DictReader(stream) if r["outcome"] == outcome]
     totals = np.array([int(r["total"]) for r in rows])
     events = np.array([int(r["events"]) for r in rows])
@@ -84,7 +85,8 @@ def run(outcome, variant, seed, write):
         after_step=capture,
     )
     assert np.array_equal(rates, (weights["draws"] > 0).mean(axis=(1, 2)))
-    archive = ROOT / "weights" / f"{outcome}-{variant}-{seed}.npz"
+    directory = ROOT / ("complement_weights" if complement else "weights")
+    archive = directory / f"{outcome}-{variant}-{seed}.npz"
     if write:
         archive.parent.mkdir(exist_ok=True)
         np.savez_compressed(archive, **weights)
@@ -110,5 +112,10 @@ if __name__ == "__main__":
     p.add_argument("variant", choices=["primary", "challenger"])
     p.add_argument("seed", type=int, choices=[22, 251])
     p.add_argument("--write", action="store_true")
+    p.add_argument(
+        "--complement",
+        action="store_true",
+        help="Train on the other PREVENT CLOT participants",
+    )
     torch.set_num_threads(1)
     run(**vars(p.parse_args()))
