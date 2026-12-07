@@ -18,6 +18,8 @@ The first-year ARCH counts identify separate fracture and cardiovascular risks. 
 
 During hip-fracture admission, 32/45 patients on added strength training and 34/45 on usual physiotherapy regained basic mobility with no or light pain on a follow-up walking test. Six-month home rehabilitation addresses a different stage of recovery. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+In 166 women with a recent vertebral fracture and complete imaging, fluid-like baseline MRI signal identified 10 of 29 later nonunions. Adding diffuse low signal identified 10 more at a cost of 42 extra reviews. Published outcomes do not establish which scan group benefits more from rigid bracing. Early kyphoplasty preserved more height in an MRI-selected matched study, with an uncertain 12-week pain difference. Six-month MRI group rates transferred more accurately than either ParticleGAN formulation setting. [Vertebral fracture analysis](https://github.com/difflabai/osteoporosis-perturb-gan/blob/59ee11ff82af2c7f3a98a87afb0395ad481a00b1/research/vertebral_bracing/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
