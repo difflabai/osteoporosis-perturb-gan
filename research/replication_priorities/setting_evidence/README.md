@@ -1,0 +1,17 @@
+# What fracture effect could BONE ZONE resolve?
+
+The investigators revised the BONE ZONE sample target from 450 to **330 patients across three arms**, and planned to stop enrollment at the end of February 2026. ClinicalTrials.gov still lists 450 and recruiting in its March 2026 update. These are design and registry records. We could not verify the final number enrolled or scanned. The trial’s primary outcome is change in femoral-neck bone mineral density (BMD). Our frozen prediction concerns new vertebral fractures seen on imaging at 12 months. [Published statistical analysis plan](https://doi.org/10.1016/j.ccrj.2026.100173) · [Registry](https://clinicaltrials.gov/study/NCT04608630) · [Frozen forecast](../prospective/README.md)
+
+**The ICU pilot establishes short-term biological activity.** Eighteen women were randomized, including nine assigned denosumab, two zoledronic acid and seven placebo. Over 28 days the pooled active groups had a 43% decrease in the bone-resorption marker CTX versus a 26% increase with placebo. The difference was −69 percentage points (95% CI −127 to −11). Ten of the 18 completed paired one-year BMD measurements. The trial added the zoledronic acid arm partway through enrollment and reported no serious adverse events in this small sample. It supplies no drug-specific vertebral-fracture effect. [Pilot randomized trial](https://doi.org/10.1038/s41598-024-52607-1)
+
+**A plausible event count is too small to separate the forecasts reliably.** We used the year-one HORIZON-PFT placebo incidence of 106/2,847 (3.72%) for a scenario. Actual ICU incidence is unknown. If the primary model’s risk ratio of 0.535 were exactly right and all 110 participants per relevant arm had evaluable imaging, the expected counts would be **4.10 on placebo and 2.19 on zoledronic acid**. The model would have the smallest absolute crude risk-ratio error of the prespecified simple comparators in 11.4% of repetitions. Sampling variability often makes another prediction appear closer. [HORIZON-PFT, FDA statistical review p. 7](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/022080s000_StatR.pdf#page=7) · [Scenario inputs](design.json)
+
+| Assumed placebo risk | Evaluable per arm | Expected placebo / treated fractures | Chance of a two-sided Fisher result favoring treatment at 0.05 |
+| --- | ---: | ---: | ---: |
+| 3.72% | 110 | 4.10 / 2.19 | 4.1% |
+| 3.72% | 61 | 2.27 / 1.22 | 0.8% |
+| 7.45% | 110 | 8.19 / 4.38 | 12.7% |
+
+The 61-person scenario applies the pilot’s 10/18 paired-scan fraction to 110 per arm. We enumerated independent binomial counts for both arms at fixed sample sizes. Death, informative loss to follow-up and differences in ascertainment could change which participants are represented. This is a design illustration. The trial’s own plan uses Bayesian models and reports relative risks for binary outcomes. A conventional two-sided 80%-power approximation for the illustrated 0.535 effect requires about **1,453 evaluable per arm at 3.72% risk**, or **705 at 7.45%**. Pooling comparable fracture data across studies would answer a different-sized question from the BMD endpoint. [All scenarios, including equal risk and the direct drug estimate](operating_characteristics.csv) · [Sample-size assumptions](planning_size.csv)
+
+Run `python3 research/replication_priorities/setting_evidence/evaluate.py` from the repository root to verify the calculations offline.

@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[What the ICU pilot and revised BONE ZONE design can tell us](setting_evidence/README.md)
+
 [Prospective BONE ZONE forecast for vertebral fractures after intensive care](prospective/README.md)
 
 [Forecasts of hip fractures in osteopenia and after hip repair](background_risk/README.md)

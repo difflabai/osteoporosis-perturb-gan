@@ -10,6 +10,8 @@ The primary model is closer than every simple comparator only for an observed ri
 
 ## Scoring after publication
 
+The published analysis plan gives a revised target of 330 and a planned enrollment cutoff in February 2026. The registry listed 450 and recruiting at the time of the freeze. The final enrollment remains unverified. [Revised design and fracture-count scenarios](../setting_evidence/README.md)
+
 The dated registry extract records recruitment status, outcome, arms, planned enrollment and estimated completion when the predictions were frozen. We checked the registry, public trial materials and publications indexed under the registration. We found no numerical results for this target. The public Git commit records the predictions before scoring. [Registry extract](trial.json) · [All locked forecasts](forecasts.csv)
 
 Use the prespecified outcome, time point, population and effect direction above. Report the estimate, its published interval and level, source date, analysis denominators, missing follow-up, and any material protocol changes. A different estimand or an undefined ratio leaves the forecast unscored. Compare absolute errors in the stated units. The primary prediction must be strictly closer than each simple reference for a point-estimate win. The challenger is exploratory. Check whether that conclusion holds across the published interval and rounding precision. A single prospective comparison is insufficient to establish a clinical treatment rule.
