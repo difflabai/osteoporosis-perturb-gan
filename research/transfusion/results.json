@@ -1,0 +1,990 @@
+{
+  "models": {
+    "empirical": {
+      "brier": 0.5103819032665413,
+      "death_difference": -0.0743321718931475,
+      "composite_difference": 0.062137049941927924,
+      "max_contrast_error": 0.08455041056830001,
+      "walking_probability": [
+        0.5476190476190477,
+        0.6097560975609756
+      ]
+    },
+    "half_count": {
+      "brier": 0.5114990493805492,
+      "death_difference": -0.07194050033806627,
+      "composite_difference": 0.05977011494252871,
+      "max_contrast_error": 0.08215873901321878,
+      "walking_probability": [
+        0.5402298850574713,
+        0.6
+      ]
+    },
+    "pooled": {
+      "brier": 0.5029597103675949,
+      "death_difference": 0.0,
+      "composite_difference": -0.0,
+      "max_contrast_error": 0.010218238675152508,
+      "walking_probability": [
+        0.5783132530120482,
+        0.5783132530120482
+      ]
+    },
+    "missing_walks": {
+      "brier": 0.5099607626942723,
+      "death_difference": -0.07142857142857142,
+      "composite_difference": 0.0714285714285714,
+      "max_contrast_error": 0.08164681010372393,
+      "walking_probability": [
+        0.5476190476190477,
+        0.6190476190476191
+      ]
+    },
+    "missing_dependent": {
+      "brier": 0.5108977391189925,
+      "death_difference": -0.07142857142857142,
+      "composite_difference": 0.04761904761904756,
+      "max_contrast_error": 0.08164681010372393,
+      "walking_probability": [
+        0.5476190476190477,
+        0.5952380952380952
+      ]
+    },
+    "primary_750": {
+      "brier": 0.5146070836990579,
+      "death_difference": -0.0008544921875,
+      "composite_difference": 0.0001220703125,
+      "max_contrast_error": 0.011072730862652508,
+      "walking_probability": [
+        0.55078125,
+        0.5509033203125
+      ]
+    },
+    "primary_1500": {
+      "brier": 0.5116658886412848,
+      "death_difference": -0.000732421875,
+      "composite_difference": -0.0,
+      "max_contrast_error": 0.010950660550152508,
+      "walking_probability": [
+        0.55859375,
+        0.55859375
+      ]
+    },
+    "primary_3000": {
+      "brier": 0.5112764418512777,
+      "death_difference": 0.0,
+      "composite_difference": -0.0,
+      "max_contrast_error": 0.010218238675152508,
+      "walking_probability": [
+        0.559814453125,
+        0.559814453125
+      ]
+    },
+    "challenger_750": {
+      "brier": 0.5120159580953244,
+      "death_difference": 0.0,
+      "composite_difference": 0.0030517578125,
+      "max_contrast_error": 0.010218238675152508,
+      "walking_probability": [
+        0.564697265625,
+        0.5677490234375
+      ]
+    },
+    "challenger_1500": {
+      "brier": 0.511230394460369,
+      "death_difference": 0.0,
+      "composite_difference": -0.0,
+      "max_contrast_error": 0.010218238675152508,
+      "walking_probability": [
+        0.5631103515625,
+        0.5631103515625
+      ]
+    },
+    "challenger_3000": {
+      "brier": 0.511230394460369,
+      "death_difference": 0.0,
+      "composite_difference": -0.0,
+      "max_contrast_error": 0.010218238675152508,
+      "walking_probability": [
+        0.5631103515625,
+        0.5631103515625
+      ]
+    }
+  },
+  "primary_beats_all": {
+    "brier": false,
+    "max_contrast_error": false
+  },
+  "utility_loss": {
+    "empirical": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.0743321718931475,
+        "benefit_exceeds_five_points": "liberal"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.04021486643437863,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": -0.0060975609756097615,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.028019744483159137,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.06213704994192798,
+        "benefit_exceeds_five_points": "restrictive"
+      }
+    },
+    "half_count": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.07194050033806627,
+        "benefit_exceeds_five_points": "liberal"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.03901284651791753,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": -0.006085192697768749,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.026842461122379924,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.05977011494252871,
+        "benefit_exceeds_five_points": "restrictive"
+      }
+    },
+    "pooled": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "missing_walks": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.07142857142857142,
+        "benefit_exceeds_five_points": "liberal"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.035714285714285726,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.035714285714285754,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.07142857142857145,
+        "benefit_exceeds_five_points": "restrictive"
+      }
+    },
+    "missing_dependent": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.07142857142857142,
+        "benefit_exceeds_five_points": "liberal"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.04166666666666666,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": -0.011904761904761862,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.017857142857142905,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.047619047619047616,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "primary_750": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.0008544921875,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.0006103515625,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": -0.0003662109375,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": -0.0001220703125,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0001220703125,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "primary_1500": {
+      "0": {
+        "liberal_minus_restrictive_loss": -0.000732421875,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": -0.00054931640625,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": -0.0003662109375,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": -0.00018310546875,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "primary_3000": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "challenger_750": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.000762939453125,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.00152587890625,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.002288818359375,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0030517578125,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "challenger_1500": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "challenger_3000": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.0,
+        "benefit_exceeds_five_points": "neither"
+      }
+    },
+    "observed": {
+      "0": {
+        "liberal_minus_restrictive_loss": 0.010218238675152508,
+        "benefit_exceeds_five_points": "neither",
+        "ci": [
+          -0.012312959537281717,
+          0.03274943688758673
+        ]
+      },
+      "0.25": {
+        "liberal_minus_restrictive_loss": 0.008926194046434549,
+        "benefit_exceeds_five_points": "neither",
+        "ci": [
+          -0.014057032646947645,
+          0.03190942073981674
+        ]
+      },
+      "0.5": {
+        "liberal_minus_restrictive_loss": 0.0076341494177165625,
+        "benefit_exceeds_five_points": "neither",
+        "ci": [
+          -0.01960374210174249,
+          0.034872040937175615
+        ]
+      },
+      "0.75": {
+        "liberal_minus_restrictive_loss": 0.006342104788998604,
+        "benefit_exceeds_five_points": "neither",
+        "ci": [
+          -0.02755003247685215,
+          0.04023424205484936
+        ]
+      },
+      "1": {
+        "liberal_minus_restrictive_loss": 0.005050060160280645,
+        "benefit_exceeds_five_points": "neither",
+        "ci": [
+          -0.03676562363544063,
+          0.04686574395600192
+        ]
+      }
+    }
+  },
+  "focus_outcomes": {
+    "30": {
+      "composite": {
+        "difference": -0.019693467336683423,
+        "ci": [
+          -0.07697378940264825,
+          0.03777228255932371
+        ]
+      },
+      "dependent": {
+        "difference": -0.02895477386934675,
+        "ci": [
+          -0.08560661899578421,
+          0.02796651105572697
+        ]
+      },
+      "dead": {
+        "difference": 0.00926130653266332,
+        "ci": [
+          -0.015779666289572194,
+          0.034620214431148
+        ]
+      }
+    },
+    "60": {
+      "composite": {
+        "difference": 0.005050060160280645,
+        "ci": [
+          -0.03669107442293068,
+          0.046770243504720005
+        ]
+      },
+      "dependent": {
+        "difference": -0.005168178514871891,
+        "ci": [
+          -0.056686280427151604,
+          0.046395623386117926
+        ]
+      },
+      "dead": {
+        "difference": 0.010218238675152508,
+        "ci": [
+          -0.019727464614503497,
+          0.0403444619158124
+        ]
+      }
+    }
+  },
+  "focus_missing_composite_scenarios": [
+    {
+      "difference": -0.0032734190694868603,
+      "ci": [
+        -0.044847092217101855,
+        0.03831848484684774
+      ]
+    },
+    {
+      "difference": 0.013592661084991797,
+      "ci": [
+        -0.028031803712092525,
+        0.055153650754096235
+      ]
+    }
+  ],
+  "coronary": {
+    "mi": {
+      "coronary": [
+        [
+          13,
+          401
+        ],
+        [
+          25,
+          403
+        ]
+      ],
+      "other": [
+        [
+          10,
+          604
+        ],
+        [
+          13,
+          605
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.022890340144854936,
+        "restrictive_all": 0.03767830003167247,
+        "liberal_only_a": 0.025852551816052158,
+        "selective_minus_restrictive": -0.01182574821562031
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": -0.02961578683564043,
+          "ci": [
+            -0.060590025906271,
+            7.999389233624699e-05
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.004931311915056646,
+          "ci": [
+            -0.021653299143101823,
+            0.011356740395865247
+          ]
+        },
+        "interaction": -0.024684474920583784,
+        "ci": [
+          -0.05968024800945704,
+          0.009395786960730703
+        ],
+        "wald_p": 0.1432120172895176
+      },
+      "selective_minus_restrictive_ci": [
+        -0.02419393395562905,
+        3.1942005620376404e-05
+      ],
+      "coronary_fisher_p": 0.06626759458422782
+    },
+    "acs_death": {
+      "coronary": [
+        [
+          20,
+          401
+        ],
+        [
+          30,
+          402
+        ]
+      ],
+      "other": [
+        [
+          23,
+          604
+        ],
+        [
+          22,
+          606
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.04278961525087208,
+        "restrictive_all": 0.0516063111286253,
+        "liberal_only_a": 0.041722878127380486,
+        "selective_minus_restrictive": -0.009883433001244814
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": -0.024751553950943528,
+          "ci": [
+            -0.05933278855234816,
+            0.009139153004721963
+          ]
+        },
+        "stratum_b": {
+          "difference": 0.001775839835639191,
+          "ci": [
+            -0.020222103589654237,
+            0.02386760653738297
+          ]
+        },
+        "interaction": -0.02652739378658272,
+        "ci": [
+          -0.067562841177365,
+          0.01387668438502273
+        ],
+        "wald_p": 0.18926350517636492
+      },
+      "selective_minus_restrictive_ci": [
+        -0.02369191209555569,
+        0.0036493145678577286
+      ]
+    },
+    "hospital_death": {
+      "coronary": [
+        [
+          13,
+          401
+        ],
+        [
+          6,
+          402
+        ]
+      ],
+      "other": [
+        [
+          7,
+          604
+        ],
+        [
+          8,
+          606
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.01990675846715074,
+        "restrictive_all": 0.013889744073909879,
+        "liberal_only_a": 0.020875027548473882,
+        "selective_minus_restrictive": 0.006985283474564003
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": 0.017493579484125506,
+          "ci": [
+            -0.004335684375819306,
+            0.041161481860613566
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.0016119161585032675,
+          "ci": [
+            -0.015579369527620068,
+            0.012155360323876107
+          ]
+        },
+        "interaction": 0.019105495642628773,
+        "ci": [
+          -0.006702539199438702,
+          0.04658747804058219
+        ],
+        "wald_p": 0.12520093739541116
+      },
+      "selective_minus_restrictive_ci": [
+        -0.0017312628584000701,
+        0.016436008381842223
+      ]
+    },
+    "chf": {
+      "coronary": [
+        [
+          19,
+          401
+        ],
+        [
+          12,
+          402
+        ]
+      ],
+      "other": [
+        [
+          8,
+          604
+        ],
+        [
+          23,
+          605
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.026875932409594117,
+        "restrictive_all": 0.03475588654523526,
+        "liberal_only_a": 0.04175603232506429,
+        "selective_minus_restrictive": 0.007000145779829034
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": 0.017530799866006624,
+          "ci": [
+            -0.009854267167913641,
+            0.04595383628251501
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.024771495813037052,
+          "ci": [
+            -0.04427536915237442,
+            -0.006935514884920186
+          ]
+        },
+        "interaction": 0.04230229567904367,
+        "ci": [
+          0.009621045517514429,
+          0.07677358916175298
+        ],
+        "wald_p": 0.009586910694841189
+      },
+      "selective_minus_restrictive_ci": [
+        -0.003934863626076627,
+        0.018349622126698703
+      ]
+    },
+    "composite60": {
+      "coronary": [
+        [
+          159,
+          399
+        ],
+        [
+          154,
+          401
+        ]
+      ],
+      "other": [
+        [
+          192,
+          599
+        ],
+        [
+          193,
+          600
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.3516648901747971,
+        "restrictive_all": 0.34657264535420707,
+        "liberal_only_a": 0.3523451423698134,
+        "selective_minus_restrictive": 0.005772497015606337
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": 0.014456340352127173,
+          "ci": [
+            -0.05297026437478797,
+            0.08170893866902436
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.001132442960489699,
+          "ci": [
+            -0.053862426370017244,
+            0.05161025129049194
+          ]
+        },
+        "interaction": 0.015588783312616872,
+        "ci": [
+          -0.07001576575956846,
+          0.10104849973353049
+        ],
+        "wald_p": 0.7218722400095914
+      },
+      "selective_minus_restrictive_ci": [
+        -0.021151320844099365,
+        0.03262683314908959
+      ]
+    },
+    "death60": {
+      "coronary": [
+        [
+          38,
+          399
+        ],
+        [
+          29,
+          401
+        ]
+      ],
+      "other": [
+        [
+          38,
+          599
+        ],
+        [
+          37,
+          600
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.0761365945005344,
+        "restrictive_all": 0.06592028320402697,
+        "liberal_only_a": 0.0750719246031746,
+        "selective_minus_restrictive": 0.009151641399147634
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": 0.022918893243082758,
+          "ci": [
+            -0.015877402109464193,
+            0.06212196504322362
+          ]
+        },
+        "stratum_b": {
+          "difference": 0.0017723984418475183,
+          "ci": [
+            -0.026093634251659614,
+            0.029682580184396685
+          ]
+        },
+        "interaction": 0.02114649480123524,
+        "ci": [
+          -0.026646085982649836,
+          0.06924427662787053
+        ],
+        "wald_p": 0.37945589087160836
+      },
+      "selective_minus_restrictive_ci": [
+        -0.00633993487009855,
+        0.02480564576378721
+      ]
+    },
+    "transfused": {
+      "coronary": [
+        [
+          392,
+          400
+        ],
+        [
+          170,
+          402
+        ]
+      ],
+      "other": [
+        [
+          578,
+          603
+        ],
+        [
+          243,
+          605
+        ]
+      ],
+      "policy": {
+        "liberal_all": 0.9671094757693016,
+        "restrictive_all": 0.4101312194765383,
+        "liberal_only_a": 0.6325901056014692,
+        "selective_minus_restrictive": 0.22245888612493092
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": 0.5571144278606965,
+          "ci": [
+            0.5047606666394244,
+            0.6054633733445646
+          ]
+        },
+        "stratum_b": {
+          "difference": 0.5568877376204378,
+          "ci": [
+            0.512984821614709,
+            0.5974289157363987
+          ]
+        },
+        "interaction": 0.0002266902402587867,
+        "ci": [
+          -0.06598889279760356,
+          0.06553432044690549
+        ],
+        "wald_p": 0.994593599564725
+      },
+      "selective_minus_restrictive_ci": [
+        0.20155373841504795,
+        0.2417648886618921
+      ]
+    },
+    "units": {
+      "coronary": [
+        [
+          750,
+          400
+        ],
+        [
+          268,
+          402
+        ]
+      ],
+      "other": [
+        [
+          1116,
+          603
+        ],
+        [
+          384,
+          605
+        ]
+      ],
+      "policy": {
+        "liberal_all": 1.8604309183250416,
+        "restrictive_all": 0.6474709213345577,
+        "liberal_only_a": 1.1299651342975208,
+        "selective_minus_restrictive": 0.482494212962963
+      }
+    }
+  },
+  "trife": {
+    "death_30": {
+      "all": {
+        "difference": -0.06011904761904763,
+        "ci": [
+          -0.1360333242993827,
+          0.015541772885599547
+        ]
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": -0.0797752808988764,
+          "ci": [
+            -0.183280939436481,
+            0.023336958694873164
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.030909090909090914,
+          "ci": [
+            -0.14292707201462868,
+            0.08348538035635394
+          ]
+        },
+        "interaction": -0.04886618998978548,
+        "ci": [
+          -0.20313710884814934,
+          0.10338413692283374
+        ],
+        "wald_p": 0.5015674639996217
+      },
+      "policy": {
+        "liberal_all": 0.08521126760563381,
+        "restrictive_all": 0.14691982333223036,
+        "liberal_only_a": 0.09663892445582586,
+        "selective_minus_restrictive": -0.050280898876404495
+      }
+    },
+    "death_90": {
+      "all": {
+        "difference": -0.06349206349206352,
+        "ci": [
+          -0.16197489802605086,
+          0.03693612134149124
+        ]
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": -0.1595505617977528,
+          "ci": [
+            -0.2843416208514131,
+            -0.02794197624982092
+          ]
+        },
+        "stratum_b": {
+          "difference": 0.09454545454545454,
+          "ci": [
+            -0.05680165881321356,
+            0.24577593842834775
+          ]
+        },
+        "interaction": -0.25409601634320733,
+        "ci": [
+          -0.45016607442242595,
+          -0.053529896293162904
+        ],
+        "wald_p": 0.012177428087070563
+      },
+      "policy": {
+        "liberal_all": 0.2147887323943662,
+        "restrictive_all": 0.28039534448776415,
+        "liberal_only_a": 0.17983354673495522,
+        "selective_minus_restrictive": -0.10056179775280893
+      }
+    },
+    "barthel_independent_or_moderately_dependent": {
+      "all": {
+        "difference": -0.03531746031746033,
+        "ci": [
+          -0.1343695282286282,
+          0.06499291020392552
+        ]
+      },
+      "effects": {
+        "stratum_a": {
+          "difference": -0.03558052434456929,
+          "ci": [
+            -0.1495194534741941,
+            0.07884183386660322
+          ]
+        },
+        "stratum_b": {
+          "difference": -0.023636363636363622,
+          "ci": [
+            -0.19922207624002342,
+            0.15592766928145396
+          ]
+        },
+        "interaction": -0.01194416070820567,
+        "ci": [
+          -0.22460661975755633,
+          0.19763355406400213
+        ],
+        "wald_p": 0.9133596017142653
+      },
+      "policy": {
+        "liberal_all": 0.23075117370892018,
+        "restrictive_all": 0.26191572314376554,
+        "liberal_only_a": 0.23948997012377293,
+        "selective_minus_restrictive": -0.02242575301999261
+      }
+    }
+  }
+}

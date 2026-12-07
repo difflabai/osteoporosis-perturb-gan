@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+After hip-fracture repair, a liberal transfusion strategy used 1,866 versus 652 red-cell units. At 60 days, death or walking dependence occurred in 351/998 versus 347/1,001 people. The pooled pilot rates outperformed ParticleGAN. A separate trial in nursing-home residents found a survival difference at higher thresholds. Forecasts for the UK RESULT-Hip trial were frozen ahead of public randomized counts. [Trial outcomes, subgroup effects and prospective forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/tree/924bb77da71aed9d1b38676f6432514e8f08bbc9/research/transfusion)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
