@@ -12,7 +12,7 @@ Most participants in both groups completed follow-up without a hip fracture. Tha
 | Second half | 541.4 | 538.4 | 3.0 |
 | Full follow-up | 1,086.6 | 1,082.7 | 3.9 |
 
-For each arm, we integrated the published event-free probability over the specified window. Everyone contributes to the average from randomization. The later half includes the chance of already having had an event in the first half. On a four-times finer grid the full-window difference was 3.96 days. Left and right rectangles on the main grid gave a range of 3.60 to 4.28 days for the difference. Moving the traces one vertical pixel each in opposite directions would change it by up to 0.97 days. These checks describe numerical sensitivity. Estimating a confidence interval for the mean time difference requires accounting for sampling and censoring. [Area calculations](areas.csv)
+For each arm, we integrated the published event-free probability over the specified window. Everyone contributes to the average from randomization. The later half includes the chance of already having had an event in the first half. On a four-times finer grid the full-window difference was 3.96 days. Left and right rectangles on the main grid gave a range of 3.60 to 4.28 days for the difference. Moving the traces one vertical pixel each in opposite directions would change it by up to 0.97 days. These checks describe numerical sensitivity. The risk-set analysis below additionally accounts for sampling uncertainty under independent censoring. [Area calculations](areas.csv)
 
 The grayscale FDA plot yields 1.52% versus 2.46% hip fracture risk at month 36. The active-arm reading differs from the reported 1.4% by about three image pixels. The dotted and solid curves overlap early. As a separate check after scoring, we integrated the journal’s vector artwork in Figure 2B using its six-month tick marks. It gave 3.59 additional days and risks of 1.41% and 2.33% at the 36-month tick. A placebo step at its right edge makes the exact endpoint reading sensitive to horizontal placement. Retain the reported 1.4% and 2.5% for endpoint risk and quote the curve areas to whole days. Each plot comes from the same trial. A death precludes subsequent hip fracture. These censored curves cannot establish how long participants were both alive and free of fracture. [Journal Figure 2B](https://www.nejm.org/doi/full/10.1056/NEJMoa067312) · [Independent reading](journal_figure.csv)
 
@@ -33,6 +33,36 @@ We froze numeric forecasts at the midpoint before tracing later follow-up. The p
 
 Using the four most recent early intervals gave the smallest errors on both measures. The difference between that forecast and the observed later-half gain was 0.11 days, smaller than the resolution of the plotted data. None of the three ParticleGAN forecasts beat every simple comparator on both measures. The decision rule therefore gives no reason to prefer the model for extrapolating this trial. Differences in absolute days across diseases depend on the event and follow-up window. [Scores](scores.csv)
 
+## How much gain is supported?
+
+| Through 36 months | Estimate |
+| --- | ---: |
+| Additional days before first event | 4.0 |
+| Approximate 95% sampling interval (days) | −0.2 to 8.1 |
+| Sampling interval allowing for risk-table and tracing choices (days) | −1.2 to 9.1 |
+
+The trial supports fewer first hip fractures with yearly zoledronic acid. An average gain of one week in hip-fracture-free time remains uncertain. The event-time calculation weights an early fracture more heavily because it removes more fracture-free days within three years. The trial’s hazard ratio of 0.59 (95% CI 0.42–0.83) and three-year risks of 1.4% versus 2.5% answer different questions. A censored hip-fracture endpoint also leaves time alive, later disability and recovery after fracture unresolved. [HORIZON PFT](https://www.nejm.org/doi/full/10.1056/NEJMoa067312)
+
+The risk counts come from the hip-fracture panel in the original journal figure. Pairing those counts with a second reading of the journal’s own vector curves gave 3.6 extra days, with an approximate interval of −0.3 to 7.5. Both readings use the same women. [Journal Figure 2B](https://www.nejm.org/doi/full/10.1056/NEJMoa067312) · [FDA Figure 1](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021817s032lbl.pdf#page=27) · [Journal figure sensitivity](journal_precision.csv)
+
+### How much of the later gain was already present?
+
+| From 18 to 36 months | Days |
+| --- | ---: |
+| Additional event-free time averaged over the original groups | 3.0 |
+| Contribution from the difference in event-free proportions at the midpoint | 1.7 |
+| Contribution from subsequent differences among those still event-free | 1.3 |
+| Mean remaining time in the active arm among midpoint survivors | 546.1 |
+| Mean remaining time in the comparison arm among midpoint survivors | 544.8 |
+
+Of the 3.0 additional days during months 18–36, 1.7 came from the difference in the proportion still hip-fracture-free at month 18 and 1.3 from the subsequent shapes of the curves. The frozen primary ParticleGAN forecast assigned 0.2 days to the subsequent shapes. Extrapolating the four most recent early intervals gave 1.2 days. Those discrepancies are small relative to the sampling uncertainty.
+
+The conditional difference among survivors was 1.3 days (approximate 95% interval −0.0 to 2.7). A prior event removes a person from this comparison. Randomization at baseline does not make these two survivor groups comparable at the midpoint. We computed each contribution symmetrically using the average of the two arms’ conditional remaining times or midpoint survival probabilities, respectively. The two contributions sum to the randomized groups’ later difference. All eight frozen forecasts appear alongside the observed figures. [Decomposition and forecasts](later_components.csv) · [Conditional intervals](midpoint_survivors.csv)
+
+### How the uncertainty was estimated
+
+We combined the traced survival decrements with each arm’s published number still at risk. We approximated Greenwood’s restricted-mean variance using the area remaining after each decrement and added the two independent arm variances. The estimate assumes noninformative censoring and a normal approximation. Individual event and censoring times were unavailable. We repeated the calculations with each bracketing risk count and both digitization grids. The last row of the first table uses the wider count assumption on both grids and allows opposing vertical shifts of one pixel. It describes sensitivity to these choices and has no guaranteed coverage. The 0-, 7-, 30- and 60-day benchmarks are illustrative. [Methods and formula](https://journals.sagepub.com/doi/10.1177/17407745241254995) · [Analysis plan](https://github.com/difflabai/alz-perturb-gan/blob/89125fd445603dd3c5a57ade6c4f8801ffd8ee44/research/replication_priorities/time_before_event/PRECISION_PROTOCOL.md) · [Variance and endpoint results](precision.csv) · [Source counts](at_risk.csv) · [Benchmark comparisons](day_benchmarks.csv)
+
 ## Reproduction
 
 Run from the repository root in the shared training environment with pandas and Pillow. Install Poppler for the FDA figure and PyMuPDF for the journal check. Figure extraction verifies the original image digest and also accepts a local copy through `--image`. The figure coordinates and endpoint definitions are in the design file. The training command checks the installed package against the current PyPI wheel and the ALZ settings against the pinned formulation. The separate figure check uses PyMuPDF and accepts the downloaded journal PDF through `--pdf`. [Study design](design.json) · [Training environment](../risk_readout/README.md) · [Formulation](../inputs/formulation.json)
@@ -49,5 +79,7 @@ python3 -B "$study/forecast.py"
 python3 -B "$study/read_curve.py" later
 python3 -B "$study/read_curve.py" dense
 python3 -B "$study/score.py"
+python3 -B "$study/precision.py"
+python3 -B "$study/check_precision.py"
 python3 -B "$study/check_journal_figure.py"
 ```

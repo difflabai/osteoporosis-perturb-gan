@@ -8,6 +8,7 @@ from urllib.request import urlopen
 import numpy as np
 import pandas as pd
 import pymupdf
+from precision import landmarks, read, summarize
 
 HERE = Path(__file__).resolve().parent
 PDF = "https://bpno.dk/wp-content/uploads/2023/11/nejmoa067312_Pivotal-study-2007.pdf"
@@ -73,12 +74,32 @@ def main():
             }
         ]
     )
-    result = frame.to_csv(index=False, float_format="%.8f")
-    path = HERE / "journal_figure.csv"
-    if args.write:
-        path.write_text(result)
-    elif path.read_text() != result:
-        raise ValueError("Journal figure sensitivity differs")
+    # Corners in the journal vector artwork occasionally slope back up. Enforce
+    # nonincreasing survival for the Greenwood calculation and preserve the
+    # original unsmoothed journal readout above.
+    risk = read("at_risk")
+    g = np.unique(np.r_[t, risk.index])
+    curves = pd.DataFrame(
+        np.minimum.accumulate(1 - np.array(arms).T / 100, axis=0),
+        index=t,
+        columns=["active", "control"],
+    )
+    sensitivity = pd.DataFrame(
+        [
+            {
+                "risk_counts": mode,
+                **summarize(g, landmarks(curves, g), risk, 365.25 / 12, mode),
+            }
+            for mode in ("interpolated", "smaller_count", "larger_count")
+        ]
+    )
+    for name, table in [("journal_figure", frame), ("journal_precision", sensitivity)]:
+        result = table.to_csv(index=False, float_format="%.8f")
+        path = HERE / (name + ".csv")
+        if args.write:
+            path.write_text(result)
+        elif path.read_text() != result:
+            raise ValueError(f"{name} sensitivity differs")
 
 
 if __name__ == "__main__":

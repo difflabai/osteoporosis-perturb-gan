@@ -1,6 +1,6 @@
 # Osteoporosis treatment research
 
-The HORIZON Pivotal Fracture Trial curves imply about four additional hip-fracture-free days per participant over three years. The original trial reported 1.4% versus 2.5% hip fracture risk. A second rendering of the trial gave 3.6 days. A simple forecast using the recent early intervals beat both ParticleGAN settings and the transferred model. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md)
+The HORIZON Pivotal Fracture Trial curves imply about four additional hip-fracture-free days per participant over three years. The original trial reported 1.4% versus 2.5% hip fracture risk. A second rendering of the trial gave 3.6 days. A simple forecast using the recent early intervals beat both ParticleGAN settings and the transferred model. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md) [Uncertainty and timing of the gain](research/replication_priorities/time_before_event/README.md#how-much-gain-is-supported)
 
 Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.
 
