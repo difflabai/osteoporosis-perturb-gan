@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Can baseline mobility select who benefits from extra rehabilitation after hip fracture?](rehabilitation_offers/README.md)
+
 [Can early mobility identify who still needs assistance after hip-fracture surgery?](functional_checkpoint/README.md)
 
 [How much did a second zoledronate infusion add in early postmenopause?](shorter_course/README.md)

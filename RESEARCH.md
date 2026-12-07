@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+Transferred ParticleGAN recommended standard physiotherapy for all 90 acute hip-fracture patients at a ten-point minimum benefit. The trial could not establish a subgroup advantage for extra strengthening. A separate 397-person trial improved mobility with comprehensive geriatric ward care despite a higher initial admission cost. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
+
 In the acute ward, 89/90 patients needed assistance at inclusion, and 15 still did at follow-up. With 30 review places the transferred ParticleGAN reached about five of those 15. An exploratory ranking using mobility before the fracture reached eight. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
 
 Among women aged 50–60, new radiographic vertebral fracture was documented over ten years in 23/351 assigned one infusion and 22/352 assigned two. In years 5–10, after the schedules diverged, both groups recorded 13 fractures. A model fit to the older HORIZON extension predicted too much additional risk from omitting the second infusion. The simpler forecast was also closest during the five years after the second infusion. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
