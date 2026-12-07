@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+Test first-dose denosumab calcium forecasts when PREFERRED-1 publishes compatible dialysis outcomes. In an external Japanese cohort, 43/121 hemodialysis recipients fell below 8.5 mg/dL within four weeks, versus a Taiwan-trained ParticleGAN forecast of 15.7%. The trial can help evaluate a coordinated care pathway. Its small pilot design leaves comparative fracture prevention open. [Renal safety, fracture evidence and frozen forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/blob/6d207f4d6af0657211771a44f7c2dc74d692afb4/research/renal_safety/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
