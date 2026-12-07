@@ -1,0 +1,909 @@
+{
+  "reported": {
+    "baseline": 0.20800000000000002,
+    "observed": 0.049,
+    "best_prespecified_simple": "empirical_risk_ratio",
+    "advances": false,
+    "methods": {
+      "unchanged": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "empirical_risk_ratio": {
+        "predicted": 0.10926148852306979,
+        "absolute_error_pp": 6.026148852306978,
+        "cross_entropy": 0.21852141125652508
+      },
+      "empirical_odds_ratio": {
+        "predicted": 0.10708854106080387,
+        "absolute_error_pp": 5.808854106080387,
+        "cross_entropy": 0.21718859404858787
+      },
+      "empirical_risk_difference": {
+        "predicted": 0.09384968777876898,
+        "absolute_error_pp": 4.484968777876898,
+        "cross_entropy": 0.20965810658749295
+      },
+      "empirical_raw": {
+        "predicted": 0.12631578947368421,
+        "absolute_error_pp": 7.731578947368421,
+        "cross_entropy": 0.2297990477463642
+      },
+      "primary_750_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_750_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_750_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_750_raw": {
+        "predicted": 0.168212890625,
+        "absolute_error_pp": 11.9212890625,
+        "cross_entropy": 0.26249771024409524
+      },
+      "primary_1500_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_1500_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_1500_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_1500_raw": {
+        "predicted": 0.168212890625,
+        "absolute_error_pp": 11.9212890625,
+        "cross_entropy": 0.26249771024409524
+      },
+      "primary_3000_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_3000_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_3000_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "primary_3000_raw": {
+        "predicted": 0.168212890625,
+        "absolute_error_pp": 11.9212890625,
+        "cross_entropy": 0.26249771024409524
+      },
+      "challenger_750_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_750_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_750_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_750_raw": {
+        "predicted": 0.166748046875,
+        "absolute_error_pp": 11.7748046875,
+        "cross_entropy": 0.26125297019009663
+      },
+      "challenger_1500_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_1500_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_1500_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_1500_raw": {
+        "predicted": 0.166748046875,
+        "absolute_error_pp": 11.7748046875,
+        "cross_entropy": 0.26125297019009663
+      },
+      "challenger_3000_risk_ratio": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_3000_odds_ratio": {
+        "predicted": 0.20800000000000005,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_3000_risk_difference": {
+        "predicted": 0.20800000000000002,
+        "absolute_error_pp": 15.900000000000002,
+        "cross_entropy": 0.2987080294612535
+      },
+      "challenger_3000_raw": {
+        "predicted": 0.166748046875,
+        "absolute_error_pp": 11.7748046875,
+        "cross_entropy": 0.26125297019009663
+      }
+    }
+  },
+  "chart": {
+    "pre_9_runs_post_without_open_tail": {
+      "pre_late": 9,
+      "pre_total": 57,
+      "post_late": 11,
+      "post_total": 160,
+      "scores": {
+        "baseline": 0.15789473684210525,
+        "observed": 0.06875,
+        "best_prespecified_simple": "empirical_risk_ratio",
+        "advances": false,
+        "methods": {
+          "unchanged": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "empirical_risk_ratio": {
+            "predicted": 0.08294141335253273,
+            "absolute_error_pp": 1.4191413352532725,
+            "cross_entropy": 0.25179270371706647
+          },
+          "empirical_odds_ratio": {
+            "predicted": 0.07887113924978915,
+            "absolute_error_pp": 1.0121139249789148,
+            "cross_entropy": 0.25112802764318565
+          },
+          "empirical_risk_difference": {
+            "predicted": 0.04374442462087422,
+            "absolute_error_pp": 2.500557537912579,
+            "cross_entropy": 0.2568005104561779
+          },
+          "empirical_raw": {
+            "predicted": 0.12631578947368421,
+            "absolute_error_pp": 5.756578947368421,
+            "cross_entropy": 0.26799424341703404
+          },
+          "primary_750_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_750_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_750_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_750_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "primary_1500_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_1500_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_1500_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_1500_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "primary_3000_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_3000_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_3000_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "primary_3000_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "challenger_750_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_750_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_750_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_750_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          },
+          "challenger_1500_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_1500_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_1500_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_1500_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          },
+          "challenger_3000_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_3000_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_3000_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 8.914473684210526,
+            "cross_entropy": 0.28693613673471163
+          },
+          "challenger_3000_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          }
+        }
+      }
+    },
+    "pre_9_runs_post_with_open_tail": {
+      "pre_late": 9,
+      "pre_total": 57,
+      "post_late": 11,
+      "post_total": 238,
+      "scores": {
+        "baseline": 0.15789473684210525,
+        "observed": 0.046218487394957986,
+        "best_prespecified_simple": "empirical_risk_ratio",
+        "advances": false,
+        "methods": {
+          "unchanged": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "empirical_risk_ratio": {
+            "predicted": 0.08294141335253273,
+            "absolute_error_pp": 3.6722925957574746,
+            "cross_entropy": 0.1976486483174926
+          },
+          "empirical_odds_ratio": {
+            "predicted": 0.07887113924978915,
+            "absolute_error_pp": 3.2652651854831167,
+            "cross_entropy": 0.19575042365840517
+          },
+          "empirical_risk_difference": {
+            "predicted": 0.04374442462087422,
+            "absolute_error_pp": 0.24740627740837684,
+            "cross_entropy": 0.18729843116773096
+          },
+          "empirical_raw": {
+            "predicted": 0.12631578947368421,
+            "absolute_error_pp": 8.009730207872623,
+            "cross_entropy": 0.22441978606484447
+          },
+          "primary_750_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_750_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_750_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_750_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "primary_1500_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_1500_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_1500_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_1500_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "primary_3000_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_3000_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_3000_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "primary_3000_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "challenger_750_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_750_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_750_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_750_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          },
+          "challenger_1500_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_1500_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_1500_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_1500_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          },
+          "challenger_3000_risk_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_3000_odds_ratio": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_3000_risk_difference": {
+            "predicted": 0.15789473684210525,
+            "absolute_error_pp": 11.167624944714728,
+            "cross_entropy": 0.24921891562114823
+          },
+          "challenger_3000_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          }
+        }
+      }
+    },
+    "pre_15_runs_post_without_open_tail": {
+      "pre_late": 15,
+      "pre_total": 87,
+      "post_late": 11,
+      "post_total": 160,
+      "scores": {
+        "baseline": 0.1724137931034483,
+        "observed": 0.06875,
+        "best_prespecified_simple": "empirical_risk_ratio",
+        "advances": false,
+        "methods": {
+          "unchanged": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "empirical_risk_ratio": {
+            "predicted": 0.0905682099826507,
+            "absolute_error_pp": 2.181820998265069,
+            "cross_entropy": 0.25352205623077245
+          },
+          "empirical_odds_ratio": {
+            "predicted": 0.08687328858409868,
+            "absolute_error_pp": 1.8123288584098673,
+            "cross_entropy": 0.252609775868671
+          },
+          "empirical_risk_difference": {
+            "predicted": 0.05826348088221725,
+            "absolute_error_pp": 1.0486519117782755,
+            "cross_entropy": 0.2513438121076726
+          },
+          "empirical_raw": {
+            "predicted": 0.12631578947368421,
+            "absolute_error_pp": 5.756578947368421,
+            "cross_entropy": 0.26799424341703404
+          },
+          "primary_750_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_750_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_750_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_750_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "primary_1500_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_1500_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_1500_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_1500_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "primary_3000_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_3000_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_3000_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "primary_3000_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 9.9462890625,
+            "cross_entropy": 0.2940650466403796
+          },
+          "challenger_750_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_750_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_750_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_750_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          },
+          "challenger_1500_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_1500_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_1500_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_1500_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          },
+          "challenger_3000_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_3000_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_3000_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 10.366379310344827,
+            "cross_entropy": 0.2970843439951053
+          },
+          "challenger_3000_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 9.7998046875,
+            "cross_entropy": 0.293027798954481
+          }
+        }
+      }
+    },
+    "pre_15_runs_post_with_open_tail": {
+      "pre_late": 15,
+      "pre_total": 87,
+      "post_late": 11,
+      "post_total": 238,
+      "scores": {
+        "baseline": 0.1724137931034483,
+        "observed": 0.046218487394957986,
+        "best_prespecified_simple": "empirical_risk_ratio",
+        "advances": false,
+        "methods": {
+          "unchanged": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "empirical_risk_ratio": {
+            "predicted": 0.0905682099826507,
+            "absolute_error_pp": 4.434972258769271,
+            "cross_entropy": 0.20154823916080183
+          },
+          "empirical_odds_ratio": {
+            "predicted": 0.08687328858409868,
+            "absolute_error_pp": 4.06548011891407,
+            "cross_entropy": 0.19960610367050857
+          },
+          "empirical_risk_difference": {
+            "predicted": 0.05826348088221725,
+            "absolute_error_pp": 1.2044993487259266,
+            "cross_entropy": 0.18864424462569607
+          },
+          "empirical_raw": {
+            "predicted": 0.12631578947368421,
+            "absolute_error_pp": 8.009730207872623,
+            "cross_entropy": 0.22441978606484447
+          },
+          "primary_750_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_750_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_750_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_750_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "primary_1500_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_1500_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_1500_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_1500_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "primary_3000_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_3000_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_3000_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "primary_3000_raw": {
+            "predicted": 0.168212890625,
+            "absolute_error_pp": 12.199440323004202,
+            "cross_entropy": 0.25805189028997544
+          },
+          "challenger_750_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_750_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_750_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_750_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          },
+          "challenger_1500_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_1500_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_1500_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_1500_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          },
+          "challenger_3000_risk_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_3000_odds_ratio": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_3000_risk_difference": {
+            "predicted": 0.1724137931034483,
+            "absolute_error_pp": 12.61953057084903,
+            "cross_entropy": 0.2617410546681599
+          },
+          "challenger_3000_raw": {
+            "predicted": 0.166748046875,
+            "absolute_error_pp": 12.052955948004202,
+            "cross_entropy": 0.2567779278239606
+          }
+        }
+      }
+    }
+  },
+  "impact": {
+    "colorado_rate_per_1000_years": [
+      16.420361247947454,
+      15.527950310559007
+    ],
+    "post_pre_rate_ratio": 0.9456521739130435,
+    "approx_independent_poisson_interval": [
+      0.25361798303758226,
+      3.0364860498957165
+    ],
+    "post_only_unobserved_missed_intervals_to_erase_improvement": 72,
+    "late_intervals_moved_per_1000": 114.15031222123103,
+    "histogram_long_fraction_assuming_upper_edges": [
+      0.34615384615384615,
+      0.4230769230769231
+    ],
+    "scenarios": {
+      "Vertebral fractures": [
+        {
+          "fraction_long": 0,
+          "per_1000_moved": 1.4,
+          "per_100_moved": 0.13999999999999999,
+          "per_1000_eligible": 0.15981043710972345
+        },
+        {
+          "fraction_long": 0.34615384615384615,
+          "per_1000_moved": 3.65,
+          "per_100_moved": 0.365,
+          "per_1000_eligible": 0.41664863960749327
+        },
+        {
+          "fraction_long": 0.5,
+          "per_1000_moved": 4.65,
+          "per_100_moved": 0.465,
+          "per_1000_eligible": 0.5307989518287244
+        },
+        {
+          "fraction_long": 0.4230769230769231,
+          "per_1000_moved": 4.15,
+          "per_100_moved": 0.41500000000000004,
+          "per_1000_eligible": 0.47372379571810885
+        },
+        {
+          "fraction_long": 1,
+          "per_1000_moved": 7.9,
+          "per_100_moved": 0.79,
+          "per_1000_eligible": 0.9017874665477252
+        }
+      ],
+      "Composite fractures": [
+        {
+          "fraction_long": 0,
+          "per_1000_moved": 4.8,
+          "per_100_moved": 0.48,
+          "per_1000_eligible": 0.547921498661909
+        },
+        {
+          "fraction_long": 0.34615384615384615,
+          "per_1000_moved": 8.330769230769231,
+          "per_100_moved": 0.8330769230769232,
+          "per_1000_eligible": 0.9509599087353324
+        },
+        {
+          "fraction_long": 0.5,
+          "per_1000_moved": 9.9,
+          "per_100_moved": 0.99,
+          "per_1000_eligible": 1.1300880909901874
+        },
+        {
+          "fraction_long": 0.4230769230769231,
+          "per_1000_moved": 9.115384615384615,
+          "per_100_moved": 0.9115384615384615,
+          "per_1000_eligible": 1.0405239998627598
+        },
+        {
+          "fraction_long": 1,
+          "per_1000_moved": 15.0,
+          "per_100_moved": 1.5,
+          "per_1000_eligible": 1.7122546833184655
+        }
+      ],
+      "Hip fractures": [
+        {
+          "fraction_long": 0,
+          "per_1000_moved": 0.2,
+          "per_100_moved": 0.02,
+          "per_1000_eligible": 0.022830062444246207
+        },
+        {
+          "fraction_long": 0.34615384615384615,
+          "per_1000_moved": 1.4115384615384616,
+          "per_100_moved": 0.14115384615384616,
+          "per_1000_eligible": 0.1611275560968915
+        },
+        {
+          "fraction_long": 0.5,
+          "per_1000_moved": 1.9500000000000002,
+          "per_100_moved": 0.195,
+          "per_1000_eligible": 0.22259310883140054
+        },
+        {
+          "fraction_long": 0.4230769230769231,
+          "per_1000_moved": 1.6807692307692308,
+          "per_100_moved": 0.16807692307692307,
+          "per_1000_eligible": 0.19186033246414602
+        },
+        {
+          "fraction_long": 1,
+          "per_1000_moved": 3.7,
+          "per_100_moved": 0.37,
+          "per_1000_eligible": 0.42235615521855485
+        }
+      ]
+    },
+    "no_causal_effect_per_1000": 0
+  }
+}
