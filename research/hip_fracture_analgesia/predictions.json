@@ -1,0 +1,1252 @@
+[
+  {
+    "row": 2,
+    "fold": 0,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.12983686184823426,
+        "local_independence": 0.08928934140099382,
+        "primary_raw": 0.42825122981657915,
+        "primary_mapped": 0.12171508060297873,
+        "challenger_raw": 0.42825122981657915,
+        "challenger_mapped": 0.12171508060297873
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061194,
+        "local_independence": 0.7048867527638072,
+        "primary_raw": 0.42824994277778844,
+        "primary_mapped": 0.7644928051935869,
+        "challenger_raw": 0.42824994277778844,
+        "challenger_mapped": 0.7644928051935869
+      }
+    }
+  },
+  {
+    "row": 3,
+    "fold": 4,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1119967625044104,
+        "local_independence": 0.10244406749350415,
+        "primary_raw": 0.47679730852721547,
+        "primary_mapped": 0.13269031650726354,
+        "challenger_raw": 0.47679730852721547,
+        "challenger_mapped": 0.13269031650726354
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505178,
+        "local_independence": 0.6474391262951366,
+        "primary_raw": 0.4767637176467634,
+        "primary_mapped": 0.8245679653484163,
+        "challenger_raw": 0.4767637176467634,
+        "challenger_mapped": 0.8245679653484163
+      }
+    }
+  },
+  {
+    "row": 4,
+    "fold": 4,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1119967625044104,
+        "local_independence": 0.10244406749350415,
+        "primary_raw": 0.47679730852721547,
+        "primary_mapped": 0.13269031650726354,
+        "challenger_raw": 0.47679730852721547,
+        "challenger_mapped": 0.13269031650726354
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505178,
+        "local_independence": 0.6474391262951366,
+        "primary_raw": 0.4767637176467634,
+        "primary_mapped": 0.8245679653484163,
+        "challenger_raw": 0.4767637176467634,
+        "challenger_mapped": 0.8245679653484163
+      }
+    }
+  },
+  {
+    "row": 5,
+    "fold": 1,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.10087203789856794,
+        "local_independence": 0.09390091123178439,
+        "primary_raw": 0.40418927945164734,
+        "primary_mapped": 0.16436115171246235,
+        "challenger_raw": 0.40418927945164734,
+        "challenger_mapped": 0.16436115171246235
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.6042399284242794,
+        "local_independence": 0.5578741374162907,
+        "primary_raw": 0.4042638025877764,
+        "primary_mapped": 0.7348118967724409,
+        "challenger_raw": 0.4042638025877764,
+        "challenger_mapped": 0.7348118967724409
+      }
+    }
+  },
+  {
+    "row": 6,
+    "fold": 1,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.12949498163633946,
+        "local_independence": 0.11636259147194139,
+        "primary_raw": 0.34988043656673307,
+        "primary_mapped": 0.08795400722971822,
+        "challenger_raw": 0.34988043656673307,
+        "challenger_mapped": 0.08795400722971822
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.661810899113013,
+        "local_independence": 0.6021962904588851,
+        "primary_raw": 0.3498057965655094,
+        "primary_mapped": 0.6069357847163805,
+        "challenger_raw": 0.3498057965655094,
+        "challenger_mapped": 0.6069357847163805
+      }
+    }
+  },
+  {
+    "row": 7,
+    "fold": 0,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.12983686184823426,
+        "local_independence": 0.08928934140099382,
+        "primary_raw": 0.42825122981657915,
+        "primary_mapped": 0.12171508060297873,
+        "challenger_raw": 0.42825122981657915,
+        "challenger_mapped": 0.12171508060297873
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061194,
+        "local_independence": 0.7048867527638072,
+        "primary_raw": 0.42824994277778844,
+        "primary_mapped": 0.7644928051935869,
+        "challenger_raw": 0.42824994277778844,
+        "challenger_mapped": 0.7644928051935869
+      }
+    }
+  },
+  {
+    "row": 8,
+    "fold": 2,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.22944213574831887,
+        "local_independence": 0.1708150036997859,
+        "primary_raw": 0.4009997409043503,
+        "primary_mapped": 0.102775737673774,
+        "challenger_raw": 0.4009997409043503,
+        "challenger_mapped": 0.102775737673774
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.6876300054848793,
+        "local_independence": 0.6066048513673297,
+        "primary_raw": 0.40101193429903736,
+        "primary_mapped": 0.6769637618491846,
+        "challenger_raw": 0.40101193429903736,
+        "challenger_mapped": 0.6769637618491846
+      }
+    }
+  },
+  {
+    "row": 9,
+    "fold": 3,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.29683424425529253,
+        "local_independence": 0.14460843661300804,
+        "primary_raw": 0.19472122080683002,
+        "primary_mapped": 0.10108864519571209,
+        "challenger_raw": 0.19472122080683002,
+        "challenger_mapped": 0.10108864519571209
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.5556637444646868,
+        "local_independence": 0.33819643811320577,
+        "primary_raw": 0.19475647054537853,
+        "primary_mapped": 0.4366337251468509,
+        "challenger_raw": 0.19475647054537853,
+        "challenger_mapped": 0.4366337251468509
+      }
+    }
+  },
+  {
+    "row": 10,
+    "fold": 2,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.11740088139251922,
+        "local_independence": 0.08012303468295716,
+        "primary_raw": 0.3300314199292962,
+        "primary_mapped": 0.05521559141779196,
+        "challenger_raw": 0.3300314199292962,
+        "challenger_mapped": 0.05521559141779196
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.5770285288636666,
+        "local_independence": 0.5296042117093426,
+        "primary_raw": 0.3299914346774488,
+        "primary_mapped": 0.7397150934416141,
+        "challenger_raw": 0.3299914346774488,
+        "challenger_mapped": 0.7397150934416141
+      }
+    }
+  },
+  {
+    "row": 11,
+    "fold": 1,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1779981779077149,
+        "local_independence": 0.1198187977755137,
+        "primary_raw": 0.284587825883492,
+        "primary_mapped": 0.07029475006217256,
+        "challenger_raw": 0.284587825883492,
+        "challenger_mapped": 0.07029475006217256
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.5373370800985902,
+        "local_independence": 0.46924389641222713,
+        "primary_raw": 0.2845517190598279,
+        "primary_mapped": 0.513200115513689,
+        "challenger_raw": 0.2845517190598279,
+        "challenger_mapped": 0.513200115513689
+      }
+    }
+  },
+  {
+    "row": 12,
+    "fold": 4,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1286456421536301,
+        "local_independence": 0.1112503993851574,
+        "primary_raw": 0.4448919521470519,
+        "primary_mapped": 0.13042981195556286,
+        "challenger_raw": 0.4448919521470519,
+        "challenger_mapped": 0.13042981195556286
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061195,
+        "local_independence": 0.7048867527638074,
+        "primary_raw": 0.4448896861657269,
+        "primary_mapped": 0.8002997705424675,
+        "challenger_raw": 0.4448896861657269,
+        "challenger_mapped": 0.8002997705424675
+      }
+    }
+  },
+  {
+    "row": 13,
+    "fold": 2,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.11740088139251922,
+        "local_independence": 0.08012303468295716,
+        "primary_raw": 0.3300314199292962,
+        "primary_mapped": 0.05521559141779196,
+        "challenger_raw": 0.3300314199292962,
+        "challenger_mapped": 0.05521559141779196
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.5770285288636666,
+        "local_independence": 0.5296042117093426,
+        "primary_raw": 0.3299914346774488,
+        "primary_mapped": 0.7397150934416141,
+        "challenger_raw": 0.3299914346774488,
+        "challenger_mapped": 0.7397150934416141
+      }
+    }
+  },
+  {
+    "row": 14,
+    "fold": 3,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1055340897222393,
+        "local_independence": 0.10607293370721214,
+        "primary_raw": 0.4092488645982809,
+        "primary_mapped": 0.09422781765048371,
+        "challenger_raw": 0.4092488645982809,
+        "challenger_mapped": 0.09422781765048371
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7686401448577481,
+        "local_independence": 0.7187076519121087,
+        "primary_raw": 0.4092398582902803,
+        "primary_mapped": 0.8127796029966328,
+        "challenger_raw": 0.4092398582902803,
+        "challenger_mapped": 0.8127796029966328
+      }
+    }
+  },
+  {
+    "row": 15,
+    "fold": 3,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 16,
+    "fold": 2,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13249593536726303,
+        "local_independence": 0.10558216758224107,
+        "primary_raw": 0.41260380140787833,
+        "primary_mapped": 0.09078851938887525,
+        "challenger_raw": 0.41260380140787833,
+        "challenger_mapped": 0.09078851938887525
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.718139019817305,
+        "local_independence": 0.6695747389752158,
+        "primary_raw": 0.4126287364484804,
+        "primary_mapped": 0.7019259097842683,
+        "challenger_raw": 0.4126287364484804,
+        "challenger_mapped": 0.7019259097842683
+      }
+    }
+  },
+  {
+    "row": 17,
+    "fold": 0,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13493449302803284,
+        "local_independence": 0.07562886505833868,
+        "primary_raw": 0.477857052655713,
+        "primary_mapped": 0.13903135922755094,
+        "challenger_raw": 0.477857052655713,
+        "challenger_mapped": 0.13903135922755094
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505177,
+        "local_independence": 0.6474391262951364,
+        "primary_raw": 0.47785323317494127,
+        "primary_mapped": 0.8126565612740958,
+        "challenger_raw": 0.47785323317494127,
+        "challenger_mapped": 0.8126565612740958
+      }
+    }
+  },
+  {
+    "row": 18,
+    "fold": 2,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.22944213574831887,
+        "local_independence": 0.1708150036997859,
+        "primary_raw": 0.4009997409043503,
+        "primary_mapped": 0.102775737673774,
+        "challenger_raw": 0.4009997409043503,
+        "challenger_mapped": 0.102775737673774
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.6876300054848793,
+        "local_independence": 0.6066048513673297,
+        "primary_raw": 0.40101193429903736,
+        "primary_mapped": 0.6769637618491846,
+        "challenger_raw": 0.40101193429903736,
+        "challenger_mapped": 0.6769637618491846
+      }
+    }
+  },
+  {
+    "row": 19,
+    "fold": 0,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.12983686184823426,
+        "local_independence": 0.08928934140099382,
+        "primary_raw": 0.42825122981657915,
+        "primary_mapped": 0.12171508060297873,
+        "challenger_raw": 0.42825122981657915,
+        "challenger_mapped": 0.12171508060297873
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061194,
+        "local_independence": 0.7048867527638072,
+        "primary_raw": 0.42824994277778844,
+        "primary_mapped": 0.7644928051935869,
+        "challenger_raw": 0.42824994277778844,
+        "challenger_mapped": 0.7644928051935869
+      }
+    }
+  },
+  {
+    "row": 20,
+    "fold": 4,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1286456421536301,
+        "local_independence": 0.1112503993851574,
+        "primary_raw": 0.4448919521470519,
+        "primary_mapped": 0.13042981195556286,
+        "challenger_raw": 0.4448919521470519,
+        "challenger_mapped": 0.13042981195556286
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061195,
+        "local_independence": 0.7048867527638074,
+        "primary_raw": 0.4448896861657269,
+        "primary_mapped": 0.8002997705424675,
+        "challenger_raw": 0.4448896861657269,
+        "challenger_mapped": 0.8002997705424675
+      }
+    }
+  },
+  {
+    "row": 21,
+    "fold": 1,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.09338427929552139,
+        "local_independence": 0.1083924488045884,
+        "primary_raw": 0.418932395943751,
+        "primary_mapped": 0.138104969286777,
+        "challenger_raw": 0.418932395943751,
+        "challenger_mapped": 0.138104969286777
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.7089869468598731,
+        "local_independence": 0.6610415766035158,
+        "primary_raw": 0.41896702622183657,
+        "primary_mapped": 0.6931049467869096,
+        "challenger_raw": 0.41896702622183657,
+        "challenger_mapped": 0.6931049467869096
+      }
+    }
+  },
+  {
+    "row": 22,
+    "fold": 3,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.15625497744911454,
+        "local_independence": 0.1400290644048514,
+        "primary_raw": 0.4405877471416323,
+        "primary_mapped": 0.10421599738743241,
+        "challenger_raw": 0.4405877471416323,
+        "challenger_mapped": 0.10421599738743241
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.8086650327445386,
+        "local_independence": 0.7366281923290029,
+        "primary_raw": 0.440609708420042,
+        "primary_mapped": 0.7234999404099745,
+        "challenger_raw": 0.440609708420042,
+        "challenger_mapped": 0.7234999404099745
+      }
+    }
+  },
+  {
+    "row": 23,
+    "fold": 0,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13493449302803284,
+        "local_independence": 0.07562886505833868,
+        "primary_raw": 0.477857052655713,
+        "primary_mapped": 0.13903135922755094,
+        "challenger_raw": 0.477857052655713,
+        "challenger_mapped": 0.13903135922755094
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505177,
+        "local_independence": 0.6474391262951364,
+        "primary_raw": 0.47785323317494127,
+        "primary_mapped": 0.8126565612740958,
+        "challenger_raw": 0.47785323317494127,
+        "challenger_mapped": 0.8126565612740958
+      }
+    }
+  },
+  {
+    "row": 24,
+    "fold": 4,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1286456421536301,
+        "local_independence": 0.1112503993851574,
+        "primary_raw": 0.4448919521470519,
+        "primary_mapped": 0.13042981195556286,
+        "challenger_raw": 0.4448919521470519,
+        "challenger_mapped": 0.13042981195556286
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061195,
+        "local_independence": 0.7048867527638074,
+        "primary_raw": 0.4448896861657269,
+        "primary_mapped": 0.8002997705424675,
+        "challenger_raw": 0.4448896861657269,
+        "challenger_mapped": 0.8002997705424675
+      }
+    }
+  },
+  {
+    "row": 25,
+    "fold": 1,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1779981779077149,
+        "local_independence": 0.1198187977755137,
+        "primary_raw": 0.284587825883492,
+        "primary_mapped": 0.07029475006217256,
+        "challenger_raw": 0.284587825883492,
+        "challenger_mapped": 0.07029475006217256
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.5373370800985902,
+        "local_independence": 0.46924389641222713,
+        "primary_raw": 0.2845517190598279,
+        "primary_mapped": 0.513200115513689,
+        "challenger_raw": 0.2845517190598279,
+        "challenger_mapped": 0.513200115513689
+      }
+    }
+  },
+  {
+    "row": 26,
+    "fold": 3,
+    "arm": "PENG",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 27,
+    "fold": 0,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13493449302803284,
+        "local_independence": 0.07562886505833868,
+        "primary_raw": 0.477857052655713,
+        "primary_mapped": 0.13903135922755094,
+        "challenger_raw": 0.477857052655713,
+        "challenger_mapped": 0.13903135922755094
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505177,
+        "local_independence": 0.6474391262951364,
+        "primary_raw": 0.47785323317494127,
+        "primary_mapped": 0.8126565612740958,
+        "challenger_raw": 0.47785323317494127,
+        "challenger_mapped": 0.8126565612740958
+      }
+    }
+  },
+  {
+    "row": 28,
+    "fold": 4,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1119967625044104,
+        "local_independence": 0.10244406749350415,
+        "primary_raw": 0.47679730852721547,
+        "primary_mapped": 0.13269031650726354,
+        "challenger_raw": 0.47679730852721547,
+        "challenger_mapped": 0.13269031650726354
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505178,
+        "local_independence": 0.6474391262951366,
+        "primary_raw": 0.4767637176467634,
+        "primary_mapped": 0.8245679653484163,
+        "challenger_raw": 0.4767637176467634,
+        "challenger_mapped": 0.8245679653484163
+      }
+    }
+  },
+  {
+    "row": 29,
+    "fold": 0,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13493449302803284,
+        "local_independence": 0.07562886505833868,
+        "primary_raw": 0.477857052655713,
+        "primary_mapped": 0.13903135922755094,
+        "challenger_raw": 0.477857052655713,
+        "challenger_mapped": 0.13903135922755094
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505177,
+        "local_independence": 0.6474391262951364,
+        "primary_raw": 0.47785323317494127,
+        "primary_mapped": 0.8126565612740958,
+        "challenger_raw": 0.47785323317494127,
+        "challenger_mapped": 0.8126565612740958
+      }
+    }
+  },
+  {
+    "row": 30,
+    "fold": 0,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.12983686184823426,
+        "local_independence": 0.08928934140099382,
+        "primary_raw": 0.42825122981657915,
+        "primary_mapped": 0.12171508060297873,
+        "challenger_raw": 0.42825122981657915,
+        "challenger_mapped": 0.12171508060297873
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061194,
+        "local_independence": 0.7048867527638072,
+        "primary_raw": 0.42824994277778844,
+        "primary_mapped": 0.7644928051935869,
+        "challenger_raw": 0.42824994277778844,
+        "challenger_mapped": 0.7644928051935869
+      }
+    }
+  },
+  {
+    "row": 31,
+    "fold": 2,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.18967645769814687,
+        "local_independence": 0.15242457429102635,
+        "primary_raw": 0.4340810523201696,
+        "primary_mapped": 0.10745932428162411,
+        "challenger_raw": 0.4340810523201696,
+        "challenger_mapped": 0.10745932428162411
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.736935362096822,
+        "local_independence": 0.6753503780323064,
+        "primary_raw": 0.43413452507071315,
+        "primary_mapped": 0.6846162604965862,
+        "challenger_raw": 0.43413452507071315,
+        "challenger_mapped": 0.6846162604965862
+      }
+    }
+  },
+  {
+    "row": 32,
+    "fold": 4,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.19526748247488804,
+        "local_independence": 0.1270415812576442,
+        "primary_raw": 0.40889950985715995,
+        "primary_mapped": 0.10806555533213982,
+        "challenger_raw": 0.40889950985715995,
+        "challenger_mapped": 0.10806555533213982
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7088678550210277,
+        "local_independence": 0.6496284457041741,
+        "primary_raw": 0.4089042960495106,
+        "primary_mapped": 0.7293298243238233,
+        "challenger_raw": 0.4089042960495106,
+        "challenger_mapped": 0.7293298243238233
+      }
+    }
+  },
+  {
+    "row": 33,
+    "fold": 1,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.09338427929552139,
+        "local_independence": 0.1083924488045884,
+        "primary_raw": 0.418932395943751,
+        "primary_mapped": 0.138104969286777,
+        "challenger_raw": 0.418932395943751,
+        "challenger_mapped": 0.138104969286777
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.7089869468598731,
+        "local_independence": 0.6610415766035158,
+        "primary_raw": 0.41896702622183657,
+        "primary_mapped": 0.6931049467869096,
+        "challenger_raw": 0.41896702622183657,
+        "challenger_mapped": 0.6931049467869096
+      }
+    }
+  },
+  {
+    "row": 34,
+    "fold": 3,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 35,
+    "fold": 1,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.09338427929552139,
+        "local_independence": 0.1083924488045884,
+        "primary_raw": 0.418932395943751,
+        "primary_mapped": 0.138104969286777,
+        "challenger_raw": 0.418932395943751,
+        "challenger_mapped": 0.138104969286777
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.7089869468598731,
+        "local_independence": 0.6610415766035158,
+        "primary_raw": 0.41896702622183657,
+        "primary_mapped": 0.6931049467869096,
+        "challenger_raw": 0.41896702622183657,
+        "challenger_mapped": 0.6931049467869096
+      }
+    }
+  },
+  {
+    "row": 36,
+    "fold": 2,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.11740088139251922,
+        "local_independence": 0.08012303468295716,
+        "primary_raw": 0.3300314199292962,
+        "primary_mapped": 0.05521559141779196,
+        "challenger_raw": 0.3300314199292962,
+        "challenger_mapped": 0.05521559141779196
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.5770285288636666,
+        "local_independence": 0.5296042117093426,
+        "primary_raw": 0.3299914346774488,
+        "primary_mapped": 0.7397150934416141,
+        "challenger_raw": 0.3299914346774488,
+        "challenger_mapped": 0.7397150934416141
+      }
+    }
+  },
+  {
+    "row": 37,
+    "fold": 4,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.19526748247488804,
+        "local_independence": 0.1270415812576442,
+        "primary_raw": 0.40889950985715995,
+        "primary_mapped": 0.10806555533213982,
+        "challenger_raw": 0.40889950985715995,
+        "challenger_mapped": 0.10806555533213982
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7088678550210277,
+        "local_independence": 0.6496284457041741,
+        "primary_raw": 0.4089042960495106,
+        "primary_mapped": 0.7293298243238233,
+        "challenger_raw": 0.4089042960495106,
+        "challenger_mapped": 0.7293298243238233
+      }
+    }
+  },
+  {
+    "row": 38,
+    "fold": 3,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 39,
+    "fold": 4,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.1286456421536301,
+        "local_independence": 0.1112503993851574,
+        "primary_raw": 0.4448919521470519,
+        "primary_mapped": 0.13042981195556286,
+        "challenger_raw": 0.4448919521470519,
+        "challenger_mapped": 0.13042981195556286
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7633444689061195,
+        "local_independence": 0.7048867527638074,
+        "primary_raw": 0.4448896861657269,
+        "primary_mapped": 0.8002997705424675,
+        "challenger_raw": 0.4448896861657269,
+        "challenger_mapped": 0.8002997705424675
+      }
+    }
+  },
+  {
+    "row": 40,
+    "fold": 0,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13493449302803284,
+        "local_independence": 0.07562886505833868,
+        "primary_raw": 0.477857052655713,
+        "primary_mapped": 0.13903135922755094,
+        "challenger_raw": 0.477857052655713,
+        "challenger_mapped": 0.13903135922755094
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7123354659505177,
+        "local_independence": 0.6474391262951364,
+        "primary_raw": 0.47785323317494127,
+        "primary_mapped": 0.8126565612740958,
+        "challenger_raw": 0.47785323317494127,
+        "challenger_mapped": 0.8126565612740958
+      }
+    }
+  },
+  {
+    "row": 41,
+    "fold": 0,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.22303822721220817,
+        "local_independence": 0.16099543403394864,
+        "primary_raw": 0.39616101272810944,
+        "primary_mapped": 0.1033269372476855,
+        "challenger_raw": 0.39616101272810944,
+        "challenger_mapped": 0.1033269372476855
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.6447958842766154,
+        "local_independence": 0.5816793188125089,
+        "primary_raw": 0.39615894896103565,
+        "primary_mapped": 0.6983580825015079,
+        "challenger_raw": 0.39615894896103565,
+        "challenger_mapped": 0.6983580825015079
+      }
+    }
+  },
+  {
+    "row": 42,
+    "fold": 3,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.15625497744911454,
+        "local_independence": 0.1400290644048514,
+        "primary_raw": 0.4405877471416323,
+        "primary_mapped": 0.10421599738743241,
+        "challenger_raw": 0.4405877471416323,
+        "challenger_mapped": 0.10421599738743241
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.8086650327445386,
+        "local_independence": 0.7366281923290029,
+        "primary_raw": 0.440609708420042,
+        "primary_mapped": 0.7234999404099745,
+        "challenger_raw": 0.440609708420042,
+        "challenger_mapped": 0.7234999404099745
+      }
+    }
+  },
+  {
+    "row": 43,
+    "fold": 2,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13249593536726303,
+        "local_independence": 0.10558216758224107,
+        "primary_raw": 0.41260380140787833,
+        "primary_mapped": 0.09078851938887525,
+        "challenger_raw": 0.41260380140787833,
+        "challenger_mapped": 0.09078851938887525
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.718139019817305,
+        "local_independence": 0.6695747389752158,
+        "primary_raw": 0.4126287364484804,
+        "primary_mapped": 0.7019259097842683,
+        "challenger_raw": 0.4126287364484804,
+        "challenger_mapped": 0.7019259097842683
+      }
+    }
+  },
+  {
+    "row": 44,
+    "fold": 3,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 45,
+    "fold": 1,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.12949498163633946,
+        "local_independence": 0.11636259147194139,
+        "primary_raw": 0.34988043656673307,
+        "primary_mapped": 0.08795400722971822,
+        "challenger_raw": 0.34988043656673307,
+        "challenger_mapped": 0.08795400722971822
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.661810899113013,
+        "local_independence": 0.6021962904588851,
+        "primary_raw": 0.3498057965655094,
+        "primary_mapped": 0.6069357847163805,
+        "challenger_raw": 0.3498057965655094,
+        "challenger_mapped": 0.6069357847163805
+      }
+    }
+  },
+  {
+    "row": 46,
+    "fold": 1,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.12949498163633946,
+        "local_independence": 0.11636259147194139,
+        "primary_raw": 0.34988043656673307,
+        "primary_mapped": 0.08795400722971822,
+        "challenger_raw": 0.34988043656673307,
+        "challenger_mapped": 0.08795400722971822
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.661810899113013,
+        "local_independence": 0.6021962904588851,
+        "primary_raw": 0.3498057965655094,
+        "primary_mapped": 0.6069357847163805,
+        "challenger_raw": 0.3498057965655094,
+        "challenger_mapped": 0.6069357847163805
+      }
+    }
+  },
+  {
+    "row": 47,
+    "fold": 3,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.1947638844793728,
+        "local_independence": 0.1334169284447531,
+        "primary_raw": 0.43314756452037206,
+        "primary_mapped": 0.11037835317167763,
+        "challenger_raw": 0.43314756452037206,
+        "challenger_mapped": 0.11037835317167763
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.7367783791125831,
+        "local_independence": 0.6419179870541609,
+        "primary_raw": 0.43317618105438144,
+        "primary_mapped": 0.5512245939521261,
+        "challenger_raw": 0.43317618105438144,
+        "challenger_mapped": 0.5512245939521261
+      }
+    }
+  },
+  {
+    "row": 48,
+    "fold": 2,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.2574357368856652,
+        "local_independence": 0.17477477039094386,
+        "primary_raw": 0.3961534983549947,
+        "primary_mapped": 0.10175131435079049,
+        "challenger_raw": 0.3961534983549947,
+        "challenger_mapped": 0.10175131435079049
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.6768170580160692,
+        "local_independence": 0.5513381972542792,
+        "primary_raw": 0.39606066552049496,
+        "primary_mapped": 0.6453443649718855,
+        "challenger_raw": 0.39606066552049496,
+        "challenger_mapped": 0.6453443649718855
+      }
+    }
+  },
+  {
+    "row": 49,
+    "fold": 1,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.09090909090909091,
+        "local_joint": 0.09338427929552139,
+        "local_independence": 0.1083924488045884,
+        "primary_raw": 0.418932395943751,
+        "primary_mapped": 0.138104969286777,
+        "challenger_raw": 0.418932395943751,
+        "challenger_mapped": 0.138104969286777
+      },
+      "PENG": {
+        "arm_rate": 0.6363636363636364,
+        "local_joint": 0.7089869468598731,
+        "local_independence": 0.6610415766035158,
+        "primary_raw": 0.41896702622183657,
+        "primary_mapped": 0.6931049467869096,
+        "challenger_raw": 0.41896702622183657,
+        "challenger_mapped": 0.6931049467869096
+      }
+    }
+  },
+  {
+    "row": 50,
+    "fold": 2,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.13249593536726303,
+        "local_independence": 0.10558216758224107,
+        "primary_raw": 0.41260380140787833,
+        "primary_mapped": 0.09078851938887525,
+        "challenger_raw": 0.41260380140787833,
+        "challenger_mapped": 0.09078851938887525
+      },
+      "PENG": {
+        "arm_rate": 0.6818181818181818,
+        "local_joint": 0.718139019817305,
+        "local_independence": 0.6695747389752158,
+        "primary_raw": 0.4126287364484804,
+        "primary_mapped": 0.7019259097842683,
+        "challenger_raw": 0.4126287364484804,
+        "challenger_mapped": 0.7019259097842683
+      }
+    }
+  },
+  {
+    "row": 51,
+    "fold": 4,
+    "arm": "FICB",
+    "predictions": {
+      "FICB": {
+        "arm_rate": 0.13636363636363635,
+        "local_joint": 0.26225060176785836,
+        "local_independence": 0.12415754033892608,
+        "primary_raw": 0.4550481601038214,
+        "primary_mapped": 0.06366973949337844,
+        "challenger_raw": 0.4550481601038214,
+        "challenger_mapped": 0.06366973949337844
+      },
+      "PENG": {
+        "arm_rate": 0.7272727272727273,
+        "local_joint": 0.6432545674239349,
+        "local_independence": 0.5455655371236434,
+        "primary_raw": 0.4550895694976611,
+        "primary_mapped": 0.6530914374603805,
+        "challenger_raw": 0.4550895694976611,
+        "challenger_mapped": 0.6530914374603805
+      }
+    }
+  }
+]
