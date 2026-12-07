@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Who had fewer fractures after continuing alendronate beyond five years?](pretreatment/README.md)
+
 [Does concern about healing justify delaying zoledronic acid after hip-fracture repair?](regimen_decisions/README.md)
 
 [Can a post-hip-fracture trial predict clinical fractures in other men with osteoporosis?](clinical_events/README.md)

@@ -1,0 +1,43 @@
+series,held_out,method,predicted_active,observed_active,error,absolute_error
+No prevalent vertebral fracture,T > -2,equal odds + observed comparator,0.1076923077,0.1477832512,-0.0400909435,0.0400909435
+No prevalent vertebral fracture,T > -2,other strata OR + observed comparator,0.0636048438,0.1477832512,-0.0841784075,0.0841784075
+No prevalent vertebral fracture,T > -2,source frequencies OR + observed comparator,0.1034217002,0.1477832512,-0.0443615510,0.0443615510
+No prevalent vertebral fracture,T > -2,primary positive OR + observed comparator,0.1018111838,0.1477832512,-0.0459720674,0.0459720674
+No prevalent vertebral fracture,T > -2,primary continuous OR + observed comparator,0.1000300070,0.1477832512,-0.0477532443,0.0477532443
+No prevalent vertebral fracture,T > -2,challenger positive OR + observed comparator,0.0958492916,0.1477832512,-0.0519339596,0.0519339596
+No prevalent vertebral fracture,T > -2,challenger continuous OR + observed comparator,0.0933354546,0.1477832512,-0.0544477966,0.0544477966
+No prevalent vertebral fracture,-2.5 < T <= -2,equal odds + observed comparator,0.1585365854,0.1239669421,0.0345696432,0.0345696432
+No prevalent vertebral fracture,-2.5 < T <= -2,other strata OR + observed comparator,0.1375831042,0.1239669421,0.0136161621,0.0136161621
+No prevalent vertebral fracture,-2.5 < T <= -2,source frequencies OR + observed comparator,0.1525945187,0.1239669421,0.0286275765,0.0286275765
+No prevalent vertebral fracture,-2.5 < T <= -2,primary positive OR + observed comparator,0.1503466729,0.1239669421,0.0263797307,0.0263797307
+No prevalent vertebral fracture,-2.5 < T <= -2,primary continuous OR + observed comparator,0.1478561515,0.1239669421,0.0238892094,0.0238892094
+No prevalent vertebral fracture,-2.5 < T <= -2,challenger positive OR + observed comparator,0.1419919317,0.1239669421,0.0180249896,0.0180249896
+No prevalent vertebral fracture,-2.5 < T <= -2,challenger continuous OR + observed comparator,0.1384532288,0.1239669421,0.0144862866,0.0144862866
+No prevalent vertebral fracture,T <= -2.5,equal odds + observed comparator,0.2800000000,0.1467889908,0.1332110092,0.1332110092
+No prevalent vertebral fracture,T <= -2.5,other strata OR + observed comparator,0.3007131739,0.1467889908,0.1539241831,0.1539241831
+No prevalent vertebral fracture,T <= -2.5,source frequencies OR + observed comparator,0.2709714224,0.1467889908,0.1241824315,0.1241824315
+No prevalent vertebral fracture,T <= -2.5,primary positive OR + observed comparator,0.2675303091,0.1467889908,0.1207413183,0.1207413183
+No prevalent vertebral fracture,T <= -2.5,primary continuous OR + observed comparator,0.2637010859,0.1467889908,0.1169120950,0.1169120950
+No prevalent vertebral fracture,T <= -2.5,challenger positive OR + observed comparator,0.2546151016,0.1467889908,0.1078261108,0.1078261108
+No prevalent vertebral fracture,T <= -2.5,challenger continuous OR + observed comparator,0.2490844432,0.1467889908,0.1022954523,0.1022954523
+Prevalent vertebral fracture,T > -2,equal odds + observed comparator,0.0816326531,0.1518987342,-0.0702660811,0.0702660811
+Prevalent vertebral fracture,T > -2,other strata OR + observed comparator,0.0955236705,0.1518987342,-0.0563750637,0.0563750637
+Prevalent vertebral fracture,T > -2,source frequencies OR + observed comparator,0.0783047704,0.1518987342,-0.0735939638,0.0735939638
+Prevalent vertebral fracture,T > -2,primary positive OR + observed comparator,0.0770517695,0.1518987342,-0.0748469647,0.0748469647
+Prevalent vertebral fracture,T > -2,primary continuous OR + observed comparator,0.0756672647,0.1518987342,-0.0762314695,0.0762314695
+Prevalent vertebral fracture,T > -2,challenger positive OR + observed comparator,0.0724228411,0.1518987342,-0.0794758931,0.0794758931
+Prevalent vertebral fracture,T > -2,challenger continuous OR + observed comparator,0.0704755182,0.1518987342,-0.0814232160,0.0814232160
+Prevalent vertebral fracture,-2.5 < T <= -2,equal odds + observed comparator,0.2954545455,0.3593750000,-0.0639204545,0.0639204545
+Prevalent vertebral fracture,-2.5 < T <= -2,other strata OR + observed comparator,0.3522563446,0.3593750000,-0.0071186554,0.0071186554
+Prevalent vertebral fracture,-2.5 < T <= -2,source frequencies OR + observed comparator,0.2861256722,0.3593750000,-0.0732493278,0.0732493278
+Prevalent vertebral fracture,-2.5 < T <= -2,primary positive OR + observed comparator,0.2825667034,0.3593750000,-0.0768082966,0.0768082966
+Prevalent vertebral fracture,-2.5 < T <= -2,primary continuous OR + observed comparator,0.2786041223,0.3593750000,-0.0807708777,0.0807708777
+Prevalent vertebral fracture,-2.5 < T <= -2,challenger positive OR + observed comparator,0.2691923789,0.3593750000,-0.0901826211,0.0901826211
+Prevalent vertebral fracture,-2.5 < T <= -2,challenger continuous OR + observed comparator,0.2634569956,0.3593750000,-0.0959180044,0.0959180044
+Prevalent vertebral fracture,T <= -2.5,equal odds + observed comparator,0.3157894737,0.3333333333,-0.0175438596,0.0175438596
+Prevalent vertebral fracture,T <= -2.5,other strata OR + observed comparator,0.4153788053,0.3333333333,0.0820454719,0.0820454719
+Prevalent vertebral fracture,T <= -2.5,source frequencies OR + observed comparator,0.3060974858,0.3333333333,-0.0272358475,0.0272358475
+Prevalent vertebral fracture,T <= -2.5,primary positive OR + observed comparator,0.3023953277,0.3333333333,-0.0309380057,0.0309380057
+Prevalent vertebral fracture,T <= -2.5,primary continuous OR + observed comparator,0.2982702847,0.3333333333,-0.0350630486,0.0350630486
+Prevalent vertebral fracture,T <= -2.5,challenger positive OR + observed comparator,0.2884598358,0.3333333333,-0.0448734975,0.0448734975
+Prevalent vertebral fracture,T <= -2.5,challenger continuous OR + observed comparator,0.2824726131,0.3333333333,-0.0508607202,0.0508607202
