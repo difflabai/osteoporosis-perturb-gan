@@ -1,0 +1,82 @@
+{
+  "north": {
+    "people_entering_band": [
+      94542,
+      49205,
+      30626,
+      17732,
+      9665,
+      4573
+    ],
+    "person_years": [
+      129528,
+      78415,
+      47347,
+      26810,
+      13774,
+      6686
+    ],
+    "published_crude": [
+      6,
+      18,
+      42,
+      93,
+      196,
+      194
+    ],
+    "compatible_event_counts": [
+      [
+        8,
+        14,
+        20,
+        25,
+        27,
+        13
+      ]
+    ]
+  },
+  "england": {
+    "counts": [
+      78,
+      55
+    ],
+    "person_years": [
+      40381,
+      21984
+    ],
+    "definitions": {
+      "hospital": {
+        "rows": 7,
+        "distinct_codes": 6,
+        "humerus_codes": [
+          "S42.3",
+          "S42.30"
+        ]
+      },
+      "primary_care": {
+        "rows": 11,
+        "distinct_codes": 11,
+        "humerus_codes": [
+          "3135821000006113",
+          "318775013",
+          "3966821000006110",
+          "84797011",
+          "990961000006119",
+          "895491000006115"
+        ]
+      }
+    },
+    "fragility_odds_ratio_after_3_and_5_years": [
+      "1.02 (0.85 to 1.24)",
+      "0.92 (0.75 to 1.13)"
+    ]
+  },
+  "US_ICD9_validation": {
+    "identified": 187,
+    "radiographic_ppv_percent": [
+      6,
+      3,
+      10
+    ]
+  }
+}

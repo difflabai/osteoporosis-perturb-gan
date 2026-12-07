@@ -1,0 +1,699 @@
+{
+  "local_duration": {
+    "forecasts": [
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 4,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          10.579822355164637,
+          10.579822355164637
+        ],
+        "late_rate": 10.579822355164637,
+        "expected_events": 2.1646316538666848,
+        "deviance": 157.6601820194912
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 4,
+        "method": "source_slope",
+        "annual_log_slope": 0.26119284737868786,
+        "late_cells": [
+          67.92517186705854,
+          88.19934466960878
+        ],
+        "late_rate": 74.55044651797989,
+        "expected_events": 15.253021357578685,
+        "deviance": 28.28930340349818
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 4,
+        "method": "local_slope",
+        "annual_log_slope": 0.5307488131667433,
+        "late_cells": [
+          431.25741354095817,
+          733.2259969603629
+        ],
+        "late_rate": 529.9359056593423,
+        "expected_events": 108.42488629790145,
+        "deviance": 59.76070029679391
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 4,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.33925800688452656,
+        "late_cells": [
+          116.86512096856954,
+          164.06758792981026
+        ],
+        "late_rate": 132.2901304555126,
+        "expected_events": 27.066560691197886,
+        "deviance": 6.47758616298576
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 6,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          16.451878256100905,
+          16.451878256100905
+        ],
+        "late_rate": 16.451878256100905,
+        "expected_events": 3.366054291198245,
+        "deviance": 124.74374611547198
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 6,
+        "method": "source_slope",
+        "annual_log_slope": 0.26119284737868786,
+        "late_cells": [
+          85.63748856050842,
+          111.19839909968633
+        ],
+        "late_rate": 93.99038435058385,
+        "expected_events": 19.230432638129457,
+        "deviance": 17.70680978924452
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 6,
+        "method": "local_slope",
+        "annual_log_slope": 0.4729043390498152,
+        "late_cells": [
+          286.08162657995024,
+          459.06027373712254
+        ],
+        "late_rate": 342.6082754016929,
+        "expected_events": 70.09765314718635,
+        "deviance": 17.44442882611374
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 6,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.402530842846134,
+        "late_cells": [
+          194.05474940008108,
+          290.22926380606475
+        ],
+        "late_rate": 225.48303890733462,
+        "expected_events": 46.133829760440655,
+        "deviance": 2.3974405595142287
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 8,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          23.750443105281814,
+          23.750443105281814
+        ],
+        "late_rate": 23.750443105281818,
+        "expected_events": 4.85934065934066,
+        "deviance": 98.35739589371288
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 8,
+        "method": "source_slope",
+        "annual_log_slope": 0.26119284737868786,
+        "late_cells": [
+          103.16412510932368,
+          133.95635193775047
+        ],
+        "late_rate": 113.22653119802659,
+        "expected_events": 23.166148283116236,
+        "deviance": 10.682398682925678
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 8,
+        "method": "local_slope",
+        "annual_log_slope": 0.44002965095620444,
+        "late_cells": [
+          233.51166024375254,
+          362.5859913290028
+        ],
+        "late_rate": 275.6910824155992,
+        "expected_events": 56.4063954622316,
+        "deviance": 7.160268551023549
+      },
+      {
+        "upper_midpoint": 10,
+        "local_years_under": 8,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.4137523590292335,
+        "late_cells": [
+          209.06628273149565,
+          316.2090997964041
+        ],
+        "late_rate": 244.07883771174872,
+        "expected_events": 49.93853019582379,
+        "deviance": 3.7542011062639498
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 4,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          10.579822355164637,
+          10.579822355164637
+        ],
+        "late_rate": 10.579822355164637,
+        "expected_events": 2.1646316538666848,
+        "deviance": 157.6601820194912
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 4,
+        "method": "source_slope",
+        "annual_log_slope": 0.235920556494882,
+        "late_cells": [
+          56.908254337777734,
+          91.2206695358198
+        ],
+        "late_rate": 68.12100155254358,
+        "expected_events": 13.937556917650417,
+        "deviance": 34.33882261758437
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 4,
+        "method": "local_slope",
+        "annual_log_slope": 0.5307488131667433,
+        "late_cells": [
+          431.25741354095817,
+          1246.6344826497877
+        ],
+        "late_rate": 697.709568187177,
+        "expected_events": 142.7513776510964,
+        "deviance": 114.61421386084847
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 4,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.32146227546549067,
+        "late_cells": [
+          103.32306777841744,
+          196.52412763678862
+        ],
+        "late_rate": 133.77968000779524,
+        "expected_events": 27.371322529594906,
+        "deviance": 9.04456351600033
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 6,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          16.451878256100905,
+          16.451878256100905
+        ],
+        "late_rate": 16.451878256100905,
+        "expected_events": 3.366054291198245,
+        "deviance": 124.74374611547198
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 6,
+        "method": "source_slope",
+        "annual_log_slope": 0.235920556494882,
+        "late_cells": [
+          73.5734713136347,
+          117.93405704326635
+        ],
+        "late_rate": 88.06979957308324,
+        "expected_events": 18.01908099265283,
+        "deviance": 21.954341280210713
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 6,
+        "method": "local_slope",
+        "annual_log_slope": 0.4729043390498152,
+        "late_cells": [
+          286.08162657995024,
+          736.6300920576887
+        ],
+        "late_rate": 433.31364222922485,
+        "expected_events": 88.6559712000994,
+        "deviance": 42.26555211664463
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 6,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.39427628376631474,
+        "late_cells": [
+          185.2669032423629,
+          407.62599420247096
+        ],
+        "late_rate": 257.9302894671568,
+        "expected_events": 52.772537224980276,
+        "deviance": 9.345716811921791
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 8,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          23.750443105281814,
+          23.750443105281814
+        ],
+        "late_rate": 23.750443105281818,
+        "expected_events": 4.85934065934066,
+        "deviance": 98.35739589371288
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 8,
+        "method": "source_slope",
+        "annual_log_slope": 0.235920556494882,
+        "late_cells": [
+          90.77203060837006,
+          145.50236171494538
+        ],
+        "late_rate": 108.65702541670643,
+        "expected_events": 22.231227400258142,
+        "deviance": 13.573299010871473
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 8,
+        "method": "local_slope",
+        "annual_log_slope": 0.44002965095620444,
+        "late_cells": [
+          233.51166024375254,
+          563.0065795035737
+        ],
+        "late_rate": 341.18531763237246,
+        "expected_events": 69.8065159875834,
+        "deviance": 22.519738676865842
+      },
+      {
+        "upper_midpoint": 11,
+        "local_years_under": 8,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.4100870453464102,
+        "late_cells": [
+          205.81506391513463,
+          467.3844293779268
+        ],
+        "late_rate": 291.29173925649474,
+        "expected_events": 59.59828985187883,
+        "deviance": 13.76062150344581
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 4,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          10.579822355164637,
+          10.579822355164637
+        ],
+        "late_rate": 10.579822355164637,
+        "expected_events": 2.1646316538666848,
+        "deviance": 157.6601820194912
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 4,
+        "method": "source_slope",
+        "annual_log_slope": 0.21173904867946466,
+        "late_cells": [
+          48.01504734617727,
+          90.62513421785872
+        ],
+        "late_rate": 61.93934064158598,
+        "expected_events": 12.672789095268492,
+        "deviance": 41.155586105459165
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 4,
+        "method": "local_slope",
+        "annual_log_slope": 0.5307488131667433,
+        "late_cells": [
+          431.25741354095817,
+          2119.534140598015
+        ],
+        "late_rate": 982.9591827053512,
+        "expected_events": 201.11344878151485,
+        "deviance": 217.53888697935002
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 4,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.30444702598597273,
+        "late_cells": [
+          91.81794122099792,
+          228.8687727693479
+        ],
+        "late_rate": 136.6039558706689,
+        "expected_events": 27.949169371138858,
+        "deviance": 12.613662946641355
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 6,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          16.451878256100905,
+          16.451878256100905
+        ],
+        "late_rate": 16.451878256100905,
+        "expected_events": 3.366054291198245,
+        "deviance": 124.74374611547198
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 6,
+        "method": "source_slope",
+        "annual_log_slope": 0.21173904867946466,
+        "late_cells": [
+          63.52329673333148,
+          119.89589952736682
+        ],
+        "late_rate": 81.94495960141164,
+        "expected_events": 16.765938734448824,
+        "deviance": 26.95050393216018
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 6,
+        "method": "local_slope",
+        "annual_log_slope": 0.4729043390498152,
+        "late_cells": [
+          286.08162657995024,
+          1182.0319107718049
+        ],
+        "late_rate": 578.8638162234859,
+        "expected_events": 118.4355367993252,
+        "deviance": 89.52917049980107
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 6,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.3864020241149451,
+        "late_cells": [
+          177.22625614560343,
+          564.8912709995695
+        ],
+        "late_rate": 303.908968233268,
+        "expected_events": 62.17977490052664,
+        "deviance": 22.07282551890448
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 8,
+        "method": "pooled",
+        "annual_log_slope": 0.0,
+        "late_cells": [
+          23.750443105281814,
+          23.750443105281814
+        ],
+        "late_rate": 23.750443105281818,
+        "expected_events": 4.85934065934066,
+        "deviance": 98.35739589371288
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 8,
+        "method": "source_slope",
+        "annual_log_slope": 0.21173904867946466,
+        "late_cells": [
+          80.07482693121179,
+          151.13578636699245
+        ],
+        "late_rate": 103.29640927664823,
+        "expected_events": 21.134445338002227,
+        "deviance": 17.163131710983613
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 8,
+        "method": "local_slope",
+        "annual_log_slope": 0.44002965095620444,
+        "late_cells": [
+          233.51166024375254,
+          874.2103008516292
+        ],
+        "late_rate": 442.8817047747527,
+        "expected_events": 90.6135967969144,
+        "deviance": 52.69312937066651
+      },
+      {
+        "upper_midpoint": 12,
+        "local_years_under": 8,
+        "method": "shrunk_slope",
+        "annual_log_slope": 0.40659018122870094,
+        "late_cells": [
+          202.74875917772104,
+          686.5905494811348
+        ],
+        "late_rate": 360.8604996453957,
+        "expected_events": 73.83205822744796,
+        "deviance": 33.039486042587214
+      }
+    ],
+    "regional_late_vs_early_rate_ratios": [
+      6.631867975414203,
+      18.478894517017682
+    ],
+    "north_over_south_rate_ratio_ratio": 2.786378526460873,
+    "approximate_interval": [
+      1.3865189460399214,
+      5.599566680929237
+    ]
+  },
+  "chart_review": [
+    {
+      "prior_years": 3,
+      "candidate_cases": 78,
+      "person_years": 40381,
+      "coded_rate": 193.16014957529532,
+      "northern_adjacent_rates": [
+        17.85372696550405,
+        42.24132468794221
+      ],
+      "compatible_confirmed": [
+        8,
+        17
+      ],
+      "limits_using_marginal_northern_intervals": [
+        4,
+        26
+      ],
+      "review_n": 20,
+      "uppermost_confirmations_below_range": null,
+      "fewest_confirmations_above_range": 9,
+      "confirmed_total_intervals_from_0_to_20": [
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          4,
+          27
+        ],
+        [
+          6,
+          31
+        ],
+        [
+          9,
+          35
+        ],
+        [
+          11,
+          40
+        ],
+        [
+          14,
+          43
+        ],
+        [
+          17,
+          47
+        ],
+        [
+          20,
+          51
+        ],
+        [
+          24,
+          54
+        ],
+        [
+          27,
+          58
+        ],
+        [
+          31,
+          61
+        ],
+        [
+          35,
+          64
+        ],
+        [
+          38,
+          67
+        ],
+        [
+          43,
+          69
+        ],
+        [
+          47,
+          72
+        ],
+        [
+          51,
+          74
+        ],
+        [
+          56,
+          76
+        ],
+        [
+          61,
+          77
+        ],
+        [
+          67,
+          78
+        ]
+      ]
+    },
+    {
+      "prior_years": 5,
+      "candidate_cases": 55,
+      "person_years": 21984,
+      "coded_rate": 250.18195050946142,
+      "northern_adjacent_rates": [
+        42.24132468794221,
+        93.24878776575905
+      ],
+      "compatible_confirmed": [
+        10,
+        20
+      ],
+      "limits_using_marginal_northern_intervals": [
+        6,
+        30
+      ],
+      "review_n": 20,
+      "uppermost_confirmations_below_range": 0,
+      "fewest_confirmations_above_range": 12,
+      "confirmed_total_intervals_from_0_to_20": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          11,
+          30
+        ],
+        [
+          13,
+          32
+        ],
+        [
+          15,
+          35
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          23,
+          42
+        ],
+        [
+          25,
+          44
+        ],
+        [
+          28,
+          46
+        ],
+        [
+          31,
+          48
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          37,
+          52
+        ],
+        [
+          40,
+          53
+        ],
+        [
+          44,
+          54
+        ],
+        [
+          48,
+          55
+        ]
+      ]
+    }
+  ]
+}
