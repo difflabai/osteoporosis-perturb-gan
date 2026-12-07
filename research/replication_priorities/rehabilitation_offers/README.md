@@ -17,6 +17,10 @@ We tested whether an earlier trial could identify a subgroup worth offering the 
 
 The table compares each proposed offer with standard rehabilitation for everyone. We subtract one success equivalent per ten offers as an illustrative burden. The estimate uses the original randomization and includes all target participants. We counted missing functional assessments as lacking documented success and also varied their possible clinical outcomes. The sensitivity table includes thresholds of 0, 5, 10 and 20 extra successes per 100 offers, uncertainty from sampling, and a separate check allowing missing outcomes and baseline groups to vary. Stratum-standardized estimates assess sensitivity to severity imbalance in the observed-marker population. The trials randomized programmes directly. Policy performance is an estimate from that randomization. [Original analysis plan](https://github.com/difflabai/osteoporosis-perturb-gan/blob/220bda290fae0dff1918bde1b65c5bf72e806118/research/replication_priorities/rehabilitation_offers/PROTOCOL.md) · [Frozen source predictions](https://github.com/difflabai/osteoporosis-perturb-gan/blob/03c6c80b814e9735d4a20b439ab199379d083581/research/replication_priorities/rehabilitation_offers/forecasts.csv) · [Policy values](policy_values.csv) · [Sparse-cell interval method](PROTOCOL.md)
 
+## Did people with poorer baseline function actually benefit more?
+
+In an exploratory interaction check, the add-on changed documented success by +1.3 percentage points in the lower group and +14.3 in the higher group. The lower-minus-higher difference was **−12.9 points** (approximate 95% interval −53.6 to +40.3). The corresponding source-trial interaction was +79.9 points. The 11 target patients above the local cutoff included four assigned strengthening. In the source trial, allowing every possible outcome for missing assessments moved the interaction between −7.6 and +101.0 points. Both directions of effect modification remain plausible in the external trial. These intervals combine independent severity-group risk-difference intervals and condition on the measured baseline classification. [Interaction and missing-outcome checks](interaction.csv) · [Interval method](https://www.sciencedirect.com/science/article/pii/S0167947308004623)
+
 ## What practical service did a separate randomized trial support?
 
 The Trondheim trial tested a service with a measured mobility benefit. It randomized 397 adults aged at least 70 who lived at home and could walk 10 m before fracture. An interdisciplinary geriatric ward provided assessment, early mobilization and discharge planning around the same surgical treatment. At four months the Short Physical Performance Battery averaged 5.12 versus 4.38 under orthopaedic ward care, an adjusted **0.74-point advantage** (95% CI 0.18–1.30). At 12 months the Barthel daily-activity advantage was 1.13 points (0.31–1.96). Generalization to people living permanently in nursing homes requires separate evidence. [Randomized trial](https://pubmed.ncbi.nlm.nih.gov/25662415/) · [Clinical and resource-use tables](https://doi.org/10.1016/S0140-6736(14)62409-0)
@@ -41,5 +45,6 @@ done
 python3 -B "$study/forecast.py"
 python3 -B "$study/target.py"
 python3 -B "$study/evaluate.py"
+python3 -B "$study/interaction.py"
 python3 -B "$study/budget.py"
 ```
