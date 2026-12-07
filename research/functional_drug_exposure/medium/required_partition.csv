@@ -1,0 +1,7 @@
+context,scenario,endpoint,free_circulating_low_uM,free_circulating_high_uM,medium_fu_low,medium_fu_high,required_Kpuu_low,required_Kpuu_high,break_even_medium_fu_low_at_Kpuu_1,break_even_medium_fu_high_at_Kpuu_1
+AF_steady_peak,parent_linear_10pct_serum,mineralization_and_resorption_low,0.241251,0.244963,0.970560,0.971798,3.967124,4.023023,0.241251,0.244963
+AF_steady_peak,parent_linear_10pct_serum,mineralization_and_resorption_high,0.241251,0.244963,0.970560,0.971798,39.671243,40.230232,0.024125,0.024496
+AF_steady_trough,parent_linear_10pct_serum,mineralization_and_resorption_low,0.125451,0.127381,0.970560,0.971798,7.629085,7.736583,0.125451,0.127381
+AF_steady_trough,parent_linear_10pct_serum,mineralization_and_resorption_high,0.125451,0.127381,0.970560,0.971798,76.290853,77.365832,0.012545,0.012738
+AF_peak_75th_percentile,parent_linear_10pct_serum,mineralization_and_resorption_low,0.379109,0.384942,0.970560,0.971798,2.524534,2.560106,0.379109,0.384942
+AF_peak_75th_percentile,parent_linear_10pct_serum,mineralization_and_resorption_high,0.379109,0.384942,0.970560,0.971798,25.245337,25.601057,0.037911,0.038494

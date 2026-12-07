@@ -1,0 +1,9 @@
+context,endpoint,total_uM,free_low_uM,free_high_uM,nominal_to_free_ratio_min,nominal_to_free_ratio_max,model_free_uM,nominal_over_model_free_fold
+AF_steady_peak,mineralization_and_resorption_low,0.371156,0.241251,0.244963,4.082251,4.145055,0.010316,96.938686
+AF_steady_peak,mineralization_and_resorption_high,0.371156,0.241251,0.244963,40.822511,41.450549,0.010316,969.386856
+AF_steady_trough,mineralization_and_resorption_low,0.193001,0.125451,0.127381,7.850483,7.971260,0.005364,186.420549
+AF_steady_trough,mineralization_and_resorption_high,0.193001,0.125451,0.127381,78.504829,79.712595,0.005364,1864.205492
+AF_peak_25th_percentile,mineralization_and_resorption_low,0.248144,0.161294,0.163775,6.105931,6.199869,0.006897,144.993760
+AF_peak_25th_percentile,mineralization_and_resorption_high,0.248144,0.161294,0.163775,61.059311,61.998685,0.006897,1449.937605
+AF_peak_75th_percentile,mineralization_and_resorption_low,0.583245,0.379109,0.384942,2.597796,2.637762,0.016211,61.688254
+AF_peak_75th_percentile,mineralization_and_resorption_high,0.583245,0.379109,0.384942,25.977961,26.377622,0.016211,616.882544
