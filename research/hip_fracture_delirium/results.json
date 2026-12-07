@@ -1,0 +1,325 @@
+{
+  "effects": {
+    "boston": {
+      "benefit": [
+        0.1626984126984127,
+        0.07060755336617408
+      ],
+      "intervals": [
+        [
+          -0.05365830697866972,
+          0.3711508825659645
+        ],
+        [
+          -0.18076944107180765,
+          0.3218850129749816
+        ]
+      ],
+      "interaction": -0.09209085933223862,
+      "interaction_interval": [
+        -0.4186529905210151,
+        0.23949712575902418
+      ],
+      "missing_data_benefit_bounds": [
+        [
+          0.10858585858585859,
+          0.22926829268292684
+        ],
+        [
+          -0.03081232492997199,
+          0.20967741935483875
+        ]
+      ]
+    },
+    "oslo": {
+      "benefit": [
+        0.060240963855421714,
+        0.021993670886075956
+      ],
+      "intervals": [
+        [
+          -0.07631089972796834,
+          0.19387103370082673
+        ],
+        [
+          -0.11230904427526942,
+          0.1550216033862529
+        ]
+      ],
+      "interaction": -0.03824729296934576,
+      "interaction_interval": [
+        -0.2277049791860767,
+        0.15239069451837506
+      ],
+      "missing_data_benefit_bounds": [
+        [
+          0.05651176133103847,
+          0.06841652323580039
+        ],
+        [
+          -0.005792682926829329,
+          0.03079268292682924
+        ]
+      ]
+    }
+  },
+  "held_trial": {
+    "boston": {
+      "overall_arm": {
+        "predictions": [
+          0.5308641975308642,
+          0.49079754601226994,
+          0.5308641975308642,
+          0.49079754601226994
+        ],
+        "predicted_benefit": [
+          0.04006665151859429,
+          0.04006665151859429
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 114,
+        "brier": 0.24833413042971375,
+        "benefit_mae": 0.0765863315136991,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5029815919108115,
+        "offer_all_risk": 0.38067390698969644,
+        "offer_neither_risk": 0.5029815919108115
+      },
+      "cell_frequency": {
+        "predictions": [
+          0.3132530120481928,
+          0.25301204819277107,
+          0.759493670886076,
+          0.7375
+        ],
+        "predicted_benefit": [
+          0.060240963855421714,
+          0.021993670886075956
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 114,
+        "brier": 0.20912505271023843,
+        "benefit_mae": 0.07553566566154456,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5029815919108115,
+        "offer_all_risk": 0.38067390698969644,
+        "offer_neither_risk": 0.5029815919108115
+      },
+      "no_benefit": {
+        "predictions": [
+          0.3132530120481928,
+          0.3132530120481928,
+          0.759493670886076,
+          0.759493670886076
+        ],
+        "predicted_benefit": [
+          0.0,
+          0.0
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 114,
+        "brier": 0.21354827973110316,
+        "benefit_mae": 0.11665298303229339,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5029815919108115,
+        "offer_all_risk": 0.38067390698969644,
+        "offer_neither_risk": 0.5029815919108115
+      },
+      "primary": {
+        "predictions": [
+          0.328857421875,
+          0.3294677734375,
+          0.6998291015625,
+          0.6998291015625
+        ],
+        "predicted_benefit": [
+          -0.0006103515625,
+          0.0
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 114,
+        "brier": 0.21092549829106583,
+        "benefit_mae": 0.11695815881354339,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5029815919108115,
+        "offer_all_risk": 0.38067390698969644,
+        "offer_neither_risk": 0.5029815919108115
+      },
+      "challenger": {
+        "predictions": [
+          0.3603515625,
+          0.360595703125,
+          0.6781005859375,
+          0.6778564453125
+        ],
+        "predicted_benefit": [
+          -0.000244140625,
+          0.000244140625
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 114,
+        "brier": 0.213134653997003,
+        "benefit_mae": 0.11665298303229339,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5029815919108115,
+        "offer_all_risk": 0.38067390698969644,
+        "offer_neither_risk": 0.5029815919108115
+      }
+    },
+    "oslo": {
+      "overall_arm": {
+        "predictions": [
+          0.5263157894736842,
+          0.3508771929824561,
+          0.5263157894736842,
+          0.3508771929824561
+        ],
+        "predicted_benefit": [
+          0.17543859649122806,
+          0.17543859649122806
+        ],
+        "offer": [
+          true,
+          true
+        ],
+        "sample": 325,
+        "brier": 0.25931197764992775,
+        "benefit_mae": 0.13432127912047923,
+        "fraction_offered": 1.0,
+        "policy_risk": 0.49003846153846153,
+        "offer_all_risk": 0.49003846153846153,
+        "offer_neither_risk": 0.5315676728334957
+      },
+      "cell_frequency": {
+        "predictions": [
+          0.35714285714285715,
+          0.19444444444444445,
+          0.6896551724137931,
+          0.6190476190476191
+        ],
+        "predicted_benefit": [
+          0.1626984126984127,
+          0.07060755336617408
+        ],
+        "offer": [
+          true,
+          false
+        ],
+        "sample": 325,
+        "brier": 0.20126901435222028,
+        "benefit_mae": 0.07553566566154456,
+        "fraction_offered": 0.5107692307692308,
+        "policy_risk": 0.5007984420642648,
+        "offer_all_risk": 0.49003846153846153,
+        "offer_neither_risk": 0.5315676728334957
+      },
+      "no_benefit": {
+        "predictions": [
+          0.35714285714285715,
+          0.35714285714285715,
+          0.6896551724137931,
+          0.6896551724137931
+        ],
+        "predicted_benefit": [
+          0.0,
+          0.0
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 325,
+        "brier": 0.20027189728905373,
+        "benefit_mae": 0.041117317370748835,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5315676728334957,
+        "offer_all_risk": 0.49003846153846153,
+        "offer_neither_risk": 0.5315676728334957
+      },
+      "primary": {
+        "predictions": [
+          0.371826171875,
+          0.2490234375,
+          0.565185546875,
+          0.5645751953125
+        ],
+        "predicted_benefit": [
+          0.122802734375,
+          0.0006103515625
+        ],
+        "offer": [
+          true,
+          false
+        ],
+        "sample": 325,
+        "brier": 0.2126801897929265,
+        "benefit_mae": 0.04197254492157712,
+        "fraction_offered": 0.5107692307692308,
+        "policy_risk": 0.5007984420642648,
+        "offer_all_risk": 0.49003846153846153,
+        "offer_neither_risk": 0.5315676728334957
+      },
+      "challenger": {
+        "predictions": [
+          0.3319091796875,
+          0.2320556640625,
+          0.555419921875,
+          0.555419921875
+        ],
+        "predicted_benefit": [
+          0.099853515625,
+          0.0
+        ],
+        "offer": [
+          false,
+          false
+        ],
+        "sample": 325,
+        "brier": 0.21374671321648817,
+        "benefit_mae": 0.03080311132782712,
+        "fraction_offered": 0.0,
+        "policy_risk": 0.5315676728334957,
+        "offer_all_risk": 0.49003846153846153,
+        "offer_neither_risk": 0.5315676728334957
+      }
+    }
+  },
+  "summary": {
+    "overall_arm": {
+      "pooled_brier": 0.25646123828066947,
+      "mean_absolute_benefit_error": 0.10545380531708917
+    },
+    "cell_frequency": {
+      "pooled_brier": 0.20330907898277625,
+      "mean_absolute_benefit_error": 0.07553566566154456
+    },
+    "no_benefit": {
+      "pooled_brier": 0.20371952279792305,
+      "mean_absolute_benefit_error": 0.07888515020152112
+    },
+    "primary": {
+      "pooled_brier": 0.21222452958515403,
+      "mean_absolute_benefit_error": 0.07946535186756026
+    },
+    "challenger": {
+      "pooled_brier": 0.21358777300915033,
+      "mean_absolute_benefit_error": 0.07372804718006026
+    }
+  },
+  "selective_access_advances": false
+}

@@ -1,0 +1,15 @@
+{
+  "trial": "boston",
+  "variant": "challenger",
+  "seed": 22,
+  "particle_gan": "0.16.2",
+  "source_sha256": "4ab2bdaa1857a6e6bd7f85a3619d245afd5298e7479043814c09c8453f4f4bd0",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "draws": 4096,
+  "delirium_draws": [
+    1098,
+    1093,
+    2195,
+    2195
+  ]
+}
