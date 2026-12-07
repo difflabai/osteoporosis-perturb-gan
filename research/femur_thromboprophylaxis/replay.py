@@ -63,4 +63,4 @@ if __name__ == "__main__":
         for var in spec["variants"]:
             for seed in spec["seeds"]:
                 replay(name, var, seed, spec)
-    print("Reconstructed the final draw arrays from all 20 saved models.")
+    print("Reconstructed the final draw arrays from all 24 saved models.")

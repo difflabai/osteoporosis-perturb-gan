@@ -39,10 +39,9 @@ def run(outcome, variant, seed, write):
     events = np.array([int(r["events"]) for r in rows])
     assert [r["arm"] for r in rows] == ["aspirin", "lmwh"]
     assert ((events > 0) & (events < totals)).all()
+    training_input = json.dumps(rows, sort_keys=True, separators=(",", ":")).encode()
     weights = {
-        "source_sha256": np.array(
-            hashlib.sha256((ROOT / "development.csv").read_bytes()).hexdigest()
-        ),
+        "source_sha256": np.array(hashlib.sha256(training_input).hexdigest()),
     }
 
     def capture(step, model):
