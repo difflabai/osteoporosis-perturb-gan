@@ -62,13 +62,13 @@ def extract(payload):
         ):
             raise ValueError("Inconsistent fall calendar")
         people.append(
-            dict(
-                arm=arm,
-                clearance=clearance,
-                independent=None if fac is None else fac >= 4,
-                falls=falls,
-                years=years,
-            )
+            {
+                "arm": arm,
+                "clearance": clearance,
+                "independent": None if fac is None else fac >= 4,
+                "falls": falls,
+                "years": years,
+            }
         )
     return people
 
