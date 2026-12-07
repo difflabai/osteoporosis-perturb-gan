@@ -43,10 +43,17 @@ def main():
     primary = forecasts["primary"]
     simple = [v for k, v in forecasts.items() if k not in ("primary", "challenger")]
     baseline = trial["horizon_events"] / trial["horizon_evaluable"]
+    # The Australian registry gives the final total but no counts per arm.
+    final_n = trial["final_total"] // 3
+    final_pilot_n = round(
+        final_n * trial["pilot_paired_scans"] / trial["pilot_randomized"]
+    )
     revised_n = trial["revised_total"] // 3
     pilot_n = round(revised_n * trial["pilot_paired_scans"] / trial["pilot_randomized"])
     rows = []
     for design, n in [
+        ("final total; balanced arms; all observed", final_n),
+        ("final total; balanced arms; pilot scan fraction", final_pilot_n),
         ("revised; all observed", revised_n),
         ("revised; pilot scan fraction", pilot_n),
         ("registry; all observed", trial["registry_total"] // 3),

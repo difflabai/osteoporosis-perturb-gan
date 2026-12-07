@@ -10,7 +10,7 @@ The primary model is closer than every simple comparator only for an observed ri
 
 ## Scoring after publication
 
-The published analysis plan gives a revised target of 330 and a planned enrollment cutoff in February 2026. The registry listed 450 and recruiting at the time of the freeze. The final enrollment remains unverified. [Revised design and fracture-count scenarios](../setting_evidence/README.md)
+The Australian registry reports final enrollment of 238, last enrollment on February 27, 2026, and active follow-up without further recruitment. The investigators had revised the target to 330. ClinicalTrials.gov still showed 450 and recruiting at the time of the forecast. The arm-specific fracture outcomes were unavailable. [Australian registry](https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12621000085875) · [Fracture-count scenarios](../setting_evidence/README.md)
 
 The dated registry extract records recruitment status, outcome, arms, planned enrollment and estimated completion when the predictions were frozen. We checked the registry, public trial materials and publications indexed under the registration. We found no numerical results for this target. The public Git commit records the predictions before scoring. [Registry extract](trial.json) · [All locked forecasts](forecasts.csv)
 
