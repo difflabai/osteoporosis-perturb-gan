@@ -1,0 +1,9 @@
+stratum,source_folder,time_ratio,active_events,active_n,control_events,control_n
+no listed risk factors,,0.6,1,80,2,72
+low femoral neck only,no_vf,0.6,1,56,2,64
+prevalent VF only,,0.6,3,106,5,133
+low neck and prevalent VF,with_vf,0.6,2,74,5,65
+both hip sites low,no_vf,0.6,1,41,3,26
+both sites low and prevalent VF,with_vf,0.6,3,53,8,62
+both sites low plus prevalent VF and incident nonvertebral fracture,with_vf,0.6,0,5,1,6
+both sites low plus prevalent VF and incident vertebral fracture,with_vf,0.6,0,5,4,6

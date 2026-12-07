@@ -1,0 +1,73 @@
+stratum,method,horizon,active_forecast,control_forecast,active_error,control_error,forecast_difference,difference_error
+low femoral neck only,source frequencies,source duration,0.0769230769,0.1095890411,0.0590659341,0.0783390411,-0.0326659642,-0.0192731070
+low femoral neck only,source frequencies,target duration,0.0468906363,0.0672735385,0.0290334934,0.0360235385,-0.0203829022,-0.0069900450
+low femoral neck only,primary positive,source duration,0.0802119560,0.1129895961,0.0623548131,0.0817395961,-0.0327776401,-0.0193847829
+low femoral neck only,primary positive,target duration,0.0489296206,0.0694124707,0.0310724777,0.0381624707,-0.0204828502,-0.0070899930
+low femoral neck only,primary continuous,source duration,0.0817850062,0.1171973229,0.0639278633,0.0859473229,-0.0354123167,-0.0220194595
+low femoral neck only,primary continuous,target duration,0.0499058848,0.0720636559,0.0320487419,0.0408136559,-0.0221577711,-0.0087649139
+low femoral neck only,challenger positive,source duration,0.0784867077,0.1129895961,0.0606295648,0.0817395961,-0.0345028884,-0.0211100313
+low femoral neck only,challenger positive,target duration,0.0478596669,0.0694124707,0.0300025241,0.0381624707,-0.0215528038,-0.0081599467
+low femoral neck only,challenger continuous,source duration,0.0803434003,0.1142524834,0.0624862574,0.0830024834,-0.0339090832,-0.0205162261
+low femoral neck only,challenger continuous,target duration,0.0490111717,0.0702076557,0.0311540289,0.0389576557,-0.0211964839,-0.0078036268
+low femoral neck only,pooled source counts,source duration,0.1461988304,0.1774193548,0.1283416876,0.1461693548,-0.0312205244,-0.0178276673
+low femoral neck only,pooled source counts,target duration,0.0904762434,0.1105795885,0.0726191006,0.0793295885,-0.0201033451,-0.0067104879
+low neck and prevalent VF,source frequencies,source duration,0.2537313433,0.2745098039,0.2267043163,0.1975867270,-0.0207784606,0.0291175893
+low neck and prevalent VF,source frequencies,target duration,0.1610479860,0.1751424977,0.1340209589,0.0982194208,-0.0140945117,0.0358015382
+low neck and prevalent VF,primary positive,source duration,0.2555614396,0.2833904408,0.2285344126,0.2064673639,-0.0278290012,0.0220670487
+low neck and prevalent VF,primary positive,target duration,0.1622830239,0.1812156025,0.1352559969,0.1042925256,-0.0189325786,0.0309634713
+low neck and prevalent VF,primary continuous,source duration,0.2687124295,0.2772437039,0.2416854024,0.2003206270,-0.0085312745,0.0413647754
+low neck and prevalent VF,primary continuous,target duration,0.1711939451,0.1770089162,0.1441669181,0.1000858393,-0.0058149710,0.0440810789
+low neck and prevalent VF,challenger positive,source duration,0.2555614396,0.2833904408,0.2285344126,0.2064673639,-0.0278290012,0.0220670487
+low neck and prevalent VF,challenger positive,target duration,0.1622830239,0.1812156025,0.1352559969,0.1042925256,-0.0189325786,0.0309634713
+low neck and prevalent VF,challenger continuous,source duration,0.2613803246,0.2833141873,0.2343532976,0.2063911103,-0.0219338626,0.0279621873
+low neck and prevalent VF,challenger continuous,target duration,0.1662179844,0.1811633281,0.1391909573,0.1042402512,-0.0149453438,0.0349507061
+low neck and prevalent VF,pooled source counts,source duration,0.1461988304,0.1774193548,0.1191718034,0.1004962779,-0.0312205244,0.0186755255
+low neck and prevalent VF,pooled source counts,target duration,0.0904762434,0.1105795885,0.0634492164,0.0336565115,-0.0201033451,0.0297927048
+both hip sites low,source frequencies,source duration,0.0769230769,0.1095890411,0.0525328330,-0.0057955743,-0.0326659642,0.0583284073
+both hip sites low,source frequencies,target duration,0.0468906363,0.0672735385,0.0225003924,-0.0481110769,-0.0203829022,0.0706114693
+both hip sites low,primary positive,source duration,0.0802119560,0.1129895961,0.0558217121,-0.0023950193,-0.0327776401,0.0582167314
+both hip sites low,primary positive,target duration,0.0489296206,0.0694124707,0.0245393767,-0.0459721446,-0.0204828502,0.0705115213
+both hip sites low,primary continuous,source duration,0.0817850062,0.1171973229,0.0573947623,0.0018127075,-0.0354123167,0.0555820548
+both hip sites low,primary continuous,target duration,0.0499058848,0.0720636559,0.0255156409,-0.0433209595,-0.0221577711,0.0688366004
+both hip sites low,challenger positive,source duration,0.0784867077,0.1129895961,0.0540964637,-0.0023950193,-0.0345028884,0.0564914831
+both hip sites low,challenger positive,target duration,0.0478596669,0.0694124707,0.0234694230,-0.0459721446,-0.0215528038,0.0694415677
+both hip sites low,challenger continuous,source duration,0.0803434003,0.1142524834,0.0559531563,-0.0011321319,-0.0339090832,0.0570852883
+both hip sites low,challenger continuous,target duration,0.0490111717,0.0702076557,0.0246209278,-0.0451769597,-0.0211964839,0.0697978876
+both hip sites low,pooled source counts,source duration,0.1461988304,0.1774193548,0.1218085865,0.0620347395,-0.0312205244,0.0597738471
+both hip sites low,pooled source counts,target duration,0.0904762434,0.1105795885,0.0660859995,-0.0048050269,-0.0201033451,0.0708910264
+both sites low and prevalent VF,source frequencies,source duration,0.2537313433,0.2745098039,0.1971275697,0.1454775459,-0.0207784606,0.0516500238
+both sites low and prevalent VF,source frequencies,target duration,0.1610479860,0.1751424977,0.1044442124,0.0461102396,-0.0140945117,0.0583339727
+both sites low and prevalent VF,primary positive,source duration,0.2555614396,0.2833904408,0.1989576660,0.1543581827,-0.0278290012,0.0445994833
+both sites low and prevalent VF,primary positive,target duration,0.1622830239,0.1812156025,0.1056792504,0.0521833445,-0.0189325786,0.0534959059
+both sites low and prevalent VF,primary continuous,source duration,0.2687124295,0.2772437039,0.2121086559,0.1482114459,-0.0085312745,0.0638972100
+both sites low and prevalent VF,primary continuous,target duration,0.1711939451,0.1770089162,0.1145901716,0.0479766581,-0.0058149710,0.0666135134
+both sites low and prevalent VF,challenger positive,source duration,0.2555614396,0.2833904408,0.1989576660,0.1543581827,-0.0278290012,0.0445994833
+both sites low and prevalent VF,challenger positive,target duration,0.1622830239,0.1812156025,0.1056792504,0.0521833445,-0.0189325786,0.0534959059
+both sites low and prevalent VF,challenger continuous,source duration,0.2613803246,0.2833141873,0.2047765511,0.1542819292,-0.0219338626,0.0504946219
+both sites low and prevalent VF,challenger continuous,target duration,0.1662179844,0.1811633281,0.1096142108,0.0521310701,-0.0149453438,0.0574831407
+both sites low and prevalent VF,pooled source counts,source duration,0.1461988304,0.1774193548,0.0895950568,0.0483870968,-0.0312205244,0.0412079601
+both sites low and prevalent VF,pooled source counts,target duration,0.0904762434,0.1105795885,0.0338724698,-0.0184526696,-0.0201033451,0.0523251394
+both sites low plus prevalent VF and incident nonvertebral fracture,source frequencies,source duration,0.2537313433,0.2745098039,0.2537313433,0.1078431373,-0.0207784606,0.1458882060
+both sites low plus prevalent VF and incident nonvertebral fracture,source frequencies,target duration,0.1610479860,0.1751424977,0.1610479860,0.0084758310,-0.0140945117,0.1525721549
+both sites low plus prevalent VF and incident nonvertebral fracture,primary positive,source duration,0.2555614396,0.2833904408,0.2555614396,0.1167237741,-0.0278290012,0.1388376655
+both sites low plus prevalent VF and incident nonvertebral fracture,primary positive,target duration,0.1622830239,0.1812156025,0.1622830239,0.0145489359,-0.0189325786,0.1477340881
+both sites low plus prevalent VF and incident nonvertebral fracture,primary continuous,source duration,0.2687124295,0.2772437039,0.2687124295,0.1105770373,-0.0085312745,0.1581353922
+both sites low plus prevalent VF and incident nonvertebral fracture,primary continuous,target duration,0.1711939451,0.1770089162,0.1711939451,0.0103422495,-0.0058149710,0.1608516956
+both sites low plus prevalent VF and incident nonvertebral fracture,challenger positive,source duration,0.2555614396,0.2833904408,0.2555614396,0.1167237741,-0.0278290012,0.1388376655
+both sites low plus prevalent VF and incident nonvertebral fracture,challenger positive,target duration,0.1622830239,0.1812156025,0.1622830239,0.0145489359,-0.0189325786,0.1477340881
+both sites low plus prevalent VF and incident nonvertebral fracture,challenger continuous,source duration,0.2613803246,0.2833141873,0.2613803246,0.1166475206,-0.0219338626,0.1447328041
+both sites low plus prevalent VF and incident nonvertebral fracture,challenger continuous,target duration,0.1662179844,0.1811633281,0.1662179844,0.0144966615,-0.0149453438,0.1517213229
+both sites low plus prevalent VF and incident nonvertebral fracture,pooled source counts,source duration,0.1461988304,0.1774193548,0.1461988304,0.0107526882,-0.0312205244,0.1354461422
+both sites low plus prevalent VF and incident nonvertebral fracture,pooled source counts,target duration,0.0904762434,0.1105795885,0.0904762434,-0.0560870782,-0.0201033451,0.1465633216
+both sites low plus prevalent VF and incident vertebral fracture,source frequencies,source duration,0.2537313433,0.2745098039,0.2537313433,-0.3921568627,-0.0207784606,0.6458882060
+both sites low plus prevalent VF and incident vertebral fracture,source frequencies,target duration,0.1610479860,0.1751424977,0.1610479860,-0.4915241690,-0.0140945117,0.6525721549
+both sites low plus prevalent VF and incident vertebral fracture,primary positive,source duration,0.2555614396,0.2833904408,0.2555614396,-0.3832762259,-0.0278290012,0.6388376655
+both sites low plus prevalent VF and incident vertebral fracture,primary positive,target duration,0.1622830239,0.1812156025,0.1622830239,-0.4854510641,-0.0189325786,0.6477340881
+both sites low plus prevalent VF and incident vertebral fracture,primary continuous,source duration,0.2687124295,0.2772437039,0.2687124295,-0.3894229627,-0.0085312745,0.6581353922
+both sites low plus prevalent VF and incident vertebral fracture,primary continuous,target duration,0.1711939451,0.1770089162,0.1711939451,-0.4896577505,-0.0058149710,0.6608516956
+both sites low plus prevalent VF and incident vertebral fracture,challenger positive,source duration,0.2555614396,0.2833904408,0.2555614396,-0.3832762259,-0.0278290012,0.6388376655
+both sites low plus prevalent VF and incident vertebral fracture,challenger positive,target duration,0.1622830239,0.1812156025,0.1622830239,-0.4854510641,-0.0189325786,0.6477340881
+both sites low plus prevalent VF and incident vertebral fracture,challenger continuous,source duration,0.2613803246,0.2833141873,0.2613803246,-0.3833524794,-0.0219338626,0.6447328041
+both sites low plus prevalent VF and incident vertebral fracture,challenger continuous,target duration,0.1662179844,0.1811633281,0.1662179844,-0.4855033385,-0.0149453438,0.6517213229
+both sites low plus prevalent VF and incident vertebral fracture,pooled source counts,source duration,0.1461988304,0.1774193548,0.1461988304,-0.4892473118,-0.0312205244,0.6354461422
+both sites low plus prevalent VF and incident vertebral fracture,pooled source counts,target duration,0.0904762434,0.1105795885,0.0904762434,-0.5560870782,-0.0201033451,0.6465633216

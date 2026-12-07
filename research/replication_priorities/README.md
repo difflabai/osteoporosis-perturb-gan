@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[How well do fracture forecasts transfer between bisphosphonate extensions?](marker_replication/README.md)
+
 [Who had fewer fractures after continuing alendronate beyond five years?](pretreatment/README.md)
 
 [Does concern about healing justify delaying zoledronic acid after hip-fracture repair?](regimen_decisions/README.md)
