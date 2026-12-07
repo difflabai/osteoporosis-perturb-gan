@@ -1,0 +1,1102 @@
+{
+  "transfers": {
+    "two_to_complex": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          11,
+          49
+        ],
+        [
+          2,
+          52
+        ]
+      ],
+      "observed_difference": [
+        0.18602825745682888,
+        0.05478008638195847,
+        0.32318359357387305
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.11611672530889455
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.11432954406551767
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12109918378201456
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.11611672530889455
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.11432954406551767
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12109918378201456
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12871287128712872
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.11611672530889455
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.11432954406551767
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12109918378201456
+          }
+        }
+      },
+      "gain_over_best": -0.01438332722161105,
+      "absolute_contrast_error": 0.18602825745682888,
+      "passes_primary_thresholds": false
+    },
+    "complex_to_two": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          3,
+          44
+        ],
+        [
+          0,
+          44
+        ]
+      ],
+      "observed_difference": [
+        0.06818181818181818,
+        -0.023728350118712924,
+        0.18225044370221527
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04018295217644085
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.03609178282997825
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.04472226584807881
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.04597158645910871
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04188203473812728
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04018295217644085
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.03609178282997825
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.04472226584807881
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.04597158645910871
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04188203473812728
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04018295217644085
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.03609178282997825
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.04472226584807881
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.04597158645910871
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.04188203473812728
+          }
+        }
+      },
+      "gain_over_best": -0.0040911693464626,
+      "absolute_contrast_error": 0.06818181818181818,
+      "passes_primary_thresholds": false
+    },
+    "two_to_sweden_reported": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          9,
+          30
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "observed_difference": [
+        0.2655172413793103,
+        0.07413641110431932,
+        0.44651229316882546
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.15105406919736658
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.14852270349445493
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1590974751365738
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.15105406919736658
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.14852270349445493
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1590974751365738
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1694915254237288
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.15105406919736658
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.14852270349445493
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1590974751365738
+          }
+        }
+      },
+      "gain_over_best": -0.02096882192927388,
+      "absolute_contrast_error": 0.2655172413793103,
+      "passes_primary_thresholds": false
+    },
+    "complex_to_sweden_reported": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          9,
+          30
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "observed_difference": [
+        0.2655172413793103,
+        0.07413641110431932,
+        0.44651229316882546
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.143287083607609
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14703037375110692
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.1260513569317702
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.12571500202134786
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14242704686645874
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.143287083607609
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14703037375110692
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.1260513569317702
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.12571500202134786
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14242704686645874
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.143287083607609
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14703037375110692
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.1260513569317702
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.12571500202134786
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14242704686645874
+          }
+        }
+      },
+      "gain_over_best": -0.01757208158626114,
+      "absolute_contrast_error": 0.2655172413793103,
+      "passes_primary_thresholds": false
+    },
+    "two_to_sweden_24m": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          8,
+          30
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "observed_difference": [
+        0.232183908045977,
+        0.046634016429785013,
+        0.41224577612056157
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.13641616472895363
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.13421008579200672
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14330394663118085
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.13641616472895363
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.13421008579200672
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14330394663118085
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "challenger": {
+            "risks": [
+              0.0,
+              0.0
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.15254237288135594
+          },
+          "raw": {
+            "risks": [
+              0.06818181818181818,
+              0.0
+            ],
+            "risk_difference": 0.06818181818181818,
+            "brier": 0.13641616472895363
+          },
+          "jeffreys": {
+            "risks": [
+              0.07777777777777778,
+              0.011111111111111112
+            ],
+            "risk_difference": 0.06666666666666667,
+            "brier": 0.13421008579200672
+          },
+          "pooled": {
+            "risks": [
+              0.03409090909090909,
+              0.03409090909090909
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.14330394663118085
+          }
+        }
+      },
+      "gain_over_best": -0.018332287089349225,
+      "absolute_contrast_error": 0.232183908045977,
+      "passes_primary_thresholds": false
+    },
+    "complex_to_sweden_24m": {
+      "arms": [
+        "plate",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          8,
+          30
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "observed_difference": [
+        0.232183908045977,
+        0.046634016429785013,
+        0.41224577612056157
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1303807342961683
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.13314332396297132
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.11671202797985045
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.1165624596484665
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12984104250331058
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1303807342961683
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.13314332396297132
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.11671202797985045
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.1165624596484665
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12984104250331058
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.1303807342961683
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.13314332396297132
+          },
+          "raw": {
+            "risks": [
+              0.22448979591836735,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.18602825745682888,
+            "brier": 0.11671202797985045
+          },
+          "jeffreys": {
+            "risks": [
+              0.23,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.18283018867924528,
+            "brier": 0.1165624596484665
+          },
+          "pooled": {
+            "risks": [
+              0.12871287128712872,
+              0.12871287128712872
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.12984104250331058
+          }
+        }
+      },
+      "gain_over_best": -0.013818274647701814,
+      "absolute_contrast_error": 0.232183908045977,
+      "passes_primary_thresholds": false
+    },
+    "complex_to_sweden_hemi": {
+      "arms": [
+        "hemiarthroplasty",
+        "nonoperative"
+      ],
+      "observed_events_and_totals": [
+        [
+          3,
+          27
+        ],
+        [
+          1,
+          28
+        ]
+      ],
+      "observed_difference": [
+        0.07539682539682539,
+        -0.08355459524897611,
+        0.24739193395653425
+      ],
+      "checkpoints": {
+        "750": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.0696035620841113
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06774794405156916
+          },
+          "raw": {
+            "risks": [
+              0.10204081632653061,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.06357927786499215,
+            "brier": 0.0660615455412495
+          },
+          "jeffreys": {
+            "risks": [
+              0.11,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.06283018867924528,
+            "brier": 0.06608472960289978
+          },
+          "pooled": {
+            "risks": [
+              0.06930693069306931,
+              0.06930693069306931
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06744971526855656
+          }
+        },
+        "1500": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.0696035620841113
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06774794405156916
+          },
+          "raw": {
+            "risks": [
+              0.10204081632653061,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.06357927786499215,
+            "brier": 0.0660615455412495
+          },
+          "jeffreys": {
+            "risks": [
+              0.11,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.06283018867924528,
+            "brier": 0.06608472960289978
+          },
+          "pooled": {
+            "risks": [
+              0.06930693069306931,
+              0.06930693069306931
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06744971526855656
+          }
+        },
+        "3000": {
+          "primary": {
+            "risks": [
+              0.1192626953125,
+              0.1192626953125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.0696035620841113
+          },
+          "challenger": {
+            "risks": [
+              0.09033203125,
+              0.09033203125
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06774794405156916
+          },
+          "raw": {
+            "risks": [
+              0.10204081632653061,
+              0.038461538461538464
+            ],
+            "risk_difference": 0.06357927786499215,
+            "brier": 0.0660615455412495
+          },
+          "jeffreys": {
+            "risks": [
+              0.11,
+              0.04716981132075472
+            ],
+            "risk_difference": 0.06283018867924528,
+            "brier": 0.06608472960289978
+          },
+          "pooled": {
+            "risks": [
+              0.06930693069306931,
+              0.06930693069306931
+            ],
+            "risk_difference": 0.0,
+            "brier": 0.06744971526855656
+          }
+        }
+      },
+      "gain_over_best": -0.0035420165428617922,
+      "absolute_contrast_error": 0.07539682539682539,
+      "passes_primary_thresholds": false
+    }
+  },
+  "randomized_difference_bounds": {
+    "plate_minus_nonoperative": {
+      "min": 0.13746438746438747,
+      "max": 0.23219373219373218,
+      "extra_comparator_events_to_erase_excess": 10,
+      "unreported_comparator_outcomes": 2
+    },
+    "hemiarthroplasty_minus_nonoperative": {
+      "min": 0.018518518518518517,
+      "max": 0.14814814814814814,
+      "extra_comparator_events_to_erase_excess": 3,
+      "unreported_comparator_outcomes": 2
+    },
+    "plate_minus_hemiarthroplasty": {
+      "min": 0.02635327635327636,
+      "max": 0.17663817663817663,
+      "extra_comparator_events_to_erase_excess": 7,
+      "unreported_comparator_outcomes": 5
+    }
+  },
+  "revision_audit": {
+    "after_12_months": 7,
+    "strictly_after_24_months": 1,
+    "within_reduction_angles": 7,
+    "strictly_within_angles": 6,
+    "revised_with_good_angles_after_12_months": 5
+  },
+  "movement": {
+    "threshold_minutes": 30,
+    "loose_below": 0,
+    "strict_below_at_least": 74,
+    "dash_at_most_16_at_least": 49,
+    "low_disability_and_below_strict_at_least": 23
+  }
+}
