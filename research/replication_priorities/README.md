@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does extra leg-strength training help hip-fracture patients regain basic mobility?](postoperative_strength/README.md)
+
 [Does fracture location change the chance of early pain relief after vertebroplasty?](vertebral_pain/README.md)
 
 [Does fracture case management improve medication adherence?](treatment_adherence/README.md)
