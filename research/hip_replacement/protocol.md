@@ -1,0 +1,15 @@
+# Choosing an implant after a displaced femoral neck fracture
+
+For people who walked independently before fracture and qualify for either hip replacement, does replacing the acetabulum improve independence or avoid further intervention enough to offset dislocation? Compare total hip arthroplasty (THA) with hemiarthroplasty (HA). Outcomes include hip function, activities of daily living, quality of life, further procedures, dislocation and death. Record the population, treatment crossovers, analysis denominators and follow-up. This is a retrospective transfer study using public trials. Abstract-level conclusions were known when specifying it.
+
+## Train and freeze
+
+Use the Scottish randomized trial's Table II direct comparison, 69 people per arm eligible for all three operations. The 111-person hemiarthroplasty group also contains people who could only be assigned fixation or hemiarthroplasty. Keep those two randomization schemes distinct. Forecast three binary two-year endpoints, additional hip surgery, dislocation and all-cause death. Use one condition per endpoint and assigned arm. Each condition is a marginal count. The six conditions describe 138 people, and the publication supplies no individual joint records. [Scottish report](https://pubmed.ncbi.nlm.nih.gov/16452734/)
+
+Use ParticleGAN as released on PyPI and the ALZ Unified v17 settings, both variants, seeds 22 and 251, 3,000 updates, and 4,096 draws per condition. The prespecified primary forecast weights event observations fourfold during training, classifies draws above zero and divides generated odds by four to recover population odds. Average the two corrected seed risks. Archive ordinary sampling and the challenger as sensitivities. Compare with the observed source arm rate and the source pooled rate within endpoint. Save the forecasts before extracting target trial tables.
+
+## Score and decide
+
+Primary target is the larger independent HEALTH trial at two years. Compare forecast risks with counts per arm in its analysis population. Score Brier loss from event totals, weight each endpoint equally, then each arm by size within endpoint. Also report signed treatment differences and mean absolute error for those differences. Retain published competing-risk estimates separately from raw event proportions. A candidate advances for further external validation only if it beats both fixed comparators on both metrics. No individual implant rule follows from marginal counts.
+
+Read HEALTH's secondary-procedure components and timing. Count people and procedures separately. Identify any tradeoff between early dislocation and later revision or conversion. Check the prespecified subgroup results and the exploratory fittest-patient analysis before treating younger age or prefracture mobility as an effect modifier. Inspect the independent HOPE trial's two-, four- and ten-year function and independence, explicitly accounting for death and missing assessments. Use the trial's reported follow-up populations and meaningful-difference thresholds. Derive alive-and-independent bounds where counts permit. Evaluate current guidance alongside measured treatment effects.

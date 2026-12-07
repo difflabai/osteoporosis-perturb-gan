@@ -1,0 +1,51 @@
+{
+  "event_multiplier": 1,
+  "variant": "challenger",
+  "seed": 251,
+  "conditions": [
+    [
+      "procedure",
+      "hemi"
+    ],
+    [
+      "procedure",
+      "total"
+    ],
+    [
+      "dislocation",
+      "hemi"
+    ],
+    [
+      "dislocation",
+      "total"
+    ],
+    [
+      "death",
+      "hemi"
+    ],
+    [
+      "death",
+      "total"
+    ]
+  ],
+  "source_sha256": "b17e0b2561545fe48fe421caa500898cb98386e1565f261c3fb070226b9e8335",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "release": "0.16.2",
+  "updates": 3000,
+  "hard_positive_draws": [
+    103,
+    103,
+    103,
+    103,
+    103,
+    103
+  ],
+  "risk": [
+    0.025146484375,
+    0.025146484375,
+    0.025146484375,
+    0.025146484375,
+    0.025146484375,
+    0.025146484375
+  ]
+}

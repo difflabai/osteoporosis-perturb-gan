@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+For independently walking adults with a displaced femoral neck fracture, 57/718 assigned total hip replacement and 60/723 assigned hemiarthroplasty needed another hip procedure in HEALTH. Operative instability treatment was more frequent after total replacement, while full implant exchange was more frequent after hemiarthroplasty. In a separate trial among adults aged 80 or older, four people had a daily-independence score at ten years. The frozen ParticleGAN forecast missed the difference in dislocation. [Hip replacement outcomes, independence and forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/tree/03d347b1c18561584e0c827e318c9c870460dd54/research/hip_replacement)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
