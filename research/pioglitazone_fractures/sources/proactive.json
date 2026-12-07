@@ -1,0 +1,38 @@
+{
+  "study": "proactive",
+  "conditions": [
+    "men_placebo",
+    "men_drug",
+    "women_placebo",
+    "women_drug"
+  ],
+  "label_sha256": "8ac2b0941445d4f04274df118f1098045d72648784e15d5291013a2826c70045",
+  "arm_sizes": [
+    1728,
+    1735,
+    905,
+    870
+  ],
+  "possible_counts": [
+    [
+      36,
+      37
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      23
+    ],
+    [
+      44
+    ]
+  ],
+  "risk": [
+    0.021,
+    0.017,
+    0.02541436464088398,
+    0.05057471264367816
+  ]
+}

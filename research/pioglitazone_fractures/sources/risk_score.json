@@ -1,0 +1,119 @@
+{
+  "jats_sha256": "0341950185a626198603deacd9cda7585c8f55fc08bf870ca0cc9208141c1977",
+  "strata": {
+    "low": {
+      "Fracture": {
+        "drug_events": 34,
+        "drug_percent": 5.8,
+        "placebo_events": 23,
+        "placebo_percent": 4.0,
+        "difference_points": 1.8,
+        "difference_ci95_points": [
+          -0.7,
+          4.4
+        ]
+      },
+      "Serious fracture": {
+        "drug_events": 11,
+        "drug_percent": 1.8,
+        "placebo_events": 7,
+        "placebo_percent": 1.1,
+        "difference_points": 0.6,
+        "difference_ci95_points": [
+          -0.9,
+          2.1
+        ]
+      },
+      "Stroke or MI": {
+        "drug_events": 52,
+        "drug_percent": 8.3,
+        "placebo_events": 68,
+        "placebo_percent": 12.0,
+        "difference_points": -3.7,
+        "difference_ci95_points": [
+          -7.3,
+          -0.2
+        ]
+      },
+      "Death": {
+        "drug_events": 32,
+        "drug_percent": 5.6,
+        "placebo_events": 29,
+        "placebo_percent": 5.3,
+        "difference_points": 0.3,
+        "difference_ci95_points": [
+          -2.6,
+          3.1
+        ]
+      },
+      "Heart Failure": {
+        "drug_events": 22,
+        "drug_percent": 3.5,
+        "placebo_events": 11,
+        "placebo_percent": 1.9,
+        "difference_points": 1.6,
+        "difference_ci95_points": [
+          -0.3,
+          3.6
+        ]
+      }
+    },
+    "high": {
+      "Fracture": {
+        "drug_events": 180,
+        "drug_percent": 18.0,
+        "placebo_events": 120,
+        "placebo_percent": 11.6,
+        "difference_points": 6.4,
+        "difference_ci95_points": [
+          3.2,
+          9.6
+        ]
+      },
+      "Serious fracture": {
+        "drug_events": 85,
+        "drug_percent": 8.6,
+        "placebo_events": 55,
+        "placebo_percent": 5.3,
+        "difference_points": 3.2,
+        "difference_ci95_points": [
+          1.0,
+          5.6
+        ]
+      },
+      "Stroke or MI": {
+        "drug_events": 120,
+        "drug_percent": 11.6,
+        "placebo_events": 158,
+        "placebo_percent": 15.1,
+        "difference_points": -3.5,
+        "difference_ci95_points": [
+          -6.5,
+          -0.5
+        ]
+      },
+      "Death": {
+        "drug_events": 100,
+        "drug_percent": 9.6,
+        "placebo_events": 117,
+        "placebo_percent": 11.6,
+        "difference_points": -2.0,
+        "difference_ci95_points": [
+          -4.7,
+          0.8
+        ]
+      },
+      "Heart Failure": {
+        "drug_events": 49,
+        "drug_percent": 4.9,
+        "placebo_events": 59,
+        "placebo_percent": 5.9,
+        "difference_points": -1.0,
+        "difference_ci95_points": [
+          -3.0,
+          1.1
+        ]
+      }
+    }
+  }
+}
