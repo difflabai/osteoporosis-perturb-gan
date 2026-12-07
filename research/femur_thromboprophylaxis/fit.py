@@ -23,7 +23,7 @@ from train import (
 )
 
 
-OUTCOMES = ("death", "pe", "proximal_dvt", "distal_dvt", "bleeding")
+OUTCOMES = ("death", "pe", "proximal_dvt", "distal_dvt", "bleeding", "any_dvt")
 
 
 def run(outcome, variant, seed, write):
