@@ -1,0 +1,42 @@
+{
+  "setting": "primary",
+  "seed": 251,
+  "source_sha256": "82b15e8384ced09bba45b40d86c573be9e60f3e9bfd4b9227a8520be12804d8f",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "group_size": 16,
+  "draw_count": 4096,
+  "binary": {
+    "hard_hits": [
+      0,
+      0
+    ],
+    "continuous_arm_means": [
+      0.027309143828460947,
+      0.012130324728786945
+    ],
+    "outside_fraction": [
+      0.2275390625,
+      0.4951171875
+    ],
+    "paired_raw_mean_absolute_change": 0.023743597164866515,
+    "paired_raw_mean_signed_change": -0.023743597164866515,
+    "paired_switched_class": 0
+  },
+  "grouped": {
+    "hard_hits": [
+      0,
+      0
+    ],
+    "continuous_arm_means": [
+      0.11399208882085077,
+      0.10883321251094458
+    ],
+    "outside_fraction": [
+      0.261474609375,
+      0.322509765625
+    ],
+    "paired_raw_mean_absolute_change": 0.00720513475334883,
+    "paired_raw_mean_signed_change": -0.007179441360676719,
+    "paired_switched_class": 0
+  }
+}

@@ -63,6 +63,10 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+At about five years, Danish population invitations yielded 534 versus 532 hip fractures, despite the UK volunteer trial’s 8.6 fewer fractures per 1,000. Grouping the events improved the Dutch forecast but missed the direction of the ten-year Danish difference. [Additional randomized evidence and model check](research/eligibility_transfer/grouped/README.md)
+
+Hip fractures fell by 8.6 per 1,000 randomized women in the UK SCOOP screening trial. The Dutch program observed 2.3 fewer per 1,000 analyzed women over a shorter follow-up. ParticleGAN generated zero hip fractures in either source arm. [External randomized trial comparison](research/eligibility_transfer/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
