@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+In women over 70, 4/154 offered earlier first-eye cataract surgery and 12/152 on routine scheduling fractured within a year. Earlier second-eye surgery also improved vision-related daily function, with uncertain fracture benefit. The model generated no fractures and missed the advancement threshold. [Randomized outcomes, cohort count audit and scheduling calculator](https://github.com/difflabai/osteoporosis-perturb-gan/blob/70fa4cfc2cc7f31942762f80d44b7052534d30f7/research/cataract_falls/README.md)
+
 Transferred ParticleGAN recommended standard physiotherapy for all 90 acute hip-fracture patients at a ten-point minimum benefit. The trial could not establish a subgroup advantage for extra strengthening. A separate 397-person trial improved mobility with comprehensive geriatric ward care despite a higher initial admission cost. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
 
 In the acute ward, 89/90 patients needed assistance at inclusion, and 15 still did at follow-up. With 30 review places the transferred ParticleGAN reached about five of those 15. An exploratory ranking using mobility before the fracture reached eight. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
