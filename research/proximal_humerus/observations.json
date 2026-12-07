@@ -1,0 +1,34 @@
+{
+  "swedish_plate": {
+    "source": "Olerud thesis, study II, Tables 8 and 9, printed pages 27–28",
+    "included": {"plate": 30, "nonoperative": 29},
+    "received_plate": 29,
+    "classified_good_reduction": 25,
+    "revision_columns": ["arm", "month", "head_shaft_angle", "dorsal_angle"],
+    "revisions": [
+      ["plate", 3.7, 140, 12],
+      ["plate", 10.0, 115, 12],
+      ["plate", 12.9, 111, 3],
+      ["nonoperative", 13.4, null, null],
+      ["plate", 14.7, 150, 6],
+      ["plate", 18.1, 123, 1],
+      ["plate", 20.0, 129, 3],
+      ["plate", 23.1, 131, -10],
+      ["plate", 23.4, 130, 30],
+      ["plate", 24.8, 140, 10]
+    ]
+  },
+  "swedish_hemi": {
+    "source": "Olerud thesis, study III, Tables 11 and 12, printed pages 30–32",
+    "included": {"hemiarthroplasty": 27, "nonoperative": 28},
+    "revision_months": {"hemiarthroplasty": [6.3, 8.6, 17.7], "nonoperative": [1.1]}
+  },
+  "complex_randomized": {"plate": 52, "nonoperative": 54, "hemiarthroplasty": 54},
+  "accelerometry": {
+    "source": "Reito et al., PLOS ONE, S1 Data, Continuous sheet",
+    "participants": 100,
+    "dash_n": 98, "dash_median": 15.4,
+    "arm_n": 99, "dibben_min": 57.8, "sanders_q3": 18.5,
+    "dibben_median": 188.2, "sanders_median": 8.6
+  }
+}
