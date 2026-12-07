@@ -18,6 +18,8 @@ The first-year ARCH counts identify separate fracture and cardiovascular risks. 
 
 During hip-fracture admission, 32/45 patients on added strength training and 34/45 on usual physiotherapy regained basic mobility with no or light pain on a follow-up walking test. Six-month home rehabilitation addresses a different stage of recovery. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+After femur fracture in 731 adults over 65, 19/374 assigned aspirin and 14/357 assigned injected heparin died within 90 days. The confidence interval allowed up to 4.2 additional deaths per 100 with aspirin. A separate femoral-neck trial could not establish comparable clot prevention. ParticleGAN trained on elective surgery underestimated risk. [Clinical outcomes, forecasts and the ongoing fragility hip-fracture trial](https://github.com/difflabai/osteoporosis-perturb-gan/blob/1145ec18b28ced194a50007bb4f1d1465acb1eea/research/femur_thromboprophylaxis/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)

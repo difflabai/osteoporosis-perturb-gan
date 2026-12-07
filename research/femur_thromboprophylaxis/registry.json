@@ -1,0 +1,80 @@
+{
+  "direct": {
+    "has_posted_results": false,
+    "planned_enrollment": {
+      "count": 21194,
+      "type": "ESTIMATED"
+    },
+    "primary_outcomes_as_registered": [
+      {
+        "description": "To estimate and draw inferences on the risk differences between first-line venous thromboembolism (VTE) thromboprophylaxis management strategies including aspirin versus low molecular weight heparin (LMWH) of the co-primary outcomes of VTE events, combined pulmonary embolism (PE) and deep vein thrombosis (DVT), within 90 days (efficacy) and major bleeding events within 28 days (safety) after hospital admission following index hip fracture.",
+        "measure": "Primary Composite Outcome: 90-Day Symptomatic Venous Thromboembolism (VTE) and All-Cause Mortality",
+        "timeFrame": "28 days (safety) and 90 days (efficacy)"
+      }
+    ],
+    "status": "RECRUITING",
+    "updated": "2026-09-23"
+  },
+  "prevent": {
+    "Bleeding Complication": {
+      "aspirin": [
+        834,
+        6101
+      ],
+      "lmwh": [
+        869,
+        6110
+      ]
+    },
+    "Deep Surgical Site Infection": {
+      "aspirin": [
+        103,
+        6101
+      ],
+      "lmwh": [
+        93,
+        6110
+      ]
+    },
+    "Deep Vein Thrombosis": {
+      "aspirin": [
+        151,
+        6101
+      ],
+      "lmwh": [
+        103,
+        6110
+      ]
+    },
+    "Non-fatal Pulmonary Embolism": {
+      "aspirin": [
+        90,
+        6101
+      ],
+      "lmwh": [
+        90,
+        6110
+      ]
+    },
+    "Number of Participants With All-cause Mortality": {
+      "aspirin": [
+        47,
+        6101
+      ],
+      "lmwh": [
+        45,
+        6110
+      ]
+    },
+    "Wound Complication": {
+      "aspirin": [
+        8,
+        6101
+      ],
+      "lmwh": [
+        14,
+        6110
+      ]
+    }
+  }
+}

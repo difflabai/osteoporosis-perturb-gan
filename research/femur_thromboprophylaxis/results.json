@@ -1,0 +1,2189 @@
+{
+  "external_geriatric": {
+    "challenger_hard_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "challenger_hard_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "challenger_hard_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "challenger_soft_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.316455542005134,
+          -28.423749543266602
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.9835444579948671,
+          0.9762504567333963
+        ],
+        "difference_error_pp": 2.207294001261471
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.021603581969975,
+          -3.740046806639293
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0783964180300245,
+          0.1599531933607068
+        ],
+        "difference_error_pp": -1.2815567753306822
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.4756949940987396,
+          -0.31688789181644106
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.9243050059012603,
+          0.783112108183559
+        ],
+        "difference_error_pp": -1.1588071022822988
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 6.782240036356962,
+        "treatment_difference": 1.374144004166592
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.18912598505849,
+          -0.15244993090745984
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.2108740149415098,
+          1.24755006909254
+        ],
+        "difference_error_pp": -1.0366760541510303
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.172123089293018,
+          0.014262998514459557
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.227876910706982,
+          1.4142629985144595
+        ],
+        "difference_error_pp": -1.1863860878074775
+      }
+    },
+    "challenger_soft_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.08597527151578,
+          -29.098222841107052
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.21402472848421894,
+          0.3017771588929463
+        ],
+        "difference_error_pp": 2.112247569591273
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.974637166067259,
+          -3.7375534156366483
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.1253628339327406,
+          0.16244658436335158
+        ],
+        "difference_error_pp": -1.237083750430611
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.437651767139323,
+          -0.5785160088213162
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.9623482328606769,
+          0.5214839911786839
+        ],
+        "difference_error_pp": -0.859135758318007
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.207953253309535,
+        "treatment_difference": 1.3579949262383162
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.9714367134496569,
+          -0.9611873499001375
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.42856328655034304,
+          0.43881265009986237
+        ],
+        "difference_error_pp": -1.0102493635495193
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.9028050943801644,
+          -0.3315469050779938
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.4971949056198355,
+          1.0684530949220061
+        ],
+        "difference_error_pp": -1.5712581893021706
+      }
+    },
+    "challenger_soft_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.640953195860494,
+          -28.60517518330598
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.659046804139507,
+          0.7948248166940175
+        ],
+        "difference_error_pp": 2.0642219874454897
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.893227253758232,
+          -3.8279931194905656
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.2067727462417679,
+          0.07200688050943427
+        ],
+        "difference_error_pp": -1.0652341342676663
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.5840592130756703,
+          0.13107764411543021
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.8159407869243296,
+          1.2310776441154303
+        ],
+        "difference_error_pp": -1.7151368571911008
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.029853136365709,
+        "treatment_difference": 1.5042183922376717
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -0.729116675449768,
+          0.6404148373927456
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.670883324550232,
+          2.0404148373927455
+        ],
+        "difference_error_pp": -1.3695315128425136
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.276740855324897,
+          -0.9697733858833089
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.12325914467510302,
+          0.43022661411669105
+        ],
+        "difference_error_pp": -1.306967469441588
+      }
+    },
+    "pooled": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.951416122004357,
+          -29.051416122004355
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.34858387799564267,
+          0.34858387799564267
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.038214396045721,
+          -3.8382143960457213
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.06178560395427865,
+          0.06178560395427865
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -0.5091067159313192,
+          0.7908932840686806
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.8908932840686807,
+          1.8908932840686807
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.167121026794845,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.5415842660002173,
+          -0.5415842660002173
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.8584157339997827,
+          0.8584157339997827
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.2043903499239295,
+          -1.2043903499239295
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.19560965007607042,
+          0.19560965007607042
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "primary_hard_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "primary_hard_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "primary_hard_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -27.3,
+          -29.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": 2.2
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.1,
+          -3.9
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.1
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.3
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.6800000000000015,
+        "treatment_difference": 1.34
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.4,
+          -1.4
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0
+      }
+    },
+    "primary_soft_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.557144574221457,
+          -28.78897533866111
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7428554257785436,
+          0.6110246613388881
+        ],
+        "difference_error_pp": 2.3318307644396556
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.970755290612578,
+          -3.825582252035383
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.1292447093874216,
+          0.07441774796461686
+        ],
+        "difference_error_pp": -1.1451730385771952
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.02519534653984,
+          0.4717513444542418
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.37480465346016,
+          1.571751344454242
+        ],
+        "difference_error_pp": -1.496946690994082
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 6.858536562439403,
+        "treatment_difference": 1.4039005824632478
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.2810561291757039,
+          -0.14417917817481785
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.118943870824296,
+          1.255820821825182
+        ],
+        "difference_error_pp": -1.136876951000886
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.2147008189116604,
+          -0.30602535160724065
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.1852991810883395,
+          1.0939746483927593
+        ],
+        "difference_error_pp": -0.9086754673044197
+      }
+    },
+    "primary_soft_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.98026665665093,
+          -28.97194371309015
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.3197333433490712,
+          0.4280562869098503
+        ],
+        "difference_error_pp": 2.091677056439221
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.030713415960781,
+          -3.8137238144612637
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.06928658403921872,
+          0.08627618553873617
+        ],
+        "difference_error_pp": -1.2169896014995174
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.5425023581541608,
+          0.06253863889141931
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.8574976418458391,
+          1.1625386388914194
+        ],
+        "difference_error_pp": -1.6050409970455803
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.247249411274387,
+        "treatment_difference": 1.3929511305649067
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.7299317953642457,
+          -0.698561515752226
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6700682046357542,
+          0.7014384842477739
+        ],
+        "difference_error_pp": -1.0313702796120197
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.3309949613234493,
+          -1.3113172430952544
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.06900503867655061,
+          0.08868275690474547
+        ],
+        "difference_error_pp": -1.0196777182281949
+      }
+    },
+    "primary_soft_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.20476793589187,
+          -28.105805512872756
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0952320641081315,
+          1.2941944871272426
+        ],
+        "difference_error_pp": 2.001037576980889
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.583385886560427,
+          -3.531583409063751
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.516614113439573,
+          0.3684165909362491
+        ],
+        "difference_error_pp": -1.051802477496676
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.1192014796164584,
+          0.38325182672124347
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.2807985203835415,
+          1.4832518267212436
+        ],
+        "difference_error_pp": -1.5024533063377021
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 6.751112884805188,
+        "treatment_difference": 1.4527789494057652
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -0.7788058401842135,
+          0.4738860890152865
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.6211941598157864,
+          1.8738860890152864
+        ],
+        "difference_error_pp": -1.2526919291995
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.8931751625699689,
+          -0.43726570555591016
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.506824837430031,
+          0.9627342944440898
+        ],
+        "difference_error_pp": -1.4559094570140587
+      }
+    },
+    "source": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -26.985243473430845,
+          -29.003069595130984
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.31475652656915387,
+          0.396930404869013
+        ],
+        "difference_error_pp": 2.117826121700141
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.029515418502203,
+          -3.850445986124876
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.07048458149779736,
+          0.049554013875123884
+        ],
+        "difference_error_pp": -1.1790694323773265
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -0.017728531855955687,
+          0.08827567995775021
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          2.3822714681440442,
+          1.1882756799577503
+        ],
+        "difference_error_pp": -0.10600421181370612
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 7.056880559485511,
+        "treatment_difference": 0.964671498338593
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.3290989660265877,
+          -0.8454713493530498
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0709010339734122,
+          0.5545286506469501
+        ],
+        "difference_error_pp": -0.48362761667353793
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.178393351800554,
+          -1.2415632426722998
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.221606648199446,
+          0.15843675732770002
+        ],
+        "difference_error_pp": -0.936830109128254
+      }
+    }
+  },
+  "external_neck_descriptive": {
+    "challenger_hard_1500": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "challenger_hard_3000": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "challenger_hard_750": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "challenger_soft_1500": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -9.826122550439322,
+          -4.864899775917554
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.17387744956067763,
+          0.3075140171858948
+        ],
+        "difference_error_pp": -4.96122277452177
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.0164555420051329,
+          -0.7478874743010864
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.9835444579948671,
+          0.9762504567333963
+        ],
+        "difference_error_pp": -0.26856806770404645
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.113841335665774,
+        "treatment_difference": 2.614895421112908
+      }
+    },
+    "challenger_soft_3000": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -8.91046691336669,
+          -3.8595162946750925
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0895330866333097,
+          1.312897498428356
+        ],
+        "difference_error_pp": -5.050950618691599
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.785975271515781,
+          -1.4223607721415363
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.21402472848421894,
+          0.3017771588929463
+        ],
+        "difference_error_pp": -0.36361449937424467
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.994579812924775,
+        "treatment_difference": 2.7072825590329215
+      }
+    },
+    "challenger_soft_750": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -8.129903716107947,
+          -4.073152950865012
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.8700962838920532,
+          1.0992608422384365
+        ],
+        "difference_error_pp": -4.056750765242936
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.340953195860493,
+          -0.9293131143404652
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.659046804139507,
+          0.7948248166940175
+        ],
+        "difference_error_pp": -0.4116400815200278
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.618330744293479,
+        "treatment_difference": 2.2341954233814816
+      }
+    },
+    "pooled": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -7.935455829620776,
+          -3.107869622724224
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          2.064544170379224,
+          2.064544170379224
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.6514161220043573,
+          -1.37555405303884
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.34858387799564267,
+          0.34858387799564267
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.5175739068470495,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "primary_hard_1500": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "primary_hard_3000": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "primary_hard_750": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -10.0,
+          -5.172413793103448
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -4.8275862068965525
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -2.0,
+          -1.7241379310344827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -0.2758620689655173
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.724137931034483,
+        "treatment_difference": 2.5517241379310347
+      }
+    },
+    "primary_soft_1500": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -9.304250271597994,
+          -3.682570953593501
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6957497284020064,
+          1.4898428395099472
+        ],
+        "difference_error_pp": -5.621679318004493
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.2571445742214564,
+          -1.1131132696955945
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7428554257785436,
+          0.6110246613388881
+        ],
+        "difference_error_pp": -0.14403130452586183
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.8392697672771363,
+        "treatment_difference": 2.8828553112651774
+      }
+    },
+    "primary_soft_3000": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -9.211744222702691,
+          -4.595913786384887
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7882557772973087,
+          0.576500006718561
+        ],
+        "difference_error_pp": -4.615830436317805
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.6802666566509288,
+          -1.2960816441246323
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.3197333433490712,
+          0.4280562869098503
+        ],
+        "difference_error_pp": -0.3841850125262964
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.196001577465785,
+        "treatment_difference": 2.5000077244220504
+      }
+    },
+    "primary_soft_750": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -8.70549096740433,
+          -4.252327669370249
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.2945090325956699,
+          0.9200861237331992
+        ],
+        "difference_error_pp": -4.453163298034082
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -0.9047679358918685,
+          -0.42994344390724004
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0952320641081315,
+          1.2941944871272426
+        ],
+        "difference_error_pp": -0.47482449198462845
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.573132504143422,
+        "treatment_difference": 2.463993895009355
+      }
+    },
+    "source": {
+      "any_dvt": {
+        "arm_errors_pp": [
+          -7.41506646971935,
+          -3.8521074820392815
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          2.58493353028065,
+          1.3203063110641668
+        ],
+        "difference_error_pp": -3.5629589876800694
+      },
+      "bleeding": {
+        "arm_errors_pp": [
+          -1.6852434734308461,
+          -1.3272075261654697
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.31475652656915387,
+          0.396930404869013
+        ],
+        "difference_error_pp": -0.3580359472653764
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 3.569906237838737,
+        "treatment_difference": 1.960497467472723
+      }
+    }
+  },
+  "neck_pairwise": {
+    "any_bleeding": {
+      "aspirin_minus_lmwh_pp": -1.1724137931034482,
+      "newcombe_95_pp": [
+        -10.595487877557192,
+        8.8793702713859
+      ],
+      "upper_one_sided_95_pp": 6.836294012732604
+    },
+    "any_dvt": {
+      "aspirin_minus_lmwh_pp": 4.8275862068965525,
+      "newcombe_95_pp": [
+        -5.772260701977321,
+        16.68506930308379
+      ],
+      "upper_one_sided_95_pp": 14.487715540719046
+    },
+    "major_bleeding": {
+      "aspirin_minus_lmwh_pp": 0.2758620689655173,
+      "newcombe_95_pp": [
+        -7.321328057726649,
+        8.889020800811767
+      ],
+      "upper_one_sided_95_pp": 6.893186464815739
+    },
+    "symptomatic_pe": {
+      "aspirin_minus_lmwh_pp": 0.0,
+      "newcombe_95_pp": [
+        -6.211785578720294,
+        7.1347599133358734
+      ],
+      "upper_one_sided_95_pp": 5.133318578627017
+    },
+    "symptomatic_proximal_dvt": {
+      "aspirin_minus_lmwh_pp": 0.0,
+      "newcombe_95_pp": [
+        -6.211785578720294,
+        7.1347599133358734
+      ],
+      "upper_one_sided_95_pp": 5.133318578627017
+    }
+  },
+  "neck_reported_block_scheme": {
+    "compatible": false,
+    "observed": [
+      50,
+      58,
+      53
+    ],
+    "possible_single_stream_totals": [
+      [
+        53,
+        54,
+        54
+      ],
+      [
+        54,
+        53,
+        54
+      ],
+      [
+        54,
+        54,
+        53
+      ]
+    ]
+  },
+  "observed_pe_or_proximal_dvt_marginal_bounds": {
+    "aspirin": [
+      9,
+      18
+    ],
+    "difference_pp": [
+      -0.39470333587980666,
+      3.4122740005092944
+    ],
+    "lmwh": [
+      5,
+      10
+    ]
+  },
+  "other_trauma_to_geriatric": {
+    "challenger_hard_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.418723366477273,
+          -16.55776079963235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.85400390625,
+          12.85400390625
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.11190866616533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "challenger_hard_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.418723366477273,
+          -16.55776079963235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.85400390625,
+          12.85400390625
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.11190866616533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "challenger_hard_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.418723366477273,
+          -16.55776079963235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.85400390625,
+          12.85400390625
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.11190866616533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "challenger_soft_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.302596797940417,
+          -16.516113980405326
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.970130474786856,
+          12.895650725477026
+        ],
+        "difference_error_pp": 2.2135171824649085
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.005652025402997,
+          -2.891432997606827
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0745618783403188,
+          1.0301356298441533
+        ],
+        "difference_error_pp": -1.1142190277961697
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.3337070633973838,
+          -0.006244022215188938
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0727100489020813,
+          1.1142041570565198
+        ],
+        "difference_error_pp": -1.3274630411821948
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.352488830352452,
+        "treatment_difference": 1.3087442689550868
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.2234501899478403,
+          -0.2873475392217322
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.1829669223516248,
+          1.1132126848679036
+        ],
+        "difference_error_pp": -0.9361026507261081
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.9553815649964292,
+          -1.0029621223903766
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.45103554730303586,
+          0.39759810169925913
+        ],
+        "difference_error_pp": -0.9524194426060526
+      }
+    },
+    "challenger_soft_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -13.964958175645073,
+          -16.369649225025032
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          13.3077690970822,
+          13.04211548085732
+        ],
+        "difference_error_pp": 2.4046910493799594
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.554687883824117,
+          -3.4871631412933506
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.525526019919198,
+          0.43440548615762964
+        ],
+        "difference_error_pp": -1.0675247425307668
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.267453957782351,
+          0.00933015705441731
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.1389631545171142,
+          1.129778336326126
+        ],
+        "difference_error_pp": -1.2767841148367682
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.4373497373924184,
+        "treatment_difference": 1.3954047348500522
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.5769511441725683,
+          -0.4427285477387293
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.8294659681268968,
+          0.9578316763509065
+        ],
+        "difference_error_pp": -1.134222596433839
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.8971881562287365,
+          -0.803386985159809
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.5092289560707286,
+          0.5971732389298268
+        ],
+        "difference_error_pp": -1.0938011710689275
+      }
+    },
+    "challenger_soft_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -13.728065070178921,
+          -15.812269369352553
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          13.544662202548352,
+          13.599495336529799
+        ],
+        "difference_error_pp": 2.0842042991736314
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.456384518521263,
+          -3.0056623711097212
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6238293852220522,
+          0.915906256341259
+        ],
+        "difference_error_pp": -1.450722147411542
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -0.4221765261285384,
+          0.8015211673139748
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.9842405861709267,
+          1.9219693465856835
+        ],
+        "difference_error_pp": -1.2236976934425132
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.131766850454662,
+        "treatment_difference": 1.5082573701341233
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.8791278237153222,
+          -0.15446338564935536
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.5272892885841429,
+          1.2460968384402804
+        ],
+        "difference_error_pp": -1.7246644380659668
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -0.5009853232444641,
+          0.5570129493324978
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.905431789055001,
+          1.9575731734221336
+        ],
+        "difference_error_pp": -1.0579982725769619
+      }
+    },
+    "pooled": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.241368387709851,
+          -16.38040582086493
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          13.031358885017422,
+          13.031358885017422
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.56627662151335,
+          -3.407631345221015
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.5139372822299652,
+          0.5139372822299652
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.3088561366897091,
+          -0.022887203661952737
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.097560975609756,
+          1.097560975609756
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.266708900855242,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -0.96042408094058,
+          0.045432807269249365
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.4459930313588851,
+          1.4459930313588851
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.3698317464458065,
+          -0.3639748582359772
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.0365853658536586,
+          1.0365853658536586
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "primary_hard_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.504172585227273,
+          -16.64321001838235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.7685546875,
+          12.7685546875
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.12899850991533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "primary_hard_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.504172585227273,
+          -16.64321001838235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.7685546875,
+          12.7685546875
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.12899850991533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "primary_hard_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.504172585227273,
+          -16.64321001838235
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.7685546875,
+          12.7685546875
+        ],
+        "difference_error_pp": 2.139037433155078
+      },
+      "death": {
+        "arm_errors_pp": [
+          -5.080213903743315,
+          -3.9215686274509802
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.1586452762923352
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.1204481792717087
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.2859689330277564
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 5.12899850991533,
+        "treatment_difference": 1.3190730837789657
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -2.406417112299465,
+          -1.4005602240896358
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.0,
+          0.0
+        ],
+        "difference_error_pp": -1.0058568882098293
+      }
+    },
+    "primary_soft_1500": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.557964680286453,
+          -16.6736222744743
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.71476259244082,
+          12.73814243140805
+        ],
+        "difference_error_pp": 2.115657594187848
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.466095982529696,
+          -3.189955882593423
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6141179212136194,
+          0.7316127448575571
+        ],
+        "difference_error_pp": -1.2761400999362729
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.6366481092085507,
+          -0.16588018900592205
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7697690030909143,
+          0.9545679902657866
+        ],
+        "difference_error_pp": -1.4707679202026287
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.549098041805048,
+        "treatment_difference": 1.3912160359735195
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.7824409626449835,
+          -0.9854189733115297
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6239761496544816,
+          0.41514125077810604
+        ],
+        "difference_error_pp": -0.7970219893334538
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.6647229701015078,
+          -0.3682303938941138
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7416941421979573,
+          1.032329830195522
+        ],
+        "difference_error_pp": -1.296492576207394
+      }
+    },
+    "primary_soft_3000": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -15.052644873801249,
+          -17.258473779228925
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.220082398926024,
+          12.153290926653426
+        ],
+        "difference_error_pp": 2.2058289054276763
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.371511804815855,
+          -3.3267725675649866
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.7087020989274606,
+          0.5947960598859936
+        ],
+        "difference_error_pp": -1.0447392372508681
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.7797372939207037,
+          -0.4757725632131877
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6266798183787614,
+          0.644675616058521
+        ],
+        "difference_error_pp": -1.303964730707516
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.7614433282230335,
+        "treatment_difference": 1.2881550179566317
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.83134088170155,
+          -0.7722053071002981
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.5750762305979151,
+          0.6283549169893377
+        ],
+        "difference_error_pp": -1.0591355746012519
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.7865404263397124,
+          -0.9594337845438665
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6198766859597526,
+          0.44112643954576924
+        ],
+        "difference_error_pp": -0.8271066417958459
+      }
+    },
+    "primary_soft_750": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.355100910986287,
+          -15.324157614604164
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.917626361740986,
+          14.087607091278187
+        ],
+        "difference_error_pp": 0.969056703617877
+      },
+      "death": {
+        "arm_errors_pp": [
+          -3.426953785997357,
+          -2.533543104258498
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.6532601177459583,
+          1.388025523192482
+        ],
+        "difference_error_pp": -0.893410681738859
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -0.7013264420060352,
+          0.4072512734367666
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.7050906702934299,
+          1.5276994527084753
+        ],
+        "difference_error_pp": -1.1085777154428018
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.055086320672055,
+        "treatment_difference": 1.0081649901088154
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -1.8011664748450187,
+          -0.8663751128434476
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.6052506374544464,
+          0.5341851112461882
+        ],
+        "difference_error_pp": -0.9347913620015711
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -0.7518427310536993,
+          0.38314575668926887
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.6545743812457658,
+          1.7837059807789046
+        ],
+        "difference_error_pp": -1.1349884877429681
+      }
+    },
+    "source": {
+      "bleeding": {
+        "arm_errors_pp": [
+          -14.491166246011716,
+          -16.13173689430578
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          12.781561026715558,
+          13.28002781157657
+        ],
+        "difference_error_pp": 1.6405706482940658
+      },
+      "death": {
+        "arm_errors_pp": [
+          -4.591301733322502,
+          -3.3827193314315123
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          0.4889121704208137,
+          0.5388492960194681
+        ],
+        "difference_error_pp": -1.2085824018909896
+      },
+      "distal_dvt": {
+        "arm_errors_pp": [
+          -1.0444474946986269,
+          -0.2861008822093065
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.3619696176008382,
+          0.8343472970624022
+        ],
+        "difference_error_pp": -0.7583466124893203
+      },
+      "mean_absolute_errors_pp": {
+        "arm_risks": 4.272982835683218,
+        "treatment_difference": 1.0972032815476471
+      },
+      "pe": {
+        "arm_errors_pp": [
+          -0.9920640478678253,
+          0.0769297811250349
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.4143530644316398,
+          1.4774900052146707
+        ],
+        "difference_error_pp": -1.0689938289928602
+      },
+      "proximal_dvt": {
+        "arm_errors_pp": [
+          -1.2714424309654333,
+          -0.4619195148944333
+        ],
+        "aspirin_lmwh_forecast_pct": [
+          1.1349746813340318,
+          0.9386407091952025
+        ],
+        "difference_error_pp": -0.809522916071
+      }
+    }
+  }
+}
