@@ -30,7 +30,9 @@ def tables(target, tolerance=0.5):
                     if agrees(tp, tp + fp, ppv) and agrees(
                         healthy - fp, healthy, specificity
                     ):
-                        found.append(dict(tp=tp, fp=fp, fn=cases - tp, tn=healthy - fp))
+                        found.append(
+                            {"tp": tp, "fp": fp, "fn": cases - tp, "tn": healthy - fp}
+                        )
     return found
 
 
