@@ -6,6 +6,8 @@ During the 24 months of alendronate alone, the published analysis found new radi
 
 A separate active-comparator trial addresses the sequence more directly with a different anabolic drug. JOINT-05 compared weekly teriparatide followed by alendronate against immediate alendronate in high-risk Japanese women aged at least 75. Over 120 weeks, the morphometric vertebral fracture rate ratio was 0.69 (95% CI 0.54–0.88). During weeks 72–120, with alendronate in both groups, it was 0.41 (0.24–0.71). More sequential-therapy participants discontinued follow-up. This supports further comparison of anabolic-first sequences for spine-fracture prevention. It leaves the symptomatic-fracture advantage of abaloparatide-first treatment unresolved. [JOINT-05 final report](https://pmc.ncbi.nlm.nih.gov/articles/PMC9813198/)
 
+In VERO, severe-risk women assigned teriparatide had a 4.8% two-year clinical-fracture risk versus 9.8% with risedronate. The result directly addresses symptomatic outcomes. [Independent trials and decision analysis](clinical_decisions/README.md)
+
 ## Forecasting the later intervention groups
 
 Each forecast receives the later control rate. The early intervention contrast determines how far its forecast moves from that rate. The unmodified binary encoding produced identical positive draw counts in all arms within every fit. Giving the two classes continuous ranges restored some separation. The percentages below show how much of the original observed log odds difference the primary spread model reproduced in seeds 22 and 251, respectively.

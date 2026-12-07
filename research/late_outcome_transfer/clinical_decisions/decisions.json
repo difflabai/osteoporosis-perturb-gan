@@ -1,0 +1,129 @@
+{
+  "source_sha256": "336a7ab5c5277624f174b35593247882b8d2128f59cc7601dbf17dded69dcc19",
+  "absolute_risk_thresholds": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "observed_absolute_benefit": {
+    "abaloparatide": 0.0245
+  },
+  "observed_act_at_thresholds": {
+    "abaloparatide": [
+      true,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "forecasts": {
+    "direct": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.024373787762432708
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 7.964764455871375e-05
+    },
+    "half": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.017752987025243118
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 0.2276109204076886
+    },
+    "no_contrast": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.0
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 3.0012500000000006
+    },
+    "binary_primary": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.0
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 3.0012500000000006
+    },
+    "binary_challenger": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.0
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 3.0012500000000006
+    },
+    "spread_primary": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.008479279562456185
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 1.2833174166896704
+    },
+    "spread_challenger": {
+      "forecast_absolute_benefit": {
+        "abaloparatide": 0.008330629338765185
+      },
+      "act_at_thresholds": {
+        "abaloparatide": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 1.3072427379020064
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "trial_id": "NCT01709110",
+  "registry_updated": "2019-09-23",
+  "trial_status": "COMPLETED",
+  "registered_enrollment": {
+    "count": 1366,
+    "type": "ACTUAL"
+  },
+  "registered_primary_completion": {
+    "date": "2016-07",
+    "type": "ACTUAL"
+  },
+  "randomized": true,
+  "arms": [
+    "Teriparatide",
+    "Risedronate"
+  ],
+  "primary_endpoints": [
+    {
+      "measure": "Proportion of Participants With New Vertebral Fractures",
+      "timeFrame": "Baseline through 24 Months"
+    }
+  ],
+  "has_posted_results": true,
+  "clinical_fracture": {
+    "endpoint": "Proportion of Participants With Pooled Clinical Vertebral and Non-Vertebral Fragility Fractures",
+    "role": "SECONDARY",
+    "period": "Baseline through 24 Months",
+    "affected": {
+      "Teriparatide": 30,
+      "Risedronate": 61
+    },
+    "evaluated": {
+      "Teriparatide": 680,
+      "Risedronate": 680
+    },
+    "stratified_hr": 0.4831,
+    "two_sided_ci_percent": 95.0,
+    "ci": [
+      0.316,
+      0.739
+    ]
+  },
+  "serious_adverse_events": {
+    "Teriparatide": {
+      "affected": 138,
+      "at_risk": 683
+    },
+    "Risedronate": {
+      "affected": 117,
+      "at_risk": 683
+    }
+  }
+}
