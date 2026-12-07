@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+After hip-fracture fixation, 18/25 people assigned a pericapsular nerve group block and 2/25 assigned a fascia iliaca block had both mild movement pain and normal knee extension at six hours. The study did not establish a walking advantage. ParticleGAN using baseline pain to choose a block underperformed the randomized arm rates and chose the same block for all 50 people. [Individual outcomes, independent trials and held-out forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/tree/29a1675a9b7bed0b03754458a6f4f06a9c3b626f/research/hip_fracture_analgesia)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
