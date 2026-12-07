@@ -1,0 +1,31 @@
+outcome,evaluation,method,observed_active_pct,observed_placebo_pct,observed_difference_pp,predicted_difference_pp,absolute_contrast_error_pp,mean_absolute_arm_error_pp,matches_target_direction
+vertebral_fracture,ZONE Kaplan-Meier,direct source,2.100000,3.100000,-1.000000,-2.230680,1.230680,0.615340,True
+vertebral_fracture,ZONE crude sensitivity,direct source,2.121212,3.058104,-0.936892,-2.230680,1.293788,0.646894,True
+vertebral_fracture,ZONE Kaplan-Meier,pooled source,2.100000,3.100000,-1.000000,0.000000,1.000000,0.500000,False
+vertebral_fracture,ZONE crude sensitivity,pooled source,2.121212,3.058104,-0.936892,0.000000,0.936892,0.468446,False
+vertebral_fracture,ZONE Kaplan-Meier,half pooled,2.100000,3.100000,-1.000000,-1.115340,0.115340,0.057670,True
+vertebral_fracture,ZONE crude sensitivity,half pooled,2.121212,3.058104,-0.936892,-1.115340,0.178448,0.089224,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 1500 primary positive_draw,2.100000,3.100000,-1.000000,0.000000,1.000000,2.600000,False
+vertebral_fracture,ZONE crude sensitivity,separate 1500 primary positive_draw,2.121212,3.058104,-0.936892,0.000000,0.936892,2.589658,False
+vertebral_fracture,ZONE Kaplan-Meier,separate 1500 primary continuous,2.100000,3.100000,-1.000000,-1.164109,0.164109,1.255278,True
+vertebral_fracture,ZONE crude sensitivity,separate 1500 primary continuous,2.121212,3.058104,-0.936892,-1.164109,0.227217,1.244936,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 1500 challenger positive_draw,2.100000,3.100000,-1.000000,-0.756836,0.243164,2.221582,True
+vertebral_fracture,ZONE crude sensitivity,separate 1500 challenger positive_draw,2.121212,3.058104,-0.936892,-0.756836,0.180056,2.211240,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 1500 challenger continuous,2.100000,3.100000,-1.000000,-2.315280,1.315280,1.031757,True
+vertebral_fracture,ZONE crude sensitivity,separate 1500 challenger continuous,2.121212,3.058104,-0.936892,-2.315280,1.378388,1.021415,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 3000 primary positive_draw,2.100000,3.100000,-1.000000,0.000000,1.000000,2.600000,False
+vertebral_fracture,ZONE crude sensitivity,separate 3000 primary positive_draw,2.121212,3.058104,-0.936892,0.000000,0.936892,2.589658,False
+vertebral_fracture,ZONE Kaplan-Meier,separate 3000 primary continuous,2.100000,3.100000,-1.000000,-0.323665,0.676335,2.226811,True
+vertebral_fracture,ZONE crude sensitivity,separate 3000 primary continuous,2.121212,3.058104,-0.936892,-0.323665,0.613227,2.216469,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 3000 challenger positive_draw,2.100000,3.100000,-1.000000,-0.756836,0.243164,2.221582,True
+vertebral_fracture,ZONE crude sensitivity,separate 3000 challenger positive_draw,2.121212,3.058104,-0.936892,-0.756836,0.180056,2.211240,True
+vertebral_fracture,ZONE Kaplan-Meier,separate 3000 challenger continuous,2.100000,3.100000,-1.000000,-0.959624,0.040376,1.976282,True
+vertebral_fracture,ZONE crude sensitivity,separate 3000 challenger continuous,2.121212,3.058104,-0.936892,-0.959624,0.022732,1.965940,True
+vertebral_fracture,ZONE Kaplan-Meier,shared 3000 primary positive_draw,2.100000,3.100000,-1.000000,0.000000,1.000000,2.600000,False
+vertebral_fracture,ZONE crude sensitivity,shared 3000 primary positive_draw,2.121212,3.058104,-0.936892,0.000000,0.936892,2.589658,False
+vertebral_fracture,ZONE Kaplan-Meier,shared 3000 primary continuous,2.100000,3.100000,-1.000000,-0.133415,0.866585,2.050538,True
+vertebral_fracture,ZONE crude sensitivity,shared 3000 primary continuous,2.121212,3.058104,-0.936892,-0.133415,0.803477,2.040196,True
+vertebral_fracture,ZONE Kaplan-Meier,shared 3000 challenger positive_draw,2.100000,3.100000,-1.000000,0.000000,1.000000,2.600000,False
+vertebral_fracture,ZONE crude sensitivity,shared 3000 challenger positive_draw,2.121212,3.058104,-0.936892,0.000000,0.936892,2.589658,False
+vertebral_fracture,ZONE Kaplan-Meier,shared 3000 challenger continuous,2.100000,3.100000,-1.000000,-0.119867,0.880133,1.842294,True
+vertebral_fracture,ZONE crude sensitivity,shared 3000 challenger continuous,2.121212,3.058104,-0.936892,-0.119867,0.817025,1.831952,True

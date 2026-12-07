@@ -1,0 +1,16 @@
+outcome,method,active_probability,placebo_probability,predicted_difference_pp,source_difference_pp,source_contrast_error_pp,matches_source_direction
+vertebral_fracture,direct source,0.014925,0.037232,-2.230680,-2.230680,0.000000,True
+vertebral_fracture,pooled source,0.026144,0.026144,0.000000,-2.230680,2.230680,False
+vertebral_fracture,half pooled,0.020535,0.031688,-1.115340,-2.230680,1.115340,True
+vertebral_fracture,separate 1500 primary positive_draw,0.000000,0.000000,0.000000,-2.230680,2.230680,False
+vertebral_fracture,separate 1500 primary continuous,0.007627,0.019268,-1.164109,-2.230680,1.066571,True
+vertebral_fracture,separate 1500 challenger positive_draw,0.000000,0.007568,-0.756836,-2.230680,1.473844,True
+vertebral_fracture,separate 1500 challenger continuous,0.004106,0.027259,-2.315280,-2.230680,0.084600,True
+vertebral_fracture,separate 3000 primary positive_draw,0.000000,0.000000,0.000000,-2.230680,2.230680,False
+vertebral_fracture,separate 3000 primary continuous,0.002114,0.005350,-0.323665,-2.230680,1.907016,True
+vertebral_fracture,separate 3000 challenger positive_draw,0.000000,0.007568,-0.756836,-2.230680,1.473844,True
+vertebral_fracture,separate 3000 challenger continuous,0.001439,0.011035,-0.959624,-2.230680,1.271056,True
+vertebral_fracture,shared 3000 primary positive_draw,0.000000,0.000000,0.000000,-2.230680,2.230680,False
+vertebral_fracture,shared 3000 primary continuous,0.004828,0.006162,-0.133415,-2.230680,2.097265,True
+vertebral_fracture,shared 3000 challenger positive_draw,0.000000,0.000000,0.000000,-2.230680,2.230680,False
+vertebral_fracture,shared 3000 challenger continuous,0.006978,0.008176,-0.119867,-2.230680,2.110814,True

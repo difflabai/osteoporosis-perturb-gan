@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Predicting one-year vertebral fractures from the HORIZON treatment arms](arm_sharing/README.md)
+
 [How many days of activity did bisphosphonates preserve?](daily_function/README.md)
 
 [How zoledronic acid fracture risk changed between years one and two](early_visits/README.md)
