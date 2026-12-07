@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Can a rare-fracture forecast from women transfer to men?](external_populations/README.md)
+
 [Predicting one-year vertebral fractures from the HORIZON treatment arms](arm_sharing/README.md)
 
 [How many days of activity did bisphosphonates preserve?](daily_function/README.md)
