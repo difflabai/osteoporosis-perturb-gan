@@ -1,0 +1,232 @@
+{
+  "by_week": {
+    "2": {
+      "conditional_union": {
+        "empirical_conditional": {
+          "below_three": 0.0,
+          "three_or_more": 0.38235294117647056
+        },
+        "jeffreys": {
+          "below_three": 0.0,
+          "three_or_more": 0.38571428571428573
+        },
+        "overall": {
+          "below_three": 0.06878306878306878,
+          "three_or_more": 0.06878306878306878
+        },
+        "bridging_alone": {
+          "below_three": 0.0,
+          "three_or_more": 1.0
+        },
+        "primary": {
+          "below_three": 0.0,
+          "three_or_more": 0.1153169014084507
+        },
+        "challenger": {
+          "below_three": 0.0,
+          "three_or_more": 0.2914572864321608
+        }
+      },
+      "marginal": {
+        "empirical": {
+          "three_or_more": 0.17989417989417988,
+          "full": 0.06878306878306878
+        },
+        "primary": {
+          "three_or_more": 0.27734375,
+          "full": 0.031982421875
+        },
+        "challenger": {
+          "three_or_more": 0.2672119140625,
+          "full": 0.077880859375
+        }
+      }
+    },
+    "6": {
+      "conditional_union": {
+        "empirical_conditional": {
+          "below_three": 0.0,
+          "three_or_more": 0.6666666666666666
+        },
+        "jeffreys": {
+          "below_three": 0.0,
+          "three_or_more": 0.6652892561983471
+        },
+        "overall": {
+          "below_three": 0.4419889502762431,
+          "three_or_more": 0.4419889502762431
+        },
+        "bridging_alone": {
+          "below_three": 0.0,
+          "three_or_more": 1.0
+        },
+        "primary": {
+          "below_three": 0.0,
+          "three_or_more": 0.4298485940879596
+        },
+        "challenger": {
+          "below_three": 0.0,
+          "three_or_more": 0.4770958083832335
+        }
+      },
+      "marginal": {
+        "empirical": {
+          "three_or_more": 0.6629834254143646,
+          "full": 0.4419889502762431
+        },
+        "primary": {
+          "three_or_more": 0.8465576171875,
+          "full": 0.3638916015625
+        },
+        "challenger": {
+          "three_or_more": 0.8154296875,
+          "full": 0.3890380859375
+        }
+      }
+    },
+    "8": {
+      "conditional_union": {
+        "empirical_conditional": {
+          "below_three": 0.0,
+          "three_or_more": 0.7202797202797203
+        },
+        "jeffreys": {
+          "below_three": 0.0,
+          "three_or_more": 0.71875
+        },
+        "overall": {
+          "below_three": 0.5628415300546448,
+          "three_or_more": 0.5628415300546448
+        },
+        "bridging_alone": {
+          "below_three": 0.0,
+          "three_or_more": 1.0
+        },
+        "primary": {
+          "below_three": 0.0,
+          "three_or_more": 0.5
+        },
+        "challenger": {
+          "below_three": 0.0,
+          "three_or_more": 0.537439078422685
+        }
+      },
+      "marginal": {
+        "empirical": {
+          "three_or_more": 0.7814207650273224,
+          "full": 0.5628415300546448
+        },
+        "primary": {
+          "three_or_more": 0.847900390625,
+          "full": 0.4239501953125
+        },
+        "challenger": {
+          "three_or_more": 0.8265380859375,
+          "full": 0.4442138671875
+        }
+      }
+    },
+    "4": {
+      "conditional_union": {
+        "empirical_conditional": {
+          "below_three": 0.0,
+          "three_or_more": 0.5245098039215685
+        },
+        "jeffreys": {
+          "below_three": 0.0,
+          "three_or_more": 0.5255017709563164
+        },
+        "overall": {
+          "below_three": 0.25538600952965596,
+          "three_or_more": 0.25538600952965596
+        },
+        "bridging_alone": {
+          "below_three": 0.0,
+          "three_or_more": 1.0
+        },
+        "primary": {
+          "below_three": 0.0,
+          "three_or_more": 0.2725827477482052
+        },
+        "challenger": {
+          "below_three": 0.0,
+          "three_or_more": 0.3842765474076971
+        }
+      }
+    }
+  },
+  "draw_state_counts_by_seed": {
+    "primary": [
+      [
+        [
+          2957,
+          957,
+          182
+        ],
+        [
+          926,
+          1484,
+          1686
+        ],
+        [
+          926,
+          1272,
+          1898
+        ]
+      ],
+      [
+        [
+          2963,
+          1053,
+          80
+        ],
+        [
+          331,
+          2470,
+          1295
+        ],
+        [
+          320,
+          2201,
+          1575
+        ]
+      ]
+    ],
+    "challenger": [
+      [
+        [
+          3074,
+          720,
+          302
+        ],
+        [
+          685,
+          1945,
+          1466
+        ],
+        [
+          603,
+          1767,
+          1726
+        ]
+      ],
+      [
+        [
+          2929,
+          831,
+          336
+        ],
+        [
+          827,
+          1548,
+          1721
+        ],
+        [
+          818,
+          1365,
+          1913
+        ]
+      ]
+    ]
+  }
+}
