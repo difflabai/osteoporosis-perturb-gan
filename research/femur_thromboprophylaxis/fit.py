@@ -22,7 +22,6 @@ from train import (
     readouts,
 )
 
-
 OUTCOMES = ("death", "pe", "proximal_dvt", "distal_dvt", "bleeding", "any_dvt")
 
 

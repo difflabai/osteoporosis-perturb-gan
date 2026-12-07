@@ -19,12 +19,12 @@ from train import (
 )
 
 
-def replay(name, variant, seed, spec):
+def replay(directory, name, variant, seed, spec):
     args = spec["variants"][variant].copy()
     lr = args.pop("lr")
     with (
         seeded_cpu_rng(seed),
-        np.load(ROOT / "weights" / f"{name}-{variant}-{seed}.npz") as w,
+        np.load(directory / f"{name}-{variant}-{seed}.npz") as w,
     ):
         model = ConditionalPGAN(
             1,
@@ -59,8 +59,12 @@ def replay(name, variant, seed, spec):
 if __name__ == "__main__":
     torch.set_num_threads(1)
     spec = json.loads(SPEC_FILE.read_text())
-    for name in OUTCOMES:
-        for var in spec["variants"]:
-            for seed in spec["seeds"]:
-                replay(name, var, seed, spec)
-    print("Reconstructed the final draw arrays from all 24 saved models.")
+    for folder, outcomes in (
+        ("weights", OUTCOMES),
+        ("complement_weights", OUTCOMES[:-1]),
+    ):
+        for name in outcomes:
+            for var in spec["variants"]:
+                for seed in spec["seeds"]:
+                    replay(ROOT / folder, name, var, seed, spec)
+    print("Reconstructed the final draw arrays from all 44 saved models.")
