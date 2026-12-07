@@ -1,0 +1,26 @@
+# Which fracture treatment effects carried into another trial?
+
+**After a low-trauma hip fracture.** HORIZON tested zoledronic acid within 90 days after surgical repair. At 24 months the estimated risks of another clinical fracture were 8.6% on treatment and 13.9% on placebo. Delayed union was reported in 34/1,065 and 29/1,062. The trial supports secondary fracture prevention during recovery. A small trial of infusion on day three versus deferral until healing had only six delayed unions, leaving substantial uncertainty about a specific postoperative day. [HORIZON](https://doi.org/10.1056/NEJMoa074941) · [Timing and healing](../regimen_decisions/README.md)
+
+**Starting romosozumab.** In ARCH, higher-risk postmenopausal women who started romosozumab instead of alendronate had about 15 fewer clinical fractures and 9 more adjudicated major cardiovascular events per 1,000 in the first year. A further placebo-controlled trial, BRIDGE, enrolled men with osteoporosis and measured bone density as its primary endpoint. The FDA review records a 12-month major cardiovascular event in 8/163 treated men and 2/81 on placebo (one additional placebo-assigned man was outside the safety denominator). The difference was +2.44 percentage points (unadjusted 95% CI −4.11 to +7.26). Lumbar-spine bone density increased 12.1% versus 1.2%; the study did not establish fracture reduction in men. The US indication is for postmenopausal women at high fracture risk and the cardiovascular warning remains relevant to the treatment decision. [ARCH and US label](../cardiovascular_events/README.md) · [BRIDGE trial](https://pubmed.ncbi.nlm.nih.gov/29931216/) · [FDA review, page 190](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761062Orig1s000MultidisciplineR.pdf#page=190)
+
+**Starting treatment after a fragility fracture.** In C-STOP, 86/180 people offered nurse case management versus 51/181 offered outreach began bisphosphonate treatment within six months. This changes service planning. Fractures prevented by the service would need their own measurement. [Case management trial and programme costs](../fracture_liaison/README.md)
+
+## Forecasts tested in Osteoporosis
+
+Each entry is an active-minus-comparator risk difference in percentage points. The adjusted ParticleGAN learned one multiplier using only trials from the other two diseases. Observed target intervals are unadjusted 95% intervals for the difference of two proportions. Each row represents a treatment decision with its own endpoint and comparator.
+
+| Target outcome | Earlier trial | Adjusted ParticleGAN | Observed target (95% CI) |
+| --- | ---: | ---: | ---: |
+| Clinical fractures in men | −1.24 | −0.37 | −0.78 (−2.28 to +0.65) |
+| Delayed union after hip fracture | +0.46 | +0.07 | +2.94 (−5.06 to +11.50) |
+| Romosozumab cardiovascular events | +0.03 | +0.00 | +0.92 (+0.15 to +1.71) |
+| Case management and treatment starts | +30.86 | +8.06 | +19.60 (+9.61 to +29.06) |
+
+For BRIDGE, the learned model predicted a 0.00-point cardiovascular difference because the original model assigned identical risks to the two arms. The FRAME counts forecast +0.03 points. The observed +2.44 points was imprecise. These additional trial comparisons were exploratory and scored after the primary panel. [Trial-level forecasts and intervals](https://github.com/difflabai/alz-perturb-gan/blob/2d0e734ae5245738336b7489a0fab2489736c4b0/research/replication_priorities/treatment_forecasts/predictions.csv) · [Additional trial results](https://github.com/difflabai/alz-perturb-gan/blob/2d0e734ae5245738336b7489a0fab2489736c4b0/research/replication_priorities/treatment_forecasts/application_scores.csv)
+
+Across all three diseases, the fixed half-source comparator had a mean absolute error of 4.34 points, versus 5.44 for the learned ParticleGAN and 6.94 for raw trial frequencies. Removing the treatment-start outcome changed which simple approach had the smallest error. The three-project comparison includes its data, reproducible code, sensitivity analyses and trial-specific limitations. [Full comparison at its frozen revision](https://github.com/difflabai/alz-perturb-gan/blob/2d0e734ae5245738336b7489a0fab2489736c4b0/research/replication_priorities/treatment_forecasts/README.md#what-carried-across-diseases) · [Protocol](https://github.com/difflabai/alz-perturb-gan/blob/2d0e734ae5245738336b7489a0fab2489736c4b0/research/replication_priorities/treatment_forecasts/PROTOCOL.md) · [Accuracy](https://github.com/difflabai/alz-perturb-gan/blob/2d0e734ae5245738336b7489a0fab2489736c4b0/research/replication_priorities/treatment_forecasts/accuracy.csv)
+
+## Prospective result check on 7 December 2026
+
+BONE ZONE has no posted arm-level 12-month vertebral fracture result. The Australian registry lists final enrolment of 238 and anticipated last data collection on 28 March 2027. The older US record still lists recruiting. Bone mineral density is the trial’s primary endpoint. Only the matching fracture result can score the fracture forecast. [Australian registry](https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12621000085875) · [Study design](https://doi.org/10.1016/j.ccrj.2026.100173) · [Frozen forecast](../prospective/README.md)

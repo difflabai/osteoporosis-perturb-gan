@@ -2,6 +2,8 @@
 
 Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.
 
+After hip fracture, HORIZON measured subsequent clinical fractures directly. For romosozumab, ARCH and BRIDGE provide separate cardiovascular safety comparisons. Earlier trial rates gave little precision about the absolute excess in men. [Treatment decisions and cross-trial forecasts](research/replication_priorities/treatment_forecasts/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)

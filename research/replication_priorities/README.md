@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Which fracture treatment effects carried into another trial?](treatment_forecasts/README.md)
+
 [How do fracture prevention and cardiovascular risk compare in the first year of romosozumab?](cardiovascular_events/README.md)
 
 [Does extra leg-strength training help hip-fracture patients regain basic mobility?](postoperative_strength/README.md)
