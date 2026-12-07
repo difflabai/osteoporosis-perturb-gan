@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Can early mobility identify who still needs assistance after hip-fracture surgery?](functional_checkpoint/README.md)
+
 [How much did a second zoledronate infusion add in early postmenopause?](shorter_course/README.md)
 
 [How many hip-fracture-free days did yearly zoledronic acid add?](time_before_event/README.md) [Uncertainty and timing of the gain](time_before_event/README.md#how-much-gain-is-supported)

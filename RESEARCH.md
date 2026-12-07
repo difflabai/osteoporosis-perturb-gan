@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+In the acute ward, 89/90 patients needed assistance at inclusion, and 15 still did at follow-up. With 30 review places the transferred ParticleGAN reached about five of those 15. An exploratory ranking using mobility before the fracture reached eight. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
+
 Among women aged 50–60, new radiographic vertebral fracture was documented over ten years in 23/351 assigned one infusion and 22/352 assigned two. In years 5–10, after the schedules diverged, both groups recorded 13 fractures. A model fit to the older HORIZON extension predicted too much additional risk from omitting the second infusion. The simpler forecast was also closest during the five years after the second infusion. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
 
 The HORIZON Pivotal Fracture Trial curves imply about four additional hip-fracture-free days per participant over three years. The original trial reported 1.4% versus 2.5% hip fracture risk. A second rendering of the trial gave 3.6 days. A simple forecast using the recent early intervals beat both ParticleGAN settings and the transferred model. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md) [Uncertainty and timing of the gain](research/replication_priorities/time_before_event/README.md#how-much-gain-is-supported)
