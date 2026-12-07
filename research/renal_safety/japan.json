@@ -1,0 +1,8 @@
+{
+  "source": "Kunizawa et al. Table 2, four weeks after first denosumab dose; albumin-adjusted serum calcium in mg/dL",
+  "thresholds": [8.0, 7.0],
+  "groups": ["egfr_ge30", "advanced_nondialysis", "dialysis"],
+  "counts": [[183, 0, 0], [19, 0, 1], [99, 22, 0]],
+  "range_8_to_8_5": [5, 5, 21],
+  "dialysis_below_7_5": 9
+}
