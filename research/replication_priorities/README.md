@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Can a small safety sample resolve cardiovascular risk with romosozumab?](local_outcomes/README.md)
+
 [Which fracture treatment effects carried into another trial?](treatment_forecasts/README.md)
 
 [How do fracture prevention and cardiovascular risk compare in the first year of romosozumab?](cardiovascular_events/README.md)
