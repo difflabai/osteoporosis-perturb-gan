@@ -29,6 +29,12 @@ The earlier HORIZON trial led the primary ParticleGAN to forecast a 12.5% ten-ye
 
 For the odds-based forecasts, we applied the source odds ratio (reduced versus continued) to the target continued-course risk. Count estimates used a Jeffreys half-event correction. Model forecasts used the mean of the two seeds’ continuous risks after correction for eightfold enrichment of source events. The Brier comparison intervals hold the forecasts and target comparator count fixed and vary the reduced-arm event probability over its exact binomial interval. Each disease contributes one independent target trial. The scoring and tolerance analyses assess trial-group averages. [Baseline and model formulas](forecast.py) · [Change in the observed risk difference across trials](transport.csv)
 
+## Would forecasting only the years after the second infusion change the result?
+
+We repeated the forecast using the observed 13/297 risk in the repeat-infusion arm during years 5–10. For the single-infusion arm, the primary ParticleGAN forecast 8.7% and the challenger 9.9%. Carrying over the observed comparator gave 4.38%, close to the 4.33% observed (13/300). This check uses the actual interval of different treatment and inherits the uncertainty from interval imaging availability. [Secondary trial analysis, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13017583/#dgaf569-F1)
+
+This post hoc sensitivity uses the reported continued-arm probability directly and leaves the earlier-trial contrasts fixed. [Six forecast errors](alternative_scores.csv)
+
 ## Reproduction
 
 Run from the repository root in the shared treatment environment with SciPy installed. The fit command checks the current published ParticleGAN wheel, its digest and the ALZ formulation. The remaining commands reproduce the held-out comparison, tolerance checks and follow-up sensitivity offline. [Training environment](../risk_readout/README.md) · [Shared formulation](../inputs/formulation.json)
@@ -44,4 +50,5 @@ done
 python3 -B "$study/forecast.py"
 python3 -B "$study/score.py"
 python3 -B "$study/followup.py"
+python3 -B "$study/alternative.py"
 ```
