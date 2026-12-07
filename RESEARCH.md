@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+Test whether adding supported wrist loading to supervised rehabilitation improves function in older adults after a fragility fracture. In 40 adults aged 41–60 with stable wrist fractures, the add-on group had a 15.0-point better six-week DASH disability score after baseline adjustment (95% CI 8.9–21.2). The register lists 20 participants, and the paper and workbook disagree on variability. ParticleGAN missed the observed group benefit. The mean score in each treatment arm gave more accurate held-out forecasts. [Wrist-fracture outcomes, source discrepancies and model comparison](https://github.com/difflabai/osteoporosis-perturb-gan/tree/b2bfae1ed3b185ef08569941d9cc717197d648e8/research/wrist_rehabilitation)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
