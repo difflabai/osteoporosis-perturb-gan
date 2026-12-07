@@ -1,0 +1,155 @@
+{
+  "source_missing_benefit_bounds_per_100": [
+    [
+      -12.775572519083973,
+      40.23206106870229
+    ],
+    [
+      -13.569465648854962,
+      39.438167938931294
+    ]
+  ],
+  "models": {
+    "observed": {
+      "source_only": {
+        "ranked_probability_score": 0.20785368675874855,
+        "recurrent_difference_error_per_100": 0.5429008112643832,
+        "fewer_per_100": [
+          17.815506508205996,
+          15.212224108658745
+        ],
+        "reaches_five_per_100": true
+      },
+      "with_local_control": {
+        "ranked_probability_score": 0.20100538704813098,
+        "recurrent_difference_error_per_100": 3.3049109452368644,
+        "fewer_per_100": [
+          19.032175850400268,
+          19.060035865159993
+        ],
+        "reaches_five_per_100": true
+      },
+      "multimodal_predicted_risk": [
+        0.3732880588568195,
+        0.1497453310696095
+      ],
+      "multimodal_observed_risk": [
+        0.5022421524663677,
+        0.19730941704035873
+      ]
+    },
+    "pooled": {
+      "source_only": {
+        "ranked_probability_score": 0.21556604920079844,
+        "recurrent_difference_error_per_100": 15.755124919923128,
+        "fewer_per_100": [
+          0.0,
+          0.0
+        ],
+        "reaches_five_per_100": false
+      },
+      "with_local_control": {
+        "ranked_probability_score": 0.21600040901777118,
+        "recurrent_difference_error_per_100": 15.755124919923128,
+        "fewer_per_100": [
+          0.0,
+          0.0
+        ],
+        "reaches_five_per_100": false
+      },
+      "multimodal_predicted_risk": [
+        0.3723404255319149,
+        0.14893617021276595
+      ],
+      "multimodal_observed_risk": [
+        0.5022421524663677,
+        0.19730941704035873
+      ]
+    },
+    "half_shrinkage": {
+      "source_only": {
+        "ranked_probability_score": 0.2099947429105415,
+        "recurrent_difference_error_per_100": 8.149012865593756,
+        "fewer_per_100": [
+          8.907753254103007,
+          7.6061120543293725
+        ],
+        "reaches_five_per_100": true
+      },
+      "with_local_control": {
+        "ranked_probability_score": 0.2035846519931542,
+        "recurrent_difference_error_per_100": 4.8727767657243,
+        "fewer_per_100": [
+          9.511111323766858,
+          10.882348154198828
+        ],
+        "reaches_five_per_100": true
+      },
+      "multimodal_predicted_risk": [
+        0.3728142421943672,
+        0.14934075064118774
+      ],
+      "multimodal_observed_risk": [
+        0.5022421524663677,
+        0.19730941704035873
+      ]
+    },
+    "primary": {
+      "source_only": {
+        "ranked_probability_score": 0.2106166386630978,
+        "recurrent_difference_error_per_100": 7.771726482423128,
+        "fewer_per_100": [
+          5.810546875,
+          7.9833984375
+        ],
+        "reaches_five_per_100": true
+      },
+      "with_local_control": {
+        "ranked_probability_score": 0.20522673116358187,
+        "recurrent_difference_error_per_100": 3.584499946228002,
+        "fewer_per_100": [
+          6.098763239836624,
+          12.170624973695126
+        ],
+        "reaches_five_per_100": true
+      },
+      "multimodal_predicted_risk": [
+        0.385009765625,
+        0.1356201171875
+      ],
+      "multimodal_observed_risk": [
+        0.5022421524663677,
+        0.19730941704035873
+      ]
+    },
+    "challenger": {
+      "source_only": {
+        "ranked_probability_score": 0.21118122872623554,
+        "recurrent_difference_error_per_100": 7.808347576173128,
+        "fewer_per_100": [
+          2.880859375,
+          7.94677734375
+        ],
+        "reaches_five_per_100": true
+      },
+      "with_local_control": {
+        "ranked_probability_score": 0.20751993446580777,
+        "recurrent_difference_error_per_100": 3.8311438235575626,
+        "fewer_per_100": [
+          2.99656484742421,
+          11.923981096365566
+        ],
+        "reaches_five_per_100": true
+      },
+      "multimodal_predicted_risk": [
+        0.38818359375,
+        0.13873291015625
+      ],
+      "multimodal_observed_risk": [
+        0.5022421524663677,
+        0.19730941704035873
+      ]
+    }
+  },
+  "models_passing": []
+}
