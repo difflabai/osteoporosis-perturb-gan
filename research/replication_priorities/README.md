@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[How zoledronic acid fracture risk changed between years one and two](early_visits/README.md)
+
 [What the ICU pilot and revised BONE ZONE design can tell us](setting_evidence/README.md)
 
 [Prospective BONE ZONE forecast for vertebral fractures after intensive care](prospective/README.md)
