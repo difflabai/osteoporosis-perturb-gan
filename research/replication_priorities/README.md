@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does fracture location change the chance of early pain relief after vertebroplasty?](vertebral_pain/README.md)
+
 [Does fracture case management improve medication adherence?](treatment_adherence/README.md)
 
 [Does a fracture liaison case manager get more people onto treatment?](fracture_liaison/README.md)

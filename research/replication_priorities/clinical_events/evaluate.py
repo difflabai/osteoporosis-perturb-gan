@@ -110,17 +110,24 @@ def rendered(values):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--write", action="store_true")
-    write = cli.parse_args().write
-    methods = forecasts()
+    cli.add_argument(
+        "--data-dir",
+        type=Path,
+        default=HERE,
+        help="Directory containing the development fits and evaluation counts",
+    )
+    args = cli.parse_args()
+    folder, write = args.data_dir, args.write
+    methods = forecasts(folder)
     baseline = methods["source frequencies"]
     table(
-        HERE / "forecasts.csv",
+        folder / "forecasts.csv",
         ["method", "active_risk", "control_risk"],
         [[method, *rendered(pair)] for method, pair in methods.items()],
         write,
     )
     effects, scores = [], []
-    for cohort in read(HERE / "evaluation.csv"):
+    for cohort in read(folder / "evaluation.csv"):
         counts = [(int(cohort[a + "_events"]), int(cohort[a + "_total"])) for a in ARMS]
         bounds = [simultaneous_arm_interval(e, n) for e, n in counts]
         risks = [e / n for e, n in counts]
@@ -152,13 +159,13 @@ def main():
                 ]
             )
     table(
-        HERE / "effects.csv",
+        folder / "effects.csv",
         ["cohort", "active_risk", "control_risk", "difference", "lower95", "upper95"],
         effects,
         write,
     )
     table(
-        HERE / "scores.csv",
+        folder / "scores.csv",
         [
             "cohort",
             "method",
