@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+After a wrist fracture, six-week union was 44.6% with early alendronate and 44.2% with placebo. Arm disability scores were similar at 26 weeks. Requiring documented union would have added 4.22–4.59 weeks on average to a hypothetical week-two start, with waiting capped at week eight. The observed placebo rate predicted full union among fractures with cortical bridging more accurately than ParticleGAN. [Treatment timing, healing and function](https://github.com/difflabai/osteoporosis-perturb-gan/tree/97a96164ace68823edcc81afb0e215ce51cc3e3e/research/early_bisphosphonate)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
