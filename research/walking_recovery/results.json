@@ -1,0 +1,419 @@
+{
+  "clinical_recovery": {
+    "end_of_training": {
+      "adaptability": {
+        "eligible": 21,
+        "recovered": 14,
+        "unknown": 4,
+        "difference_vs_usual": 0.11111111111111105,
+        "newcombe_95ci": [
+          -0.18023254963802837,
+          0.38266254640178027
+        ],
+        "missing_status_bounds": [
+          -5.551115123125783e-17,
+          0.3015873015873015
+        ]
+      },
+      "conventional": {
+        "eligible": 22,
+        "recovered": 16,
+        "unknown": 6,
+        "difference_vs_usual": 0.1717171717171717,
+        "newcombe_95ci": [
+          -0.11661305858922005,
+          0.43178985072825343
+        ],
+        "missing_status_bounds": [
+          0.06060606060606061,
+          0.4444444444444444
+        ]
+      },
+      "usual": {
+        "eligible": 18,
+        "recovered": 10,
+        "unknown": 2
+      }
+    },
+    "four_weeks": {
+      "adaptability": {
+        "eligible": 21,
+        "recovered": 13,
+        "unknown": 6,
+        "difference_vs_usual": 0.11904761904761907,
+        "newcombe_95ci": [
+          -0.1779027610154844,
+          0.391172638085359
+        ],
+        "missing_status_bounds": [
+          -0.21428571428571425,
+          0.40476190476190477
+        ]
+      },
+      "conventional": {
+        "eligible": 22,
+        "recovered": 15,
+        "unknown": 6,
+        "difference_vs_usual": 0.18181818181818177,
+        "newcombe_95ci": [
+          -0.11398107887680947,
+          0.44232444001209986
+        ],
+        "missing_status_bounds": [
+          -0.15151515151515155,
+          0.4545454545454545
+        ]
+      },
+      "usual": {
+        "eligible": 18,
+        "recovered": 9,
+        "unknown": 6
+      }
+    },
+    "twelve_months": {
+      "adaptability": {
+        "eligible": 21,
+        "recovered": 6,
+        "unknown": 15,
+        "difference_vs_usual": -0.32539682539682546,
+        "newcombe_95ci": [
+          -0.562702009656276,
+          -0.015040680134442264
+        ],
+        "missing_status_bounds": [
+          -0.7142857142857144,
+          0.38888888888888884
+        ]
+      },
+      "conventional": {
+        "eligible": 22,
+        "recovered": 11,
+        "unknown": 11,
+        "difference_vs_usual": -0.11111111111111116,
+        "newcombe_95ci": [
+          -0.378877604212383,
+          0.18512028110003448
+        ],
+        "missing_status_bounds": [
+          -0.5,
+          0.38888888888888884
+        ]
+      },
+      "usual": {
+        "eligible": 18,
+        "recovered": 11,
+        "unknown": 7
+      }
+    },
+    "both_early_visits": {
+      "adaptability": {
+        "eligible": 21,
+        "recovered": 12,
+        "unknown": 6,
+        "difference_vs_usual": 0.1825396825396825,
+        "newcombe_95ci": [
+          -0.12243587037099674,
+          0.44396652258351393
+        ],
+        "missing_status_bounds": [
+          -0.09523809523809529,
+          0.4682539682539682
+        ]
+      },
+      "conventional": {
+        "eligible": 22,
+        "recovered": 15,
+        "unknown": 6,
+        "difference_vs_usual": 0.2929292929292929,
+        "newcombe_95ci": [
+          -0.013855184831948142,
+          0.5346499598614567
+        ],
+        "missing_status_bounds": [
+          0.015151515151515083,
+          0.5656565656565655
+        ]
+      },
+      "usual": {
+        "eligible": 18,
+        "recovered": 7,
+        "unknown": 5
+      }
+    },
+    "all_surfaces_four_weeks": {
+      "adaptability": {
+        "eligible": 21,
+        "recovered": 1,
+        "unknown": 6,
+        "difference_vs_usual": -0.06349206349206349,
+        "newcombe_95ci": [
+          -0.2838860665173336,
+          0.13267714438428638
+        ],
+        "missing_status_bounds": [
+          -0.3968253968253968,
+          0.2222222222222222
+        ]
+      },
+      "conventional": {
+        "eligible": 22,
+        "recovered": 2,
+        "unknown": 6,
+        "difference_vs_usual": -0.020202020202020193,
+        "newcombe_95ci": [
+          -0.24679620359202753,
+          0.18344871392844742
+        ],
+        "missing_status_bounds": [
+          -0.3535353535353535,
+          0.2525252525252525
+        ]
+      },
+      "usual": {
+        "eligible": 18,
+        "recovered": 2,
+        "unknown": 6
+      }
+    }
+  },
+  "calendar_falls": {
+    "adaptability": {
+      "observed": 14,
+      "fallers": 4,
+      "events": 11,
+      "person_years": 13.51
+    },
+    "conventional": {
+      "observed": 16,
+      "fallers": 5,
+      "events": 11,
+      "person_years": 15.14
+    },
+    "usual": {
+      "observed": 16,
+      "fallers": 9,
+      "events": 20,
+      "person_years": 15.5
+    }
+  },
+  "predicted_dependency_by_t1_status": {
+    "adaptability": {
+      "pooled": [
+        0.12857142857142856,
+        0.12857142857142856
+      ],
+      "matched": [
+        0.05172413793103448,
+        0.5
+      ],
+      "carry_status": [
+        0.0,
+        1.0
+      ],
+      "primary": [
+        0.0426025390625,
+        0.539794921875
+      ],
+      "challenger": [
+        0.0098876953125,
+        0.558837890625
+      ]
+    },
+    "conventional": {
+      "pooled": [
+        0.15714285714285714,
+        0.15714285714285714
+      ],
+      "matched": [
+        0.019230769230769232,
+        0.55
+      ],
+      "carry_status": [
+        0.0,
+        1.0
+      ],
+      "primary": [
+        0.0101318359375,
+        0.5859375
+      ],
+      "challenger": [
+        0.026611328125,
+        0.605712890625
+      ]
+    },
+    "usual": {
+      "pooled": [
+        0.1,
+        0.1
+      ],
+      "matched": [
+        0.046875,
+        0.625
+      ],
+      "carry_status": [
+        0.0,
+        1.0
+      ],
+      "primary": [
+        0.0,
+        0.75048828125
+      ],
+      "challenger": [
+        0.0,
+        0.738037109375
+      ]
+    }
+  },
+  "scores_by_held_arm": {
+    "adaptability": {
+      "pooled": {
+        "paired_people": 17,
+        "still_dependent": 2,
+        "brier": 0.10392557022809126,
+        "flagged": 0,
+        "detected": 0
+      },
+      "matched": {
+        "paired_people": 17,
+        "still_dependent": 2,
+        "brier": 0.046320906483877725,
+        "flagged": 3,
+        "detected": 2
+      },
+      "carry_status": {
+        "paired_people": 17,
+        "still_dependent": 2,
+        "brier": 0.058823529411764705,
+        "flagged": 3,
+        "detected": 2
+      },
+      "primary": {
+        "paired_people": 17,
+        "still_dependent": 2,
+        "brier": 0.04355092083706575,
+        "flagged": 3,
+        "detected": 2
+      },
+      "challenger": {
+        "paired_people": 17,
+        "still_dependent": 2,
+        "brier": 0.04134803133852342,
+        "flagged": 3,
+        "detected": 2
+      }
+    },
+    "conventional": {
+      "pooled": {
+        "paired_people": 17,
+        "still_dependent": 1,
+        "brier": 0.06503001200480191,
+        "flagged": 0,
+        "detected": 0
+      },
+      "matched": {
+        "paired_people": 17,
+        "still_dependent": 1,
+        "brier": 0.05693090845805778,
+        "flagged": 0,
+        "detected": 0
+      },
+      "carry_status": {
+        "paired_people": 17,
+        "still_dependent": 1,
+        "brier": 0.058823529411764705,
+        "flagged": 0,
+        "detected": 0
+      },
+      "primary": {
+        "paired_people": 17,
+        "still_dependent": 1,
+        "brier": 0.05773420281269971,
+        "flagged": 0,
+        "detected": 0
+      },
+      "challenger": {
+        "paired_people": 17,
+        "still_dependent": 1,
+        "brier": 0.056400947711047006,
+        "flagged": 0,
+        "detected": 0
+      }
+    },
+    "usual": {
+      "pooled": {
+        "paired_people": 17,
+        "still_dependent": 3,
+        "brier": 0.15117647058823527,
+        "flagged": 0,
+        "detected": 0
+      },
+      "matched": {
+        "paired_people": 17,
+        "still_dependent": 3,
+        "brier": 0.09517176011029412,
+        "flagged": 6,
+        "detected": 3
+      },
+      "carry_status": {
+        "paired_people": 17,
+        "still_dependent": 3,
+        "brier": 0.17647058823529413,
+        "flagged": 6,
+        "detected": 3
+      },
+      "primary": {
+        "paired_people": 17,
+        "still_dependent": 3,
+        "brier": 0.11038036907420438,
+        "flagged": 6,
+        "detected": 3
+      },
+      "challenger": {
+        "paired_people": 17,
+        "still_dependent": 3,
+        "brier": 0.10823352897868437,
+        "flagged": 6,
+        "detected": 3
+      }
+    }
+  },
+  "pooled_scores": {
+    "pooled": {
+      "paired_people": 51,
+      "still_dependent": 6,
+      "brier": 0.10671068427370944,
+      "flagged": 0,
+      "detected": 0
+    },
+    "matched": {
+      "paired_people": 51,
+      "still_dependent": 6,
+      "brier": 0.06614119168407653,
+      "flagged": 9,
+      "detected": 5
+    },
+    "carry_status": {
+      "paired_people": 51,
+      "still_dependent": 6,
+      "brier": 0.09803921568627451,
+      "flagged": 9,
+      "detected": 5
+    },
+    "primary": {
+      "paired_people": 51,
+      "still_dependent": 6,
+      "brier": 0.07055516424132328,
+      "flagged": 9,
+      "detected": 5
+    },
+    "challenger": {
+      "paired_people": 51,
+      "still_dependent": 6,
+      "brier": 0.06866083600941826,
+      "flagged": 9,
+      "detected": 5
+    }
+  },
+  "primary_arm_wins_against_matched": 1,
+  "advance_model": false
+}
