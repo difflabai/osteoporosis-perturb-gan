@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Can a post-hip-fracture trial predict clinical fractures in other men with osteoporosis?](clinical_events/README.md)
+
 [Can a rare-fracture forecast from women transfer to men?](external_populations/README.md)
 
 [Predicting one-year vertebral fractures from the HORIZON treatment arms](arm_sharing/README.md)
