@@ -1,0 +1,670 @@
+{
+  "health": {
+    "source_arm": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07468208689005526,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0144927536231884,
+          "absolute_difference_error": 0.018093118860881857
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.034019905836237964,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.014492753623188404,
+          "absolute_difference_error": 0.009347867126781737
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.12007913009370463,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": -0.043478260869565216,
+          "absolute_difference_error": 0.05553534274368149
+        }
+      },
+      "mean_brier": 0.07626037427333261,
+      "mean_absolute_difference_error": 0.027658776243781696
+    },
+    "source_pooled": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07460341302460236,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0036003652376934564
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.0341401941316803,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.02384062074997014
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.11934876405142932,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.012057081874116277
+        }
+      },
+      "mean_brier": 0.07603079040257066,
+      "mean_absolute_difference_error": 0.013166022620593291
+    },
+    "primary_x1": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07497858326936413,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0036003652376934564
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.03483515531134887,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.02384062074997014
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.12424551758147379,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.012057081874116277
+        }
+      },
+      "mean_brier": 0.07801975205406227,
+      "mean_absolute_difference_error": 0.013166022620593291
+    },
+    "challenger_x1": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07542509643010677,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0036003652376934564
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.03443183545682432,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.02384062074997014
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.12573500762458975,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.012057081874116277
+        }
+      },
+      "mean_brier": 0.07853064650384028,
+      "mean_absolute_difference_error": 0.013166022620593291
+    },
+    "primary_x4": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07466539971941386,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0036003652376934564
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.03556755967619991,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.02384062074997014
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.1226491124997219,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.012057081874116277
+        }
+      },
+      "mean_brier": 0.07762735729844522,
+      "mean_absolute_difference_error": 0.013166022620593291
+    },
+    "challenger_x4": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.0747170710514552,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0036003652376934564
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.035367133377853605,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.02384062074997014
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.12301017637814811,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.012057081874116277
+        }
+      },
+      "mean_brier": 0.07769812693581897,
+      "mean_absolute_difference_error": 0.013166022620593291
+    }
+  },
+  "advance": false,
+  "clinical_procedure_tradeoff": {
+    "operative_instability": [
+      14,
+      33
+    ],
+    "other_procedure_without_operative_instability": [
+      46,
+      24
+    ],
+    "equal_burden_weight": 1.1353661186354747,
+    "weights": {
+      "0.5": {
+        "total_minus_hemi": -0.016898985579275445,
+        "approx_95": [
+          -0.04054813300392187,
+          0.006750161845370979
+        ]
+      },
+      "1": {
+        "total_minus_hemi": -0.0036003652376934564,
+        "approx_95": [
+          -0.03182207607887133,
+          0.024621345603484415
+        ]
+      },
+      "2": {
+        "total_minus_hemi": 0.02299687544547055,
+        "approx_95": [
+          -0.01913112013443024,
+          0.06512487102537134
+        ]
+      }
+    }
+  },
+  "hope_alive_and_independent": {
+    "2": {
+      "missing_survivors": [
+        9,
+        4
+      ],
+      "observed_total_minus_hemi": -0.06955810147299513,
+      "alive_independent_count_ranges": [
+        [
+          34,
+          43
+        ],
+        [
+          34,
+          38
+        ]
+      ],
+      "total_minus_hemi_bounds": [
+        -0.15000000000000002,
+        0.06666666666666665
+      ]
+    },
+    "4": {
+      "missing_survivors": [
+        8,
+        6
+      ],
+      "observed_total_minus_hemi": 0.14102564102564108,
+      "alive_independent_count_ranges": [
+        [
+          19,
+          27
+        ],
+        [
+          25,
+          31
+        ]
+      ],
+      "total_minus_hemi_bounds": [
+        -0.033333333333333326,
+        0.20000000000000007
+      ]
+    },
+    "10": {
+      "missing_survivors": [
+        22,
+        24
+      ],
+      "observed_total_minus_hemi": -0.6666666666666667,
+      "alive_independent_count_ranges": [
+        [
+          1,
+          23
+        ],
+        [
+          1,
+          25
+        ]
+      ],
+      "total_minus_hemi_bounds": [
+        -0.3666666666666667,
+        0.4
+      ]
+    }
+  },
+  "exploratory_hope_transfer": {
+    "source_arm": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.03466708674648183,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0144927536231884,
+          "absolute_difference_error": 0.04782608695652174
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.009215500945179585,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.014492753623188404,
+          "absolute_difference_error": 0.03115942028985507
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.06446124763705104,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": -0.043478260869565216,
+          "absolute_difference_error": 0.043478260869565216
+        }
+      },
+      "mean_brier": 0.03611461177623748,
+      "mean_absolute_difference_error": 0.04082125603864734
+    },
+    "source_pooled": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.03437303087586641,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.03333333333333334
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.00904221802142407,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.016666666666666666
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.06398865784499055,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0
+        }
+      },
+      "mean_brier": 0.03580130224742701,
+      "mean_absolute_difference_error": 0.016666666666666666
+    },
+    "primary_x1": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.03303072849909464,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.03333333333333334
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.011119107405344645,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.016666666666666666
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.062246223290761314,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0
+        }
+      },
+      "mean_brier": 0.03546535306506687,
+      "mean_absolute_difference_error": 0.016666666666666666
+    },
+    "challenger_x1": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.03258920907974243,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.03333333333333334
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.010213720798492431,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.016666666666666666
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.06242319345474243,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0
+        }
+      },
+      "mean_brier": 0.03507537444432576,
+      "mean_absolute_difference_error": 0.016666666666666666
+    },
+    "primary_x4": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.0338101315126413,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.03333333333333334
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.012469227155720353,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.016666666666666666
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.06226467065520256,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0
+        }
+      },
+      "mean_brier": 0.03618134310785474,
+      "mean_absolute_difference_error": 0.016666666666666666
+    },
+    "challenger_x4": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.03359837355313111,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.03333333333333334
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.012119865906290227,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.016666666666666666
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.06223638374891894,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.0,
+          "absolute_difference_error": 0.0
+        }
+      },
+      "mean_brier": 0.035984874402780094,
+      "mean_absolute_difference_error": 0.016666666666666666
+    },
+    "calibrated": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.05,
+            0.016666666666666666
+          ],
+          "brier": 0.034491670695936574,
+          "observed_total_minus_hemi": -0.03333333333333334,
+          "forecast_total_minus_hemi": 0.00652642129224193,
+          "absolute_difference_error": 0.03985975462557527
+        },
+        "dislocation": {
+          "observed": [
+            0.016666666666666666,
+            0.0
+          ],
+          "brier": 0.00913812020320775,
+          "observed_total_minus_hemi": -0.016666666666666666,
+          "forecast_total_minus_hemi": 0.009143376941352352,
+          "absolute_difference_error": 0.02581004360801902
+        },
+        "death": {
+          "observed": [
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "brier": 0.0641249992055069,
+          "observed_total_minus_hemi": 0.0,
+          "forecast_total_minus_hemi": 0.009803532712318833,
+          "absolute_difference_error": 0.009803532712318833
+        }
+      },
+      "mean_brier": 0.035918263368217074,
+      "mean_absolute_difference_error": 0.02515777698197104
+    }
+  },
+  "exploratory_source_thresholds": {
+    "forecasts": {
+      "procedure": [
+        0.07643849813631945,
+        0.08296491942856138
+      ],
+      "dislocation": [
+        0.03163880703891435,
+        0.0407821839802667
+      ],
+      "death": [
+        0.10510944633274985,
+        0.11491297904506868
+      ]
+    },
+    "thresholds": [
+      {
+        "seed": 22,
+        "endpoint": "procedure",
+        "threshold": -0.8553466796875,
+        "tie_weight": 0.8160919540227324,
+        "different_hard_draws_at_zero": 0
+      },
+      {
+        "seed": 22,
+        "endpoint": "dislocation",
+        "threshold": 0.7923489809036255,
+        "tie_weight": 0.37179487179490533,
+        "different_hard_draws_at_zero": 0
+      },
+      {
+        "seed": 22,
+        "endpoint": "death",
+        "threshold": -0.8815878629684448,
+        "tie_weight": 0.812499999999929,
+        "different_hard_draws_at_zero": 0
+      },
+      {
+        "seed": 251,
+        "endpoint": "procedure",
+        "threshold": -0.930340588092804,
+        "tie_weight": 0.5057471264365725,
+        "different_hard_draws_at_zero": 0
+      },
+      {
+        "seed": 251,
+        "endpoint": "dislocation",
+        "threshold": 0.8910113573074341,
+        "tie_weight": 0.546666666666788,
+        "different_hard_draws_at_zero": 0
+      },
+      {
+        "seed": 251,
+        "endpoint": "death",
+        "threshold": -0.9306656122207642,
+        "tie_weight": 0.7187499999997371,
+        "different_hard_draws_at_zero": 0
+      }
+    ],
+    "scores": {
+      "endpoints": {
+        "procedure": {
+          "observed": [
+            0.08298755186721991,
+            0.07938718662952646
+          ],
+          "brier": 0.07462586906267539,
+          "observed_total_minus_hemi": -0.0036003652376934564,
+          "forecast_total_minus_hemi": 0.00652642129224193,
+          "absolute_difference_error": 0.010126786529935386
+        },
+        "dislocation": {
+          "observed": [
+            0.02351313969571231,
+            0.04735376044568245
+          ],
+          "brier": 0.03405204245721306,
+          "observed_total_minus_hemi": 0.02384062074997014,
+          "forecast_total_minus_hemi": 0.009143376941352352,
+          "absolute_difference_error": 0.01469724380861779
+        },
+        "death": {
+          "observed": [
+            0.1313969571230982,
+            0.14345403899721448
+          ],
+          "brier": 0.11924081693776058,
+          "observed_total_minus_hemi": 0.012057081874116277,
+          "forecast_total_minus_hemi": 0.009803532712318833,
+          "absolute_difference_error": 0.002253549161797444
+        }
+      },
+      "mean_brier": 0.07597290948588302,
+      "mean_absolute_difference_error": 0.009025859833450207
+    }
+  }
+}
