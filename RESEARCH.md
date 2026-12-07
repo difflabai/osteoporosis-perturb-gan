@@ -65,6 +65,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
+Two denosumab scheduling programs reported fewer late repeat doses after rollout. In an independent clinic, applying the observed reduction in Colorado forecast timing more accurately than ParticleGAN. The available patient counts leave the effect on fractures uncertain. [Dose timing, fractures and practical follow-up](research/denosumab_delay/README.md)
+
 ## Evidence and reproduction
 
 Run `python3 -B research/build.py --check` from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. [Machine-readable leaderboard](docs/leaderboard.json) · [Round adapter](research/round.py) · [How to score the next round](research/PROTOCOL.md#replay-or-open-a-round)
