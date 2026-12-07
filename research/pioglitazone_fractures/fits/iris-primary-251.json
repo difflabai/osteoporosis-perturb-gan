@@ -1,0 +1,23 @@
+{
+  "held_study": "iris",
+  "conditions": [
+    "men_placebo",
+    "men_drug",
+    "women_placebo",
+    "women_drug"
+  ],
+  "variant": "primary",
+  "seed": 251,
+  "particle_gan": "0.16.2",
+  "source_sha256": {
+    "proactive": "12f91b9958e5618b563bfb16f7ca4d2eb04fc2959adb8a0042cdec6a3086016f"
+  },
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "draws": 4096,
+  "fracture_draws": [
+    0,
+    0,
+    0,
+    0
+  ]
+}
