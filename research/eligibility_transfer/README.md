@@ -20,6 +20,8 @@ Both seeds in both model settings generated zero hip fractures in either source 
 
 Every method uses the observed external control risk. Source counts use the empirical intervention-to-control risk ratio. Half log ratio takes its square root. The published outcomes were known when choosing the comparison. The recorded training inputs and source draws precede external scoring in Git. The model has only two source arms and no patient-level covariates. [Protocol](PROTOCOL.md)
 
+At about five years, Danish population invitations yielded 534 versus 532 hip fractures, despite the UK volunteer trial’s 8.6 fewer fractures per 1,000. Grouping the events improved the Dutch forecast but missed the direction of the ten-year Danish difference. [Grouped event rates and an additional randomized trial](grouped/README.md)
+
 ## Reproduce the result
 
 From the repository root, install the pinned CPU-compatible environment with Python 3.11. Each fit checks the ALZ formulation digest and verifies the imported ParticleGAN 0.16.2 sources against the latest wheel listed on PyPI. Use the same two seeds, two settings and 3,000 updates in each project. Running without write flags verifies the archived outputs. [ALZ formulation](../replication_priorities/inputs/formulation.json) · [Training requirements](../replication_priorities/risk_readout/requirements.txt)
