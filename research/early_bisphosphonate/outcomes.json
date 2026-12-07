@@ -1,0 +1,184 @@
+{
+  "randomized": {
+    "alendronate": 215,
+    "placebo": 206
+  },
+  "visits": {
+    "2": {
+      "alendronate": {
+        "week": 2,
+        "assessed": 202,
+        "union": 8,
+        "cortices": [
+          67,
+          54,
+          45,
+          25,
+          11
+        ]
+      },
+      "placebo": {
+        "week": 2,
+        "assessed": 189,
+        "union": 13,
+        "cortices": [
+          54,
+          45,
+          56,
+          22,
+          12
+        ]
+      }
+    },
+    "4": {
+      "alendronate": {
+        "week": 4,
+        "assessed": 202,
+        "union": 48,
+        "cortices": [
+          31,
+          26,
+          47,
+          49,
+          48
+        ]
+      },
+      "placebo": {
+        "week": 4,
+        "assessed": 187,
+        "union": 52,
+        "cortices": [
+          35,
+          27,
+          40,
+          46,
+          39
+        ]
+      }
+    },
+    "6": {
+      "alendronate": {
+        "week": 6,
+        "assessed": 193,
+        "union": 86,
+        "cortices": [
+          7,
+          15,
+          42,
+          60,
+          69
+        ]
+      },
+      "placebo": {
+        "week": 6,
+        "assessed": 181,
+        "union": 80,
+        "cortices": [
+          14,
+          11,
+          36,
+          48,
+          72
+        ]
+      }
+    },
+    "8": {
+      "alendronate": {
+        "week": 8,
+        "assessed": 196,
+        "union": 121,
+        "cortices": [
+          6,
+          12,
+          24,
+          55,
+          99
+        ]
+      },
+      "placebo": {
+        "week": 8,
+        "assessed": 183,
+        "union": 103,
+        "cortices": [
+          8,
+          13,
+          19,
+          38,
+          105
+        ]
+      }
+    }
+  },
+  "registry_primary_cells": {
+    "Fracture healed = yes": [
+      42,
+      49,
+      100,
+      91
+    ],
+    "Fracture healed = no": [
+      140,
+      125,
+      289,
+      265
+    ],
+    "Fracture healed = missing": [
+      2,
+      1,
+      32,
+      3
+    ]
+  },
+  "week26_means_sd": {
+    "DASH score": [
+      [
+        12.7,
+        14.7
+      ],
+      [
+        13.3,
+        16.0
+      ]
+    ],
+    "Pain score": [
+      [
+        1.3,
+        1.9
+      ],
+      [
+        1.3,
+        1.8
+      ]
+    ],
+    "Grip strength deficit": [
+      [
+        6.0,
+        5.2
+      ],
+      [
+        5.8,
+        5.9
+      ]
+    ]
+  },
+  "malunion": {
+    "alendronate": [
+      70,
+      197
+    ],
+    "placebo": [
+      60,
+      182
+    ]
+  },
+  "shoulder_first_bridge_6_and_10_weeks": {
+    "early": [
+      28,
+      6
+    ],
+    "delayed": [
+      38,
+      10
+    ]
+  }
+}
