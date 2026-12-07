@@ -1,0 +1,35 @@
+{
+  "reference": "Dell et al. Table 1, exposed categories only, incidence per 100,000 person-years",
+  "duration": [
+    "<2",
+    "2–<4",
+    "4–<6",
+    "6–<8",
+    "8–<10",
+    "≥10"
+  ],
+  "cases": [
+    10,
+    25,
+    27,
+    30,
+    25,
+    11
+  ],
+  "crude": [
+    3.0,
+    14.5,
+    22.0,
+    38.6,
+    53.7,
+    34.5
+  ],
+  "adjusted": [
+    1.78,
+    13.6,
+    16.1,
+    38.9,
+    113.1,
+    107.5
+  ]
+}
