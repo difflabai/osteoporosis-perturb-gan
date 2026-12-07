@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does a fracture liaison case manager get more people onto treatment?](fracture_liaison/README.md)
+
 [How many extra fracture reviews does adding gait require?](participant_decisions/README.md#what-changed-in-an-independent-swedish-cohort)
 
 [Does gait speed add to age and bone density when prioritising fracture review?](participant_decisions/README.md)
