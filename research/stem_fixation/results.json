@@ -1,0 +1,220 @@
+{
+  "observed_fracture_reduction": {
+    "difference": 0.016220178595228573,
+    "ci95": [
+      0.0033522867381434052,
+      0.0312632346555258
+    ]
+  },
+  "early_documented_death_differences": {
+    "1mo": {
+      "difference": 0.011995201919232312,
+      "ci95": [
+        -0.016762928748902294,
+        0.04098866296740991
+      ]
+    },
+    "4mo": {
+      "difference": -0.024856723977075834,
+      "ci95": [
+        -0.06543866856168895,
+        0.015784078296005928
+      ]
+    }
+  },
+  "death_difference_cemented_minus_uncemented": {
+    "difference": -0.03870451819272294,
+    "ci95": [
+      -0.08750643861067073,
+      0.010361105446222277
+    ]
+  },
+  "additional_surgery_difference_cemented_minus_uncemented": {
+    "difference": -0.003118752499000399,
+    "ci95": [
+      -0.019233153527205577,
+      0.012752092533798748
+    ]
+  },
+  "return_home_difference_cemented_minus_uncemented": {
+    "difference": 0.003676470588235281,
+    "ci95": [
+      -0.05865564659551786,
+      0.06620396730679118
+    ]
+  },
+  "postoperative_only_reduction_possible_from_table3": [
+    -0.004918032786885246,
+    0.02113821138211382
+  ],
+  "neither_recorded_event_difference_range": [
+    0.03378648540583773,
+    0.05984272957483672
+  ],
+  "neither_recorded_event_sampling_sensitivity": [
+    -0.015425250932426728,
+    0.10912827901785235
+  ],
+  "day_0_to_1_crude_mortality_difference_cemented_minus_uncemented": {
+    "1\u20132": {
+      "difference": 0.0012326389194021702,
+      "ci95": [
+        -0.004209555516836021,
+        0.004159929143276769
+      ]
+    },
+    "3": {
+      "difference": 0.011578119208103548,
+      "ci95": [
+        0.005335229900167544,
+        0.01638171217993279
+      ]
+    },
+    "4\u20135": {
+      "difference": 0.029947916666666668,
+      "ci95": [
+        -0.011818699392558103,
+        0.05637509548136373
+      ]
+    },
+    "all": {
+      "difference": 0.008641438317056157,
+      "ci95": [
+        0.004483737751483134,
+        0.011968794659933916
+      ]
+    }
+  },
+  "forecasts": {
+    "both": {
+      "source_pooled": {
+        "risk": [
+          0.01935483870967742,
+          0.01935483870967742
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.012930238484571767
+      },
+      "source_arm": {
+        "risk": [
+          0.009615384615384616,
+          0.02922077922077922
+        ],
+        "fracture_reduction": 0.019605394605394604,
+        "absolute_reduction_error": 0.003385216010166031,
+        "brier": 0.012868641251916139
+      },
+      "jeffreys_arm": {
+        "risk": [
+          0.011182108626198083,
+          0.030744336569579287
+        ],
+        "fracture_reduction": 0.019562227943381204,
+        "absolute_reduction_error": 0.0033420493481526314,
+        "brier": 0.012890722838442923
+      },
+      "primary_ordinary": {
+        "risk": [
+          0.0,
+          0.0
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.013061224489795919
+      },
+      "primary_enriched": {
+        "risk": [
+          0.017140961283923735,
+          0.017140961283923735
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.012907273156932434
+      },
+      "challenger_ordinary": {
+        "risk": [
+          0.0,
+          0.0
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.013061224489795919
+      },
+      "challenger_enriched": {
+        "risk": [
+          0.015006948485749997,
+          0.015006948485749997
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.012894414746491504
+      }
+    },
+    "norway": {
+      "source_pooled": {
+        "risk": [
+          0.022727272727272728,
+          0.022727272727272728
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.012984061393152302
+      },
+      "source_arm": {
+        "risk": [
+          0.008928571428571428,
+          0.037037037037037035
+        ],
+        "fracture_reduction": 0.028108465608465607,
+        "absolute_reduction_error": 0.011888287013237034,
+        "brier": 0.012959768027896472
+      },
+      "jeffreys_arm": {
+        "risk": [
+          0.01327433628318584,
+          0.04128440366972477
+        ],
+        "fracture_reduction": 0.028010067386538932,
+        "absolute_reduction_error": 0.01178988879131036,
+        "brier": 0.013063390686363622
+      },
+      "primary_ordinary": {
+        "risk": [
+          0.0,
+          0.0
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.013061224489795919
+      },
+      "primary_enriched": {
+        "risk": [
+          0.019708231079921097,
+          0.019708231079921097
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.01293481160123224
+      },
+      "challenger_ordinary": {
+        "risk": [
+          0.0,
+          0.0
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.013061224489795919
+      },
+      "challenger_enriched": {
+        "risk": [
+          0.019827278172035355,
+          0.019827278172035355
+        ],
+        "fracture_reduction": 0.0,
+        "absolute_reduction_error": 0.016220178595228573,
+        "brier": 0.012936408387054019
+      }
+    }
+  }
+}

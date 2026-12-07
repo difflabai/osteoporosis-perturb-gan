@@ -1,0 +1,36 @@
+{
+  "arms": ["cemented", "uncemented"],
+  "white5": {
+    "unit": "randomized participants",
+    "assigned": [610, 615],
+    "recorded_periprosthetic_fracture_at_12mo": [3, 13],
+    "deaths_at_1mo": [46, 39],
+    "deaths_at_4mo": [87, 103],
+    "deaths_at_12mo": [146, 171],
+    "additional_hip_surgery_at_12mo": [10, 12],
+    "opposite_stem_received": [50, 43],
+    "died_before_operation": [3, 6],
+    "death_adjusted_eq5d_at_4mo_n": [436, 441],
+    "death_adjusted_eq5d_at_4mo_mean": [0.371, 0.315],
+    "eq5d_contrast_at_4mo_ci95": [0.055, 0.009, 0.101],
+    "eq5d_contrast_at_12mo_ci95": [0.034, -0.012, 0.079],
+    "returned_home": [298, 279],
+    "admitted_from_home": [425, 400]
+  },
+  "figved": {
+    "intraoperative_fractures": [1, 2],
+    "perioperative_death_within_72h": [3, 1],
+    "postoperative_fractures_five_years": [1, 8]
+  },
+  "talsnes": {
+    "unit": "operations",
+    "rows": [
+      {"asa": "1–2", "operations": [3407,1002], "died_day_0_or_1": [11,2]},
+      {"asa": "3", "operations": [4755,1390], "died_day_0_or_1": [79,7]},
+      {"asa": "4–5", "operations": [512,144], "died_day_0_or_1": [26,3]},
+      {"asa": "all", "operations": [8674,2536], "died_day_0_or_1": [116,12]}
+    ],
+    "adjusted_risk_ratio_day_0_or_1_ci95_table2": [2.9,1.6,5.2],
+    "adjusted_hazard_ratio_from_day_2_ci95_table2": [0.96,0.89,1.03]
+  }
+}

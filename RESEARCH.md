@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+In WHiTE 5, 3/610 people assigned cemented partial hip replacement versus 13/615 assigned a modern uncemented stem had a recorded fracture around the implant within a year. Four-month health-related quality of life favoured cemented fixation. Large registries found higher mortality immediately around surgery with cement, especially in people with severe systemic illness. The earlier randomised arm rates forecast the fracture difference more accurately than either ParticleGAN variant. [Randomised fracture, function and early safety comparisons](https://github.com/difflabai/osteoporosis-perturb-gan/blob/17faec6789b47ea3f530afcaf30126b6e0c2f515/research/stem_fixation/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction

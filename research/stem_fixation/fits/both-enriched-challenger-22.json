@@ -1,0 +1,22 @@
+{
+  "source_cohort": "both",
+  "sampling": "enriched",
+  "event_multiplier": 8,
+  "conditions": [
+    "cemented",
+    "uncemented"
+  ],
+  "variant": "challenger",
+  "seed": 22,
+  "particle_gan": "0.16.2",
+  "source_sha256": {
+    "figved": "40188cbe3f666c3d589b953eebc37858b376b51e7f462a679be3770112deb0cb",
+    "parker": "2772a0856bc4c098f1e15361f1a2e1fe9e18de6f42c83689ef21f50a4dec999a"
+  },
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "draws": 4096,
+  "fracture_draws": [
+    447,
+    447
+  ]
+}
