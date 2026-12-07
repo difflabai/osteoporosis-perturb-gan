@@ -1,0 +1,145 @@
+{
+  "oregon": {
+    "tai_chi": {
+      "n": 224,
+      "complete_fall_followup": 223,
+      "fall_counts": [
+        139,
+        55,
+        13,
+        17
+      ],
+      "total_falls": 152,
+      "moderate_injuries_6m": 88,
+      "moderate_injuries_12m": 127,
+      "serious_injuries_6m": 8,
+      "serious_injuries_12m": 15,
+      "person_months_12m": 2649,
+      "fall_related_admissions_12m": 5,
+      "total_cost_usd_2016_17": 2864
+    },
+    "multimodal": {
+      "n": 223,
+      "complete_fall_followup": 222,
+      "fall_counts": [
+        111,
+        68,
+        25,
+        19
+      ],
+      "total_falls": 218,
+      "moderate_injuries_6m": 109,
+      "moderate_injuries_12m": 148,
+      "serious_injuries_6m": 14,
+      "serious_injuries_12m": 32,
+      "person_months_12m": 2619,
+      "fall_related_admissions_12m": 11,
+      "total_cost_usd_2016_17": 3587
+    },
+    "stretch": {
+      "n": 223,
+      "complete_fall_followup": 219,
+      "fall_counts": [
+        96,
+        62,
+        31,
+        34
+      ],
+      "total_falls": 363,
+      "moderate_injuries_6m": 156,
+      "moderate_injuries_12m": 232,
+      "serious_injuries_6m": 25,
+      "serious_injuries_12m": 55,
+      "person_months_12m": 2581,
+      "fall_related_admissions_12m": 18,
+      "total_cost_usd_2016_17": 3035
+    }
+  },
+  "oregon_admitted_people_12m": 32,
+  "kuopio": {
+    "control": {
+      "n": 457,
+      "any_fall": 278,
+      "total_falls": 739,
+      "any_injury": 195,
+      "any_fracture": 39,
+      "fractures": {
+        "all": 45,
+        "hip": 6,
+        "clinical_vertebral": 11,
+        "wrist": 13,
+        "other": 15
+      }
+    },
+    "combined_exercise": {
+      "n": 457,
+      "any_fall": 268,
+      "total_falls": 641,
+      "any_injury": 207,
+      "any_fracture": 24,
+      "fractures": {
+        "all": 28,
+        "hip": 5,
+        "clinical_vertebral": 2,
+        "wrist": 13,
+        "other": 8
+      }
+    }
+  },
+  "kuopio_medication_groups": {
+    "0\u20131 drug": {
+      "exercise": {
+        "fracture_n": 116,
+        "women_with_fracture": 5,
+        "mean_fracture_followup_days": 716,
+        "fall_n": 114,
+        "fall_events": 190,
+        "falls_per_1000_person_years": 876
+      },
+      "control": {
+        "fracture_n": 110,
+        "women_with_fracture": 13,
+        "mean_fracture_followup_days": 678,
+        "fall_n": 109,
+        "fall_events": 192,
+        "falls_per_1000_person_years": 924
+      }
+    },
+    "2\u20133 drugs": {
+      "exercise": {
+        "fracture_n": 164,
+        "women_with_fracture": 10,
+        "mean_fracture_followup_days": 706,
+        "fall_n": 162,
+        "fall_events": 238,
+        "falls_per_1000_person_years": 752
+      },
+      "control": {
+        "fracture_n": 194,
+        "women_with_fracture": 12,
+        "mean_fracture_followup_days": 705,
+        "fall_n": 188,
+        "fall_events": 291,
+        "falls_per_1000_person_years": 802
+      }
+    },
+    "4 or more drugs": {
+      "exercise": {
+        "fracture_n": 177,
+        "women_with_fracture": 9,
+        "mean_fracture_followup_days": 711,
+        "fall_n": 175,
+        "fall_events": 213,
+        "falls_per_1000_person_years": 647
+      },
+      "control": {
+        "fracture_n": 151,
+        "women_with_fracture": 14,
+        "mean_fracture_followup_days": 699,
+        "fall_n": 151,
+        "fall_events": 256,
+        "falls_per_1000_person_years": 906
+      }
+    }
+  }
+}

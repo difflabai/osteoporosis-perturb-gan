@@ -18,6 +18,8 @@ The first-year ARCH counts identify separate fracture and cardiovascular risks. 
 
 During hip-fracture admission, 32/45 patients on added strength training and 34/45 on usual physiotherapy regained basic mobility with no or light pain on a follow-up walking test. Six-month home rehabilitation addresses a different stage of recovery. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+A therapeutic tai ji quan class led to 15.8 fewer recurrent fallers per 100 than stretching over 24 weeks in high-risk older adults. In a separate trial, 24/457 women offered gym, tai chi and recreation access sustained a fall-related fracture, versus 39/457 controls. Earlier trial arm counts predicted recurrent-faller benefit more accurately than ParticleGAN. [Community exercise, falls and fractures](https://github.com/difflabai/osteoporosis-perturb-gan/blob/bea634978829a01808f9bcda6804bd38132026ab/research/community_exercise/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)

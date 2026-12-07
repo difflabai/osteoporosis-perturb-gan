@@ -1,0 +1,115 @@
+{
+  "oregon": {
+    "stretch": {
+      "any": {
+        "fewer_per_100": 19.004244074311337,
+        "newcombe_95_per_100": [
+          9.762545792028066,
+          27.79344561730336
+        ],
+        "bounds_if_partial_followup_adds_cases": [
+          18.557815502882764,
+          20.79796604740551
+        ]
+      },
+      "recurrent": {
+        "fewer_per_100": 15.755124919923128,
+        "newcombe_95_per_100": [
+          8.213993488358833,
+          23.118077038947654
+        ],
+        "bounds_if_partial_followup_adds_cases": [
+          15.308696348494557,
+          17.5488468930173
+        ]
+      }
+    },
+    "multimodal": {
+      "any": {
+        "fewer_per_100": 12.277786675208201,
+        "newcombe_95_per_100": [
+          3.072849070813133,
+          21.19447829802908
+        ],
+        "bounds_if_partial_followup_adds_cases": [
+          11.83135810377963,
+          12.726217168481744
+        ]
+      },
+      "recurrent": {
+        "fewer_per_100": 6.33808456117873,
+        "newcombe_95_per_100": [
+          -0.5786404542195311,
+          13.229236400811448
+        ],
+        "bounds_if_partial_followup_adds_cases": [
+          5.891655989750159,
+          6.786515054452273
+        ]
+      }
+    }
+  },
+  "best_by_score_and_benefit_across_partial_outcomes": [
+    [
+      "observed",
+      "observed"
+    ]
+  ],
+  "kuopio": {
+    "any_fall": {
+      "fewer_per_100": 2.188183807439825,
+      "newcombe_95_per_100": [
+        -4.157024807234021,
+        8.508609888229454
+      ]
+    },
+    "any_injury": {
+      "fewer_per_100": -2.6258205689277894,
+      "newcombe_95_per_100": [
+        -9.018115431934097,
+        3.796975421035377
+      ]
+    },
+    "any_fracture": {
+      "fewer_per_100": 3.2822757111597376,
+      "newcombe_95_per_100": [
+        -0.024789509011578087,
+        6.659614104520505
+      ]
+    },
+    "fisher_p_any_fracture": 0.06681527526879616,
+    "fewer_first_falls": 10,
+    "fewer_falls_after_first": 88
+  },
+  "medication_groups": {
+    "0\u20131 drug": {
+      "fewer_per_100": 7.507836990595611,
+      "newcombe_95_per_100": [
+        0.3077101329611767,
+        15.263632710618108
+      ],
+      "falls_averted_per_1000_person_years": 48
+    },
+    "2\u20133 drugs": {
+      "fewer_per_100": 0.08800603469952262,
+      "newcombe_95_per_100": [
+        -5.3431242108314825,
+        5.204748142096389
+      ],
+      "falls_averted_per_1000_person_years": 50
+    },
+    "4 or more drugs": {
+      "fewer_per_100": 4.186777416096082,
+      "newcombe_95_per_100": [
+        -1.4615653887225257,
+        10.356320306078139
+      ],
+      "falls_averted_per_1000_person_years": 259
+    }
+  },
+  "exploratory_fracture_risk_difference_heterogeneity": {
+    "Q": 3.032882412288602,
+    "df": 2,
+    "p": 0.21949162411062453
+  }
+}
