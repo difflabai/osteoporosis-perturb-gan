@@ -6,7 +6,6 @@ import json
 from io import StringIO
 
 import numpy as np
-
 from data import FOLDS, ROOT, fold_data
 
 MODELS = (

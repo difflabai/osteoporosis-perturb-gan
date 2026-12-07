@@ -8,9 +8,8 @@ from pathlib import Path
 from urllib.request import urlopen
 
 import numpy as np
-from openpyxl import load_workbook
-
 from data import ARMS, PATIENTS
+from openpyxl import load_workbook
 
 URL = "https://aperta.ulakbim.gov.tr/api/records/274295/files/DRF%20DATA.xlsx/content"
 DIGEST = "a4abca04e9c10b1b80c18907d9ff709a6ce66819334365d9ebe9965fcf434aae"
