@@ -1,0 +1,25 @@
+method,study,population,predicted_risk_ratio,reported_measure,reported_adjusted_relative_effect,projected_excess_per_1000,observed_excess_per_1000
+anchor,REAL,women,1.633076,adjusted Cox estimate,0.57,3.6718408,-2.1
+anchor,BC and Ontario,women,1.633076,adjusted pooled hazard ratio,1.15,,
+anchor,BC and Ontario,men,1.633076,adjusted pooled hazard ratio,0.94,,
+anchor,REALITY,women,1.633076,adjusted hazard ratio,1.77,,
+no_effect,REAL,women,1,adjusted Cox estimate,0.57,0,-2.1
+no_effect,BC and Ontario,women,1,adjusted pooled hazard ratio,1.15,,
+no_effect,BC and Ontario,men,1,adjusted pooled hazard ratio,0.94,,
+no_effect,REALITY,women,1,adjusted hazard ratio,1.77,,
+gaussian,REAL,women,0.919801149,adjusted Cox estimate,0.57,-0.465153335,-2.1
+gaussian,BC and Ontario,women,0.919801149,adjusted pooled hazard ratio,1.15,,
+gaussian,BC and Ontario,men,0.919801149,adjusted pooled hazard ratio,0.94,,
+gaussian,REALITY,women,0.919801149,adjusted hazard ratio,1.77,,
+empirical,REAL,women,0.90452958,adjusted Cox estimate,0.57,-0.553728433,-2.1
+empirical,BC and Ontario,women,0.90452958,adjusted pooled hazard ratio,1.15,,
+empirical,BC and Ontario,men,0.90452958,adjusted pooled hazard ratio,0.94,,
+empirical,REALITY,women,0.90452958,adjusted hazard ratio,1.77,,
+primary,REAL,women,0.904547355,adjusted Cox estimate,0.57,-0.553625342,-2.1
+primary,BC and Ontario,women,0.904547355,adjusted pooled hazard ratio,1.15,,
+primary,BC and Ontario,men,0.904547355,adjusted pooled hazard ratio,0.94,,
+primary,REALITY,women,0.904547355,adjusted hazard ratio,1.77,,
+challenger,REAL,women,0.904547355,adjusted Cox estimate,0.57,-0.553625342,-2.1
+challenger,BC and Ontario,women,0.904547355,adjusted pooled hazard ratio,1.15,,
+challenger,BC and Ontario,men,0.904547355,adjusted pooled hazard ratio,0.94,,
+challenger,REALITY,women,0.904547355,adjusted hazard ratio,1.77,,

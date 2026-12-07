@@ -1,0 +1,7 @@
+method,metric,estimate,bootstrap_lower95,bootstrap_upper95
+age and BMD,expected cases at capacity,38.9279279279,28.5646773439,50.3473419432
+age and BMD,Brier score,0.0363996348,0.0299644667,0.0435093818
+age and BMD plus gait,expected cases at capacity,43.2268656716,31.3462553154,55.7836373617
+age and BMD plus gait,Brier score,0.0361511109,0.0298184794,0.0431417428
+plus gait minus age and BMD,expected cases at capacity,4.2989377437,-2.4956199520,10.6850958580
+plus gait minus age and BMD,Brier score,-0.0002485238,-0.0005801419,0.0000874698

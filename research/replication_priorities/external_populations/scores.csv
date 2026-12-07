@@ -1,0 +1,39 @@
+trial,outcome,group,arm,comparator,method,forecast_arm_pct,forecast_comparator_pct,forecast_difference_pp,absolute_contrast_error_pp,mean_absolute_arm_error_pp
+Boonen,vertebral_fracture,all,active,placebo,shared primary positive,2.37035,2.37035,0.00000,1.88330,0.94165
+Boonen,vertebral_fracture,all,active,placebo,shared primary continuous,2.32726,2.45703,-0.12978,1.75352,0.87676
+Boonen,vertebral_fracture,all,active,placebo,separate primary positive,1.57627,3.48846,-1.91219,0.02889,0.68656
+Boonen,vertebral_fracture,all,active,placebo,separate primary continuous,1.58812,3.57549,-1.98737,0.10407,0.73600
+Boonen,vertebral_fracture,all,active,placebo,shared challenger positive,2.37035,2.37035,0.00000,1.88330,0.94165
+Boonen,vertebral_fracture,all,active,placebo,shared challenger continuous,2.28809,2.37096,-0.08287,1.80043,0.90022
+Boonen,vertebral_fracture,all,active,placebo,separate challenger positive,1.57627,3.19587,-1.61960,0.26370,0.54026
+Boonen,vertebral_fracture,all,active,placebo,separate challenger continuous,1.56238,3.10166,-1.53928,0.34402,0.48621
+Boonen,vertebral_fracture,all,active,placebo,source frequencies,1.49254,3.72322,-2.23068,0.34738,0.76207
+Boonen,vertebral_fracture,all,active,placebo,common risk,2.61438,2.61438,0.00000,1.88330,0.94165
+Boonen,vertebral_fracture,all,active,placebo,half pooled,2.05346,3.16880,-1.11534,0.76796,0.76532
+Boonen,vertebral_fracture,all,active,placebo,ordinary separate 3000 primary positive_draw,0.00000,0.00000,0.00000,1.88330,1.84581
+Boonen,vertebral_fracture,all,active,placebo,ordinary separate 3000 primary continuous,0.21140,0.53500,-0.32360,1.55970,1.47261
+Boonen,vertebral_fracture,all,active,placebo,ordinary separate 3000 challenger positive_draw,0.00000,0.75680,-0.75680,1.12650,1.46741
+Boonen,vertebral_fracture,all,active,placebo,ordinary separate 3000 challenger continuous,0.14390,1.10350,-0.95960,0.92370,1.22211
+Boonen,vertebral_fracture,all,active,placebo,ordinary shared 3000 primary positive_draw,0.00000,0.00000,0.00000,1.88330,1.84581
+Boonen,vertebral_fracture,all,active,placebo,ordinary shared 3000 primary continuous,0.48280,0.61620,-0.13340,1.74990,1.29631
+Boonen,vertebral_fracture,all,active,placebo,ordinary shared 3000 challenger positive_draw,0.00000,0.00000,0.00000,1.88330,1.84581
+Boonen,vertebral_fracture,all,active,placebo,ordinary shared 3000 challenger continuous,0.69780,0.81760,-0.11980,1.76350,1.08811
+ZONE,vertebral_fracture,all,active,placebo,shared primary positive,2.37035,2.37035,0.00000,0.93689,0.46845
+ZONE,vertebral_fracture,all,active,placebo,shared primary continuous,2.32726,2.45703,-0.12978,0.80712,0.40356
+ZONE,vertebral_fracture,all,active,placebo,separate primary positive,1.57627,3.48846,-1.91219,0.97529,0.48765
+ZONE,vertebral_fracture,all,active,placebo,separate primary continuous,1.58812,3.57549,-1.98737,1.05048,0.52524
+ZONE,vertebral_fracture,all,active,placebo,shared challenger positive,2.37035,2.37035,0.00000,0.93689,0.46845
+ZONE,vertebral_fracture,all,active,placebo,shared challenger continuous,2.28809,2.37096,-0.08287,0.85402,0.42701
+ZONE,vertebral_fracture,all,active,placebo,separate challenger positive,1.57627,3.19587,-1.61960,0.68271,0.34135
+ZONE,vertebral_fracture,all,active,placebo,separate challenger continuous,1.56238,3.10166,-1.53928,0.60238,0.30119
+ZONE,vertebral_fracture,all,active,placebo,source frequencies,1.49254,3.72322,-2.23068,1.29379,0.64689
+ZONE,vertebral_fracture,all,active,placebo,common risk,2.61438,2.61438,0.00000,0.93689,0.46845
+ZONE,vertebral_fracture,all,active,placebo,half pooled,2.05346,3.16880,-1.11534,0.17845,0.08922
+ZONE,vertebral_fracture,all,active,placebo,ordinary separate 3000 primary positive_draw,0.00000,0.00000,0.00000,0.93689,2.58966
+ZONE,vertebral_fracture,all,active,placebo,ordinary separate 3000 primary continuous,0.21140,0.53500,-0.32360,0.61329,2.21646
+ZONE,vertebral_fracture,all,active,placebo,ordinary separate 3000 challenger positive_draw,0.00000,0.75680,-0.75680,0.18009,2.21126
+ZONE,vertebral_fracture,all,active,placebo,ordinary separate 3000 challenger continuous,0.14390,1.10350,-0.95960,0.02271,1.96596
+ZONE,vertebral_fracture,all,active,placebo,ordinary shared 3000 primary positive_draw,0.00000,0.00000,0.00000,0.93689,2.58966
+ZONE,vertebral_fracture,all,active,placebo,ordinary shared 3000 primary continuous,0.48280,0.61620,-0.13340,0.80349,2.04016
+ZONE,vertebral_fracture,all,active,placebo,ordinary shared 3000 challenger positive_draw,0.00000,0.00000,0.00000,0.93689,2.58966
+ZONE,vertebral_fracture,all,active,placebo,ordinary shared 3000 challenger continuous,0.69780,0.81760,-0.11980,0.81709,1.83196

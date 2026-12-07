@@ -1,0 +1,11 @@
+outcome,method,predicted_days_averted,reported_days_averted,absolute_error_days
+limited_activity,no benefit,0.00000,14.0,14.00000
+limited_activity,FIT functional difference,11.40000,14.0,2.60000
+limited_activity,primary scaled FIT,11.27830,14.0,2.72170
+limited_activity,challenger scaled FIT,11.32899,14.0,2.67101
+limited_activity,pooled scaled FIT,9.52099,14.0,4.47901
+bed_rest,no benefit,0.00000,1.4,1.40000
+bed_rest,FIT functional difference,3.20000,1.4,1.80000
+bed_rest,primary scaled FIT,3.16584,1.4,1.76584
+bed_rest,challenger scaled FIT,3.18007,1.4,1.78007
+bed_rest,pooled scaled FIT,2.67256,1.4,1.27256

@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/difflabai/osteoporosis-perturb-gan",
+  "commit": "44e6eacaf4e7dfc086a656d30443b8d6628d51de",
+  "inputs": {
+    "forecasts.csv": {
+      "path": "research/trial_replication/forecasts.csv",
+      "sha256": "84bb1620e8eb4dfad763c2fa2e91c2ee4bdc3a873d4d0baed0d49a92d0dea23a"
+    },
+    "planning_curves.csv": {
+      "path": "research/replicated_benefit/planning_curves.csv",
+      "sha256": "bd5ceb1db126fe327dfff3bc9758ee7d8027168392d5e8c3354cb059860dc028"
+    },
+    "evidence.csv": {
+      "path": "research/replicated_benefit/evidence.csv",
+      "sha256": "2a1da598df800d62137fc6c713e424f9f66db4e1ba0df8682e2d6971da22497c"
+    },
+    "replication.csv": {
+      "path": "research/replicated_benefit/replication.csv",
+      "sha256": "9479a151eec507a1ef528140b8e6a75a20504d936594cc98ac01364abcfd3c79"
+    },
+    "design.json": {
+      "path": "research/replicated_benefit/design.json",
+      "sha256": "9495bd9ae08d0ad45e1bfd77963c118b65f645e1eaa7d01064687075835f71de"
+    },
+    "formulation.json": {
+      "path": "research/patient_outcomes/formulation.json",
+      "sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+    }
+  }
+}

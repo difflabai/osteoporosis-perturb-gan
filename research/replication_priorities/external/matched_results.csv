@@ -1,0 +1,19 @@
+method,province,group,observed_excess_per_1000,projected_excess_per_1000,absolute_error_per_1000
+anchor,British Columbia,women,3.81170192,4.94684886,1.13514694
+anchor,Ontario,women,0.283819697,12.4468847,12.163065
+anchor,Ontario,men,-1.12283854,12.1554004,13.2782389
+no_effect,British Columbia,women,3.81170192,0,3.81170192
+no_effect,Ontario,women,0.283819697,0,0.283819697
+no_effect,Ontario,men,-1.12283854,0,1.12283854
+gaussian,British Columbia,women,3.81170192,-0.626672935,4.43837486
+gaussian,Ontario,women,0.283819697,-1.57678676,1.86060646
+gaussian,Ontario,men,-1.12283854,-1.53986116,0.417022626
+empirical,British Columbia,women,3.81170192,-0.746004803,4.55770673
+empirical,Ontario,women,0.283819697,-1.87704053,2.16086022
+empirical,Ontario,men,-1.12283854,-1.83308351,0.710244974
+primary,British Columbia,women,3.81170192,-0.745865915,4.55756784
+primary,Ontario,women,0.283819697,-1.87669107,2.16051076
+primary,Ontario,men,-1.12283854,-1.83274223,0.709903698
+challenger,British Columbia,women,3.81170192,-0.745865915,4.55756784
+challenger,Ontario,women,0.283819697,-1.87669107,2.16051076
+challenger,Ontario,men,-1.12283854,-1.83274223,0.709903698

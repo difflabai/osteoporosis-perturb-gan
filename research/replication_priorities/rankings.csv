@@ -1,0 +1,385 @@
+margin,target,method,se_multiplier,drug,score,best_rank,worst_rank
+0,effect,same drug,,Alendronate,0.70992113083,1,1
+0,effect,same drug,,Ibandronate,0.532919060967,2,2
+0,effect,same drug,,Risedronate,0.219455778235,4,4
+0,effect,same drug,,Zoledronate,0.52971254142,3,3
+0,confirmation probability,same drug,0.5,Alendronate,0.803882502183492,2,2
+0,confirmation probability,same drug,0.5,Ibandronate,0.615043520119612,3,3
+0,confirmation probability,same drug,0.5,Risedronate,0.357366859914491,4,4
+0,confirmation probability,same drug,0.5,Zoledronate,0.968229156687035,1,1
+0,confirmation probability,same drug,1.0,Alendronate,0.493392431826113,2,2
+0,confirmation probability,same drug,1.0,Ibandronate,0.322141331728186,3,3
+0,confirmation probability,same drug,1.0,Risedronate,0.163072147038971,4,4
+0,confirmation probability,same drug,1.0,Zoledronate,0.780492142891167,1,1
+0,confirmation probability,same drug,2.0,Alendronate,0.187539934338931,2,2
+0,confirmation probability,same drug,2.0,Ibandronate,0.121294620906858,3,3
+0,confirmation probability,same drug,2.0,Risedronate,0.0671268165889496,4,4
+0,confirmation probability,same drug,2.0,Zoledronate,0.349343761927304,1,1
+0,effect,zero,,Alendronate,0.0,1,4
+0,effect,zero,,Ibandronate,0.0,1,4
+0,effect,zero,,Risedronate,0.0,1,4
+0,effect,zero,,Zoledronate,0.0,1,4
+0,confirmation probability,zero,0.5,Alendronate,0.025,1,4
+0,confirmation probability,zero,0.5,Ibandronate,0.025,1,4
+0,confirmation probability,zero,0.5,Risedronate,0.025,1,4
+0,confirmation probability,zero,0.5,Zoledronate,0.025,1,4
+0,confirmation probability,zero,1.0,Alendronate,0.025,1,4
+0,confirmation probability,zero,1.0,Ibandronate,0.025,1,4
+0,confirmation probability,zero,1.0,Risedronate,0.025,1,4
+0,confirmation probability,zero,1.0,Zoledronate,0.025,1,4
+0,confirmation probability,zero,2.0,Alendronate,0.025,1,4
+0,confirmation probability,zero,2.0,Ibandronate,0.025,1,4
+0,confirmation probability,zero,2.0,Risedronate,0.025,1,4
+0,confirmation probability,zero,2.0,Zoledronate,0.025,1,4
+0,effect,Gaussian,,Alendronate,0.482280494386,4,4
+0,effect,Gaussian,,Ibandronate,0.498941722317,3,3
+0,effect,Gaussian,,Risedronate,0.565878269001,1,1
+0,effect,Gaussian,,Zoledronate,0.515854948108,2,2
+0,confirmation probability,Gaussian,0.5,Alendronate,0.692672252565463,3,3
+0,confirmation probability,Gaussian,0.5,Ibandronate,0.63226843463163,4,4
+0,confirmation probability,Gaussian,0.5,Risedronate,0.809404637075552,2,2
+0,confirmation probability,Gaussian,0.5,Zoledronate,0.98109234327423,1,1
+0,confirmation probability,Gaussian,1.0,Alendronate,0.277719290832168,3,3
+0,confirmation probability,Gaussian,1.0,Ibandronate,0.256777090874297,4,4
+0,confirmation probability,Gaussian,1.0,Risedronate,0.318760867239384,2,2
+0,confirmation probability,Gaussian,1.0,Zoledronate,0.783630051366148,1,1
+0,confirmation probability,Gaussian,2.0,Alendronate,0.101749160234788,3,3
+0,confirmation probability,Gaussian,2.0,Ibandronate,0.0959829252869754,4,4
+0,confirmation probability,Gaussian,2.0,Risedronate,0.112526240433917,2,2
+0,confirmation probability,Gaussian,2.0,Zoledronate,0.330908469095395,1,1
+0,effect,empirical,,Alendronate,0.472992496371,4,4
+0,effect,empirical,,Ibandronate,0.50451688402,3,3
+0,effect,empirical,,Risedronate,0.573332767369,1,1
+0,effect,empirical,,Zoledronate,0.555270937006,2,2
+0,confirmation probability,empirical,0.5,Alendronate,0.713234940158407,3,3
+0,confirmation probability,empirical,0.5,Ibandronate,0.651965627659415,4,4
+0,confirmation probability,empirical,0.5,Risedronate,0.829710526674353,2,2
+0,confirmation probability,empirical,0.5,Zoledronate,0.967860748187797,1,1
+0,confirmation probability,empirical,1.0,Alendronate,0.264019189417684,3,3
+0,confirmation probability,empirical,1.0,Ibandronate,0.259311917318125,4,4
+0,confirmation probability,empirical,1.0,Risedronate,0.322867080140582,2,2
+0,confirmation probability,empirical,1.0,Zoledronate,0.834627158563203,1,1
+0,confirmation probability,empirical,2.0,Alendronate,0.097145744198076,3,3
+0,confirmation probability,empirical,2.0,Ibandronate,0.0958531658207934,4,4
+0,confirmation probability,empirical,2.0,Risedronate,0.113582005013204,2,2
+0,confirmation probability,empirical,2.0,Zoledronate,0.373250255993256,1,1
+0,effect,primary,,Alendronate,0.472989291114,4,4
+0,effect,primary,,Ibandronate,0.504510448201,3,3
+0,effect,primary,,Risedronate,0.573309911973,1,1
+0,effect,primary,,Zoledronate,0.555353192165,2,2
+0,confirmation probability,primary,0.5,Alendronate,0.713236868411466,3,3
+0,confirmation probability,primary,0.5,Ibandronate,0.652021820283622,4,4
+0,confirmation probability,primary,0.5,Risedronate,0.829723013080369,2,2
+0,confirmation probability,primary,0.5,Zoledronate,0.967860205764048,1,1
+0,confirmation probability,primary,1.0,Alendronate,0.264024533824884,3,3
+0,confirmation probability,primary,1.0,Ibandronate,0.259256890784405,4,4
+0,confirmation probability,primary,1.0,Risedronate,0.322840358025147,2,2
+0,confirmation probability,primary,1.0,Zoledronate,0.83470510424931,1,1
+0,confirmation probability,primary,2.0,Alendronate,0.0971467061349907,3,3
+0,confirmation probability,primary,2.0,Ibandronate,0.0958387085585721,4,4
+0,confirmation probability,primary,2.0,Risedronate,0.113573414579083,2,2
+0,confirmation probability,primary,2.0,Zoledronate,0.373340027528919,1,1
+0,effect,challenger,,Alendronate,0.472989291114,4,4
+0,effect,challenger,,Ibandronate,0.504510448201,3,3
+0,effect,challenger,,Risedronate,0.573309911973,1,1
+0,effect,challenger,,Zoledronate,0.555353192165,2,2
+0,confirmation probability,challenger,0.5,Alendronate,0.713236868411466,3,3
+0,confirmation probability,challenger,0.5,Ibandronate,0.652021820283622,4,4
+0,confirmation probability,challenger,0.5,Risedronate,0.829723013080369,2,2
+0,confirmation probability,challenger,0.5,Zoledronate,0.967860205764048,1,1
+0,confirmation probability,challenger,1.0,Alendronate,0.264024533824884,3,3
+0,confirmation probability,challenger,1.0,Ibandronate,0.259256890784405,4,4
+0,confirmation probability,challenger,1.0,Risedronate,0.322840358025147,2,2
+0,confirmation probability,challenger,1.0,Zoledronate,0.83470510424931,1,1
+0,confirmation probability,challenger,2.0,Alendronate,0.0971467061349907,3,3
+0,confirmation probability,challenger,2.0,Ibandronate,0.0958387085585721,4,4
+0,confirmation probability,challenger,2.0,Risedronate,0.113573414579083,2,2
+0,confirmation probability,challenger,2.0,Zoledronate,0.373340027528919,1,1
+0.1,effect,same drug,,Alendronate,0.70992113083,1,1
+0.1,effect,same drug,,Ibandronate,0.532919060967,2,2
+0.1,effect,same drug,,Risedronate,0.219455778235,4,4
+0.1,effect,same drug,,Zoledronate,0.52971254142,3,3
+0.1,confirmation probability,same drug,0.5,Alendronate,0.725249638626509,2,2
+0.1,confirmation probability,same drug,0.5,Ibandronate,0.52446769452004,3,3
+0.1,confirmation probability,same drug,0.5,Risedronate,0.27065124068645,4,4
+0.1,confirmation probability,same drug,0.5,Zoledronate,0.90524038394692,1,1
+0.1,confirmation probability,same drug,1.0,Alendronate,0.413017573118178,2,2
+0.1,confirmation probability,same drug,1.0,Ibandronate,0.25964678360971,3,3
+0.1,confirmation probability,same drug,1.0,Risedronate,0.119824023932445,4,4
+0.1,confirmation probability,same drug,1.0,Zoledronate,0.634681113541255,1,1
+0.1,confirmation probability,same drug,2.0,Alendronate,0.154926725355239,2,2
+0.1,confirmation probability,same drug,2.0,Ibandronate,0.0995536846731995,3,3
+0.1,confirmation probability,same drug,2.0,Risedronate,0.0525940060079536,4,4
+0.1,confirmation probability,same drug,2.0,Zoledronate,0.255017731749137,1,1
+0.1,effect,zero,,Alendronate,0.0,1,4
+0.1,effect,zero,,Ibandronate,0.0,1,4
+0.1,effect,zero,,Risedronate,0.0,1,4
+0.1,effect,zero,,Zoledronate,0.0,1,4
+0.1,confirmation probability,zero,0.5,Alendronate,0.00562599767060397,3,3
+0.1,confirmation probability,zero,0.5,Ibandronate,0.00662902482781141,1,1
+0.1,confirmation probability,zero,0.5,Risedronate,0.00606125864405131,2,2
+0.1,confirmation probability,zero,0.5,Zoledronate,0.000749189632902744,4,4
+0.1,confirmation probability,zero,1.0,Alendronate,0.0123082305155481,3,3
+0.1,confirmation probability,zero,1.0,Ibandronate,0.0132650562017396,1,1
+0.1,confirmation probability,zero,1.0,Risedronate,0.0127329578466879,2,2
+0.1,confirmation probability,zero,1.0,Zoledronate,0.00512202589125575,4,4
+0.1,confirmation probability,zero,2.0,Alendronate,0.0177037768978617,3,3
+0.1,confirmation probability,zero,2.0,Ibandronate,0.0183465110723392,1,1
+0.1,confirmation probability,zero,2.0,Risedronate,0.0179918128452038,2,2
+0.1,confirmation probability,zero,2.0,Zoledronate,0.011795600072524,4,4
+0.1,effect,Gaussian,,Alendronate,0.482280494386,4,4
+0.1,effect,Gaussian,,Ibandronate,0.498941722317,3,3
+0.1,effect,Gaussian,,Risedronate,0.565878269001,1,1
+0.1,effect,Gaussian,,Zoledronate,0.515854948108,2,2
+0.1,confirmation probability,Gaussian,0.5,Alendronate,0.528814750026753,3,3
+0.1,confirmation probability,Gaussian,0.5,Ibandronate,0.491860368049682,4,4
+0.1,confirmation probability,Gaussian,0.5,Risedronate,0.65125350575926,2,2
+0.1,confirmation probability,Gaussian,0.5,Zoledronate,0.925664693338611,1,1
+0.1,confirmation probability,Gaussian,1.0,Alendronate,0.19693709176789,3,3
+0.1,confirmation probability,Gaussian,1.0,Ibandronate,0.188729224719421,4,4
+0.1,confirmation probability,Gaussian,1.0,Risedronate,0.230657855971975,2,2
+0.1,confirmation probability,Gaussian,1.0,Zoledronate,0.623511791075601,1,1
+0.1,confirmation probability,Gaussian,2.0,Alendronate,0.0789777487040422,3,3
+0.1,confirmation probability,Gaussian,2.0,Ibandronate,0.0763827827108572,4,4
+0.1,confirmation probability,Gaussian,2.0,Risedronate,0.0886343870229523,2,2
+0.1,confirmation probability,Gaussian,2.0,Zoledronate,0.236235752730123,1,1
+0.1,effect,empirical,,Alendronate,0.472992496371,4,4
+0.1,effect,empirical,,Ibandronate,0.50451688402,3,3
+0.1,effect,empirical,,Risedronate,0.573332767369,1,1
+0.1,effect,empirical,,Zoledronate,0.555270937006,2,2
+0.1,confirmation probability,empirical,0.5,Alendronate,0.538888593719513,3,3
+0.1,confirmation probability,empirical,0.5,Ibandronate,0.518151156471641,4,4
+0.1,confirmation probability,empirical,0.5,Risedronate,0.667815109158892,2,2
+0.1,confirmation probability,empirical,0.5,Zoledronate,0.915430473917169,1,1
+0.1,confirmation probability,empirical,1.0,Alendronate,0.181977177612895,4,4
+0.1,confirmation probability,empirical,1.0,Ibandronate,0.189012288953463,3,3
+0.1,confirmation probability,empirical,1.0,Risedronate,0.233220911184621,2,2
+0.1,confirmation probability,empirical,1.0,Zoledronate,0.70524208443248,1,1
+0.1,confirmation probability,empirical,2.0,Alendronate,0.0749041459613312,4,4
+0.1,confirmation probability,empirical,2.0,Ibandronate,0.0761201347931917,3,3
+0.1,confirmation probability,empirical,2.0,Risedronate,0.0894557570896246,2,2
+0.1,confirmation probability,empirical,2.0,Zoledronate,0.271905711222547,1,1
+0.1,effect,primary,,Alendronate,0.472989291114,4,4
+0.1,effect,primary,,Ibandronate,0.504510448201,3,3
+0.1,effect,primary,,Risedronate,0.573309911973,1,1
+0.1,effect,primary,,Zoledronate,0.555353192165,2,2
+0.1,confirmation probability,primary,0.5,Alendronate,0.538906889304217,3,3
+0.1,confirmation probability,primary,0.5,Ibandronate,0.518114923896961,4,4
+0.1,confirmation probability,primary,0.5,Risedronate,0.667815529473629,2,2
+0.1,confirmation probability,primary,0.5,Zoledronate,0.915412154432465,1,1
+0.1,confirmation probability,primary,1.0,Alendronate,0.181982404054302,4,4
+0.1,confirmation probability,primary,1.0,Ibandronate,0.188954465660503,3,3
+0.1,confirmation probability,primary,1.0,Risedronate,0.233193574774513,2,2
+0.1,confirmation probability,primary,1.0,Zoledronate,0.705386137219433,1,1
+0.1,confirmation probability,primary,2.0,Alendronate,0.0749050287415607,4,4
+0.1,confirmation probability,primary,2.0,Ibandronate,0.0761070376944442,3,3
+0.1,confirmation probability,primary,2.0,Risedronate,0.0894482218893656,2,2
+0.1,confirmation probability,primary,2.0,Zoledronate,0.271984480954384,1,1
+0.1,effect,challenger,,Alendronate,0.472989291114,4,4
+0.1,effect,challenger,,Ibandronate,0.504510448201,3,3
+0.1,effect,challenger,,Risedronate,0.573309911973,1,1
+0.1,effect,challenger,,Zoledronate,0.555353192165,2,2
+0.1,confirmation probability,challenger,0.5,Alendronate,0.538906889304217,3,3
+0.1,confirmation probability,challenger,0.5,Ibandronate,0.518114923896961,4,4
+0.1,confirmation probability,challenger,0.5,Risedronate,0.667815529473629,2,2
+0.1,confirmation probability,challenger,0.5,Zoledronate,0.915412154432465,1,1
+0.1,confirmation probability,challenger,1.0,Alendronate,0.181982404054302,4,4
+0.1,confirmation probability,challenger,1.0,Ibandronate,0.188954465660503,3,3
+0.1,confirmation probability,challenger,1.0,Risedronate,0.233193574774513,2,2
+0.1,confirmation probability,challenger,1.0,Zoledronate,0.705386137219433,1,1
+0.1,confirmation probability,challenger,2.0,Alendronate,0.0749050287415607,4,4
+0.1,confirmation probability,challenger,2.0,Ibandronate,0.0761070376944442,3,3
+0.1,confirmation probability,challenger,2.0,Risedronate,0.0894482218893656,2,2
+0.1,confirmation probability,challenger,2.0,Zoledronate,0.271984480954384,1,1
+0.2,effect,same drug,,Alendronate,0.70992113083,1,1
+0.2,effect,same drug,,Ibandronate,0.532919060967,2,2
+0.2,effect,same drug,,Risedronate,0.219455778235,4,4
+0.2,effect,same drug,,Zoledronate,0.52971254142,3,3
+0.2,confirmation probability,same drug,0.5,Alendronate,0.62215165764728,2,2
+0.2,confirmation probability,same drug,0.5,Ibandronate,0.421914175849925,3,3
+0.2,confirmation probability,same drug,0.5,Risedronate,0.188048720348199,4,4
+0.2,confirmation probability,same drug,0.5,Zoledronate,0.759456766897746,1,1
+0.2,confirmation probability,same drug,1.0,Alendronate,0.327445928931047,2,2
+0.2,confirmation probability,same drug,1.0,Ibandronate,0.198025997499666,3,3
+0.2,confirmation probability,same drug,1.0,Risedronate,0.0818563820697696,4,4
+0.2,confirmation probability,same drug,1.0,Zoledronate,0.445929877585806,1,1
+0.2,confirmation probability,same drug,2.0,Alendronate,0.123184187799359,2,2
+0.2,confirmation probability,same drug,2.0,Ibandronate,0.0787862224839052,3,3
+0.2,confirmation probability,same drug,2.0,Risedronate,0.0394300487065182,4,4
+0.2,confirmation probability,same drug,2.0,Zoledronate,0.167897817530181,1,1
+0.2,effect,zero,,Alendronate,0.0,1,4
+0.2,effect,zero,,Ibandronate,0.0,1,4
+0.2,effect,zero,,Risedronate,0.0,1,4
+0.2,effect,zero,,Zoledronate,0.0,1,4
+0.2,confirmation probability,zero,0.5,Alendronate,0.000743121032937701,3,3
+0.2,confirmation probability,zero,0.5,Ibandronate,0.00112721096444487,1,1
+0.2,confirmation probability,zero,0.5,Risedronate,0.000898643480757121,2,2
+0.2,confirmation probability,zero,0.5,Zoledronate,2.90361565625365e-06,4,4
+0.2,confirmation probability,zero,1.0,Alendronate,0.00510462474840573,3,3
+0.2,confirmation probability,zero,1.0,Ibandronate,0.00608411171163212,1,1
+0.2,confirmation probability,zero,1.0,Risedronate,0.00552839864490254,2,2
+0.2,confirmation probability,zero,1.0,Zoledronate,0.000583907846654397,4,4
+0.2,confirmation probability,zero,2.0,Alendronate,0.0117774623415209,3,3
+0.2,confirmation probability,zero,2.0,Ibandronate,0.0127548358770802,1,1
+0.2,confirmation probability,zero,2.0,Risedronate,0.0122107898227679,2,2
+0.2,confirmation probability,zero,2.0,Zoledronate,0.00461662065647587,4,4
+0.2,effect,Gaussian,,Alendronate,0.482280494386,4,4
+0.2,effect,Gaussian,,Ibandronate,0.498941722317,3,3
+0.2,effect,Gaussian,,Risedronate,0.565878269001,1,1
+0.2,effect,Gaussian,,Zoledronate,0.515854948108,2,2
+0.2,confirmation probability,Gaussian,0.5,Alendronate,0.341015884814688,3,3
+0.2,confirmation probability,Gaussian,0.5,Ibandronate,0.336907380091543,4,4
+0.2,confirmation probability,Gaussian,0.5,Risedronate,0.438130778372365,2,2
+0.2,confirmation probability,Gaussian,0.5,Zoledronate,0.769453290304694,1,1
+0.2,confirmation probability,Gaussian,1.0,Alendronate,0.125773107974004,4,4
+0.2,confirmation probability,Gaussian,1.0,Ibandronate,0.12737308127635,3,3
+0.2,confirmation probability,Gaussian,1.0,Risedronate,0.150684268849603,2,2
+0.2,confirmation probability,Gaussian,1.0,Zoledronate,0.416651014737116,1,1
+0.2,confirmation probability,Gaussian,2.0,Alendronate,0.0583402003503104,3,3
+0.2,confirmation probability,Gaussian,2.0,Ibandronate,0.0582518231423381,4,4
+0.2,confirmation probability,Gaussian,2.0,Risedronate,0.0666443435839436,2,2
+0.2,confirmation probability,Gaussian,2.0,Zoledronate,0.150881706993218,1,1
+0.2,effect,empirical,,Alendronate,0.472992496371,4,4
+0.2,effect,empirical,,Ibandronate,0.50451688402,3,3
+0.2,effect,empirical,,Risedronate,0.573332767369,1,1
+0.2,effect,empirical,,Zoledronate,0.555270937006,2,2
+0.2,confirmation probability,empirical,0.5,Alendronate,0.321726685982035,4,4
+0.2,confirmation probability,empirical,0.5,Ibandronate,0.357037619424431,3,3
+0.2,confirmation probability,empirical,0.5,Risedronate,0.44492533447001,2,2
+0.2,confirmation probability,empirical,0.5,Zoledronate,0.859461005760428,1,1
+0.2,confirmation probability,empirical,1.0,Alendronate,0.111476987635918,4,4
+0.2,confirmation probability,empirical,1.0,Ibandronate,0.12567613894656,3,3
+0.2,confirmation probability,empirical,1.0,Risedronate,0.151910140113202,2,2
+0.2,confirmation probability,empirical,1.0,Zoledronate,0.50594129436119,1,1
+0.2,confirmation probability,empirical,2.0,Alendronate,0.0548826908977469,4,4
+0.2,confirmation probability,empirical,2.0,Ibandronate,0.0578935402927605,3,3
+0.2,confirmation probability,empirical,2.0,Risedronate,0.0672476945932047,2,2
+0.2,confirmation probability,empirical,2.0,Zoledronate,0.177246787464686,1,1
+0.2,effect,primary,,Alendronate,0.472989291114,4,4
+0.2,effect,primary,,Ibandronate,0.504510448201,3,3
+0.2,effect,primary,,Risedronate,0.573309911973,1,1
+0.2,effect,primary,,Zoledronate,0.555353192165,2,2
+0.2,confirmation probability,primary,0.5,Alendronate,0.32174711310993,4,4
+0.2,confirmation probability,primary,0.5,Ibandronate,0.356910203760261,3,3
+0.2,confirmation probability,primary,0.5,Risedronate,0.444892791840974,2,2
+0.2,confirmation probability,primary,0.5,Zoledronate,0.85952215106687,1,1
+0.2,confirmation probability,primary,1.0,Alendronate,0.1114812519869,4,4
+0.2,confirmation probability,primary,1.0,Ibandronate,0.125622608557453,3,3
+0.2,confirmation probability,primary,1.0,Risedronate,0.151884948484336,2,2
+0.2,confirmation probability,primary,1.0,Zoledronate,0.506122337238154,1,1
+0.2,confirmation probability,primary,2.0,Alendronate,0.0548834582346934,4,4
+0.2,confirmation probability,primary,2.0,Ibandronate,0.0578821195263531,3,3
+0.2,confirmation probability,primary,2.0,Risedronate,0.0672413364969236,2,2
+0.2,confirmation probability,primary,2.0,Zoledronate,0.177308057102568,1,1
+0.2,effect,challenger,,Alendronate,0.472989291114,4,4
+0.2,effect,challenger,,Ibandronate,0.504510448201,3,3
+0.2,effect,challenger,,Risedronate,0.573309911973,1,1
+0.2,effect,challenger,,Zoledronate,0.555353192165,2,2
+0.2,confirmation probability,challenger,0.5,Alendronate,0.32174711310993,4,4
+0.2,confirmation probability,challenger,0.5,Ibandronate,0.356910203760261,3,3
+0.2,confirmation probability,challenger,0.5,Risedronate,0.444892791840974,2,2
+0.2,confirmation probability,challenger,0.5,Zoledronate,0.85952215106687,1,1
+0.2,confirmation probability,challenger,1.0,Alendronate,0.1114812519869,4,4
+0.2,confirmation probability,challenger,1.0,Ibandronate,0.125622608557453,3,3
+0.2,confirmation probability,challenger,1.0,Risedronate,0.151884948484336,2,2
+0.2,confirmation probability,challenger,1.0,Zoledronate,0.506122337238154,1,1
+0.2,confirmation probability,challenger,2.0,Alendronate,0.0548834582346934,4,4
+0.2,confirmation probability,challenger,2.0,Ibandronate,0.0578821195263531,3,3
+0.2,confirmation probability,challenger,2.0,Risedronate,0.0672413364969236,2,2
+0.2,confirmation probability,challenger,2.0,Zoledronate,0.177308057102568,1,1
+0.3,effect,same drug,,Alendronate,0.70992113083,1,1
+0.3,effect,same drug,,Ibandronate,0.532919060967,2,2
+0.3,effect,same drug,,Risedronate,0.219455778235,4,4
+0.3,effect,same drug,,Zoledronate,0.52971254142,3,3
+0.3,confirmation probability,same drug,0.5,Alendronate,0.494152326012885,2,2
+0.3,confirmation probability,same drug,0.5,Ibandronate,0.312097578699095,3,3
+0.3,confirmation probability,same drug,0.5,Risedronate,0.115839311205021,4,4
+0.3,confirmation probability,same drug,0.5,Zoledronate,0.506338997389168,1,1
+0.3,confirmation probability,same drug,1.0,Alendronate,0.240548134348224,2,2
+0.3,confirmation probability,same drug,1.0,Ibandronate,0.140012654507153,3,3
+0.3,confirmation probability,same drug,1.0,Risedronate,0.0506577508514907,4,4
+0.3,confirmation probability,same drug,1.0,Zoledronate,0.24812889496789,1,1
+0.3,confirmation probability,same drug,2.0,Alendronate,0.0930652551247731,2,2
+0.3,confirmation probability,same drug,2.0,Ibandronate,0.0594106054111128,3,3
+0.3,confirmation probability,same drug,2.0,Risedronate,0.0278863955906726,4,4
+0.3,confirmation probability,same drug,2.0,Zoledronate,0.0956337456650325,1,1
+0.3,effect,zero,,Alendronate,0.0,1,4
+0.3,effect,zero,,Ibandronate,0.0,1,4
+0.3,effect,zero,,Risedronate,0.0,1,4
+0.3,effect,zero,,Zoledronate,0.0,1,4
+0.3,confirmation probability,zero,0.5,Alendronate,4.69460673318875e-05,3,3
+0.3,confirmation probability,zero,0.5,Ibandronate,0.000103847417046796,1,1
+0.3,confirmation probability,zero,0.5,Risedronate,6.75125987174119e-05,2,2
+0.3,confirmation probability,zero,0.5,Zoledronate,6.26958435487928e-10,4,4
+0.3,confirmation probability,zero,1.0,Alendronate,0.00167900418023138,3,3
+0.3,confirmation probability,zero,1.0,Ibandronate,0.00229332042603408,1,1
+0.3,confirmation probability,zero,1.0,Risedronate,0.00193519934715678,2,2
+0.3,confirmation probability,zero,1.0,Zoledronate,2.95246082280359e-05,4,4
+0.3,confirmation probability,zero,2.0,Alendronate,0.00721379708786415,3,3
+0.3,confirmation probability,zero,2.0,Ibandronate,0.00825729357128765,1,1
+0.3,confirmation probability,zero,2.0,Risedronate,0.00767002202723763,2,2
+0.3,confirmation probability,zero,2.0,Zoledronate,0.0014028023451631,4,4
+0.3,effect,Gaussian,,Alendronate,0.482280494386,4,4
+0.3,effect,Gaussian,,Ibandronate,0.498941722317,3,3
+0.3,effect,Gaussian,,Risedronate,0.565878269001,1,1
+0.3,effect,Gaussian,,Zoledronate,0.515854948108,2,2
+0.3,confirmation probability,Gaussian,0.5,Alendronate,0.169505960140036,4,4
+0.3,confirmation probability,Gaussian,0.5,Ibandronate,0.190791468333436,3,3
+0.3,confirmation probability,Gaussian,0.5,Risedronate,0.219785125541153,2,2
+0.3,confirmation probability,Gaussian,0.5,Zoledronate,0.474204617667935,1,1
+0.3,confirmation probability,Gaussian,1.0,Alendronate,0.0694500517364663,4,4
+0.3,confirmation probability,Gaussian,1.0,Ibandronate,0.076433882007592,3,3
+0.3,confirmation probability,Gaussian,1.0,Risedronate,0.0853417418267226,2,2
+0.3,confirmation probability,Gaussian,1.0,Zoledronate,0.21015749199715,1,1
+0.3,confirmation probability,Gaussian,2.0,Alendronate,0.0403433057056027,4,4
+0.3,confirmation probability,Gaussian,2.0,Ibandronate,0.0419852481952834,3,3
+0.3,confirmation probability,Gaussian,2.0,Risedronate,0.0471012318560953,2,2
+0.3,confirmation probability,Gaussian,2.0,Zoledronate,0.0824369285665993,1,1
+0.3,effect,empirical,,Alendronate,0.472992496371,4,4
+0.3,effect,empirical,,Ibandronate,0.50451688402,3,3
+0.3,effect,empirical,,Risedronate,0.573332767369,1,1
+0.3,effect,empirical,,Zoledronate,0.555270937006,2,2
+0.3,confirmation probability,empirical,0.5,Alendronate,0.128217230937481,4,4
+0.3,confirmation probability,empirical,0.5,Ibandronate,0.192001759138428,3,3
+0.3,confirmation probability,empirical,0.5,Risedronate,0.218533819641632,2,2
+0.3,confirmation probability,empirical,0.5,Zoledronate,0.617319242357511,1,1
+0.3,confirmation probability,empirical,1.0,Alendronate,0.0578970562200723,4,4
+0.3,confirmation probability,empirical,1.0,Ibandronate,0.0735093752304224,3,3
+0.3,confirmation probability,empirical,1.0,Risedronate,0.085644434705689,2,2
+0.3,confirmation probability,empirical,1.0,Zoledronate,0.270379982254144,1,1
+0.3,confirmation probability,empirical,2.0,Alendronate,0.0375694823496585,4,4
+0.3,confirmation probability,empirical,2.0,Ibandronate,0.0415763058233651,3,3
+0.3,confirmation probability,empirical,2.0,Risedronate,0.0475111235047105,2,2
+0.3,confirmation probability,empirical,2.0,Zoledronate,0.0986712221652368,1,1
+0.3,effect,primary,,Alendronate,0.472989291114,4,4
+0.3,effect,primary,,Ibandronate,0.504510448201,3,3
+0.3,effect,primary,,Risedronate,0.573309911973,1,1
+0.3,effect,primary,,Zoledronate,0.555353192165,2,2
+0.3,confirmation probability,primary,0.5,Alendronate,0.128228417621011,4,4
+0.3,confirmation probability,primary,0.5,Ibandronate,0.191838143330993,3,3
+0.3,confirmation probability,primary,0.5,Risedronate,0.218468804942628,2,2
+0.3,confirmation probability,primary,0.5,Zoledronate,0.617660846240703,1,1
+0.3,confirmation probability,primary,1.0,Alendronate,0.0578998785312539,4,4
+0.3,confirmation probability,primary,1.0,Ibandronate,0.0734667555557231,3,3
+0.3,confirmation probability,primary,1.0,Risedronate,0.0856242907027431,2,2
+0.3,confirmation probability,primary,1.0,Zoledronate,0.270520889738752,1,1
+0.3,confirmation probability,primary,2.0,Alendronate,0.0375701048739591,4,4
+0.3,confirmation probability,primary,2.0,Ibandronate,0.041566839137567,3,3
+0.3,confirmation probability,primary,2.0,Risedronate,0.0475060325814859,2,2
+0.3,confirmation probability,primary,2.0,Zoledronate,0.0987115643983676,1,1
+0.3,effect,challenger,,Alendronate,0.472989291114,4,4
+0.3,effect,challenger,,Ibandronate,0.504510448201,3,3
+0.3,effect,challenger,,Risedronate,0.573309911973,1,1
+0.3,effect,challenger,,Zoledronate,0.555353192165,2,2
+0.3,confirmation probability,challenger,0.5,Alendronate,0.128228417621011,4,4
+0.3,confirmation probability,challenger,0.5,Ibandronate,0.191838143330993,3,3
+0.3,confirmation probability,challenger,0.5,Risedronate,0.218468804942628,2,2
+0.3,confirmation probability,challenger,0.5,Zoledronate,0.617660846240703,1,1
+0.3,confirmation probability,challenger,1.0,Alendronate,0.0578998785312539,4,4
+0.3,confirmation probability,challenger,1.0,Ibandronate,0.0734667555557231,3,3
+0.3,confirmation probability,challenger,1.0,Risedronate,0.0856242907027431,2,2
+0.3,confirmation probability,challenger,1.0,Zoledronate,0.270520889738752,1,1
+0.3,confirmation probability,challenger,2.0,Alendronate,0.0375701048739591,4,4
+0.3,confirmation probability,challenger,2.0,Ibandronate,0.041566839137567,3,3
+0.3,confirmation probability,challenger,2.0,Risedronate,0.0475060325814859,2,2
+0.3,confirmation probability,challenger,2.0,Zoledronate,0.0987115643983676,1,1
