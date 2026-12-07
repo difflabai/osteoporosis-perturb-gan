@@ -26,8 +26,8 @@ def arms(path):
     return [keyed[a] for a in ARMS]
 
 
-def forecasts():
-    source = arms(HERE / "development.csv")
+def forecasts(folder=HERE):
+    source = arms(folder / "development.csv")
     total = [int(r["total"]) for r in source]
     events = [int(r["events"]) for r in source]
     baseline = [e / n for e, n in zip(events, total, strict=True)]
@@ -41,7 +41,7 @@ def forecasts():
         ("ordinary", "enriched"), ("primary", "challenger")
     ):
         members = [
-            arms(HERE / f"{sampling}_{setting}_{seed}.csv") for seed in (22, 251)
+            arms(folder / f"{sampling}_{setting}_{seed}.csv") for seed in (22, 251)
         ]
         for scale in ("positive", "continuous"):
             pairs = [[float(r[scale + "_risk"]) for r in rows] for rows in members]

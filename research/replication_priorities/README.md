@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[Does fracture case management improve medication adherence?](treatment_adherence/README.md)
+
 [Does a fracture liaison case manager get more people onto treatment?](fracture_liaison/README.md)
 
 [How many extra fracture reviews does adding gait require?](participant_decisions/README.md#what-changed-in-an-independent-swedish-cohort)
