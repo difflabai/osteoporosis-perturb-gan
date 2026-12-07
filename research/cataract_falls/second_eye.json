@@ -1,0 +1,17 @@
+{
+  "source": "https://doi.org/10.1093/ageing/afj005",
+  "full_text_copy": "https://www.academia.edu/63326820/Falls_and_health_status_in_elderly_women_following_second_eye_cataract_surgery_a_randomised_controlled_trial",
+  "location": "Pages 68–70, trial profile, fracture paragraph and Table 2. Manually transcribed. About half the participants also took part in the first-eye trial.",
+  "arms": ["routine", "expedited"],
+  "randomized": [119,120],
+  "any_fall": [41,48],
+  "recurrent": [22,22],
+  "people_fractured": [2,5],
+  "fracture_events": [3,5],
+  "hip_fractures": [0,2],
+  "total_falls": 252,
+  "rate_ratio": [0.68,0.39,1.19],
+  "vf14_adjusted_difference": [7.5,5.1,9.9],
+  "activity_adjusted_difference": [0.4,-0.8,1.5],
+  "confidence_adjusted_difference": [3.6,0.9,6.2]
+}

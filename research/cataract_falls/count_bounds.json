@@ -1,0 +1,79 @@
+[
+  {
+    "n": 409,
+    "positive": 133,
+    "range_number_with_at_least": {
+      "2": [
+        35,
+        133
+      ],
+      "3": [
+        3,
+        72
+      ]
+    },
+    "labeled_more_than_two": 62
+  },
+  {
+    "n": 346,
+    "positive": 109,
+    "range_number_with_at_least": {
+      "2": [
+        22,
+        76
+      ],
+      "3": [
+        4,
+        43
+      ]
+    },
+    "labeled_more_than_two": 42
+  },
+  {
+    "n": 188,
+    "positive": 31,
+    "range_number_with_at_least": {
+      "2": [
+        5,
+        7
+      ],
+      "3": [
+        1,
+        2
+      ]
+    },
+    "labeled_more_than_two": 7,
+    "histograms_sample_sd": [
+      [
+        157,
+        24,
+        6,
+        0,
+        1
+      ],
+      [
+        157,
+        26,
+        3,
+        1,
+        1
+      ]
+    ],
+    "histograms_population_sd": [
+      [
+        157,
+        24,
+        6,
+        0,
+        1
+      ],
+      [
+        157,
+        26,
+        3,
+        1,
+        1
+      ]
+    ]
+  }
+]
