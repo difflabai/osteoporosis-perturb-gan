@@ -1,0 +1,247 @@
+{
+  "strata": {
+    "normal": {
+      "n": 1872,
+      "risk_at_36_months": [
+        0.09448,
+        0.04249
+      ],
+      "benefit": 0.051989999999999995,
+      "variance_upper": 0.00020091871357033112,
+      "approximate_95pct_interval": [
+        0.024208334022466096,
+        0.07977166597753389
+      ],
+      "forecasts_trained_in_other_stratum": {
+        "arm_km": {
+          "randomized_arms_by_year": [
+            [
+              0.02835,
+              0.08058,
+              0.09761
+            ],
+            [
+              0.01759,
+              0.03292,
+              0.05908
+            ]
+          ],
+          "benefit": 0.03853,
+          "signed_benefit_error": -0.013459999999999993,
+          "absolute_benefit_error": 0.013459999999999993
+        },
+        "equal_arms": {
+          "randomized_arms_by_year": [
+            [
+              0.02297,
+              0.056749999999999995,
+              0.078345
+            ],
+            [
+              0.02297,
+              0.056749999999999995,
+              0.078345
+            ]
+          ],
+          "benefit": 0.0,
+          "signed_benefit_error": -0.051989999999999995,
+          "absolute_benefit_error": 0.051989999999999995
+        },
+        "primary": {
+          "randomized_arms_by_year": [
+            [
+              0.0159912109375,
+              0.060546875,
+              0.095703125
+            ],
+            [
+              0.0157470703125,
+              0.056396484375,
+              0.095703125
+            ]
+          ],
+          "benefit": 0.0,
+          "signed_benefit_error": -0.051989999999999995,
+          "absolute_benefit_error": 0.051989999999999995
+        },
+        "challenger": {
+          "randomized_arms_by_year": [
+            [
+              0.0159912109375,
+              0.0599365234375,
+              0.0888671875
+            ],
+            [
+              0.0159912109375,
+              0.0589599609375,
+              0.0888671875
+            ]
+          ],
+          "benefit": 0.0,
+          "signed_benefit_error": -0.051989999999999995,
+          "absolute_benefit_error": 0.051989999999999995
+        }
+      }
+    },
+    "lower": {
+      "n": 1548,
+      "risk_at_36_months": [
+        0.09761,
+        0.05908
+      ],
+      "benefit": 0.03853,
+      "variance_upper": 0.0002716413813132379,
+      "approximate_95pct_interval": [
+        0.006226762076979447,
+        0.07083323792302056
+      ],
+      "forecasts_trained_in_other_stratum": {
+        "arm_km": {
+          "randomized_arms_by_year": [
+            [
+              0.02455,
+              0.06584,
+              0.09448
+            ],
+            [
+              0.01438,
+              0.02827,
+              0.04249
+            ]
+          ],
+          "benefit": 0.051989999999999995,
+          "signed_benefit_error": 0.013459999999999993,
+          "absolute_benefit_error": 0.013459999999999993
+        },
+        "equal_arms": {
+          "randomized_arms_by_year": [
+            [
+              0.019465,
+              0.047055,
+              0.06848499999999999
+            ],
+            [
+              0.019465,
+              0.047055,
+              0.06848499999999999
+            ]
+          ],
+          "benefit": 0.0,
+          "signed_benefit_error": -0.03853,
+          "absolute_benefit_error": 0.03853
+        },
+        "primary": {
+          "randomized_arms_by_year": [
+            [
+              0.01611328125,
+              0.0367431640625,
+              0.07763671875
+            ],
+            [
+              0.015869140625,
+              0.031005859375,
+              0.0775146484375
+            ]
+          ],
+          "benefit": 0.0001220703125,
+          "signed_benefit_error": -0.0384079296875,
+          "absolute_benefit_error": 0.0384079296875
+        },
+        "challenger": {
+          "randomized_arms_by_year": [
+            [
+              0.0152587890625,
+              0.0372314453125,
+              0.0772705078125
+            ],
+            [
+              0.0145263671875,
+              0.02978515625,
+              0.07275390625
+            ]
+          ],
+          "benefit": 0.0045166015625,
+          "signed_benefit_error": -0.0340133984375,
+          "absolute_benefit_error": 0.0340133984375
+        }
+      }
+    }
+  },
+  "landmark_brier": {
+    "arm_km": 0.04540444161806044,
+    "equal_arms": 0.04571978907253412,
+    "primary": 0.04586642174614614,
+    "challenger": 0.04581035210442217
+  },
+  "benefit_difference_normal_minus_lower": 0.013459999999999993,
+  "approximate_95pct_interaction_interval": [
+    -0.02914657396222487,
+    0.05606657396222486
+  ],
+  "extra_fractures_per_1000_lower_only_vs_both": {
+    "estimate": 28.457684210526313,
+    "approximate_95pct_interval": [
+      13.250877570191967,
+      43.66449085086066
+    ]
+  },
+  "minimum_benefit_for_model_rule": 0.03,
+  "policies": {
+    "both": {
+      "offer_normal_then_lower": [
+        true,
+        true
+      ],
+      "proportion_offered": 1.0,
+      "expected_first_fractures_per_1000": 49.99915789473684
+    },
+    "lower_only": {
+      "offer_normal_then_lower": [
+        false,
+        true
+      ],
+      "proportion_offered": 0.45263157894736844,
+      "expected_first_fractures_per_1000": 78.45684210526316
+    },
+    "neither": {
+      "offer_normal_then_lower": [
+        false,
+        false
+      ],
+      "proportion_offered": 0.0,
+      "expected_first_fractures_per_1000": 95.89673684210527
+    },
+    "arm_km": {
+      "offer_normal_then_lower": [
+        true,
+        true
+      ],
+      "proportion_offered": 1.0,
+      "expected_first_fractures_per_1000": 49.99915789473684
+    },
+    "equal_arms": {
+      "offer_normal_then_lower": [
+        false,
+        false
+      ],
+      "proportion_offered": 0.0,
+      "expected_first_fractures_per_1000": 95.89673684210527
+    },
+    "primary": {
+      "offer_normal_then_lower": [
+        false,
+        false
+      ],
+      "proportion_offered": 0.0,
+      "expected_first_fractures_per_1000": 95.89673684210527
+    },
+    "challenger": {
+      "offer_normal_then_lower": [
+        false,
+        false
+      ],
+      "proportion_offered": 0.0,
+      "expected_first_fractures_per_1000": 95.89673684210527
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "stratum": "normal",
+  "variant": "primary",
+  "seed": 251,
+  "release": "0.16.2",
+  "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "training_sha256": "722058efb3d3c1863754c888302c80aec5755029d1c83ad331fdeb417072a140",
+  "draws_per_arm": 4096,
+  "draw_counts": [
+    [
+      65,
+      104,
+      142,
+      3785
+    ],
+    [
+      65,
+      66,
+      180,
+      3785
+    ]
+  ],
+  "training_mass_units_per_arm": [
+    [
+      246,
+      413,
+      286,
+      9055
+    ],
+    [
+      144,
+      139,
+      142,
+      9575
+    ]
+  ]
+}

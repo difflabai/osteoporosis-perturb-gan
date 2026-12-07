@@ -63,6 +63,8 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
+During aromatase inhibitor therapy for early breast cancer, women with normal baseline spine bone density had a three-year clinical fracture risk of 4.2% with denosumab and 9.4% with placebo. Limiting consideration to women with lower spine density would miss an estimated 28 preventable first fractures per 1,000 women in the trial population. ParticleGAN missed the treatment difference in both groups. [Fracture risk, clinical selection and harms when stopping](research/aromatase_fractures/README.md)
+
 Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
 
 ## Evidence and reproduction
