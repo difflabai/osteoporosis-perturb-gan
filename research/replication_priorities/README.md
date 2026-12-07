@@ -1,5 +1,7 @@
 # Which fracture outcomes should guide review after a hip fracture?
 
+[How many hip-fracture-free days did yearly zoledronic acid add?](time_before_event/README.md)
+
 [Did extra knee-strength training restore independence with tolerable movement pain?](paired_rehabilitation/README.md)
 
 [How many women avoided both a clinical fracture and a major cardiovascular event?](joint_outcomes/README.md)
