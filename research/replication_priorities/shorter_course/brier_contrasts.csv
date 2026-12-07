@@ -1,0 +1,9 @@
+model,baseline,model_minus_baseline,low,high
+primary,no_difference,0.0035018306,-0.0003010426,0.0063731024
+primary,source_odds_ratio,-0.0000346562,-0.0000484013,-0.0000164516
+primary,half_log_odds_ratio,0.0029171178,0.0007375339,0.0045627623
+primary,source_risk_difference,0.0026056513,0.0007841365,0.0039809440
+challenger,no_difference,0.0056402805,0.0008447843,0.0092610094
+challenger,source_odds_ratio,0.0021037937,0.0011293753,0.0028395058
+challenger,half_log_odds_ratio,0.0050555677,0.0018833608,0.0074506694
+challenger,source_risk_difference,0.0047441012,0.0019299634,0.0068688511
