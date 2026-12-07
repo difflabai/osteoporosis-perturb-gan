@@ -1,0 +1,23 @@
+{
+  "project": "osteo",
+  "title": "Everyday activities one year after hip-fracture treadmill rehabilitation",
+  "population": "Older adults in rehabilitation following hip fracture",
+  "active": "Adaptability treadmill",
+  "control": "Conventional treadmill",
+  "endpoint": "Nottingham Extended Activities of Daily Living at T3 (0–66)",
+  "limit": 66,
+  "margin": 1,
+  "n": [
+    23,
+    24
+  ],
+  "unlinked_deaths": [
+    2,
+    1
+  ],
+  "url": "https://ndownloader.figshare.com/files/7276397",
+  "sha256": "fe76935751c75476c68cb4de19d866a5c33c3aec934839a1943c017f08ecf334",
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5198499/",
+  "data": "https://figshare.com/ndownloader/files/7276397",
+  "description": "Van Ooijen and colleagues randomized 70 people. Compare the two treadmill arms (47 people), which isolates the addition of visually guided adaptability exercises more closely than the usual physiotherapy arm. NEADL_T3 measures function twelve months after the intervention. One point is the recorded scale resolution. Figure 2 documents at least one death after adaptability training and two after conventional treadmill training. Incorporate those counts in the full-arm bounds. The workbook does not link deaths to individual rows."
+}
