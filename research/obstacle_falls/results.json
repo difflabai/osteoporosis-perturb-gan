@@ -1,0 +1,534 @@
+{
+  "clinical": {
+    "all": {
+      "perfect": {
+        "total": 29,
+        "monitored": 24,
+        "fallers": 7,
+        "falls": 16,
+        "person_years": 23.07,
+        "falls_per_person_year": 0.693541395752059,
+        "unknown_annual": 8,
+        "annual_risk_bounds": [
+          0.2413793103448276,
+          0.5172413793103449
+        ]
+      },
+      "missed": {
+        "total": 28,
+        "monitored": 22,
+        "fallers": 11,
+        "falls": 26,
+        "person_years": 21.08,
+        "falls_per_person_year": 1.2333965844402277,
+        "unknown_annual": 10,
+        "annual_risk_bounds": [
+          0.39285714285714285,
+          0.75
+        ]
+      },
+      "unmeasured": {
+        "total": 13,
+        "monitored": 0,
+        "fallers": 0,
+        "falls": 0,
+        "person_years": 0,
+        "falls_per_person_year": null,
+        "unknown_annual": 13,
+        "annual_risk_bounds": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "level_independent": {
+      "perfect": {
+        "total": 25,
+        "monitored": 21,
+        "fallers": 6,
+        "falls": 15,
+        "person_years": 20.07,
+        "falls_per_person_year": 0.7473841554559043,
+        "unknown_annual": 7,
+        "annual_risk_bounds": [
+          0.24,
+          0.52
+        ]
+      },
+      "missed": {
+        "total": 22,
+        "monitored": 19,
+        "fallers": 9,
+        "falls": 17,
+        "person_years": 18.16,
+        "falls_per_person_year": 0.9361233480176211,
+        "unknown_annual": 7,
+        "annual_risk_bounds": [
+          0.4090909090909091,
+          0.7272727272727273
+        ]
+      },
+      "unmeasured": {
+        "total": 0,
+        "monitored": 0,
+        "fallers": 0,
+        "falls": 0,
+        "person_years": 0,
+        "falls_per_person_year": null,
+        "unknown_annual": 0,
+        "annual_risk_bounds": null
+      }
+    },
+    "needs_walking_help": {
+      "perfect": {
+        "total": 4,
+        "monitored": 3,
+        "fallers": 1,
+        "falls": 1,
+        "person_years": 3,
+        "falls_per_person_year": 0.3333333333333333,
+        "unknown_annual": 1,
+        "annual_risk_bounds": [
+          0.25,
+          0.5
+        ]
+      },
+      "missed": {
+        "total": 6,
+        "monitored": 3,
+        "fallers": 2,
+        "falls": 9,
+        "person_years": 2.92,
+        "falls_per_person_year": 3.0821917808219177,
+        "unknown_annual": 3,
+        "annual_risk_bounds": [
+          0.3333333333333333,
+          0.8333333333333334
+        ]
+      },
+      "unmeasured": {
+        "total": 0,
+        "monitored": 0,
+        "fallers": 0,
+        "falls": 0,
+        "person_years": 0,
+        "falls_per_person_year": null,
+        "unknown_annual": 0,
+        "annual_risk_bounds": null
+      }
+    },
+    "full_year": {
+      "perfect": {
+        "total": 19,
+        "monitored": 19,
+        "fallers": 5,
+        "falls": 10,
+        "person_years": 19,
+        "falls_per_person_year": 0.5263157894736842,
+        "unknown_annual": 0,
+        "annual_risk_bounds": [
+          0.2631578947368421,
+          0.2631578947368421
+        ]
+      },
+      "missed": {
+        "total": 16,
+        "monitored": 16,
+        "fallers": 9,
+        "falls": 17,
+        "person_years": 16,
+        "falls_per_person_year": 1.0625,
+        "unknown_annual": 0,
+        "annual_risk_bounds": [
+          0.5625,
+          0.5625
+        ]
+      },
+      "unmeasured": {
+        "total": 0,
+        "monitored": 0,
+        "fallers": 0,
+        "falls": 0,
+        "person_years": 0,
+        "falls_per_person_year": null,
+        "unknown_annual": 0,
+        "annual_risk_bounds": null
+      }
+    }
+  },
+  "pooled": {
+    "pooled": {
+      "scored": 46,
+      "brier": 0.2576904327252902,
+      "assess": 70,
+      "skip": 0,
+      "recorded_fallers_missed": 0,
+      "unresolved_skipped": 0,
+      "annual_risk_upper_95": null
+    },
+    "matched": {
+      "scored": 46,
+      "brier": 0.285032371482653,
+      "assess": 34,
+      "skip": 36,
+      "recorded_fallers_missed": 14,
+      "unresolved_skipped": 12,
+      "annual_risk_upper_95": 0.8408708495320023
+    },
+    "logistic": {
+      "scored": 46,
+      "brier": 0.2652357734422123,
+      "assess": 63,
+      "skip": 7,
+      "recorded_fallers_missed": 3,
+      "unresolved_skipped": 4,
+      "annual_risk_upper_95": 1.0
+    },
+    "primary": {
+      "scored": 46,
+      "brier": 0.26916430728591006,
+      "assess": 40,
+      "skip": 30,
+      "recorded_fallers_missed": 12,
+      "unresolved_skipped": 9,
+      "annual_risk_upper_95": 0.8336740443867883
+    },
+    "challenger": {
+      "scored": 46,
+      "brier": 0.26777265285668167,
+      "assess": 49,
+      "skip": 21,
+      "recorded_fallers_missed": 9,
+      "unresolved_skipped": 8,
+      "annual_risk_upper_95": 0.9321935270631659
+    }
+  },
+  "by_arm": {
+    "conventional": {
+      "pooled": {
+        "scored": 16,
+        "brier": 0.22996878251821018,
+        "assess": 23,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "matched": {
+        "scored": 16,
+        "brier": 0.25732421875,
+        "assess": 14,
+        "skip": 9,
+        "recorded_fallers_missed": 3,
+        "unresolved_skipped": 1,
+        "annual_risk_upper_95": 0.7486323725918227
+      },
+      "logistic": {
+        "scored": 16,
+        "brier": 0.2363845040773783,
+        "assess": 23,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "primary": {
+        "scored": 16,
+        "brier": 0.24332480132579803,
+        "assess": 14,
+        "skip": 9,
+        "recorded_fallers_missed": 3,
+        "unresolved_skipped": 1,
+        "annual_risk_upper_95": 0.7486323725918227
+      },
+      "challenger": {
+        "scored": 16,
+        "brier": 0.24132111761718988,
+        "assess": 23,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      }
+    },
+    "adaptability": {
+      "pooled": {
+        "scored": 14,
+        "brier": 0.2276990686081595,
+        "assess": 24,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "matched": {
+        "scored": 14,
+        "brier": 0.2542240203373016,
+        "assess": 11,
+        "skip": 13,
+        "recorded_fallers_missed": 3,
+        "unresolved_skipped": 5,
+        "annual_risk_upper_95": 0.8343405732849282
+      },
+      "logistic": {
+        "scored": 14,
+        "brier": 0.22795235287698376,
+        "assess": 24,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "primary": {
+        "scored": 14,
+        "brier": 0.2354842477611133,
+        "assess": 24,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "challenger": {
+        "scored": 14,
+        "brier": 0.23938485980033875,
+        "assess": 24,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      }
+    },
+    "usual": {
+      "pooled": {
+        "scored": 16,
+        "brier": 0.3116545265348596,
+        "assess": 23,
+        "skip": 0,
+        "recorded_fallers_missed": 0,
+        "unresolved_skipped": 0,
+        "annual_risk_upper_95": null
+      },
+      "matched": {
+        "scored": 16,
+        "brier": 0.33969783146748844,
+        "assess": 9,
+        "skip": 14,
+        "recorded_fallers_missed": 8,
+        "unresolved_skipped": 6,
+        "annual_risk_upper_95": 1.0
+      },
+      "logistic": {
+        "scored": 16,
+        "brier": 0.3267100358016212,
+        "assess": 16,
+        "skip": 7,
+        "recorded_fallers_missed": 3,
+        "unresolved_skipped": 4,
+        "annual_risk_upper_95": 1.0
+      },
+      "primary": {
+        "scored": 16,
+        "brier": 0.32447386533021927,
+        "assess": 2,
+        "skip": 21,
+        "recorded_fallers_missed": 9,
+        "unresolved_skipped": 8,
+        "annual_risk_upper_95": 0.9321935270631659
+      },
+      "challenger": {
+        "scored": 16,
+        "brier": 0.3190635070204735,
+        "assess": 2,
+        "skip": 21,
+        "recorded_fallers_missed": 9,
+        "unresolved_skipped": 8,
+        "annual_risk_upper_95": 0.9321935270631659
+      }
+    }
+  },
+  "direct": {
+    "assess_everyone": {
+      "assess": 70,
+      "skip": 0,
+      "recorded_fallers_missed": 0,
+      "unresolved_skipped": 0,
+      "annual_risk_upper_95": null
+    },
+    "skip_perfect": {
+      "assess": 41,
+      "skip": 29,
+      "recorded_fallers_missed": 7,
+      "unresolved_skipped": 8,
+      "annual_risk_upper_95": 0.6797037392619758
+    }
+  },
+  "forecasts": {
+    "conventional": [
+      {
+        "clearance": 0,
+        "probabilities": {
+          "pooled": 0.43548387096774194,
+          "matched": 0.59375,
+          "logistic": 0.5919437263749566,
+          "primary": 0.54052734375,
+          "challenger": 0.53369140625
+        }
+      },
+      {
+        "clearance": 50,
+        "probabilities": {
+          "pooled": 0.43548387096774194,
+          "matched": 0.59375,
+          "logistic": 0.4926638021535117,
+          "primary": 0.54052734375,
+          "challenger": 0.53369140625
+        }
+      },
+      {
+        "clearance": 66.67,
+        "probabilities": {
+          "pooled": 0.43548387096774194,
+          "matched": 0.59375,
+          "logistic": 0.45930071784869186,
+          "primary": 0.54052734375,
+          "challenger": 0.53369140625
+        }
+      },
+      {
+        "clearance": 83.33,
+        "probabilities": {
+          "pooled": 0.43548387096774194,
+          "matched": 0.59375,
+          "logistic": 0.42631815365336007,
+          "primary": 0.54052734375,
+          "challenger": 0.53369140625
+        }
+      },
+      {
+        "clearance": 100,
+        "probabilities": {
+          "pooled": 0.43548387096774194,
+          "matched": 0.28125,
+          "logistic": 0.3939591240549427,
+          "primary": 0.2998046875,
+          "challenger": 0.3179931640625
+        }
+      }
+    ],
+    "adaptability": [
+      {
+        "clearance": 16.67,
+        "probabilities": {
+          "pooled": 0.4393939393939394,
+          "matched": 0.5833333333333334,
+          "logistic": 0.5196352536059565,
+          "primary": 0.5147705078125,
+          "challenger": 0.53125
+        }
+      },
+      {
+        "clearance": 50,
+        "probabilities": {
+          "pooled": 0.4393939393939394,
+          "matched": 0.5833333333333334,
+          "logistic": 0.47478663056734416,
+          "primary": 0.5147705078125,
+          "challenger": 0.53125
+        }
+      },
+      {
+        "clearance": 66.67,
+        "probabilities": {
+          "pooled": 0.4393939393939394,
+          "matched": 0.5833333333333334,
+          "logistic": 0.45246244579620426,
+          "primary": 0.5147705078125,
+          "challenger": 0.53125
+        }
+      },
+      {
+        "clearance": 83.33,
+        "probabilities": {
+          "pooled": 0.4393939393939394,
+          "matched": 0.5833333333333334,
+          "logistic": 0.43034109921905433,
+          "primary": 0.5147705078125,
+          "challenger": 0.53125
+        }
+      },
+      {
+        "clearance": 100,
+        "probabilities": {
+          "pooled": 0.4393939393939394,
+          "matched": 0.28125,
+          "logistic": 0.4084813862156361,
+          "primary": 0.345703125,
+          "challenger": 0.350830078125
+        }
+      }
+    ],
+    "usual": [
+      {
+        "clearance": 0,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.2692307692307692,
+          "logistic": 0.2165143722251385,
+          "primary": 0.282958984375,
+          "challenger": 0.2919921875
+        }
+      },
+      {
+        "clearance": 33.33,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.2692307692307692,
+          "logistic": 0.247886052264378,
+          "primary": 0.282958984375,
+          "challenger": 0.2919921875
+        }
+      },
+      {
+        "clearance": 50,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.2692307692307692,
+          "logistic": 0.26467621566885485,
+          "primary": 0.282958984375,
+          "challenger": 0.2919921875
+        }
+      },
+      {
+        "clearance": 66.67,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.2692307692307692,
+          "logistic": 0.2821769603178283,
+          "primary": 0.282958984375,
+          "challenger": 0.2919921875
+        }
+      },
+      {
+        "clearance": 83.33,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.2692307692307692,
+          "logistic": 0.30035109239682606,
+          "primary": 0.282958984375,
+          "challenger": 0.2919921875
+        }
+      },
+      {
+        "clearance": 100,
+        "probabilities": {
+          "pooled": 0.3064516129032258,
+          "matched": 0.34210526315789475,
+          "logistic": 0.3191867772672157,
+          "primary": 0.28564453125,
+          "challenger": 0.289794921875
+        }
+      }
+    ]
+  },
+  "advance_primary": false
+}
