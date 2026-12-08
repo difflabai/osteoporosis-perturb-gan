@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+Across 566 care-home review decisions, Poisson regression used 139 early slots to reach residents accounting for 539 of 882 subsequent falls. Recent fall count reached about 514 and ParticleGAN reached 501. Residents with no fall in the preceding year went on to have 215 falls. A separate randomized trial found that a facility-wide prevention programme reduced falls during months four to six. [Resident-level forecasts, review priorities and randomized outcomes](research/care_home_falls/README.md)
+
 In 14 care homes, the fraction of fallers who ever wore hip protectors estimated coverage during falls more accurately than ParticleGAN (7.0 versus 11.2 percentage points of error). Both approaches missed a home where only 43% of falls were protected. In a German trial’s control arm the model predicted 63% coverage against 11% recorded. Use fall reports to check actual wearing. [Held-out home forecasts, randomized offers and fracture targeting](research/hip_protectors/README.md)
 
 When care homes could prioritize one-quarter of residents for review, the existing fracture score reached about 50 of 124 future hip fractures in British Columbia and 38 of 92 in Manitoba. The Ontario-trained ParticleGAN reached about 47 and 36. A residential trial found fewer fractures when homes with low calcium and protein intake improved their menus across the facility. [Provincial forecasts, review coverage and randomized treatment outcomes](research/care_home_review/README.md)
