@@ -1,0 +1,11 @@
+subset,method,donors,mean_abs_log10_error,brier,high_ic50,omit,miss,max_abs_log10_error
+isolated_markers,challenger,31,0.3830326261,0.1438809042,5,11,2,1.66082085
+isolated_markers,linear_residuals,31,0.3831333191,0.1306369008,5,10,1,1.573401095
+isolated_markers,primary,31,0.3812123796,0.1455314342,5,18,4,1.659534458
+isolated_markers,training_median,31,0.4088674056,0.139233871,5,21,4,1.711964295
+isolated_markers,training_tertile,31,0.4062276347,0.160178619,5,18,4,1.58215767
+away_from_cutoff,challenger,45,0.3374179467,0.1034695443,5,15,2,1.66082085
+away_from_cutoff,linear_residuals,45,0.324174584,0.09813522376,5,14,1,1.573401095
+away_from_cutoff,primary,45,0.334931456,0.1032720586,5,25,4,1.659534458
+away_from_cutoff,training_median,45,0.3442322428,0.09952777778,5,31,4,1.711964295
+away_from_cutoff,training_tertile,45,0.3529540094,0.1181910009,5,25,4,1.58215767

@@ -1,0 +1,6 @@
+method,updates,ceiling_um,donors,mean_abs_log10_error,brier,high_ic50,omit,miss,max_abs_log10_error,meets_gate
+challenger,3000,1,46,0.3428863281,0.101251538,5,16,2,1.66082085,False
+linear_residuals,0,1,46,0.335226825,0.09602600392,5,15,1,1.573401095,False
+primary,3000,1,46,0.3403428228,0.1010569509,5,26,4,1.659534458,False
+training_median,0,1,46,0.3506545183,0.09758152174,5,32,4,1.711964295,False
+training_tertile,0,1,46,0.3612659398,0.1156216313,5,26,4,1.58215767,False

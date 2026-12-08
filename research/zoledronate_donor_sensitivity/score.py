@@ -3,9 +3,8 @@
 import argparse
 
 import pandas as pd
-from scipy.stats import beta
-
 from forecast import HERE, table
+from scipy.stats import beta
 
 
 def metrics(group):
