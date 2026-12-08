@@ -6,9 +6,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from fit import load_formulation, weight
+from fit_calcium import load_formulation, weight
 from hospital import eicu, mimic
-from inputs import FEATURES, HERE, save, survey, training
+from inputs import FEATURES, save, survey, training
 from scipy.spatial.distance import cdist
 from sklearn.linear_model import LinearRegression, LogisticRegression
 
@@ -82,7 +82,7 @@ def forecast(cache, write):
         threshold = low.iloc[int(np.ceil(0.9 * len(low))) - 1]
         # Canonical precision is shared by the frozen cutoffs and forecasts.
         threshold = float(format(threshold, ".11g"))
-        thresholds.append(dict(method=col[5:], threshold=threshold))
+        thresholds.append({"method": col[5:], "threshold": threshold})
     save(pd.DataFrame(thresholds), "thresholds.csv", write)
     hashes = []
     for label, frame in [
@@ -95,12 +95,12 @@ def forecast(cache, write):
             save(scores.reset_index(), "forecasts.csv", write)
         else:
             hashes.append(
-                dict(
-                    cohort=label,
-                    n=len(scores),
-                    sites=frame.site.nunique(),
-                    sha256=digest_frame(scores),
-                )
+                {
+                    "cohort": label,
+                    "n": len(scores),
+                    "sites": frame.site.nunique(),
+                    "sha256": digest_frame(scores),
+                }
             )
             scores.to_csv(
                 cache / f"{label}-forecasts.csv",

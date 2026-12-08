@@ -1,6 +1,7 @@
 """Read the published survey fields and verify all source bytes."""
 
 import hashlib
+import os
 import sys
 from functools import partial
 from pathlib import Path
@@ -10,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "first_fracture_review"))
+sys.path.append(str(HERE.parent / "first_fracture_review"))
 from cohort import table
 
 save = partial(table, directory=HERE)
@@ -19,6 +20,10 @@ CDC = "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/"
 MIMIC = "https://physionet.org/files/mimic-iv-demo/2.2/hosp/"
 EICU = "https://physionet.org/files/eicu-crd-demo/2.0.1/"
 FILES = {
+    "labse.dat": (
+        "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.dat",
+        "29f9fc2c63d3191fae86dea8429092cf202a9cf60ba7046b9513440f8841c2fe",
+    ),
     "lab.dat": (
         CDC + "lab.dat",
         "b87ae166c02e4907b08b7a52a1c01122b4173ec2970b891b624f43cedc038e48",
@@ -51,7 +56,12 @@ def source(cache, name):
             payload = response.read()
         if hashlib.sha256(payload).hexdigest() != digest:
             raise ValueError(f"Changed download: {name}")
-        path.write_bytes(payload)
+        temporary = path.with_suffix(f".{os.getpid()}.tmp")
+        try:
+            temporary.write_bytes(payload)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
     if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"Changed source file: {name}")
     return path
@@ -74,13 +84,14 @@ def survey(cache, phase, outcomes=False):
         names=names,
         na_values={"albumin": ["888"], "total": ["88888"], "ion": ["8888"]},
     )
+    eligible = df.loc[(df.phase == phase) & (df.unit == 2) & (df.age >= 50)]
     d = (
-        df.loc[(df.phase == phase) & (df.unit == 2) & (df.age >= 50)]
-        .dropna(subset=["total", "albumin", "ion"])
+        eligible.dropna(subset=["total", "albumin", "ion"])
         .set_index("id", verify_integrity=True)
         .sort_index()
     )
     assert d.total.between(1.65, 3.85).all() and d.albumin.between(9, 61).all()
+    d.attrs["routine_panels"] = len(eligible.dropna(subset=FEATURES))
     return d[[*FEATURES, "ion"] if outcomes else FEATURES].copy()
 
 

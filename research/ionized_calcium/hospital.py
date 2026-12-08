@@ -61,7 +61,9 @@ def mimic(cache, outcomes=False):
         .drop_duplicates("id")
     )
     pairs["site"] = "BIDMC"
-    return converted(pairs, outcomes)
+    d = converted(pairs, outcomes)
+    d.attrs["routine_panels"] = panels.id.nunique()
+    return d
 
 
 def eicu(cache, outcomes=False):
@@ -151,7 +153,9 @@ def eicu(cache, outcomes=False):
     )
     if outcomes:
         first["ion"] *= MGDL_TO_MMOL
-    return converted(first, outcomes)
+    d = converted(first, outcomes)
+    d.attrs["routine_panels"] = panels.id.nunique()
+    return d
 
 
 def converted(pairs, outcomes):

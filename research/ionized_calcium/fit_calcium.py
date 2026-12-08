@@ -18,8 +18,8 @@ def weight(variant, seed):
     return HERE / "weights" / f"{variant}-{seed}.npz"
 
 
-def run(cache, variant, seed, write):
-    raw, ids, digest = training(cache)
+def run(data, variant, seed, write):
+    raw, ids, digest = data
     fit_joint(raw, ids, digest, variant, seed, weight(variant, seed), write)
 
 
@@ -32,11 +32,12 @@ if __name__ == "__main__":
     spec = load_formulation()
     check_pypi(spec)
     print("Verified PyPI", spec["release"], spec["recipe"], flush=True)
+    data = training(a.cache)
     with ProcessPoolExecutor(
         max_workers=a.jobs, mp_context=multiprocessing.get_context("spawn")
     ) as pool:
         tasks = [
-            pool.submit(run, a.cache, v, s, a.write)
+            pool.submit(run, data, v, s, a.write)
             for v, s in itertools.product(spec["variants"], spec["seeds"])
         ]
         for task in tasks:
