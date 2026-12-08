@@ -1,14 +1,18 @@
 """Restore each source generator and check final arm effects under fresh noise."""
 
 import argparse
+import sys
 
 import numpy as np
 import pandas as pd
 import torch
-from fit_joint import restore_draws
+
 from fit_steroid import archive, load_formulation
 from forecast import longer, mass
 from source import ARMS, HERE, SITES, save
+
+sys.path.insert(0, str(HERE.parent / "replication_priorities" / "risk_readout"))
+from fit_joint import restore_draws
 
 
 def replay(write):
