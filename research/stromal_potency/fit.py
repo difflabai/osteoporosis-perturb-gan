@@ -28,9 +28,13 @@ if __name__ == "__main__":
     check_pypi(spec)
     data = training(args.cache)
     print("Verified ParticleGAN", spec["release"], spec["recipe"], flush=True)
-    with ProcessPoolExecutor(max_workers=args.jobs, mp_context=multiprocessing.get_context("spawn")) as pool:
+    with ProcessPoolExecutor(
+        max_workers=args.jobs, mp_context=multiprocessing.get_context("spawn")
+    ) as pool:
         jobs = [
-            pool.submit(fit_joint, *data, variant, seed, archive(variant, seed), args.write)
+            pool.submit(
+                fit_joint, *data, variant, seed, archive(variant, seed), args.write
+            )
             for variant, seed in itertools.product(spec["variants"], spec["seeds"])
         ]
         for job in jobs:

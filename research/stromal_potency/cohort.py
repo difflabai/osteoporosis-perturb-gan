@@ -40,25 +40,40 @@ def source(cache, name="PrimaryDifferentiation.txt"):
 
 
 def design(cache):
-    data = pd.read_csv(source(cache), sep="\t", usecols=["Donor", "Implant", "ALP", "ITGA11", "MFI_ITGA11"])
-    assert data.Donor.is_unique and data.Implant.value_counts().to_dict() == {0: 36, 1: 8}
+    data = pd.read_csv(
+        source(cache),
+        sep="\t",
+        usecols=["Donor", "Implant", "ALP", "ITGA11", "MFI_ITGA11"],
+    )
+    assert data.Donor.is_unique and data.Implant.value_counts().to_dict() == {
+        0: 36,
+        1: 8,
+    }
     return data
 
 
 def outcomes(cache, implant, column):
     rows = design(cache)
     skip = (rows.index[rows.Implant != implant] + 1).tolist()
-    return pd.read_csv(source(cache), sep="\t", skiprows=skip, usecols=["Donor", column])
+    return pd.read_csv(
+        source(cache), sep="\t", skiprows=skip, usecols=["Donor", column]
+    )
 
 
 def training(cache):
-    data = design(cache).query("Implant == 0").merge(
-        outcomes(cache, 0, "AZR"), on="Donor", validate="one_to_one"
-    ).dropna(subset=["ALP", "AZR"]).sort_values("Donor")
+    data = (
+        design(cache)
+        .query("Implant == 0")
+        .merge(outcomes(cache, 0, "AZR"), on="Donor", validate="one_to_one")
+        .dropna(subset=["ALP", "AZR"])
+        .sort_values("Donor")
+    )
     assert len(data) == 34
     raw = data[["ALP", "AZR"]].to_numpy(dtype=float)
     ids = np.array(data.Donor.tolist())
-    digest = hashlib.sha256("\n".join(ids).encode() + raw.astype("<f8").tobytes()).hexdigest()
+    digest = hashlib.sha256(
+        "\n".join(ids).encode() + raw.astype("<f8").tobytes()
+    ).hexdigest()
     return raw, ids, digest
 
 
