@@ -7,12 +7,11 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import root
 from scipy.special import expit
-
 from source import HERE, table
 
 
 def class_mass(mode, group, setting, seed, step, digest):
-    name = "conditional" if mode == "conditional" else group
+    name = group if mode == "separate" else mode
     with np.load(HERE / "weights" / f"{name}-{setting}-{seed}.npz") as state:
         assert str(state["mode"]) == name and str(state["input_sha256"]) == digest
         draws = (
@@ -23,8 +22,8 @@ def class_mass(mode, group, setting, seed, step, digest):
     return (counts + 0.5) / (len(draws) + 4)
 
 
-def forecast(write):
-    path = HERE / "development.csv"
+def forecast(write, retabulated=False):
+    path = HERE / ("retabulated.csv" if retabulated else "development.csv")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     frame = pd.read_csv(path)
     hip, n, level = (
@@ -43,11 +42,12 @@ def forecast(write):
         for l, p, order in zip(level, probs, rank_by, strict=True):
             rows.append((method, setting, seed, step, l, p, order))
 
-    add("FRS", "baseline", "source", 0, frame.printed_percent / 100, level)
+    printed = frame.hip_percent if retabulated else frame.printed_percent
+    add("FRS", "baseline", "source", 0, printed / 100, level)
     add("empirical", "baseline", "source", 0, hip / n)
     add("logistic", "baseline", "source", 0, expit(design @ model.x))
     add("uniform", "baseline", "source", 0, np.repeat(prevalence, 8))
-    for mode in ["conditional", "separate"]:
+    for mode in ["retabulated"] if retabulated else ["conditional", "separate"]:
         for setting in ["primary", "challenger"]:
             for step in [750, 1500, 3000]:
                 probs = []
@@ -67,7 +67,7 @@ def forecast(write):
             rows,
             columns=["method", "setting", "seed", "step", "level", "risk", "rank_by"],
         ),
-        "forecasts.csv",
+        "retabulated_forecasts.csv" if retabulated else "forecasts.csv",
         write,
     )
 
@@ -75,4 +75,6 @@ def forecast(write):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--write", action="store_true")
-    forecast(p.parse_args().write)
+    p.add_argument("--retabulated", action="store_true")
+    args = p.parse_args()
+    forecast(args.write, args.retabulated)

@@ -9,7 +9,6 @@ import sys
 import numpy as np
 import pandas as pd
 import torch
-
 from source import HERE
 
 sys.path.insert(0, str(HERE.parent / "replication_priorities/risk_readout"))
@@ -26,7 +25,7 @@ from train import (
 def fit(mode, setting, seed, write):
     spec = load_formulation()
     check_pypi(spec)
-    path = HERE / "development.csv"
+    path = HERE / ("retabulated.csv" if mode == "retabulated" else "development.csv")
     obs = pd.read_csv(path)
     population = np.repeat(obs.level.to_numpy(), obs.residents.to_numpy())
     mean, sd = population.mean(), population.std()
@@ -34,7 +33,7 @@ def fit(mode, setting, seed, write):
         "other": np.repeat(obs.level.to_numpy(), (obs.residents - obs.hip).to_numpy()),
         "hip": np.repeat(obs.level.to_numpy(), obs.hip.to_numpy()),
     }
-    groups = ["other", "hip"] if mode == "conditional" else [mode]
+    groups = ["other", "hip"] if mode in ("conditional", "retabulated") else [mode]
     data = np.concatenate([members[g] for g in groups])
     data = ((data - mean) / sd).reshape(-1, 1)
     labels = np.repeat(np.arange(len(groups)), [len(members[g]) for g in groups])
@@ -106,7 +105,7 @@ def fit(mode, setting, seed, write):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode", choices=["conditional", "hip", "other"])
+    p.add_argument("mode", choices=["conditional", "hip", "other", "retabulated"])
     p.add_argument("setting", choices=["primary", "challenger"])
     p.add_argument("seed", type=int, choices=[22, 251])
     p.add_argument("--write", action="store_true")
