@@ -16,6 +16,7 @@ from survey import CDC, module, participants
 save = partial(table, directory=HERE)
 FEATURES = ["age", "neck", "loss_cm"]
 HASHES = {
+    "DXXSPN_H": "71d4f9062d5c12d0108c071036cebb0e9fb53fff368d569c734b350b5950ceca",
     "WHQ_H": "382b46fbd46ac9a0282a15aa2e8c978a8ee594a96eb50b29fede424b593f7cc1",
     "DXXFRX_H": "c9409f512535c14256d45ca8b2a2cd1f370340cd96ff44535b5fb584d892d733",
     "DXXVFA_H": "60afbae22b19294a55820af4209a06fafeb42cc0fa17d8c9047dcd45e1f6bc84",
