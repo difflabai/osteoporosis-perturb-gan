@@ -1,0 +1,9 @@
+training_arm,feature,sample,rows,missing,min,max,outside_training_range
+1,Age,development,15,2,29,64,0
+1,Age,all_held,30,2,19,65,7
+1,VASBasal,development,15,0,5,6,0
+1,VASBasal,all_held,30,0,3,6,2
+2,Age,development,15,3,42,64,0
+2,Age,all_held,30,2,19,65,9
+2,VASBasal,development,15,0,3,6,0
+2,VASBasal,all_held,30,0,3,6,0
