@@ -1,0 +1,13 @@
+scope,method,metric,error
+all,source_mean_bmd,density_MAE_g_cm2,0.096657635469
+all,ridge_bmd,density_MAE_g_cm2,0.085542019213
+all,primary_bmd_3000,density_MAE_g_cm2,0.089134910423
+all,source_prevalence,Brier,0.10994869117
+all,logistic,Brier,0.10077654995
+all,primary_prob_3000,Brier,0.10789502126
+under_80,source_mean_bmd,density_MAE_g_cm2,0.094133613446
+under_80,ridge_bmd,density_MAE_g_cm2,0.084936508709
+under_80,primary_bmd_3000,density_MAE_g_cm2,0.088645652981
+under_80,source_prevalence,Brier,0.093395562082
+under_80,logistic,Brier,0.089007938903
+under_80,primary_prob_3000,Brier,0.095190752815

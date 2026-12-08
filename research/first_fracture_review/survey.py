@@ -9,8 +9,13 @@ import pandas as pd
 from cohort import table
 from forecast import predict
 
-CDC = "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles"
+CDC = "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/{year}/DataFiles"
+YEARS = {"H": 2013, "J": 2017}
 HASHES = {
+    "DEMO_H": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "BMX_H": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442",
+    "OSQ_H": "274f668c24a0e725191e2f3b09fc9e3fda6b1e51853a5cadf069ca45cb6ae716",
+    "DXXFEM_H": "58a1a95ef469605647a91ee511f75c8acce5918df38333a201e79660d9821340",
     "DEMO_J": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
     "BMX_J": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a",
     "OSQ_J": "e278ea3b723456a7760f5ec288e0eac199300089587c1c457eb88a2a1b99e02b",
@@ -21,7 +26,8 @@ HASHES = {
 def module(cache, name):
     path = cache / (name + ".xpt")
     if not path.exists():
-        with urlopen(f"{CDC}/{name}.xpt", timeout=45) as r:
+        url = CDC.format(year=YEARS[name[-1]])
+        with urlopen(f"{url}/{name}.xpt", timeout=45) as r:
             data = r.read()
         if hashlib.sha256(data).hexdigest() != HASHES[name]:
             raise ValueError(f"Published module changed: {name}")
@@ -34,12 +40,12 @@ def module(cache, name):
     return data
 
 
-def participants(cache):
-    demo = module(cache, "DEMO_J")
+def participants(cache, cycle="J"):
+    demo = module(cache, f"DEMO_{cycle}")
     wom = demo.query("RIDSTATR==2 and RIAGENDR==2 and RIDAGEYR>=60")[["RIDAGEYR"]]
-    wom = wom.join(module(cache, "BMX_J")[["BMXBMI", "BMXWT"]])
+    wom = wom.join(module(cache, f"BMX_{cycle}")[["BMXBMI", "BMXWT"]])
     history = ["OSQ010A", "OSQ010B", "OSQ010C", "OSQ060"]
-    wom = wom.join(module(cache, "OSQ_J")[history + ["OSQ130"]])
+    wom = wom.join(module(cache, f"OSQ_{cycle}")[history + ["OSQ130"]])
     keep = (
         wom[history].eq(2).all(axis=1)
         & wom.OSQ130.isin([1, 2])
