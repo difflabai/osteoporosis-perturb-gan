@@ -14,6 +14,10 @@ SOURCES = {
         "6802a00638e9ec7777c104da",
         "821ec33fbdedd90211f6033043f47a908a76eb71bf576a105d822277ae51d1fd",
     ),
+    "SurfaceMarker_MSC.txt": (
+        "6802a005d8f40d7c27fe2a3f",
+        "4fa809bc5ee3b91e6681d873b4168b166c42d4da2c89f1fd9544b689443bfe8d",
+    ),
     "Sorting_MSC.txt": (
         "6802a0012ef864ae62fe2b2f",
         "8fce3d3bb19639173e35629265e9a5708d3951287eee89cfea0c2cf50b5d5283",
