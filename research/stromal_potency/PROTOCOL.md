@@ -1,0 +1,21 @@
+# Can an early lab measurement prioritize bone-forming donor cultures?
+
+The decision is which three of eight available human marrow stromal cell cultures to send for confirmatory bone-formation testing. The reference is how much bone each culture formed eight weeks after implantation in mice. The study used iliac crest cultures for this assay and averaged sections and implants within donor. This retrospective reanalysis tests the value of a ranking for this decision. It does not establish graft efficacy in people with osteoporosis.
+
+The article and its Figure 5 code already describe associations, including the positive direction of ITGA11. At design time the file schema, assay availability, early inputs and nonimplanted development values were available. The individual held mineralization and implant measurements have yet to be opened for analysis. All eight implanted donors are excluded from training and preprocessing. Of the remaining 36, 34 have both day-7 alkaline phosphatase (ALP) and day-14 mineralization (Alizarin Red, AZR). Use the authors’ reported units. No cell, implant section or synthetic draw is another donor. [Jamil et al.](https://doi.org/10.1038/s41413-026-00536-2) · [OSF deposit](https://osf.io/s8nfb/)
+
+## Early predictions
+
+Fit the shared ALZ Unified v17 primary and challenger settings on the standardized joint distribution of ALP and AZR in the 34 development donors. Use the exact pinned latest release and two reference seeds. For each held ALP, take the mean AZR of the nearest 128 of 4,096 synthetic ALP values per seed, then average seeds. Use 3,000 steps for the decision. Save 750- and 1,500-step forecasts and fresh final draws as checks. Compare with raw ALP rank, the training mean, standardized one-feature ridge (alpha 1) and the mean AZR of the five closest observed development ALPs. Equal distances break in training-donor order. Only numeric AZR forecasts enter the absolute-error comparison.
+
+Rank descending. Retain three donors and break any equal scores alphabetically by source donor code. The constant prediction measures calibration only. A random budget selects uniformly over the possible donor triples. Freeze the predictions and resulting early ranks in Git before opening held AZR. Next, freeze the ranking by directly measured day-14 AZR before opening held histology.
+
+## Scoring and decision
+
+Score all eight for the number of the true top three recovered, mean bone formation among the three selected, loss against the best possible three and rank correlation with histology. Report the exact fraction of uniform triples reaching the observed selected mean as a descriptive benchmark. Repeat at budgets two and four and after omitting each donor in turn. Compare day-zero ITGA11 fluorescence (source flag required) on the same seven donors for every method and recalculate the reference ranks within this set. Check held ALP support against training and show individual forecasts and measured values.
+
+A generator advances for replication only if its final ranking captures at least one more top-three donor than direct day-7 ALP in all eight and its held mineralization MAE improves by at least 10% over the best simple numeric baseline. A positive result requires independent donor follow-through before use. For the separate paired sorting experiment, compare AZR in high versus low fractions within each donor for ITGA11, CD73 and CD151. Report the paired counts and ratios separately by marker. This checks whether within-donor selection improves dish mineralization. Between-donor ranks and cell-sorting contrasts answer different questions.
+
+## Second-site marker follow-up
+
+Added after scoring the eight Odense implants. The Stanford file contains 14 distinct source donor IDs cultured with human platelet lysate. Six have measured mineralization, including four femoral-head and two fracture specimens. Before opening these six numeric outcomes, freeze their ranks using the original direction of cultured-cell ITGA11 fluorescence intensity, then score the top three against the strongest three measured AZR values and report full rank correlation. There is no implant endpoint or day-7 ALP in this file. Coverage and sample mix constrain transfer. Do not pool sites, extrapolate to excluded donors, recalibrate the marker, or tune a revised policy on these six outcomes.
