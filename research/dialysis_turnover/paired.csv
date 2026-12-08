@@ -1,0 +1,11 @@
+group,comparator,extra_found,lower,upper,places_exchanged
+all,lowest_pth,1,-1,2,2
+all,lowest_ap,4,0,6,5
+all,logistic,1,0,1,1
+all,stratum,0.714285714284,-1.28571428571,1.71428571429,1.71428571429
+all,incidence,5.94736842106,3.21052631579,7.26315789474,8.21052631579
+pth_ge130,lowest_pth,1,-1,2,1
+pth_ge130,lowest_ap,1,0,3,1
+pth_ge130,logistic,0,0,0,0
+pth_ge130,stratum,0.6,-1.2,2,2.4
+pth_ge130,incidence,2,0,3.75,4.5
