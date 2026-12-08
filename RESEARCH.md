@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+After denosumab withdrawal, ParticleGAN selected two time windows for bone-density monitoring. All three held-out repeat infusions recorded for density loss alone fell outside them. In a separate randomized trial, nine patients qualified for retreatment at month 24 on density loss alone. [Zoledronate timing, held-out predictions and randomized outcomes](research/zoledronate_timing/README.md)
+
 In a Swiss cohort of 104 women after denosumab, the 26 highest CTX readings identified 18 of 52 lumbar-spine bone losses. An Italian-trained ParticleGAN identified an expected 17.3. Finding 47 of the 52 losses required 80 scans in descending CTX order. [Cross-cohort predictions, scan workload and randomized treatment evidence](research/denosumab_ctx_dxa/README.md)
 
 Separate treatment-arm models offered projected targets to 26 of 70 hip-fracture participants. The estimated gain in documented walking independence was +3.1 points versus ordinary treadmill for everyone (95% interval −14.6 to +20.7). [Individual offers and randomized comparison](research/hip_fracture_treadmill/separate/README.md)
