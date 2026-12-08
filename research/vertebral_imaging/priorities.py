@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from fit_models import load_formulation
-from inputs import FEATURES, HERE, class_data, cohorts, save
+from inputs import FEATURES, HERE, class_data, cohorts, male_target, save
 from scipy.spatial.distance import cdist
 from scipy.special import expit, logsumexp
 from score import allocation
@@ -48,8 +48,11 @@ def infer(draws, a, z, m, s, h):
     return log_kernel(z, samples, h)
 
 
-def predict(cache, write):
+def predict(cache, write, men=False):
     train, target = cohorts(cache)
+    if men:
+        target = male_target(cache)
+        assert not len(train.index.intersection(target.index))
     x, z, m, s, h = coordinates(train, target)
     y = train.positive.to_numpy()
     prior = y.mean()
@@ -106,12 +109,17 @@ def predict(cache, write):
                 }
             )
         )
-    save(pd.concat(rows, ignore_index=True), "priorities.csv", write)
+    save(
+        pd.concat(rows, ignore_index=True),
+        "men_priorities.csv" if men else "priorities.csv",
+        write,
+    )
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("cache", type=Path)
     p.add_argument("--write", action="store_true")
+    p.add_argument("--men", action="store_true")
     a = p.parse_args()
-    predict(a.cache, a.write)
+    predict(a.cache, a.write, a.men)

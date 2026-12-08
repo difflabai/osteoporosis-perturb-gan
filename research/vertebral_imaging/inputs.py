@@ -40,7 +40,7 @@ def release(cache, code):
     return d
 
 
-def baseline(cache):
+def baseline(cache, sex=2):
     reserved = participants(cache, "H").index
     old = pd.read_csv(HERE.parent / "femoral_neck_screen" / "forecasts.csv").set_index(
         "SEQN"
@@ -48,7 +48,7 @@ def baseline(cache):
     assert reserved.equals(old.index) and len(reserved) == 609
     d = (
         module(cache, "DEMO_H")
-        .query("RIAGENDR==2 and RIDSTATR==2 and RIDAGEYR>=50")[
+        .query("RIAGENDR==@sex and RIDSTATR==2 and RIDAGEYR>=50")[
             ["RIDAGEYR", "SDMVSTRA", "SDMVPSU"]
         ]
         .rename(columns={"RIDAGEYR": "age"})
@@ -68,6 +68,22 @@ def baseline(cache):
     d["old_cutoff"] = old.cutoff_selected
     d["reserved"] = d.index.isin(reserved)
     return d.sort_index()
+
+
+def male_target(cache):
+    d = baseline(cache, sex=1)
+    bm = module(cache, "BMX_H").reindex(d.index)
+    osq = module(cache, "OSQ_H").reindex(d.index)
+    keep = (
+        d.age.ge(60)
+        & bm.BMXBMI.between(10, 70)
+        & bm.BMXWT.gt(0)
+        & osq[["OSQ010A", "OSQ010B", "OSQ010C", "OSQ060"]].eq(2).all(axis=1)
+        & osq.OSQ130.isin([1, 2])
+    )
+    target = d[keep].dropna(subset=FEATURES + ["hip", "major"])
+    assert not target.reserved.any()
+    return target
 
 
 def readings(cache, ids):
