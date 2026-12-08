@@ -128,11 +128,39 @@ def compute(pdf, write):
     series = extract(pdf)
     table(series, "example_measurements.csv", write)
     pred = []
+    plateau_ranges = []
     for donor, d in series.groupby("donor_example"):
         c = d.coating_um.to_numpy()
         y = d.eroded_pct.to_numpy()
         base = d.vehicle_eroded_pct.iloc[0]
         low = c <= 1
+        # At each fixed plateau, minimize the error at the four low doses.
+        # One y-axis pixel is a display-resolution sensitivity, not a confidence interval.
+        ticks, values = PANELS[donor - 1][-3:-1]
+        pixel_pp = abs(np.polyfit(ticks, values, 1)[0])
+        plateau_grid = np.linspace(0, base, 101)
+        log_grid = np.linspace(-4, 4, 1601)
+        predicted = predict_curve(
+            c[low][None, None, :],
+            base,
+            plateau_grid[:, None, None],
+            log_grid[None, :, None],
+        )
+        rmse = np.sqrt(np.mean((predicted - y[low]) ** 2, axis=2))
+        minima = rmse.min(axis=1)
+        near = minima <= minima.min() + pixel_pp
+        at_10 = predict_curve(10, base, plateau_grid, log_grid[rmse.argmin(axis=1)])
+        plateau_ranges.append(
+            (
+                donor,
+                pixel_pp,
+                minima.min(),
+                plateau_grid[near].min(),
+                plateau_grid[near].max(),
+                at_10[near].min(),
+                at_10[near].max(),
+            )
+        )
         for method, mask in [
             ("through_1uM", low),
             ("full_curve", np.ones(len(d), dtype=bool)),
@@ -158,6 +186,22 @@ def compute(pdf, write):
                         abs(v - obs),
                     )
                 )
+    table(
+        pd.DataFrame(
+            plateau_ranges,
+            columns=[
+                "donor_example",
+                "one_pixel_pp",
+                "min_low_dose_rmse_pp",
+                "plateau_min_pct",
+                "plateau_max_pct",
+                "prediction_at_10_min_pct",
+                "prediction_at_10_max_pct",
+            ],
+        ),
+        "plateau_sensitivity.csv",
+        write,
+    )
     forecast = pd.DataFrame(
         pred,
         columns=[
