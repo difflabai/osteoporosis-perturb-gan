@@ -1,0 +1,9 @@
+method,subset,existing_appointments,extra_appointments,extra_low,extra_unknown,extra_above_cutoff
+optional_gait,all_extra,130,18,3,13,2
+optional_gait,missing_walk,130,18,3,13,2
+age_bmi,all_extra,130,23.8292682927,4.60975609756,17.2195121951,2
+age_bmi,missing_walk,130,23.8292682927,4.60975609756,17.2195121951,2
+optional_particle,all_extra,130,5,1.33333333333,3.66666666667,0
+optional_particle,missing_walk,130,4,1.33333333333,2.66666666667,0
+age_only,all_extra,130,24.376146789,6.22935779817,15.1743119266,2.97247706422
+age_only,missing_walk,130,23.376146789,6.22935779817,14.1743119266,2.97247706422

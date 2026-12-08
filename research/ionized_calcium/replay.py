@@ -1,8 +1,6 @@
 """Restore the archived generators and evaluate fresh latent draws on all cohorts."""
 
 import argparse
-import json
-import os
 from pathlib import Path
 
 import numpy as np
@@ -10,56 +8,10 @@ import pandas as pd
 import torch
 from evaluate import captured, frozen
 from fit_calcium import load_formulation, weight
+from fit_joint import restore_draws as sample
 from forecast import from_draws
 from hospital import eicu, mimic
 from inputs import FEATURES, save, survey
-from train import (
-    ConditionalPGAN,
-    NormalNoiseManipulator,
-    TrainingSettings,
-    seeded_cpu_rng,
-)
-
-
-def sample(archive, spec, variant, seed):
-    cpus = os.sched_getaffinity(0)
-    cfg = spec["variants"][variant].copy()
-    lr = cfg.pop("lr")
-    with seeded_cpu_rng(seed):
-        try:
-            model = ConditionalPGAN(
-                3,
-                1,
-                seed,
-                recipe_name=spec["recipe"],
-                learning_rate=lr,
-                settings=TrainingSettings(**spec["settings"], **cfg),
-            )
-        finally:
-            os.sched_setaffinity(0, cpus)
-        for prefix, module in [
-            ("generator", model.G),
-            ("critic", model.D),
-            ("prior", model.prior),
-        ]:
-            state = {}
-            for key, default in module.state_dict().items():
-                data = archive[f"{prefix}.{key}"]
-                state[key] = (
-                    torch.from_numpy(data.copy())
-                    if torch.is_tensor(default)
-                    else json.loads(data.item())
-                )
-            module.load_state_dict(state)
-        (noise,) = (
-            m for m in model.prior.modules() if isinstance(m, NormalNoiseManipulator)
-        )
-        noise.sigma = spec["draw_jitter"]
-        orig = model.sample(0, 4096, seed=8003 + seed).astype(np.float32)
-        fresh = model.sample(0, 4096, seed=9003 + seed).astype(np.float32)
-        np.testing.assert_array_equal(orig, archive["draws_3000"])
-        assert not np.array_equal(orig, fresh)
-        return orig, fresh
 
 
 def replay(cache, write):

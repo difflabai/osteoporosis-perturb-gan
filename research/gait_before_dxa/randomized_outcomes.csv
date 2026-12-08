@@ -1,0 +1,4 @@
+trial,outcome,years,action,comparison,action_events,action_total,comparison_events,comparison_total,crude_change_per_100,score_lower_per_100,score_upper_per_100,reported_hazard_ratio,reported_lower,reported_upper,source
+SCOOP,hip fracture,5,FRAX screening,usual care,164,6233,218,6250,-0.85684325365,-1.46569788662,-0.252593085363,0.72,0.59,0.89,https://doi.org/10.1016/S0140-6736(17)32640-5
+Auckland,any fragility fracture,6,zoledronate,saline,122,1000,190,1000,-6.8,-9.9698098273,-3.62680010818,0.63,0.5,0.79,https://doi.org/10.1056/NEJMoa1808082
+Auckland,hip fracture,6,zoledronate,saline,8,1000,12,1000,-0.4,-1.36943871617,0.52534363292,0.66,0.27,1.16,https://doi.org/10.1056/NEJMoa1808082
