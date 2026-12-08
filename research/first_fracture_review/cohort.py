@@ -75,9 +75,9 @@ def split(cache, fold):
     return training, target, y, raw, digest
 
 
-def table(frame, name, write):
+def table(frame, name, write, directory=HERE):
     data = frame.to_csv(index=False, float_format="%.11g", lineterminator="\n").encode()
-    path = HERE / name
+    path = directory / name
     if write:
         path.write_bytes(data)
     elif path.read_bytes() != data:
