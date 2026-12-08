@@ -5,10 +5,19 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from registry import DRUG_DATES, EPISODES, FRACTURE_END, HERE, admission, outcomes, save
+from registry import (
+    DRUG_DATES,
+    EPISODES,
+    FRACTURE_END,
+    HERE,
+    admission,
+    outcomes,
+    save,
+    source,
+)
 
 
-def audit(d, write):
+def audit(cache, d, write):
     eligible = d[d.eligible].copy()
     eligible["missing_boxes"] = eligible[["ALN", "ZOL"]].isna().any(axis=1)
     service = [
@@ -29,6 +38,36 @@ def audit(d, write):
         "services",
         write,
     )
+    quarter = eligible.DischargeDate.dt.to_period("Q").astype(str)
+    save(
+        eligible.groupby(quarter.rename("quarter"))[
+            ["eligible", "boxes", "dated", "documented"]
+        ]
+        .sum()
+        .reset_index(),
+        "discharge_quarters",
+        write,
+    )
+    sites = [
+        "LUMBAR BMD",
+        "NECK_BMD",
+        "HTOT_BMD",
+        "TROCH_BMD",
+        "INTER_BMD",
+        "WARDS_BMD",
+    ]
+    extra = pd.read_excel(source(cache), usecols=["ID", "CAL", *sites])
+    held = eligible[eligible.held & eligible.pool].merge(
+        extra, on="ID", validate="one_to_one"
+    )
+    held["positive_bmd_value"] = held[sites].gt(0).any(axis=1)
+    held["calcitonin_boxes"] = held.CAL.gt(0)
+    values = (
+        held.groupby(["BMD", "positive_bmd_value"])
+        .agg(n=("ID", "size"), with_calcitonin=("calcitonin_boxes", "sum"))
+        .reset_index()
+    )
+    save(values, "measurement_audit", write)
     timing = []
     for col in DRUG_DATES:
         date = d[col]
@@ -191,7 +230,7 @@ def timing(g, write):
 
 def evaluate(cache, write):
     d = admission(cache)
-    audit(d, write)
+    audit(cache, d, write)
     held = d[d.pool & d.held]
     forecasts = pd.read_csv(
         HERE / "forecasts.csv", dtype={"key": str}, float_precision="round_trip"
