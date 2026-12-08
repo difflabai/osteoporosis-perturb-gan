@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+In 58 older adults with displaced wrist fractures, above-elbow casting increased two-week arm disability by 18.4 points. A model trained in Finland identified a higher-risk group in Brazil, where 5/15 assigned above-elbow and 2/14 assigned below-elbow casts had residual dorsal tilt over 10°. [Randomized comparison and external inference](research/wrist_cast_length/README.md)
+
 Among 764 older adults with a minor fragility fracture near Glasgow’s −2.0 T-score cutoff, the local change in bisphosphonate recommendations was +9.6 per 100 (95% interval −4.9 to +23.4). The cutoff could not establish a reduction in repeat fractures. Frozen ParticleGAN adjustment narrowed the fracture interval by less than 1%. In a separate randomized service trial, 48% started treatment with nurse case management versus 28% with primary-care notification. [Held fracture forecasts, the historical cutoff and a tested care pathway](research/fracture_threshold/README.md)
 
 After fixation of 50 low-energy pertrochanteric fractures, teriparatide shortened mean X-ray union time by 3.1 weeks. At 12 weeks, hip function averaged 69.8 versus 68.6 on placebo (difference +1.2 points, 95% CI −7.8 to +10.2). ParticleGAN selected 11 of 20 held patients for treatment and estimated assigned-arm scores less accurately than the training means. The evidence leaves a mobility-guided adjunct unresolved. [Frozen patient forecasts, measured recovery and fracture prevention](research/hip_healing/README.md)
