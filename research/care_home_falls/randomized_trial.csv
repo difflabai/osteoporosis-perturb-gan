@@ -1,0 +1,36 @@
+endpoint,days,programme_n,programme_value,usual_n,usual_value,measure,adjustment,estimate,low95,high95
+falls_per_1000_resident_days,91-180 days,630,6.04 (14.02),712,10.38 (29.52),incidence_rate_ratio,stratification,0.57,0.45,0.71
+falls_per_1000_resident_days,91-180 days,630,6.04 (14.02),712,10.38 (29.52),incidence_rate_ratio,full,0.63,0.52,0.78
+falls_per_1000_resident_days,1-90 days,708,6.93 (20.56),826,10.24 (27.26),incidence_rate_ratio,stratification,0.6,0.49,0.73
+falls_per_1000_resident_days,1-90 days,708,6.93 (20.56),826,10.24 (27.26),incidence_rate_ratio,full,0.74,0.6,0.92
+falls_per_1000_resident_days,181-270 days,547,7.28 (16.67),633,9.21 (28.77),incidence_rate_ratio,stratification,0.85,0.69,1.05
+falls_per_1000_resident_days,181-270 days,547,7.28 (16.67),633,9.21 (28.77),incidence_rate_ratio,full,0.91,0.74,1.12
+falls_per_1000_resident_days,271-360 days,502,6.22 (12.88),573,9.22 (27.36),incidence_rate_ratio,stratification,0.79,0.6,1.03
+falls_per_1000_resident_days,271-360 days,502,6.22 (12.88),573,9.22 (27.36),incidence_rate_ratio,full,0.93,0.71,1.22
+Barthel index score,90,643,8.24 (6.12),726,7.87 (5.94),mean_difference,stratification,0.08,-0.96,1.13
+Barthel index score,90,643,8.24 (6.12),726,7.87 (5.94),mean_difference,full,-0.03,-0.69,0.64
+Barthel index score,180,584,8.12 (6.05),648,7.54 (5.86),mean_difference,stratification,0.16,-0.89,1.2
+Barthel index score,180,584,8.12 (6.05),648,7.54 (5.86),mean_difference,full,-0.02,-0.48,0.43
+Barthel index score,270,514,8.52 (6.17),576,7.18 (5.98),mean_difference,stratification,0.9,-0.29,2.1
+Barthel index score,270,514,8.52 (6.17),576,7.18 (5.98),mean_difference,full,0.46,-0.1,1.01
+Barthel index score,360,447,8.11 (6.20),519,6.86 (5.92),mean_difference,stratification,0.82,-0.32,1.96
+Barthel index score,360,447,8.11 (6.20),519,6.86 (5.92),mean_difference,full,0.44,-0.26,1.15
+PAM-RC scores,90,652,7.99 (6.01),736,8.16 (5.98),mean_difference,stratification,-0.41,-1.51,0.69
+PAM-RC scores,90,652,7.99 (6.01),736,8.16 (5.98),mean_difference,full,-0.1,-0.55,0.35
+PAM-RC scores,180,578,8.11 (6.05),633,7.74 (6.08),mean_difference,stratification,0.07,-1.04,1.17
+PAM-RC scores,180,578,8.11 (6.05),633,7.74 (6.08),mean_difference,full,0.23,-0.28,0.75
+PAM-RC scores,270,491,8.13 (5.98),576,7.59 (6.12),mean_difference,stratification,0.32,-0.9,1.54
+PAM-RC scores,270,491,8.13 (5.98),576,7.59 (6.12),mean_difference,full,0.43,-0.24,1.1
+PAM-RC scores,360,439,7.96 (5.63),520,7.19 (6.03),mean_difference,stratification,0.45,-0.57,1.47
+PAM-RC scores,360,439,7.96 (5.63),520,7.19 (6.03),mean_difference,full,0.49,-0.16,1.14
+Fractures (≥1),0-180,775,33 (4.3),822,42 (4.8),odds_ratio,stratification,1.19,0.7,2.01
+Fractures (≥1),181-360,600,9 (1.5),685,26 (3.8),odds_ratio,stratification,0.34,0.15,0.75
+Deaths,1-360,775,233 (30.1),882,281 (31.9),odds_ratio,stratification,0.93,0.73,1.2
+Fallers ((≥1),1-90,708,194 (27.4),826,266 (32.2),odds_ratio,stratification,0.7,0.5,1
+Fallers ((≥1),1-90,708,194 (27.4),826,266 (32.2),odds_ratio,full,0.75,0.53,1.05
+Fallers ((≥1),91-180,630,167 (26.5),712,216 (30.3),odds_ratio,stratification,0.76,0.56,1.03
+Fallers ((≥1),91-180,630,167 (26.5),712,216 (30.3),odds_ratio,full,0.81,0.6,1.1
+Fallers ((≥1),181-270,547,165 (30.2),633,187 (29.5),odds_ratio,stratification,1,0.73,1.37
+Fallers ((≥1),181-270,547,165 (30.2),633,187 (29.5),odds_ratio,full,1.06,0.78,1.45
+Fallers ((≥1),271-360,502,147 (29.3),573,175 (30.5),odds_ratio,stratification,0.88,0.6,1.29
+Fallers ((≥1),271-360,502,147 (29.3),573,175 (30.5),odds_ratio,full,0.94,0.65,1.37
