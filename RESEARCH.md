@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+After fixation of 50 low-energy pertrochanteric fractures, teriparatide shortened mean X-ray union time by 3.1 weeks. At 12 weeks, hip function averaged 69.8 versus 68.6 on placebo (difference +1.2 points, 95% CI −7.8 to +10.2). ParticleGAN selected 11 of 20 held patients for treatment and estimated assigned-arm scores less accurately than the training means. The evidence leaves a mobility-guided adjunct unresolved. [Frozen patient forecasts, measured recovery and fracture prevention](research/hip_healing/README.md)
+
 Among eight marrow donor cultures tested for bone formation in mice, ParticleGAN chose the three weakest. Day-7 alkaline phosphatase found two of the three strongest, with mean bone area of 9.55% versus 0.54% for the model. ITGA11 found all three among seven measured donors, but at a second site it found only one of the top three for dish mineralization. [Frozen donor predictions and comparison with measured outcomes](research/stromal_potency/README.md)
 
 A preoperative PENG block reduced severe positioning pain after hip fracture. In the 60-person trial, 28/30 with the block reported no or mild pain, versus 19/30 controls in the patient file and 14/30 in the published figure. The model did not improve on random allocation of 15 blocks among 30 held patients. In a separate trial with a mean age of 73, median positioning pain was 3/10 with PENG versus 5/10 with IV fentanyl. [Frozen offers, source reconciliation and older-patient outcomes](research/hip_positioning/README.md)
