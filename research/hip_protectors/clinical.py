@@ -7,7 +7,6 @@ import subprocess
 from pathlib import Path
 from urllib.request import urlopen
 
-import numpy as np
 import pandas as pd
 from lxml import etree
 from source import csv_file, document
@@ -131,6 +130,19 @@ def tables(cache):
     ), pd.DataFrame(trial)
 
 
+def audit_bounds(trial):
+    """Sharp limits given each faller has at least one fall, and the ever-worn count."""
+    out = trial[["target", "fallers", "ever_wore", "all_falls", "worn_falls"]].copy()
+    out["minimum_worn"] = out.ever_wore
+    out["maximum_worn"] = (out.all_falls - (out.fallers - out.ever_wore)).where(
+        out.ever_wore > 0, 0
+    )
+    assert out.worn_falls.between(out.minimum_worn, out.maximum_worn).all()
+    out["lower_coverage"] = out.minimum_worn / out.all_falls
+    out["upper_coverage"] = out.maximum_worn / out.all_falls
+    return out
+
+
 def transfer(falls, trial):
     rows = []
     canada = falls.query("study=='Canada'").set_index("exposure")
@@ -193,6 +205,7 @@ if __name__ == "__main__":
     for frame, name in [
         (falls, "fall_fractures.csv"),
         (trial, "randomized_arms.csv"),
+        (audit_bounds(trial), "audit_bounds.csv"),
         (transfer(falls, trial), "fracture_transfer.csv"),
     ]:
         csv_file(frame, name, a.write)
