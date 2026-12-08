@@ -88,8 +88,8 @@ def summarize(visits, write):
                     week=week,
                     randomized=len(group),
                     hhs_observed=group.hhs.count(),
-                    tug_completed=group.tug.count(),
-                    chair_completed=group.chair.count(),
+                    tug_recorded=group.tug.count(),
+                    chair_recorded=group.chair.count(),
                     **row,
                 )
             )
