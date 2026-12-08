@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+When care homes could prioritize one-quarter of residents for review, the existing fracture score reached about 50 of 124 future hip fractures in British Columbia and 38 of 92 in Manitoba. The Ontario-trained ParticleGAN reached about 47 and 36. A residential trial found fewer fractures when homes with low calcium and protein intake improved their menus across the facility. [Provincial forecasts, review coverage and randomized treatment outcomes](research/care_home_review/README.md)
+
 After denosumab withdrawal, ParticleGAN selected two time windows for bone-density monitoring. All three held-out repeat infusions recorded for density loss alone fell outside them. In a separate randomized trial, nine patients qualified for retreatment at month 24 on density loss alone. [Zoledronate timing, held-out predictions and randomized outcomes](research/zoledronate_timing/README.md)
 
 In a Swiss cohort of 104 women after denosumab, the 26 highest CTX readings identified 18 of 52 lumbar-spine bone losses. An Italian-trained ParticleGAN identified an expected 17.3. Finding 47 of the 52 losses required 80 scans in descending CTX order. [Cross-cohort predictions, scan workload and randomized treatment evidence](research/denosumab_ctx_dxa/README.md)
