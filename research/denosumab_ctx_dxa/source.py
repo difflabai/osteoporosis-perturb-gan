@@ -5,7 +5,6 @@ import hashlib
 import subprocess
 import tempfile
 from pathlib import Path
-from urllib.request import urlopen
 
 import numpy as np
 import pandas as pd
@@ -42,8 +41,18 @@ def extract(name, cache, outcomes, write):
     cache.mkdir(parents=True, exist_ok=True)
     path = cache / f"{name}.pdf"
     if not path.exists():
-        with urlopen(url, timeout=45) as response:
-            content = response.read()
+        content = subprocess.check_output(
+            [
+                "curl",
+                "--fail",
+                "--silent",
+                "--show-error",
+                "--location",
+                "--max-time",
+                "45",
+                url,
+            ]
+        )
         assert hashlib.sha256(content).hexdigest() == digest
         path.write_bytes(content)
     assert hashlib.sha256(path.read_bytes()).hexdigest() == digest

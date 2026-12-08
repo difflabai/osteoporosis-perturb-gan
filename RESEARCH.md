@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+In a Swiss cohort of 104 women after denosumab, the 26 highest CTX readings identified 18 of 52 lumbar-spine bone losses. An Italian-trained ParticleGAN identified an expected 17.3. Finding 47 of the 52 losses required 80 scans in descending CTX order. [Cross-cohort predictions, scan workload and randomized treatment evidence](research/denosumab_ctx_dxa/README.md)
+
 Separate treatment-arm models offered projected targets to 26 of 70 hip-fracture participants. The estimated gain in documented walking independence was +3.1 points versus ordinary treadmill for everyone (95% interval −14.6 to +20.7). [Individual offers and randomized comparison](research/hip_fracture_treadmill/separate/README.md)
 
 After fall-related hip fracture, independent walking was documented in 15/24 assigned projected stepping targets, 16/23 on ordinary treadmill and 14/23 with usual physiotherapy. Held-out ParticleGAN forecasts selected ordinary treadmill for every participant at a ten-point benefit threshold. A larger trial in community recurrent fallers found fewer total falls with virtual reality. [Participant forecasts, missing visits and randomized comparisons](research/hip_fracture_treadmill/README.md)
