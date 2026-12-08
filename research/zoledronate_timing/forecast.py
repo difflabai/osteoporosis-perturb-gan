@@ -6,6 +6,7 @@ from itertools import combinations
 
 import numpy as np
 import pandas as pd
+
 from events import HERE, TRIGGERS, table
 
 STEPS = (750, 1500, 3000)
