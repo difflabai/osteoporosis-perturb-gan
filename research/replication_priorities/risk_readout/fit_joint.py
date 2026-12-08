@@ -90,3 +90,44 @@ def fit_joint(raw, train_ids, digest, setting, seed, path, write):
             for key, value in out.items():
                 np.testing.assert_array_equal(value, saved[key])
     print(path.name, "saved" if write else "verified", flush=True)
+
+
+def restore_draws(archive, spec, variant, seed):
+    cpus = os.sched_getaffinity(0)
+    cfg = spec["variants"][variant].copy()
+    lr = cfg.pop("lr")
+    with seeded_cpu_rng(seed):
+        try:
+            model = ConditionalPGAN(
+                len(archive["mean"]),
+                1,
+                seed,
+                recipe_name=spec["recipe"],
+                learning_rate=lr,
+                settings=TrainingSettings(**spec["settings"], **cfg),
+            )
+        finally:
+            os.sched_setaffinity(0, cpus)
+        for prefix, module in [
+            ("generator", model.G),
+            ("critic", model.D),
+            ("prior", model.prior),
+        ]:
+            state = {}
+            for key, default in module.state_dict().items():
+                data = archive[f"{prefix}.{key}"]
+                state[key] = (
+                    torch.from_numpy(data.copy())
+                    if torch.is_tensor(default)
+                    else json.loads(data.item())
+                )
+            module.load_state_dict(state)
+        (noise,) = (
+            m for m in model.prior.modules() if isinstance(m, NormalNoiseManipulator)
+        )
+        noise.sigma = spec["draw_jitter"]
+        orig = model.sample(0, 4096, seed=8003 + seed).astype(np.float32)
+        fresh = model.sample(0, 4096, seed=9003 + seed).astype(np.float32)
+        np.testing.assert_array_equal(orig, archive["draws_3000"])
+        assert not np.array_equal(orig, fresh)
+        return orig, fresh
