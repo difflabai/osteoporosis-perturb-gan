@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+After femur fracture, the Barcelona digital liaison group entered 10.0 Barthel points ahead and finished 18.9 ahead among those measured. All eight deaths occurred in that group. In an independent Spanish hospital, the shared ParticleGAN and linear regression predicted one-year daily function with similar error. Norwegian rollout data more directly support organized follow-up to prevent a second hip fracture. [Daily function, survival, treatment coverage and repeat fractures](research/fracture_liaison_outcomes/README.md)
+
 Transferred ParticleGAN recommended standard physiotherapy for all 90 acute hip-fracture patients at a ten-point minimum benefit. The trial could not establish a subgroup advantage for extra strengthening. A separate 397-person trial improved mobility with comprehensive geriatric ward care despite a higher initial admission cost. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
 
 In the acute ward, 89/90 patients needed assistance at inclusion, and 15 still did at follow-up. With 30 review places the transferred ParticleGAN reached about five of those 15. An exploratory ranking using mobility before the fracture reached eight. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)

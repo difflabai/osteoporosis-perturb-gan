@@ -6,10 +6,12 @@ import json
 import os
 import sys
 from importlib.metadata import version
+
 import numpy as np
 import pandas as pd
 import torch
-from cohort import HERE, ENDS, table
+
+from cohort import ENDS, HERE, table
 
 sys.path.insert(0, str(HERE.parent / "replication_priorities/risk_readout"))
 from train import (
