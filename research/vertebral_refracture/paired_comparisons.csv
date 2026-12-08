@@ -1,0 +1,13 @@
+method,comparator,measure,difference,low95,high95
+strain_primary_3000,bmd_primary_3000,additional_events,2,-4,6.5
+strain_primary_3000,bmd_primary_3000,brier_improvement,0.0596511665432,-0.00925301738169,0.130950870733
+strain_primary_3000,bmd_logistic,additional_events,4,-2,8
+strain_primary_3000,bmd_logistic,brier_improvement,0.0121901506386,-0.0370543770394,0.0606144145962
+strain_primary_3000,strain_logistic,additional_events,2,-3,6
+strain_primary_3000,strain_logistic,brier_improvement,0.0222379423879,-0.0265500531752,0.0687397756069
+strain_primary_3000,age,additional_events,3.66666666667,-2,9
+strain_primary_3000,low_hip_bmd,additional_events,4,-1,9
+strain_primary_3000,training_rate,additional_events,6.16091954023,1.67816091954,9.64367816092
+strain_primary_3000,training_rate,brier_improvement,0.0281629770273,-0.036641176526,0.0905654999455
+strain_logistic,bmd_logistic,additional_events,2,-2,5
+strain_logistic,bmd_logistic,brier_improvement,-0.0100477917493,-0.0269652133108,0.00667619711536
