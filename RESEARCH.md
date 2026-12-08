@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+An age-and-weight cutoff selected in one US survey reached 51 of 62 measured cases of low femoral-neck density in an independent survey using 329 of 609 scan slots. At a tighter budget of 152 scans, age and weight reached about 34 cases, logistic regression 34 and ParticleGAN trained on measured density 28. Eleven confirmed cases fell outside the broader cutoff. [Independent scan forecasts, workload and missing measurements](research/femoral_neck_screen/README.md)
+
 In women starting oral bisphosphonates, 151 early reviews ordered by age reached about 24 of 52 recorded first fractures within five years. ParticleGAN tied all 604 women and reached 13 in expectation. In an independent US sample, age and weight reached about 34 of 59 measured low-density femoral necks in 151 scan slots. [Patient forecasts, DXA findings and randomized treatment evidence](research/first_fracture_review/README.md)
 
 Across 566 care-home review decisions, Poisson regression used 139 early slots to reach residents accounting for 539 of 882 subsequent falls. Recent fall count reached about 514 and ParticleGAN reached 501. Residents with no fall in the preceding year went on to have 215 falls. A separate randomized trial found that a facility-wide prevention programme reduced falls during months four to six. [Resident-level forecasts, review priorities and randomized outcomes](research/care_home_falls/README.md)
