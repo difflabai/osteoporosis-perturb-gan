@@ -1,6 +1,6 @@
 # Should hip-fracture rehabilitation add projected stepping targets?
 
-**The trial gives no reliable reason to choose projected targets over ordinary treadmill training for an individual patient.** Four weeks after training, independent level-ground walking was documented in 15/24 assigned projected targets, 16/23 assigned ordinary treadmill and 14/23 assigned usual physiotherapy. The held-out model predicted essentially the same chance under either treadmill option for every participant. One executive-function subgroup merits replication, but its apparent advantage depends on who returned for assessment. [Frozen protocol](PROTOCOL.md) · [Randomized comparisons](walking_contrasts.csv)
+**The trial gives no reliable reason to choose projected targets over ordinary treadmill training for an individual patient.** Four weeks after training, independent level-ground walking was documented in 15/24 assigned projected targets, 16/23 assigned ordinary treadmill and 14/23 assigned usual physiotherapy. The held-out model predicted essentially the same chance under either treadmill option for every participant. One executive-function subgroup merits replication, but its apparent advantage depends on who returned for assessment. [Frozen protocol](PROTOCOL.md) · [Randomized comparisons](walking_contrasts.csv) [Separate rehabilitation-arm model comparison](separate/README.md)
 
 ![Walking outcomes in the three assigned groups and the projected-versus-ordinary difference by executive function](walking_after_training.png)
 

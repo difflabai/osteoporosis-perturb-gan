@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+from contextlib import contextmanager
 
 import numpy as np
 import pandas as pd
@@ -18,8 +19,33 @@ def design(x, arms):
     return np.column_stack((x, contrasts, interactions))
 
 
-def forecast(write):
+@contextmanager
+def saved_fit(name, separate):
+    if not separate:
+        with np.load(HERE / "weights" / name) as saved:
+            yield saved
+        return
+    merged = {}
+    pieces = {step: [] for step in STEPS}
+    for arm in ARMS:
+        with np.load(HERE / "separate" / "weights" / arm / name) as saved:
+            assert str(saved["arm"]) == arm
+            for key in ["mean", "sd", "source_sha256", "feature_medians"]:
+                if key in merged:
+                    np.testing.assert_array_equal(merged[key], saved[key])
+                else:
+                    merged[key] = saved[key]
+            for step in STEPS:
+                pieces[step].append(saved[f"standard_draws_{step}"])
+    for step, arrays in pieces.items():
+        merged[f"standard_draws_{step}"] = np.concatenate(arrays)
+    yield merged
+
+
+def forecast(write, separate=False):
+    output = "separate/" if separate else ""
     rows = []
+    seed_rows = []
     for fold in range(3):
         src = HERE / f"train_{fold}.csv"
         tr = pd.read_csv(src)
@@ -49,7 +75,7 @@ def forecast(write):
         for model in ["primary", "challenger"]:
             per_seed = {(step, arm): [] for step in STEPS for arm in ARMS}
             for seed in [22, 251]:
-                with np.load(HERE / "weights" / f"fold{fold}-{model}-{seed}.npz") as f:
+                with saved_fit(f"fold{fold}-{model}-{seed}.npz", separate) as f:
                     assert (
                         str(f["source_sha256"])
                         == hashlib.sha256(src.read_bytes()).hexdigest()
@@ -66,9 +92,13 @@ def forecast(write):
                             ix = np.argsort(distances, axis=1, kind="stable")[
                                 :, : len(draws) // 4
                             ]
-                            per_seed[step, arm].append(
-                                (draws[ix, -1] > cutoff).mean(axis=1)
-                            )
+                            prob = (draws[ix, -1] > cutoff).mean(axis=1)
+                            per_seed[step, arm].append(prob)
+                            if separate:
+                                seed_rows.extend(
+                                    (person, fold, model, seed, step, arm, p)
+                                    for person, p in zip(te.person, prob)
+                                )
             results.update(
                 {(model, s, a): np.mean(v, axis=0) for (s, a), v in per_seed.items()}
             )
@@ -86,7 +116,21 @@ def forecast(write):
     forecasts = pd.DataFrame(
         rows, columns=["person", "fold", "method", "updates", "option", "probability"]
     )
-    table(forecasts, "forecasts.csv", write)
+    table(forecasts, output + "forecasts.csv", write)
+    if separate:
+        seed_table = pd.DataFrame(
+            seed_rows,
+            columns=[
+                "person",
+                "fold",
+                "method",
+                "seed",
+                "updates",
+                "option",
+                "probability",
+            ],
+        )
+        table(seed_table, output + "seed_forecasts.csv", write)
     wide = forecasts.pivot(
         index=["person", "fold", "method", "updates"],
         columns="option",
@@ -103,10 +147,12 @@ def forecast(write):
             "conventional",
         )
         offers.append(out)
-    table(pd.concat(offers, ignore_index=True), "offers.csv", write)
+    table(pd.concat(offers, ignore_index=True), output + "offers.csv", write)
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--separate", action="store_true")
     p.add_argument("--write", action="store_true")
-    forecast(p.parse_args().write)
+    a = p.parse_args()
+    forecast(a.write, a.separate)
