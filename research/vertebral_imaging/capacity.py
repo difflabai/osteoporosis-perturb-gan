@@ -26,6 +26,34 @@ def slots_for_fraction(groups, counts, outcomes):
     return int(sizes[:group].sum() + np.ceil(take - 1e-9))
 
 
+def workload_comparison(f, ids, y):
+    n = len(ids)
+    methods = ["age", "hip_frax", "real_kde", PRIMARY]
+    groups = [
+        np.unique(
+            -f[f.method == method].set_index("SEQN").loc[ids, "score"].to_numpy(),
+            return_inverse=True,
+        )[1]
+        for method in methods
+    ]
+    estimates = np.array([slots_for_fraction(g, np.ones(n, int), y) for g in groups])
+    rng = np.random.default_rng(12805)
+    delta = []
+    for _ in range(3000):
+        count = np.bincount(rng.integers(n, size=n), minlength=n)
+        slots = np.array([slots_for_fraction(g, count, y) for g in groups])
+        delta.append(slots[:-1] - slots[-1])
+    ci = np.quantile(delta, [0.025, 0.975], axis=0)
+    return pd.DataFrame(
+        {
+            "comparator": methods[:-1],
+            "slots_saved_by_model": estimates[:-1] - estimates[-1],
+            "low": ci[0],
+            "high": ci[1],
+        }
+    )
+
+
 def capacity(cache, write):
     f = pd.read_csv(HERE / "priorities.csv")
     ids = f.loc[f.method == PRIMARY, "SEQN"]
@@ -69,34 +97,7 @@ def capacity(cache, write):
                 np.arange(n + 1), np.r_[0, counts[:, 0]], label=label, color=color, lw=2
             )
     save(pd.DataFrame(rows), "workload.csv", write)
-    methods = ["age", "hip_frax", "real_kde", PRIMARY]
-    groups = [
-        np.unique(
-            -f[f.method == method].set_index("SEQN").loc[ids, "score"].to_numpy(),
-            return_inverse=True,
-        )[1]
-        for method in methods
-    ]
-    estimates = np.array([slots_for_fraction(g, np.ones(n, int), y) for g in groups])
-    rng = np.random.default_rng(12805)
-    delta = []
-    for _ in range(3000):
-        count = np.bincount(rng.integers(n, size=n), minlength=n)
-        slots = np.array([slots_for_fraction(g, count, y) for g in groups])
-        delta.append(slots[:-1] - slots[-1])
-    ci = np.quantile(delta, [0.025, 0.975], axis=0)
-    save(
-        pd.DataFrame(
-            {
-                "comparator": methods[:-1],
-                "slots_saved_by_model": estimates[:-1] - estimates[-1],
-                "low": ci[0],
-                "high": ci[1],
-            }
-        ),
-        "workload_uncertainty.csv",
-        write,
-    )
+    save(workload_comparison(f, ids, y), "workload_uncertainty.csv", write)
     ax.axvline(n // 4, color="#9e9e9e", lw=0.9, ls="--")
     ax.annotate(
         f"{n // 4} slots",

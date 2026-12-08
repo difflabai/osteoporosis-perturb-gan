@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+Specialist spine readings found 22 older women with moderate or severe vertebral deformities, including ten above the femoral-neck density cutoff and below both numerical FRAX thresholds. Age reached 12 of 22 in 118 imaging slots and ParticleGAN reached ten. In a separate group of older men, reaching 20 of 25 cases took 293 slots with the transferred model and 288 with the measured development profiles. [Individual imaging forecasts, measured findings and fracture-prevention evidence](research/vertebral_imaging/README.md)
+
 An age-and-weight cutoff selected in one US survey reached 51 of 62 measured cases of low femoral-neck density in an independent survey using 329 of 609 scan slots. At a tighter budget of 152 scans, age and weight reached about 34 cases, logistic regression 34 and ParticleGAN trained on measured density 28. Eleven confirmed cases fell outside the broader cutoff. [Independent scan forecasts, workload and missing measurements](research/femoral_neck_screen/README.md)
 
 In women starting oral bisphosphonates, 151 early reviews ordered by age reached about 24 of 52 recorded first fractures within five years. ParticleGAN tied all 604 women and reached 13 in expectation. In an independent US sample, age and weight reached about 34 of 59 measured low-density femoral necks in 151 scan slots. [Patient forecasts, DXA findings and randomized treatment evidence](research/first_fracture_review/README.md)

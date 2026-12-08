@@ -16,6 +16,7 @@ from survey import CDC, module, participants
 save = partial(table, directory=HERE)
 FEATURES = ["age", "neck", "loss_cm"]
 HASHES = {
+    "RXQ_RX_H": "ca9801043c20b2074e20baf73130e1ce25c4115f2270649997f6c2ef936b23b6",
     "DXXSPN_H": "71d4f9062d5c12d0108c071036cebb0e9fb53fff368d569c734b350b5950ceca",
     "WHQ_H": "382b46fbd46ac9a0282a15aa2e8c978a8ee594a96eb50b29fede424b593f7cc1",
     "DXXFRX_H": "c9409f512535c14256d45ca8b2a2cd1f370340cd96ff44535b5fb584d892d733",
@@ -35,7 +36,7 @@ def release(cache, code):
         path.write_bytes(data)
     if hashlib.sha256(path.read_bytes()).hexdigest() != HASHES[code]:
         raise ValueError("Source changed: " + code)
-    d = pd.read_sas(path).set_index("SEQN", verify_integrity=True)
+    d = pd.read_sas(path).set_index("SEQN", verify_integrity=(code != "RXQ_RX_H"))
     d.index = d.index.astype(int)
     return d
 
