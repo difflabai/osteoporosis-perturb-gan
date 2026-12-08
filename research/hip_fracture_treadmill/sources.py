@@ -58,6 +58,16 @@ def extract(path, write):
             col = f"{name}_T{t}"
             if col in raw:
                 df[f"{name.lower()}{t}"] = pd.to_numeric(raw[col])
+    for visit in [1, 2]:
+        measures = {
+            "obstacle_success": f"Obstacle success rate_T{visit} (%)",
+            "obstacle_speed": f"10MWT_obstacle T{visit} (km/h)",
+            "cognitive_speed": f"10MWT_cognitive T{visit} (km/h)",
+            "ordinary_speed": f"10MWT_T{visit} (km/h)",
+            "subtractions_walking": f"Number of succesful subtractions during walking_T{visit} (scaled to 60 s)",
+        }
+        for name, column in measures.items():
+            df[f"{name}{visit}"] = pd.to_numeric(raw[column])
     df["long_walk"] = raw["Pre-fracture tolerated walking distance (m)"].map(
         {"<1000": 0, ">1000": 1}
     )

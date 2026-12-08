@@ -1,5 +1,7 @@
 # Osteoporosis treatment research
 
+After fall-related hip fracture, independent walking was documented in 15/24 assigned projected stepping targets, 16/23 on ordinary treadmill and 14/23 with usual physiotherapy. Held-out ParticleGAN forecasts selected ordinary treadmill for every participant at a ten-point benefit threshold. A larger trial in community recurrent fallers found fewer total falls with virtual reality. [Participant forecasts, missing visits and randomized comparisons](research/hip_fracture_treadmill/README.md)
+
 The zoledronate model would have stopped at 1 µM for 26 of 46 donor cultures and missed four of the five higher resorption midpoints. At 10 µM, a curve extrapolated from low concentrations predicted 1.67% eroded surface for one donor whose cells actually eroded 5.80%. Keep the higher concentrations in the positive-control series. [Held-out donor inference and measured dose responses](research/zoledronate_donor_sensitivity/README.md)
 
 After femur fracture, the Barcelona digital liaison group entered 10.0 Barthel points ahead and finished 18.9 ahead among those measured. All eight deaths occurred in that group. In an independent Spanish hospital, the shared ParticleGAN and linear regression predicted one-year daily function with similar error. Norwegian rollout data more directly support organized follow-up to prevent a second hip fracture. [Daily function, survival, treatment coverage and repeat fractures](research/fracture_liaison_outcomes/README.md)

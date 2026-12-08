@@ -5,8 +5,8 @@ import argparse
 import numpy as np
 import pandas as pd
 from scipy.stats import t
-from statsmodels.stats.proportion import confint_proportions_2indep
 from sources import ARMS, HERE, table
+from statsmodels.stats.proportion import confint_proportions_2indep
 
 
 def mean_interval(values, groups):
@@ -261,16 +261,16 @@ def evaluate(write):
 
     def record(method, step, threshold, action):
         aug, ipw, match = contribution(action)
-        row = dict(
-            method=method,
-            updates=step,
-            threshold=threshold,
-            offered_adaptability=(action == 1).sum(),
-            matched=match.sum(),
-            documented_matches=(match * y).sum(),
-            augmented_value=aug.mean(),
-            ipw_value=ipw.mean(),
-        )
+        row = {
+            "method": method,
+            "updates": step,
+            "threshold": threshold,
+            "offered_adaptability": (action == 1).sum(),
+            "matched": match.sum(),
+            "documented_matches": (match * y).sum(),
+            "augmented_value": aug.mean(),
+            "ipw_value": ipw.mean(),
+        }
         for arm in ("conventional", "adaptability"):
             other, other_ipw, _ = universal[arm]
             rd, lo, hi = mean_interval(aug - other, d.group6)
@@ -297,6 +297,13 @@ def evaluate(write):
 
     for arm in ARMS:
         record("universal_" + arm, 0, np.nan, np.repeat(ARMS.index(arm), len(d)))
+    # Exploratory after observing subgroup contrasts. The one missing baseline TMT stays on conventional.
+    record(
+        "exploratory_tmt_incomplete",
+        0,
+        np.nan,
+        d.tmt_complete.eq(0).to_numpy(dtype=int),
+    )
     for (method, step, threshold), g in offers.groupby(
         ["method", "updates", "threshold"]
     ):

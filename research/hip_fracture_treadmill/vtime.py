@@ -8,9 +8,8 @@ from pathlib import Path
 from urllib.request import urlopen
 
 import pandas as pd
-from statsmodels.stats.proportion import confint_proportions_2indep
-
 from sources import table
+from statsmodels.stats.proportion import confint_proportions_2indep
 
 URL = "https://ndownloader.figshare.com/files/69817782"
 HASH = "817e16da2b4deabd6d67a0f307141f6e9ac923d9fbe4b39d384951a8a0918286"
