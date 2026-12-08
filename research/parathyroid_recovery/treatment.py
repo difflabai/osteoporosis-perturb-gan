@@ -5,7 +5,7 @@ import argparse
 import numpy as np
 import pandas as pd
 from cohort import table
-from scipy.stats import binomtest
+from scipy.stats import binomtest, t
 
 
 def difference(a, n, b, m):
@@ -39,6 +39,15 @@ if __name__ == "__main__":
             "10.1016/j.eprac.2026.07.020",
         ),
         ("zoledronate", "paresthesias", 10, 24, 3, 24, "10.1016/j.eprac.2026.07.020"),
+        (
+            "calcitriol",
+            "symptomatic_hypocalcemia",
+            11,
+            40,
+            28,
+            40,
+            "10.1007/s40618-022-01963-8",
+        ),
         (
             "parathyroidectomy",
             "new_fracture_ten_year_cohort",
@@ -78,3 +87,28 @@ if __name__ == "__main__":
         for j in range(24 - m + 1)
     ]
     table(pd.DataFrame(rows), "randomized_bounds.csv", args.write)
+
+    means = []
+    for endpoint, active, sd1, control, sd0 in [
+        ("calcium_48h_mg_dl", 8.57, 0.30, 8.33, 0.38),
+        ("hospital_days", 1.26, 0.45, 1.77, 0.62),
+    ]:
+        variance = np.array([sd1**2 / 40, sd0**2 / 40])
+        df = variance.sum() ** 2 / (variance**2 / 39).sum()
+        margin = t.ppf(0.975, df) * np.sqrt(variance.sum())
+        point = active - control
+        means.append(
+            {
+                "endpoint": endpoint,
+                "active_n": 40,
+                "control_n": 40,
+                "active_mean": active,
+                "active_sd": sd1,
+                "control_mean": control,
+                "control_sd": sd0,
+                "difference": point,
+                "lo": point - margin,
+                "hi": point + margin,
+            }
+        )
+    table(pd.DataFrame(means), "calcitriol.csv", args.write)
