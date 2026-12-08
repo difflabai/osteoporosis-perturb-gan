@@ -18,6 +18,8 @@ The first-year ARCH counts identify separate fracture and cardiovascular risks. 
 
 During hip-fracture admission, 32/45 patients on added strength training and 34/45 on usual physiotherapy regained basic mobility with no or light pain on a follow-up walking test. Six-month home rehabilitation addresses a different stage of recovery. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+In ALLHAT, first hip or pelvic fracture hospitalization by five years was about 3.2 per 1,000 less frequent with chlorthalidone than with amlodipine or lisinopril. A forecast using the previous four quarters was closer to the later trial results than either ParticleGAN configuration. The evidence for switching from hydrochlorothiazide concerns increased hypokalemia, while fracture benefit remains unmeasured in that comparison. [Fracture curves, forecast test and randomized safety evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/664945aaa5bbd27744a8bbc0c2112decc6ae352a/research/thiazide_fracture/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
