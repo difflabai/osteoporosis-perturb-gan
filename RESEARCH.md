@@ -18,6 +18,8 @@ The first-year ARCH counts identify separate fracture and cardiovascular risks. 
 
 During hip-fracture admission, 32/45 patients on added strength training and 34/45 on usual physiotherapy regained basic mobility with no or light pain on a follow-up walking test. Six-month home rehabilitation addresses a different stage of recovery. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+In CREDENCE, 100 mg canagliflozin for type 2 diabetes with albuminuric kidney disease reduced the major kidney or cardiovascular outcome from 340/2,199 to 245/2,202. First fractures occurred in 67 treated versus 68 placebo recipients. Prior fracture predicted future fractures, with an imprecise treatment effect in that subgroup. The primary ParticleGAN forecast missed the advancement criterion in two external trials. [Fracture warning, renal benefit and treatment tradeoffs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/9950d3b2c6444c05a6c41c9ea63f98de0e6e0467/research/canagliflozin_fracture/README.md)
+
 ## Research approach
 
 Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
