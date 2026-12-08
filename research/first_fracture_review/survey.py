@@ -6,7 +6,6 @@ from pathlib import Path
 from urllib.request import urlopen
 
 import pandas as pd
-
 from cohort import table
 from forecast import predict
 

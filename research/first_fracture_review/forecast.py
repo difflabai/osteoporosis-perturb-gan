@@ -5,10 +5,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from cohort import FEATURES, HERE, HORIZON, split, table
 from sklearn.linear_model import LogisticRegression
 from statsmodels.duration.hazard_regression import PHReg
-
-from cohort import FEATURES, HERE, HORIZON, split, table
 
 BASE = ["uniform", "older_age", "lower_bmi", "ridge", "cox"]
 PRIMARY = "primary_both_3000"
