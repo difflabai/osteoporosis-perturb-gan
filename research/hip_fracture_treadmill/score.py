@@ -200,14 +200,15 @@ def direct(d, write):
     )
 
 
-def evaluate(write):
+def evaluate(write, separate=False):
+    output = "separate/" if separate else ""
     d = (
         pd.read_csv(HERE / "participants.csv")
         .sort_values("person")
         .reset_index(drop=True)
     )
-    f = pd.read_csv(HERE / "forecasts.csv")
-    offers = pd.read_csv(HERE / "offers.csv")
+    f = pd.read_csv(HERE / output / "forecasts.csv")
+    offers = pd.read_csv(HERE / output / "offers.csv")
     val = f.merge(
         d[["person", "arm", "documented"]], on="person", validate="many_to_one"
     )
@@ -239,7 +240,7 @@ def evaluate(write):
             "brier",
         ],
     )
-    table(score, "model_scores.csv", write)
+    table(score, output + "model_scores.csv", write)
     mu = (
         f.query("method=='logistic'")
         .pivot(index="person", columns="option", values="probability")
@@ -316,8 +317,9 @@ def evaluate(write):
             g.offer.map({a: i for i, a in enumerate(ARMS)}).to_numpy(),
         )
     policy = pd.DataFrame(policies)
-    table(policy, "policy_values.csv", write)
-    direct(d, write)
+    table(policy, output + "policy_values.csv", write)
+    if not separate:
+        direct(d, write)
     final = policy.query(
         "method=='primary' and updates==3000 and threshold==0.10"
     ).iloc[0]
@@ -338,5 +340,7 @@ def evaluate(write):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--separate", action="store_true")
     p.add_argument("--write", action="store_true")
-    evaluate(p.parse_args().write)
+    a = p.parse_args()
+    evaluate(a.write, a.separate)
