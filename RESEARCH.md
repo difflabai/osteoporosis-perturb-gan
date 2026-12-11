@@ -1,6 +1,8 @@
 # Osteoporosis treatment research
 
-Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.
+**Treatment decision · 11 December 2026**
+
+The losartan metabolite EXP3174 kept a predicted RNA signal at 1 nM. The same rule missed both measured resorption controls. Keep direct measurement of resorbed area as the deciding test. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 ## Research approach
 
@@ -9,6 +11,8 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
 ## Candidate leaderboard
+
+**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
 
 The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. [All 12 confirmations](results/catalog_screen/confirmation_ranking.csv) · [All 2,265 first-pass ranks](results/catalog_screen/ranking.csv)
 
@@ -47,7 +51,7 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 ## Next experiment
 
-Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
+Verify the response of human osteoclasts to zoledronic acid and raloxifene by measuring resorbed area and viable cells. Compare losartan with EXP3174 only where measured exposure and functional data are available. The RNA result alone earns neither an assay slot nor a claim about fracture prevention. [Treatment decisions and model results](research/treatment/README.md)
 
 ## Evidence and reproduction
 

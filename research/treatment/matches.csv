@@ -1,0 +1,37 @@
+profile,seed,exposure,closest,correct,same_similarity,best_other
+day9,61,losartan carboxylic acid@1,losartan carboxylic acid@1,True,0.501751746,0.191893928
+day9,61,losartan@1,losartan carboxylic acid@1,False,0.206327321,0.601256048
+day9,61,pravastatin@1,telmisartan@1,False,0.0171082962,0.484691933
+day9,61,raloxifene@1,raloxifene@1,True,0.570992369,0.353254569
+day9,61,telmisartan@1,telmisartan@1,True,0.50426414,0.165491006
+day9,61,zoledronic acid@1,zoledronic acid@1,True,0.491657967,0.0504152465
+day9,127,losartan carboxylic acid@1,losartan carboxylic acid@1,True,0.425376007,0.368122651
+day9,127,losartan@1,zoledronic acid@1,False,-0.0430854241,0.166884286
+day9,127,pravastatin@1,pravastatin@1,True,0.189585514,0.0824901525
+day9,127,raloxifene@1,raloxifene@1,True,0.511797818,0.11128316
+day9,127,telmisartan@1,telmisartan@1,True,0.37631232,0.100851893
+day9,127,zoledronic acid@1,zoledronic acid@1,True,0.14386011,0.0487245105
+day9,293,losartan carboxylic acid@1,losartan carboxylic acid@1,True,0.500383161,0.486306313
+day9,293,losartan@1,losartan carboxylic acid@1,False,0.253686519,0.316834038
+day9,293,pravastatin@1,raloxifene@1,False,0.0182418102,0.47317062
+day9,293,raloxifene@1,raloxifene@1,True,0.651970198,-0.0012604963
+day9,293,telmisartan@1,telmisartan@1,True,0.631576178,0.41787802
+day9,293,zoledronic acid@1,zoledronic acid@1,True,0.518707222,0.228962183
+oc_like,61,losartan carboxylic acid@1,losartan carboxylic acid@1,True,0.207225229,0.116041397
+oc_like,61,losartan@1,losartan carboxylic acid@1,False,0.0468222202,0.364534122
+oc_like,61,pravastatin@1,pravastatin@1,True,0.421346185,0.0540143873
+oc_like,61,raloxifene@1,raloxifene@1,True,0.292559811,0.0822579672
+oc_like,61,telmisartan@1,zoledronic acid@1,False,0.310376956,0.383874084
+oc_like,61,zoledronic acid@1,zoledronic acid@1,True,0.220389147,0.216702791
+oc_like,127,losartan carboxylic acid@1,losartan@1,False,0.0487239455,0.387240016
+oc_like,127,losartan@1,zoledronic acid@1,False,-0.0626580401,0.229625017
+oc_like,127,pravastatin@1,pravastatin@1,True,0.259880444,0.0374220064
+oc_like,127,raloxifene@1,raloxifene@1,True,0.429581996,0.148173915
+oc_like,127,telmisartan@1,telmisartan@1,True,0.203354809,0.136720293
+oc_like,127,zoledronic acid@1,zoledronic acid@1,True,0.353514274,0.304895157
+oc_like,293,losartan carboxylic acid@1,losartan@1,False,0.0128361876,0.20923177
+oc_like,293,losartan@1,losartan carboxylic acid@1,False,0.206094408,0.296656647
+oc_like,293,pravastatin@1,pravastatin@1,True,0.171190225,0.135111372
+oc_like,293,raloxifene@1,raloxifene@1,True,0.425913782,0.178018329
+oc_like,293,telmisartan@1,telmisartan@1,True,0.251440483,0.0138329359
+oc_like,293,zoledronic acid@1,zoledronic acid@1,True,0.509436468,0.127958129

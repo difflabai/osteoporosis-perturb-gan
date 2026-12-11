@@ -1,0 +1,60 @@
+# Osteoporosis · Does the losartan signal survive an exposure check?
+
+**EXP3174, the active metabolite of losartan, is worth distinguishing from the parent in an existing functional dataset.** Its RNA signal persisted at 1 nM. However, the same decision rule missed both known resorption controls. This result does not justify selecting a treatment or prioritizing an assay by RNA score.
+
+## What changed after inference
+
+We ran Google CellGemma on two mature osteoclast profiles, then compared the decoded changes with two measured maturation contrasts and the direction learned by 24 saved networks. Losartan and EXP3174 looked strongest at nominal 1 µM. After seeing that panel we [specified an exposure check](exposure/design.md) using the same scoring rule across doses and positive controls. We required six of six positive batches on all three references and at least four exceeding the blank gap. A miss on either functional control disqualifies the score for allocating an assay.
+
+| Exposure | Positive on all three | Above all three blank gaps | Interpretation |
+| --- | ---: | ---: | --- |
+| Losartan, 1 µM | 6/6 | 4/6 | Original signal |
+| EXP3174, 1 µM | 6/6 | 4/6 | Original signal |
+| Losartan, 7 nM | 4/6 | 3/6 | Miss |
+| EXP3174, 1 nM | 6/6 | 4/6 | RNA criterion met |
+| Losartan, 1 nM | 4/6 | 3/6 | Dose comparison |
+| EXP3174, 7 nM | 5/6 | 3/6 | Dose comparison |
+| Raloxifene, 29 nM | 3/6 | 1/6 | Missed control |
+| Zoledronic acid, 173 nM | 2/6 | 2/6 | Missed control |
+
+**The model did not resolve the metabolite dose.** In five of six matches the closest response to 1 nM EXP3174 was its 7 nM response, and the sixth was losartan. The correct exposure matched in 25/36 active predictions on the initial panel and 19/36 in the follow-up. All 96 generations, including 24 blanks, hit the token cap. These are partial RNA predictions. [Initial panel including telmisartan and pravastatin](summary.csv) · [Follow-up](exposure/summary.csv) · [Exposure matches](exposure/matches.csv) · [Raw follow-up](exposure/draws/)
+
+## Why these concentrations
+
+The [losartan label, section 12.3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f1c20aa-2028-412d-e053-2995a90a1368) reports adult mean peak plasma concentrations after seven days at 50 mg daily. Multiplying 224 and 212 ng/mL by plasma free fractions of 1.3% and 0.2%, then converting with the respective parent and metabolite molar masses of 422.9 and 436.9 g/mol, gives about 6.9 and 0.97 nM. These peaks need not coincide. Free concentration in bone, duration of exposure and binding in culture remain unknown. A prompt at a nominal concentration cannot establish any of them.
+
+The positive controls are anchored to mean concentrations that halved resorbed bone area in one human osteoclast assay. The study reported three independent dose-response curves without establishing three different biological donors. Blocking mature-cell resorption and reversing an RNA maturation profile are different effects. [Functional assay, Fig. 5](https://doi.org/10.1186/1479-5876-2-6) · [Prior transfer test](https://github.com/difflabai/osteoporosis-perturb-gan/pull/2)
+
+## Where to spend one experiment
+
+Keep **direct resorbed area** as the deciding endpoint. First establish the response to vehicle and both functional controls across independent human donors. If suitable existing measurements or spare comparison slots are available, compare EXP3174, parent and telmisartan with measured free exposure. Require a reproducible reduction in area without loss of viable mature cells or impaired bone formation. Drop a finding confined to excessive exposure or explained by cell loss. The [earlier losartan rank reversal](../../STATUS.md#drug-selection) and [randomized telmisartan safety counts](https://github.com/difflabai/osteoporosis-perturb-gan/pull/23) give no basis for a fracture-prevention claim.
+
+## Inputs
+
+We used the mean of eight day-9 samples in [GSE246769](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246769) and eight OC-like samples in [GSE225974](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225974). These supply the mature sides of the two measured [reference contrasts](../../results/inference_drug_panel/signatures.csv). They are not independent validations of drug response. For the learned contrast we reloaded the [24 maturation checkpoints](../../results/long_training/maturation/), eight leave-one-donor-out fits with three seeds each, at 20,000 steps. We predicted day 9 minus day 0, averaged seeds within fold and retained genes covered in at least six folds. The code checks agreement with the archived 483-gene network contrast. The optional exporter takes the directory of the two prepared GEO studies as its argument.
+
+## How to read the scores
+
+This was a retrospective check of specific compounds. Existing results influenced panel selection. There were no new biological observations. The earlier [study protocol](../PROTOCOL.md) still governs a future test on unseen outcomes.
+
+* Run [Google CellGemma E4B](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76) in bfloat16 with its Tahoe drug prompt and expression decoder. Each input is an average expression profile outside the model's original perturbation setting. Rank the top 1,000 expressed genes in the source and in the source shifted by the Tahoe mean. Supply the name, SMILES and nominal µM in [the panel](panel.json). Chemical identifiers refer to the structures submitted. A parent structure does not reproduce a formulation, tissue distribution or metabolism.
+* Each batch uses one profile and one sampling seed (61, 127 or 293), rotating positions. Two identical synthetic blanks specify “none”, empty SMILES and zero concentration. They estimate how much the model varies when asked the same question twice. They are not biological vehicle controls. Truncate at 320 generated tokens, discarding the last word if it could be incomplete. Capping changes both gene coverage and the length features used by the decoder. Treat capped sequences as prefixes.
+* Decode the signed genes into expression residuals relative to the shared mean. Project onto the negative of each reference vector scaled to unit length on available genes. Subtract the two blanks’ mean projection within that batch. Positive means movement opposite the reference relative to these prompts. The **blank gap** is the absolute difference between the two blank projections. Count a batch only when the change exceeds that gap on every reference. This is a descriptive noise check with two blanks. It gives neither a significance test nor a probability of benefit.
+* Separately ask whether a response identifies its exposure. Center each active panel by subtracting its across-exposure mean vector. Match each centered response to the closest mean response from the other two seeds for that profile by cosine similarity, counting ties as misses. Similarity can reflect compound names, structure, concentration and generation artifacts. It does not establish accuracy.
+* [Raw generations](draws/) · [Decoder projections](scores.csv) · [Paired changes](paired.csv) · [Medians and counts](summary.csv) · [Exposure matches](matches.csv) · [Disease model code](targets.py)
+
+## Replay
+
+From this directory, use Python 3.11 in a separate environment. The CPU check needs only the pinned Tahoe decoder files from Hugging Face and the files in this repository. It rebuilds the prompt digests, runs the saved local models, decodes the cached generations and compares all numerical tables. The recorded run used PyTorch 2.14.1+cu130 and RTX A6000 GPUs. Hugging Face access to the model is needed on a cold cache.
+
+```sh
+python -m pip install -r requirements.txt
+python -B score.py --check
+python -B score.py --panel exposure --check
+```
+
+To generate again, work in a copy of this directory with the relevant `draws/` directory moved aside. Run `python -B generate.py . exposure` on a suitable GPU and repeat scoring without `--check`. Existing batches are reused after checking their configuration. Exact sampled strings can vary with the software and GPU. The [profile exporter](profiles.py) is optional. The input profiles are included.
+
+## Earlier attempts
+
+The [index of 119 earlier research PRs](previous.csv) records the review links, head commits and base branches on 2026-12-11. These are historical experiments. Their open status carries no priority. This review starts from `main` and is independent of the earlier branches.

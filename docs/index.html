@@ -17,7 +17,8 @@
 </div></header>
 <main>
 <div class="intro"><div class="wrap hero">
-<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Osteoporosis treatment research</h1><p>Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.</p>
+<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Osteoporosis treatment research</h1><p><strong>Treatment decision · 11 December 2026</strong></p>
+<p>The losartan metabolite EXP3174 kept a predicted RNA signal at 1 nM. The same rule missed both measured resorption controls. Keep direct measurement of resorbed area as the deciding test. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/previous.csv">Earlier research PRs</a></p>
 </div>
 <div class="count"><strong>2,265</strong><span>distinct drug structures screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
 </div></div>
@@ -30,6 +31,7 @@
 </section>
 <section id="candidate-leaderboard" class="level2">
 <h2>Candidate leaderboard</h2>
+<p><strong>Earlier screens.</strong> The tables preserve the original rankings and their endpoints. See the <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> for which compounds merit follow-up now.</p>
 <p>The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">All 12 confirmations</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/ranking.csv">All 2,265 first-pass ranks</a></p>
 <table>
 <thead>
@@ -102,7 +104,7 @@
 </section>
 <section id="next-experiment" class="level2">
 <h2>Next experiment</h2>
-<p>Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. <a href="https://www.nature.com/articles/s41413-023-00312-6">Human resorption comparator</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STATUS.md#what-evidence-would-change-the-decision">Current functional and exposure questions</a></p>
+<p>Verify the response of human osteoclasts to zoledronic acid and raloxifene by measuring resorbed area and viable cells. Compare losartan with EXP3174 only where measured exposure and functional data are available. The RNA result alone earns neither an assay slot nor a claim about fracture prevention. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a></p>
 </section>
 <section id="evidence-and-reproduction" class="level2">
 <h2>Evidence and reproduction</h2>

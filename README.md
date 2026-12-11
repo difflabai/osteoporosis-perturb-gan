@@ -1,6 +1,8 @@
 # Osteoporosis treatment research
 
-**Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
+**Treatment decision · 11 December 2026**
+
+The losartan metabolite EXP3174 kept a predicted RNA signal at 1 nM. The same rule missed both measured resorption controls. Keep direct measurement of resorbed area as the deciding test. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
 

@@ -1,10 +1,14 @@
 # Osteoporosis research status
 
+**Treatment decision · 11 December 2026**
+
+The losartan metabolite EXP3174 kept a predicted RNA signal at 1 nM. The same rule missed both measured resorption controls. Keep direct measurement of resorbed area as the deciding test. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+
 [Current treatment report and leaderboards](RESEARCH.md)
 
 ## Drug selection
 
-**Current assay decision.** No compound qualified. In 256 longer CellGemma predictions, the six catalogue-selected drugs averaged rank 4.96 of 12 and the six score-independent comparison drugs averaged 8.04. Technetium Tc-99m medronate ranked first three times and sixth once. The model’s RNA signal has not been tested against osteoclast resorption. The first-gene catalogue readout also failed calibration on the archived 14-drug full responses. [Full study and figure](results/catalog_screen/REPORT.md) · [Confirmation ranks](results/catalog_screen/confirmation_ranking.csv)
+**Earlier catalogue decision.** No compound qualified. In 256 longer CellGemma predictions, the six catalogue-selected drugs averaged rank 4.96 of 12 and the six score-independent comparison drugs averaged 8.04. Technetium Tc-99m medronate ranked first three times and sixth once. The model’s RNA signal has not been tested against osteoclast resorption. The first-gene catalogue readout also failed calibration on the archived 14-drug full responses. [Full study and figure](results/catalog_screen/REPORT.md) · [Confirmation ranks](results/catalog_screen/confirmation_ranking.csv)
 
 **Catalogue coverage.** The expanded search includes 2,265 distinct structures. Of these, 1,520 map to active US Orange Book listings. The library covers 1,653 of 1,730 active US ingredient labels and records the disposition of all 4,225 ChEMBL phase-4 records. All six leaders and six comparison drugs received 512-token-capped generation under the same protocol. [Catalogue report](results/catalog_screen/REPORT.md) · [Eligible structures](results/catalog_screen/library.csv) · [Selection rule](protocols/catalog_screen.md)
 
