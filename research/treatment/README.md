@@ -26,6 +26,6 @@ In [four probes compared at 10 µM](ffar4/model/README.md), ParticleGAN plus Cel
 
 * The [ParticleGAN maturation score](ffar4/README.md) increased squared error for measured erosion by 25% over the training mean. [Separate fits](current_v17/FULL_RNA.md) also missed the best expression baseline.
 * [Eight compounds had higher ALP despite low MTS](morphology/share.md). Check the formation marker together with the cells that produce it.
-* [Chemistry plus RNA](lincs/README.md) missed both low-ALP examples in the second lab. [Held donor ranks](cell_state/GENES.md) favor a measured reference. The [cell profile test](cell_state/PROTOCOL.md) uses the same outcomes.
+* In the [cell-profile comparison](cell_state/README.md), a secondary ParticleGAN and CellGemma ranking found two of three low-ALP warnings. Using measured cells matched it. Adding structure to the model found none. [RNA comparison](lincs/README.md) · [Held donor ranks](cell_state/GENES.md)
 
 [Full evidence and replay](EVIDENCE.md) · [Shared sources](EVIDENCE.md#where-the-evidence-overlaps) · [Earlier reports by commit](previous.csv) · [Scoring rules](../PROTOCOL.md)
