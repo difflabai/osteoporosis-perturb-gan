@@ -83,377 +83,837 @@
   "followups": [
     {
       "id": "2026-12-12-clinical-targets",
-      "status": "Awaiting outcomes",
+      "status": "Scored",
       "title": "Osteoporosis · retrieval of clinical development targets",
       "endpoint": "Direct clinical precedence at Phase 2 or later, including preapproval and approval.",
       "design": "Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit.",
       "source": "research/treatment/human_targets/PROTOCOL.md",
       "results": [
         {
-          "method": "Separate ParticleGAN",
-          "hits": 0,
+          "method": "Human genetics",
+          "hits": 4,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
-            0.0,
-            1.0
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CCR1",
+              "hit": false
+            },
+            {
+              "id": "SPP1",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF11",
+              "hit": true
+            },
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "CYP19A1",
+              "hit": false
+            },
+            {
+              "id": "DKK1",
+              "hit": false
+            },
+            {
+              "id": "IL18",
+              "hit": false
+            },
+            {
+              "id": "SOST",
+              "hit": true
+            },
+            {
+              "id": "SLC29A1",
+              "hit": false
+            },
+            {
+              "id": "SCN9A",
+              "hit": false
+            },
+            {
+              "id": "MST1R",
+              "hit": false
+            },
+            {
+              "id": "GHRHR",
+              "hit": false
+            },
+            {
+              "id": "CCR2",
+              "hit": false
+            },
+            {
+              "id": "CFTR",
+              "hit": false
+            },
+            {
+              "id": "AOC1",
+              "hit": false
+            },
+            {
+              "id": "TFPI",
+              "hit": false
+            },
+            {
+              "id": "CD38",
+              "hit": false
+            },
+            {
+              "id": "KDM1A",
+              "hit": false
+            },
+            {
+              "id": "CALCR",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN and genetics",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
           ],
           "picks": [
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
+            },
+            {
+              "id": "CCR1",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "CYP19A1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF11",
+              "hit": true
+            },
+            {
+              "id": "IL18",
+              "hit": false
             },
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSK",
-              "hit": null
+              "hit": true
             },
             {
               "id": "FN1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "GPNMB",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TFRC",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DHCR24",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CSF3R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL1B",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DPP4",
-              "hit": null
+              "hit": true
             },
             {
               "id": "CA2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MCL1",
-              "hit": null
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change and genetics",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "SPP1",
+              "hit": false
+            },
+            {
+              "id": "CCR1",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "CYP19A1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF11",
+              "hit": true
+            },
+            {
+              "id": "IL18",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": true
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "MMP14",
+              "hit": false
+            },
+            {
+              "id": "CXCR4",
+              "hit": false
+            },
+            {
+              "id": "TFRC",
+              "hit": false
+            },
+            {
+              "id": "DHCR24",
+              "hit": false
+            },
+            {
+              "id": "CSF3R",
+              "hit": false
+            },
+            {
+              "id": "IL1B",
+              "hit": false
+            },
+            {
+              "id": "DPP4",
+              "hit": true
+            },
+            {
+              "id": "CA2",
+              "hit": false
+            },
+            {
+              "id": "MCL1",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "SPP1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": true
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "MMP14",
+              "hit": false
+            },
+            {
+              "id": "CXCR4",
+              "hit": false
+            },
+            {
+              "id": "TFRC",
+              "hit": false
+            },
+            {
+              "id": "DHCR24",
+              "hit": false
+            },
+            {
+              "id": "CSF3R",
+              "hit": false
+            },
+            {
+              "id": "IL1B",
+              "hit": false
+            },
+            {
+              "id": "DPP4",
+              "hit": true
+            },
+            {
+              "id": "CA2",
+              "hit": false
+            },
+            {
+              "id": "MCL1",
+              "hit": false
             },
             {
               "id": "NRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NAMPT",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TREM1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD276",
-              "hit": null
+              "hit": false
             },
             {
               "id": "RARA",
-              "hit": null
+              "hit": false
             },
             {
               "id": "A2M",
-              "hit": null
+              "hit": false
             }
           ]
         },
         {
           "method": "Joint ParticleGAN",
-          "hits": 0,
+          "hits": 2,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
-            0.0,
-            1.0
+            0.1,
+            0.1
           ],
           "picks": [
             {
               "id": "CTSK",
-              "hit": null
+              "hit": true
             },
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "FN1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DPP4",
-              "hit": null
+              "hit": true
             },
             {
               "id": "CD74",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CA2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "HLA-DRB1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DHCR24",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NOTCH1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LGALS3",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TNFSF14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL6R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ECE1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TFRC",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CCR5",
-              "hit": null
+              "hit": false
             },
             {
               "id": "F13A1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CSF3R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NOTCH2",
-              "hit": null
+              "hit": false
             }
           ]
         },
         {
           "method": "Measured change",
-          "hits": 0,
+          "hits": 2,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
-            0.0,
-            1.0
+            0.1,
+            0.1
           ],
           "picks": [
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSK",
-              "hit": null
+              "hit": true
             },
             {
               "id": "FN1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "GPNMB",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TFRC",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DHCR24",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CSF3R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL1B",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DPP4",
-              "hit": null
+              "hit": true
             },
             {
               "id": "CA2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MCL1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NAMPT",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TREM1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD276",
-              "hit": null
+              "hit": false
             },
             {
               "id": "RARA",
-              "hit": null
+              "hit": false
             },
             {
               "id": "A2M",
-              "hit": null
+              "hit": false
             }
           ]
         },
         {
           "method": "Empirical reconstruction",
-          "hits": 0,
+          "hits": 2,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
-            0.0,
-            1.0
+            0.1,
+            0.1
           ],
           "picks": [
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSK",
-              "hit": null
+              "hit": true
             },
             {
               "id": "FN1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "GPNMB",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TFRC",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DHCR24",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CSF3R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL1B",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DPP4",
-              "hit": null
+              "hit": true
             },
             {
               "id": "CA2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MCL1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NAMPT",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TREM1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD276",
-              "hit": null
+              "hit": false
             },
             {
               "id": "RARA",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ICAM3",
-              "hit": null
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs and genetics",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "CYP19A1",
+              "hit": false
+            },
+            {
+              "id": "CCR1",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "SPP1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF11",
+              "hit": true
+            },
+            {
+              "id": "DKK1",
+              "hit": false
+            },
+            {
+              "id": "HRH1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A2",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "ADRB2",
+              "hit": false
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": false
+            },
+            {
+              "id": "OPRM1",
+              "hit": false
+            },
+            {
+              "id": "CHRM3",
+              "hit": false
+            },
+            {
+              "id": "HTR2A",
+              "hit": false
+            },
+            {
+              "id": "CHRM1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A4",
+              "hit": false
+            },
+            {
+              "id": "ADRB1",
+              "hit": false
+            },
+            {
+              "id": "FLT3",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "HRH1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A2",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "ADRB2",
+              "hit": false
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": false
+            },
+            {
+              "id": "OPRM1",
+              "hit": false
+            },
+            {
+              "id": "CHRM3",
+              "hit": false
+            },
+            {
+              "id": "HTR2A",
+              "hit": false
+            },
+            {
+              "id": "CHRM1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A4",
+              "hit": false
+            },
+            {
+              "id": "ADRB1",
+              "hit": false
+            },
+            {
+              "id": "FLT3",
+              "hit": false
+            },
+            {
+              "id": "ERBB2",
+              "hit": false
+            },
+            {
+              "id": "AR",
+              "hit": true
+            },
+            {
+              "id": "HTR2C",
+              "hit": false
+            },
+            {
+              "id": "MET",
+              "hit": false
+            },
+            {
+              "id": "KIT",
+              "hit": false
+            },
+            {
+              "id": "MAPK14",
+              "hit": false
+            },
+            {
+              "id": "KDR",
+              "hit": false
             }
           ]
         },
@@ -461,183 +921,91 @@
           "method": "Reference expression",
           "hits": 0,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "VIM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD74",
-              "hit": null
+              "hit": false
             },
             {
               "id": "EEF2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "FLNA",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ITGB2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSS",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MCL1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "C5AR1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD44",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CSF3R",
-              "hit": null
+              "hit": false
             },
             {
               "id": "HLA-DRB1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TGFB1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL1B",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IRAK1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LGALS3",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYMP",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ITGA5",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LYN",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Number of drugs",
-          "hits": 0,
-          "budget": 20,
-          "unresolved": 20,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "HRH1",
-              "hit": null
-            },
-            {
-              "id": "SLC6A2",
-              "hit": null
-            },
-            {
-              "id": "DRD2",
-              "hit": null
-            },
-            {
-              "id": "ADRB2",
-              "hit": null
-            },
-            {
-              "id": "EGFR",
-              "hit": null
-            },
-            {
-              "id": "NR3C1",
-              "hit": null
-            },
-            {
-              "id": "OPRM1",
-              "hit": null
-            },
-            {
-              "id": "CHRM3",
-              "hit": null
-            },
-            {
-              "id": "HTR2A",
-              "hit": null
-            },
-            {
-              "id": "CHRM1",
-              "hit": null
-            },
-            {
-              "id": "SLC6A4",
-              "hit": null
-            },
-            {
-              "id": "ADRB1",
-              "hit": null
-            },
-            {
-              "id": "FLT3",
-              "hit": null
-            },
-            {
-              "id": "ERBB2",
-              "hit": null
-            },
-            {
-              "id": "AR",
-              "hit": null
-            },
-            {
-              "id": "HTR2C",
-              "hit": null
-            },
-            {
-              "id": "MET",
-              "hit": null
-            },
-            {
-              "id": "KIT",
-              "hit": null
-            },
-            {
-              "id": "MAPK14",
-              "hit": null
-            },
-            {
-              "id": "KDR",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -645,91 +1013,91 @@
           "method": "CellGemma residual",
           "hits": 0,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "VIM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSS",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD74",
-              "hit": null
+              "hit": false
             },
             {
               "id": "EEF2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CCL2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ITGB2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "EGR1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD276",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCL10",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ALDH2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "GPNMB",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ENG",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CCR1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "FLNA",
-              "hit": null
+              "hit": false
             },
             {
               "id": "HSPA8",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -737,459 +1105,91 @@
           "method": "Separate ParticleGAN and CellGemma",
           "hits": 0,
           "budget": 20,
-          "unresolved": 20,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "MMP9",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SPP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MMP14",
-              "hit": null
+              "hit": false
             },
             {
               "id": "GPNMB",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD74",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CD276",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NAMPT",
-              "hit": null
+              "hit": false
             },
             {
               "id": "IL1B",
-              "hit": null
+              "hit": false
             },
             {
               "id": "HLA-DRB1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "HSPA8",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MCL1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CCL2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "EEF2",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ENG",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CTSS",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LYN",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NRP1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TREM1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "CXCR4",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MAP3K1",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Human genetics",
-          "hits": 0,
-          "budget": 20,
-          "unresolved": 20,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "CCR1",
-              "hit": null
-            },
-            {
-              "id": "SPP1",
-              "hit": null
-            },
-            {
-              "id": "NCAM1",
-              "hit": null
-            },
-            {
-              "id": "TNFSF11",
-              "hit": null
-            },
-            {
-              "id": "ESR1",
-              "hit": null
-            },
-            {
-              "id": "CYP19A1",
-              "hit": null
-            },
-            {
-              "id": "DKK1",
-              "hit": null
-            },
-            {
-              "id": "IL18",
-              "hit": null
-            },
-            {
-              "id": "SOST",
-              "hit": null
-            },
-            {
-              "id": "SLC29A1",
-              "hit": null
-            },
-            {
-              "id": "SCN9A",
-              "hit": null
-            },
-            {
-              "id": "MST1R",
-              "hit": null
-            },
-            {
-              "id": "GHRHR",
-              "hit": null
-            },
-            {
-              "id": "CCR2",
-              "hit": null
-            },
-            {
-              "id": "CFTR",
-              "hit": null
-            },
-            {
-              "id": "AOC1",
-              "hit": null
-            },
-            {
-              "id": "TFPI",
-              "hit": null
-            },
-            {
-              "id": "CD38",
-              "hit": null
-            },
-            {
-              "id": "KDM1A",
-              "hit": null
-            },
-            {
-              "id": "CALCR",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Separate ParticleGAN and genetics",
-          "hits": 0,
-          "budget": 20,
-          "unresolved": 20,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "SPP1",
-              "hit": null
-            },
-            {
-              "id": "CCR1",
-              "hit": null
-            },
-            {
-              "id": "NCAM1",
-              "hit": null
-            },
-            {
-              "id": "ESR1",
-              "hit": null
-            },
-            {
-              "id": "CYP19A1",
-              "hit": null
-            },
-            {
-              "id": "TNFSF11",
-              "hit": null
-            },
-            {
-              "id": "IL18",
-              "hit": null
-            },
-            {
-              "id": "MMP9",
-              "hit": null
-            },
-            {
-              "id": "CTSK",
-              "hit": null
-            },
-            {
-              "id": "FN1",
-              "hit": null
-            },
-            {
-              "id": "GPNMB",
-              "hit": null
-            },
-            {
-              "id": "MMP14",
-              "hit": null
-            },
-            {
-              "id": "CXCR4",
-              "hit": null
-            },
-            {
-              "id": "TFRC",
-              "hit": null
-            },
-            {
-              "id": "DHCR24",
-              "hit": null
-            },
-            {
-              "id": "CSF3R",
-              "hit": null
-            },
-            {
-              "id": "IL1B",
-              "hit": null
-            },
-            {
-              "id": "DPP4",
-              "hit": null
-            },
-            {
-              "id": "CA2",
-              "hit": null
-            },
-            {
-              "id": "MCL1",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Measured change and genetics",
-          "hits": 0,
-          "budget": 20,
-          "unresolved": 20,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "SPP1",
-              "hit": null
-            },
-            {
-              "id": "CCR1",
-              "hit": null
-            },
-            {
-              "id": "NCAM1",
-              "hit": null
-            },
-            {
-              "id": "ESR1",
-              "hit": null
-            },
-            {
-              "id": "CYP19A1",
-              "hit": null
-            },
-            {
-              "id": "TNFSF11",
-              "hit": null
-            },
-            {
-              "id": "IL18",
-              "hit": null
-            },
-            {
-              "id": "MMP9",
-              "hit": null
-            },
-            {
-              "id": "CTSK",
-              "hit": null
-            },
-            {
-              "id": "FN1",
-              "hit": null
-            },
-            {
-              "id": "GPNMB",
-              "hit": null
-            },
-            {
-              "id": "MMP14",
-              "hit": null
-            },
-            {
-              "id": "CXCR4",
-              "hit": null
-            },
-            {
-              "id": "TFRC",
-              "hit": null
-            },
-            {
-              "id": "DHCR24",
-              "hit": null
-            },
-            {
-              "id": "CSF3R",
-              "hit": null
-            },
-            {
-              "id": "IL1B",
-              "hit": null
-            },
-            {
-              "id": "DPP4",
-              "hit": null
-            },
-            {
-              "id": "CA2",
-              "hit": null
-            },
-            {
-              "id": "MCL1",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Number of drugs and genetics",
-          "hits": 0,
-          "budget": 20,
-          "unresolved": 20,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "ESR1",
-              "hit": null
-            },
-            {
-              "id": "CYP19A1",
-              "hit": null
-            },
-            {
-              "id": "CCR1",
-              "hit": null
-            },
-            {
-              "id": "NCAM1",
-              "hit": null
-            },
-            {
-              "id": "SPP1",
-              "hit": null
-            },
-            {
-              "id": "TNFSF11",
-              "hit": null
-            },
-            {
-              "id": "DKK1",
-              "hit": null
-            },
-            {
-              "id": "HRH1",
-              "hit": null
-            },
-            {
-              "id": "SLC6A2",
-              "hit": null
-            },
-            {
-              "id": "DRD2",
-              "hit": null
-            },
-            {
-              "id": "ADRB2",
-              "hit": null
-            },
-            {
-              "id": "EGFR",
-              "hit": null
-            },
-            {
-              "id": "NR3C1",
-              "hit": null
-            },
-            {
-              "id": "OPRM1",
-              "hit": null
-            },
-            {
-              "id": "CHRM3",
-              "hit": null
-            },
-            {
-              "id": "HTR2A",
-              "hit": null
-            },
-            {
-              "id": "CHRM1",
-              "hit": null
-            },
-            {
-              "id": "SLC6A4",
-              "hit": null
-            },
-            {
-              "id": "ADRB1",
-              "hit": null
-            },
-            {
-              "id": "FLT3",
-              "hit": null
+              "hit": false
             }
           ]
         }
@@ -1197,7 +1197,8 @@
       "sha256": {
         "research/rounds/2026-12-12-clinical-targets/round.json": "2000a1f09dc28f768878cb05b1c60b7238f4c2af1f10db9ba33f419287ce60b5",
         "research/rounds/2026-12-12-clinical-targets/picks.json": "159d2c8668b557b6589caaaa04d680c0cfa68e702533911c0f5a6be861bb4835",
-        "research/treatment/human_targets/PROTOCOL.md": "9176c8a57771de6d4ccf66702494d91ced3fb285e6c679462e404658413ecbcb"
+        "research/treatment/human_targets/PROTOCOL.md": "9176c8a57771de6d4ccf66702494d91ced3fb285e6c679462e404658413ecbcb",
+        "research/rounds/2026-12-12-clinical-targets/outcomes.csv": "1e581974835f230811bd2ff51368d78589c9a724f9dcac5de631fc872f73f67b"
       }
     },
     {

@@ -49,7 +49,20 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Human genetics | 4 / 20 | 0 |
+| Separate ParticleGAN and genetics | 4 / 20 | 0 |
+| Measured change and genetics | 4 / 20 | 0 |
+| Separate ParticleGAN | 2 / 20 | 0 |
+| Joint ParticleGAN | 2 / 20 | 0 |
+| Measured change | 2 / 20 | 0 |
+| Empirical reconstruction | 2 / 20 | 0 |
+| Number of drugs and genetics | 2 / 20 | 0 |
+| Number of drugs | 1 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| CellGemma residual | 0 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
 
 ### FFAR4 calcium response
 

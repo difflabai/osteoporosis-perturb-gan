@@ -4,6 +4,8 @@
 
 [Replication request and figure](pharmacogenetics/share.md) · [Questions about outcome labels](pharmacogenetics/clarification.md) · [Fracture analysis](fractures/README.md)
 
+[A check of human targets](human_targets/README.md) recovered SPP1 with both ParticleGAN and measured RNA. It gave no basis for choosing an FFAR4 dose.
+
 ## What could change care?
 
 A [six-variant model](pharmacogenetics/README.md) trained in the other country distinguished large spine density losses from large gains during treatment in 201 selected women. Its AUROC was 0.777 in Belarus and 0.803 in Lithuania. In both countries the predicted share losing density differed from the observed rate by about 15 percentage points. The prespecified clinical and genetic model missed its target. Osteoclast RNA weights made prediction worse.
