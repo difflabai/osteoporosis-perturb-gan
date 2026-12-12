@@ -1,0 +1,5 @@
+group,compounds,families,lower_known,lower_positive,lower_hits,lower_mean_cosine,PC3_known,PC3_positive,PC3_hits,PC3_mean_cosine,residual_positive,residual_known,cross_line_clear,cross_line_warning,cross_line_unknown,A549_clear,A549_warning,A549_unknown,growth_clear,growth_warning,growth_unknown,both_doses_without_growth_warning
+all,109,107,79,34,3,0.17970465993038204,94,54,19,0.045262432497064992,57,94,62,9,38,60,11,38,62,9,38,0
+hit,15,15,8,4,1,0.19453863385948389,13,8,1,0.067789222026946233,13,13,4,3,8,4,3,8,4,3,8,0
+miss,94,92,71,30,2,0.17803322624822973,81,46,18,0.041647021831775391,44,81,58,6,30,56,8,30,58,6,30,0
+both doses,1,1,1,1,1,0.87999683398317752,1,1,0,0.42259294259125602,1,1,0,1,0,0,1,0,0,1,0,0
