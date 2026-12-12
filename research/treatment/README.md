@@ -10,6 +10,8 @@
 
 A [six-variant model](pharmacogenetics/README.md) trained in the other country distinguished large spine density losses from large gains during treatment in 201 selected women. Its AUROC was 0.777 in Belarus and 0.803 in Lithuania. In both countries the predicted share losing density differed from the observed rate by about 15 percentage points. The prespecified clinical and genetic model missed its target. Osteoclast RNA weights made prediction worse.
 
+[Simulating 68 follow-up slots](https://github.com/difflabai/alz-perturb-gan/blob/4b8bd4b/research/treatment/monitoring/README.md), the six-variant logistic model reached 47 of the 79 large losses. ParticleGAN 0.18.0 reached 41. The same cohort supplied the earlier estimates. This exercise cannot establish that an extra visit changes fracture risk.
+
 Keep both prediction equations fixed. Include small changes, measure persistence and scan precision, and compare like drugs and follow-up periods. Choosing between treatments requires fracture outcomes, an alternative treatment and harms. The [study in 12 treated women](bp_response/share.md) illustrates how sequencing depth can appear predictive.
 
 [Across 11 drugs](fractures/share.md), 24-month hip density differences predicted vertebral fracture effects better than the mean in development. Refitted intervals included a tie. In [seven follow-up trials](fractures/FOLLOWUP.md) with mixed scan sites and times, drug class did better. Adding predicted osteoclast RNA failed the primary test. These trials overlap [earlier work](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).
