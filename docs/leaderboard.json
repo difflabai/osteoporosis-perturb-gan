@@ -83,25 +83,185 @@
   "followups": [
     {
       "id": "2026-12-12-cell-state",
-      "status": "Awaiting outcomes",
+      "status": "Scored",
       "title": "Bone formation warnings using CellGemma representations",
       "endpoint": "ALP per DNA at most 70% of control. A hit is a warning.",
       "design": "Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known.",
       "source": "research/treatment/cell_state/PROTOCOL.md",
       "results": [
         {
+          "method": "Measured difference",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "55 CBHA",
+              "hit": false
+            },
+            {
+              "id": "17 4-iodo-SAHA",
+              "hit": true
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": false
+            },
+            {
+              "id": "20 Scriptaid",
+              "hit": true
+            },
+            {
+              "id": "15 Resveratol",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate fit difference",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "55 CBHA",
+              "hit": false
+            },
+            {
+              "id": "17 4-iodo-SAHA",
+              "hit": true
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": false
+            },
+            {
+              "id": "20 Scriptaid",
+              "hit": true
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference input",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "55 CBHA",
+              "hit": false
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": false
+            },
+            {
+              "id": "17 4-iodo-SAHA",
+              "hit": true
+            },
+            {
+              "id": "15 Resveratol",
+              "hit": false
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured case input",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "17 4-iodo-SAHA",
+              "hit": true
+            },
+            {
+              "id": "55 CBHA",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": false
+            },
+            {
+              "id": "11 MI-2 (hydrochloride)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and measured case input",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "73 GSK 343",
+              "hit": false
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "11 MI-2 (hydrochloride)",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "17 4-iodo-SAHA",
+              "hit": true
+            }
+          ]
+        },
+        {
           "method": "Training mean",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 1,
           "yield_bounds": [
             0.0,
-            1.0
+            0.2
           ],
           "picks": [
             {
               "id": "52 Anacardic Acid",
-              "hit": null
+              "hit": false
             },
             {
               "id": "19 Ellagic Acid",
@@ -109,15 +269,15 @@
             },
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "69 N-Oxalylglycine",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -125,31 +285,31 @@
           "method": "Three chemical neighbors",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "33 PFI-1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "11 MI-2 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "32 Suramin (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "48 GSK-J5 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "50 Tenovin-6",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -157,31 +317,31 @@
           "method": "Chemical kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "25 Phthalazinone pyrazole",
-              "hit": null
+              "hit": false
             },
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "32 Suramin (sodium salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -189,31 +349,31 @@
           "method": "Drug text",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "66 UNC0224",
-              "hit": null
+              "hit": false
             },
             {
               "id": "24 UNC0638",
-              "hit": null
+              "hit": false
             },
             {
               "id": "11 MI-2 (hydrochloride)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -221,127 +381,31 @@
           "method": "Model before cell input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "83 Piceatannol",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "78 2,4-DPD",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Reference input",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "55 CBHA",
-              "hit": null
-            },
-            {
-              "id": "67 Chidamide",
-              "hit": null
-            },
-            {
-              "id": "17 4-iodo-SAHA",
-              "hit": null
-            },
-            {
-              "id": "15 Resveratol",
-              "hit": null
-            },
-            {
-              "id": "13 Suberohydroxamic Acid",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Measured case input",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "17 4-iodo-SAHA",
-              "hit": null
-            },
-            {
-              "id": "55 CBHA",
-              "hit": null
-            },
-            {
-              "id": "3 M 344",
-              "hit": null
-            },
-            {
-              "id": "13 Suberohydroxamic Acid",
-              "hit": null
-            },
-            {
-              "id": "11 MI-2 (hydrochloride)",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Measured difference",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "55 CBHA",
-              "hit": null
-            },
-            {
-              "id": "17 4-iodo-SAHA",
-              "hit": null
-            },
-            {
-              "id": "13 Suberohydroxamic Acid",
-              "hit": null
-            },
-            {
-              "id": "20 Scriptaid",
-              "hit": null
-            },
-            {
-              "id": "15 Resveratol",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -349,63 +413,31 @@
           "method": "Joint fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "28 Zebularine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "13 Suberohydroxamic Acid",
-              "hit": null
+              "hit": false
             },
             {
               "id": "22 (-)-Neplanocin A",
-              "hit": null
+              "hit": false
             },
             {
               "id": "47 GSK-J4 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Separate fit difference",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "55 CBHA",
-              "hit": null
-            },
-            {
-              "id": "17 4-iodo-SAHA",
-              "hit": null
-            },
-            {
-              "id": "13 Suberohydroxamic Acid",
-              "hit": null
-            },
-            {
-              "id": "20 Scriptaid",
-              "hit": null
-            },
-            {
-              "id": "68 Pyroxamide",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -413,31 +445,31 @@
           "method": "Structure and drug text",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "66 UNC0224",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -445,31 +477,31 @@
           "method": "Structure and model before cell input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "25 Phthalazinone pyrazole",
-              "hit": null
+              "hit": false
             },
             {
               "id": "66 UNC0224",
-              "hit": null
+              "hit": false
             },
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -477,63 +509,31 @@
           "method": "Structure and reference input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "25 Phthalazinone pyrazole",
-              "hit": null
+              "hit": false
             },
             {
               "id": "67 Chidamide",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Structure and measured case input",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "73 GSK 343",
-              "hit": null
-            },
-            {
-              "id": "61 UNC1999",
-              "hit": null
-            },
-            {
-              "id": "11 MI-2 (hydrochloride)",
-              "hit": null
-            },
-            {
-              "id": "3 M 344",
-              "hit": null
-            },
-            {
-              "id": "17 4-iodo-SAHA",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -541,31 +541,31 @@
           "method": "Structure and measured difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "25 Phthalazinone pyrazole",
-              "hit": null
+              "hit": false
             },
             {
               "id": "66 UNC0224",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -573,31 +573,31 @@
           "method": "Structure and joint fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "48 GSK-J5 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "71 AMI-1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "22 (-)-Neplanocin A",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -605,31 +605,31 @@
           "method": "Structure and separate fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "25 Phthalazinone pyrazole",
-              "hit": null
+              "hit": false
             },
             {
               "id": "66 UNC0224",
-              "hit": null
+              "hit": false
             }
           ]
         }
@@ -637,7 +637,8 @@
       "sha256": {
         "research/rounds/2026-12-12-cell-state/round.json": "5cd69a6f88d42aebc5efc5dbb001662efa86a56e41d490a556797722702a381a",
         "research/rounds/2026-12-12-cell-state/picks.json": "456d96d96be0d00742fbf8825ff326bda152b187e0a0b593073d0d0b28608641",
-        "research/treatment/cell_state/PROTOCOL.md": "4c1ea956e90cdf4ebd4b9ac127cc2316b0f56af13c1965a9714b9b7b97581e42"
+        "research/treatment/cell_state/PROTOCOL.md": "4c1ea956e90cdf4ebd4b9ac127cc2316b0f56af13c1965a9714b9b7b97581e42",
+        "research/rounds/2026-12-12-cell-state/outcomes.csv": "b4aeba8fcd277ac89df6cbd1ae98b77417b65068d0103da6f240eba952af7793"
       }
     },
     {
