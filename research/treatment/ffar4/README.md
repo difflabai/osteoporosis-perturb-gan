@@ -4,6 +4,8 @@
 
 **The functional evidence favors an FFAR4 comparison over systemic octreotide.** TUG-891 decreased erosion in all five pairs. Its concentration is unresolved. Octreotide decreased erosion in all six pairs, but a separate randomized human study found an acute rise in bone turnover markers. [Request to clarify the exposure](clarification.md) · [Source study](https://doi.org/10.1038/s41413-023-00312-6) · [Locked forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/commit/f8ba48e)
 
+[The two-receptor comparison](ligands/README.md) found no confirmed selective replacement in 72 later candidates. Use TUG-1197 as a second FFAR4 probe and TUG-905 to check the competing FFAR1 explanation. Neither has a measured erosion result here.
+
 ## A functional endpoint on the same donors
 
 The released RNA count table matches the [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246769) across 28,035 rows and 37 columns. We replayed six [ParticleGAN 0.18.0 Unified v17 models](../current_v17/README.md) and matched the eight day-nine sample labels to the [activity file](https://osf.io/download/xcz7v/) using the [original study code](https://github.com/drarauch/BulkOsteoclasts/blob/main/Figure7.R). The donors were healthy women aged 18–49. Their cells eroded 2.23% to 10.57% of the slice surface. A donor with unexpectedly high activity relative to TRAcP was excluded in one published analysis. We retained all eight and repeated the supervised comparison with each one removed in turn.
