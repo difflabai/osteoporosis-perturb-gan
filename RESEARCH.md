@@ -1,6 +1,8 @@
 # Osteoporosis treatment research
 
-Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.
+**Treatment decision · 12 December 2026**
+
+[Test the six-variant result in a new cohort](research/treatment/pharmacogenetics/share.md). It concerns selected spine density changes during treatment. Across [randomized trials of 11 drugs](research/treatment/fractures/share.md), differences in total hip density predicted vertebral fracture effects better than a simple average. Including refitting widened the interval to include a tie. [Verify the TUG-891 concentration](research/treatment/ffar4/clarification.md) before translation. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
@@ -9,6 +11,8 @@ Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep
 Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
 
 ## Candidate leaderboard
+
+**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
 
 The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. [All 12 confirmations](results/catalog_screen/confirmation_ranking.csv) · [All 2,265 first-pass ranks](results/catalog_screen/ranking.csv)
 
@@ -41,13 +45,113 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 <!-- begin follow-ups -->
 
+### Osteoporosis · retrieval of clinical development targets
 
+Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
+
+Awaiting outcomes.
+
+### FFAR4 calcium response
+
+FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-calcium/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Chemical kernel ridge | 4 / 5 | 1 |
+| Three neighbors | 3 / 5 | 1 |
+| TUG-891 similarity | 2 / 5 | 2 |
+
+### FFAR4 dynamic mass response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-mass/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 1 |
+
+### FFAR4 inositol phosphate response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-phosphate/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 0 |
+
+### GPR35 activity in a newer chemical series
+
+Agonist EC50 at or below 1 µM. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-dose/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 5 / 5 | 0 |
+| Chemical kernel ridge | 5 / 5 | 0 |
+| Acidity | 2 / 5 | 0 |
+
+### GPR35 activity in a different library
+
+Response at least 50% of maximum. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-library/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 0 / 10 | 0 |
+| Chemical kernel ridge | 0 / 10 | 0 |
+| Acidity | 0 / 10 | 0 |
+
+### Bone formation warnings using independent RNA profiles
+
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 1 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three RNA neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| RNA kernel | 0 / 5 | 0 |
+| Chemistry plus RNA | 0 / 5 | 0 |
+| Cell line count and agreement | 0 / 5 | 0 |
+| Mixture with measured contrast | 0 / 5 | 0 |
+| Mixture with ParticleGAN | 0 / 5 | 0 |
+| Mixture with separate fits | 0 / 5 | 0 |
+
+### Bone formation warnings from an independent screen
+
+Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer with choices stored before measuring supplementary bars. Selected article examples were known. Low ALP may reflect toxicity. No therapeutic effect is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 0 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three image neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Image kernel | 0 / 5 | 0 |
+| Equal kernel mixture | 0 / 5 | 0 |
+| Image response length | 0 / 5 | 1 |
+
+### Osteoporosis · retrieval of human genetic support
+
+Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| CellGemma residual | 2 / 20 | 0 |
+| Separate ParticleGAN | 1 / 20 | 0 |
+| Joint ParticleGAN | 1 / 20 | 0 |
+| Measured change | 1 / 20 | 0 |
+| Empirical reconstruction | 1 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 1 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| Number of drugs | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
 ## Next experiment
 
-Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
+Verify the response of human osteoclasts to zoledronic acid and raloxifene by measuring resorbed area and viable cells. Compare losartan with EXP3174 only where measured exposure and functional data are available. The RNA result alone earns neither an assay slot nor a claim about fracture prevention. [Treatment decisions and model results](research/treatment/README.md)
 
 ## Evidence and reproduction
 

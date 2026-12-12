@@ -1,0 +1,47 @@
+# Can a new osteoclast model recover the resorption controls?
+
+[Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+
+**The score still misses both controls.** Apply the [same two measured references and thresholds](../exposure/design.md) to the short CellGemma responses and swap only the third reference. Raloxifene and zoledronic acid fail whether that reference comes from the original networks, direct donor averages or the new conditional generator. The change in model cannot support using this score to select compounds for resorption testing. Keep losartan and EXP3174 deprioritized. [Measured density comparison](../bone_exposure/README.md)
+
+[Fitting the two stages separately](SEPARATE.md) recovered the training difference but made squared error on actual bone erosion 70% worse than using the training mean. Neither method justifies changing the treatment list.
+
+## The difference between identifying and ranking a drug
+
+The numbers below count batches positive on all three references, followed by batches also exceeding all three blank gaps. The rule requires 6/6 and at least 4/6 respectively, including on both controls. There are two mature osteoclast profiles and three seeds. The six model draws per drug are repeated computations.
+
+| Nominal exposure | Original network | Donor average in the training projection | Unified v17 | Exact exposure retrieved out of six |
+| --- | ---: | ---: | ---: | ---: |
+| EXP3174, 1 nM | 6 and 4 | 6 and 4 | 3 and 2 | 0 |
+| EXP3174, 7 nM | 5 and 3 | 5 and 4 | 3 and 2 | 2 |
+| Losartan, 1 nM | 4 and 3 | 3 and 1 | 2 and 1 | 3 |
+| Losartan, 7 nM | 4 and 3 | 4 and 3 | 3 and 1 | 2 |
+| Raloxifene, 29 nM | 3 and 1 | 3 and 1 | 2 and 0 | 6 |
+| Zoledronic acid, 173 nM | 2 and 2 | 2 and 2 | 1 and 0 | 6 |
+
+Both resorption controls were identifiable in every repeat, yet neither scored correctly. For EXP3174, the crude maturation score looked favorable at 1 nM, yet the model never identified that exact concentration. The v17 reference substantially changed the result. [All selections](decision.csv) · [Paired scores](drug_pairs.csv) · [Identity](retrieval.csv)
+
+## Check the learned change before normalizing it
+
+The [specified split](PROTOCOL.md) contains eight people with a day 9 sample and five with a day 0 sample. The model can learn a stage association, which can include unpaired donor differences. In the external set we count eight PBMC and eight osteoclast-like samples and make no pairing claim. We held out whole donors from all stages for fold-local preprocessing and fitting. The following averages weight each fold equally and each of the two model seeds equally.
+
+| Reference | Held-out energy score | External energy score | Cosine with held-out difference | Estimated length of stage difference |
+| --- | ---: | ---: | ---: | ---: |
+| Pool both stages with equal weights | 2.152 | 3.253 | Undefined | 0 |
+| Measured training samples by stage | 1.919 | 3.527 | 0.647 | 2.977 |
+| Unified v17 after 3,000 updates | 2.113 | 3.259 | −0.203 | 0.00016 |
+
+The energy score is mean distance to an observation minus half the mean distance between two independent draws from the prediction. Lower is better. The stage-specific measured means agreed with the held-out direction in all folds, with less agreement in the external set. The pooled baseline beat both alternatives in that set. The conditional model's differences were between 0.0023% and 0.0100% of the corresponding training differences. Jittered inputs gave similar values. Unit normalization can turn a very small difference into a full-strength drug-ranking direction. [All checkpoints](learning.csv) · [Lengths](separation.csv) · [Seed agreement](agreement.csv) · [Sample counts](coverage.csv)
+
+## Replay
+
+Use [the pinned environment](../requirements.txt) and the two GEO expression sets in the project data directory. The reference file records the historical release. All six new fits and checks use ParticleGAN 0.18.0 with the same primary [ALZ Unified v17 settings](../formulation.json), one stage per batch and explicit labels passed to the critic and its penalty. The tests verify label delivery, donor weighting and predictions at identical latent inputs.
+
+```sh
+python -B -m unittest test_condition
+python -B diagnose.py /path/to/data
+python -B separation.py /path/to/data
+python -B drugs.py
+```
+
+To refit in a clean copy move the [fit directory](fit/) aside, run `python -B v17.py /path/to/data`, then verify with these commands. No expression or model output here measures resorption area, osteoclast viability, local exposure or fracture risk.

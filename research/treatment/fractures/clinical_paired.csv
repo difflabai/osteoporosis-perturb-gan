@@ -1,0 +1,17 @@
+primary,comparator,drugs,difference,lo,hi,endpoint
+hip_change,no_effect,11,-0.25131385,-0.35479627,-0.14854044,all
+hip_change,training_mean,11,-0.074142411,-0.11199986,-0.034413828,all
+hip_change,class,11,-0.054117892,-0.098018625,-0.0097062556,all
+hip_change,hip_class,11,0.00066702081,-0.015129035,0.013965863,all
+hip_change,no_effect,11,-0.56431592,-0.770276,-0.37870223,vertebral
+hip_change,training_mean,11,-0.15808538,-0.26642324,-0.047813305,vertebral
+hip_change,class,11,-0.11703021,-0.24969733,0.0075435957,vertebral
+hip_change,hip_class,11,-0.0053730996,-0.016576881,0.0040306281,vertebral
+hip_change,no_effect,11,-0.15350553,-0.25012117,-0.057626946,hip
+hip_change,training_mean,11,-0.096732316,-0.21157433,0.018108738,hip
+hip_change,class,11,-0.12614756,-0.2081381,-0.043726801,hip
+hip_change,hip_class,11,-0.021713703,-0.041083753,-0.0029099813,hip
+hip_change,no_effect,11,-0.11844649,-0.19168024,-0.041766186,nonvertebral
+hip_change,training_mean,11,-0.036032622,-0.077364566,0.013230938,nonvertebral
+hip_change,class,11,-0.025176256,-0.064697326,0.020280853,nonvertebral
+hip_change,hip_class,11,-0.0084421139,-0.019408141,0.00063256571,nonvertebral

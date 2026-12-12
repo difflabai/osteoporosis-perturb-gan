@@ -1,0 +1,25 @@
+# Osteoporosis treatment decisions
+
+**Test the bisphosphonate response model in an unselected cohort before using it to prioritize follow-up.** For drug discovery, start by resolving the TUG-891 concentration. These results cannot tell an individual which treatment will prevent a fracture.
+
+[Replication request and figure](pharmacogenetics/share.md) · [Questions about outcome labels](pharmacogenetics/clarification.md) · [Fracture analysis](fractures/README.md)
+
+## What could change care?
+
+A [six-variant model](pharmacogenetics/README.md) trained in the other country distinguished large spine density losses from large gains during treatment in 201 selected women. Its AUROC was 0.777 in Belarus and 0.803 in Lithuania. In both countries the predicted share losing density differed from the observed rate by about 15 percentage points. The prespecified clinical and genetic model missed its target. Osteoclast RNA weights made prediction worse.
+
+Keep both prediction equations fixed. Include small changes, measure persistence and scan precision, and compare like drugs and follow-up periods. Choosing between treatments requires fracture outcomes, an alternative treatment and harms. The [study in 12 treated women](bp_response/share.md) illustrates how sequencing depth can appear predictive.
+
+[Across 11 drugs](fractures/share.md), 24-month hip density differences predicted vertebral fracture effects better than the mean in development. Refitted intervals included a tie. In [seven follow-up trials](fractures/FOLLOWUP.md) with mixed scan sites and times, drug class did better. Adding predicted osteoclast RNA failed the primary test. These trials overlap [earlier work](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).
+
+## Which compound is worth comparing?
+
+For [TUG-891](ffar4/README.md), measured erosion fell in all five pairs by **39.2% on average**. [The reported concentrations conflict](ffar4/clarification.md). Resolve the units before any comparison with related compounds. Require less erosion in independent human donors at verified exposure, alongside viable mature cells and preserved formation. Lower RNA or fewer cells alone cannot establish that effect.
+
+## What did ML add?
+
+* The [ParticleGAN maturation score](ffar4/README.md) increased squared error for measured erosion by 25% over the training mean. [Separate fits](current_v17/FULL_RNA.md) also missed the best expression baseline.
+* [Eight compounds had higher ALP despite low MTS](morphology/share.md). Check the formation marker together with the cells that produce it.
+* [Chemistry plus RNA](lincs/README.md) missed both low-ALP examples in the second lab. [Held donor ranks](cell_state/GENES.md) favor a measured reference. The [cell profile test](cell_state/PROTOCOL.md) uses the same outcomes.
+
+[Full evidence and replay](EVIDENCE.md) · [Shared sources](EVIDENCE.md#where-the-evidence-overlaps) · [Earlier reports by commit](previous.csv) · [Scoring rules](../PROTOCOL.md)

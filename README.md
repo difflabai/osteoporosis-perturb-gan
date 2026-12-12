@@ -1,6 +1,10 @@
 # Osteoporosis treatment research
 
-**Current decision.** No drug in the 2,265-structure screen cleared the full RNA confirmation rule. A measured bone-resorption benchmark is the next milestone.
+**Treatment decision · 12 December 2026**
+
+[Test the six-variant result in a new cohort](research/treatment/pharmacogenetics/share.md). It concerns selected spine density changes during treatment. Across [randomized trials of 11 drugs](research/treatment/fractures/share.md), differences in total hip density predicted vertebral fracture effects better than a simple average. Including refitting widened the interval to include a tie. [Verify the TUG-891 concentration](research/treatment/ffar4/clarification.md) before translation. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+
+Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) with the explicitly selected [ALZ Unified v17 settings](research/treatment/formulation.json). The settings retain the original release as provenance. Current fits record 0.18.0 in every checkpoint. Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
 
