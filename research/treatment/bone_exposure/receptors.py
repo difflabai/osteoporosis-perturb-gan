@@ -36,10 +36,10 @@ THIRD = "GSE341844_normalised_EM_table.csv.gz"
 THIRD_SHA = "e5186e00971887f2843782059a5c712d8412096f610a7fc56dd5f30317c2db27"
 
 
-def summarize(data, accession, label, units):
+def summarize(data, accession, label, units, genes=GENES):
     rows = []
-    for gene in GENES:
-        v = data.reindex(columns=GENES)[gene]
+    for gene in genes:
+        v = data.reindex(columns=genes)[gene]
         assert v.isna().all() or (v.notna().all() and v.ge(0).all())
         rows.append(
             {
@@ -58,7 +58,7 @@ def summarize(data, accession, label, units):
     return rows
 
 
-def tables(data, external):
+def tables(data, external, genes=GENES):
     cohorts.DATA = data
     for name, expectation in SHA.items():
         if cohorts.file_hash(data / name) != expectation:
@@ -69,7 +69,7 @@ def tables(data, external):
     second, groups = cohorts.external_osteoclast()
     third = pd.read_csv(external / THIRD, sep="\t", index_col="ID").T
     assert third.columns.is_unique and len(third) == 8
-    third = third.rename(columns={v: g for g, v in GENES.items()})
+    third = third.rename(columns={v: g for g, v in genes.items()})
     first = np.expm1(first) * 100
     second = np.expm1(second) * 100
     rows = []
@@ -79,17 +79,17 @@ def tables(data, external):
         assert sel.is_unique
         vals = first.loc[sel.index].set_axis(sel)
         by_day[day] = vals
-        rows += summarize(vals, "GSE246769", f"day{day}", "CPM")
+        rows += summarize(vals, "GSE246769", f"day{day}", "CPM", genes)
     for cell in ("PBMC", "OC-like cells"):
         vals = second.loc[groups["cell type"] == cell]
         assert len(vals) == 8
-        rows += summarize(vals, "GSE225974", cell, "CPM")
+        rows += summarize(vals, "GSE225974", cell, "CPM", genes)
     for prefix in ("dc_OC", "mo_OC"):
         vals = third.loc[[f"{prefix}_r{i}" for i in range(1, 5)]]
-        rows += summarize(vals, "GSE341844", prefix, "supplied normalized")
+        rows += summarize(vals, "GSE341844", prefix, "supplied normalized", genes)
     pairs = []
-    delta = by_day[9].subtract(by_day[0]).reindex(columns=GENES)
-    for name in GENES:
+    delta = by_day[9].subtract(by_day[0]).reindex(columns=genes)
+    for name in genes:
         v = delta[name].dropna()
         pairs.append(
             {
@@ -103,7 +103,7 @@ def tables(data, external):
             }
         )
     refs, _ = references()
-    table = pd.DataFrame(index=GENES.keys())
+    table = pd.DataFrame(index=genes.keys())
     for key, series in refs.items():
         table[key + "_weight"] = series.reindex(table.index)
     for _, cfg, prompts, baseline in batches(HERE.parent, snapshot()):
