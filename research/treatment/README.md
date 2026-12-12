@@ -10,7 +10,7 @@ A [six-variant model](pharmacogenetics/README.md) trained in the other country d
 
 Keep both prediction equations fixed. Include small changes, measure persistence and scan precision, and compare like drugs and follow-up periods. Choosing between treatments requires fracture outcomes, an alternative treatment and harms. The [study in 12 treated women](bp_response/share.md) illustrates how sequencing depth can appear predictive.
 
-[Across 11 drugs](fractures/share.md), 24-month total hip density differences between randomized arms predicted vertebral fracture effects more accurately than an average across drugs. Uncertainty after refitting included a tie. This is a group-level association. The trials overlap [earlier work](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).
+[Across 11 drugs](fractures/share.md), 24-month hip density differences predicted vertebral fracture effects better than the mean in development. Refitted intervals included a tie. In [seven follow-up trials](fractures/FOLLOWUP.md) with mixed scan sites and times, drug class did better. Adding predicted osteoclast RNA failed the primary test. These trials overlap [earlier work](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).
 
 ## Which compound is worth comparing?
 

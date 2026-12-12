@@ -17,3 +17,13 @@ Could a group with individual data repeat the leave-drug-out comparison using ha
 [Design](PROTOCOL.md) · [Results and scripts](README.md) · [Bootstrap calculation](stability.py)
 
 Do not use this analysis to estimate an individual’s fracture risk from a change in a scan.
+
+## Separate note on the molecular comparison, unsent
+
+We asked whether a predicted drug response in osteoclasts would improve on a trial-level density measurement. We held out whole drugs and froze forecasts before checking the numerical follow-up table. In nine drugs with structure data, adding the primary RNA score increased vertebral error from 0.173 to 0.193. The clinical table showed a mixture of effect measures and only selected significant results. We therefore returned to every eligible placebo study and reconstructed vertebral odds separately.
+
+![Three original reports provided a common comparison. The estimated gain nearly disappeared without clodronate.](compare.png)
+
+Only two new drugs and one repeat drug had comparable estimates. With those three the added score reduced error from 0.156 to 0.147. Removing a rounded estimate left a difference below 0.0001. We would value an unselected validation set with prespecified fracture definitions, scan timing and harms. We would also welcome clarification of the denominators behind the clodronate percentages or a combined participant count for tiludronate.
+
+[Study-by-study sources](TRIALS.md) · [All results and frozen predictions](FOLLOWUP.md)

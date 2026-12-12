@@ -2,7 +2,7 @@
 
 **Use the measured hip density difference as the comparator for experimental forecasts.** It was particularly informative for vertebral fractures. It was less reliable for hip fractures. Its apparent edge depends on which drugs are represented. In the [two-country genotype comparison](../pharmacogenetics/README.md) we have a different measurement, change at the spine in selected treated people. Neither that change nor a scan in one individual gives the randomized comparison required here.
 
-[Plan](PROTOCOL.md) at `a3fe8de` · [Methods note for a trial group](share.md) · [Frozen clinical forecasts](clinical_forecast.csv) · [Matched chemical forecasts](chemistry_forecast.csv) · [CellGemma inputs](model/README.md)
+[Plan](PROTOCOL.md) at `a3fe8de` · [Methods note for a trial group](share.md) · [Frozen clinical forecasts](clinical_forecast.csv) · [Matched chemical forecasts](chemistry_forecast.csv) · [RNA and fracture forecasts](FOLLOWUP.md)
 
 **This revisits [PR 21](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).** That analysis already tested hip density forecasts against vertebral fractures in FRAME, ARCH and ACTIVE. We reuse the trials to compare additional endpoints, refit over whole drugs and test whether osteoclast responses improve the forecasts. The original trial results are public. Freezing predictions here limits choices during this reanalysis. It cannot create independent replication.
 
@@ -38,7 +38,9 @@ Table 1 prints only a subset of estimates. Using only these numbers would leave 
 
 Safety, dose and the type of bone change matter. In [LOFT](https://pubmed.ncbi.nlm.nih.gov/31676222/), odanacatib reduced fractures and increased stroke risk. In [a trial of high-dose fluoride](https://pubmed.ncbi.nlm.nih.gov/2407957/), greater density did not translate into the expected benefit. The [ibandronate study](https://doi.org/10.1016/j.bone.2004.01.008) illustrates the importance of regimen. A log ratio forecast cannot weigh these harms against benefits or establish adequate delivery in bone.
 
-The [additional comparisons](validation_inputs.csv) use Table 3 of Eastell and colleagues and three sequences in [Vilaca and colleagues](https://doi.org/10.1093/jbmr/zjaf100). ARCH and FRAME recur across sources. The follow-up comparisons are reserved until all eligible molecular predictions are committed. Forecasts at hip changes outside the training range are explicitly flagged. Some estimates will have no corresponding published number.
+### What changed after the follow-up?
+
+On the nine-drug set, adding a predicted response in osteoclasts increased primary vertebral error from 0.173 to 0.193. [Three follow-up estimates](FOLLOWUP.md) gave a much smaller advantage, sensitive to one study. Using all seven placebo studies with recoverable vertebral odds, the broader clinical model gave errors of 0.392 for density, 0.373 for the mean and 0.343 for class. The density inputs include different scan sites and times. The [source check](TRIALS.md) explains why the selected numbers in the summary table answer a different question.
 
 ## Replay
 
