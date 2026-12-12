@@ -1,4 +1,6 @@
-# Osteoporosis · Should we pursue losartan?
+# Osteoporosis · Which measured responses justify more work?
+
+**Use native GIP to study how long a change in bone turnover lasts.** [Randomized crossover studies](gip/README.md) found a short-lived change in a marker of resorption. One study measured an intact hormone peak roughly 180 times below the nominal exposure used in cultured osteoclasts. Any proposed substitute must retain function at plausible exposure while preserving viable cells and bone formation. Among 14 small-molecule predictions, no RNA rule recovered enough controls to nominate a substitute. Fracture prevention remains untested.
 
 **Deprioritize losartan and EXP3174.** The active metabolite lost its 1 nM RNA signal under the full [8,192-token allowance](length/README.md). The same rule missed two functional controls. In a [prespecified comparison in people](bone_exposure/README.md), the adjusted difference in femoral-neck density for losartan versus lisinopril was −0.011 g/cm² (95% interval −0.029 to +0.007). That misses the +0.020 research threshold. The survey cannot establish benefit, harm or a change in fracture risk.
 
