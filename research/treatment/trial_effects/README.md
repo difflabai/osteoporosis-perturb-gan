@@ -22,6 +22,8 @@ The [risedronate study in men](https://pubmed.ncbi.nlm.nih.gov/19049326/) improv
 
 ## What was fixed and what was added later?
 
+[Check the arm labels and probability fields](https://github.com/difflabai/copd-perturb-gan/blob/17ac1a0/research/treatment/trial_effects/FIELDS.md) alongside the [osteoporosis records](field_audit.csv). The audit did not change any verdict.
+
 The [target list](https://github.com/difflabai/osteoporosis-perturb-gan/blob/7d59fe2/research/rounds/2026-12-12-placebo/picks.json) and [molecule list](https://github.com/difflabai/osteoporosis-perturb-gan/blob/7d59fe2/research/rounds/2026-12-12-placebo-molecules/picks.json) were committed before we downloaded the results sections. This was a retrospective comparison on public data, with prior knowledge of some studies. No new treatment assignments took place. The trials were selected from records with posted results. That can favor reported work. Approval, market access and clinical phase do not count as evidence of efficacy.
 
 The [extra outcomes](secondary.csv) were selected after opening the trial results to put the primary observations in context. The order of the arms in our summaries is active then placebo. The estimates and P fields in the secondary table retain the source convention, including one-sided tests, differing time periods and, in some cases, placebo minus active. Blank entries mean no matching analysis recorded here. Do not treat these descriptive comparisons as a new set of independent positive trials. See the source before interpreting a secondary endpoint.
