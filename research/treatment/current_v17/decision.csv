@@ -1,0 +1,19 @@
+exposure,delta_paired,delta_independent,delta_method,positive_all,above_gap_all,batches,passes,all_controls,method,correct,same_molecule
+losartan carboxylic acid@0.001,0.1808519949,0.1309023136,0.2003784393,6,4,6,True,False,network,0,5
+losartan carboxylic acid@0.001,0.1808519949,0.1309023136,0.1422513454,6,4,6,True,False,empirical,0,5
+losartan carboxylic acid@0.001,0.1808519949,0.1309023136,0.02426784875,3,2,6,False,False,v17,0,5
+losartan carboxylic acid@0.007,0.1804787308,0.1103554146,0.17886698,5,3,6,False,False,network,2,5
+losartan carboxylic acid@0.007,0.1804787308,0.1103554146,0.1187122923,5,4,6,False,False,empirical,2,5
+losartan carboxylic acid@0.007,0.1804787308,0.1103554146,0.03542246086,3,2,6,False,False,v17,2,5
+losartan@0.001,0.2218962293,0.08221295028,0.2417604446,4,3,6,False,False,network,3,4
+losartan@0.001,0.2218962293,0.08221295028,0.0712442084,3,1,6,False,False,empirical,3,4
+losartan@0.001,0.2218962293,0.08221295028,-0.02363183959,2,1,6,False,False,v17,3,4
+losartan@0.007,0.2468423694,0.07808583593,0.2710865437,4,3,6,False,False,network,2,4
+losartan@0.007,0.2468423694,0.07808583593,0.1132689536,4,3,6,False,False,empirical,2,4
+losartan@0.007,0.2468423694,0.07808583593,0.001336721609,3,1,6,False,False,v17,2,4
+raloxifene@0.029,0.0398708235,0.02056871217,0.0159396759,3,1,6,False,False,network,6,6
+raloxifene@0.029,0.0398708235,0.02056871217,-0.002460487189,3,1,6,False,False,empirical,6,6
+raloxifene@0.029,0.0398708235,0.02056871217,0.01366374315,2,0,6,False,False,v17,6,6
+zoledronic acid@0.173,0.0922535159,0.01879222085,0.1120609706,2,2,6,False,False,network,6,6
+zoledronic acid@0.173,0.0922535159,0.01879222085,0.06770870666,2,2,6,False,False,empirical,6,6
+zoledronic acid@0.173,0.0922535159,0.01879222085,-0.0354939625,1,0,6,False,False,v17,6,6

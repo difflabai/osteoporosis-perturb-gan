@@ -4,6 +4,8 @@
 
 ## What changed after inference
 
+The [new Unified v17 fits](current_v17/README.md) captured at most one ten-thousandth of the measured difference between the two maturation stages. We tested the original RNA rule again with two alternative references. Neither recovered the resorption controls. Exact dose retrieval was 0/6 for EXP3174 at 1 nM and 6/6 for both controls. Drug recognition gave little guidance on functional effects.
+
 We ran Google CellGemma on two mature osteoclast profiles, then compared the decoded changes with two measured maturation contrasts and the direction learned by 24 saved networks. Losartan and EXP3174 looked strongest at nominal 1 µM. After seeing that panel we [specified an exposure check](exposure/design.md) using the same scoring rule across doses and positive controls. We required six of six positive batches on all three references and at least four exceeding the blank gap. A miss on either functional control disqualifies the score for allocating an assay.
 
 | Exposure | Positive on all three | Above all three blank gaps | Interpretation |
