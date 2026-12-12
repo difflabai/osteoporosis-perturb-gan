@@ -1,8 +1,10 @@
 # Osteoporosis · Should we pursue losartan?
 
-**Deprioritize losartan and EXP3174.** The active metabolite kept a predicted RNA signal at 1 nM. The same rule missed two functional controls. In a [prespecified comparison in people](bone_exposure/README.md), the adjusted difference in femoral-neck density for losartan versus lisinopril was −0.011 g/cm² (95% interval −0.029 to +0.007). That misses the +0.020 research threshold. The survey cannot establish benefit, harm or a change in fracture risk.
+**Deprioritize losartan and EXP3174.** The active metabolite lost its 1 nM RNA signal under the full [8,192-token allowance](length/README.md). The same rule missed two functional controls. In a [prespecified comparison in people](bone_exposure/README.md), the adjusted difference in femoral-neck density for losartan versus lisinopril was −0.011 g/cm² (95% interval −0.029 to +0.007). That misses the +0.020 research threshold. The survey cannot establish benefit, harm or a change in fracture risk.
 
 ## What changed after inference
+
+[Longer CellGemma responses](length/README.md) preserved the original 320-token prefixes, but 1 nM EXP3174 cleared the noise threshold only three times out of six. The original table below uses 320 tokens. No exposure met the full rule after extension.
 
 We checked [GPR35 and an independent set of drug measurements](gpr35/README.md) for another route to reducing resorption. The receptor transcript was present in all 16 mature samples across the first two datasets. The five model-selected agonists in a potency study belonged to one chemical cluster. A similarity rule tied the model and both missed the two high single-point signals in a wider library. Published human osteoclast changes also involved cell loss. No compound clears the exposure and viability requirements.
 
