@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Resolve the TUG-891 concentration](research/treatment/ffar4/clarification.md) before following up five paired reductions in erosion. [Sample quality](research/treatment/bp_response/share.md) predicted reported bisphosphonate response groups better than the osteoclast model. Keep [native GIP](research/treatment/gip/README.md) for turnover and [genistein](research/treatment/genistein/README.md) for density as separate comparisons. None establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Check the six-variant result in another cohort](research/treatment/pharmacogenetics/share.md). It ranked marked spine bone-density changes across two countries but missed the proportion with loss by about 15 percentage points both ways. [Clarify two genotype tables](research/treatment/pharmacogenetics/clarification.md) and the [TUG-891 concentration](research/treatment/ffar4/clarification.md) with the investigators. Neither comparison establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
