@@ -6,6 +6,8 @@
 
 **First [clarify the TUG-891 concentration](ffar4/clarification.md).** In five paired human cell samples, all five showed less erosion with treatment. The average fractional reduction was 39.2%. The labels, caption and methods give concentrations spanning a factor of 10,000. The [donor analysis](ffar4/README.md) cannot separate receptor activity from cell loss. [TUG-1197 and TUG-905](ffar4/ligands/README.md) could help distinguish FFAR4 from FFAR1. No new selective substitute was confirmed among 72 compounds with both assays.
 
+**Use the [TPPU figure](ephx2/README.md) to check whether RNA is enough.** At 0.1 µM the median of eight RNA markers was 66% lower, with only about 5% fewer TRAP-positive cells in a mouse study. The longer CellGemma response got seven signs right when averaged over human profiles. A simple predicted decrease did better. [Ask the investigators](ephx2/share.md) about the suppression denominator and resorption.
+
 **Distinguish the [genistein trial from the urine biomarker](genistein/README.md).** A randomized trial found higher bone density and more gastrointestinal problems. We found no prediction gain from adding urinary genistein to either model in 748 women across three survey cycles. The survey cannot test a particular treatment. The [genistein concentration check](genistein/model/README.md) also failed the short-run control tests across all three disease panels.
 
 **Keep both formation and cell measurements.** [Eight compounds](morphology/README.md) exceeded control for ALP per DNA despite a low metabolic reading. All five compounds missing from the ALP chart had low MTS at least once. The model missed both mapped marker warnings. [Question for the investigators](morphology/share.md)
