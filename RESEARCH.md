@@ -99,7 +99,18 @@ Response at least 50% of maximum. Full held panel. Receptor activation alone can
 
 ALP per DNA at most 70% of control. A hit is a warning. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 1 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three RNA neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| RNA kernel | 0 / 5 | 0 |
+| Chemistry plus RNA | 0 / 5 | 0 |
+| Cell line count and agreement | 0 / 5 | 0 |
+| Mixture with measured contrast | 0 / 5 | 0 |
+| Mixture with ParticleGAN | 0 / 5 | 0 |
+| Mixture with separate fits | 0 / 5 | 0 |
 
 ### Bone formation warnings from an independent screen
 

@@ -703,7 +703,7 @@
     },
     {
       "id": "2026-12-12-lincs",
-      "status": "Awaiting outcomes",
+      "status": "Scored",
       "title": "Bone formation warnings using independent RNA profiles",
       "endpoint": "ALP per DNA at most 70% of control. A hit is a warning.",
       "design": "Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known.",
@@ -713,15 +713,15 @@
           "method": "Training mean",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 1,
           "yield_bounds": [
             0.0,
-            1.0
+            0.2
           ],
           "picks": [
             {
               "id": "52 Anacardic Acid",
-              "hit": null
+              "hit": false
             },
             {
               "id": "19 Ellagic Acid",
@@ -729,15 +729,15 @@
             },
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "50 Tenovin-6",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -745,31 +745,31 @@
           "method": "Three chemical neighbors",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "32 Suramin (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "72 UNC1215",
-              "hit": null
+              "hit": false
             },
             {
               "id": "50 Tenovin-6",
-              "hit": null
+              "hit": false
             },
             {
               "id": "49 Tenovin-1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -777,31 +777,31 @@
           "method": "Three RNA neighbors",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "63 MS-275",
-              "hit": null
+              "hit": false
             },
             {
               "id": "37 (+)-JQ1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "33 PFI-1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "68 Pyroxamide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -809,31 +809,31 @@
           "method": "Chemical kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "24 UNC0638",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -841,31 +841,31 @@
           "method": "RNA kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "63 MS-275",
-              "hit": null
+              "hit": false
             },
             {
               "id": "44 Daminozide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "29 Delphinidin chloride",
-              "hit": null
+              "hit": false
             },
             {
               "id": "2 CAY10433",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -873,31 +873,31 @@
           "method": "Chemistry plus RNA",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "74 Bromosporine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "63 MS-275",
-              "hit": null
+              "hit": false
             },
             {
               "id": "44 Daminozide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "53 CAY10603",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -905,31 +905,31 @@
           "method": "Cell line count and agreement",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "63 MS-275",
-              "hit": null
+              "hit": false
             },
             {
               "id": "32 Suramin (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "3 M 344",
-              "hit": null
+              "hit": false
             },
             {
               "id": "37 (+)-JQ1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "80 Trichostatin A",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -937,31 +937,31 @@
           "method": "Mixture with measured contrast",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "36 Decitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "28 Zebularine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "15 Resveratol",
-              "hit": null
+              "hit": false
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "49 Tenovin-1",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -969,31 +969,31 @@
           "method": "Mixture with ParticleGAN",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "29 Delphinidin chloride",
-              "hit": null
+              "hit": false
             },
             {
               "id": "53 CAY10603",
-              "hit": null
+              "hit": false
             },
             {
               "id": "44 Daminozide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "68 Pyroxamide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "2 CAY10433",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -1001,31 +1001,31 @@
           "method": "Mixture with separate fits",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "36 Decitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "28 Zebularine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "15 Resveratol",
-              "hit": null
+              "hit": false
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "2 CAY10433",
-              "hit": null
+              "hit": false
             }
           ]
         }
@@ -1033,7 +1033,8 @@
       "sha256": {
         "research/rounds/2026-12-12-lincs/round.json": "e9576ecf5a4ba32cdaefb77b4e5764990ce735e93bba851a25e1556787b4614a",
         "research/rounds/2026-12-12-lincs/picks.json": "0d1bc1f82fbb45a71a87471a021ee1abc85bfb2c44c4778a562d6e68c236e569",
-        "research/treatment/lincs/PROTOCOL.md": "81f7f778c7c8b5f14d6b31a3c9336ab026a22e35f0feafacec04cef93c702edf"
+        "research/treatment/lincs/PROTOCOL.md": "81f7f778c7c8b5f14d6b31a3c9336ab026a22e35f0feafacec04cef93c702edf",
+        "research/rounds/2026-12-12-lincs/outcomes.csv": "40bbe1a4573c550bee53cde2e28639ee8aef6e18f0e943b1232ba5571012aaeb"
       }
     },
     {

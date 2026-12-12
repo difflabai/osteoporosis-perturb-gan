@@ -20,6 +20,6 @@ For [TUG-891](ffar4/README.md), measured erosion fell in all five pairs by **39.
 
 * The [ParticleGAN maturation score](ffar4/README.md) increased squared error for measured erosion by 25% over the training mean. [Separate fits](current_v17/FULL_RNA.md) also missed the best expression baseline.
 * [Eight compounds had higher ALP despite low MTS](morphology/share.md). Check the formation marker together with the cells that produce it.
-* The [RNA](lincs/PROTOCOL.md) and [cell-state](cell_state/PROTOCOL.md) comparisons use a second laboratory’s measurements to test whether models can flag a loss of formation markers.
+* [Chemistry plus RNA](lincs/README.md) missed both low-ALP examples in the second lab. [Held donor ranks](cell_state/GENES.md) favor a measured reference. The [cell profile test](cell_state/PROTOCOL.md) uses the same outcomes.
 
 [Full evidence and replay](EVIDENCE.md) · [Earlier research PRs](previous.csv) · [Scoring rules](../PROTOCOL.md)
