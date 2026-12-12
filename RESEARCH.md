@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-Keep [GIP as a short-term turnover comparator](research/treatment/gip/README.md). Ask the trial team to [clarify the radius data](research/treatment/senolytics/clarification.md) before pursuing a p16 subgroup. Deprioritize losartan and EXP3174 after [the longer RNA test](research/treatment/length/README.md) and [the human survey comparison](research/treatment/bone_exposure/README.md). Neither the marker nor a bone density association establishes fracture prevention. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+[Resolve the TUG-891 concentration](research/treatment/ffar4/clarification.md) before following up its five paired reductions in erosion. Keep [native GIP](research/treatment/gip/README.md) for acute turnover and [purified genistein](research/treatment/genistein/README.md) for bone density as separate comparisons. None establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
@@ -45,7 +45,55 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 <!-- begin follow-ups -->
 
+### FFAR4 calcium response
 
+FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-calcium/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Chemical kernel ridge | 4 / 5 | 1 |
+| Three neighbors | 3 / 5 | 1 |
+| TUG-891 similarity | 2 / 5 | 2 |
+
+### FFAR4 dynamic mass response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-mass/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 1 |
+
+### FFAR4 inositol phosphate response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-phosphate/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 0 |
+
+### GPR35 activity in a newer chemical series
+
+Agonist EC50 at or below 1 µM. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-dose/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 5 / 5 | 0 |
+| Chemical kernel ridge | 5 / 5 | 0 |
+| Acidity | 2 / 5 | 0 |
+
+### GPR35 activity in a different library
+
+Response at least 50% of maximum. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-library/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 0 / 10 | 0 |
+| Chemical kernel ridge | 0 / 10 | 0 |
+| Acidity | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 

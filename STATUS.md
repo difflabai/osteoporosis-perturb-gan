@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-Keep [GIP as a short-term turnover comparator](research/treatment/gip/README.md). Ask the trial team to [clarify the radius data](research/treatment/senolytics/clarification.md) before pursuing a p16 subgroup. Deprioritize losartan and EXP3174 after [the longer RNA test](research/treatment/length/README.md) and [the human survey comparison](research/treatment/bone_exposure/README.md). Neither the marker nor a bone density association establishes fracture prevention. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+[Resolve the TUG-891 concentration](research/treatment/ffar4/clarification.md) before following up its five paired reductions in erosion. Keep [native GIP](research/treatment/gip/README.md) for acute turnover and [purified genistein](research/treatment/genistein/README.md) for bone density as separate comparisons. None establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 [Current treatment report and leaderboards](RESEARCH.md)
 

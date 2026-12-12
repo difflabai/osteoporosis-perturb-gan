@@ -80,5 +80,626 @@
       ]
     }
   ],
-  "followups": []
+  "followups": [
+    {
+      "id": "2026-12-12-ffar4-calcium",
+      "status": "Scored",
+      "title": "FFAR4 calcium response",
+      "endpoint": "FFAR4 EC50 at or below 300 nM.",
+      "design": "Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring.",
+      "source": "research/treatment/ffar4/ligands/README.md",
+      "results": [
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 4,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.8,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "KJPFWCDXAFOGKR",
+              "hit": true
+            },
+            {
+              "id": "LKZCYTLPAPGUML",
+              "hit": true
+            },
+            {
+              "id": "AHVYIFFRYYSDFB",
+              "hit": true
+            },
+            {
+              "id": "RXJKNMGREDDCAU",
+              "hit": true
+            },
+            {
+              "id": "OLZZVZFFMTTZRU",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.6,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "VGUBELQRQAFXPM",
+              "hit": false
+            },
+            {
+              "id": "YJAIHSGYQKJHJU",
+              "hit": true
+            },
+            {
+              "id": "RAGLZVSCKHCJPL",
+              "hit": true
+            },
+            {
+              "id": "USSJYHDIMGCVKK",
+              "hit": true
+            },
+            {
+              "id": "KVHGEVCNPJSXLF",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "TUG-891 similarity",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.4,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "TXKJUSIMTKSSMK",
+              "hit": false
+            },
+            {
+              "id": "WYTKIXLLJAUOLD",
+              "hit": null
+            },
+            {
+              "id": "XCOVFFDYOYHPHS",
+              "hit": true
+            },
+            {
+              "id": "GTWUYZPQQWJLFS",
+              "hit": null
+            },
+            {
+              "id": "ZVERGCSRTNDVED",
+              "hit": true
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-ffar4-calcium/round.json": "3d34e7d815d73b48acfb2e07aedd8d1cf3cb5e4f13a1d48bafb3307a32093c32",
+        "research/rounds/2026-12-12-ffar4-calcium/picks.json": "6605e6d78269d75e93202c2734bc06a8941d1a36a77eed5ad1df745955812922",
+        "research/treatment/ffar4/ligands/README.md": "c5839ae282ecbe27639653232bc2b43ed9383622c13b1b6aa98370c1019651e2",
+        "research/rounds/2026-12-12-ffar4-calcium/outcomes.csv": "caee78810e78380c77e9b7cd25c0686ac7da5ed3b93e365266514135b518db4f"
+      }
+    },
+    {
+      "id": "2026-12-12-ffar4-mass",
+      "status": "Scored",
+      "title": "FFAR4 dynamic mass response",
+      "endpoint": "FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM.",
+      "design": "Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring.",
+      "source": "research/treatment/ffar4/ligands/README.md",
+      "results": [
+        {
+          "method": "TUG-891 similarity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "SAZGEAQJANHKPT",
+              "hit": false
+            },
+            {
+              "id": "MKGGMBKNAGTJNM",
+              "hit": false
+            },
+            {
+              "id": "IRSYGMGLIIMIBP",
+              "hit": false
+            },
+            {
+              "id": "IUEZHFSLUMISQG",
+              "hit": null
+            },
+            {
+              "id": "HCRVNRBZYUNWGZ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SAZGEAQJANHKPT",
+              "hit": false
+            },
+            {
+              "id": "IRSYGMGLIIMIBP",
+              "hit": false
+            },
+            {
+              "id": "MKGGMBKNAGTJNM",
+              "hit": false
+            },
+            {
+              "id": "HCRVNRBZYUNWGZ",
+              "hit": false
+            },
+            {
+              "id": "OVSKTYBCPRYLSH",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "SAZGEAQJANHKPT",
+              "hit": false
+            },
+            {
+              "id": "FROMBFNPGOZGFH",
+              "hit": false
+            },
+            {
+              "id": "MKGGMBKNAGTJNM",
+              "hit": false
+            },
+            {
+              "id": "IUEZHFSLUMISQG",
+              "hit": null
+            },
+            {
+              "id": "IRSYGMGLIIMIBP",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-ffar4-mass/round.json": "f58d9b0753c18746e1706d3be05f86ead2d7ee7e3f84ff865da2763e53d74b5b",
+        "research/rounds/2026-12-12-ffar4-mass/picks.json": "ea42a960cce60a79cbfa9237bc2156496c4c74b7a063ab593c3b4d08aeaf31f4",
+        "research/treatment/ffar4/ligands/README.md": "c5839ae282ecbe27639653232bc2b43ed9383622c13b1b6aa98370c1019651e2",
+        "research/rounds/2026-12-12-ffar4-mass/outcomes.csv": "96a83dcca7192e4f0f69c90006d662dcbab32cce518f5113fca9ab9597c476c4"
+      }
+    },
+    {
+      "id": "2026-12-12-ffar4-phosphate",
+      "status": "Scored",
+      "title": "FFAR4 inositol phosphate response",
+      "endpoint": "FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM.",
+      "design": "Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring.",
+      "source": "research/treatment/ffar4/ligands/README.md",
+      "results": [
+        {
+          "method": "TUG-891 similarity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "IPUBDECQGVKZOD",
+              "hit": false
+            },
+            {
+              "id": "ZWTAWOULBWHGOO",
+              "hit": false
+            },
+            {
+              "id": "YTTJWUVOMLJHDR",
+              "hit": false
+            },
+            {
+              "id": "JXJCEGXXROCWGV",
+              "hit": false
+            },
+            {
+              "id": "IFBPGKPMGHFAPD",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AIIZGUNRDJPXHF",
+              "hit": false
+            },
+            {
+              "id": "DIPGWWHTULJLDQ",
+              "hit": false
+            },
+            {
+              "id": "FHNISROOMWHNPC",
+              "hit": false
+            },
+            {
+              "id": "IQIVYGRDCFSXIM",
+              "hit": false
+            },
+            {
+              "id": "VGMVFQLITBYADD",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "JXJCEGXXROCWGV",
+              "hit": false
+            },
+            {
+              "id": "YTTJWUVOMLJHDR",
+              "hit": false
+            },
+            {
+              "id": "FHNISROOMWHNPC",
+              "hit": false
+            },
+            {
+              "id": "HFNMDSJCGMCRQT",
+              "hit": false
+            },
+            {
+              "id": "PSBKBLQIEVEYEG",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-ffar4-phosphate/round.json": "50aeeae6ef414b43bc3ff9ec3f20f49892e581a1c76ef2112b3e2bb1a3cb1b7f",
+        "research/rounds/2026-12-12-ffar4-phosphate/picks.json": "44012d7d24ecede45d2d66a399c7d2ec935cacbaa2b918f0ad0a788cc0e7ceae",
+        "research/treatment/ffar4/ligands/README.md": "c5839ae282ecbe27639653232bc2b43ed9383622c13b1b6aa98370c1019651e2",
+        "research/rounds/2026-12-12-ffar4-phosphate/outcomes.csv": "c91ee92022760e2b974492cd1f45486b92c985dca71e1a9221dc49514e588896"
+      }
+    },
+    {
+      "id": "2026-12-12-gpr35-dose",
+      "status": "Scored",
+      "title": "GPR35 activity in a newer chemical series",
+      "endpoint": "Agonist EC50 at or below 1 µM.",
+      "design": "Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring.",
+      "source": "research/treatment/gpr35/README.md",
+      "results": [
+        {
+          "method": "Nearest positive",
+          "hits": 5,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SRBKHPHEDINVQO",
+              "hit": true
+            },
+            {
+              "id": "IFOGUCVJAXMZEF",
+              "hit": true
+            },
+            {
+              "id": "ZZIRZFOBUDJXAR",
+              "hit": true
+            },
+            {
+              "id": "DZXMQNKIZBOASB",
+              "hit": true
+            },
+            {
+              "id": "ZBNMDLBBOZONBY",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 5,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "DZXMQNKIZBOASB",
+              "hit": true
+            },
+            {
+              "id": "ATAVZHJGKMSCBP",
+              "hit": true
+            },
+            {
+              "id": "CNONOFMPWKREIC",
+              "hit": true
+            },
+            {
+              "id": "ZZIRZFOBUDJXAR",
+              "hit": true
+            },
+            {
+              "id": "SRBKHPHEDINVQO",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Acidity",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "FQLHRMVHGPVYGK",
+              "hit": false
+            },
+            {
+              "id": "MMXZSJMASHPLLR",
+              "hit": true
+            },
+            {
+              "id": "OOWWJCLBCNHJNS",
+              "hit": true
+            },
+            {
+              "id": "VWPKNXPWRGLLAE",
+              "hit": false
+            },
+            {
+              "id": "UCKMFSYWGLKPFY",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-gpr35-dose/round.json": "89b6c47033fdb5c6ae49c5295461ac8dd36473357f6524e8a404e4f6dc7d5801",
+        "research/rounds/2026-12-12-gpr35-dose/picks.json": "e243798e138fd3a3f771371d694467c64dc7eebdedc48aa373fb7aa7c521f10e",
+        "research/treatment/gpr35/README.md": "5a1a647584dc45acc64dd6f5d697659e08dd951c160bfc3e4680a296fa4605ba",
+        "research/rounds/2026-12-12-gpr35-dose/outcomes.csv": "5fe15584f68855032297589c0d47054cc84cb80a580e6a7f55ebc1039ad26b4a"
+      }
+    },
+    {
+      "id": "2026-12-12-gpr35-library",
+      "status": "Scored",
+      "title": "GPR35 activity in a different library",
+      "endpoint": "Response at least 50% of maximum.",
+      "design": "Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring.",
+      "source": "research/treatment/gpr35/README.md",
+      "results": [
+        {
+          "method": "Nearest positive",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NBQKINXMPLXUET",
+              "hit": false
+            },
+            {
+              "id": "KPTMSQHTGZMEFU",
+              "hit": false
+            },
+            {
+              "id": "HTQMVQVXFRQIKW",
+              "hit": false
+            },
+            {
+              "id": "AQHHHDLHHXJYJD",
+              "hit": false
+            },
+            {
+              "id": "ACWBQPMHZXGDFX",
+              "hit": false
+            },
+            {
+              "id": "RSYHJSDOGMSLDH",
+              "hit": false
+            },
+            {
+              "id": "UMQUQWCJKFOUGV",
+              "hit": false
+            },
+            {
+              "id": "MWDVCHRYCKXEBY",
+              "hit": false
+            },
+            {
+              "id": "JZQKKSLKJUAGIC",
+              "hit": false
+            },
+            {
+              "id": "OFHXXBRBGWUOHR",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NBQKINXMPLXUET",
+              "hit": false
+            },
+            {
+              "id": "LGSDFTPAICUONK",
+              "hit": false
+            },
+            {
+              "id": "FJDDSMSDZHURBJ",
+              "hit": false
+            },
+            {
+              "id": "NBHPRWLFLUBAIE",
+              "hit": false
+            },
+            {
+              "id": "OFHXXBRBGWUOHR",
+              "hit": false
+            },
+            {
+              "id": "NSTRIRCPWQHTIA",
+              "hit": false
+            },
+            {
+              "id": "JRWROCIMSDXGOZ",
+              "hit": false
+            },
+            {
+              "id": "AXVLPJHYYFHCHK",
+              "hit": false
+            },
+            {
+              "id": "VUCKSZWMRCSPME",
+              "hit": false
+            },
+            {
+              "id": "NGYNBSHYFOFVLS",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Acidity",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NMLMACJWHPHKGR",
+              "hit": false
+            },
+            {
+              "id": "IJVMOGKBEVRBPP",
+              "hit": false
+            },
+            {
+              "id": "PGAVKCOVUIYSFO",
+              "hit": false
+            },
+            {
+              "id": "HDYANYHVCAPMJV",
+              "hit": false
+            },
+            {
+              "id": "DDOQBQRIEWHWBT",
+              "hit": false
+            },
+            {
+              "id": "VTAARTQTOOYTES",
+              "hit": false
+            },
+            {
+              "id": "YASVRZWVUGJELU",
+              "hit": false
+            },
+            {
+              "id": "VLZBRVJVCCNPRJ",
+              "hit": false
+            },
+            {
+              "id": "XCCTYIAWTASOJW",
+              "hit": false
+            },
+            {
+              "id": "ACWBQPMHZXGDFX",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-gpr35-library/round.json": "022994ff073368707bda526a00ded07f8821330ce3f7aa099e20793a9a8a79d3",
+        "research/rounds/2026-12-12-gpr35-library/picks.json": "04a04f0c9d9a10301ca1c87878a711ca46ce0c26a3c46dee76764077987a895a",
+        "research/treatment/gpr35/README.md": "5a1a647584dc45acc64dd6f5d697659e08dd951c160bfc3e4680a296fa4605ba",
+        "research/rounds/2026-12-12-gpr35-library/outcomes.csv": "a920d859a622af41946b9154dd8d9aa733345a1fe740322b5c3264d48a56389a"
+      }
+    }
+  ]
 }

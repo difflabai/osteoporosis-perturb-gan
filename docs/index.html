@@ -18,7 +18,7 @@
 <main>
 <div class="intro"><div class="wrap hero">
 <div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Osteoporosis treatment research</h1><p><strong>Treatment decision · 12 December 2026</strong></p>
-<p>Keep <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/gip/README.md">GIP as a short-term turnover comparator</a>. Ask the trial team to <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/senolytics/clarification.md">clarify the radius data</a> before pursuing a p16 subgroup. Deprioritize losartan and EXP3174 after <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/length/README.md">the longer RNA test</a> and <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/bone_exposure/README.md">the human survey comparison</a>. Neither the marker nor a bone density association establishes fracture prevention. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/previous.csv">Earlier research PRs</a></p>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/clarification.md">Resolve the TUG-891 concentration</a> before following up its five paired reductions in erosion. Keep <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/gip/README.md">native GIP</a> for acute turnover and <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/genistein/README.md">purified genistein</a> for bone density as separate comparisons. None establishes fracture prevention. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Decisions and evidence</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/previous.csv">Earlier PRs</a></p>
 </div>
 <div class="count"><strong>2,265</strong><span>distinct drug structures screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
 </div></div>
@@ -99,8 +99,158 @@
 <p>The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The original first-gene readout missed the required correlation of 0.50 with full responses in all four calibration settings. Even restoring the original prompts gave correlations of only 0.17–0.40. Keep the empty shortlist and use the confirmation data as development evidence for the next ranking rule. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_groups.csv">Group comparison</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/pilot_calibration.csv">Calibration by setting</a></p>
 <!-- begin follow-ups -->
 
+<section id="ffar4-calcium-response" class="level3">
+<h3>FFAR4 calcium response</h3>
+<p>FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/ligands/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-ffar4-calcium/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>TUG-891 similarity</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ffar4-dynamic-mass-response" class="level3">
+<h3>FFAR4 dynamic mass response</h3>
+<p>FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/ligands/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-ffar4-mass/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TUG-891 similarity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ffar4-inositol-phosphate-response" class="level3">
+<h3>FFAR4 inositol phosphate response</h3>
+<p>FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/ligands/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-ffar4-phosphate/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TUG-891 similarity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gpr35-activity-in-a-newer-chemical-series" class="level3">
+<h3>GPR35 activity in a newer chemical series</h3>
+<p>Agonist EC50 at or below 1 µM. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/gpr35/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-gpr35-dose/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nearest positive</td>
+<td style="text-align: right;">5 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">5 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Acidity</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gpr35-activity-in-a-different-library" class="level3">
+<h3>GPR35 activity in a different library</h3>
+<p>Response at least 50% of maximum. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/gpr35/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-gpr35-library/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nearest positive</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Acidity</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
 <!-- end follow-ups -->
 
+</section>
 </section>
 <section id="next-experiment" class="level2">
 <h2>Next experiment</h2>
