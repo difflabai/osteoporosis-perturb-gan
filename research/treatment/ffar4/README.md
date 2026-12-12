@@ -4,6 +4,8 @@
 
 **The functional evidence favors an FFAR4 comparison over systemic octreotide.** TUG-891 decreased erosion in all five pairs. Its concentration is unresolved. Octreotide decreased erosion in all six pairs, but a separate randomized human study found an acute rise in bone turnover markers. [Request to clarify the exposure](clarification.md) · [Source study](https://doi.org/10.1038/s41413-023-00312-6) · [Locked forecasts](https://github.com/difflabai/osteoporosis-perturb-gan/commit/f8ba48e)
 
+**A later [four-probe comparison](model/README.md) changes what to replicate.** At 10 µM TUG-891 ranked first on ParticleGAN plus CellGemma and showed the least erosion. The separate 72-hour osteoclast viability signal fell to 42.7% of vehicle. Include 4-CMTB as a functional comparator. Do not advance either compound on these measurements. [Draft for the later study team](model/query.md)
+
 [The two-receptor comparison](ligands/README.md) found no confirmed selective replacement in 72 later candidates. Use TUG-1197 as a second FFAR4 probe and TUG-905 to check the competing FFAR1 explanation. Neither has a measured erosion result here.
 
 ## A functional endpoint on the same donors

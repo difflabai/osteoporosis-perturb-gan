@@ -18,6 +18,8 @@ Keep both prediction equations fixed. Include small changes, measure persistence
 
 For [TUG-891](ffar4/README.md), measured erosion fell in all five pairs by **39.2% on average**. [The reported concentrations conflict](ffar4/clarification.md). Resolve the units before any comparison with related compounds. Require less erosion in independent human donors at verified exposure, alongside viable mature cells and preserved formation. Lower RNA or fewer cells alone cannot establish that effect.
 
+In [four probes compared at 10 µM](ffar4/model/README.md), ParticleGAN plus CellGemma picked TUG-891. It had the least erosion, but the separate osteoclast viability signal was only **42.7%** of vehicle. Keep 4-CMTB as a comparator. The ranking failed two of six pairs and changed when we removed one seed.
+
 ## What did ML add?
 
 * The [ParticleGAN maturation score](ffar4/README.md) increased squared error for measured erosion by 25% over the training mean. [Separate fits](current_v17/FULL_RNA.md) also missed the best expression baseline.

@@ -78,7 +78,20 @@ FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1
 
 At least 20% lower median eroded area than vehicle across the complete reading range. One pick among four agonists. Price et al. 2025, Figure 5E. Retrospective calibration on known published directions. The imaging comparator uses the same study. This endpoint cannot establish cell survival, protection against fracture or safety. [Source](research/treatment/ffar4/model/ALLOCATION.md) · [Registered lists](research/rounds/2026-12-12-ffar4-erosion/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Component full RNA | 1 / 1 | 0 |
+| Conditional ParticleGAN | 1 / 1 | 0 |
+| Conditional full RNA | 1 / 1 | 0 |
+| Direct full RNA | 1 / 1 | 0 |
+| Erosion regression | 1 / 1 | 0 |
+| Measured nuclear signal | 1 / 1 | 0 |
+| Observed RNA | 1 / 1 | 0 |
+| Observed components | 1 / 1 | 0 |
+| Separate ParticleGAN | 1 / 1 | 0 |
+| Separate full RNA | 1 / 1 | 0 |
+| Target abundance | 1 / 1 | 0 |
+| Tied scores | 1 / 1 | 0 |
 
 ### FFAR4 dynamic mass response
 

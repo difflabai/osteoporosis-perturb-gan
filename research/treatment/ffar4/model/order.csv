@@ -1,0 +1,172 @@
+source,rule,method,check,selected,hit,effect,unique_best,correct,permutations_ge,exact_fraction
+red,constant,Tied scores,full,4-CMTB,pass,71.67332254,False,3,24,1
+red,direct,Observed RNA,full,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,direct,Observed RNA,omit_127,DL-175,pass,49.80118333,False,0,24,1
+red,direct,Observed RNA,omit_293,DL-175,pass,49.80118333,False,3,15,0.625
+red,direct,Observed RNA,omit_61,DL-175,pass,49.80118333,False,1,23,0.9583333333
+red,direct,Observed RNA,omit_day9,TUG-891,pass,79.17965511,True,4,9,0.375
+red,direct,Observed RNA,omit_oc_like,DL-175,pass,49.80118333,False,3,15,0.625
+red,empirical,Observed components,full,DL-175,pass,49.80118333,False,3,15,0.625
+red,empirical,Observed components,omit_127,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,empirical,Observed components,omit_293,DL-175,pass,49.80118333,False,3,15,0.625
+red,empirical,Observed components,omit_61,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,empirical,Observed components,omit_day9,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,empirical,Observed components,omit_oc_like,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,erosion,Erosion regression,full,zaprinast,pass,57.10391896,False,4,9,0.375
+red,erosion,Erosion regression,omit_127,zaprinast,pass,57.10391896,False,3,15,0.625
+red,erosion,Erosion regression,omit_293,zaprinast,pass,57.10391896,False,4,9,0.375
+red,erosion,Erosion regression,omit_61,zaprinast,pass,57.10391896,False,4,9,0.375
+red,erosion,Erosion regression,omit_day9,zaprinast,pass,57.10391896,False,3,15,0.625
+red,erosion,Erosion regression,omit_oc_like,zaprinast,pass,57.10391896,False,4,9,0.375
+red,imaging,Measured nuclear signal,full,4-CMTB,pass,71.67332254,False,4,9,0.375
+red,separate,Separate ParticleGAN,full,DL-175,pass,49.80118333,False,3,15,0.625
+red,separate,Separate ParticleGAN,omit_127,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,separate,Separate ParticleGAN,omit_293,DL-175,pass,49.80118333,False,3,15,0.625
+red,separate,Separate ParticleGAN,omit_61,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,separate,Separate ParticleGAN,omit_day9,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,separate,Separate ParticleGAN,omit_oc_like,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,target,Target abundance,full,DL-175,pass,49.80118333,False,1,23,0.9583333333
+red,v17,Conditional ParticleGAN,full,TUG-891,pass,79.17965511,True,4,9,0.375
+red,v17,Conditional ParticleGAN,omit_127,zaprinast,pass,57.10391896,False,3,15,0.625
+red,v17,Conditional ParticleGAN,omit_293,TUG-891,pass,79.17965511,True,3,15,0.625
+red,v17,Conditional ParticleGAN,omit_61,TUG-891,pass,79.17965511,True,4,9,0.375
+red,v17,Conditional ParticleGAN,omit_day9,TUG-891,pass,79.17965511,True,5,4,0.1666666667
+red,v17,Conditional ParticleGAN,omit_oc_like,TUG-891,pass,79.17965511,True,4,9,0.375
+red,whole_direct,Direct full RNA,full,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_direct,Direct full RNA,omit_127,DL-175,pass,49.80118333,False,1,23,0.9583333333
+red,whole_direct,Direct full RNA,omit_293,TUG-891,pass,79.17965511,True,4,9,0.375
+red,whole_direct,Direct full RNA,omit_61,DL-175,pass,49.80118333,False,0,24,1
+red,whole_direct,Direct full RNA,omit_day9,TUG-891,pass,79.17965511,True,6,1,0.04166666667
+red,whole_direct,Direct full RNA,omit_oc_like,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_empirical,Component full RNA,full,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_empirical,Component full RNA,omit_127,DL-175,pass,49.80118333,False,1,23,0.9583333333
+red,whole_empirical,Component full RNA,omit_293,TUG-891,pass,79.17965511,True,4,9,0.375
+red,whole_empirical,Component full RNA,omit_61,DL-175,pass,49.80118333,False,0,24,1
+red,whole_empirical,Component full RNA,omit_day9,TUG-891,pass,79.17965511,True,6,1,0.04166666667
+red,whole_empirical,Component full RNA,omit_oc_like,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_separate,Separate full RNA,full,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_separate,Separate full RNA,omit_127,DL-175,pass,49.80118333,False,1,23,0.9583333333
+red,whole_separate,Separate full RNA,omit_293,TUG-891,pass,79.17965511,True,4,9,0.375
+red,whole_separate,Separate full RNA,omit_61,DL-175,pass,49.80118333,False,0,24,1
+red,whole_separate,Separate full RNA,omit_day9,TUG-891,pass,79.17965511,True,6,1,0.04166666667
+red,whole_separate,Separate full RNA,omit_oc_like,DL-175,pass,49.80118333,False,3,15,0.625
+red,whole_v17,Conditional full RNA,full,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,whole_v17,Conditional full RNA,omit_127,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,whole_v17,Conditional full RNA,omit_293,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,whole_v17,Conditional full RNA,omit_61,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,whole_v17,Conditional full RNA,omit_day9,DL-175,pass,49.80118333,False,2,20,0.8333333333
+red,whole_v17,Conditional full RNA,omit_oc_like,4-CMTB,pass,71.67332254,False,3,15,0.625
+points_median,constant,Tied scores,full,4-CMTB,pass,66.90647482,False,3,24,1
+points_median,direct,Observed RNA,full,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,direct,Observed RNA,omit_127,DL-175,pass,32.37410072,False,0,24,1
+points_median,direct,Observed RNA,omit_293,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,direct,Observed RNA,omit_61,DL-175,pass,32.37410072,False,1,23,0.9583333333
+points_median,direct,Observed RNA,omit_day9,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,direct,Observed RNA,omit_oc_like,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,empirical,Observed components,full,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,empirical,Observed components,omit_127,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,empirical,Observed components,omit_293,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,empirical,Observed components,omit_61,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,empirical,Observed components,omit_day9,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,empirical,Observed components,omit_oc_like,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,erosion,Erosion regression,full,zaprinast,pass,44.60431655,False,4,9,0.375
+points_median,erosion,Erosion regression,omit_127,zaprinast,pass,44.60431655,False,3,15,0.625
+points_median,erosion,Erosion regression,omit_293,zaprinast,pass,44.60431655,False,4,9,0.375
+points_median,erosion,Erosion regression,omit_61,zaprinast,pass,44.60431655,False,4,9,0.375
+points_median,erosion,Erosion regression,omit_day9,zaprinast,pass,44.60431655,False,3,15,0.625
+points_median,erosion,Erosion regression,omit_oc_like,zaprinast,pass,44.60431655,False,4,9,0.375
+points_median,imaging,Measured nuclear signal,full,4-CMTB,pass,66.90647482,False,4,9,0.375
+points_median,separate,Separate ParticleGAN,full,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,separate,Separate ParticleGAN,omit_127,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,separate,Separate ParticleGAN,omit_293,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,separate,Separate ParticleGAN,omit_61,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,separate,Separate ParticleGAN,omit_day9,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,separate,Separate ParticleGAN,omit_oc_like,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,target,Target abundance,full,DL-175,pass,32.37410072,False,1,23,0.9583333333
+points_median,v17,Conditional ParticleGAN,full,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,v17,Conditional ParticleGAN,omit_127,zaprinast,pass,44.60431655,False,3,15,0.625
+points_median,v17,Conditional ParticleGAN,omit_293,TUG-891,pass,79.85611511,True,3,15,0.625
+points_median,v17,Conditional ParticleGAN,omit_61,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,v17,Conditional ParticleGAN,omit_day9,TUG-891,pass,79.85611511,True,5,4,0.1666666667
+points_median,v17,Conditional ParticleGAN,omit_oc_like,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,whole_direct,Direct full RNA,full,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_direct,Direct full RNA,omit_127,DL-175,pass,32.37410072,False,1,23,0.9583333333
+points_median,whole_direct,Direct full RNA,omit_293,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,whole_direct,Direct full RNA,omit_61,DL-175,pass,32.37410072,False,0,24,1
+points_median,whole_direct,Direct full RNA,omit_day9,TUG-891,pass,79.85611511,True,6,1,0.04166666667
+points_median,whole_direct,Direct full RNA,omit_oc_like,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_empirical,Component full RNA,full,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_empirical,Component full RNA,omit_127,DL-175,pass,32.37410072,False,1,23,0.9583333333
+points_median,whole_empirical,Component full RNA,omit_293,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,whole_empirical,Component full RNA,omit_61,DL-175,pass,32.37410072,False,0,24,1
+points_median,whole_empirical,Component full RNA,omit_day9,TUG-891,pass,79.85611511,True,6,1,0.04166666667
+points_median,whole_empirical,Component full RNA,omit_oc_like,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_separate,Separate full RNA,full,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_separate,Separate full RNA,omit_127,DL-175,pass,32.37410072,False,1,23,0.9583333333
+points_median,whole_separate,Separate full RNA,omit_293,TUG-891,pass,79.85611511,True,4,9,0.375
+points_median,whole_separate,Separate full RNA,omit_61,DL-175,pass,32.37410072,False,0,24,1
+points_median,whole_separate,Separate full RNA,omit_day9,TUG-891,pass,79.85611511,True,6,1,0.04166666667
+points_median,whole_separate,Separate full RNA,omit_oc_like,DL-175,pass,32.37410072,False,3,15,0.625
+points_median,whole_v17,Conditional full RNA,full,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,whole_v17,Conditional full RNA,omit_127,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,whole_v17,Conditional full RNA,omit_293,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,whole_v17,Conditional full RNA,omit_61,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,whole_v17,Conditional full RNA,omit_day9,DL-175,pass,32.37410072,False,2,20,0.8333333333
+points_median,whole_v17,Conditional full RNA,omit_oc_like,4-CMTB,pass,66.90647482,False,3,15,0.625
+points_mean,constant,Tied scores,full,4-CMTB,pass,71.73333333,False,3,24,1
+points_mean,direct,Observed RNA,full,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,direct,Observed RNA,omit_127,DL-175,pass,49.6,False,0,24,1
+points_mean,direct,Observed RNA,omit_293,DL-175,pass,49.6,False,3,15,0.625
+points_mean,direct,Observed RNA,omit_61,DL-175,pass,49.6,False,1,23,0.9583333333
+points_mean,direct,Observed RNA,omit_day9,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,direct,Observed RNA,omit_oc_like,DL-175,pass,49.6,False,3,15,0.625
+points_mean,empirical,Observed components,full,DL-175,pass,49.6,False,3,15,0.625
+points_mean,empirical,Observed components,omit_127,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,empirical,Observed components,omit_293,DL-175,pass,49.6,False,3,15,0.625
+points_mean,empirical,Observed components,omit_61,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,empirical,Observed components,omit_day9,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,empirical,Observed components,omit_oc_like,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,erosion,Erosion regression,full,zaprinast,pass,57.06666667,False,4,9,0.375
+points_mean,erosion,Erosion regression,omit_127,zaprinast,pass,57.06666667,False,3,15,0.625
+points_mean,erosion,Erosion regression,omit_293,zaprinast,pass,57.06666667,False,4,9,0.375
+points_mean,erosion,Erosion regression,omit_61,zaprinast,pass,57.06666667,False,4,9,0.375
+points_mean,erosion,Erosion regression,omit_day9,zaprinast,pass,57.06666667,False,3,15,0.625
+points_mean,erosion,Erosion regression,omit_oc_like,zaprinast,pass,57.06666667,False,4,9,0.375
+points_mean,imaging,Measured nuclear signal,full,4-CMTB,pass,71.73333333,False,4,9,0.375
+points_mean,separate,Separate ParticleGAN,full,DL-175,pass,49.6,False,3,15,0.625
+points_mean,separate,Separate ParticleGAN,omit_127,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,separate,Separate ParticleGAN,omit_293,DL-175,pass,49.6,False,3,15,0.625
+points_mean,separate,Separate ParticleGAN,omit_61,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,separate,Separate ParticleGAN,omit_day9,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,separate,Separate ParticleGAN,omit_oc_like,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,target,Target abundance,full,DL-175,pass,49.6,False,1,23,0.9583333333
+points_mean,v17,Conditional ParticleGAN,full,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,v17,Conditional ParticleGAN,omit_127,zaprinast,pass,57.06666667,False,3,15,0.625
+points_mean,v17,Conditional ParticleGAN,omit_293,TUG-891,pass,79.2,True,3,15,0.625
+points_mean,v17,Conditional ParticleGAN,omit_61,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,v17,Conditional ParticleGAN,omit_day9,TUG-891,pass,79.2,True,5,4,0.1666666667
+points_mean,v17,Conditional ParticleGAN,omit_oc_like,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,whole_direct,Direct full RNA,full,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_direct,Direct full RNA,omit_127,DL-175,pass,49.6,False,1,23,0.9583333333
+points_mean,whole_direct,Direct full RNA,omit_293,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,whole_direct,Direct full RNA,omit_61,DL-175,pass,49.6,False,0,24,1
+points_mean,whole_direct,Direct full RNA,omit_day9,TUG-891,pass,79.2,True,6,1,0.04166666667
+points_mean,whole_direct,Direct full RNA,omit_oc_like,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_empirical,Component full RNA,full,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_empirical,Component full RNA,omit_127,DL-175,pass,49.6,False,1,23,0.9583333333
+points_mean,whole_empirical,Component full RNA,omit_293,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,whole_empirical,Component full RNA,omit_61,DL-175,pass,49.6,False,0,24,1
+points_mean,whole_empirical,Component full RNA,omit_day9,TUG-891,pass,79.2,True,6,1,0.04166666667
+points_mean,whole_empirical,Component full RNA,omit_oc_like,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_separate,Separate full RNA,full,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_separate,Separate full RNA,omit_127,DL-175,pass,49.6,False,1,23,0.9583333333
+points_mean,whole_separate,Separate full RNA,omit_293,TUG-891,pass,79.2,True,4,9,0.375
+points_mean,whole_separate,Separate full RNA,omit_61,DL-175,pass,49.6,False,0,24,1
+points_mean,whole_separate,Separate full RNA,omit_day9,TUG-891,pass,79.2,True,6,1,0.04166666667
+points_mean,whole_separate,Separate full RNA,omit_oc_like,DL-175,pass,49.6,False,3,15,0.625
+points_mean,whole_v17,Conditional full RNA,full,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,whole_v17,Conditional full RNA,omit_127,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,whole_v17,Conditional full RNA,omit_293,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,whole_v17,Conditional full RNA,omit_61,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,whole_v17,Conditional full RNA,omit_day9,DL-175,pass,49.6,False,2,20,0.8333333333
+points_mean,whole_v17,Conditional full RNA,omit_oc_like,4-CMTB,pass,71.73333333,False,3,15,0.625
