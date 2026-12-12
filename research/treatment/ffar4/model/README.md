@@ -1,6 +1,6 @@
 # Which marker would identify a useful osteoclast comparison?
 
-The [TUG-891 erosion result](../README.md) prompted a second question. In a separate published panel with four nonpeptide agonists, which one would each rule have picked at a common concentration? This is a retrospective calibration. We know the authors’ conclusions. The [comparison](PROTOCOL.md) and [one-slot rule](ALLOCATION.md) were fixed before reading numerical medians. The treatment question remains whether a decrease in erosion can be replicated at tolerable exposure with viable cells and preservation of bone formation.
+The [TUG-891 erosion result](../README.md) prompted a second question. In a separate published panel with four nonpeptide agonists, which one would each rule have picked at a common concentration? This is a retrospective calibration. We know the authors’ conclusions. We fixed the [comparison](PROTOCOL.md) and [one-slot rule](ALLOCATION.md) before our own extraction of Figure 5E. An archive check during inference found [PR 47](https://github.com/difflabai/osteoporosis-perturb-gan/pull/47), which had already discussed the study. We saw an approximate 4-CMTB effect in that report after the rules were fixed. It would be incorrect to call this a blind test. The treatment question remains whether a decrease in erosion can be replicated at tolerable exposure with viable cells and preservation of bone formation.
 
 ## What would two simple rules choose?
 

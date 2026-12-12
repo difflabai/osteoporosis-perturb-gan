@@ -22,4 +22,4 @@ For [TUG-891](ffar4/README.md), measured erosion fell in all five pairs by **39.
 * [Eight compounds had higher ALP despite low MTS](morphology/share.md). Check the formation marker together with the cells that produce it.
 * [Chemistry plus RNA](lincs/README.md) missed both low-ALP examples in the second lab. [Held donor ranks](cell_state/GENES.md) favor a measured reference. The [cell profile test](cell_state/PROTOCOL.md) uses the same outcomes.
 
-[Full evidence and replay](EVIDENCE.md) · [Earlier research PRs](previous.csv) · [Scoring rules](../PROTOCOL.md)
+[Full evidence and replay](EVIDENCE.md) · [Shared sources](EVIDENCE.md#where-the-evidence-overlaps) · [Earlier reports by commit](previous.csv) · [Scoring rules](../PROTOCOL.md)

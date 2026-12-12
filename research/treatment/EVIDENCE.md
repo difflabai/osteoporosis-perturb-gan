@@ -87,4 +87,14 @@ To generate again, work in a copy of this directory with the relevant `draws/` d
 
 ## Earlier attempts
 
-The [index of 119 earlier research PRs](previous.csv) records the review links, head commits and base branches on 2026-12-11. These are historical experiments. Their open status carries no priority. This review starts from `main` and is independent of the earlier branches.
+The [index of 119 earlier research PRs](previous.csv) links to the report at each archived head commit as well as the original review. The branch snapshot is from 11 December 2026. This PR starts from `main`. Its inputs include earlier data, findings and hypotheses. Use the number of participants, trials or independent measurements as appropriate. Each can appear in multiple reports.
+
+### Where the evidence overlaps
+
+| Current question | Earlier reports | What overlaps |
+|---|---|---|
+| [Density and vertebral fracture forecasts](fractures/README.md) | [#7](https://github.com/difflabai/osteoporosis-perturb-gan/pull/7) [#21](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21) [#71](https://github.com/difflabai/osteoporosis-perturb-gan/pull/71) | The earlier reports used ARCH, FRAME or ACTIVE. Trial extensions and new endpoints cannot replicate their randomized groups. |
+| [Smaller trial checks](fractures/TRIALS.md) | [#19](https://github.com/difflabai/osteoporosis-perturb-gan/pull/19) | The clodronate program has been examined before. The follow-up table separates trial, endpoint, effect measure and any approximation. |
+| [Erosion in human osteoclasts](ffar4/README.md) | [#2](https://github.com/difflabai/osteoporosis-perturb-gan/pull/2) [#47](https://github.com/difflabai/osteoporosis-perturb-gan/pull/47) | The earlier experiments used measured pit areas or the Price study. PR 47 already discussed the same four-probe source used in the [10 µM comparison](ffar4/model/README.md). Its results were available during development. Treat this ranking as retrospective. |
+
+This is a guide to the main overlaps. A shared citation can supply background only. Different citations can also describe the same participants. Use the study methods and source identifiers before combining evidence.
