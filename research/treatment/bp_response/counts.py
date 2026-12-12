@@ -86,7 +86,12 @@ def process(raw, labels, genes):
     _, _, _, shared = scores(x, genes)
     signal = enrichment(x, genes)
     high = strongest(ok, signal)
+    strict = (detected > 200) & (detected < 2500) & (mito < 0.20)
     quality = {
+        "equal_200": int(((detected == 200) & ok).sum()),
+        "equal_2500": int(((detected == 2500) & ok).sum()),
+        "equal_20pct": int(((mito == 0.20) & ok).sum()),
+        "strict": int(strict.sum()),
         "all_cells": len(x),
         "empty": int((total == 0).sum()),
         "below_200": int(((total > 0) & (detected < 200)).sum()),
@@ -112,6 +117,7 @@ def process(raw, labels, genes):
         k: x[rows].sum(axis=0)
         for k, rows in [
             ("primary", ok),
+            ("strict", strict),
             ("unfiltered", total > 0),
             ("enriched", high),
             ("common_qc", shared),
@@ -138,7 +144,9 @@ def aggregate(folder, write):
         profiles.append(counts)
         rows.append({"group": r.group, **stats})
         # Intermediate data stay outside the repository, in the local matrix cache.
-        np.save(tmp / f"accepted{i}.npy", cells, allow_pickle=False)
+        part = tmp / f"stage{i}.npy"
+        np.save(part, cells, allow_pickle=False)
+        part.replace(tmp / f"accepted{i}.npy")
         print("aggregated", i + 1, flush=True)
     qc = pd.DataFrame(rows)
     rng = np.random.default_rng(12505)
@@ -169,18 +177,30 @@ def aggregate(folder, write):
         [totals, aggregate[[*QUALITY, "fraction_common"]].median()], axis=1
     ).reset_index()
     save("quality", summary, write)
+    bounds = (
+        aggregate[["kept", "equal_200", "equal_2500", "equal_20pct", "strict"]]
+        .sum()
+        .reset_index()
+    )
+    # From the 17 public entries at the start of the SI appendix.
+    bounds["source_counts"] = bounds.group.map(
+        {"BP-Failure": 7647, "BP-Success": 8013, "Normal": 7072}
+    )
+    print(bounds.to_string(index=False))
+    save("boundary", bounds, write)
     content = {k: np.stack([p[k] for p in profiles]) for k in profiles[0]}
     assert all(
         z.shape == (17, len(genes)) and (z.sum(axis=1) > 0).all()
         for z in content.values()
     )
     np.savez_compressed(
-        tmp / "sums.npz",
+        tmp / "staged.npz",
         genes=np.array(genes),
         index_sha256=np.array(inputs),
         quality=qc[QUALITY].values,
         **content,
     )
+    (tmp / "staged.npz").replace(tmp / "sums.npz")
     print(
         summary[
             [
