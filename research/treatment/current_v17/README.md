@@ -2,6 +2,8 @@
 
 **The score still misses both controls.** Apply the [same two measured references and thresholds](../exposure/design.md) to the short CellGemma responses and swap only the third reference. Raloxifene and zoledronic acid fail whether that reference comes from the original networks, direct donor averages or the new conditional generator. The change in model cannot support using this score to select compounds for resorption testing. Keep losartan and EXP3174 deprioritized. [Measured density comparison](../bone_exposure/README.md)
 
+[Fitting the two stages separately](SEPARATE.md) recovered the training difference but made squared error on actual bone erosion 70% worse than using the training mean. Neither method justifies changing the treatment list.
+
 ## The difference between identifying and ranking a drug
 
 The numbers below count batches positive on all three references, followed by batches also exceeding all three blank gaps. The rule requires 6/6 and at least 4/6 respectively, including on both controls. There are two mature osteoclast profiles and three seeds. The six model draws per drug are repeated computations.
