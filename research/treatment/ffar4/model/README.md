@@ -19,6 +19,12 @@ These are our estimates from [Price et al., Figure 4](https://pmc.ncbi.nlm.nih.g
 
 The [eight exposures](panel.csv) include three different concentration assumptions for TUG-891 and the two mechanistic controls from [the receptor comparison](../ligands/README.md). Only the four single compounds at 10 µM in the table have this matched erosion comparison. Neither FFAR4 nor FFAR1 appears in the top thousand prompt genes. Both are in the original full profiles. [Coverage](coverage.csv). A projected change can reflect other genes. The score does not measure receptor engagement. We include the [full reconstructed RNA](../../current_v17/FULL_RNA.md) as secondary evidence only. It had already missed the test of prediction in new donors.
 
+## What did inference select before the erosion comparison?
+
+The [joint ParticleGAN 0.18.0 model with CellGemma](forecast.csv) picked **TUG-891**. Omitting seed 127 switched its choice to zaprinast. It already fails the stability requirement. The measured mean, empirical reconstruction and separately trained ParticleGAN reference picked DL-175, as did all four whole-expression rules. The model based on prior erosion instead picked zaprinast. [All twelve selections and omissions](allocation.csv)
+
+The [concentration identification check](identification.csv) failed. The 10 µM predictions matched on all six attempts, compared with two at 0.01 µM and zero at 0.001 µM. Neither lower concentration can be resolved by this test. Of [60 decoded sequences](decoding.csv), 56 reached the 8,192-token limit. These include two blanks for each seed and profile. The [mechanism checks](checks.csv) use TUG-1197 and TUG-905 separately from the erosion comparison.
+
 ## Replay the inputs and marker comparison
 
 Use the [parent data and downloads](../README.md#replay), [treatment packages](../../requirements.txt), Poppler pdfimages and the [original PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12023344.1/PMC12023344.1.pdf). Set `NEURON` and `AIRWAY` to checkouts of the [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/pull/166) and [COPD](https://github.com/difflabai/copd-perturb-gan/pull/120) branches. The driver verifies shared inputs from [the genistein panel](../../genistein/model/README.md), structures, the frozen Google snapshot and reconstructed vectors. `CACHE` is a folder for PubChem records.
@@ -29,6 +35,8 @@ python -B probes.py "$CACHE" "$AIRWAY"
 python -B basis.py "$OSF" "$BONE"
 python -B run_probes.py "$NEURON" "$AIRWAY" both --plan
 python -B imaging.py "$DATA/PMC12023344.1.pdf"
+python -B run_probes.py "$NEURON" "$AIRWAY" osteoclast
+python -B allocation.py
 python -B -m unittest test_probes test_whole test_allocation
 ```
 

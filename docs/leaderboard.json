@@ -1314,6 +1314,213 @@
       }
     },
     {
+      "id": "2026-12-12-ffar4-erosion",
+      "status": "Awaiting outcomes",
+      "title": "Osteoclast erosion at 10 µM",
+      "endpoint": "At least 20% lower median eroded area than vehicle across the complete reading range.",
+      "design": "One pick among four agonists. Price et al. 2025, Figure 5E. Retrospective calibration on known published directions. The imaging comparator uses the same study. This endpoint cannot establish cell survival, protection against fracture or safety.",
+      "source": "research/treatment/ffar4/model/ALLOCATION.md",
+      "results": [
+        {
+          "method": "Component full RNA",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Conditional ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Conditional full RNA",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Direct full RNA",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Erosion regression",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured nuclear signal",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Observed RNA",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Observed components",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Separate full RNA",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Target abundance",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Tied scores",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-ffar4-erosion/round.json": "d83655d5059343afcdf1dc4fe3238e874832d6f40f17f91361ac459f09f4135b",
+        "research/rounds/2026-12-12-ffar4-erosion/picks.json": "6f52c376e67b7998cc7f715b5a179a7959c9d6563583ddc661cc6cc4bdfa3aa7",
+        "research/treatment/ffar4/model/ALLOCATION.md": "701c847512972ba3452c8fb30f4b870753726704345f0ad5ae13af751b41b1a8"
+      }
+    },
+    {
       "id": "2026-12-12-ffar4-mass",
       "status": "Scored",
       "title": "FFAR4 dynamic mass response",

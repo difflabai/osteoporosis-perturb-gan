@@ -74,6 +74,12 @@ FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1
 | Three neighbors | 3 / 5 | 1 |
 | TUG-891 similarity | 2 / 5 | 2 |
 
+### Osteoclast erosion at 10 µM
+
+At least 20% lower median eroded area than vehicle across the complete reading range. One pick among four agonists. Price et al. 2025, Figure 5E. Retrospective calibration on known published directions. The imaging comparator uses the same study. This endpoint cannot establish cell survival, protection against fracture or safety. [Source](research/treatment/ffar4/model/ALLOCATION.md) · [Registered lists](research/rounds/2026-12-12-ffar4-erosion/picks.json)
+
+Awaiting outcomes.
+
 ### FFAR4 dynamic mass response
 
 FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-mass/picks.json)
