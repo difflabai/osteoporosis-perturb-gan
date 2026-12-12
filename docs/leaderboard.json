@@ -3805,6 +3805,885 @@
       }
     },
     {
+      "id": "2026-12-12-phenotype",
+      "status": "Awaiting outcomes",
+      "title": "Osteoporosis · RNA rules applied to a cell experiment",
+      "endpoint": "ALP per DNA at least equal to control and both MTS values at least 80% of control.",
+      "design": "Retrospective with known assay results. Five distinct parents among 47 eligible compounds in 40 families. No functional retraining of the RNA rules. Prior rules use additional information.",
+      "source": "research/treatment/mechanisms/FUNCTION.md",
+      "results": [
+        {
+          "method": "Linked with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fingerprint",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": null
+            },
+            {
+              "id": "66 UNC0224",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Combined chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Linked with measured state",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 20 at 1200",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": null
+            },
+            {
+              "id": "66 UNC0224",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draw",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "70 WDR5-0103",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Controller settings",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Restore variation",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Development winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 20 at 1200 (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draw (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "70 WDR5-0103",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Controller settings (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "43 Lomeguatrib",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Restore variation (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Development winner (seed 251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "76 I-CBP112 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Prior chemical fit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "6 Cl-Amidine (trifluoroacetate salt)",
+              "hit": null
+            },
+            {
+              "id": "5 Octyl-α-ketoglutarate",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Prior linked fit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "18 C646",
+              "hit": null
+            },
+            {
+              "id": "77 PFI-3",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Prior measured fit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "18 C646",
+              "hit": null
+            },
+            {
+              "id": "77 PFI-3",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Prior reference state",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            },
+            {
+              "id": "35 Chaetocin",
+              "hit": null
+            },
+            {
+              "id": "77 PFI-3",
+              "hit": null
+            },
+            {
+              "id": "5 Octyl-α-ketoglutarate",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-phenotype/round.json": "66f98fbb079ab4f77f396b60a5a3123f484bf9933e93bb486a8c4be99471f16c",
+        "research/rounds/2026-12-12-phenotype/picks.json": "963240597dcd7aa9e104494196d67df172c9ded693bf68228bfa5bea38d8c496",
+        "research/treatment/mechanisms/FUNCTION.md": "bb8de93f4a130982e61ce5df1ab73a3986c70d3ed79f1f086f9f1ae5d47445f8"
+      }
+    },
+    {
       "id": "2026-12-12-placebo",
       "status": "Scored",
       "title": "Osteoporosis · placebo comparisons by mapped target",

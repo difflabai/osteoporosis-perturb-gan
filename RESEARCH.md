@@ -196,6 +196,12 @@ Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer
 | Equal kernel mixture | 0 / 5 | 0 |
 | Image response length | 0 / 5 | 1 |
 
+### Osteoporosis · RNA rules applied to a cell experiment
+
+ALP per DNA at least equal to control and both MTS values at least 80% of control. Retrospective with known assay results. Five distinct parents among 47 eligible compounds in 40 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
+
+Awaiting outcomes.
+
 ### Osteoporosis · placebo comparisons by mapped target
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
