@@ -3437,6 +3437,241 @@
       }
     },
     {
+      "id": "2026-12-12-placebo-molecules",
+      "status": "Awaiting outcomes",
+      "title": "Osteoporosis · placebo comparisons by small molecule",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured state with CellGemma",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-placebo-molecules/round.json": "5b22c6b93a5d1432af89b2270a3171bad337478ab9a20a09f685759ba95b3116",
+        "research/rounds/2026-12-12-placebo-molecules/picks.json": "c609ca29f38e99e96783e187d8abb171b990857e9e30a5ff6a655f196bc232d6",
+        "research/treatment/trial_effects/PROTOCOL.md": "114256bde3337ccdeca97cce96ec76fb9f1d854053b9394bf0d182ce42d26f06"
+      }
+    },
+    {
       "id": "2026-12-12-risk-genes",
       "status": "Scored",
       "title": "Osteoporosis · retrieval of human genetic support",
