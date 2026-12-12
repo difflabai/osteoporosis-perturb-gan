@@ -1,14 +1,16 @@
 # Osteoporosis treatment research
 
-**Treatment decision · 12 December 2026**
+**Use fewer fractures as the benchmark.** In a [Japanese trial of daily minodronate](research/treatment/human_use/README.md) in women with prior vertebral fractures, new vertebral fractures on imaging occurred in 10.4% versus 24.0% on placebo over two years. In [men with osteoporosis](research/treatment/trial_effects/README.md), a different trial of zoledronic acid found 1.6% versus 4.9%. These trials do not compare the drugs with one another or establish hip protection.
 
-[Test the six-variant result in a new cohort](research/treatment/pharmacogenetics/share.md). It concerns selected spine density changes during treatment. Across [randomized trials of 11 drugs](research/treatment/fractures/share.md), differences in total hip density predicted vertebral fracture effects better than a simple average. Including refitting widened the interval to include a tie. [Verify the TUG-891 concentration](research/treatment/ffar4/clarification.md) before translation. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[All eight placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md) · [Fractures across drugs](research/treatment/fractures/share.md) · [Bone biopsy results](research/treatment/biopsy/DENOSUMAB.md)
 
 ## Research approach
 
-Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
+Look for less erosion while monitoring bone formation, cell survival and harms. [Human denosumab data](research/treatment/biopsy/DENOSUMAB.md) show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, [TUG-891](research/treatment/ffar4/model/README.md), a large decrease in erosion coincided with a low viability signal in another assay. [Apremilast](research/treatment/pde4/EXPOSURE.md) poses a separate question about the concentration reaching bone.
 
-Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
+[CellGemma and the trained networks](research/treatment/transfer/README.md) ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection. [New RNA test with unrelated chemical families](research/treatment/mechanisms/PROTOCOL.md)
+
+**How the earlier screen worked.** The [catalogue](results/catalog_screen/REPORT.md) scored 2,265 structures against two osteoclast profiles. The [original confirmation](protocols/catalog_screen.md) used a restricted subset of US-listed drugs. The [current search](research/PROTOCOL.md) starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.
 
 ## Candidate leaderboard
 
@@ -271,7 +273,7 @@ Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospectiv
 
 ## Next experiment
 
-Verify the response of human osteoclasts to zoledronic acid and raloxifene by measuring resorbed area and viable cells. Compare losartan with EXP3174 only where measured exposure and functional data are available. The RNA result alone earns neither an assay slot nor a claim about fracture prevention. [Treatment decisions and model results](research/treatment/README.md)
+Determine how much of the [erosion difference](research/treatment/ffar4/model/query.md) remains per viable mature cell. Include measured active exposure, formation and controls with fracture data. For individual prediction, [repeat the six-variant result](research/treatment/pharmacogenetics/share.md) in different people. Its endpoint is spinal density. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
