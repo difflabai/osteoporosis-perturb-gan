@@ -1,0 +1,17 @@
+{
+  "attention": "sdpa",
+  "batch_size": 1,
+  "bfloat16_sha256": "0476fd2b42347579ad0e3602bd523cf4ad4bdecb3a2994b96bcc474dc3477694",
+  "cuda": "13.0",
+  "gpu": "NVIDIA RTX A6000",
+  "positions": [
+    "pre_source",
+    "last"
+  ],
+  "precision": "bfloat16",
+  "prompts": "ce815c98d9220e7fe51db7c0cdc600883af2c1a372bf70988271f44ec24af606",
+  "records": 608,
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.25.1"
+}

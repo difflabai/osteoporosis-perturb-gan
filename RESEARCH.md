@@ -45,6 +45,12 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 <!-- begin follow-ups -->
 
+### Bone formation warnings using CellGemma representations
+
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
+
+Awaiting outcomes.
+
 ### Osteoporosis · retrieval of clinical development targets
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
