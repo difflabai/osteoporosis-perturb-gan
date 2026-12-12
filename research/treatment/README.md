@@ -24,6 +24,9 @@ In [four probes compared at 10 µM](ffar4/model/README.md), ParticleGAN plus Cel
 
 ## What did ML add?
 
+* [SPP1 increased during maturation](human_targets/cells/README.md) in two culture series. The five-gene ParticleGAN score doubled the squared error of the mean for actual erosion in eight donors.
+* In [one exposure series](genistein/model/share.md), CellGemma matched a concentration in its own repeats 10 times out of 12 and in measured RNA once out of four.
+
 * The [ParticleGAN maturation score](ffar4/README.md) increased squared error for measured erosion by 25% over the training mean. [Separate fits](current_v17/FULL_RNA.md) also missed the best expression baseline.
 * [Eight compounds had higher ALP despite low MTS](morphology/share.md). Check the formation marker together with the cells that produce it.
 * In the [cell-profile comparison](cell_state/README.md), a secondary ParticleGAN and CellGemma ranking found two of three low-ALP warnings. Using measured cells matched it. Adding structure to the model found none. [RNA comparison](lincs/README.md) · [Held donor ranks](cell_state/GENES.md)
