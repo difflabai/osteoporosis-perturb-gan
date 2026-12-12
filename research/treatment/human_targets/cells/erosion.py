@@ -29,13 +29,13 @@ def project(x, w, mask):
     return x[:, mask] @ w[mask]
 
 
-def scores(bone, folder):
+def scores(bone, folder, genes=FIVE, prefix="five", singles=("SPP1",)):
     stable = pd.read_csv(HERE.parent / "two_releases.csv.gz")
     assert tuple(sorted(stable.loc[stable.both_5, "gene"])) == FIVE
     x, reference = data(folder, bone)
     record("forecast", receipt(reference), False)
     table = pd.read_csv(WORK / "current_v17/recon_vectors.csv.gz", index_col="gene")
-    assert set(FIVE) <= set(table.index)
+    assert set(singles) <= set(genes) <= set(table.index)
     by_fold = {}
     rows = []
     for (name, tr, te), (s, mat, z, mask, idx) in zip(
@@ -44,14 +44,14 @@ def scores(bone, folder):
         assert s.name == name and np.array_equal(s.test, te + 1)
         np.testing.assert_allclose(s.coord, z[idx], rtol=1e-5, atol=1e-5)
         assert mat.columns.equals(x.columns)
-        include = x.columns.isin(FIVE)
-        cols = x.columns.get_indexer(FIVE)
-        assert cols.min() >= 0 and include.sum() == len(FIVE)
+        include = x.columns.isin(genes)
+        cols = x.columns.get_indexer(genes)
+        assert cols.min() >= 0 and include.sum() == len(genes)
         vec = mat.to_numpy(float)
         b = coefficient(z[mask], vec[mask])
         result = {
-            "raw": x.loc[:, list(FIVE)].to_numpy(float),
-            "SPP1": x.SPP1.values,
+            "raw": x.loc[:, list(genes)].to_numpy(float),
+            **{g: x[g].values for g in singles},
             "markers": reference[name]["markers"],
         }
         day = vec[idx]
@@ -63,9 +63,9 @@ def scores(bone, folder):
                 archived = table.loc[x.columns, name + "-" + method].to_numpy()
                 np.testing.assert_allclose(w, archived, atol=1e-9, rtol=1e-7)
             key = method if step == 0 else f"{method}_{step}"
-            result["five_" + key] = project(x.values, w, include)
+            result[prefix + "_" + key] = project(x.values, w, include)
             result["full_" + key] = x.values @ w
-            for col, g in zip(cols, FIVE, strict=True):
+            for col, g in zip(cols, genes, strict=True):
                 info = {"fold": name, "model": key, "gene": g, "estimated": w[col]}
                 for label in [0, 1]:
                     test = np.isin(s.donor, s.test) & (s.labels == label)
@@ -124,7 +124,7 @@ def get_activity(folder, z):
     return y
 
 
-def assess(z, y):
+def assess(z, y, primary=PRIMARY, baselines=BASE):
     keys = ["mean", *z["fold0"].keys()]
     assert all(set(keys[1:]) == set(a) for a in z.values())
     perm = np.asarray(list(it.permutations(y)))
@@ -171,13 +171,13 @@ def assess(z, y):
             atol=1e-8,
             rtol=1e-8,
         )
-    main = r.loc[PRIMARY]
+    main = r.loc[primary]
     decision = {
-        "primary": PRIMARY,
+        "primary": primary,
         "positive_rho": main.rho > 0,
         "adjusted": main.holm < 0.05,
         "omissions": main.omit_min > 0,
-        "margin": (main.mse <= 0.9 * r.loc[BASE, "mse"]).all(),
+        "margin": (main.mse <= 0.9 * r.loc[baselines, "mse"]).all(),
     }
     decision["passes"] = all(list(decision.values())[1:])
     return r.reset_index(), pd.DataFrame([decision])

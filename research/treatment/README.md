@@ -4,6 +4,8 @@
 
 [Trial results and serious event counts](trial_effects/TRIALS.md) · [Populations and exposures](trial_effects/populations.csv) · [Model comparison](transfer/comparison.csv)
 
+[Japan’s minodronate trial](human_use/README.md) found fewer new vertebral fractures in women with prior fractures. It provides a useful comparator. Two associated RNA signals tracked cell maturation but missed measured erosion.
+
 ## Earlier follow-up priorities
 
 **Test the bisphosphonate response model in an unselected cohort before using it to prioritize follow-up.** For drug discovery, start by resolving the TUG-891 concentration. These results cannot tell an individual which treatment will prevent a fracture.
