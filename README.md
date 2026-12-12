@@ -4,6 +4,8 @@
 
 Deprioritize losartan and its active metabolite EXP3174. The RNA rule missed both resorption controls, and reported losartan use showed no higher femoral-neck density than lisinopril in the [five-cycle survey comparison](research/treatment/bone_exposure/README.md). [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
+Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) with the explicitly selected [ALZ Unified v17 settings](research/treatment/formulation.json). The settings retain the original release as provenance. Current fits record 0.18.0 in every checkpoint. Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.
+
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/osteoporosis-perturb-gan/)
 
 This project asks whether models of human bone-cell biology can help select existing drugs for a blinded resorption assay. We trained networks on human osteoclast and blood-monocyte expression, piloted Google DeepMind’s CellGemma on 14 drugs, then expanded the search to two drug registries. The decision, named compounds and limits of the evidence are in [STATUS.md](STATUS.md).
