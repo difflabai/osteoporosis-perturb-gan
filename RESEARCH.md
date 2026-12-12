@@ -95,6 +95,12 @@ Response at least 50% of maximum. Full held panel. Receptor activation alone can
 | Chemical kernel ridge | 0 / 10 | 0 |
 | Acidity | 0 / 10 | 0 |
 
+### Bone formation warnings using independent RNA profiles
+
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
+
+Awaiting outcomes.
+
 ### Bone formation warnings from an independent screen
 
 Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer with choices stored before measuring supplementary bars. Selected article examples were known. Low ALP may reflect toxicity. No therapeutic effect is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
