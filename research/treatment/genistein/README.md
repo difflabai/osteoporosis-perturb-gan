@@ -1,5 +1,7 @@
 # Genistein across bone, lung and cognition
 
+**[The concentration check failed](model/README.md).** Against four measured exposures in one cell line, CellGemma identified one correctly. The pooled osteoclast scores put both controls above zero but failed sensitivity checks. The study in people remains separate from these model results.
+
 **Keep purified genistein as a human bone-density comparison. Drop spot urinary genistein as a predictor here.** A trial measured higher bone density at two sites. No fracture benefit follows from these results. The [airway growth observation](https://github.com/difflabai/copd-perturb-gan/blob/96528d5/research/treatment/airway/README.md) and [small cognitive trial](https://github.com/difflabai/alz-perturb-gan/blob/8b78c74/research/treatment/genistein/README.md) do not establish benefit in COPD or Alzheimer's disease. The three programs do not constitute three replications.
 
 ## Would the published trials change a decision?
