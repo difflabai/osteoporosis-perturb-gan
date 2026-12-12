@@ -14,3 +14,17 @@ python -B -m unittest test_biopsies
 ```
 
 The reference command replays all three folds and both seeds in both ParticleGAN 0.18.0 variants, reconstructing 19,482 genes and checking the older published vectors. For the small clinical files, the loader verifies checksums, labels and exact sample names including their prefixes. Its treatment comparison never assumes that count columns are in metadata order or that samples in two files correspond by their numeric suffixes. Values of undefined standardized differences and their resamples are omitted and the available counts reported. With default flags the scripts compare against the committed tables.
+
+## Estradiol response transfer
+
+Work with the three project checkouts and exact models in the [family comparison](https://github.com/difflabai/copd-perturb-gan/blob/research/treatment-focus/research/treatment/mechanisms/REPLAY.md). Use its environment, local training partition and chemistry caches. That step needs only training responses. Use the original GSE72815 files from the public manifest. The only additional inference uses the frozen parent at both THP1 states and their blanks. The 12 predictions per cell context and the two known cellular responses are in [transfer.csv.gz](transfer.csv.gz).
+
+```sh
+python -B estradiol.py --prepare
+python -B estradiol.py
+python -B measure.py "$GEO_DATA" --estradiol
+python -B tissue.py "$GEO_DATA"
+python -B -m unittest test_estradiol test_biopsies
+```
+
+Use `python -B estradiol.py --forward --device cuda:0` to check GPU inference on matching hardware. The default replay verifies the committed inputs and recomputes forecasts. For a first registration add `--write` to generation and commit the prediction hashes and files before measuring the older treated and untreated groups. Add `--write` to the two measurement commands only when rebuilding the committed outcomes.
