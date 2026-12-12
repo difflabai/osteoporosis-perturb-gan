@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 import torch
 
+import whole
 from probes import GENES, HERE, OSTEO, SEED, destination, save
 
 BASE = OSTEO / "genistein/model"
@@ -99,6 +100,7 @@ def plan(task, dest, schedule, sd, refs, write):
     repo = dest.parents[3]
     for file in [
         dest / "panel.csv",
+        whole.source(dest),
         *(
             [HERE / "function.csv.gz", HERE / "abundance.csv"]
             if task == "osteoclast"
@@ -182,6 +184,7 @@ def main(a):
     for task in [a.task] if a.task != "both" else ["osteoclast", "basal"]:
         dest = destination(a.lung, task)
         src = sources[task]
+        refs[task] = whole.add(task, dest, refs[task])
         schedule = generator(task, src, dest, [])
         plan(task, dest, schedule, sd, refs[task], a.plan and a.write)
         if a.plan:
