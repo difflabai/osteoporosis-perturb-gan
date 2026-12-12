@@ -1,0 +1,289 @@
+rule,name,score,check
+direct,alendronic acid,0.010451786,full
+direct,arzoxifene,-0.03104769044,full
+direct,bazedoxifene,0.02139934815,full
+direct,clodronic acid,0.02957091125,full
+direct,etidronic acid,0.0408370221,full
+direct,ibandronic acid,-0.004996132159,full
+direct,lasofoxifene,-0.0008447387969,full
+direct,odanacatib,0.04868809996,full
+direct,raloxifene,0.0008965218915,full
+direct,risedronic acid,0.01534587471,full
+direct,tiludronic acid,0.05132230357,full
+direct,zoledronic acid,0.02458945539,full
+empirical,alendronic acid,0.01011568641,full
+empirical,arzoxifene,-0.03127287158,full
+empirical,bazedoxifene,0.0212569025,full
+empirical,clodronic acid,0.02959859455,full
+empirical,etidronic acid,0.04078070677,full
+empirical,ibandronic acid,-0.005252627105,full
+empirical,lasofoxifene,-0.0009003832562,full
+empirical,odanacatib,0.04844825169,full
+empirical,raloxifene,0.001161559617,full
+empirical,risedronic acid,0.01538775227,full
+empirical,tiludronic acid,0.05137948657,full
+empirical,zoledronic acid,0.02450332731,full
+separate,alendronic acid,0.01046179675,full
+separate,arzoxifene,-0.03118476378,full
+separate,bazedoxifene,0.02150811944,full
+separate,clodronic acid,0.0292780584,full
+separate,etidronic acid,0.04072941169,full
+separate,ibandronic acid,-0.005411289414,full
+separate,lasofoxifene,-0.0007654549742,full
+separate,odanacatib,0.04867817971,full
+separate,raloxifene,0.001316970562,full
+separate,risedronic acid,0.01506859326,full
+separate,tiludronic acid,0.05143861353,full
+separate,zoledronic acid,0.02423306971,full
+v17,alendronic acid,0.01671821778,full
+v17,arzoxifene,0.03515448337,full
+v17,bazedoxifene,-0.004926315028,full
+v17,clodronic acid,-0.02330566029,full
+v17,etidronic acid,-0.05241119535,full
+v17,ibandronic acid,-0.007949609697,full
+v17,lasofoxifene,0.03382939077,full
+v17,odanacatib,0.0002027574633,full
+v17,raloxifene,0.02466607025,full
+v17,risedronic acid,-0.01302233367,full
+v17,tiludronic acid,-0.04916094988,full
+v17,zoledronic acid,-0.02985612048,full
+direct,alendronic acid,-0.05010516378,omit_day9
+direct,arzoxifene,-0.1005641059,omit_day9
+direct,bazedoxifene,-0.01975570823,omit_day9
+direct,clodronic acid,0.008999893222,omit_day9
+direct,etidronic acid,-0.005967936546,omit_day9
+direct,ibandronic acid,-0.04030553899,omit_day9
+direct,lasofoxifene,-0.01246143962,omit_day9
+direct,odanacatib,-0.006284752219,omit_day9
+direct,raloxifene,-0.08080078474,omit_day9
+direct,risedronic acid,-0.005746604972,omit_day9
+direct,tiludronic acid,-0.0004227993153,omit_day9
+direct,zoledronic acid,0.01083644069,omit_day9
+empirical,alendronic acid,-0.05004188878,omit_day9
+empirical,arzoxifene,-0.1004209824,omit_day9
+empirical,bazedoxifene,-0.01953189745,omit_day9
+empirical,clodronic acid,0.009362843002,omit_day9
+empirical,etidronic acid,-0.00559604707,omit_day9
+empirical,ibandronic acid,-0.04033801229,omit_day9
+empirical,lasofoxifene,-0.01202062254,omit_day9
+empirical,odanacatib,-0.006111107742,omit_day9
+empirical,raloxifene,-0.08014290455,omit_day9
+empirical,risedronic acid,-0.005495208216,omit_day9
+empirical,tiludronic acid,0.0001449856472,omit_day9
+empirical,zoledronic acid,0.01099601008,omit_day9
+separate,alendronic acid,-0.04984977126,omit_day9
+separate,arzoxifene,-0.1005199437,omit_day9
+separate,bazedoxifene,-0.01942108125,omit_day9
+separate,clodronic acid,0.009060361783,omit_day9
+separate,etidronic acid,-0.005772020789,omit_day9
+separate,ibandronic acid,-0.04046515253,omit_day9
+separate,lasofoxifene,-0.0118704231,omit_day9
+separate,odanacatib,-0.005958170331,omit_day9
+separate,raloxifene,-0.08009060246,omit_day9
+separate,risedronic acid,-0.00582426489,omit_day9
+separate,tiludronic acid,0.0001323425617,omit_day9
+separate,zoledronic acid,0.01069967711,omit_day9
+v17,alendronic acid,0.06691062629,omit_day9
+v17,arzoxifene,0.0917972969,omit_day9
+v17,bazedoxifene,0.03358599673,omit_day9
+v17,clodronic acid,-0.004329788306,omit_day9
+v17,etidronic acid,0.000530763083,omit_day9
+v17,ibandronic acid,0.016881091,omit_day9
+v17,lasofoxifene,0.04556276963,omit_day9
+v17,odanacatib,0.05328327941,omit_day9
+v17,raloxifene,0.08431670517,omit_day9
+v17,risedronic acid,0.009502837698,omit_day9
+v17,tiludronic acid,0.001335677354,omit_day9
+v17,zoledronic acid,-0.02131853302,omit_day9
+direct,alendronic acid,0.07100873578,omit_oc_like
+direct,arzoxifene,0.03846872504,omit_oc_like
+direct,bazedoxifene,0.06255440454,omit_oc_like
+direct,clodronic acid,0.05014192927,omit_oc_like
+direct,etidronic acid,0.08764198075,omit_oc_like
+direct,ibandronic acid,0.03031327467,omit_oc_like
+direct,lasofoxifene,0.01077196203,omit_oc_like
+direct,odanacatib,0.1036609521,omit_oc_like
+direct,raloxifene,0.08259382852,omit_oc_like
+direct,risedronic acid,0.03643835439,omit_oc_like
+direct,tiludronic acid,0.1030674064,omit_oc_like
+direct,zoledronic acid,0.03834247009,omit_oc_like
+empirical,alendronic acid,0.07027326161,omit_oc_like
+empirical,arzoxifene,0.0378752392,omit_oc_like
+empirical,bazedoxifene,0.06204570244,omit_oc_like
+empirical,clodronic acid,0.04983434609,omit_oc_like
+empirical,etidronic acid,0.08715746061,omit_oc_like
+empirical,ibandronic acid,0.02983275808,omit_oc_like
+empirical,lasofoxifene,0.01021985603,omit_oc_like
+empirical,odanacatib,0.1030076111,omit_oc_like
+empirical,raloxifene,0.08246602378,omit_oc_like
+empirical,risedronic acid,0.03627071275,omit_oc_like
+empirical,tiludronic acid,0.1026139875,omit_oc_like
+empirical,zoledronic acid,0.03801064455,omit_oc_like
+separate,alendronic acid,0.07077336475,omit_oc_like
+separate,arzoxifene,0.03815041616,omit_oc_like
+separate,bazedoxifene,0.06243732014,omit_oc_like
+separate,clodronic acid,0.04949575501,omit_oc_like
+separate,etidronic acid,0.08723084417,omit_oc_like
+separate,ibandronic acid,0.02964257371,omit_oc_like
+separate,lasofoxifene,0.01033951316,omit_oc_like
+separate,odanacatib,0.1033145297,omit_oc_like
+separate,raloxifene,0.08272454358,omit_oc_like
+separate,risedronic acid,0.0359614514,omit_oc_like
+separate,tiludronic acid,0.1027448845,omit_oc_like
+separate,zoledronic acid,0.03776646231,omit_oc_like
+v17,alendronic acid,-0.03347419074,omit_oc_like
+v17,arzoxifene,-0.02148833017,omit_oc_like
+v17,bazedoxifene,-0.04343862678,omit_oc_like
+v17,clodronic acid,-0.04228153228,omit_oc_like
+v17,etidronic acid,-0.1053531538,omit_oc_like
+v17,ibandronic acid,-0.0327803104,omit_oc_like
+v17,lasofoxifene,0.02209601191,omit_oc_like
+v17,odanacatib,-0.05287776448,omit_oc_like
+v17,raloxifene,-0.03498456468,omit_oc_like
+v17,risedronic acid,-0.03554750504,omit_oc_like
+v17,tiludronic acid,-0.09965757712,omit_oc_like
+v17,zoledronic acid,-0.03839370793,omit_oc_like
+direct,alendronic acid,-0.001721369634,omit_61
+direct,arzoxifene,-0.01633868223,omit_61
+direct,bazedoxifene,0.03597532546,omit_61
+direct,clodronic acid,0.03422105976,omit_61
+direct,etidronic acid,0.04437866108,omit_61
+direct,ibandronic acid,0.0004559767909,omit_61
+direct,lasofoxifene,0.002333587198,omit_61
+direct,odanacatib,0.05059162848,omit_61
+direct,raloxifene,0.008199008644,omit_61
+direct,risedronic acid,0.02488968218,omit_61
+direct,tiludronic acid,0.04815680076,omit_61
+direct,zoledronic acid,0.01629301653,omit_61
+empirical,alendronic acid,-0.002128706904,omit_61
+empirical,arzoxifene,-0.01669828178,omit_61
+empirical,bazedoxifene,0.03566609262,omit_61
+empirical,clodronic acid,0.03415533162,omit_61
+empirical,etidronic acid,0.04423001729,omit_61
+empirical,ibandronic acid,0.0001087300465,omit_61
+empirical,lasofoxifene,0.002197540609,omit_61
+empirical,odanacatib,0.0502903025,omit_61
+empirical,raloxifene,0.008316830268,omit_61
+empirical,risedronic acid,0.02483471124,omit_61
+empirical,tiludronic acid,0.04816473462,omit_61
+empirical,zoledronic acid,0.01624413998,omit_61
+separate,alendronic acid,-0.001829634508,omit_61
+separate,arzoxifene,-0.01648815505,omit_61
+separate,bazedoxifene,0.03597659922,omit_61
+separate,clodronic acid,0.03389482471,omit_61
+separate,etidronic acid,0.04428005913,omit_61
+separate,ibandronic acid,-7.578753344e-06,omit_61
+separate,lasofoxifene,0.002388946917,omit_61
+separate,odanacatib,0.05056039421,omit_61
+separate,raloxifene,0.008530709032,omit_61
+separate,risedronic acid,0.02456155604,omit_61
+separate,tiludronic acid,0.04837414171,omit_61
+separate,zoledronic acid,0.01608726051,omit_61
+v17,alendronic acid,0.02185435496,omit_61
+v17,arzoxifene,0.02080450557,omit_61
+v17,bazedoxifene,-0.01613592389,omit_61
+v17,clodronic acid,-0.02710892299,omit_61
+v17,etidronic acid,-0.04763264929,omit_61
+v17,ibandronic acid,-0.01004786667,omit_61
+v17,lasofoxifene,0.02894624483,omit_61
+v17,odanacatib,-0.00801390974,omit_61
+v17,raloxifene,0.02200784044,omit_61
+v17,risedronic acid,-0.01858572272,omit_61
+v17,tiludronic acid,-0.03892121079,omit_61
+v17,zoledronic acid,-0.01586972191,omit_61
+direct,alendronic acid,0.01538559208,omit_127
+direct,arzoxifene,-0.04397782332,omit_127
+direct,bazedoxifene,0.003746255555,omit_127
+direct,clodronic acid,0.02109611881,omit_127
+direct,etidronic acid,0.01864770484,omit_127
+direct,ibandronic acid,-0.01962259522,omit_127
+direct,lasofoxifene,-0.003472229627,omit_127
+direct,odanacatib,0.03269671437,omit_127
+direct,raloxifene,1.138985333e-05,omit_127
+direct,risedronic acid,0.01158419976,omit_127
+direct,tiludronic acid,0.04469210721,omit_127
+direct,zoledronic acid,0.01388940826,omit_127
+empirical,alendronic acid,0.01519134292,omit_127
+empirical,arzoxifene,-0.04400838135,omit_127
+empirical,bazedoxifene,0.003746504655,omit_127
+empirical,clodronic acid,0.0210976448,omit_127
+empirical,etidronic acid,0.01870719272,omit_127
+empirical,ibandronic acid,-0.0196128869,omit_127
+empirical,lasofoxifene,-0.003503109017,omit_127
+empirical,odanacatib,0.03252700764,omit_127
+empirical,raloxifene,0.0002217975795,omit_127
+empirical,risedronic acid,0.01160886416,omit_127
+empirical,tiludronic acid,0.04477160798,omit_127
+empirical,zoledronic acid,0.01378730861,omit_127
+separate,alendronic acid,0.01553079402,omit_127
+separate,arzoxifene,-0.04404606292,omit_127
+separate,bazedoxifene,0.003950708287,omit_127
+separate,clodronic acid,0.0208020128,omit_127
+separate,etidronic acid,0.01867079621,omit_127
+separate,ibandronic acid,-0.01967906974,omit_127
+separate,lasofoxifene,-0.003398030986,omit_127
+separate,odanacatib,0.03272443367,omit_127
+separate,raloxifene,0.000348806259,omit_127
+separate,risedronic acid,0.01132492794,omit_127
+separate,tiludronic acid,0.04474752908,omit_127
+separate,zoledronic acid,0.013558355,omit_127
+v17,alendronic acid,0.009309974964,omit_127
+v17,arzoxifene,0.0475395523,omit_127
+v17,bazedoxifene,0.01331285692,omit_127
+v17,clodronic acid,-0.01527910874,omit_127
+v17,etidronic acid,-0.0358945142,omit_127
+v17,ibandronic acid,0.0260956683,omit_127
+v17,lasofoxifene,0.03362266539,omit_127
+v17,odanacatib,0.006385585042,omit_127
+v17,raloxifene,0.02401353997,omit_127
+v17,risedronic acid,-0.005079911083,omit_127
+v17,tiludronic acid,-0.04663980112,omit_127
+v17,zoledronic acid,-0.01863684453,omit_127
+direct,alendronic acid,0.01543746397,omit_293
+direct,arzoxifene,-0.00892471331,omit_293
+direct,bazedoxifene,0.02042083642,omit_293
+direct,clodronic acid,0.02109387748,omit_293
+direct,etidronic acid,0.04502978244,omit_293
+direct,ibandronic acid,-0.0008223213695,omit_293
+direct,lasofoxifene,0.0001693996245,omit_293
+direct,odanacatib,0.05312203983,omit_293
+direct,raloxifene,-0.000446963209,omit_293
+direct,risedronic acid,-0.0009639419377,omit_293
+direct,tiludronic acid,0.04734495714,omit_293
+direct,zoledronic acid,0.03367911632,omit_293
+empirical,alendronic acid,0.01511946318,omit_293
+empirical,arzoxifene,-0.009219385594,omit_293
+empirical,bazedoxifene,0.02031978821,omit_293
+empirical,clodronic acid,0.02134654217,omit_293
+empirical,etidronic acid,0.04497385533,omit_293
+empirical,ibandronic acid,-0.001059000705,omit_293
+empirical,lasofoxifene,0.0001258211522,omit_293
+empirical,odanacatib,0.05292368191,omit_293
+empirical,raloxifene,-0.0001011610182,omit_293
+empirical,risedronic acid,-0.0007205591647,omit_293
+empirical,tiludronic acid,0.04733977792,omit_293
+empirical,zoledronic acid,0.03358265376,omit_293
+separate,alendronic acid,0.01539078086,omit_293
+separate,arzoxifene,-0.009148925788,omit_293
+separate,bazedoxifene,0.02047611562,omit_293
+separate,clodronic acid,0.02098850763,omit_293
+separate,etidronic acid,0.04484699491,omit_293
+separate,ibandronic acid,-0.001259121232,omit_293
+separate,lasofoxifene,0.0001854886683,omit_293
+separate,odanacatib,0.05306413844,omit_293
+separate,raloxifene,-3.441989921e-05,omit_293
+separate,risedronic acid,-0.001056442174,omit_293
+separate,tiludronic acid,0.04733194517,omit_293
+separate,zoledronic acid,0.03329900794,omit_293
+v17,alendronic acid,0.01178929372,omit_293
+v17,arzoxifene,0.01441572988,omit_293
+v17,bazedoxifene,-0.01426951888,omit_293
+v17,clodronic acid,-0.01876692174,omit_293
+v17,etidronic acid,-0.05459945359,omit_293
+v17,ibandronic acid,-0.01806237322,omit_293
+v17,lasofoxifene,0.02757975118,omit_293
+v17,odanacatib,-0.001252740847,omit_293
+v17,raloxifene,0.01378918532,omit_293
+v17,risedronic acid,-0.01471029238,omit_293
+v17,tiludronic acid,-0.04794753705,omit_293
+v17,zoledronic acid,-0.0410893244,omit_293
