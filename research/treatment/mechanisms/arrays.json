@@ -1,0 +1,31 @@
+{
+  "fingerprint": {
+    "sha256": "e51384ce154744cb9aef8064bd93ecdacaaa1b494ee9b9595603481a2e49c31c",
+    "shape": [
+      519,
+      2048
+    ]
+  },
+  "chemberta": {
+    "sha256": "30b9ed4c325c0882be7dabb462da60428a377fad8d86849e20b06dd0d6fcbd79",
+    "shape": [
+      519,
+      384
+    ]
+  },
+  "assay": {
+    "sha256": "d7b58c28d14f9a670c22652c7c351fec0ed53eaf35e126fa064e9f104a2b496f",
+    "shape": [
+      3,
+      519,
+      16
+    ]
+  },
+  "readout": {
+    "sha256": "583ec57f3223468a87b0026a6ac6a67bbe95389986fda705316ff9cdcecea14f",
+    "shape": [
+      519,
+      4
+    ]
+  }
+}
