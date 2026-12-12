@@ -4,6 +4,8 @@
 
 ## What changed after inference
 
+A [separate Src screen](https://github.com/difflabai/alz-perturb-gan/tree/6b0d4e5/research/treatment/kinases) ranked dasatinib first. In a [randomized trial of dasatinib plus quercetin](senolytics/README.md), high p16 improved predictions of radius density change. It did worse at the hip, spine and for resorption at 20 weeks. The radius signal depends partly on values that differ between public figures. We reproduced the reported high-p16 median difference and drafted [three questions about the data](senolytics/clarification.md). This is a replication question. It does not justify choosing patients for the combination.
+
 In [a matched 100 nM drug test](bisphosphonate/README.md), CellGemma ranked alendronate second and risedronate seventh of 14 for their own measured responses. Neither beat zero change on squared error. An apparent similarity between the two measured responses disappeared when they used separate untreated arrays. These contrasts are too unstable to nominate a substitute.
 
 [Longer CellGemma responses](length/README.md) preserved the original 320-token prefixes, but 1 nM EXP3174 cleared the noise threshold only three times out of six. The original table below uses 320 tokens. No exposure met the full rule after extension.
