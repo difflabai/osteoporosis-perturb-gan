@@ -99,6 +99,11 @@
 <p>The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The original first-gene readout missed the required correlation of 0.50 with full responses in all four calibration settings. Even restoring the original prompts gave correlations of only 0.17–0.40. Keep the empty shortlist and use the confirmation data as development evidence for the next ranking rule. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_groups.csv">Group comparison</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/pilot_calibration.csv">Calibration by setting</a></p>
 <!-- begin follow-ups -->
 
+<section id="osteoporosis--retrieval-of-clinical-development-targets" class="level3">
+<h3>Osteoporosis · retrieval of clinical development targets</h3>
+<p>Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_targets/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-clinical-targets/picks.json">Registered lists</a></p>
+<p>Awaiting outcomes.</p>
+</section>
 <section id="ffar4-calcium-response" class="level3">
 <h3>FFAR4 calcium response</h3>
 <p>FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/ligands/README.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-ffar4-calcium/picks.json">Registered lists</a></p>
@@ -367,7 +372,57 @@
 <section id="osteoporosis--retrieval-of-human-genetic-support" class="level3">
 <h3>Osteoporosis · retrieval of human genetic support</h3>
 <p>Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_targets/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-12-risk-genes/picks.json">Registered lists</a></p>
-<p>Awaiting outcomes.</p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CellGemma residual</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Empirical reconstruction</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN and CellGemma</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference expression</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
 <!-- end follow-ups -->
 
 </section>

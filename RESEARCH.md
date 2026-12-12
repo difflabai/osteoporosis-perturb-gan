@@ -45,6 +45,12 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 <!-- begin follow-ups -->
 
+### Osteoporosis · retrieval of clinical development targets
+
+Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
+
+Awaiting outcomes.
+
 ### FFAR4 calcium response
 
 FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-calcium/picks.json)
@@ -130,7 +136,16 @@ Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer
 
 Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| CellGemma residual | 2 / 20 | 0 |
+| Separate ParticleGAN | 1 / 20 | 0 |
+| Joint ParticleGAN | 1 / 20 | 0 |
+| Measured change | 1 / 20 | 0 |
+| Empirical reconstruction | 1 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 1 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| Number of drugs | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
