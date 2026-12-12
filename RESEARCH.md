@@ -99,7 +99,15 @@ Response at least 50% of maximum. Full held panel. Receptor activation alone can
 
 Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer with choices stored before measuring supplementary bars. Selected article examples were known. Low ALP may reflect toxicity. No therapeutic effect is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 0 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three image neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Image kernel | 0 / 5 | 0 |
+| Equal kernel mixture | 0 / 5 | 0 |
+| Image response length | 0 / 5 | 1 |
 
 <!-- end follow-ups -->
 

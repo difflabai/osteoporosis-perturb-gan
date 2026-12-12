@@ -4,6 +4,8 @@
 
 **Distinguish the [genistein trial from the urine biomarker](genistein/README.md).** A randomized trial found higher bone density and more gastrointestinal problems. We found no prediction gain from adding urinary genistein to either model in 748 women across three survey cycles. The survey cannot test a particular treatment. The [genistein concentration check](genistein/model/README.md) also failed the short-run control tests across all three disease panels.
 
+**Keep both formation and cell measurements.** [Eight compounds](morphology/README.md) exceeded control for ALP per DNA despite a low metabolic reading. All five compounds missing from the ALP chart had low MTS at least once. The model missed both mapped marker warnings. [Question for the investigators](morphology/share.md)
+
 **Check sequencing depth before inferring [bisphosphonate response](bp_response/README.md).** In blood from 12 treated women, the osteoclast score ranked 31 of 35 pairs correctly. Median counts per cell ranked all 35. After matching cell quality, the score averaged 55%. This is a reason to [check processing with the investigators](bp_response/share.md). Sample quality can also reflect biology.
 
 **Drop the generator score as a proxy for erosion.** In eight held-out donor predictions, the [separate fits](current_v17/SEPARATE.md) recovered the maturation contrast but made larger errors than the training mean. The [shared report](../../RESEARCH.md) now includes the fixed choices in two GPR35 and three FFAR4 comparisons. [Replay those tables](export_rounds.py) with `python -B research/treatment/export_rounds.py` from the project root. Across [19,482 genes](current_v17/FULL_RNA.md), separate fits also missed the best simple baseline on held maturation differences.

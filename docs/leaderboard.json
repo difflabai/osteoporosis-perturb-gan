@@ -703,7 +703,7 @@
     },
     {
       "id": "2026-12-12-morphology",
-      "status": "Awaiting outcomes",
+      "status": "Scored",
       "title": "Bone formation warnings from an independent screen",
       "endpoint": "Day 14 ALP per DNA at most 70% of control. A hit is a warning.",
       "design": "External transfer with choices stored before measuring supplementary bars. Selected article examples were known. Low ALP may reflect toxicity. No therapeutic effect is inferred.",
@@ -713,31 +713,31 @@
           "method": "Training mean",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "52 Anacardic Acid",
-              "hit": null
+              "hit": false
             },
             {
               "id": "21 UNC0321 (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "79 DMOG",
-              "hit": null
+              "hit": false
             },
             {
               "id": "6 Cl-Amidine (trifluoroacetate salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -745,31 +745,31 @@
           "method": "Three chemical neighbors",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "70 WDR5-0103",
-              "hit": null
+              "hit": false
             },
             {
               "id": "33 PFI-1",
-              "hit": null
+              "hit": false
             },
             {
               "id": "11 MI-2 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "36 Decitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "50 Tenovin-6",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -777,31 +777,31 @@
           "method": "Three image neighbors",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "3 M 344",
-              "hit": null
+              "hit": false
             },
             {
               "id": "30 ITF 2357",
-              "hit": null
+              "hit": false
             },
             {
               "id": "53 CAY10603",
-              "hit": null
+              "hit": false
             },
             {
               "id": "62 Pimelic Diphenylamide 106",
-              "hit": null
+              "hit": false
             },
             {
               "id": "49 Tenovin-1",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -809,31 +809,31 @@
           "method": "Chemical kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "73 GSK 343",
-              "hit": null
+              "hit": false
             },
             {
               "id": "61 UNC1999",
-              "hit": null
+              "hit": false
             },
             {
               "id": "70 WDR5-0103",
-              "hit": null
+              "hit": false
             },
             {
               "id": "46 GSKJ2 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "71 AMI-1 (sodium salt)",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -841,31 +841,31 @@
           "method": "Image kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "47 GSK-J4 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "76 I-CBP112 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "3 M 344",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -873,31 +873,31 @@
           "method": "Equal kernel mixture",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "47 GSK-J4 (hydrochloride)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "45 GSK-J1 (sodium salt)",
-              "hit": null
+              "hit": false
             },
             {
               "id": "34 5-Azacytidine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "36 Decitabine",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -905,10 +905,10 @@
           "method": "Image response length",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 1,
           "yield_bounds": [
             0.0,
-            1.0
+            0.2
           ],
           "picks": [
             {
@@ -917,19 +917,19 @@
             },
             {
               "id": "42 Gemcitabine",
-              "hit": null
+              "hit": false
             },
             {
               "id": "67 Chidamide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "68 Pyroxamide",
-              "hit": null
+              "hit": false
             },
             {
               "id": "36 Decitabine",
-              "hit": null
+              "hit": false
             }
           ]
         }
@@ -937,7 +937,8 @@
       "sha256": {
         "research/rounds/2026-12-12-morphology/round.json": "8bda6059580284e8d3bd85e0d088c1e73a08d08ae67721536951119c4ae8a363",
         "research/rounds/2026-12-12-morphology/picks.json": "7be66014ee9a1a083b7cdbeda3d3c3557cc292d836ccd5913dfc76f50e500bce",
-        "research/treatment/morphology/PROTOCOL.md": "dc2ca916ee9786daab9defa3d941ae5eb22b6c8cc6851b0595bf0937cd728896"
+        "research/treatment/morphology/PROTOCOL.md": "dc2ca916ee9786daab9defa3d941ae5eb22b6c8cc6851b0595bf0937cd728896",
+        "research/rounds/2026-12-12-morphology/outcomes.csv": "6dd629c471cbc21dba19d4d0aa748fcc48f01496f34e77eec651b00642027823"
       }
     }
   ]
