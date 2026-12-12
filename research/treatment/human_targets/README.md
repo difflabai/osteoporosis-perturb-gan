@@ -2,6 +2,8 @@
 
 **The two releases agree on SPP1.** In the [repeat genetics check](VINTAGES.md), five genes qualified both times. None had an approval flag without an existing osteoporosis program in this category. SPP1 still needs evidence that changing its activity helps preserve bone.
 
+The [functional check](cells/README.md) distinguished a repeatable SPP1 increase during maturation from a failed prediction of bone erosion. A five-gene ParticleGAN score doubled the squared error of the training average in eight donors.
+
 **Keep the [TUG-891 concentration check](../ffar4/clarification.md) first.** SPP1 ranked first with the separate ParticleGAN model. The measured mean and the joint fit also recovered it. It is one target, even though eleven credible sets met the threshold and several studies reused participants. The signal does not identify the direction of an intervention or show fracture prevention.
 
 ## What changes for bone treatment research?

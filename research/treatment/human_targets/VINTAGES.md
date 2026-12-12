@@ -10,6 +10,8 @@ Among the [original 20 selections per rule](fixed_lists.csv), 1 of the first Par
 
 ### Why SPP1 stays a research question
 
+[What happened when we checked actual erosion](cells/README.md)
+
 DKK1, SPP1, TNFSF11, CYP19A1 and NCAM1 qualified both times. Only SPP1 and NCAM1 met 0.8 in both releases. Three SPP1 source studies repeat across the two releases. The [original screen](README.md) found SPP1 using the simple measured mean too. The [expression comparison](../current_v17/FULL_RNA.md) shows a large difference during osteoclast maturation (measured +5.27 and separate ParticleGAN +5.32 in the original model units). It cannot say which action would preserve bone in a person with low density.
 
 The only eligible genes with an approval flag in this group, TNFSF11 and CYP19A1, already have clinical records under the disease ID. An oncology drug and its effects on bone can appear in these data too. Neither an association nor a trial record establishes that a treatment prevents a fracture. The [mechanism table](trace.csv) is intentionally empty. Keep [erosion and viable cell signal](../ffar4/model/README.md) together when evaluating the separate functional leads.
