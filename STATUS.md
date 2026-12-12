@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Resolve the TUG-891 concentration](research/treatment/ffar4/clarification.md) before following up its five paired reductions in erosion. Keep [native GIP](research/treatment/gip/README.md) for acute turnover and [purified genistein](research/treatment/genistein/README.md) for bone density as separate comparisons. None establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Resolve the TUG-891 concentration](research/treatment/ffar4/clarification.md) before following up five paired reductions in erosion. [Sample quality](research/treatment/bp_response/share.md) predicted reported bisphosphonate response groups better than the osteoclast model. Keep [native GIP](research/treatment/gip/README.md) for turnover and [genistein](research/treatment/genistein/README.md) for density as separate comparisons. None establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 [Current treatment report and leaderboards](RESEARCH.md)
 

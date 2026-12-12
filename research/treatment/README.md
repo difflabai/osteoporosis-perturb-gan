@@ -4,6 +4,8 @@
 
 **Distinguish the [genistein trial from the urine biomarker](genistein/README.md).** A randomized trial found higher bone density and more gastrointestinal problems. We found no prediction gain from adding urinary genistein to either model in 748 women across three survey cycles. The survey cannot test a particular treatment.
 
+**Check sequencing depth before inferring [bisphosphonate response](bp_response/README.md).** In blood from 12 treated women, the osteoclast score ranked 31 of 35 pairs correctly. Median counts per cell ranked all 35. After matching cell quality, the score averaged 55%. This is a reason to [check processing with the investigators](bp_response/share.md). Sample quality can also reflect biology.
+
 **Drop the generator score as a proxy for erosion.** In eight held-out donor predictions, the [separate fits](current_v17/SEPARATE.md) recovered the maturation contrast but made larger errors than the training mean. The [shared report](../../RESEARCH.md) now includes the fixed choices in two GPR35 and three FFAR4 comparisons. [Replay those tables](export_rounds.py) with `python -B research/treatment/export_rounds.py` from the project root.
 
 **Use native GIP to study how long a change in bone turnover lasts.** [Randomized crossover studies](gip/README.md) found a short-lived change in a marker of resorption. One study measured an intact hormone peak roughly 180 times below the nominal exposure used in cultured osteoclasts. Any proposed substitute must retain function at plausible exposure while preserving viable cells and bone formation. Among 14 small-molecule predictions, no RNA rule recovered enough controls to nominate a substitute. Fracture prevention remains untested.
