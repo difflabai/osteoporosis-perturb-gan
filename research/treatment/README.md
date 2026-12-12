@@ -6,6 +6,8 @@
 
 [Japan’s minodronate trial](human_use/README.md) found fewer new vertebral fractures in women with prior fractures. It provides a useful comparator. Two associated RNA signals tracked cell maturation but missed measured erosion.
 
+In a [separate denosumab trial](biopsy/DENOSUMAB.md), markers of both breakdown and formation fell in 24 of 24 treated women. Our broad maturation model had difficulty detecting the treatment in biopsies. Use targeted controls for both processes.
+
 ## Earlier follow-up priorities
 
 **Test the bisphosphonate response model in an unselected cohort before using it to prioritize follow-up.** For drug discovery, start by resolving the TUG-891 concentration. These results cannot tell an individual which treatment will prevent a fracture.
