@@ -4,6 +4,8 @@
 
 ## What changed after inference
 
+In [a matched 100 nM drug test](bisphosphonate/README.md), CellGemma ranked alendronate second and risedronate seventh of 14 for their own measured responses. Neither beat zero change on squared error. An apparent similarity between the two measured responses disappeared when they used separate untreated arrays. These contrasts are too unstable to nominate a substitute.
+
 [Longer CellGemma responses](length/README.md) preserved the original 320-token prefixes, but 1 nM EXP3174 cleared the noise threshold only three times out of six. The original table below uses 320 tokens. No exposure met the full rule after extension.
 
 We checked [GPR35 and an independent set of drug measurements](gpr35/README.md) for another route to reducing resorption. The receptor transcript was present in all 16 mature samples across the first two datasets. The five model-selected agonists in a potency study belonged to one chemical cluster. A similarity rule tied the model and both missed the two high single-point signals in a wider library. Published human osteoclast changes also involved cell loss. No compound clears the exposure and viability requirements.
