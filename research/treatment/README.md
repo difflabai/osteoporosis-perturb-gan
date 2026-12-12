@@ -1,6 +1,6 @@
-# Osteoporosis · Does the losartan signal survive an exposure check?
+# Osteoporosis · Should we pursue losartan?
 
-**EXP3174, the active metabolite of losartan, is worth distinguishing from the parent in an existing functional dataset.** Its RNA signal persisted at 1 nM. However, the same decision rule missed both known resorption controls. This result does not justify selecting a treatment or prioritizing an assay by RNA score.
+**Deprioritize losartan and EXP3174.** The active metabolite kept a predicted RNA signal at 1 nM. The same rule missed two functional controls. In a [prespecified comparison in people](bone_exposure/README.md), the adjusted difference in femoral-neck density for losartan versus lisinopril was −0.011 g/cm² (95% interval −0.029 to +0.007). That misses the +0.020 research threshold. The survey cannot establish benefit, harm or a change in fracture risk.
 
 ## What changed after inference
 

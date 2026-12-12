@@ -1,8 +1,8 @@
 # Osteoporosis treatment research
 
-**Treatment decision · 11 December 2026**
+**Treatment decision · 12 December 2026**
 
-The losartan metabolite EXP3174 kept a predicted RNA signal at 1 nM. The same rule missed both measured resorption controls. Keep direct measurement of resorbed area as the deciding test. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+Deprioritize losartan and its active metabolite EXP3174. The RNA rule missed both resorption controls, and reported losartan use showed no higher femoral-neck density than lisinopril in the [five-cycle survey comparison](research/treatment/bone_exposure/README.md). [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 ## Research approach
 
