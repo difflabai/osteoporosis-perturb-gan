@@ -28,3 +28,11 @@ python -B -m unittest test_estradiol test_biopsies
 ```
 
 Use `python -B estradiol.py --forward --device cuda:0` to check GPU inference on matching hardware. The default replay verifies the committed inputs and recomputes forecasts. For a first registration add `--write` to generation and commit the prediction hashes and files before measuring the older treated and untreated groups. Add `--write` to the two measurement commands only when rebuilding the committed outcomes.
+
+The [post hoc symbol check](symbol_check.py) reads the pinned [HGNC snapshot](https://github.com/difflabai/copd-perturb-gan/blob/research/treatment-focus/research/treatment/decline/DATA.md) as `hgnc_complete_set.txt` in the parent of `$GEO_DATA`. It rejects ambiguous mappings and checks the original result first.
+
+```sh
+python -B symbol_check.py "$GEO_DATA"
+python -B figure.py
+python -B -m unittest test_symbols
+```
