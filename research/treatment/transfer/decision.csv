@@ -1,0 +1,7 @@
+subset,label,n,positive,negative,unknown,k,enough_slots,more_five,gain_two,tie_improvement,ap_improvement,beats_chance,beats_measured_and_action,chance_at_least_as_many_known,met,larger_test
+all,outcome,4,4,0,0,2,True,False,False,False,False,False,False,1,False,False
+all,strict_sensitivity,4,4,0,0,2,True,False,False,False,False,False,False,1,False,False
+omit_FDPS,outcome,1,1,0,0,2,False,,,,,,,,False,False
+different_target,outcome,1,1,0,0,2,False,,,,,,,,False,False
+outside_tau_training,outcome,2,2,0,0,2,True,False,False,False,False,False,False,1,False,False
+both_exclusions,outcome,1,1,0,0,2,False,,,,,,,,False,False

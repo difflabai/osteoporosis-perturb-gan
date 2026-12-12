@@ -192,19 +192,65 @@ Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Separate ParticleGAN | 5 / 5 | 0 |
+| Joint ParticleGAN | 5 / 5 | 0 |
+| Measured change | 5 / 5 | 0 |
+| Empirical reconstruction | 5 / 5 | 0 |
+| Reference abundance | 5 / 5 | 0 |
+| Number of drugs | 5 / 5 | 0 |
+| Other indications | 5 / 5 | 0 |
+| Study enrollment | 5 / 5 | 0 |
 
 ### Osteoporosis · placebo comparisons by small molecule
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo-molecules/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Separate ParticleGAN | 2 / 2 | 0 |
+| Joint ParticleGAN | 2 / 2 | 0 |
+| Measured change | 2 / 2 | 0 |
+| Empirical reconstruction | 2 / 2 | 0 |
+| Reference abundance | 2 / 2 | 0 |
+| Number of drugs | 2 / 2 | 0 |
+| Other indications | 2 / 2 | 0 |
+| Study enrollment | 2 / 2 | 0 |
+| Separate ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Joint ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Measured state with CellGemma | 2 / 2 | 0 |
 
 ### Osteoporosis · transfer from two reference interventions
 
 Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. [Source](research/treatment/transfer/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pretrained/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN with CellGemma, ChemBERTa and tau network | 2 / 2 | 0 |
+| Measured state with the same networks | 2 / 2 | 0 |
+| Joint ParticleGAN with the same networks | 2 / 2 | 0 |
+| Reference state with the same networks | 2 / 2 | 0 |
+| Before cell profile with the same networks | 2 / 2 | 0 |
+| ChemBERTa and tau network | 2 / 2 | 0 |
+| Separate state with ChemBERTa only | 2 / 2 | 0 |
+| Separate state with tau network only | 2 / 2 | 0 |
+| Morgan similarity | 2 / 2 | 0 |
+| Same target and action | 2 / 2 | 0 |
+| Shared mechanism target | 2 / 2 | 0 |
+| ChemBERTa | 2 / 2 | 0 |
+| Tau and viability network | 2 / 2 | 0 |
+| CellGemma on separate ParticleGAN | 2 / 2 | 0 |
+| CellGemma on joint ParticleGAN | 2 / 2 | 0 |
+| CellGemma on measured state | 2 / 2 | 0 |
+| CellGemma on reference state | 2 / 2 | 0 |
+| CellGemma before cell profile | 2 / 2 | 0 |
+| Separate ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Measured state with CellGemma | 2 / 2 | 0 |
+| Separate ParticleGAN | 2 / 2 | 0 |
+| Measured change | 2 / 2 | 0 |
+| Other indications | 2 / 2 | 0 |
+| Study enrollment | 2 / 2 | 0 |
 
 ### Osteoporosis · retrieval of human genetic support
 

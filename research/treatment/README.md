@@ -1,5 +1,11 @@
 # Osteoporosis treatment decisions
 
+**Give fracture prevention priority over changes in density.** In [eight placebo comparisons](trial_effects/README.md), all three vertebral fracture endpoints and all five density endpoints favored treatment. This panel cannot tell a model from random selection. [The linked networks](transfer/README.md) ranked odanacatib first despite the separate evidence of excess stroke risk. The zoledronic acid comparison in men has a measured fracture benefit.
+
+[Trial results and serious event counts](trial_effects/TRIALS.md) · [Populations and exposures](trial_effects/populations.csv) · [Model comparison](transfer/comparison.csv)
+
+## Earlier follow-up priorities
+
 **Test the bisphosphonate response model in an unselected cohort before using it to prioritize follow-up.** For drug discovery, start by resolving the TUG-891 concentration. These results cannot tell an individual which treatment will prevent a fracture.
 
 [Replication request and figure](pharmacogenetics/share.md) · [Questions about outcome labels](pharmacogenetics/clarification.md) · [Fracture analysis](fractures/README.md)
