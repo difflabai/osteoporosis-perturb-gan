@@ -90,6 +90,12 @@ Direct clinical precedence at Phase 2 or later, including preapproval and approv
 | CellGemma residual | 0 / 20 | 0 |
 | Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
 
+### Osteoporosis · predict drug RNA across chemical families
+
+Measured 24 h RNA opposition in THP1 at 10 µM above 0.070819 (full precision in forecast.csv). Retrospective transfer to 109 reserved compounds after fitting to 410. One slot per compound. No evidence of functional benefit from RNA alone. [Source](research/treatment/mechanisms/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-family-transfer/picks.json)
+
+Awaiting outcomes.
+
 ### FFAR4 calcium response
 
 FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-calcium/picks.json)
@@ -268,6 +274,12 @@ Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospectiv
 | Separate ParticleGAN and CellGemma | 1 / 20 | 0 |
 | Reference expression | 0 / 20 | 0 |
 | Number of drugs | 0 / 20 | 0 |
+
+### Osteoporosis · ParticleGAN decision weights
+
+Same RNA outcome as the family test. Opposition above 0.070819 at 24 h in THP1 at 10 µM. Full precision in forecast.csv. Retrospective. One fixed set of 16 preferences per rule. Ten slots among 109 reserved drugs. Identical family holdout to the RNA test, no independent replication. [Source](research/treatment/mechanisms/SEARCH.md) · [Registered lists](research/rounds/2026-12-12-search/picks.json)
+
+Awaiting outcomes.
 
 <!-- end follow-ups -->
 
