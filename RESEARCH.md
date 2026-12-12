@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Check the six-variant result in another cohort](research/treatment/pharmacogenetics/share.md). It ranked marked spine bone-density changes across two countries but missed the proportion with loss by about 15 percentage points both ways. [Clarify two genotype tables](research/treatment/pharmacogenetics/clarification.md) and the [TUG-891 concentration](research/treatment/ffar4/clarification.md) with the investigators. Neither comparison establishes fracture prevention. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Test the six-variant result in a new cohort](research/treatment/pharmacogenetics/share.md). It concerns selected spine density changes during treatment. Across [randomized trials of 11 drugs](research/treatment/fractures/share.md), differences in total hip density predicted vertebral fracture effects better than a simple average. Including refitting widened the interval to include a tie. [Verify the TUG-891 concentration](research/treatment/ffar4/clarification.md) before translation. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
