@@ -1,10 +1,12 @@
 """Country transfer of the fixed clinical and genetic predictors. No individual results exported."""
 
+import warnings
 from dataclasses import dataclass
 
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
+from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression, Ridge
 from sklearn.model_selection import KFold, StratifiedKFold
 
@@ -117,7 +119,18 @@ def train_model(x, y, method, binary, penalty):
         est = LogisticRegression(C=penalty, max_iter=2000, tol=1e-10, solver="lbfgs")
     else:
         est = Ridge(alpha=penalty, solver="cholesky")
-    est.fit(x, y)
+    with warnings.catch_warnings():
+        warnings.simplefilter("error", ConvergenceWarning)
+        try:
+            est.fit(x, y)
+        except ConvergenceWarning:
+            if not binary or method == "forest":
+                raise
+            # Same penalized objective. Avoid line-search failures on bootstrap samples.
+            est = LogisticRegression(
+                C=penalty, max_iter=2000, tol=1e-9, solver="newton-cholesky"
+            )
+            est.fit(x, y)
     if binary and method != "forest":
         assert est.n_iter_[0] < 2000
     return est

@@ -1,0 +1,11 @@
+destination,outcome,n,lumbar_loss,loss,ties,auc,same_sign_as_lumbar
+BY,lumbar_paired_neck,63,26,26,0,0.7551975052,63
+BY,femoral_any_loss,63,26,25,2,0.71631578947,46
+BY,femoral_excluding_ties,61,26,25,0,0.70611111111,46
+BY,femoral_gt_3_1,18,8,7,0,0.70779220779,17
+BY,lumbar_missing_neck,10,10,10,0,,10
+LT,lumbar_paired_neck,76,25,25,0,0.7768627451,76
+LT,femoral_any_loss,76,25,21,2,0.73463203463,64
+LT,femoral_excluding_ties,74,23,21,0,0.75606469003,64
+LT,femoral_gt_3_1,45,10,11,0,0.87299465241,44
+LT,lumbar_missing_neck,52,18,18,0,0.85049019608,52
