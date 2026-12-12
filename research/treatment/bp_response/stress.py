@@ -105,7 +105,15 @@ def main(where, platform, write):
             == hashlib.sha256((where / "index.csv").read_bytes()).hexdigest()
         )
         np.testing.assert_array_equal(genes.to_numpy(), match["genes"])
-        for key in ["primary", "strict", "sampled", "equal_depth", "matched"]:
+        for key in [
+            "primary",
+            "strict",
+            "sampled",
+            "equal_depth",
+            "matched",
+            "same_size",
+            "shared_bins",
+        ]:
             if key in ("primary", "strict"):
                 profile = cpm(raw[key][None, :, :])
             else:

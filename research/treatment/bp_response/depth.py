@@ -121,7 +121,11 @@ def generate(folder, write):
     )
     save("depth_design", plan, write)
     rng = np.random.default_rng(SEED)
-    modes = ["sampled", "equal_depth", "matched"]
+    modes = ["sampled", "equal_depth", "matched", "same_size", "shared_bins"]
+    unrestricted = np.random.default_rng(12508)
+    restricted = np.random.default_rng(12509)
+    pools = [np.concatenate([b[key] for key in n]) for b in bins]
+    m = sum(n.values())
     output = {name: np.empty((DRAWS, len(raw), len(genes)), np.int32) for name in modes}
     quality = {name: np.empty((DRAWS, len(raw), len(QUALITY))) for name in modes}
     for i in range(DRAWS):
@@ -132,7 +136,11 @@ def generate(folder, write):
                 [rng.choice(bins[j][key], num, replace=False) for key, num in n.items()]
             )
             selected = x[take]
-            for key, matrix in zip(modes, [sample, depth, selected], strict=True):
+            same = x[unrestricted.choice(x.shape[0], m, replace=False)]
+            shared = x[restricted.choice(pools[j], m, replace=False)]
+            for key, matrix in zip(
+                modes, [sample, depth, selected, same, shared], strict=True
+            ):
                 output[key][i, j] = np.asarray(matrix.sum(axis=0)).ravel()
                 q = technical(matrix, genes)
                 quality[key][i, j] = [q[k] for k in QUALITY]
