@@ -4,6 +4,8 @@
 
 [Plan](PROTOCOL.md) at `a3fe8de` · [Methods note for a trial group](share.md) · [Frozen clinical forecasts](clinical_forecast.csv) · [Matched chemical forecasts](chemistry_forecast.csv) · [CellGemma inputs](model/README.md)
 
+**This revisits [PR 21](https://github.com/difflabai/osteoporosis-perturb-gan/pull/21).** That analysis already tested hip density forecasts against vertebral fractures in FRAME, ARCH and ACTIVE. We reuse the trials to compare additional endpoints, refit over whole drugs and test whether osteoclast responses improve the forecasts. The original trial results are public. Freezing predictions here limits choices during this reanalysis. It cannot create independent replication.
+
 ![Holding out one drug at a time, the hip change predictor had smaller average errors than a training mean. Accounting for refitting widened all four intervals to include a tie.](trials.png)
 
 ## Keep the intervention out of training
