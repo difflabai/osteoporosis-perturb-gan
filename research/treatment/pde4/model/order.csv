@@ -1,0 +1,511 @@
+rule,check,key,rank,tie,score
+v17,full,sulfasalazine@30,1,False,0.05226461788
+v17,full,apremilast@1,2,False,0.03449020708
+v17,full,alendronate@10,3,False,0.02899543266
+v17,full,apremilast@0.1,4,False,0.01782858288
+v17,full,apremilast@10,5,False,0.00756448749
+direct,full,alendronate@10,1,False,0.04094179583
+direct,full,sulfasalazine@30,2,False,0.03177306486
+direct,full,apremilast@0.1,3,False,0.01496652173
+direct,full,apremilast@1,4,False,-0.003859652869
+direct,full,apremilast@10,5,False,-0.01326339883
+empirical,full,alendronate@10,1,False,0.03690602808
+empirical,full,sulfasalazine@30,2,False,0.01560891614
+empirical,full,apremilast@0.1,3,False,0.01120365149
+empirical,full,apremilast@1,4,False,-0.00329257348
+empirical,full,apremilast@10,5,False,-0.06415863496
+separate,full,alendronate@10,1,False,0.03823366133
+separate,full,sulfasalazine@30,2,False,0.01238985989
+separate,full,apremilast@0.1,3,False,0.009663857349
+separate,full,apremilast@1,4,False,-0.006238508525
+separate,full,apremilast@10,5,False,-0.06834867385
+whole_direct,full,alendronate@10,1,False,0.03967503261
+whole_direct,full,sulfasalazine@30,2,False,0.0300245254
+whole_direct,full,apremilast@0.1,3,False,-0.009096273545
+whole_direct,full,apremilast@1,4,False,-0.01285040399
+whole_direct,full,apremilast@10,5,False,-0.02122683204
+whole_empirical,full,alendronate@10,1,False,0.04041991035
+whole_empirical,full,sulfasalazine@30,2,False,0.03029013841
+whole_empirical,full,apremilast@0.1,3,False,-0.008620762003
+whole_empirical,full,apremilast@1,4,False,-0.01240839195
+whole_empirical,full,apremilast@10,5,False,-0.02086663987
+whole_separate,full,alendronate@10,1,False,0.04055350949
+whole_separate,full,sulfasalazine@30,2,False,0.03048992146
+whole_separate,full,apremilast@0.1,3,False,-0.00841525104
+whole_separate,full,apremilast@1,4,False,-0.01226794353
+whole_separate,full,apremilast@10,5,False,-0.02072562117
+whole_v17,full,apremilast@0.1,1,False,0.0297395762
+whole_v17,full,apremilast@1,2,False,0.02027611003
+whole_v17,full,apremilast@10,3,False,0.01506365237
+whole_v17,full,alendronate@10,4,False,0.01061251088
+whole_v17,full,sulfasalazine@30,5,False,0.005333410603
+conditional 750,full,apremilast@10,1,False,0.02857734858
+conditional 750,full,apremilast@1,2,False,0.01717634808
+conditional 750,full,apremilast@0.1,3,False,0.008942772865
+conditional 750,full,sulfasalazine@30,4,False,-0.031002383
+conditional 750,full,alendronate@10,5,False,-0.0440831965
+conditional 1500,full,alendronate@10,1,False,0.04181974146
+conditional 1500,full,sulfasalazine@30,2,False,0.02791240915
+conditional 1500,full,apremilast@0.1,3,False,-0.008407152282
+conditional 1500,full,apremilast@1,4,False,-0.01493558064
+conditional 1500,full,apremilast@10,5,False,-0.02356953595
+separate 750,full,alendronate@10,1,False,0.03510290044
+separate 750,full,sulfasalazine@30,2,False,0.0285893888
+separate 750,full,apremilast@0.1,3,False,-0.01033478081
+separate 750,full,apremilast@1,4,False,-0.01352586024
+separate 750,full,apremilast@10,5,False,-0.02063546752
+separate 1500,full,alendronate@10,1,False,0.03590894917
+separate 1500,full,sulfasalazine@30,2,False,0.02939756004
+separate 1500,full,apremilast@0.1,3,False,-0.009761287898
+separate 1500,full,apremilast@1,4,False,-0.01311132664
+separate 1500,full,apremilast@10,5,False,-0.02041926434
+resorption,full,apremilast@0.1,1,False,0.01760025367
+resorption,full,alendronate@10,2,False,0.01203954172
+resorption,full,sulfasalazine@30,3,False,0.01030224329
+resorption,full,apremilast@1,4,False,-0.006112356314
+resorption,full,apremilast@10,5,False,-0.01257330217
+acp5,full,sulfasalazine@30,1,False,0.06451605079
+acp5,full,apremilast@1,2,False,0.002085447146
+acp5,full,apremilast@10,3,False,-0.001971005979
+acp5,full,apremilast@0.1,4,False,-0.002887890554
+acp5,full,alendronate@10,5,False,-0.003570274118
+low,full,apremilast@0.1,1,False,-0.1
+low,full,apremilast@1,2,False,-1
+low,full,alendronate@10,3,True,-10
+low,full,apremilast@10,4,False,-10
+low,full,sulfasalazine@30,5,False,-30
+high,full,sulfasalazine@30,1,False,30
+high,full,alendronate@10,2,True,10
+high,full,apremilast@10,3,False,10
+high,full,apremilast@1,4,False,1
+high,full,apremilast@0.1,5,False,0.1
+tie,full,apremilast@0.1,1,True,0
+tie,full,alendronate@10,2,True,0
+tie,full,apremilast@10,3,True,0
+tie,full,sulfasalazine@30,4,True,0
+tie,full,apremilast@1,5,False,0
+v17,omit_day9,sulfasalazine@30,1,False,0.08705704217
+v17,omit_day9,apremilast@0.1,2,False,0.05477039152
+v17,omit_day9,alendronate@10,3,False,0.03551713508
+v17,omit_day9,apremilast@1,4,False,0.01562084795
+v17,omit_day9,apremilast@10,5,False,-0.04073013285
+direct,omit_day9,sulfasalazine@30,1,False,0.03889552965
+direct,omit_day9,alendronate@10,2,False,0.008668945616
+direct,omit_day9,apremilast@0.1,3,False,-0.01919813002
+direct,omit_day9,apremilast@10,4,False,-0.02618374878
+direct,omit_day9,apremilast@1,5,False,-0.03770655613
+empirical,omit_day9,sulfasalazine@30,1,False,0.01184837137
+empirical,omit_day9,alendronate@10,2,False,-0.04315975439
+empirical,omit_day9,apremilast@1,3,False,-0.04354595306
+empirical,omit_day9,apremilast@0.1,4,False,-0.1131796626
+empirical,omit_day9,apremilast@10,5,False,-0.120664436
+separate,omit_day9,sulfasalazine@30,1,False,0.009758660138
+separate,omit_day9,alendronate@10,2,False,-0.04007273019
+separate,omit_day9,apremilast@1,3,False,-0.0469974274
+separate,omit_day9,apremilast@0.1,4,False,-0.1176421491
+separate,omit_day9,apremilast@10,5,False,-0.1221420746
+whole_direct,omit_day9,sulfasalazine@30,1,False,0.03435087605
+whole_direct,omit_day9,alendronate@10,2,False,0.01014323194
+whole_direct,omit_day9,apremilast@10,3,False,-0.04260868809
+whole_direct,omit_day9,apremilast@1,4,False,-0.05526259973
+whole_direct,omit_day9,apremilast@0.1,5,False,-0.06614123929
+whole_empirical,omit_day9,sulfasalazine@30,1,False,0.03468658652
+whole_empirical,omit_day9,alendronate@10,2,False,0.01086920406
+whole_empirical,omit_day9,apremilast@10,3,False,-0.04209827094
+whole_empirical,omit_day9,apremilast@1,4,False,-0.05473949923
+whole_empirical,omit_day9,apremilast@0.1,5,False,-0.06559206627
+whole_separate,omit_day9,sulfasalazine@30,1,False,0.03488243326
+whole_separate,omit_day9,alendronate@10,2,False,0.0111003589
+whole_separate,omit_day9,apremilast@10,3,False,-0.04183629133
+whole_separate,omit_day9,apremilast@1,4,False,-0.05456591153
+whole_separate,omit_day9,apremilast@0.1,5,False,-0.06541903086
+whole_v17,omit_day9,apremilast@0.1,1,False,0.04744469571
+whole_v17,omit_day9,apremilast@1,2,False,0.04491414666
+whole_v17,omit_day9,apremilast@10,3,False,0.02218228262
+whole_v17,omit_day9,sulfasalazine@30,4,False,0.01957170358
+whole_v17,omit_day9,alendronate@10,5,False,-0.000998047704
+conditional 750,omit_day9,apremilast@0.1,1,False,0.07972967648
+conditional 750,omit_day9,apremilast@1,2,False,0.06532128907
+conditional 750,omit_day9,apremilast@10,3,False,0.06116337563
+conditional 750,omit_day9,alendronate@10,4,False,0.004309502961
+conditional 750,omit_day9,sulfasalazine@30,5,False,-0.03975108023
+conditional 1500,omit_day9,sulfasalazine@30,1,False,0.02686209272
+conditional 1500,omit_day9,alendronate@10,2,False,0.01295758189
+conditional 1500,omit_day9,apremilast@10,3,False,-0.04024139048
+conditional 1500,omit_day9,apremilast@1,4,False,-0.05104484471
+conditional 1500,omit_day9,apremilast@0.1,5,False,-0.05914827817
+separate 750,omit_day9,sulfasalazine@30,1,False,0.03118122643
+separate 750,omit_day9,alendronate@10,2,False,0.008357489222
+separate 750,omit_day9,apremilast@10,3,False,-0.04220514644
+separate 750,omit_day9,apremilast@1,4,False,-0.05567641115
+separate 750,omit_day9,apremilast@0.1,5,False,-0.06569635619
+separate 1500,omit_day9,sulfasalazine@30,1,False,0.03210446695
+separate 1500,omit_day9,alendronate@10,2,False,0.008900499199
+separate 1500,omit_day9,apremilast@10,3,False,-0.04199225355
+separate 1500,omit_day9,apremilast@1,4,False,-0.05529007692
+separate 1500,omit_day9,apremilast@0.1,5,False,-0.06537064362
+resorption,omit_day9,sulfasalazine@30,1,False,0.01295627207
+resorption,omit_day9,apremilast@1,2,False,-0.02333959079
+resorption,omit_day9,apremilast@0.1,3,False,-0.02345941208
+resorption,omit_day9,alendronate@10,4,False,-0.02357308036
+resorption,omit_day9,apremilast@10,5,False,-0.03086176996
+acp5,omit_day9,sulfasalazine@30,1,False,0.1068020201
+acp5,omit_day9,apremilast@1,2,False,-0.003332676055
+acp5,omit_day9,alendronate@10,3,False,-0.003374588895
+acp5,omit_day9,apremilast@10,4,False,-0.003553687643
+acp5,omit_day9,apremilast@0.1,5,False,-0.01227165355
+low,omit_day9,apremilast@0.1,1,False,-0.1
+low,omit_day9,apremilast@1,2,False,-1
+low,omit_day9,alendronate@10,3,True,-10
+low,omit_day9,apremilast@10,4,False,-10
+low,omit_day9,sulfasalazine@30,5,False,-30
+high,omit_day9,sulfasalazine@30,1,False,30
+high,omit_day9,alendronate@10,2,True,10
+high,omit_day9,apremilast@10,3,False,10
+high,omit_day9,apremilast@1,4,False,1
+high,omit_day9,apremilast@0.1,5,False,0.1
+tie,omit_day9,apremilast@0.1,1,True,0
+tie,omit_day9,alendronate@10,2,True,0
+tie,omit_day9,apremilast@10,3,True,0
+tie,omit_day9,sulfasalazine@30,4,True,0
+tie,omit_day9,apremilast@1,5,False,0
+v17,omit_oc_like,apremilast@10,1,False,0.05585910783
+v17,omit_oc_like,apremilast@1,2,False,0.05335956621
+v17,omit_oc_like,alendronate@10,3,False,0.02247373025
+v17,omit_oc_like,sulfasalazine@30,4,False,0.01747219359
+v17,omit_oc_like,apremilast@0.1,5,False,-0.01911322576
+direct,omit_oc_like,alendronate@10,1,False,0.07321464605
+direct,omit_oc_like,apremilast@0.1,2,False,0.04913117348
+direct,omit_oc_like,apremilast@1,3,False,0.02998725039
+direct,omit_oc_like,sulfasalazine@30,4,False,0.02465060007
+direct,omit_oc_like,apremilast@10,5,False,-0.0003430488688
+empirical,omit_oc_like,apremilast@0.1,1,False,0.1355869656
+empirical,omit_oc_like,alendronate@10,2,False,0.1169718106
+empirical,omit_oc_like,apremilast@1,3,False,0.0369608061
+empirical,omit_oc_like,sulfasalazine@30,4,False,0.01936946091
+empirical,omit_oc_like,apremilast@10,5,False,-0.007652833902
+separate,omit_oc_like,apremilast@0.1,1,False,0.1369698638
+separate,omit_oc_like,alendronate@10,2,False,0.1165400529
+separate,omit_oc_like,apremilast@1,3,False,0.03452041035
+separate,omit_oc_like,sulfasalazine@30,4,False,0.01502105964
+separate,omit_oc_like,apremilast@10,5,False,-0.01455527305
+whole_direct,omit_oc_like,alendronate@10,1,False,0.06920683329
+whole_direct,omit_oc_like,apremilast@0.1,2,False,0.0479486922
+whole_direct,omit_oc_like,apremilast@1,3,False,0.02956179176
+whole_direct,omit_oc_like,sulfasalazine@30,4,False,0.02569817475
+whole_direct,omit_oc_like,apremilast@10,5,False,0.000155024007
+whole_empirical,omit_oc_like,alendronate@10,1,False,0.06997061664
+whole_empirical,omit_oc_like,apremilast@0.1,2,False,0.04835054227
+whole_empirical,omit_oc_like,apremilast@1,3,False,0.02992271533
+whole_empirical,omit_oc_like,sulfasalazine@30,4,False,0.0258936903
+whole_empirical,omit_oc_like,apremilast@10,5,False,0.0003649911979
+whole_separate,omit_oc_like,alendronate@10,1,False,0.07000666009
+whole_separate,omit_oc_like,apremilast@0.1,2,False,0.04858852879
+whole_separate,omit_oc_like,apremilast@1,3,False,0.03003002446
+whole_separate,omit_oc_like,sulfasalazine@30,4,False,0.02609740966
+whole_separate,omit_oc_like,apremilast@10,5,False,0.0003850489856
+whole_v17,omit_oc_like,alendronate@10,1,False,0.02222306947
+whole_v17,omit_oc_like,apremilast@0.1,2,False,0.01203445669
+whole_v17,omit_oc_like,apremilast@10,3,False,0.007945022124
+whole_v17,omit_oc_like,apremilast@1,4,False,-0.0043619266
+whole_v17,omit_oc_like,sulfasalazine@30,5,False,-0.008904882375
+conditional 750,omit_oc_like,apremilast@10,1,False,-0.004008678467
+conditional 750,omit_oc_like,sulfasalazine@30,2,False,-0.02225368577
+conditional 750,omit_oc_like,apremilast@1,3,False,-0.03096859291
+conditional 750,omit_oc_like,apremilast@0.1,4,False,-0.06184413075
+conditional 750,omit_oc_like,alendronate@10,5,False,-0.09247589597
+conditional 1500,omit_oc_like,alendronate@10,1,False,0.07068190103
+conditional 1500,omit_oc_like,apremilast@0.1,2,False,0.04233397361
+conditional 1500,omit_oc_like,sulfasalazine@30,3,False,0.02896272558
+conditional 1500,omit_oc_like,apremilast@1,4,False,0.02117368342
+conditional 1500,omit_oc_like,apremilast@10,5,False,-0.006897681415
+separate 750,omit_oc_like,alendronate@10,1,False,0.06184831165
+separate 750,omit_oc_like,apremilast@0.1,2,False,0.04502679457
+separate 750,omit_oc_like,apremilast@1,3,False,0.02862469068
+separate 750,omit_oc_like,sulfasalazine@30,4,False,0.02599755117
+separate 750,omit_oc_like,apremilast@10,5,False,0.0009342113904
+separate 1500,omit_oc_like,alendronate@10,1,False,0.06291739914
+separate 1500,omit_oc_like,apremilast@0.1,2,False,0.04584806783
+separate 1500,omit_oc_like,apremilast@1,3,False,0.02906742365
+separate 1500,omit_oc_like,sulfasalazine@30,4,False,0.02669065313
+separate 1500,omit_oc_like,apremilast@10,5,False,0.00115372487
+resorption,omit_oc_like,apremilast@0.1,1,False,0.05865991942
+resorption,omit_oc_like,alendronate@10,2,False,0.0476521638
+resorption,omit_oc_like,apremilast@1,3,False,0.01111487816
+resorption,omit_oc_like,sulfasalazine@30,4,False,0.007648214503
+resorption,omit_oc_like,apremilast@10,5,False,0.005715165633
+acp5,omit_oc_like,sulfasalazine@30,1,False,0.02223008145
+acp5,omit_oc_like,apremilast@1,2,False,0.007503570346
+acp5,omit_oc_like,apremilast@0.1,3,False,0.006495872446
+acp5,omit_oc_like,apremilast@10,4,False,-0.0003883243141
+acp5,omit_oc_like,alendronate@10,5,False,-0.003765959341
+low,omit_oc_like,apremilast@0.1,1,False,-0.1
+low,omit_oc_like,apremilast@1,2,False,-1
+low,omit_oc_like,alendronate@10,3,True,-10
+low,omit_oc_like,apremilast@10,4,False,-10
+low,omit_oc_like,sulfasalazine@30,5,False,-30
+high,omit_oc_like,sulfasalazine@30,1,False,30
+high,omit_oc_like,alendronate@10,2,True,10
+high,omit_oc_like,apremilast@10,3,False,10
+high,omit_oc_like,apremilast@1,4,False,1
+high,omit_oc_like,apremilast@0.1,5,False,0.1
+tie,omit_oc_like,apremilast@0.1,1,True,0
+tie,omit_oc_like,alendronate@10,2,True,0
+tie,omit_oc_like,apremilast@10,3,True,0
+tie,omit_oc_like,sulfasalazine@30,4,True,0
+tie,omit_oc_like,apremilast@1,5,False,0
+v17,omit_61,alendronate@10,1,False,0.06614561486
+v17,omit_61,apremilast@1,2,False,0.02656065432
+v17,omit_61,sulfasalazine@30,3,False,0.02070514265
+v17,omit_61,apremilast@0.1,4,False,0.01877577306
+v17,omit_61,apremilast@10,5,False,0.01054839587
+direct,omit_61,alendronate@10,1,False,0.0537147558
+direct,omit_61,apremilast@0.1,2,False,0.03197049244
+direct,omit_61,sulfasalazine@30,3,False,0.02974319448
+direct,omit_61,apremilast@1,4,False,-0.004439545105
+direct,omit_61,apremilast@10,5,False,-0.00451851144
+empirical,omit_61,alendronate@10,1,False,0.04402873478
+empirical,omit_61,apremilast@0.1,2,False,0.0379684911
+empirical,omit_61,apremilast@1,3,False,0.009960209026
+empirical,omit_61,sulfasalazine@30,4,False,-0.007920349097
+empirical,omit_61,apremilast@10,5,False,-0.03196864978
+separate,omit_61,alendronate@10,1,False,0.04543394312
+separate,omit_61,apremilast@0.1,2,False,0.03708080688
+separate,omit_61,apremilast@1,3,False,0.007245538029
+separate,omit_61,sulfasalazine@30,4,False,-0.01084511309
+separate,omit_61,apremilast@10,5,False,-0.03436176533
+whole_direct,omit_61,alendronate@10,1,False,0.03976920346
+whole_direct,omit_61,sulfasalazine@30,2,False,0.02324372987
+whole_direct,omit_61,apremilast@0.1,3,False,0.009790077915
+whole_direct,omit_61,apremilast@1,4,False,-0.002990215171
+whole_direct,omit_61,apremilast@10,5,False,-0.01056949314
+whole_empirical,omit_61,alendronate@10,1,False,0.04042808745
+whole_empirical,omit_61,sulfasalazine@30,2,False,0.02342382579
+whole_empirical,omit_61,apremilast@0.1,3,False,0.01016578047
+whole_empirical,omit_61,apremilast@1,4,False,-0.002615742651
+whole_empirical,omit_61,apremilast@10,5,False,-0.01023817579
+whole_separate,omit_61,alendronate@10,1,False,0.0405202639
+whole_separate,omit_61,sulfasalazine@30,2,False,0.02362495911
+whole_separate,omit_61,apremilast@0.1,3,False,0.01035222068
+whole_separate,omit_61,apremilast@1,4,False,-0.002476780562
+whole_separate,omit_61,apremilast@10,5,False,-0.01011732457
+whole_v17,omit_61,alendronate@10,1,False,0.006481988863
+whole_v17,omit_61,apremilast@10,2,False,0.005028689135
+whole_v17,omit_61,apremilast@1,3,False,0.004489691944
+whole_v17,omit_61,apremilast@0.1,4,False,0.003611573131
+whole_v17,omit_61,sulfasalazine@30,5,False,-0.02080752654
+conditional 750,omit_61,apremilast@10,1,False,0.01881776334
+conditional 750,omit_61,apremilast@1,2,False,0.01036633645
+conditional 750,omit_61,apremilast@0.1,3,False,-0.008323944674
+conditional 750,omit_61,sulfasalazine@30,4,False,-0.01262196769
+conditional 750,omit_61,alendronate@10,5,False,-0.04435381194
+conditional 1500,omit_61,alendronate@10,1,False,0.04196758623
+conditional 1500,omit_61,sulfasalazine@30,2,False,0.01654322701
+conditional 1500,omit_61,apremilast@0.1,3,False,0.004983143565
+conditional 1500,omit_61,apremilast@1,4,False,-0.01081058227
+conditional 1500,omit_61,apremilast@10,5,False,-0.01463912134
+separate 750,omit_61,alendronate@10,1,False,0.03569982552
+separate 750,omit_61,sulfasalazine@30,2,False,0.0243140876
+separate 750,omit_61,apremilast@0.1,3,False,0.009858401154
+separate 750,omit_61,apremilast@1,4,False,-0.002884050125
+separate 750,omit_61,apremilast@10,5,False,-0.009955382031
+separate 1500,omit_61,alendronate@10,1,False,0.03636980765
+separate 1500,omit_61,sulfasalazine@30,2,False,0.02463092871
+separate 1500,omit_61,apremilast@0.1,3,False,0.01012098796
+separate 1500,omit_61,apremilast@1,4,False,-0.002659302292
+separate 1500,omit_61,apremilast@10,5,False,-0.009780941741
+resorption,omit_61,apremilast@0.1,1,False,0.02678960154
+resorption,omit_61,sulfasalazine@30,2,False,0.01849041824
+resorption,omit_61,alendronate@10,3,False,0.01338665308
+resorption,omit_61,apremilast@1,4,False,-0.005687821523
+resorption,omit_61,apremilast@10,5,False,-0.006569161246
+acp5,omit_61,sulfasalazine@30,1,False,0.07865059063
+acp5,omit_61,alendronate@10,2,False,0.002703761103
+acp5,omit_61,apremilast@1,3,False,0.001785354252
+acp5,omit_61,apremilast@10,4,False,-0.002518182623
+acp5,omit_61,apremilast@0.1,5,False,-0.003661563604
+low,omit_61,apremilast@0.1,1,False,-0.1
+low,omit_61,apremilast@1,2,False,-1
+low,omit_61,alendronate@10,3,True,-10
+low,omit_61,apremilast@10,4,False,-10
+low,omit_61,sulfasalazine@30,5,False,-30
+high,omit_61,sulfasalazine@30,1,False,30
+high,omit_61,alendronate@10,2,True,10
+high,omit_61,apremilast@10,3,False,10
+high,omit_61,apremilast@1,4,False,1
+high,omit_61,apremilast@0.1,5,False,0.1
+tie,omit_61,apremilast@0.1,1,True,0
+tie,omit_61,alendronate@10,2,True,0
+tie,omit_61,apremilast@10,3,True,0
+tie,omit_61,sulfasalazine@30,4,True,0
+tie,omit_61,apremilast@1,5,False,0
+v17,omit_127,sulfasalazine@30,1,False,0.0762255738
+v17,omit_127,apremilast@0.1,2,False,0.06756542992
+v17,omit_127,apremilast@1,3,False,0.03684501255
+v17,omit_127,apremilast@10,4,False,0.0325828779
+v17,omit_127,alendronate@10,5,False,-1.199212196e-05
+direct,omit_127,alendronate@10,1,False,0.03194569686
+direct,omit_127,sulfasalazine@30,2,False,0.004605570855
+direct,omit_127,apremilast@0.1,3,False,0.002043189277
+direct,omit_127,apremilast@1,4,False,-0.008576793212
+direct,omit_127,apremilast@10,5,False,-0.01332825988
+empirical,omit_127,alendronate@10,1,False,0.01881552338
+empirical,omit_127,sulfasalazine@30,2,False,-0.02093134323
+empirical,omit_127,apremilast@0.1,3,False,-0.04369060373
+empirical,omit_127,apremilast@1,4,False,-0.04954143466
+empirical,omit_127,apremilast@10,5,False,-0.09246701922
+separate,omit_127,alendronate@10,1,False,0.01980519722
+separate,omit_127,sulfasalazine@30,2,False,-0.02450082873
+separate,omit_127,apremilast@0.1,3,False,-0.04547099891
+separate,omit_127,apremilast@1,4,False,-0.05320703938
+separate,omit_127,apremilast@10,5,False,-0.09692348844
+whole_direct,omit_127,alendronate@10,1,False,0.03430834939
+whole_direct,omit_127,sulfasalazine@30,2,False,0.004044644474
+whole_direct,omit_127,apremilast@0.1,3,False,-0.02293135812
+whole_direct,omit_127,apremilast@1,4,False,-0.02875847187
+whole_direct,omit_127,apremilast@10,5,False,-0.03176571117
+whole_empirical,omit_127,alendronate@10,1,False,0.03507571992
+whole_empirical,omit_127,sulfasalazine@30,2,False,0.004403515584
+whole_empirical,omit_127,apremilast@0.1,3,False,-0.02239589417
+whole_empirical,omit_127,apremilast@1,4,False,-0.0283175467
+whole_empirical,omit_127,apremilast@10,5,False,-0.03139314045
+whole_separate,omit_127,alendronate@10,1,False,0.03520661086
+whole_separate,omit_127,sulfasalazine@30,2,False,0.00454651651
+whole_separate,omit_127,apremilast@0.1,3,False,-0.02221721126
+whole_separate,omit_127,apremilast@1,4,False,-0.02820976072
+whole_separate,omit_127,apremilast@10,5,False,-0.03124686924
+whole_v17,omit_127,sulfasalazine@30,1,False,0.04039649272
+whole_v17,omit_127,apremilast@0.1,2,False,0.04002526835
+whole_v17,omit_127,apremilast@1,3,False,0.0272555897
+whole_v17,omit_127,apremilast@10,4,False,0.02496680172
+whole_v17,omit_127,alendronate@10,5,False,0.01499285332
+conditional 750,omit_127,apremilast@10,1,False,0.03837203393
+conditional 750,omit_127,apremilast@1,2,False,0.03308814921
+conditional 750,omit_127,apremilast@0.1,3,False,0.0254352484
+conditional 750,omit_127,sulfasalazine@30,4,False,-0.01331262869
+conditional 750,omit_127,alendronate@10,5,False,-0.0398634842
+conditional 1500,omit_127,alendronate@10,1,False,0.0348759246
+conditional 1500,omit_127,sulfasalazine@30,2,False,0.01105171494
+conditional 1500,omit_127,apremilast@0.1,3,False,-0.0151631844
+conditional 1500,omit_127,apremilast@1,4,False,-0.02577124513
+conditional 1500,omit_127,apremilast@10,5,False,-0.02993551619
+separate 750,omit_127,alendronate@10,1,False,0.03011262287
+separate 750,omit_127,sulfasalazine@30,2,False,0.0009898520701
+separate 750,omit_127,apremilast@0.1,3,False,-0.02453171536
+separate 750,omit_127,apremilast@1,4,False,-0.02897556872
+separate 750,omit_127,apremilast@10,5,False,-0.03142287924
+separate 1500,omit_127,alendronate@10,1,False,0.03087312672
+separate 1500,omit_127,sulfasalazine@30,2,False,0.001944335373
+separate 1500,omit_127,apremilast@0.1,3,False,-0.02382701006
+separate 1500,omit_127,apremilast@1,4,False,-0.02864644739
+separate 1500,omit_127,apremilast@10,5,False,-0.03117866132
+resorption,omit_127,alendronate@10,1,False,0.005857675242
+resorption,omit_127,apremilast@0.1,2,False,0.0003825444083
+resorption,omit_127,apremilast@1,3,False,-0.006700921136
+resorption,omit_127,apremilast@10,4,False,-0.008864801602
+resorption,omit_127,sulfasalazine@30,5,False,-0.01223447826
+acp5,omit_127,sulfasalazine@30,1,False,0.03654291804
+acp5,omit_127,apremilast@1,2,False,0.004649501724
+acp5,omit_127,apremilast@10,3,False,0
+acp5,omit_127,alendronate@10,4,False,-0.001467019323
+acp5,omit_127,apremilast@0.1,5,False,-0.002344636955
+low,omit_127,apremilast@0.1,1,False,-0.1
+low,omit_127,apremilast@1,2,False,-1
+low,omit_127,alendronate@10,3,True,-10
+low,omit_127,apremilast@10,4,False,-10
+low,omit_127,sulfasalazine@30,5,False,-30
+high,omit_127,sulfasalazine@30,1,False,30
+high,omit_127,alendronate@10,2,True,10
+high,omit_127,apremilast@10,3,False,10
+high,omit_127,apremilast@1,4,False,1
+high,omit_127,apremilast@0.1,5,False,0.1
+tie,omit_127,apremilast@0.1,1,True,0
+tie,omit_127,alendronate@10,2,True,0
+tie,omit_127,apremilast@10,3,True,0
+tie,omit_127,sulfasalazine@30,4,True,0
+tie,omit_127,apremilast@1,5,False,0
+v17,omit_293,sulfasalazine@30,1,False,0.04794837728
+v17,omit_293,apremilast@1,2,False,0.02417326381
+v17,omit_293,alendronate@10,3,False,0.008068713968
+v17,omit_293,apremilast@10,4,False,-0.02299872859
+v17,omit_293,apremilast@0.1,5,False,-0.02485187445
+direct,omit_293,sulfasalazine@30,1,False,0.04759478359
+direct,omit_293,alendronate@10,2,False,0.02477597317
+direct,omit_293,apremilast@1,3,False,0.004234704783
+direct,omit_293,apremilast@0.1,4,False,0.002687010913
+direct,omit_293,apremilast@10,5,False,-0.01925095024
+empirical,omit_293,sulfasalazine@30,1,False,0.06923750086
+empirical,omit_293,alendronate@10,2,False,0.04130631254
+empirical,omit_293,apremilast@1,3,False,0.0337260582
+empirical,omit_293,apremilast@0.1,4,False,0.01588453009
+empirical,omit_293,apremilast@10,5,False,-0.04596438695
+separate,omit_293,sulfasalazine@30,1,False,0.06742604401
+separate,omit_293,alendronate@10,2,False,0.04233398168
+separate,omit_293,apremilast@1,3,False,0.03224067958
+separate,omit_293,apremilast@0.1,4,False,0.01379668022
+separate,omit_293,apremilast@10,5,False,-0.05102909944
+whole_direct,omit_293,sulfasalazine@30,1,False,0.05070256582
+whole_direct,omit_293,alendronate@10,2,False,0.03603337452
+whole_direct,omit_293,apremilast@1,3,False,-0.001139798127
+whole_direct,omit_293,apremilast@10,4,False,-0.01245773108
+whole_direct,omit_293,apremilast@0.1,5,False,-0.01527147422
+whole_empirical,omit_293,sulfasalazine@30,1,False,0.05082640638
+whole_empirical,omit_293,alendronate@10,2,False,0.03657275492
+whole_empirical,omit_293,apremilast@1,3,False,-0.0007279857359
+whole_empirical,omit_293,apremilast@10,4,False,-0.01222224012
+whole_empirical,omit_293,apremilast@0.1,5,False,-0.01494437213
+whole_separate,omit_293,sulfasalazine@30,1,False,0.050987265
+whole_separate,omit_293,alendronate@10,2,False,0.0366978495
+whole_separate,omit_293,apremilast@1,3,False,-0.0005874906081
+whole_separate,omit_293,apremilast@10,4,False,-0.01211520325
+whole_separate,omit_293,apremilast@0.1,5,False,-0.01476945104
+whole_v17,omit_293,apremilast@0.1,1,False,0.03497979393
+whole_v17,omit_293,apremilast@1,2,False,0.03058160358
+whole_v17,omit_293,apremilast@10,3,False,0.009458971857
+whole_v17,omit_293,alendronate@10,4,False,0.003564987318
+whole_v17,omit_293,sulfasalazine@30,5,False,0.0002586645762
+conditional 750,omit_293,apremilast@10,1,False,0.01647543795
+conditional 750,omit_293,apremilast@0.1,2,False,0.01235851372
+conditional 750,omit_293,apremilast@1,3,False,-0.001517244391
+conditional 750,omit_293,alendronate@10,4,False,-0.03853428162
+conditional 750,omit_293,sulfasalazine@30,5,False,-0.05733692825
+conditional 1500,omit_293,sulfasalazine@30,1,False,0.04565686207
+conditional 1500,omit_293,alendronate@10,2,False,0.03785467203
+conditional 1500,omit_293,apremilast@1,3,False,0.0004015723363
+conditional 1500,omit_293,apremilast@0.1,4,False,-0.01628533162
+conditional 1500,omit_293,apremilast@10,5,False,-0.01803557873
+separate 750,omit_293,sulfasalazine@30,1,False,0.04841972648
+separate 750,omit_293,alendronate@10,2,False,0.03212914944
+separate 750,omit_293,apremilast@1,3,False,-0.003846953151
+separate 750,omit_293,apremilast@10,4,False,-0.01174149233
+separate 750,omit_293,apremilast@0.1,5,False,-0.01670818714
+separate 1500,omit_293,sulfasalazine@30,1,False,0.04929914296
+separate 1500,omit_293,alendronate@10,2,False,0.0328144839
+separate 1500,omit_293,apremilast@1,3,False,-0.003123269326
+separate 1500,omit_293,apremilast@10,4,False,-0.01159121279
+separate 1500,omit_293,apremilast@0.1,5,False,-0.01620054253
+resorption,omit_293,sulfasalazine@30,1,False,0.01462302278
+resorption,omit_293,apremilast@0.1,2,False,0.0145859687
+resorption,omit_293,alendronate@10,3,False,0.01135433031
+resorption,omit_293,apremilast@1,4,False,-0.0008293785463
+resorption,omit_293,apremilast@10,5,False,-0.0200907475
+acp5,omit_293,sulfasalazine@30,1,False,0.0509396806
+acp5,omit_293,apremilast@0.1,2,False,-0.001779738035
+acp5,omit_293,apremilast@10,3,False,-0.003097993734
+acp5,omit_293,apremilast@1,4,False,-0.003137530296
+acp5,omit_293,alendronate@10,5,False,-0.01014859413
+low,omit_293,apremilast@0.1,1,False,-0.1
+low,omit_293,apremilast@1,2,False,-1
+low,omit_293,alendronate@10,3,True,-10
+low,omit_293,apremilast@10,4,False,-10
+low,omit_293,sulfasalazine@30,5,False,-30
+high,omit_293,sulfasalazine@30,1,False,30
+high,omit_293,alendronate@10,2,True,10
+high,omit_293,apremilast@10,3,False,10
+high,omit_293,apremilast@1,4,False,1
+high,omit_293,apremilast@0.1,5,False,0.1
+tie,omit_293,apremilast@0.1,1,True,0
+tie,omit_293,alendronate@10,2,True,0
+tie,omit_293,apremilast@10,3,True,0
+tie,omit_293,sulfasalazine@30,4,True,0
+tie,omit_293,apremilast@1,5,False,0
