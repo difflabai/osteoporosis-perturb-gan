@@ -2,6 +2,8 @@
 
 **Keep the metabolic checks beside the formation marker.** In the [historical osteogenic panel](../morphology/README.md), 17 of 38 eligible chemical parents crossed the combined threshold and eight had a warning. A hit required day-14 alkaline phosphatase per DNA at least equal to control and both metabolic readings (MTS) at least 80%. This measures a marker in cultured cells. The 3 µM input is only a prompt anchor. The [paper](https://www.nature.com/articles/s41598-018-34511-7) used manufacturer-specific concentrations. There is no estimate here of matrix strength, fracture prevention or tolerable exposure.
 
+[Learning from the same screen](within/README.md) led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. [RG-108 and DMOG](within/FUNCTION.md) have mixed evidence on mineral formation and bone strength.
+
 We learned 16 preferences on chemical families from two other assays with no target-study reward. The [shared report and figure](https://github.com/difflabai/copd-perturb-gan/blob/research/treatment-focus/research/treatment/feedback/README.md) cover both uses of ParticleGAN 0.18.0, with the ALZ Unified v17 formulation for cell profiles and a second search over model preferences. Later outcomes were known from prior work. Each comparison used five slots.
 
 | Rule | Population 22, hits / warnings | Population 251, hits / warnings |

@@ -12,6 +12,8 @@ In a [separate denosumab trial](biopsy/DENOSUMAB.md), markers of both breakdown 
 
 The [linked networks](mechanisms/README.md) and a [search over 16 preferences](feedback/README.md) did not reliably distinguish a marker change from loss of viable cells. A lower warning count with generated inputs reversed on [41 more chemical parents](feedback/extension/README.md). Two perfect five-compound lists from a simpler search also proved unreliable. Retain explicit checks of both processes.
 
+[Learning from the same screen](feedback/within/README.md) led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. [RG-108 and DMOG](feedback/within/FUNCTION.md) have mixed evidence on mineral formation and bone strength.
+
 With [apremilast](pde4/README.md), reported reductions in a marrow osteoclast marker coincided with larger reductions in total cell counts. The [investigator note](pde4/share.md) asks for matched values. A [separate comparison in human biopsies](biopsy/ESTRADIOL.md) found a six-marker score more informative than the broad model.
 
 ## Earlier follow-up priorities

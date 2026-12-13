@@ -28,6 +28,7 @@
 <h2>Research approach</h2>
 <p>Look for less erosion while monitoring bone formation, cell survival and harms. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/DENOSUMAB.md">Human denosumab data</a> show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/model/README.md">TUG-891</a>, a large decrease in erosion coincided with a low viability signal in another assay. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pde4/EXPOSURE.md">Apremilast</a> poses a separate question about the concentration reaching bone.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/mechanisms/README.md">ParticleGAN, Google CellGemma and the trained networks</a> supplied inputs to <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/README.md">16 learned preferences</a>. A reduction in warnings from adding generated profiles reversed on <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/extension/README.md">41 more bone compounds</a>. In the <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pde4/README.md">marrow study</a>, total cells fell more than the osteoclast marker count at the closest apremilast concentration to the free plasma estimate. Keep total cell counts, metabolic activity and function beside the marker. See also <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/ESTRADIOL.md">estradiol in human biopsies</a>.</p>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/README.md">Learning from the same screen</a> led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/FUNCTION.md">RG-108 and DMOG</a> have mixed evidence on mineral formation and bone strength.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/transfer/README.md">CellGemma and the trained networks</a> ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection.</p>
 <p><strong>How the earlier screen worked.</strong> The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/REPORT.md">catalogue</a> scored 2,265 structures against two osteoclast profiles. The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/protocols/catalog_screen.md">original confirmation</a> used a restricted subset of US-listed drugs. The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md">current search</a> starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.</p>
 </section>
@@ -1456,6 +1457,166 @@
 </tbody>
 </table>
 </section>
+<section id="osteoporosis--five-more-measurements" class="level3">
+<h3>Osteoporosis · Five more measurements</h3>
+<p>Day 14 ALP/DNA at least control and MTS at least 80% at both times. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/COVERAGE.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-13-coverage/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ridge + Half initial families, Supervised ridge</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay / no_state</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Half initial families, Elite mean (251)</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN controller settings (251)</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial measurement</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN controller settings</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Gaussian</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Half initial families, Elite mean</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay / no_state</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay / no_early</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Elite mean (251)</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fresh uniform (251)</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Gaussian (251)</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251)</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251) / no_state</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251) / no_early</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Elite mean</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial draws</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fresh uniform</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay / no_early</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial draws (251)</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251)</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251) / no_state</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251) / no_early</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fixed linked</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="osteoporosis--follow-up-after-an-initial-assay" class="level3">
 <h3>Osteoporosis · Follow-up after an initial assay</h3>
 <p>Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-13-feedback/picks.json">Registered lists</a></p>
@@ -1566,6 +1727,241 @@
 <tr>
 <td>Refit without generated profiles</td>
 <td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--does-regression-need-the-neural-forecasts" class="level3">
+<h3>Osteoporosis · Does regression need the neural forecasts?</h3>
+<p>Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/INPUTS.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-13-inputs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smaller ridge / all forecasts</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / all forecasts</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no generated profiles</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no CellGemma</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no generated profiles</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no CellGemma</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / all forecasts</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no generated profiles</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no CellGemma</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no neural forecasts</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no neural forecasts</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no neural forecasts</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--learn-from-the-same-assay" class="level3">
+<h3>Osteoporosis · Learn from the same assay</h3>
+<p>Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical outcomes known. Choose five from 38 held parents in 34 families. Fit on 29, select on 12 from the same assay. Failed fits recorded separately. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/DESIGN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-13-within/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Half initial families, Elite mean (251)</td>
+<td style="text-align: right;">5 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Half initial families, Supervised ridge</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay / no_state</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN controller settings</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Half initial families, Elite mean</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN controller settings (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251) / no_state</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251) / no_early</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay / no_state</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay / no_early</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay / no_early</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251) / no_state</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251) / no_early</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fixed linked</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay</td>
+<td style="text-align: right;">1 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>

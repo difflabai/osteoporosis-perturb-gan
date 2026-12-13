@@ -10,6 +10,8 @@ Look for less erosion while monitoring bone formation, cell survival and harms. 
 
 [ParticleGAN, Google CellGemma and the trained networks](research/treatment/mechanisms/README.md) supplied inputs to [16 learned preferences](research/treatment/feedback/README.md). A reduction in warnings from adding generated profiles reversed on [41 more bone compounds](research/treatment/feedback/extension/README.md). In the [marrow study](research/treatment/pde4/README.md), total cells fell more than the osteoclast marker count at the closest apremilast concentration to the free plasma estimate. Keep total cell counts, metabolic activity and function beside the marker. See also [estradiol in human biopsies](research/treatment/biopsy/ESTRADIOL.md).
 
+[Learning from the same screen](research/treatment/feedback/within/README.md) led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. [RG-108 and DMOG](research/treatment/feedback/within/FUNCTION.md) have mixed evidence on mineral formation and bone strength.
+
 [CellGemma and the trained networks](research/treatment/transfer/README.md) ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection.
 
 **How the earlier screen worked.** The [catalogue](results/catalog_screen/REPORT.md) scored 2,265 structures against two osteoclast profiles. The [original confirmation](protocols/catalog_screen.md) used a restricted subset of US-listed drugs. The [current search](research/PROTOCOL.md) starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.
@@ -392,6 +394,42 @@ Same RNA outcome as the family test. Opposition above 0.070819 at 24 h in THP1 a
 | Supervised ridge | 0 / 10 | 0 |
 | Supervised ridge (seed 251) | 0 / 10 | 0 |
 
+### Osteoporosis · Five more measurements
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. [Source](research/treatment/feedback/within/COVERAGE.md) · [Registered lists](research/rounds/2026-12-13-coverage/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Ridge + Half initial families, Supervised ridge | 8 / 10 | 0 |
+| Ridge + Game settings within assay | 8 / 10 | 0 |
+| Ridge + Game settings within assay / no_state | 8 / 10 | 0 |
+| Ridge + Half initial families, Elite mean (251) | 8 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings (251) | 7 / 10 | 0 |
+| Supervised ridge | 6 / 10 | 0 |
+| Initial measurement | 6 / 10 | 0 |
+| Ridge + Initial measurement | 6 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings | 6 / 10 | 0 |
+| Ridge + Gaussian | 6 / 10 | 0 |
+| Ridge + Half initial families, Elite mean | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_state | 6 / 10 | 0 |
+| Ridge + Game settings within assay / no_early | 6 / 10 | 0 |
+| Ridge + Elite mean (251) | 6 / 10 | 0 |
+| Ridge + Fresh uniform (251) | 6 / 10 | 0 |
+| Ridge + Gaussian (251) | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_state | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_early | 6 / 10 | 0 |
+| Ridge + Elite mean | 5 / 10 | 0 |
+| Ridge + Initial draws | 5 / 10 | 0 |
+| Ridge + Fresh uniform | 5 / 10 | 0 |
+| Ridge + ParticleGAN within assay | 5 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_early | 5 / 10 | 0 |
+| Ridge + Initial draws (251) | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_state | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_early | 5 / 10 | 0 |
+| Ridge + Fixed linked | 4 / 10 | 0 |
+
 ### Osteoporosis · Follow-up after an initial assay
 
 Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
@@ -418,6 +456,61 @@ Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospectiv
 | Refit without initial measurement | 1 / 5 | 0 |
 | Elite mean | 0 / 5 | 0 |
 | Refit without generated profiles | 0 / 5 | 0 |
+
+### Osteoporosis · Does regression need the neural forecasts?
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. [Source](research/treatment/feedback/within/INPUTS.md) · [Registered lists](research/rounds/2026-12-13-inputs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Smaller ridge / all forecasts | 8 / 10 | 0 |
+| Paired ridge / all forecasts | 8 / 10 | 0 |
+| Smaller ridge / no generated profiles | 8 / 10 | 0 |
+| Smaller ridge / no CellGemma | 8 / 10 | 0 |
+| Paired ridge / no generated profiles | 7 / 10 | 0 |
+| Paired ridge / no CellGemma | 7 / 10 | 0 |
+| Initial measurement | 6 / 10 | 0 |
+| Ridge / all forecasts | 6 / 10 | 0 |
+| Ridge / no generated profiles | 6 / 10 | 0 |
+| Ridge / no CellGemma | 5 / 10 | 0 |
+| Ridge / no neural forecasts | 5 / 10 | 0 |
+| Smaller ridge / no neural forecasts | 5 / 10 | 0 |
+| Paired ridge / no neural forecasts | 5 / 10 | 0 |
+
+### Osteoporosis · Learn from the same assay
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical outcomes known. Choose five from 38 held parents in 34 families. Fit on 29, select on 12 from the same assay. Failed fits recorded separately. [Source](research/treatment/feedback/within/DESIGN.md) · [Registered lists](research/rounds/2026-12-13-within/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Half initial families, Elite mean (251) | 5 / 5 | 0 |
+| Supervised ridge | 4 / 5 | 0 |
+| Half initial families, Supervised ridge | 4 / 5 | 0 |
+| Game settings within assay | 4 / 5 | 0 |
+| Game settings within assay / no_state | 4 / 5 | 0 |
+| Other assays, ParticleGAN controller settings | 3 / 5 | 0 |
+| Half initial families, Elite mean | 3 / 5 | 0 |
+| Other assays, ParticleGAN controller settings (251) | 3 / 5 | 0 |
+| Elite mean (251) | 3 / 5 | 0 |
+| Fresh uniform (251) | 3 / 5 | 0 |
+| Gaussian (251) | 3 / 5 | 0 |
+| ParticleGAN within assay (251) | 3 / 5 | 0 |
+| ParticleGAN within assay (251) / no_state | 3 / 5 | 0 |
+| ParticleGAN within assay (251) / no_early | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Fresh uniform | 2 / 5 | 0 |
+| Gaussian | 2 / 5 | 0 |
+| ParticleGAN within assay / no_state | 2 / 5 | 0 |
+| ParticleGAN within assay / no_early | 2 / 5 | 0 |
+| Game settings within assay / no_early | 2 / 5 | 0 |
+| Initial draws (251) | 2 / 5 | 0 |
+| Game settings within assay (251) | 2 / 5 | 0 |
+| Game settings within assay (251) / no_state | 2 / 5 | 0 |
+| Game settings within assay (251) / no_early | 2 / 5 | 0 |
+| Fixed linked | 1 / 5 | 0 |
+| Elite mean | 1 / 5 | 0 |
+| ParticleGAN within assay | 1 / 5 | 0 |
 
 <!-- end follow-ups -->
 
