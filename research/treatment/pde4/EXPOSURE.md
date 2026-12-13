@@ -18,7 +18,7 @@ The primary predose estimate falls **below** 0.1 µM. At 10% free, even the aver
 
 * At 1 and 10 µM, the nominal culture concentrations are 7.2 and 72 times the primary estimated unbound plasma average. Equal free exposure would require at most 13.9% and 1.39% free in the medium respectively, assuming no tissue gradient. Unknown binding, distribution and timing could change these comparisons in either direction.
 * [Dabeer and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC13781715/) studied mice starting at eight weeks old. They reported increased bone formation, reduced resorption and a possible T-cell mechanism. Their in vitro Wnt10b result used **10 µM**. Their injection study and culture study measure different things. Neither establishes that the same mechanism works after oral exposure in older humans.
-* The [arthritis cell study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391542/) includes 0.1 µM, alongside measurements of total cell number. A decline in cells bearing an osteoclast marker could simply reflect fewer cells. We will evaluate that explanation under the [frozen comparison](PROTOCOL.md).
+* The [arthritis cell study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391542/) includes 0.1 µM, alongside measurements of total cell number. A decline in cells bearing an osteoclast marker could simply reflect fewer cells. The [count-adjusted result](README.md) shows why that denominator matters.
 * [Severe gastrointestinal reactions, weight loss and psychiatric effects](https://www.medicines.org.uk/emc/product/101854/smpc) matter when considering frailty or low body weight. Prior human use supplies exposure and safety information. It provides no indication-specific benefit in osteoporosis.
 
 ## Replay
