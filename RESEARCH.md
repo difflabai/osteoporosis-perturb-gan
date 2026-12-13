@@ -366,6 +366,12 @@ Same RNA outcome as the family test. Opposition above 0.070819 at 24 h in THP1 a
 | Supervised ridge | 0 / 10 | 0 |
 | Supervised ridge (seed 251) | 0 / 10 | 0 |
 
+### Osteoporosis · Follow-up after an initial assay
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
+
+Awaiting outcomes.
+
 <!-- end follow-ups -->
 
 ## Next experiment

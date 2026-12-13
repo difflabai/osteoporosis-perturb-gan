@@ -8380,6 +8380,661 @@
         "research/treatment/mechanisms/SEARCH.md": "94ca64cdee22feda5a3212c95ffd6963be38aca688c7259aa8ac87285474a789",
         "research/rounds/2026-12-12-search/outcomes.csv": "4e3deb18c8c853e85835aac9c2d79e33d3bba0add7889780ea04690dc11eb4da"
       }
+    },
+    {
+      "id": "2026-12-13-feedback",
+      "status": "Awaiting outcomes",
+      "title": "Osteoporosis · Follow-up after an initial assay",
+      "endpoint": "Day 14 ALP/DNA at least control and MTS at least 80% at both times.",
+      "design": "Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded.",
+      "source": "research/treatment/feedback/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Initial measurement",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "44 Daminozide",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "75 SIRT1/2 Inhibitor IV",
+              "hit": null
+            },
+            {
+              "id": "77 PFI-3",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fixed linked",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "60 Mirin",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "RNA preferences",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "25 Phthalazinone pyrazole",
+              "hit": null
+            },
+            {
+              "id": "5 Octyl-α-ketoglutarate",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            },
+            {
+              "id": "35 Chaetocin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draws",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "8 HC Toxin",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "11 MI-2 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "78 2,4-DPD",
+              "hit": null
+            },
+            {
+              "id": "8 HC Toxin",
+              "hit": null
+            },
+            {
+              "id": "84 CAY10591",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "78 2,4-DPD",
+              "hit": null
+            },
+            {
+              "id": "52 Anacardic Acid",
+              "hit": null
+            },
+            {
+              "id": "44 Daminozide",
+              "hit": null
+            },
+            {
+              "id": "11 MI-2 (hydrochloride)",
+              "hit": null
+            },
+            {
+              "id": "55 CBHA",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "18 C646",
+              "hit": null
+            },
+            {
+              "id": "35 Chaetocin",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN controller settings",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": null
+            },
+            {
+              "id": "8 HC Toxin",
+              "hit": null
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without generated profiles",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "5 Octyl-α-ketoglutarate",
+              "hit": null
+            },
+            {
+              "id": "35 Chaetocin",
+              "hit": null
+            },
+            {
+              "id": "50 Tenovin-6",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            },
+            {
+              "id": "69 N-Oxalylglycine",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without initial measurement",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "RNA preferences (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "27 CCG-100602",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draws (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "78 2,4-DPD",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            },
+            {
+              "id": "55 CBHA",
+              "hit": null
+            },
+            {
+              "id": "52 Anacardic Acid",
+              "hit": null
+            },
+            {
+              "id": "75 SIRT1/2 Inhibitor IV",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "16 3-amino Benzamide",
+              "hit": null
+            },
+            {
+              "id": "79 DMOG",
+              "hit": null
+            },
+            {
+              "id": "30 ITF 2357",
+              "hit": null
+            },
+            {
+              "id": "69 N-Oxalylglycine",
+              "hit": null
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "78 2,4-DPD",
+              "hit": null
+            },
+            {
+              "id": "52 Anacardic Acid",
+              "hit": null
+            },
+            {
+              "id": "55 CBHA",
+              "hit": null
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": null
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "22 (-)-Neplanocin A",
+              "hit": null
+            },
+            {
+              "id": "18 C646",
+              "hit": null
+            },
+            {
+              "id": "35 Chaetocin",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN controller settings (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "77 PFI-3",
+              "hit": null
+            },
+            {
+              "id": "75 SIRT1/2 Inhibitor IV",
+              "hit": null
+            },
+            {
+              "id": "70 WDR5-0103",
+              "hit": null
+            },
+            {
+              "id": "59 Salermide",
+              "hit": null
+            },
+            {
+              "id": "55 CBHA",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without generated profiles (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            },
+            {
+              "id": "70 WDR5-0103",
+              "hit": null
+            },
+            {
+              "id": "78 2,4-DPD",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without initial measurement (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": null
+            },
+            {
+              "id": "31 3-Deazaneplanocin A",
+              "hit": null
+            },
+            {
+              "id": "67 Chidamide",
+              "hit": null
+            },
+            {
+              "id": "1 AGK2",
+              "hit": null
+            },
+            {
+              "id": "73 GSK 343",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-13-feedback/round.json": "8844796894477b44f23fc817f5f0497aad475727ff19ed2483f7cd54e617f901",
+        "research/rounds/2026-12-13-feedback/picks.json": "dd2d08e6614dfea6d0210930cc475db59a9a0134195e5213037687e389e7fecf",
+        "research/treatment/feedback/PROTOCOL.md": "fd3a347c655b0a7bb5b566243b494e348629b2cafe7b611646e8225fc1560a3b"
+      }
     }
   ]
 }

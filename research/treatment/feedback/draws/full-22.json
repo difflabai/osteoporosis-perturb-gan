@@ -1,0 +1,14 @@
+{
+  "target": "osteo",
+  "mode": "full",
+  "seed": 22,
+  "steps": 1200,
+  "examples_sha256": "d435eed11d4851014be0b502f68486d66cdfe84ad007cb8aaa2f1507d026541d",
+  "recipe": "unified_v17",
+  "version": "0.18.0",
+  "failures": [
+    "linalg.cholesky: (Batch element 7): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite).",
+    "linalg.cholesky: (Batch element 55): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite)."
+  ],
+  "draws": null
+}
