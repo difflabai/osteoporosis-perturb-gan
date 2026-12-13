@@ -1,0 +1,6 @@
+{
+  "title": "Osteoporosis · Does regression need the neural forecasts?",
+  "endpoint": "Day 14 ALP/DNA at least control and MTS at least 80% at both times.",
+  "design": "Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets.",
+  "source": "research/treatment/feedback/within/INPUTS.md"
+}
