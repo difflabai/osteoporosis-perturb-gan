@@ -1,0 +1,83 @@
+{
+  "control_max_possible": 5,
+  "controls": [
+    "Initial measurement",
+    "Fixed linked",
+    "Supervised ridge",
+    "Half initial families, Supervised ridge",
+    "Elite mean",
+    "Initial draws",
+    "Fresh uniform",
+    "Gaussian",
+    "Half initial families, Elite mean",
+    "Elite mean (251)",
+    "Initial draws (251)",
+    "Fresh uniform (251)",
+    "Gaussian (251)",
+    "Half initial families, Elite mean (251)"
+  ],
+  "methods": {
+    "ParticleGAN within assay": {
+      "populations": [
+        {
+          "seed": 22,
+          "fit": true,
+          "other_fit": false,
+          "qualifies": false,
+          "beats_other": false,
+          "hits": 1,
+          "max_unknown_hits": 1,
+          "warning": 3,
+          "families": 1,
+          "min_advantage_after_one_family": -2
+        },
+        {
+          "seed": 251,
+          "fit": true,
+          "other_fit": false,
+          "qualifies": false,
+          "beats_other": false,
+          "hits": 3,
+          "max_unknown_hits": 3,
+          "warning": 1,
+          "families": 3,
+          "min_advantage_after_one_family": 0
+        }
+      ],
+      "replicate": false,
+      "matching_helped": false
+    },
+    "Game settings within assay": {
+      "populations": [
+        {
+          "seed": 22,
+          "fit": true,
+          "other_fit": true,
+          "qualifies": false,
+          "beats_other": true,
+          "hits": 4,
+          "max_unknown_hits": 4,
+          "warning": 0,
+          "families": 4,
+          "min_advantage_after_one_family": 1,
+          "other_upper": 3
+        },
+        {
+          "seed": 251,
+          "fit": true,
+          "other_fit": true,
+          "qualifies": false,
+          "beats_other": false,
+          "hits": 2,
+          "max_unknown_hits": 2,
+          "warning": 1,
+          "families": 2,
+          "min_advantage_after_one_family": -1,
+          "other_upper": 3
+        }
+      ],
+      "replicate": false,
+      "matching_helped": false
+    }
+  }
+}
