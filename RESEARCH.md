@@ -8,7 +8,9 @@
 
 Look for less erosion while monitoring bone formation, cell survival and harms. [Human denosumab data](research/treatment/biopsy/DENOSUMAB.md) show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, [TUG-891](research/treatment/ffar4/model/README.md), a large decrease in erosion coincided with a low viability signal in another assay. [Apremilast](research/treatment/pde4/EXPOSURE.md) poses a separate question about the concentration reaching bone.
 
-[CellGemma and the trained networks](research/treatment/transfer/README.md) ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection. [New RNA test with unrelated chemical families](research/treatment/mechanisms/PROTOCOL.md)
+[ParticleGAN, Google CellGemma and the trained networks](research/treatment/mechanisms/README.md) supplied inputs to [16 learned preferences](research/treatment/feedback/README.md). A reduction in warnings from adding generated profiles reversed on [41 more bone compounds](research/treatment/feedback/extension/README.md). In the [marrow study](research/treatment/pde4/README.md), total cells fell more than the osteoclast marker count at the closest apremilast concentration to the free plasma estimate. Keep total cell counts, metabolic activity and function beside the marker. See also [estradiol in human biopsies](research/treatment/biopsy/ESTRADIOL.md).
+
+[CellGemma and the trained networks](research/treatment/transfer/README.md) ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection.
 
 **How the earlier screen worked.** The [catalogue](results/catalog_screen/REPORT.md) scored 2,265 structures against two osteoclast profiles. The [original confirmation](protocols/catalog_screen.md) used a restricted subset of US-listed drugs. The [current search](research/PROTOCOL.md) starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.
 
@@ -209,6 +211,30 @@ Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer
 | Equal kernel mixture | 0 / 5 | 0 |
 | Image response length | 0 / 5 | 1 |
 
+### TRAP-positive cells adjusted for total human marrow cells
+
+At least 20% lower ratio of group means, retaining at least 80% of total cells across the reading interval. Retrospective. Two of five conditions, three concentrations of one drug. Published directions known. No erosion, survival or fracture endpoint. [Source](research/treatment/pde4/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pde4/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Panel conditional | 0 / 2 | 0 |
+| Panel measured difference | 0 / 2 | 0 |
+| Panel projected difference | 0 / 2 | 0 |
+| Panel separate | 0 / 2 | 0 |
+| Whole measured difference | 0 / 2 | 0 |
+| Whole projected difference | 0 / 2 | 0 |
+| Whole separate 3000 | 0 / 2 | 0 |
+| Whole conditional 3000 | 0 / 2 | 0 |
+| Whole conditional 750 | 0 / 2 | 0 |
+| Whole conditional 1500 | 0 / 2 | 0 |
+| Whole separate 750 | 0 / 2 | 0 |
+| Whole separate 1500 | 0 / 2 | 0 |
+| Resorption markers | 0 / 2 | 0 |
+| ACP5 only | 0 / 2 | 0 |
+| Lower concentration | 0 / 2 | 0 |
+| Higher concentration | 0 / 2 | 0 |
+| Constant score | 0 / 2 | 0 |
+
 ### Osteoporosis · RNA rules applied to a cell experiment
 
 ALP per DNA at least equal to control and both MTS values at least 80% of control. Retrospective with known assay results. Five distinct parents among 47 eligible compounds in 40 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
@@ -370,7 +396,28 @@ Same RNA outcome as the family test. Opposition above 0.070819 at 24 h in THP1 a
 
 Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Fresh uniform | 5 / 5 | 0 |
+| Gaussian | 5 / 5 | 0 |
+| Gaussian (251) | 5 / 5 | 0 |
+| Initial draws (251) | 4 / 5 | 0 |
+| ParticleGAN controller settings (251) | 4 / 5 | 0 |
+| Refit without generated profiles (251) | 4 / 5 | 0 |
+| Fresh uniform (251) | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Fixed linked | 2 / 5 | 0 |
+| RNA preferences | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| ParticleGAN controller settings | 2 / 5 | 0 |
+| RNA preferences (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Supervised ridge (251) | 2 / 5 | 0 |
+| Refit without initial measurement (251) | 2 / 5 | 0 |
+| Refit without initial measurement | 1 / 5 | 0 |
+| Elite mean | 0 / 5 | 0 |
+| Refit without generated profiles | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 

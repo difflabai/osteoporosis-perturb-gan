@@ -8,6 +8,12 @@
 
 In a [separate denosumab trial](biopsy/DENOSUMAB.md), markers of both breakdown and formation fell in 24 of 24 treated women. Our broad maturation model had difficulty detecting the treatment in biopsies. Use targeted controls for both processes.
 
+## What can a cell screen add?
+
+The [linked networks](mechanisms/README.md) and a [search over 16 preferences](feedback/README.md) did not reliably distinguish a marker change from loss of viable cells. A lower warning count with generated inputs reversed on [41 more chemical parents](feedback/extension/README.md). Two perfect five-compound lists from a simpler search also proved unreliable. Retain explicit checks of both processes.
+
+With [apremilast](pde4/README.md), reported reductions in a marrow osteoclast marker coincided with larger reductions in total cell counts. The [investigator note](pde4/share.md) asks for matched values. A [separate comparison in human biopsies](biopsy/ESTRADIOL.md) found a six-marker score more informative than the broad model.
+
 ## Earlier follow-up priorities
 
 **Test the bisphosphonate response model in an unselected cohort before using it to prioritize follow-up.** For drug discovery, start by resolving the TUG-891 concentration. These results cannot tell an individual which treatment will prevent a fracture.

@@ -1,0 +1,21 @@
+method,hits,upper,families,warning,net,shared_with_initial,success,flags,random_expected,random_tail,bound_low,bound_low_both,day14,day14_unknown
+Initial measurement,2,2,2,1,1,5,44 Daminozide | 77 PFI-3,67 Chidamide,2.236842105263158,0.7567567567567568,2,2,2,0
+Fixed linked,2,2,2,2,0,0,61 UNC1999 | 84 CAY10591,1 AGK2 | 60 Mirin,2.236842105263158,0.7567567567567568,2,1,2,0
+RNA preferences,2,2,2,1,1,0,61 UNC1999 | 31 3-Deazaneplanocin A,1 AGK2,2.236842105263158,0.7567567567567568,2,1,2,0
+Elite mean,0,0,0,3,-3,0,,1 AGK2 | 5 Octyl-α-ketoglutarate | 35 Chaetocin,2.236842105263158,1,0,0,0,1
+Initial draws,2,2,2,2,0,2,54 Splitomicin | 8 HC Toxin,74 Bromosporine | 67 Chidamide,2.236842105263158,0.7567567567567568,2,2,2,0
+Fresh uniform,5,5,5,0,5,0,"54 Splitomicin | 11 MI-2 (hydrochloride) | 78 2,4-DPD | 8 HC Toxin | 84 CAY10591",,2.236842105263158,0.012328117591275485,5,5,5,0
+Gaussian,5,5,5,0,5,1,"78 2,4-DPD | 52 Anacardic Acid | 44 Daminozide | 11 MI-2 (hydrochloride) | 55 CBHA",,2.236842105263158,0.012328117591275485,5,5,5,0
+Supervised ridge,2,2,2,1,1,0,61 UNC1999 | 31 3-Deazaneplanocin A,35 Chaetocin,2.236842105263158,0.7567567567567568,2,1,2,0
+ParticleGAN controller settings,2,2,2,2,0,2,54 Splitomicin | 8 HC Toxin,74 Bromosporine | 67 Chidamide,2.236842105263158,0.7567567567567568,2,2,2,0
+Refit without generated profiles,0,0,0,3,-3,0,,5 Octyl-α-ketoglutarate | 35 Chaetocin | 50 Tenovin-6,2.236842105263158,1,0,0,0,1
+Refit without initial measurement,1,1,1,1,0,0,61 UNC1999,1 AGK2,2.236842105263158,0.95945945945945943,1,0,1,0
+RNA preferences (251),2,2,2,0,2,0,31 3-Deazaneplanocin A | 61 UNC1999,,2.236842105263158,0.7567567567567568,2,1,2,0
+Elite mean (251),2,2,2,2,0,1,61 UNC1999 | 31 3-Deazaneplanocin A,67 Chidamide | 1 AGK2,2.236842105263158,0.7567567567567568,2,1,2,0
+Initial draws (251),4,4,4,0,4,1,"78 2,4-DPD | 54 Splitomicin | 55 CBHA | 52 Anacardic Acid",,2.236842105263158,0.11190137505926979,4,4,4,0
+Fresh uniform (251),3,3,3,0,3,0,79 DMOG | 30 ITF 2357 | 13 Suberohydroxamic Acid,,2.236842105263158,0.39639639639639634,3,3,3,0
+Gaussian (251),5,5,5,0,5,0,"78 2,4-DPD | 52 Anacardic Acid | 55 CBHA | 13 Suberohydroxamic Acid | 54 Splitomicin",,2.236842105263158,0.012328117591275485,5,5,5,0
+Supervised ridge (251),2,2,2,1,1,0,61 UNC1999 | 31 3-Deazaneplanocin A,35 Chaetocin,2.236842105263158,0.7567567567567568,2,1,2,0
+ParticleGAN controller settings (251),4,4,4,0,4,2,77 PFI-3 | 70 WDR5-0103 | 59 Salermide | 55 CBHA,,2.236842105263158,0.11190137505926979,4,4,4,0
+Refit without generated profiles (251),4,4,4,1,3,1,"31 3-Deazaneplanocin A | 61 UNC1999 | 70 WDR5-0103 | 78 2,4-DPD",67 Chidamide,2.236842105263158,0.11190137505926979,4,3,4,0
+Refit without initial measurement (251),2,2,2,2,0,1,61 UNC1999 | 31 3-Deazaneplanocin A,67 Chidamide | 1 AGK2,2.236842105263158,0.7567567567567568,2,1,2,0
