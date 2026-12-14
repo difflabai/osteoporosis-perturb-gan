@@ -3,38 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osteoporosis treatment research · DiffLab</title>
+<title>Preventing fractures in osteoporosis · DiffLab</title>
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
 <link rel="stylesheet" href="research.css">
 </head>
 <body>
-<a class="skip" href="#research-approach">Skip to research</a>
-<header><div class="wrap mast">
-<a href="https://difflab.ai/" aria-label="DiffLab home"><img class="logo" src="brand/lockup-dark.png" alt="difflab.ai"></a>
-<nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="./" aria-current="page">Osteoporosis</a><a href="https://difflabai.github.io/copd-perturb-gan/">COPD</a></nav>
-</div></header>
-<main>
-<div class="intro"><div class="wrap hero">
-<div><p class="eyebrow">Research snapshot · 12 December 2026</p><h1>Osteoporosis treatment research</h1><p><strong>Use fewer fractures as the benchmark.</strong> In a <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_use/README.md">Japanese trial of daily minodronate</a> in women with prior vertebral fractures, new vertebral fractures on imaging occurred in 10.4% versus 24.0% on placebo over two years. In <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/trial_effects/README.md">men with osteoporosis</a>, a different trial of zoledronic acid found 1.6% versus 4.9%. These trials do not compare the drugs with one another or establish hip protection.</p>
-<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">All eight placebo comparisons and harms</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/fractures/share.md">Fractures across drugs</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/DENOSUMAB.md">Bone biopsy results</a></p>
+<a class="skip" href="#findings">Skip to findings</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="https://difflab.ai/" aria-label="DiffLab home"><img src="brand/lockup-dark.png" alt="difflab.ai"></a>
+    <nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="./" aria-current="page">Osteoporosis</a><a href="https://difflabai.github.io/copd-perturb-gan/">COPD</a></nav>
+  </div>
+</header>
+<main id="findings">
+  <div class="section-bar"><nav class="wrap contents" aria-label="Report sections">
+    <a href="#in-the-lab">In the lab</a><a href="#in-people">In people</a>
+    <a href="#next-experiment">Next tests</a>
+    <a href="#what-did-the-models-add">Models</a>
+    <a href="#archive">Archive</a>
+  </nav></div>
+
+<section class="feature lead" id="in-the-lab">
+  <div class="wrap comparison">
+    <div class="finding">
+      <p class="eyebrow">Osteoporosis <span>/</span> In the lab</p>
+      <h1>ParticleGAN found two leads other lists missed</h1>
+      <p><strong>RG-108 and DMOG</strong> raised a bone formation marker in human cells while cell activity stayed above our cutoff. Neither appeared in the five picks from any simpler method.</p>
+
+    </div>
+    <figure>
+      <a class="enlarge" href="candidates.svg" aria-label="Open full-size chart. RG-108 and DMOG had marker levels of 122% and 121% of control, with cell activity at 84% and 92%. Daminozide and CBHA also passed. C646 missed the marker cutoff.">
+        <img src="candidates.svg" width="540" height="421" alt="RG-108 and DMOG had marker levels of 122% and 121% of control, with cell activity at 84% and 92%. Daminozide and CBHA also passed. C646 missed the marker cutoff.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Five ParticleGAN picks in human cells</caption><thead><tr><th scope="col">Compound</th><th scope="col">Bone marker</th><th scope="col">Cell activity</th></tr></thead><tbody><tr><th scope="row">RG-108</th><td>122%</td><td>84%</td></tr><tr><th scope="row">DMOG</th><td>121%</td><td>92%</td></tr><tr><th scope="row">Daminozide</th><td>162%</td><td>123%</td></tr><tr><th scope="row">CBHA</th><td>135%</td><td>85%</td></tr><tr><th scope="row">C646</th><td>97%</td><td>90%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/picks.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p>The marker alone cannot tell us how much mineral the cells deposited. Other studies of these two compounds gave <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/FUNCTION.md">mixed results</a>.</p>
+
+      <div class="question"><p><strong>Do the cells deposit more mineral while staying alive at drug levels people could tolerate?</strong></p>
 </div>
-<div class="count"><strong>2,265</strong><span>distinct drug structures screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
-</div></div>
-<div class="wrap layout">
-<nav class="contents" aria-label="Report sections"><a href="#research-approach">Research approach</a><a href="#candidate-leaderboard">Candidate leaderboard</a><a href="#benchmark-leaderboard">Benchmark leaderboard</a><a href="#next-experiment">Next experiment</a><a href="#evidence-and-reproduction">Evidence and reproduction</a></nav>
-<article><section id="research-approach" class="level2">
-<h2>Research approach</h2>
+      <div class="sources"><p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/README.md">All five picks</a> · <a href="https://doi.org/10.1038/s41598-018-34511-7">Original screen</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/morphology/README.md">How we read the plots</a></p>
+</div>
+    </div>
+  </div>
+</section>
+<section class="feature" id="in-people">
+  <div class="wrap comparison">
+    <div class="finding">
+      <p class="eyebrow">Osteoporosis <span>/</span> In people</p>
+      <h2>Fewer new spinal fractures with minodronate</h2>
+      <p>In a Japanese trial of 704 postmenopausal women with prior spinal fractures, the estimated two-year risk of a new spinal fracture was <strong>10.4% with minodronate and 24.0% with placebo</strong>.</p>
+
+    </div>
+    <figure>
+      <a class="enlarge" href="people.svg" aria-label="Open full-size chart. An estimated 10.4% of women on minodronate and 24.0% on placebo had a new spinal fracture on imaging within two years.">
+        <img src="people.svg" width="540" height="246" alt="An estimated 10.4% of women on minodronate and 24.0% on placebo had a new spinal fracture on imaging within two years.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Risk of a new spinal fracture</caption><thead><tr><th scope="col">Trial group</th><th scope="col">Estimated risk</th></tr></thead><tbody><tr><th scope="row">Minodronate</th><td>10.4%</td></tr><tr><th scope="row">Placebo</th><td>24.0%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_use/spine_risk.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p>This trial tested a different drug and measured fractures on spine images. The researchers found no clear difference in fractures at other sites.</p>
+
+      <div class="question"><p><strong>Which treatments also prevent hip fractures and help people stay mobile with tolerable side effects?</strong></p>
+</div>
+      <div class="sources"><p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_use/README.md">Trial and safety results</a> · <a href="https://doi.org/10.1007/s00198-008-0816-7">Original trial</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">Eight placebo comparisons</a></p>
+</div>
+    </div>
+  </div>
+</section>
+  <div class="wrap follow-up">
+    <section id="next-experiment">
+      <h2>What to test next</h2>
+      <ul>
+<li><strong>RG-108.</strong> <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/FUNCTION.md">Check the mineral measurements</a> in cells from the same donors at measured exposure. Studies disagree about the effect on mineral deposits.</li>
+<li><strong>DMOG.</strong> <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/FUNCTION.md">Test whether the marker is misleading</a>. A separate human cell study found less mineral despite preserved cell growth.</li>
+<li><strong>TUG-891.</strong> <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/model/query.md">Check bone erosion per surviving cell</a>. A low cell activity reading makes the drop in erosion difficult to interpret.</li>
+</ul>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">All treatment decisions</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pharmacogenetics/share.md">Bone density prediction</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/DENOSUMAB.md">Evidence from biopsies</a></p>
+
+    </section>
+    <section id="what-did-the-models-add">
+      <h2>What did the models add?</h2>
+      <p>ParticleGAN and a statistical model each found four compounds that passed both checks. The lists had no successes in common. Combined, <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/README.md">eight of ten passed</a>, compared with six for the statistical model alone. We tried this after seeing the results. Two simpler combinations also found eight. With a second ParticleGAN run, the total fell to five.</p>
+
+    </section>
+  </div>
+  <section class="wrap archive" id="archive">
+    <h2>Study archive</h2>
+    <p>Earlier rankings, model comparisons and methods. Each study defines its own measure of success.</p>
+    <details id="research-approach"><summary>How we chose what to test</summary><div class="record"><p><strong>Use fewer fractures as the benchmark.</strong> In a <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/human_use/README.md">Japanese trial of daily minodronate</a> in women with prior vertebral fractures, new vertebral fractures on imaging occurred in 10.4% versus 24.0% on placebo over two years. In <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/trial_effects/README.md">men with osteoporosis</a>, a different trial of zoledronic acid found 1.6% versus 4.9%. These trials do not compare the drugs with one another or establish hip protection.</p>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">All eight placebo comparisons and harms</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/fractures/share.md">Fractures across drugs</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/DENOSUMAB.md">Bone biopsy results</a></p>
 <p>Look for less erosion while monitoring bone formation, cell survival and harms. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/DENOSUMAB.md">Human denosumab data</a> show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/model/README.md">TUG-891</a>, a large decrease in erosion coincided with a low viability signal in another assay. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pde4/EXPOSURE.md">Apremilast</a> poses a separate question about the concentration reaching bone.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/mechanisms/README.md">ParticleGAN, Google CellGemma and the trained networks</a> supplied inputs to <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/README.md">16 learned preferences</a>. A reduction in warnings from adding generated profiles reversed on <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/extension/README.md">41 more bone compounds</a>. In the <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pde4/README.md">marrow study</a>, total cells fell more than the osteoclast marker count at the closest apremilast concentration to the free plasma estimate. Keep total cell counts, metabolic activity and function beside the marker. See also <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/biopsy/ESTRADIOL.md">estradiol in human biopsies</a>.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/README.md">Learning from the same screen</a> led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/feedback/within/FUNCTION.md">RG-108 and DMOG</a> have mixed evidence on mineral formation and bone strength.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/transfer/README.md">CellGemma and the trained networks</a> ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection.</p>
 <p><strong>How the earlier screen worked.</strong> The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/REPORT.md">catalogue</a> scored 2,265 structures against two osteoclast profiles. The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/protocols/catalog_screen.md">original confirmation</a> used a restricted subset of US-listed drugs. The <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md">current search</a> starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.</p>
-</section>
-<section id="candidate-leaderboard" class="level2">
-<h2>Candidate leaderboard</h2>
-<p><strong>Earlier screens.</strong> The tables preserve the original rankings and their endpoints. See the <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> for which compounds merit follow-up now.</p>
+</div></details>
+<details id="candidate-leaderboard"><summary>Earlier candidate rankings · 2,265 distinct drug structures screened</summary><div class="record"><p><strong>Earlier screens.</strong> These are the original model rankings. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Current follow-up decisions</a> use the later measurements.</p>
 <p>The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">All 12 confirmations</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/ranking.csv">All 2,265 first-pass ranks</a></p>
 <table>
 <thead>
@@ -70,10 +143,8 @@
 <li><strong>Supplement — calcium plus vitamin D3.</strong> A randomized trial in elderly women found fewer hip fractures with the combination. VITAL found no reduction in total fractures with vitamin D3 alone in adults recruited without selection for deficiency, osteoporosis or low bone mass. Track baseline status, calcium intake, formulation and harms when choosing a population for a follow-up. <a href="https://doi.org/10.1056/NEJM199212033272305">Combination trial</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35939577/">VITAL fracture study</a></li>
 </ul>
 </section>
-</section>
-<section id="benchmark-leaderboard" class="level2">
-<h2>Benchmark leaderboard</h2>
-<p>A hit is a drug meeting the frozen full-response criteria across both profiles and both signatures. The table counts six slots in each arm. Eight stochastic draws per profile measure variation in the model output. Biological response to treatment remains unmeasured. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">Compound decisions</a></p>
+</div></details>
+<details id="benchmark-leaderboard"><summary>All model comparisons</summary><div class="record"><p>A hit is a drug meeting the frozen full-response criteria across both profiles and both signatures. The table counts six slots in each arm. Eight stochastic draws per profile measure variation in the model output. Biological response to treatment remains unmeasured. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/confirmation_ranking.csv">Compound decisions</a></p>
 <!-- begin scored round -->
 
 <table>
@@ -1969,18 +2040,29 @@
 <!-- end follow-ups -->
 
 </section>
-</section>
-<section id="next-experiment" class="level2">
-<h2>Next experiment</h2>
-<p>Determine how much of the <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/ffar4/model/query.md">erosion difference</a> remains per viable mature cell. Include measured active exposure, formation and controls with fracture data. For individual prediction, <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/pharmacogenetics/share.md">repeat the six-variant result</a> in different people. Its endpoint is spinal density. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">All treatment decisions</a></p>
-</section>
-<section id="evidence-and-reproduction" class="level2">
-<h2>Evidence and reproduction</h2>
-<p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
+</div></details>
+<details id="evidence-and-reproduction"><summary>Sources and reproduction</summary><div class="record"><p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/results/catalog_screen/REPORT.md">Full catalogue study</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STATUS.md#trained-networks">Trained networks</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/STUDY_GUIDE.md#searching-approved-drugs">Reproduce the underlying screens</a></p>
-</section>
-</article>
-</div></main>
-<footer><div class="wrap"><a href="https://github.com/difflabai/osteoporosis-perturb-gan">Project repository ↗</a><a href="https://branding.difflab.ai/">DiffLab brand guide ↗</a></div></footer>
+</div></details>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span>Report updated · 14 December 2026</span>
+  <a href="https://github.com/difflabai/osteoporosis-perturb-gan">Project repository ↗</a>
+  <a href="#findings">Back to top ↑</a>
+</div></footer>
+<script>
+// Open the right section for existing study bookmarks. The disclosures also work offline without JS.
+function revealRecord() {
+  const target = document.getElementById(location.hash.slice(1));
+  const section = target && target.closest('details');
+  if (section && !section.open) {
+    section.open = true;
+    target.scrollIntoView();
+  }
+}
+addEventListener('hashchange', revealRecord);
+revealRecord();
+</script>
 
 </body></html>

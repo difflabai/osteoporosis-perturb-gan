@@ -1,16 +1,21 @@
-# Which results could lead to fewer fractures?
+# Which osteoporosis treatments deserve a closer look?
 
-**In a [Japanese trial](human_use/README.md), women with previous spinal fractures had fewer new ones with minodronate.** The estimated two-year risk of a new spinal fracture on imaging was 10.4% with minodronate and 24.0% with placebo.
+**RG-108 and DMOG** passed both lab checks. [ParticleGAN](feedback/within/README.md) picked both on its first shortlist. Simpler methods missed them. We want to know whether either helps cells deposit more mineral.
 
-That’s the kind of evidence we look for. A lab result can help us choose the next experiment. It can’t tell us how many fractures a treatment will prevent.
+## In the lab
 
-## How we screen compounds
+- **[RG-108](feedback/within/FUNCTION.md)** raised a bone formation marker. Other studies disagree about mineral deposits. Compare mineral and living cell counts in the same samples.
+- **[DMOG](feedback/within/FUNCTION.md)** also raised the marker. One study in human cells found less mineral despite preserved growth. Check whether the marker points in the wrong direction.
+- **[TUG-891](ffar4/model/README.md)** showed the least bone erosion in a separate test. A measure of cell health fell to 43% of the comparison group. How much bone did each surviving cell remove?
 
-In a [study of 77 compounds](morphology/README.md), eight looked promising on a marker of bone formation even though cell activity fell below 70% of the untreated level. We check both measurements so we can spot that pattern.
+## In people
 
-## What deserves a second look?
+A [Japanese trial of minodronate](human_use/README.md) enrolled 704 postmenopausal women with previous spinal fractures. Fewer women on minodronate developed new fractures on spine images over two years.
 
-- [RG-108 and DMOG](feedback/within/FUNCTION.md) stood out in ParticleGAN’s [first five choices](feedback/within/README.md). Other studies give mixed results on mineral deposits and bone strength. A useful follow-up would measure mineral deposits and living cell counts together.
-- [TUG-891](ffar4/model/README.md) ranked first in a separate test. Bone erosion was lowest with this compound, but a measure of cell health fell to 43% of the comparison group. How much bone did each surviving cell remove?
+![Estimated two-year risk was 10.4% with minodronate versus 24.0% with placebo.](../../docs/people.svg)
 
-[Fracture trials and harms](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Model comparison](transfer/README.md)
+## What to test next
+
+Prioritize mineral deposits and cell survival at tolerable exposures. Fracture prevention and [side effects](trial_effects/TRIALS.md) need studies in people.
+
+[Full report](../../RESEARCH.md) · [Eight placebo comparisons](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Model comparison](transfer/README.md)

@@ -2,7 +2,7 @@
 
 import csv
 
-AS_OF = "12 December 2026"
+AS_OF = "14 December 2026"
 PROJECT = "osteoporosis-perturb-gan"
 NAME = "Osteoporosis"
 COUNT = "2,265"
