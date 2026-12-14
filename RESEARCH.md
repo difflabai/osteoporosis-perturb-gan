@@ -1,10 +1,50 @@
-# Osteoporosis treatment research
+# Preventing fractures in osteoporosis
+
+## In the lab
+
+### ParticleGAN found two leads other lists missed
+
+**RG-108 and DMOG** raised a bone formation marker in human cells while cell activity stayed above our cutoff. Neither appeared in the five picks from any simpler method.
+
+![RG-108 and DMOG had marker levels of 122% and 121% of control, with cell activity at 84% and 92%. Daminozide and CBHA also passed. C646 missed the marker cutoff.](docs/candidates.svg)
+
+The marker alone cannot tell us how much mineral the cells deposited. Other studies of these two compounds gave [mixed results](research/treatment/feedback/within/FUNCTION.md).
+
+**Do the cells deposit more mineral while staying alive at drug levels people could tolerate?**
+
+[All five picks](research/treatment/feedback/within/README.md) · [Original screen](https://doi.org/10.1038/s41598-018-34511-7) · [How we read the plots](research/treatment/morphology/README.md)
+
+## In people
+
+### Fewer new spinal fractures with minodronate
+
+In a Japanese trial of 704 postmenopausal women with prior spinal fractures, the estimated two-year risk of a new spinal fracture was **10.4% with minodronate and 24.0% with placebo**.
+
+![An estimated 10.4% of women on minodronate and 24.0% on placebo had a new spinal fracture on imaging within two years.](docs/people.svg)
+
+This trial tested a different drug and measured fractures on spine images. The researchers found no clear difference in fractures at other sites.
+
+**Which treatments also prevent hip fractures and help people stay mobile with tolerable side effects?**
+
+[Trial and safety results](research/treatment/human_use/README.md) · [Original trial](https://doi.org/10.1007/s00198-008-0816-7) · [Eight placebo comparisons](research/treatment/trial_effects/TRIALS.md)
+
+## What did the models add?
+
+ParticleGAN and a statistical model each found four compounds that passed both checks. The lists had no successes in common. Combined, [eight of ten passed](research/treatment/feedback/within/README.md), compared with six for the statistical model alone. We tried this after seeing the results. Two simpler combinations also found eight. With a second ParticleGAN run, the total fell to five.
+
+## Next experiment
+
+- **RG-108.** [Check the mineral measurements](research/treatment/feedback/within/FUNCTION.md) in cells from the same donors at measured exposure. Studies disagree about the effect on mineral deposits.
+- **DMOG.** [Test whether the marker is misleading](research/treatment/feedback/within/FUNCTION.md). A separate human cell study found less mineral despite preserved cell growth.
+- **TUG-891.** [Check bone erosion per surviving cell](research/treatment/ffar4/model/query.md). A low cell activity reading makes the drop in erosion difficult to interpret.
+
+[All treatment decisions](research/treatment/README.md) · [Bone density prediction](research/treatment/pharmacogenetics/share.md) · [Evidence from biopsies](research/treatment/biopsy/DENOSUMAB.md)
+
+## Research approach
 
 **Use fewer fractures as the benchmark.** In a [Japanese trial of daily minodronate](research/treatment/human_use/README.md) in women with prior vertebral fractures, new vertebral fractures on imaging occurred in 10.4% versus 24.0% on placebo over two years. In [men with osteoporosis](research/treatment/trial_effects/README.md), a different trial of zoledronic acid found 1.6% versus 4.9%. These trials do not compare the drugs with one another or establish hip protection.
 
 [All eight placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md) · [Fractures across drugs](research/treatment/fractures/share.md) · [Bone biopsy results](research/treatment/biopsy/DENOSUMAB.md)
-
-## Research approach
 
 Look for less erosion while monitoring bone formation, cell survival and harms. [Human denosumab data](research/treatment/biopsy/DENOSUMAB.md) show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, [TUG-891](research/treatment/ffar4/model/README.md), a large decrease in erosion coincided with a low viability signal in another assay. [Apremilast](research/treatment/pde4/EXPOSURE.md) poses a separate question about the concentration reaching bone.
 
@@ -18,7 +58,7 @@ Look for less erosion while monitoring bone formation, cell survival and harms. 
 
 ## Candidate leaderboard
 
-**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
+**Earlier screens.** These are the original model rankings. [Current follow-up decisions](research/treatment/README.md) use the later measurements.
 
 The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. [All 12 confirmations](results/catalog_screen/confirmation_ranking.csv) · [All 2,265 first-pass ranks](results/catalog_screen/ranking.csv)
 
@@ -513,10 +553,6 @@ Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical o
 | ParticleGAN within assay | 1 / 5 | 0 |
 
 <!-- end follow-ups -->
-
-## Next experiment
-
-Determine how much of the [erosion difference](research/treatment/ffar4/model/query.md) remains per viable mature cell. Include measured active exposure, formation and controls with fracture data. For individual prediction, [repeat the six-variant result](research/treatment/pharmacogenetics/share.md) in different people. Its endpoint is spinal density. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
