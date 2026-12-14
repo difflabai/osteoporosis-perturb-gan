@@ -1,0 +1,9 @@
+method,hits,k,records,available,positive,expected,average_precision,shared_with_primary,gain_over_method,gain_lower,gain_upper,baseline,primary,primary_pass
+separate,1,20,3,872,5,0.11467889908256881,0.20520656122958902,20,0,0,0,False,True,False
+conditional,1,20,3,872,5,0.11467889908256881,0.10426391040587557,10,0,0,0,False,False,False
+direct,1,20,3,872,5,0.11467889908256881,0.20521742689346806,20,0,0,0,True,False,False
+empirical,1,20,3,872,5,0.11467889908256881,0.20519368844352939,19,0,0,0,True,False,False
+abundance,0,20,0,872,5,0.11467889908256881,0.0051368902066580482,4,1,0,3,True,False,False
+popularity,0,20,0,872,5,0.11467889908256881,0.0054650097264901682,0,1,0,3,True,False,False
+google,1,20,3,872,5,0.11467889908256881,0.04458715596330276,5,0,0,0,True,False,False
+combination,1,20,3,872,5,0.11467889908256881,0.10505926290771492,11,0,0,0,False,False,False

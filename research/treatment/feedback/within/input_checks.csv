@@ -1,0 +1,41 @@
+method,inputs,shared,hits,families,warnings,unknown,success
+Supervised ridge,full,5,4,4,0,0,61 UNC1999 | 84 CAY10591 | 11 MI-2 (hydrochloride) | 31 3-Deazaneplanocin A
+Supervised ridge,no_state,4,3,3,0,0,84 CAY10591 | 11 MI-2 (hydrochloride) | 31 3-Deazaneplanocin A
+Supervised ridge,no_cellgemma,3,3,3,0,0,"78 2,4-DPD | 31 3-Deazaneplanocin A | 11 MI-2 (hydrochloride)"
+Supervised ridge,no_assay_networks,3,4,4,0,0,54 Splitomicin | 84 CAY10591 | 61 UNC1999 | 31 3-Deazaneplanocin A
+Supervised ridge,no_chemberta,3,4,4,1,0,84 CAY10591 | 54 Splitomicin | 61 UNC1999 | 31 3-Deazaneplanocin A
+Supervised ridge,no_neural_forecasts,2,3,3,1,0,54 Splitomicin | 84 CAY10591 | 31 3-Deazaneplanocin A
+Supervised ridge,no_early,4,3,3,0,0,31 3-Deazaneplanocin A | 84 CAY10591 | 61 UNC1999
+Supervised ridge,no_similarity_to_picks,5,4,4,0,0,61 UNC1999 | 84 CAY10591 | 11 MI-2 (hydrochloride) | 31 3-Deazaneplanocin A
+ParticleGAN within assay,full,5,1,1,3,0,54 Splitomicin
+ParticleGAN within assay,no_state,3,2,2,1,0,"54 Splitomicin | 78 2,4-DPD"
+ParticleGAN within assay,no_cellgemma,0,3,3,0,0,"78 2,4-DPD | 31 3-Deazaneplanocin A | 11 MI-2 (hydrochloride)"
+ParticleGAN within assay,no_assay_networks,1,3,3,0,0,"54 Splitomicin | 31 3-Deazaneplanocin A | 78 2,4-DPD"
+ParticleGAN within assay,no_chemberta,2,3,3,1,0,54 Splitomicin | 84 CAY10591 | 31 3-Deazaneplanocin A
+ParticleGAN within assay,no_neural_forecasts,2,3,3,1,0,54 Splitomicin | 84 CAY10591 | 31 3-Deazaneplanocin A
+ParticleGAN within assay,no_early,3,2,2,2,0,54 Splitomicin | 84 CAY10591
+ParticleGAN within assay,no_similarity_to_picks,5,1,1,3,0,54 Splitomicin
+ParticleGAN within assay (251),full,5,3,3,1,0,61 UNC1999 | 84 CAY10591 | 54 Splitomicin
+ParticleGAN within assay (251),no_state,5,3,3,1,0,61 UNC1999 | 84 CAY10591 | 54 Splitomicin
+ParticleGAN within assay (251),no_cellgemma,4,3,3,2,0,84 CAY10591 | 61 UNC1999 | 54 Splitomicin
+ParticleGAN within assay (251),no_assay_networks,5,3,3,1,0,61 UNC1999 | 54 Splitomicin | 84 CAY10591
+ParticleGAN within assay (251),no_chemberta,3,3,3,1,0,61 UNC1999 | 84 CAY10591 | 11 MI-2 (hydrochloride)
+ParticleGAN within assay (251),no_neural_forecasts,4,3,3,1,0,54 Splitomicin | 61 UNC1999 | 84 CAY10591
+ParticleGAN within assay (251),no_early,5,3,3,1,0,61 UNC1999 | 84 CAY10591 | 54 Splitomicin
+ParticleGAN within assay (251),no_similarity_to_picks,5,3,3,1,0,61 UNC1999 | 84 CAY10591 | 54 Splitomicin
+Game settings within assay,full,5,4,4,0,0,44 Daminozide | 55 CBHA | 64 RG-108 | 79 DMOG
+Game settings within assay,no_state,5,4,4,0,0,44 Daminozide | 79 DMOG | 55 CBHA | 64 RG-108
+Game settings within assay,no_cellgemma,5,4,4,0,0,44 Daminozide | 55 CBHA | 79 DMOG | 64 RG-108
+Game settings within assay,no_assay_networks,4,4,4,0,0,44 Daminozide | 64 RG-108 | 52 Anacardic Acid | 79 DMOG
+Game settings within assay,no_chemberta,4,4,4,0,0,44 Daminozide | 59 Salermide | 79 DMOG | 55 CBHA
+Game settings within assay,no_neural_forecasts,4,3,3,0,0,44 Daminozide | 55 CBHA | 64 RG-108
+Game settings within assay,no_early,3,2,2,0,0,44 Daminozide | 64 RG-108
+Game settings within assay,no_similarity_to_picks,5,4,4,0,0,44 Daminozide | 55 CBHA | 79 DMOG | 64 RG-108
+Game settings within assay (251),full,5,2,2,1,0,84 CAY10591 | 54 Splitomicin
+Game settings within assay (251),no_state,4,2,2,1,0,84 CAY10591 | 54 Splitomicin
+Game settings within assay (251),no_cellgemma,3,3,3,1,0,84 CAY10591 | 54 Splitomicin | 61 UNC1999
+Game settings within assay (251),no_assay_networks,5,2,2,1,0,54 Splitomicin | 84 CAY10591
+Game settings within assay (251),no_chemberta,3,1,1,0,0,54 Splitomicin
+Game settings within assay (251),no_neural_forecasts,4,2,2,1,0,54 Splitomicin | 84 CAY10591
+Game settings within assay (251),no_early,4,2,2,1,0,84 CAY10591 | 54 Splitomicin
+Game settings within assay (251),no_similarity_to_picks,5,2,2,1,0,84 CAY10591 | 54 Splitomicin

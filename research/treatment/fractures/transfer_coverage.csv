@@ -1,0 +1,63 @@
+sample,trial,drug,endpoint,comparison_kind,extrapolated,available,analysis
+other,Reginster-2001,tiludronic acid,all,placebo,True,False,clinical
+other,Chesnut-2000,calcitonin,all,placebo,True,False,clinical
+other,Greenspan-2007,PTH 1-84,all,placebo,False,False,clinical
+other,Watts-1990,etidronic acid,all,placebo,False,False,clinical
+other,McCloskey-2004,clodronic acid,all,placebo,False,False,clinical
+other,Reid-2018,zoledronic acid,all,placebo,False,True,clinical
+other,Miller-2016,abaloparatide,all,placebo,False,False,clinical
+other,Riggs-1990,sodium fluoride,all,placebo,False,False,clinical
+other,ARCH,romosozumab to alendronate,all,sequence,False,True,clinical
+other,FRAME,romosozumab to denosumab,all,sequence,True,True,clinical
+update,ACTIVExtend,abaloparatide to alendronate,all,sequence,False,True,clinical
+update,FRAME,romosozumab to denosumab,all,sequence,True,True,clinical
+update,ARCH,romosozumab to alendronate,all,sequence,False,True,clinical
+other,Reginster-2001,tiludronic acid,vertebral,placebo,True,False,clinical
+other,Chesnut-2000,calcitonin,vertebral,placebo,True,False,clinical
+other,Greenspan-2007,PTH 1-84,vertebral,placebo,False,True,clinical
+other,Watts-1990,etidronic acid,vertebral,placebo,False,False,clinical
+other,McCloskey-2004,clodronic acid,vertebral,placebo,False,True,clinical
+other,Reid-2018,zoledronic acid,vertebral,placebo,False,True,clinical
+other,Miller-2016,abaloparatide,vertebral,placebo,False,True,clinical
+other,Riggs-1990,sodium fluoride,vertebral,placebo,False,False,clinical
+other,ARCH,romosozumab to alendronate,vertebral,sequence,False,True,clinical
+other,FRAME,romosozumab to denosumab,vertebral,sequence,True,True,clinical
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,sequence,False,True,clinical
+update,FRAME,romosozumab to denosumab,vertebral,sequence,True,True,clinical
+update,ARCH,romosozumab to alendronate,vertebral,sequence,False,True,clinical
+other,Reginster-2001,tiludronic acid,hip,placebo,True,False,clinical
+other,Chesnut-2000,calcitonin,hip,placebo,True,False,clinical
+other,Greenspan-2007,PTH 1-84,hip,placebo,False,False,clinical
+other,Watts-1990,etidronic acid,hip,placebo,False,False,clinical
+other,McCloskey-2004,clodronic acid,hip,placebo,False,False,clinical
+other,Reid-2018,zoledronic acid,hip,placebo,False,False,clinical
+other,Miller-2016,abaloparatide,hip,placebo,False,False,clinical
+other,Riggs-1990,sodium fluoride,hip,placebo,False,False,clinical
+other,ARCH,romosozumab to alendronate,hip,sequence,False,False,clinical
+other,FRAME,romosozumab to denosumab,hip,sequence,True,False,clinical
+other,Reginster-2001,tiludronic acid,nonvertebral,placebo,True,False,clinical
+other,Chesnut-2000,calcitonin,nonvertebral,placebo,True,False,clinical
+other,Greenspan-2007,PTH 1-84,nonvertebral,placebo,False,False,clinical
+other,Watts-1990,etidronic acid,nonvertebral,placebo,False,False,clinical
+other,McCloskey-2004,clodronic acid,nonvertebral,placebo,False,False,clinical
+other,Reid-2018,zoledronic acid,nonvertebral,placebo,False,True,clinical
+other,Miller-2016,abaloparatide,nonvertebral,placebo,False,False,clinical
+other,Riggs-1990,sodium fluoride,nonvertebral,placebo,False,True,clinical
+other,ARCH,romosozumab to alendronate,nonvertebral,sequence,False,False,clinical
+other,FRAME,romosozumab to denosumab,nonvertebral,sequence,True,False,clinical
+other,Reginster-2001,tiludronic acid,all,placebo,True,False,model
+other,Watts-1990,etidronic acid,all,placebo,False,False,model
+other,McCloskey-2004,clodronic acid,all,placebo,False,False,model
+other,Reid-2018,zoledronic acid,all,placebo,False,True,model
+other,Reginster-2001,tiludronic acid,vertebral,placebo,True,False,model
+other,Watts-1990,etidronic acid,vertebral,placebo,False,False,model
+other,McCloskey-2004,clodronic acid,vertebral,placebo,False,True,model
+other,Reid-2018,zoledronic acid,vertebral,placebo,False,True,model
+other,Reginster-2001,tiludronic acid,hip,placebo,True,False,model
+other,Watts-1990,etidronic acid,hip,placebo,False,False,model
+other,McCloskey-2004,clodronic acid,hip,placebo,False,False,model
+other,Reid-2018,zoledronic acid,hip,placebo,False,False,model
+other,Reginster-2001,tiludronic acid,nonvertebral,placebo,True,False,model
+other,Watts-1990,etidronic acid,nonvertebral,placebo,False,False,model
+other,McCloskey-2004,clodronic acid,nonvertebral,placebo,False,False,model
+other,Reid-2018,zoledronic acid,nonvertebral,placebo,False,True,model

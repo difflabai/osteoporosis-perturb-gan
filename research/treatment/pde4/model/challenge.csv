@@ -1,0 +1,253 @@
+rule,check,key,score
+v17,full,rolipram@0.1,0.07931204059
+v17,full,roflumilast@0.1,0.01972896176
+v17,full,forskolin@25,0.1511332033
+direct,full,rolipram@0.1,0.06484932542
+direct,full,roflumilast@0.1,0.04921280743
+direct,full,forskolin@25,0.05898224303
+empirical,full,rolipram@0.1,0.1301793952
+empirical,full,roflumilast@0.1,0.1025818415
+empirical,full,forskolin@25,0.1200889772
+separate,full,rolipram@0.1,0.1341569881
+separate,full,roflumilast@0.1,0.105046946
+separate,full,forskolin@25,0.1171196527
+whole_direct,full,rolipram@0.1,0.01552272341
+whole_direct,full,roflumilast@0.1,0.04995677695
+whole_direct,full,forskolin@25,0.03460019289
+whole_empirical,full,rolipram@0.1,0.01580239309
+whole_empirical,full,roflumilast@0.1,0.050317507
+whole_empirical,full,forskolin@25,0.03494105615
+whole_separate,full,rolipram@0.1,0.01600139712
+whole_separate,full,roflumilast@0.1,0.05059031912
+whole_separate,full,forskolin@25,0.03498123303
+whole_v17,full,rolipram@0.1,0.01457511903
+whole_v17,full,roflumilast@0.1,-0.01702244074
+whole_v17,full,forskolin@25,-0.01552922682
+conditional 750,full,rolipram@0.1,-0.01145062181
+conditional 750,full,roflumilast@0.1,-0.04150440982
+conditional 750,full,forskolin@25,-0.02219862126
+conditional 1500,full,rolipram@0.1,0.0139818439
+conditional 1500,full,roflumilast@0.1,0.04159300443
+conditional 1500,full,forskolin@25,0.03768688845
+separate 750,full,rolipram@0.1,0.01340845368
+separate 750,full,roflumilast@0.1,0.04770375019
+separate 750,full,forskolin@25,0.03250239777
+separate 1500,full,rolipram@0.1,0.01412348285
+separate 1500,full,roflumilast@0.1,0.04832908775
+separate 1500,full,forskolin@25,0.03310388205
+resorption,full,rolipram@0.1,0.07265172296
+resorption,full,roflumilast@0.1,0.03543564043
+resorption,full,forskolin@25,0.04799804017
+acp5,full,rolipram@0.1,0.03766038837
+acp5,full,roflumilast@0.1,0.04746795808
+acp5,full,forskolin@25,0.06844374913
+v17,omit_day9,rolipram@0.1,0.1302468615
+v17,omit_day9,roflumilast@0.1,0.04799682065
+v17,omit_day9,forskolin@25,0.1952221467
+direct,omit_day9,rolipram@0.1,0.08127471502
+direct,omit_day9,roflumilast@0.1,0.02889368732
+direct,omit_day9,forskolin@25,0.0574149837
+empirical,omit_day9,rolipram@0.1,0.06633251397
+empirical,omit_day9,roflumilast@0.1,0.06920982839
+empirical,omit_day9,forskolin@25,0.003808144659
+separate,omit_day9,rolipram@0.1,0.07001166638
+separate,omit_day9,roflumilast@0.1,0.07155390284
+separate,omit_day9,forskolin@25,6.279436854e-05
+whole_direct,omit_day9,rolipram@0.1,-0.01449242241
+whole_direct,omit_day9,roflumilast@0.1,0.03191372896
+whole_direct,omit_day9,forskolin@25,0.01284712741
+whole_empirical,omit_day9,rolipram@0.1,-0.01433264039
+whole_empirical,omit_day9,roflumilast@0.1,0.0324130366
+whole_empirical,omit_day9,forskolin@25,0.01324125246
+whole_separate,omit_day9,rolipram@0.1,-0.01415376773
+whole_separate,omit_day9,roflumilast@0.1,0.03264663935
+whole_separate,omit_day9,forskolin@25,0.01328078574
+whole_v17,omit_day9,rolipram@0.1,0.002322101684
+whole_v17,omit_day9,roflumilast@0.1,-0.01896369657
+whole_v17,omit_day9,forskolin@25,-0.03456224984
+conditional 750,omit_day9,rolipram@0.1,0.04113345599
+conditional 750,omit_day9,roflumilast@0.1,-0.01226219278
+conditional 750,omit_day9,forskolin@25,0.0129919111
+conditional 1500,omit_day9,rolipram@0.1,-0.01183055031
+conditional 1500,omit_day9,roflumilast@0.1,0.02632752293
+conditional 1500,omit_day9,forskolin@25,0.01716711198
+separate 750,omit_day9,rolipram@0.1,-0.01399750217
+separate 750,omit_day9,roflumilast@0.1,0.03034922006
+separate 750,omit_day9,forskolin@25,0.01388284807
+separate 1500,omit_day9,rolipram@0.1,-0.01358935128
+separate 1500,omit_day9,roflumilast@0.1,0.03083615019
+separate 1500,omit_day9,forskolin@25,0.01404394144
+resorption,omit_day9,rolipram@0.1,0.05393944091
+resorption,omit_day9,roflumilast@0.1,0.01362629964
+resorption,omit_day9,forskolin@25,0.02083891388
+acp5,omit_day9,rolipram@0.1,0.03412681248
+acp5,omit_day9,roflumilast@0.1,0.0348727902
+acp5,omit_day9,forskolin@25,0.06156698698
+v17,omit_oc_like,rolipram@0.1,0.02837721971
+v17,omit_oc_like,roflumilast@0.1,-0.008538897128
+v17,omit_oc_like,forskolin@25,0.1070442598
+direct,omit_oc_like,rolipram@0.1,0.04842393583
+direct,omit_oc_like,roflumilast@0.1,0.06953192753
+direct,omit_oc_like,forskolin@25,0.06054950236
+empirical,omit_oc_like,rolipram@0.1,0.1940262764
+empirical,omit_oc_like,roflumilast@0.1,0.1359538546
+empirical,omit_oc_like,forskolin@25,0.2363698097
+separate,omit_oc_like,rolipram@0.1,0.1983023099
+separate,omit_oc_like,roflumilast@0.1,0.1385399893
+separate,omit_oc_like,forskolin@25,0.2341765111
+whole_direct,omit_oc_like,rolipram@0.1,0.04553786924
+whole_direct,omit_oc_like,roflumilast@0.1,0.06799982494
+whole_direct,omit_oc_like,forskolin@25,0.05635325837
+whole_empirical,omit_oc_like,rolipram@0.1,0.04593742656
+whole_empirical,omit_oc_like,roflumilast@0.1,0.06822197741
+whole_empirical,omit_oc_like,forskolin@25,0.05664085984
+whole_separate,omit_oc_like,rolipram@0.1,0.04615656196
+whole_separate,omit_oc_like,roflumilast@0.1,0.06853399889
+whole_separate,omit_oc_like,forskolin@25,0.05668168032
+whole_v17,omit_oc_like,rolipram@0.1,0.02682813639
+whole_v17,omit_oc_like,roflumilast@0.1,-0.01508118492
+whole_v17,omit_oc_like,forskolin@25,0.003503796201
+conditional 750,omit_oc_like,rolipram@0.1,-0.06403469962
+conditional 750,omit_oc_like,roflumilast@0.1,-0.07074662685
+conditional 750,omit_oc_like,forskolin@25,-0.05738915362
+conditional 1500,omit_oc_like,rolipram@0.1,0.03979423812
+conditional 1500,omit_oc_like,roflumilast@0.1,0.05685848594
+conditional 1500,omit_oc_like,forskolin@25,0.05820666492
+separate 750,omit_oc_like,rolipram@0.1,0.04081440952
+separate 750,omit_oc_like,roflumilast@0.1,0.06505828033
+separate 750,omit_oc_like,forskolin@25,0.05112194747
+separate 1500,omit_oc_like,rolipram@0.1,0.04183631697
+separate 1500,omit_oc_like,roflumilast@0.1,0.06582202531
+separate 1500,omit_oc_like,forskolin@25,0.05216382265
+resorption,omit_oc_like,rolipram@0.1,0.09136400501
+resorption,omit_oc_like,roflumilast@0.1,0.05724498123
+resorption,omit_oc_like,forskolin@25,0.07515716646
+acp5,omit_oc_like,rolipram@0.1,0.04119396425
+acp5,omit_oc_like,roflumilast@0.1,0.06006312597
+acp5,omit_oc_like,forskolin@25,0.07532051129
+v17,omit_61,rolipram@0.1,0.0679724456
+v17,omit_61,roflumilast@0.1,0.002946838513
+v17,omit_61,forskolin@25,0.1261439129
+direct,omit_61,rolipram@0.1,0.04767920982
+direct,omit_61,roflumilast@0.1,0.05527329727
+direct,omit_61,forskolin@25,0.05258658714
+empirical,omit_61,rolipram@0.1,0.1001796053
+empirical,omit_61,roflumilast@0.1,0.1163790272
+empirical,omit_61,forskolin@25,0.09499869925
+separate,omit_61,rolipram@0.1,0.1026100585
+separate,omit_61,roflumilast@0.1,0.1183315506
+separate,omit_61,forskolin@25,0.09153827036
+whole_direct,omit_61,rolipram@0.1,-0.0006803701043
+whole_direct,omit_61,roflumilast@0.1,0.05098108407
+whole_direct,omit_61,forskolin@25,0.03183372555
+whole_empirical,omit_61,rolipram@0.1,-0.0004218606081
+whole_empirical,omit_61,roflumilast@0.1,0.05123558145
+whole_empirical,omit_61,forskolin@25,0.03206800005
+whole_separate,omit_61,rolipram@0.1,-0.0002532527183
+whole_separate,omit_61,roflumilast@0.1,0.05151483697
+whole_separate,omit_61,forskolin@25,0.03207859919
+whole_v17,omit_61,rolipram@0.1,0.0142117484
+whole_v17,omit_61,roflumilast@0.1,-0.03800587371
+whole_v17,omit_61,forskolin@25,-0.03011710452
+conditional 750,omit_61,rolipram@0.1,0.00577055747
+conditional 750,omit_61,roflumilast@0.1,-0.03702597714
+conditional 750,omit_61,forskolin@25,-0.01450071926
+conditional 1500,omit_61,rolipram@0.1,-0.003169979139
+conditional 1500,omit_61,roflumilast@0.1,0.03379844128
+conditional 1500,omit_61,forskolin@25,0.03124396932
+separate 750,omit_61,rolipram@0.1,-0.001616965967
+separate 750,omit_61,roflumilast@0.1,0.05078046468
+separate 750,omit_61,forskolin@25,0.03127643758
+separate 1500,omit_61,rolipram@0.1,-0.00119913895
+separate 1500,omit_61,roflumilast@0.1,0.05095228442
+separate 1500,omit_61,forskolin@25,0.03157869434
+resorption,omit_61,rolipram@0.1,0.0565641531
+resorption,omit_61,roflumilast@0.1,0.05315528872
+resorption,omit_61,forskolin@25,0.03450258433
+acp5,omit_61,rolipram@0.1,-0.0001022577105
+acp5,omit_61,roflumilast@0.1,0.06785695751
+acp5,omit_61,forskolin@25,0.07401095636
+v17,omit_127,rolipram@0.1,0.07698526687
+v17,omit_127,roflumilast@0.1,0.04111663205
+v17,omit_127,forskolin@25,0.1231646396
+direct,omit_127,rolipram@0.1,0.06753616851
+direct,omit_127,roflumilast@0.1,0.02746866018
+direct,omit_127,forskolin@25,0.04723471163
+empirical,omit_127,rolipram@0.1,0.07724558212
+empirical,omit_127,roflumilast@0.1,0.03779148287
+empirical,omit_127,forskolin@25,0.08268403788
+separate,omit_127,rolipram@0.1,0.08071066011
+separate,omit_127,roflumilast@0.1,0.04093684918
+separate,omit_127,forskolin@25,0.08075073793
+whole_direct,omit_127,rolipram@0.1,0.01429042161
+whole_direct,omit_127,roflumilast@0.1,0.01272982898
+whole_direct,omit_127,forskolin@25,0.02910521958
+whole_empirical,omit_127,rolipram@0.1,0.01451053296
+whole_empirical,omit_127,roflumilast@0.1,0.01317556698
+whole_empirical,omit_127,forskolin@25,0.02943732816
+whole_separate,omit_127,rolipram@0.1,0.01466219869
+whole_separate,omit_127,roflumilast@0.1,0.01333963161
+whole_separate,omit_127,forskolin@25,0.02947812719
+whole_v17,omit_127,rolipram@0.1,0.002720759837
+whole_v17,omit_127,roflumilast@0.1,0.01214890331
+whole_v17,omit_127,forskolin@25,-0.01094307229
+conditional 750,omit_127,rolipram@0.1,-0.004835988198
+conditional 750,omit_127,roflumilast@0.1,-0.004469779949
+conditional 750,omit_127,forskolin@25,-0.02019376454
+conditional 1500,omit_127,rolipram@0.1,0.01709212203
+conditional 1500,omit_127,roflumilast@0.1,0.01970039007
+conditional 1500,omit_127,forskolin@25,0.03327043511
+separate 750,omit_127,rolipram@0.1,0.01285145272
+separate 750,omit_127,roflumilast@0.1,0.009795749894
+separate 750,omit_127,forskolin@25,0.02702356569
+separate 1500,omit_127,rolipram@0.1,0.01345264185
+separate 1500,omit_127,roflumilast@0.1,0.01058939389
+separate 1500,omit_127,forskolin@25,0.02754927547
+resorption,omit_127,rolipram@0.1,0.05647615765
+resorption,omit_127,roflumilast@0.1,0.009207566469
+resorption,omit_127,forskolin@25,0.04488486839
+acp5,omit_127,rolipram@0.1,0.05011558131
+acp5,omit_127,roflumilast@0.1,0.02539383363
+acp5,omit_127,forskolin@25,0.06345512992
+v17,omit_293,rolipram@0.1,0.05644687051
+v17,omit_293,roflumilast@0.1,0.01208064916
+v17,omit_293,forskolin@25,0.1430362703
+direct,omit_293,rolipram@0.1,0.05284800647
+direct,omit_293,roflumilast@0.1,0.04485113075
+direct,omit_293,forskolin@25,0.05112500553
+empirical,omit_293,rolipram@0.1,0.1710851225
+empirical,omit_293,roflumilast@0.1,0.1052942611
+empirical,omit_293,forskolin@25,0.1312433747
+separate,omit_293,rolipram@0.1,0.1757155022
+separate,omit_293,roflumilast@0.1,0.1066572865
+separate,omit_293,forskolin@25,0.1279414336
+whole_direct,omit_293,rolipram@0.1,0.03359637225
+whole_direct,omit_293,roflumilast@0.1,0.06578701237
+whole_direct,omit_293,forskolin@25,0.02689473194
+whole_empirical,omit_293,rolipram@0.1,0.03381199423
+whole_empirical,omit_293,roflumilast@0.1,0.06601342382
+whole_empirical,omit_293,forskolin@25,0.02718198817
+whole_separate,omit_293,rolipram@0.1,0.03401581489
+whole_separate,omit_293,roflumilast@0.1,0.06627617212
+whole_separate,omit_293,forskolin@25,0.02720881492
+whole_v17,omit_293,rolipram@0.1,0.01768985444
+whole_v17,omit_293,roflumilast@0.1,-0.02046408611
+whole_v17,omit_293,forskolin@25,-0.003048022083
+conditional 750,omit_293,rolipram@0.1,-0.03934507478
+conditional 750,omit_293,roflumilast@0.1,-0.06482320195
+conditional 750,omit_293,forskolin@25,-0.01995927385
+conditional 1500,omit_293,rolipram@0.1,0.02681182222
+conditional 1500,omit_293,roflumilast@0.1,0.05399418703
+conditional 1500,omit_293,forskolin@25,0.03213857718
+separate 750,omit_293,rolipram@0.1,0.03050602047
+separate 750,omit_293,roflumilast@0.1,0.06325393919
+separate 750,omit_293,forskolin@25,0.02449100352
+separate 1500,omit_293,rolipram@0.1,0.0313236807
+separate 1500,omit_293,roflumilast@0.1,0.06388176111
+separate 1500,omit_293,forskolin@25,0.02512966331
+resorption,omit_293,rolipram@0.1,0.07889026485
+resorption,omit_293,roflumilast@0.1,0.02567482025
+resorption,omit_293,forskolin@25,0.04211139636
+acp5,omit_293,rolipram@0.1,0.05324342531
+acp5,omit_293,roflumilast@0.1,0.02995440585
+acp5,omit_293,forskolin@25,0.05182537336

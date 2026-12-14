@@ -1,0 +1,17 @@
+trial,sample,drug,bmd,comparison,no_effect,training_mean,class,hip_change,hip_class,chemistry,hip_chemistry,train_drugs,extrapolated,endpoint,layer
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.74519428,0.74370632,0.99961037,1.0240192,0.73680326,0.99277418,9,True,all,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.74519428,0.74370632,0.74868457,0.76354954,0.74050782,0.75618039,9,False,all,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.74519428,0.74370632,0.74285856,0.75751644,0.74012406,0.74859499,9,False,all,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.76599062,0.7854811,0.7362916,0.76034822,0.76655406,0.74227293,8,False,all,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.54420857,0.51933744,1.0275542,1.0793994,0.53739588,1.0424105,9,True,vertebral,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.54420857,0.51933744,0.53906716,0.53799574,0.52891096,0.5394388,9,False,vertebral,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.54420857,0.51933744,0.52974996,0.52796578,0.52959658,0.52862172,9,False,vertebral,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.58155701,0.58754392,0.53918888,0.54590549,0.5814829,0.54284632,8,False,vertebral,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.83277248,0.81430567,2.1914727,2.5669586,0.8238882,2.3178347,9,True,hip,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.83277248,0.81430567,0.84569054,0.90328885,0.79620962,0.85620819,9,False,hip,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.83277248,0.81430567,0.82420479,0.87814736,0.80017405,0.83239401,9,False,hip,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.86085759,0.86626262,0.70088318,0.72467849,0.85722583,0.71727037,8,False,hip,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.84269334,0.81997623,1.0460656,1.0074283,0.83022088,1.0253027,9,True,nonvertebral,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.84269334,0.81997623,0.84559663,0.8348968,0.83150199,0.84391986,9,False,nonvertebral,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.84269334,0.81997623,0.84074843,0.83066879,0.83069861,0.83741681,9,False,nonvertebral,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.85661067,0.84266594,0.82916417,0.82246173,0.84043866,0.81838714,8,False,nonvertebral,full

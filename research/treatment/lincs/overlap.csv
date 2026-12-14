@@ -1,0 +1,46 @@
+first,second,shared_parents,shared_interventions,both
+mean,structure,1,1,21 UNC0321 (trifluoroacetate salt)
+mean,structure3,1,1,50 Tenovin-6
+mean,rna3,0,0,
+mean,metadata,0,0,
+mean,rna,0,0,
+mean,mix,0,0,
+mean,plus_v17,0,0,
+mean,plus_empirical,0,0,
+mean,plus_separate,0,0,
+structure,structure3,1,1,46 GSKJ2 (sodium salt)
+structure,rna3,1,1,61 UNC1999
+structure,metadata,0,0,
+structure,rna,1,1,46 GSKJ2 (sodium salt)
+structure,mix,2,2,46 GSKJ2 (sodium salt)|74 Bromosporine
+structure,plus_v17,0,0,
+structure,plus_empirical,0,0,
+structure,plus_separate,0,0,
+structure3,rna3,0,0,
+structure3,metadata,1,1,32 Suramin (sodium salt)
+structure3,rna,1,1,46 GSKJ2 (sodium salt)
+structure3,mix,1,1,46 GSKJ2 (sodium salt)
+structure3,plus_v17,0,0,
+structure3,plus_empirical,1,1,49 Tenovin-1
+structure3,plus_separate,0,0,
+rna3,metadata,2,2,37 (+)-JQ1|63 MS-275
+rna3,rna,1,1,63 MS-275
+rna3,mix,1,1,63 MS-275
+rna3,plus_v17,1,1,68 Pyroxamide
+rna3,plus_empirical,0,0,
+rna3,plus_separate,0,0,
+metadata,rna,1,1,63 MS-275
+metadata,mix,1,1,63 MS-275
+metadata,plus_v17,0,0,
+metadata,plus_empirical,0,0,
+metadata,plus_separate,0,0,
+rna,mix,3,3,44 Daminozide|46 GSKJ2 (sodium salt)|63 MS-275
+rna,plus_v17,3,3,2 CAY10433|29 Delphinidin chloride|44 Daminozide
+rna,plus_empirical,0,0,
+rna,plus_separate,1,1,2 CAY10433
+mix,plus_v17,2,2,44 Daminozide|53 CAY10603
+mix,plus_empirical,0,0,
+mix,plus_separate,0,0,
+plus_v17,plus_empirical,0,0,
+plus_v17,plus_separate,1,1,2 CAY10433
+plus_empirical,plus_separate,4,4,15 Resveratol|28 Zebularine|36 Decitabine|42 Gemcitabine

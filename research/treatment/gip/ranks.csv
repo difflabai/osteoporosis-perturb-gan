@@ -1,0 +1,57 @@
+reference,drug,bisphosphonate,mean_cosine,rank,best_omission,worst_omission
+four_hour_GIP,pravastatin,False,0.0225619247,1,1,10
+four_hour_GIP,metformin,False,0.022529317,2,1,7
+four_hour_GIP,risedronic acid,True,0.0216856157,3,1,6
+four_hour_GIP,ibandronic acid,True,0.0195618194,4,3,12
+four_hour_GIP,raloxifene,False,0.0193531929,5,1,5
+four_hour_GIP,lodoxamide,False,0.0112261064,6,6,9
+four_hour_GIP,cromolyn,False,0.0111449096,7,5,9
+four_hour_GIP,losartan,False,0.0109922454,8,6,12
+four_hour_GIP,losartan carboxylic acid,False,0.00844612464,9,5,11
+four_hour_GIP,zoledronic acid,True,0.00798610903,10,4,12
+four_hour_GIP,pamidronic acid,True,0.0070897747,11,2,13
+four_hour_GIP,saracatinib,False,0.00497640565,12,3,14
+four_hour_GIP,acetaminophen,False,0.00446952422,13,9,14
+four_hour_GIP,alendronic acid,True,0.00178746522,14,10,14
+direct,losartan,False,0.100751486,1,,
+direct,losartan carboxylic acid,False,0.0945203911,2,,
+direct,raloxifene,False,0.0514164198,3,,
+direct,zoledronic acid,True,0.0506197538,4,,
+direct,risedronic acid,True,0.0505619194,5,,
+direct,lodoxamide,False,0.0498403139,6,,
+direct,pamidronic acid,True,0.0322240889,7,,
+direct,acetaminophen,False,0.027709575,8,,
+direct,ibandronic acid,True,0.0256732636,9,,
+direct,alendronic acid,True,0.0183967144,10,,
+direct,saracatinib,False,0.0059455366,11,,
+direct,cromolyn,False,0.00287059288,12,,
+direct,metformin,False,-0.0279899012,13,,
+direct,pravastatin,False,-0.0502783067,14,,
+empirical,losartan carboxylic acid,False,0.174647368,1,,
+empirical,risedronic acid,True,0.143503437,2,,
+empirical,losartan,False,0.143305036,3,,
+empirical,zoledronic acid,True,0.130599958,4,,
+empirical,saracatinib,False,0.126025849,5,,
+empirical,raloxifene,False,0.116448799,6,,
+empirical,acetaminophen,False,0.1138856,7,,
+empirical,lodoxamide,False,0.108727882,8,,
+empirical,pamidronic acid,True,0.108619262,9,,
+empirical,metformin,False,0.084848899,10,,
+empirical,ibandronic acid,True,0.0846766686,11,,
+empirical,cromolyn,False,0.0588536613,12,,
+empirical,alendronic acid,True,0.0461793448,13,,
+empirical,pravastatin,False,-0.00768799353,14,,
+v17,ibandronic acid,True,0.194653957,1,,
+v17,metformin,False,0.152253195,2,,
+v17,saracatinib,False,0.112785933,3,,
+v17,acetaminophen,False,0.103342571,4,,
+v17,risedronic acid,True,0.10009091,5,,
+v17,pamidronic acid,True,0.0897134776,6,,
+v17,pravastatin,False,0.084758847,7,,
+v17,zoledronic acid,True,0.0476768094,8,,
+v17,alendronic acid,True,0.0360697607,9,,
+v17,raloxifene,False,0.0333883809,10,,
+v17,losartan carboxylic acid,False,0.0195694064,11,,
+v17,losartan,False,0.0160140113,12,,
+v17,lodoxamide,False,0.00159365581,13,,
+v17,cromolyn,False,0.000149737498,14,,

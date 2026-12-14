@@ -1,0 +1,9 @@
+# Reduce fragility fractures while preserving bone quality
+
+**Focused comparison, 12 December 2026.** Does reducing osteoclast activity or changing mineral handling prevent fractures in people at high risk? Separate radiographic vertebral deformity, painful vertebral events, peripheral events and hip fractures. Record age, sex, prior fracture, baseline calcium and vitamin D care, renal or calcium effects, gastrointestinal symptoms and withdrawals.
+
+Study minodronic acid, eldecalcitol, alfacalcidol using exact names and verified synonyms. Check randomized Japanese fracture comparisons with a placebo or an active vitamin D analogue. Separate active and placebo controls, and verify the confidence level for primary results. Compare context to the previous zoledronate study without an indirect efficacy ranking.
+
+These examples were chosen from prior biological and study knowledge. Some outcomes are already known. This is a targeted retrospective review of interventions outside the [first patient panel](../trial_effects/README.md). It cannot supply new blinded validation. No agency decision is a criterion for inclusion. Use prior human experience from any region. Check active ingredients and complex formulations individually. Count benefits and harms at the level actually measured.
+
+Before reporting similarity from a network, verify structure, parent, target, direction and measurement coverage. Report missing representation or missing tissue exposure directly. A similar molecule cannot supply an outcome for a different material. Link to the studies and show absolute event differences where compatible units are available. Respect trial populations, statistical uncertainty and treatment history. Positive signals only justify the next decision in the population tested. None of this is an individual prescribing recommendation.

@@ -1,0 +1,5 @@
+# Do osteoclast profiles help identify a bone formation warning?
+
+Use all [eligible structures](../morphology/parents.csv), the original signaling-study treatment and the 3 µM prompt anchor. Fit on normalized alkaline phosphatase (ALP) from the first study only. A low prediction ranks first. Count a warning at ALP per DNA ≤70% in the separate laboratory. Keep the [missing responses, two-pixel intervals, 60% and 80% sensitivities and MTS checks](../lincs/PROTOCOL.md). Require at least five warnings among 20 readable compounds and lower mean absolute error than both chemistry baselines. A hit is a possible harm. The osteoclast model represents a different cell type. There is no inference here of fewer fractures.
+
+12 December 2026. Use the [shared cell-state experiment](https://github.com/difflabai/copd-perturb-gan/blob/fe8147b/research/treatment/cell_state/PROTOCOL.md), including all exclusion, comparison and advancement criteria. Prior outcomes have been examined. The specific representations and rankings are new. This is retrospective development.

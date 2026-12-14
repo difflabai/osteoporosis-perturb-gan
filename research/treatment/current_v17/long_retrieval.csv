@@ -1,0 +1,37 @@
+profile,seed,exposure,closest,correct,same_similarity,best_other,same_molecule
+day9,61,losartan carboxylic acid@0.001,losartan carboxylic acid@0.001,True,0.1889541563,0.09526329306,True
+day9,61,losartan carboxylic acid@0.007,losartan carboxylic acid@0.001,False,-0.2360419155,0.2344328698,True
+day9,61,losartan@0.001,losartan carboxylic acid@0.007,False,0.4386800594,0.5042747796,False
+day9,61,losartan@0.007,losartan carboxylic acid@0.007,False,-0.06622581788,0.1866627852,False
+day9,61,raloxifene@0.029,losartan carboxylic acid@0.001,False,-0.1937582743,0.1904574097,False
+day9,61,zoledronic acid@0.173,raloxifene@0.029,False,0.4352595324,0.4904499418,False
+day9,127,losartan carboxylic acid@0.001,losartan carboxylic acid@0.001,True,0.3090848346,0.1190753327,True
+day9,127,losartan carboxylic acid@0.007,losartan@0.001,False,-0.01048257216,0.3311243318,False
+day9,127,losartan@0.001,losartan@0.001,True,0.3838246071,0.3570547009,True
+day9,127,losartan@0.007,losartan@0.001,False,-0.09064518147,0.3667732395,True
+day9,127,raloxifene@0.029,zoledronic acid@0.173,False,0.006967107905,0.3736517906,False
+day9,127,zoledronic acid@0.173,zoledronic acid@0.173,True,0.3672785064,0.3285051187,True
+day9,293,losartan carboxylic acid@0.001,losartan carboxylic acid@0.001,True,0.1965454272,0.1652359261,True
+day9,293,losartan carboxylic acid@0.007,losartan@0.001,False,-0.1600477253,0.4920549662,False
+day9,293,losartan@0.001,losartan@0.001,True,0.3334867916,0.2885658908,True
+day9,293,losartan@0.007,losartan carboxylic acid@0.001,False,-0.1845377083,0.2725171564,False
+day9,293,raloxifene@0.029,zoledronic acid@0.173,False,-0.09893663616,0.4986817078,False
+day9,293,zoledronic acid@0.173,losartan@0.001,False,0.3353614755,0.359425623,False
+oc_like,61,losartan carboxylic acid@0.001,losartan@0.007,False,0.07319294364,0.1713307183,False
+oc_like,61,losartan carboxylic acid@0.007,losartan carboxylic acid@0.007,True,0.1517209805,0.05976891626,True
+oc_like,61,losartan@0.001,losartan@0.001,True,0.07029859938,0.02677758009,True
+oc_like,61,losartan@0.007,losartan carboxylic acid@0.007,False,-0.08145043883,0.1307549179,False
+oc_like,61,raloxifene@0.029,losartan carboxylic acid@0.007,False,-0.01914816802,0.2059589378,False
+oc_like,61,zoledronic acid@0.173,zoledronic acid@0.173,True,0.2309202582,0.1378843456,True
+oc_like,127,losartan carboxylic acid@0.001,losartan carboxylic acid@0.007,False,-0.1423271272,0.31722641,True
+oc_like,127,losartan carboxylic acid@0.007,losartan carboxylic acid@0.007,True,0.3111919199,0.2300519892,True
+oc_like,127,losartan@0.001,losartan@0.001,True,0.112785979,0.0401937424,True
+oc_like,127,losartan@0.007,losartan carboxylic acid@0.001,False,0.134249288,0.1648055237,False
+oc_like,127,raloxifene@0.029,zoledronic acid@0.173,False,-0.04857176797,0.2713036387,False
+oc_like,127,zoledronic acid@0.173,zoledronic acid@0.173,True,0.1920844127,0.1193901104,True
+oc_like,293,losartan carboxylic acid@0.001,losartan@0.007,False,0.07659734111,0.08643771568,False
+oc_like,293,losartan carboxylic acid@0.007,losartan carboxylic acid@0.007,True,0.3015493453,0.2975036513,True
+oc_like,293,losartan@0.001,losartan@0.001,True,0.06302988599,0.03381310322,True
+oc_like,293,losartan@0.007,losartan@0.007,True,0.1504261944,0.03381701464,True
+oc_like,293,raloxifene@0.029,losartan@0.007,False,-0.09319798716,0.1157103014,False
+oc_like,293,zoledronic acid@0.173,zoledronic acid@0.173,True,0.2800208278,0.2599373198,True

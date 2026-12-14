@@ -1,0 +1,85 @@
+profile,seed,exposure,closest,correct,same_similarity,best_other
+day9,61,acetaminophen@0.1,acetaminophen@0.1,True,0.328424990082,0.283590211436
+day9,61,alendronic acid@0.1,alendronic acid@0.1,True,0.677600469195,0.280647781851
+day9,61,cromolyn@0.1,cromolyn@0.1,True,0.377330143622,0.289145971983
+day9,61,ibandronic acid@0.1,metformin@0.1,False,0.192786627302,0.444128194192
+day9,61,lodoxamide@0.1,losartan carboxylic acid@0.1,False,0.094614332981,0.414712950711
+day9,61,losartan carboxylic acid@0.1,raloxifene@0.1,False,0.185573483559,0.331978067245
+day9,61,losartan@0.1,ibandronic acid@0.1,False,-0.0373033291333,0.289874592452
+day9,61,metformin@0.1,metformin@0.1,True,0.363971699079,0.263405591762
+day9,61,pamidronic acid@0.1,pamidronic acid@0.1,True,0.454675054893,0.243601055667
+day9,61,pravastatin@0.1,pravastatin@0.1,True,0.361279549739,0.320154171969
+day9,61,raloxifene@0.1,losartan@0.1,False,-0.218275850474,0.330675421315
+day9,61,risedronic acid@0.1,risedronic acid@0.1,True,0.714590373455,0.406927369506
+day9,61,saracatinib@0.1,saracatinib@0.1,True,0.372319713852,0.213140952616
+day9,61,zoledronic acid@0.1,pamidronic acid@0.1,False,0.0512012497228,0.440918119335
+day9,127,acetaminophen@0.1,zoledronic acid@0.1,False,0.285597975862,0.452041933038
+day9,127,alendronic acid@0.1,alendronic acid@0.1,True,0.657189853979,0.202727096252
+day9,127,cromolyn@0.1,cromolyn@0.1,True,0.452490742676,0.0777876440235
+day9,127,ibandronic acid@0.1,alendronic acid@0.1,False,0.355439012086,0.438744484747
+day9,127,lodoxamide@0.1,zoledronic acid@0.1,False,0.221677377688,0.314566911107
+day9,127,losartan carboxylic acid@0.1,zoledronic acid@0.1,False,0.240823219839,0.382478159753
+day9,127,losartan@0.1,losartan@0.1,True,0.336454445499,0.270410366776
+day9,127,metformin@0.1,metformin@0.1,True,0.546960508088,0.366128269477
+day9,127,pamidronic acid@0.1,acetaminophen@0.1,False,0.414568176841,0.420884294257
+day9,127,pravastatin@0.1,pravastatin@0.1,True,0.530960535997,0.410278873416
+day9,127,raloxifene@0.1,raloxifene@0.1,True,0.441139712429,0.266706602012
+day9,127,risedronic acid@0.1,risedronic acid@0.1,True,0.713919519036,0.195741245406
+day9,127,saracatinib@0.1,saracatinib@0.1,True,0.405283100242,0.219985165632
+day9,127,zoledronic acid@0.1,zoledronic acid@0.1,True,0.194950108335,0.166372046543
+day9,293,acetaminophen@0.1,pamidronic acid@0.1,False,0.201801690336,0.229373078635
+day9,293,alendronic acid@0.1,alendronic acid@0.1,True,0.600320081579,0.387839155609
+day9,293,cromolyn@0.1,lodoxamide@0.1,False,0.241108465517,0.427259580742
+day9,293,ibandronic acid@0.1,ibandronic acid@0.1,True,0.466143575301,0.261244082815
+day9,293,lodoxamide@0.1,metformin@0.1,False,0.0182416603688,0.319865160933
+day9,293,losartan carboxylic acid@0.1,lodoxamide@0.1,False,0.133400915007,0.307978353819
+day9,293,losartan@0.1,lodoxamide@0.1,False,0.0997993655166,0.283182555877
+day9,293,metformin@0.1,pravastatin@0.1,False,0.332962788281,0.365303277323
+day9,293,pamidronic acid@0.1,pamidronic acid@0.1,True,0.420294001624,0.370815336952
+day9,293,pravastatin@0.1,pravastatin@0.1,True,0.534822296199,0.442899526321
+day9,293,raloxifene@0.1,raloxifene@0.1,True,0.299866183159,0.256493013136
+day9,293,risedronic acid@0.1,risedronic acid@0.1,True,0.718077178637,0.149430801861
+day9,293,saracatinib@0.1,acetaminophen@0.1,False,0.321807487371,0.427661270399
+day9,293,zoledronic acid@0.1,lodoxamide@0.1,False,0.124209194847,0.480719095628
+oc_like,61,acetaminophen@0.1,acetaminophen@0.1,True,0.393050262976,0.369632812771
+oc_like,61,alendronic acid@0.1,acetaminophen@0.1,False,0.150645330861,0.365892559484
+oc_like,61,cromolyn@0.1,cromolyn@0.1,True,0.536102795645,0.246715473511
+oc_like,61,ibandronic acid@0.1,metformin@0.1,False,-0.191651472024,0.417114534584
+oc_like,61,lodoxamide@0.1,cromolyn@0.1,False,0.0971597206179,0.38241911873
+oc_like,61,losartan carboxylic acid@0.1,ibandronic acid@0.1,False,0.253489211675,0.439176157857
+oc_like,61,losartan@0.1,cromolyn@0.1,False,-0.0448189912684,0.427008988539
+oc_like,61,metformin@0.1,metformin@0.1,True,0.467330756777,0.456637697328
+oc_like,61,pamidronic acid@0.1,saracatinib@0.1,False,-0.0984483302526,0.359837024174
+oc_like,61,pravastatin@0.1,cromolyn@0.1,False,0.177829074669,0.26697385086
+oc_like,61,raloxifene@0.1,raloxifene@0.1,True,0.400296998925,0.357338149885
+oc_like,61,risedronic acid@0.1,risedronic acid@0.1,True,0.539223556019,0.395703771956
+oc_like,61,saracatinib@0.1,saracatinib@0.1,True,0.56529828799,0.428177751786
+oc_like,61,zoledronic acid@0.1,saracatinib@0.1,False,-0.15659355485,0.367137067967
+oc_like,127,acetaminophen@0.1,acetaminophen@0.1,True,0.546947725503,0.296408564819
+oc_like,127,alendronic acid@0.1,zoledronic acid@0.1,False,-0.0595876224364,0.38275989478
+oc_like,127,cromolyn@0.1,cromolyn@0.1,True,0.665271058518,0.396995278543
+oc_like,127,ibandronic acid@0.1,losartan carboxylic acid@0.1,False,0.122641084762,0.424510439874
+oc_like,127,lodoxamide@0.1,losartan@0.1,False,0.174760015235,0.249547613872
+oc_like,127,losartan carboxylic acid@0.1,losartan@0.1,False,0.331982093862,0.332751398124
+oc_like,127,losartan@0.1,lodoxamide@0.1,False,0.158649393007,0.276517393095
+oc_like,127,metformin@0.1,saracatinib@0.1,False,0.400052571409,0.409634451785
+oc_like,127,pamidronic acid@0.1,acetaminophen@0.1,False,-0.244082916453,0.356495201376
+oc_like,127,pravastatin@0.1,pravastatin@0.1,True,0.45067400148,0.306000021843
+oc_like,127,raloxifene@0.1,raloxifene@0.1,True,0.410927750197,0.252519652215
+oc_like,127,risedronic acid@0.1,risedronic acid@0.1,True,0.377163183299,0.2061081912
+oc_like,127,saracatinib@0.1,saracatinib@0.1,True,0.505623715721,0.485757383393
+oc_like,127,zoledronic acid@0.1,losartan carboxylic acid@0.1,False,-0.265429170045,0.418823181566
+oc_like,293,acetaminophen@0.1,alendronic acid@0.1,False,0.263072634922,0.438122829808
+oc_like,293,alendronic acid@0.1,cromolyn@0.1,False,0.109532271694,0.379913968684
+oc_like,293,cromolyn@0.1,cromolyn@0.1,True,0.437353261793,0.2754850039
+oc_like,293,ibandronic acid@0.1,cromolyn@0.1,False,-0.000888251291273,0.357879867591
+oc_like,293,lodoxamide@0.1,zoledronic acid@0.1,False,-0.1335794986,0.384290529166
+oc_like,293,losartan carboxylic acid@0.1,cromolyn@0.1,False,-0.0864305044939,0.339905286262
+oc_like,293,losartan@0.1,losartan carboxylic acid@0.1,False,0.172434543056,0.49799370262
+oc_like,293,metformin@0.1,metformin@0.1,True,0.587259147001,0.427132415187
+oc_like,293,pamidronic acid@0.1,metformin@0.1,False,0.225381852981,0.356082843622
+oc_like,293,pravastatin@0.1,pravastatin@0.1,True,0.375347370104,0.329168997712
+oc_like,293,raloxifene@0.1,lodoxamide@0.1,False,0.0724788719726,0.161955506039
+oc_like,293,risedronic acid@0.1,risedronic acid@0.1,True,0.339811792497,0.312954855678
+oc_like,293,saracatinib@0.1,raloxifene@0.1,False,0.364977525007,0.390459371092
+oc_like,293,zoledronic acid@0.1,pravastatin@0.1,False,-0.17905189326,0.307476362896

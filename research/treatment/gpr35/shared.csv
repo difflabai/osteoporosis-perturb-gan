@@ -1,0 +1,9 @@
+split,far,rule,rank,selected,key,name,score,cluster,records,median_or_bound,exact,endpoint,effect_for_rank
+dose,False,ridge,19,False,DRLFMBDRBRZALE,MELATONIN,5.52587559969,4,1,10000,False,miss,
+library,False,ridge,11,False,DRLFMBDRBRZALE,MELATONIN,5.52587559969,51,1,1.634,True,miss,1.634
+dose,False,ridge,61,False,FJMQJSUOOGOWBD,CHEMBL484929,5.0975590219,5,1,10000,False,miss,
+library,False,ridge,279,False,FJMQJSUOOGOWBD,CHEMBL484929,5.0975590219,68,1,61.47,True,hit,61.47
+dose,False,ridge,41,False,JFVYXJKGJMUGRG,CHEMBL300004,5.32661551498,6,1,10000,False,miss,
+library,False,ridge,68,False,JFVYXJKGJMUGRG,CHEMBL300004,5.32661551498,128,1,69.32,True,hit,69.32
+dose,False,ridge,51,False,QZAYGJVTTNCVMB,SEROTONIN HYDROCHLORIDE,5.2532880317,13,1,10000,False,miss,
+library,False,ridge,122,False,QZAYGJVTTNCVMB,SEROTONIN HYDROCHLORIDE,5.2532880317,265,1,3.713,True,miss,3.713

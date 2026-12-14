@@ -1,0 +1,121 @@
+{
+  "Training mean": [
+    "52 Anacardic Acid",
+    "19 Ellagic Acid",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "45 GSK-J1 (sodium salt)",
+    "69 N-Oxalylglycine"
+  ],
+  "Three chemical neighbors": [
+    "33 PFI-1",
+    "11 MI-2 (hydrochloride)",
+    "32 Suramin (sodium salt)",
+    "48 GSK-J5 (hydrochloride)",
+    "50 Tenovin-6"
+  ],
+  "Chemical kernel": [
+    "25 Phthalazinone pyrazole",
+    "73 GSK 343",
+    "61 UNC1999",
+    "74 Bromosporine",
+    "32 Suramin (sodium salt)"
+  ],
+  "Drug text": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "66 UNC0224",
+    "24 UNC0638",
+    "11 MI-2 (hydrochloride)"
+  ],
+  "Model before cell input": [
+    "74 Bromosporine",
+    "46 GSKJ2 (sodium salt)",
+    "83 Piceatannol",
+    "45 GSK-J1 (sodium salt)",
+    "78 2,4-DPD"
+  ],
+  "Reference input": [
+    "55 CBHA",
+    "67 Chidamide",
+    "17 4-iodo-SAHA",
+    "15 Resveratol",
+    "13 Suberohydroxamic Acid"
+  ],
+  "Measured case input": [
+    "17 4-iodo-SAHA",
+    "55 CBHA",
+    "3 M 344",
+    "13 Suberohydroxamic Acid",
+    "11 MI-2 (hydrochloride)"
+  ],
+  "Measured difference": [
+    "55 CBHA",
+    "17 4-iodo-SAHA",
+    "13 Suberohydroxamic Acid",
+    "20 Scriptaid",
+    "15 Resveratol"
+  ],
+  "Joint fit difference": [
+    "28 Zebularine",
+    "13 Suberohydroxamic Acid",
+    "22 (-)-Neplanocin A",
+    "47 GSK-J4 (hydrochloride)",
+    "42 Gemcitabine"
+  ],
+  "Separate fit difference": [
+    "55 CBHA",
+    "17 4-iodo-SAHA",
+    "13 Suberohydroxamic Acid",
+    "20 Scriptaid",
+    "68 Pyroxamide"
+  ],
+  "Structure and drug text": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "66 UNC0224",
+    "74 Bromosporine",
+    "21 UNC0321 (trifluoroacetate salt)"
+  ],
+  "Structure and model before cell input": [
+    "74 Bromosporine",
+    "25 Phthalazinone pyrazole",
+    "66 UNC0224",
+    "73 GSK 343",
+    "21 UNC0321 (trifluoroacetate salt)"
+  ],
+  "Structure and reference input": [
+    "61 UNC1999",
+    "73 GSK 343",
+    "74 Bromosporine",
+    "25 Phthalazinone pyrazole",
+    "67 Chidamide"
+  ],
+  "Structure and measured case input": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "11 MI-2 (hydrochloride)",
+    "3 M 344",
+    "17 4-iodo-SAHA"
+  ],
+  "Structure and measured difference": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "74 Bromosporine",
+    "25 Phthalazinone pyrazole",
+    "66 UNC0224"
+  ],
+  "Structure and joint fit difference": [
+    "48 GSK-J5 (hydrochloride)",
+    "61 UNC1999",
+    "71 AMI-1 (sodium salt)",
+    "74 Bromosporine",
+    "22 (-)-Neplanocin A"
+  ],
+  "Structure and separate fit difference": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "74 Bromosporine",
+    "25 Phthalazinone pyrazole",
+    "66 UNC0224"
+  ]
+}

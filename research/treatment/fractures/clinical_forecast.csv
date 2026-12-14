@@ -1,0 +1,47 @@
+trial,sample,drug,bmd,comparison,no_effect,training_mean,class,hip_change,hip_class,train_drugs,extrapolated,endpoint,layer
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.69823759,0.72774525,1.0978802,1.1169912,11,True,all,full
+Chesnut-2000,other,calcitonin,0.7,PBO,1,0.69823759,0.69823759,0.93352663,0.90629402,11,True,all,full
+Greenspan-2007,other,PTH 1-84,2.11,PBO,1,0.69823759,0.60755849,0.80153807,0.73116954,11,False,all,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.69823759,0.72774525,0.73592226,0.76309546,11,False,all,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.69823759,0.72774525,0.72800896,0.75527774,11,False,all,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.70915267,0.76162687,0.7029019,0.73649338,10,False,all,full
+Miller-2016,other,abaloparatide,4.25,PBO,1,0.69823759,0.60755849,0.63598447,0.58656118,11,False,all,full
+Riggs-1990,other,sodium fluoride,4.5,PBO,1,0.69823759,0.69823759,0.6190254,0.6128103,11,False,all,full
+ARCH,other,romosozumab to alendronate,3.7,ALN→ALN,1,0.69823759,0.69823759,0.67494783,0.66543179,11,False,all,full
+FRAME,other,romosozumab to denosumab,5.9,PBO→Dmab,1,0.69823759,0.69823759,0.53207816,0.53053673,11,True,all,full
+ACTIVExtend,update,abaloparatide to alendronate,4.3,sequential,1,0.69823759,0.69823759,0.63255589,0.6255621,11,False,all,full
+FRAME,update,romosozumab to denosumab,5.53,sequential,1,0.69823759,0.69823759,0.55379335,0.55114077,11,True,all,full
+ARCH,update,romosozumab to alendronate,3.81,sequential,1,0.69823759,0.69823759,0.66696872,0.65793674,11,False,all,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.48830962,0.50090988,1.1391301,1.1811237,11,True,vertebral,full
+Chesnut-2000,other,calcitonin,0.7,PBO,1,0.48830962,0.48830962,0.83511181,0.85486777,11,True,vertebral,full
+Greenspan-2007,other,PTH 1-84,2.11,PBO,1,0.48830962,0.41045245,0.62374296,0.61036982,11,False,vertebral,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.48830962,0.50090988,0.52965842,0.53628047,11,False,vertebral,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.48830962,0.50090988,0.51880876,0.52495771,11,False,vertebral,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.50938929,0.55721569,0.49493589,0.51131703,10,False,vertebral,full
+Miller-2016,other,abaloparatide,4.25,PBO,1,0.48830962,0.41045245,0.40054384,0.38660293,11,False,vertebral,full
+Riggs-1990,other,sodium fluoride,4.5,PBO,1,0.48830962,0.48830962,0.38034579,0.37995125,11,False,vertebral,full
+ARCH,other,romosozumab to alendronate,3.7,ALN→ALN,1,0.48830962,0.48830962,0.44883555,0.4506809,11,False,vertebral,full
+FRAME,other,romosozumab to denosumab,5.9,PBO→Dmab,1,0.48830962,0.48830962,0.2846679,0.28182573,11,True,vertebral,full
+ACTIVExtend,update,abaloparatide to alendronate,4.3,sequential,1,0.48830962,0.48830962,0.39642019,0.39651827,11,False,vertebral,full
+FRAME,update,romosozumab to denosumab,5.53,sequential,1,0.48830962,0.48830962,0.30732383,0.30497974,11,True,vertebral,full
+ARCH,update,romosozumab to alendronate,3.81,sequential,1,0.48830962,0.48830962,0.4387325,0.44022503,11,False,vertebral,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.78911936,0.79982119,1.8517202,2.0992137,11,True,hip,full
+Chesnut-2000,other,calcitonin,0.7,PBO,1,0.78911936,0.78911936,1.3640876,1.4800227,11,True,hip,full
+Greenspan-2007,other,PTH 1-84,2.11,PBO,1,0.78911936,0.73542794,1.0234653,1.1468429,11,False,hip,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.78911936,0.79982119,0.87129857,0.90384106,11,False,hip,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.78911936,0.79982119,0.85372525,0.88348897,11,False,hip,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.80598747,0.84373947,0.79225521,0.79583537,10,False,hip,full
+Miller-2016,other,abaloparatide,4.25,PBO,1,0.78911936,0.73542794,0.66177018,0.70443013,11,False,hip,full
+Riggs-1990,other,sodium fluoride,4.5,PBO,1,0.78911936,0.78911936,0.62890494,0.62289212,11,False,hip,full
+ARCH,other,romosozumab to alendronate,3.7,ALN→ALN,1,0.78911936,0.78911936,0.74024589,0.74737801,11,False,hip,full
+FRAME,other,romosozumab to denosumab,5.9,PBO→Dmab,1,0.78911936,0.78911936,0.47282536,0.45283475,11,True,hip,full
+Reginster-2001,other,tiludronic acid,-0.8,PBO,1,0.81854429,0.81206751,1.0583321,1.0266494,11,True,nonvertebral,full
+Chesnut-2000,other,calcitonin,0.7,PBO,1,0.81854429,0.81854429,0.96525217,0.9476239,11,True,nonvertebral,full
+Greenspan-2007,other,PTH 1-84,2.11,PBO,1,0.81854429,0.75279913,0.88523482,0.83512108,11,False,nonvertebral,full
+Watts-1990,other,etidronic acid,2.9,PBO,1,0.81854429,0.81206751,0.84333813,0.83457094,11,False,nonvertebral,full
+McCloskey-2004,other,clodronic acid,3,PBO,1,0.81854429,0.81206751,0.83817813,0.8299118,11,False,nonvertebral,full
+Reid-2018,other,zoledronic acid,3.3,PBO,1,0.82693349,0.83086465,0.8229476,0.81645783,10,False,nonvertebral,full
+Miller-2016,other,abaloparatide,4.25,PBO,1,0.81854429,0.75279913,0.77628052,0.74083105,11,False,nonvertebral,full
+Riggs-1990,other,sodium fluoride,4.5,PBO,1,0.81854429,0.81854429,0.76446069,0.76603005,11,False,nonvertebral,full
+ARCH,other,romosozumab to alendronate,3.7,ALN→ALN,1,0.81854429,0.81854429,0.80293141,0.80111779,11,False,nonvertebral,full
+FRAME,other,romosozumab to denosumab,5.9,PBO→Dmab,1,0.81854429,0.81854429,0.70151894,0.70828381,11,True,nonvertebral,full

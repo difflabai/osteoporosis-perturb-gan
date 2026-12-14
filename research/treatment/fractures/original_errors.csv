@@ -1,0 +1,15 @@
+trial,drug,bmd,extrapolated,measure,recorded,err_no_effect,err_training_mean,err_class,err_hip_change,err_hip_class,analysis,measure_of_effect,err_chemistry,err_hip_chemistry,err_v17,err_hip_v17,err_separate,err_hip_separate,err_direct,err_hip_direct,err_empirical,err_hip_empirical
+Chesnut-2000,calcitonin,0.7,True,counts,0.7324909,0.31130436,-0.40550124,-0.40550124,0.13111471,0.15449589,clinical,odds_ratio,,,,,,,,,,
+Greenspan-2007,PTH 1-84,2.11,False,counts,0.38402942,0.95703612,0.24023051,0.066540925,0.4850192,0.46334587,clinical,odds_ratio,,,,,,,,,,
+Watts-1990,etidronic acid,2.9,False,counts,0.44752018,0.80403364,0.08722803,0.11270456,0.16851067,0.18093565,clinical,odds_ratio,,,,,,,,,,
+McCloskey-2004,clodronic acid,3,False,rounded,0.47888245,0.73630012,0.019494514,0.044971047,0.08008018,0.09186255,clinical,odds_ratio,,,,,,,,,,
+Reid-2018,zoledronic acid,3.3,False,reported,0.45,0.7985077,0.12396495,0.21370482,0.095180656,0.12774223,clinical,odds_ratio,,,,,,,,,,
+Miller-2016,abaloparatide,4.25,False,counts,0.13236152,2.0222183,1.3054127,1.1317232,1.1072863,1.0718612,clinical,odds_ratio,,,,,,,,,,
+Riggs-1990,sodium fluoride,4.5,False,rounded,0.74781681,0.29059723,-0.42620838,-0.42620838,-0.67607723,-0.67711509,clinical,odds_ratio,,,,,,,,,,
+Greenspan-2007,PTH 1-84,2.11,False,counts,0.39,0.94160854,0.22480293,0.051113349,0.46959162,0.4479183,clinical,reported_rr,,,,,,,,,,
+McCloskey-2004,clodronic acid,3,False,rounded,0.54,0.61618614,-0.10061947,-0.075142935,-0.040033802,-0.028251433,clinical,reported_rr,,,,,,,,,,
+Miller-2016,abaloparatide,4.25,False,counts,0.14,1.9661129,1.2493072,1.0756177,1.0511808,1.0157557,clinical,reported_rr,,,,,,,,,,
+Watts-1990,etidronic acid,2.9,False,counts,0.44752018,0.80403364,0.19561093,0.1488322,0.18611852,0.184129,model,odds_ratio,0.16709846,0.1868077,-0.0052367923,0.13248034,0.070402322,0.17555211,0.069590183,0.17602558,0.06971636,0.17583557
+McCloskey-2004,clodronic acid,3,False,rounded,0.47888245,0.73630012,0.12787742,0.081098688,0.10094996,0.097576314,model,odds_ratio,0.10066039,0.098817934,0.026954288,0.074821206,0.048321859,0.09463618,0.047000091,0.09485621,0.046661459,0.094703881
+Reid-2018,zoledronic acid,3.3,False,reported,0.45,0.7985077,0.25646142,0.26670342,0.18081835,0.19319828,model,odds_ratio,0.25633398,0.18757868,0.30989694,0.23429174,0.21875243,0.17485365,0.2182096,0.174929,0.21841634,0.17493926
+McCloskey-2004,clodronic acid,3,False,rounded,0.54,0.61618614,0.0077634346,-0.039015294,-0.019164018,-0.022537669,model,reported_rr,-0.019453593,-0.021296049,-0.093159694,-0.045292776,-0.071792123,-0.025477802,-0.073113891,-0.025257772,-0.073452523,-0.025410101

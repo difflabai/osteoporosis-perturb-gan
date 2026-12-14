@@ -1,0 +1,46 @@
+{
+  "Separate ParticleGAN": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Joint ParticleGAN": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Measured change": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Empirical reconstruction": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Reference abundance": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Number of drugs": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Other indications": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Study enrollment": [
+    "CHEMBL924",
+    "CHEMBL481611"
+  ],
+  "Separate ParticleGAN with CellGemma": [
+    "CHEMBL924",
+    "CHEMBL923"
+  ],
+  "Joint ParticleGAN with CellGemma": [
+    "CHEMBL924",
+    "CHEMBL923"
+  ],
+  "Measured state with CellGemma": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ]
+}

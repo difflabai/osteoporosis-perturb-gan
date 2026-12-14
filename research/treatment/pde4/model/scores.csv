@@ -1,0 +1,1569 @@
+profile,seed_set,rule,key,score,genes
+day9,mean,direct,alendronate@10,0.07321464605,17517
+day9,mean,direct,apremilast@0.1,0.04913117348,17517
+day9,mean,direct,apremilast@1,0.02998725039,17517
+day9,mean,direct,apremilast@10,-0.0003430488688,17517
+day9,mean,direct,forskolin@25,0.06054950236,17517
+day9,mean,direct,roflumilast@0.1,0.06953192753,17517
+day9,mean,direct,rolipram@0.1,0.04842393583,17517
+day9,mean,direct,sulfasalazine@30,0.02465060007,17517
+day9,mean,empirical,alendronate@10,0.1169718106,310
+day9,mean,empirical,apremilast@0.1,0.1355869656,310
+day9,mean,empirical,apremilast@1,0.0369608061,310
+day9,mean,empirical,apremilast@10,-0.007652833902,310
+day9,mean,empirical,forskolin@25,0.2363698097,310
+day9,mean,empirical,roflumilast@0.1,0.1359538546,310
+day9,mean,empirical,rolipram@0.1,0.1940262764,310
+day9,mean,empirical,sulfasalazine@30,0.01936946091,310
+day9,mean,v17,alendronate@10,0.02247373025,310
+day9,mean,v17,apremilast@0.1,-0.01911322576,310
+day9,mean,v17,apremilast@1,0.05335956621,310
+day9,mean,v17,apremilast@10,0.05585910783,310
+day9,mean,v17,forskolin@25,0.1070442598,310
+day9,mean,v17,roflumilast@0.1,-0.008538897128,310
+day9,mean,v17,rolipram@0.1,0.02837721971,310
+day9,mean,v17,sulfasalazine@30,0.01747219359,310
+day9,mean,separate,alendronate@10,0.1165400529,310
+day9,mean,separate,apremilast@0.1,0.1369698638,310
+day9,mean,separate,apremilast@1,0.03452041035,310
+day9,mean,separate,apremilast@10,-0.01455527305,310
+day9,mean,separate,forskolin@25,0.2341765111,310
+day9,mean,separate,roflumilast@0.1,0.1385399893,310
+day9,mean,separate,rolipram@0.1,0.1983023099,310
+day9,mean,separate,sulfasalazine@30,0.01502105964,310
+day9,mean,whole_v17,alendronate@10,0.02222306947,17517
+day9,mean,whole_v17,apremilast@0.1,0.01203445669,17517
+day9,mean,whole_v17,apremilast@1,-0.0043619266,17517
+day9,mean,whole_v17,apremilast@10,0.007945022124,17517
+day9,mean,whole_v17,forskolin@25,0.003503796201,17517
+day9,mean,whole_v17,roflumilast@0.1,-0.01508118492,17517
+day9,mean,whole_v17,rolipram@0.1,0.02682813639,17517
+day9,mean,whole_v17,sulfasalazine@30,-0.008904882375,17517
+day9,mean,whole_separate,alendronate@10,0.07000666009,17517
+day9,mean,whole_separate,apremilast@0.1,0.04858852879,17517
+day9,mean,whole_separate,apremilast@1,0.03003002446,17517
+day9,mean,whole_separate,apremilast@10,0.0003850489856,17517
+day9,mean,whole_separate,forskolin@25,0.05668168032,17517
+day9,mean,whole_separate,roflumilast@0.1,0.06853399889,17517
+day9,mean,whole_separate,rolipram@0.1,0.04615656196,17517
+day9,mean,whole_separate,sulfasalazine@30,0.02609740966,17517
+day9,mean,whole_direct,alendronate@10,0.06920683329,17517
+day9,mean,whole_direct,apremilast@0.1,0.0479486922,17517
+day9,mean,whole_direct,apremilast@1,0.02956179176,17517
+day9,mean,whole_direct,apremilast@10,0.000155024007,17517
+day9,mean,whole_direct,forskolin@25,0.05635325837,17517
+day9,mean,whole_direct,roflumilast@0.1,0.06799982494,17517
+day9,mean,whole_direct,rolipram@0.1,0.04553786924,17517
+day9,mean,whole_direct,sulfasalazine@30,0.02569817475,17517
+day9,mean,whole_empirical,alendronate@10,0.06997061664,17517
+day9,mean,whole_empirical,apremilast@0.1,0.04835054227,17517
+day9,mean,whole_empirical,apremilast@1,0.02992271533,17517
+day9,mean,whole_empirical,apremilast@10,0.0003649911979,17517
+day9,mean,whole_empirical,forskolin@25,0.05664085984,17517
+day9,mean,whole_empirical,roflumilast@0.1,0.06822197741,17517
+day9,mean,whole_empirical,rolipram@0.1,0.04593742656,17517
+day9,mean,whole_empirical,sulfasalazine@30,0.0258936903,17517
+day9,mean,conditional 750,alendronate@10,-0.09247589597,17517
+day9,mean,conditional 750,apremilast@0.1,-0.06184413075,17517
+day9,mean,conditional 750,apremilast@1,-0.03096859291,17517
+day9,mean,conditional 750,apremilast@10,-0.004008678467,17517
+day9,mean,conditional 750,forskolin@25,-0.05738915362,17517
+day9,mean,conditional 750,roflumilast@0.1,-0.07074662685,17517
+day9,mean,conditional 750,rolipram@0.1,-0.06403469962,17517
+day9,mean,conditional 750,sulfasalazine@30,-0.02225368577,17517
+day9,mean,conditional 1500,alendronate@10,0.07068190103,17517
+day9,mean,conditional 1500,apremilast@0.1,0.04233397361,17517
+day9,mean,conditional 1500,apremilast@1,0.02117368342,17517
+day9,mean,conditional 1500,apremilast@10,-0.006897681415,17517
+day9,mean,conditional 1500,forskolin@25,0.05820666492,17517
+day9,mean,conditional 1500,roflumilast@0.1,0.05685848594,17517
+day9,mean,conditional 1500,rolipram@0.1,0.03979423812,17517
+day9,mean,conditional 1500,sulfasalazine@30,0.02896272558,17517
+day9,mean,separate 750,alendronate@10,0.06184831165,17517
+day9,mean,separate 750,apremilast@0.1,0.04502679457,17517
+day9,mean,separate 750,apremilast@1,0.02862469068,17517
+day9,mean,separate 750,apremilast@10,0.0009342113904,17517
+day9,mean,separate 750,forskolin@25,0.05112194747,17517
+day9,mean,separate 750,roflumilast@0.1,0.06505828033,17517
+day9,mean,separate 750,rolipram@0.1,0.04081440952,17517
+day9,mean,separate 750,sulfasalazine@30,0.02599755117,17517
+day9,mean,separate 1500,alendronate@10,0.06291739914,17517
+day9,mean,separate 1500,apremilast@0.1,0.04584806783,17517
+day9,mean,separate 1500,apremilast@1,0.02906742365,17517
+day9,mean,separate 1500,apremilast@10,0.00115372487,17517
+day9,mean,separate 1500,forskolin@25,0.05216382265,17517
+day9,mean,separate 1500,roflumilast@0.1,0.06582202531,17517
+day9,mean,separate 1500,rolipram@0.1,0.04183631697,17517
+day9,mean,separate 1500,sulfasalazine@30,0.02669065313,17517
+day9,mean,resorption,alendronate@10,0.0476521638,17517
+day9,mean,resorption,apremilast@0.1,0.05865991942,17517
+day9,mean,resorption,apremilast@1,0.01111487816,17517
+day9,mean,resorption,apremilast@10,0.005715165633,17517
+day9,mean,resorption,forskolin@25,0.07515716646,17517
+day9,mean,resorption,roflumilast@0.1,0.05724498123,17517
+day9,mean,resorption,rolipram@0.1,0.09136400501,17517
+day9,mean,resorption,sulfasalazine@30,0.007648214503,17517
+day9,mean,acp5,alendronate@10,-0.003765959341,17517
+day9,mean,acp5,apremilast@0.1,0.006495872446,17517
+day9,mean,acp5,apremilast@1,0.007503570346,17517
+day9,mean,acp5,apremilast@10,-0.0003883243141,17517
+day9,mean,acp5,forskolin@25,0.07532051129,17517
+day9,mean,acp5,roflumilast@0.1,0.06006312597,17517
+day9,mean,acp5,rolipram@0.1,0.04119396425,17517
+day9,mean,acp5,sulfasalazine@30,0.02223008145,17517
+day9,only_61,direct,alendronate@10,0.04221615014,17517
+day9,only_61,direct,apremilast@0.1,0.002205242315,17517
+day9,only_61,direct,apremilast@1,0.04474170836,17517
+day9,only_61,direct,apremilast@10,0.004095110618,17517
+day9,only_61,direct,forskolin@25,0.04547773824,17517
+day9,only_61,direct,roflumilast@0.1,0.02587275268,17517
+day9,only_61,direct,rolipram@0.1,0.05615772312,17517
+day9,only_61,direct,sulfasalazine@30,0.01494632524,17517
+day9,only_61,empirical,alendronate@10,0.0537269611,310
+day9,only_61,empirical,apremilast@0.1,0.001691716669,310
+day9,only_61,empirical,apremilast@1,0.09342868719,310
+day9,only_61,empirical,apremilast@10,-0.08232823716,310
+day9,only_61,empirical,forskolin@25,0.1741161565,310
+day9,only_61,empirical,roflumilast@0.1,0.03755292279,310
+day9,only_61,empirical,rolipram@0.1,0.1771117238,310
+day9,only_61,empirical,sulfasalazine@30,0.08148651029,310
+day9,only_61,v17,alendronate@10,0.06116409464,310
+day9,only_61,v17,apremilast@0.1,0.06550524151,310
+day9,only_61,v17,apremilast@1,0.07345653326,310
+day9,only_61,v17,apremilast@10,0.08291145983,310
+day9,only_61,v17,forskolin@25,0.09816631089,310
+day9,only_61,v17,roflumilast@0.1,0.05299357997,310
+day9,only_61,v17,rolipram@0.1,0.06446479725,310
+day9,only_61,v17,sulfasalazine@30,0.1085174603,310
+day9,only_61,separate,alendronate@10,0.05522195172,310
+day9,only_61,separate,apremilast@0.1,0.003609962368,310
+day9,only_61,separate,apremilast@1,0.09675163042,310
+day9,only_61,separate,apremilast@10,-0.08757897652,310
+day9,only_61,separate,forskolin@25,0.1774607016,310
+day9,only_61,separate,roflumilast@0.1,0.04197283735,310
+day9,only_61,separate,rolipram@0.1,0.1825220148,310
+day9,only_61,separate,sulfasalazine@30,0.08183093417,310
+day9,only_61,whole_v17,alendronate@10,0.02805494963,17517
+day9,only_61,whole_v17,apremilast@0.1,0.05685108649,17517
+day9,only_61,whole_v17,apremilast@1,0.03324186591,17517
+day9,only_61,whole_v17,apremilast@10,0.01387466523,17517
+day9,only_61,whole_v17,forskolin@25,0.02659079595,17517
+day9,only_61,whole_v17,roflumilast@0.1,0.03436711264,17517
+day9,only_61,whole_v17,rolipram@0.1,0.02186227724,17517
+day9,only_61,whole_v17,sulfasalazine@30,0.06172448621,17517
+day9,only_61,whole_separate,alendronate@10,0.03854895976,17517
+day9,only_61,whole_separate,apremilast@0.1,-0.001876248309,17517
+day9,only_61,whole_separate,apremilast@1,0.04197765782,17517
+day9,only_61,whole_separate,apremilast@10,0.004065360692,17517
+day9,only_61,whole_separate,forskolin@25,0.04233506365,17517
+day9,only_61,whole_separate,roflumilast@0.1,0.02295649956,17517
+day9,only_61,whole_separate,rolipram@0.1,0.05362590238,17517
+day9,only_61,whole_separate,sulfasalazine@30,0.01248039253,17517
+day9,only_61,whole_direct,alendronate@10,0.03789104574,17517
+day9,only_61,whole_direct,apremilast@0.1,-0.002356074708,17517
+day9,only_61,whole_direct,apremilast@1,0.04128992782,17517
+day9,only_61,whole_direct,apremilast@10,0.003711172937,17517
+day9,only_61,whole_direct,forskolin@25,0.04193185519,17517
+day9,only_61,whole_direct,roflumilast@0.1,0.0224415313,17517
+day9,only_61,whole_direct,rolipram@0.1,0.0532190785,17517
+day9,only_61,whole_direct,sulfasalazine@30,0.0121646742,17517
+day9,only_61,whole_empirical,alendronate@10,0.03842624881,17517
+day9,only_61,whole_empirical,apremilast@0.1,-0.002003037562,17517
+day9,only_61,whole_empirical,apremilast@1,0.04178669967,17517
+day9,only_61,whole_empirical,apremilast@10,0.003927484231,17517
+day9,only_61,whole_empirical,forskolin@25,0.04220086885,17517
+day9,only_61,whole_empirical,roflumilast@0.1,0.02278317171,17517
+day9,only_61,whole_empirical,rolipram@0.1,0.05344078735,17517
+day9,only_61,whole_empirical,sulfasalazine@30,0.01241199228,17517
+day9,only_61,conditional 750,alendronate@10,-0.0487831025,17517
+day9,only_61,conditional 750,apremilast@0.1,-0.007280959739,17517
+day9,only_61,conditional 750,apremilast@1,-0.05490423858,17517
+day9,only_61,conditional 750,apremilast@10,-0.006475970781,17517
+day9,only_61,conditional 750,forskolin@25,-0.05221248609,17517
+day9,only_61,conditional 750,roflumilast@0.1,-0.0295309068,17517
+day9,only_61,conditional 750,rolipram@0.1,-0.06666617825,17517
+day9,only_61,conditional 750,sulfasalazine@30,-0.03157018739,17517
+day9,only_61,conditional 1500,alendronate@10,0.04482095316,17517
+day9,only_61,conditional 1500,apremilast@0.1,0.008651928138,17517
+day9,only_61,conditional 1500,apremilast@1,0.04336517264,17517
+day9,only_61,conditional 1500,apremilast@10,-0.001990879228,17517
+day9,only_61,conditional 1500,forskolin@25,0.04296597825,17517
+day9,only_61,conditional 1500,roflumilast@0.1,0.03373996805,17517
+day9,only_61,conditional 1500,rolipram@0.1,0.05164538986,17517
+day9,only_61,conditional 1500,sulfasalazine@30,0.03286929632,17517
+day9,only_61,separate 750,alendronate@10,0.03186403128,17517
+day9,only_61,separate 750,apremilast@0.1,-0.00757947105,17517
+day9,only_61,separate 750,apremilast@1,0.03551123117,17517
+day9,only_61,separate 750,apremilast@10,0.003646210025,17517
+day9,only_61,separate 750,forskolin@25,0.03654707917,17517
+day9,only_61,separate 750,roflumilast@0.1,0.01723332839,17517
+day9,only_61,separate 750,rolipram@0.1,0.04779039017,17517
+day9,only_61,separate 750,sulfasalazine@30,0.006053200898,17517
+day9,only_61,separate 1500,alendronate@10,0.03298643728,17517
+day9,only_61,separate 1500,apremilast@0.1,-0.006391461352,17517
+day9,only_61,separate 1500,apremilast@1,0.03673582384,17517
+day9,only_61,separate 1500,apremilast@10,0.004060906438,17517
+day9,only_61,separate 1500,forskolin@25,0.037656203,17517
+day9,only_61,separate 1500,roflumilast@0.1,0.01843698537,17517
+day9,only_61,separate 1500,rolipram@0.1,0.04896990046,17517
+day9,only_61,separate 1500,sulfasalazine@30,0.007495852879,17517
+day9,only_61,resorption,alendronate@10,0.0411136409,17517
+day9,only_61,resorption,apremilast@0.1,0.013446974,17517
+day9,only_61,resorption,apremilast@1,0.04706184278,17517
+day9,only_61,resorption,apremilast@10,0.009794471775,17517
+day9,only_61,resorption,forskolin@25,0.06235658806,17517
+day9,only_61,resorption,roflumilast@0.1,0.02183258592,17517
+day9,only_61,resorption,rolipram@0.1,0.07020929011,17517
+day9,only_61,resorption,sulfasalazine@30,0.01955798327,17517
+day9,only_61,acp5,alendronate@10,-0.01803779202,17517
+day9,only_61,acp5,apremilast@0.1,0,17517
+day9,only_61,acp5,apremilast@1,0,17517
+day9,only_61,acp5,apremilast@10,0,17517
+day9,only_61,acp5,forskolin@25,6.164120674e-05,17517
+day9,only_61,acp5,roflumilast@0.1,0,17517
+day9,only_61,acp5,rolipram@0.1,0.06338894828,17517
+day9,only_61,acp5,sulfasalazine@30,0.002696147707,17517
+day9,only_127,direct,alendronate@10,0.004870692734,17517
+day9,only_127,direct,apremilast@0.1,0.03851577284,17517
+day9,only_127,direct,apremilast@1,0.01280447229,17517
+day9,only_127,direct,apremilast@10,0.002591615144,17517
+day9,only_127,direct,forskolin@25,0.01050962301,17517
+day9,only_127,direct,roflumilast@0.1,0.08133380399,17517
+day9,only_127,direct,rolipram@0.1,0.005946999987,17517
+day9,only_127,direct,sulfasalazine@30,0.03255612011,17517
+day9,only_127,empirical,alendronate@10,0.1180071424,310
+day9,only_127,empirical,apremilast@0.1,0.1841483496,310
+day9,only_127,empirical,apremilast@1,0.05286829549,310
+day9,only_127,empirical,apremilast@10,0.064106659,310
+day9,only_127,empirical,forskolin@25,0.1667936624,310
+day9,only_127,empirical,roflumilast@0.1,0.1796572079,310
+day9,only_127,empirical,rolipram@0.1,0.1736600945,310
+day9,only_127,empirical,sulfasalazine@30,0.09228770941,310
+day9,only_127,v17,alendronate@10,0.01188190184,310
+day9,only_127,v17,apremilast@0.1,-0.1193025107,310
+day9,only_127,v17,apremilast@1,0.05474813346,310
+day9,only_127,v17,apremilast@10,-0.005486369038,310
+day9,only_127,v17,forskolin@25,0.08014876163,310
+day9,only_127,v17,roflumilast@0.1,-0.03482802536,310
+day9,only_127,v17,rolipram@0.1,0.05339605422,310
+day9,only_127,v17,sulfasalazine@30,-0.03815247325,310
+day9,only_127,separate,alendronate@10,0.1147340316,310
+day9,only_127,separate,apremilast@0.1,0.186053782,310
+day9,only_127,separate,apremilast@1,0.05410330538,310
+day9,only_127,separate,apremilast@10,0.06196622815,310
+day9,only_127,separate,forskolin@25,0.1614450725,310
+day9,only_127,separate,roflumilast@0.1,0.1818559491,310
+day9,only_127,separate,rolipram@0.1,0.1777493076,310
+day9,only_127,separate,sulfasalazine@30,0.0895246114,310
+day9,only_127,whole_v17,alendronate@10,0.0341651796,17517
+day9,only_127,whole_v17,apremilast@0.1,-0.008364471893,17517
+day9,only_127,whole_v17,apremilast@1,0.01556141188,17517
+day9,only_127,whole_v17,apremilast@10,-0.00331239712,17517
+day9,only_127,whole_v17,forskolin@25,0.0133440211,17517
+day9,only_127,whole_v17,roflumilast@0.1,-0.04844779137,17517
+day9,only_127,whole_v17,rolipram@0.1,0.04331727637,17517
+day9,only_127,whole_v17,sulfasalazine@30,-0.05320114181,17517
+day9,only_127,whole_separate,alendronate@10,0.002441952045,17517
+day9,only_127,whole_separate,apremilast@0.1,0.04054847553,17517
+day9,only_127,whole_separate,apremilast@1,0.0123303733,17517
+day9,only_127,whole_separate,apremilast@10,0.003456862171,17517
+day9,only_127,whole_separate,forskolin@25,0.007190479596,17517
+day9,only_127,whole_separate,roflumilast@0.1,0.0832132467,17517
+day9,only_127,whole_separate,rolipram@0.1,0.004030684131,17517
+day9,only_127,whole_separate,sulfasalazine@30,0.03512852762,17517
+day9,only_127,whole_direct,alendronate@10,0.001756340737,17517
+day9,only_127,whole_direct,apremilast@0.1,0.04011299783,17517
+day9,only_127,whole_direct,apremilast@1,0.01173075618,17517
+day9,only_127,whole_direct,apremilast@10,0.00326323656,17517
+day9,only_127,whole_direct,forskolin@25,0.00691812729,17517
+day9,only_127,whole_direct,roflumilast@0.1,0.08275106998,17517
+day9,only_127,whole_direct,rolipram@0.1,0.003355187529,17517
+day9,only_127,whole_direct,sulfasalazine@30,0.03480067904,17517
+day9,only_127,whole_empirical,alendronate@10,0.002482975617,17517
+day9,only_127,whole_empirical,apremilast@0.1,0.0403719121,17517
+day9,only_127,whole_empirical,apremilast@1,0.01227570709,17517
+day9,only_127,whole_empirical,apremilast@10,0.003522704486,17517
+day9,only_127,whole_empirical,forskolin@25,0.007307588613,17517
+day9,only_127,whole_empirical,roflumilast@0.1,0.0828840626,17517
+day9,only_127,whole_empirical,rolipram@0.1,0.0038958438,17517
+day9,only_127,whole_empirical,sulfasalazine@30,0.03495187036,17517
+day9,only_127,conditional 750,alendronate@10,-0.01491852824,17517
+day9,only_127,conditional 750,apremilast@0.1,-0.05512709233,17517
+day9,only_127,conditional 750,apremilast@1,-0.01612486947,17517
+day9,only_127,conditional 750,apremilast@10,-0.00589006124,17517
+day9,only_127,conditional 750,forskolin@25,-0.004344386667,17517
+day9,only_127,conditional 750,roflumilast@0.1,-0.08542766866,17517
+day9,only_127,conditional 750,rolipram@0.1,-0.02232309682,17517
+day9,only_127,conditional 750,sulfasalazine@30,-0.01926310767,17517
+day9,only_127,conditional 1500,alendronate@10,0.009760001323,17517
+day9,only_127,conditional 1500,apremilast@0.1,0.02301472877,17517
+day9,only_127,conditional 1500,apremilast@1,0.01359936931,17517
+day9,only_127,conditional 1500,apremilast@10,0.001683143417,17517
+day9,only_127,conditional 1500,forskolin@25,0.0162120825,17517
+day9,only_127,conditional 1500,roflumilast@0.1,0.05382125745,17517
+day9,only_127,conditional 1500,rolipram@0.1,0.001473383575,17517
+day9,only_127,conditional 1500,sulfasalazine@30,0.0223173363,17517
+day9,only_127,separate 750,alendronate@10,-0.002559574443,17517
+day9,only_127,separate 750,apremilast@0.1,0.03954472072,17517
+day9,only_127,separate 750,apremilast@1,0.009144565148,17517
+day9,only_127,separate 750,apremilast@10,0.003983847101,17517
+day9,only_127,separate 750,forskolin@25,0.00335714277,17517
+day9,only_127,separate 750,roflumilast@0.1,0.08266324493,17517
+day9,only_127,separate 750,rolipram@0.1,0.0001726598429,17517
+day9,only_127,separate 750,sulfasalazine@30,0.03816851496,17517
+day9,only_127,separate 1500,alendronate@10,-0.002029770191,17517
+day9,only_127,separate 1500,apremilast@0.1,0.03958633254,17517
+day9,only_127,separate 1500,apremilast@1,0.009718214773,17517
+day9,only_127,separate 1500,apremilast@10,0.004119678068,17517
+day9,only_127,separate 1500,forskolin@25,0.003889539024,17517
+day9,only_127,separate 1500,roflumilast@0.1,0.082728121,17517
+day9,only_127,separate 1500,rolipram@0.1,0.0008406159682,17517
+day9,only_127,separate 1500,sulfasalazine@30,0.03812556743,17517
+day9,only_127,resorption,alendronate@10,0.05786970069,17517
+day9,only_127,resorption,apremilast@0.1,0.07029957433,17517
+day9,only_127,resorption,apremilast@1,0.004310062958,17517
+day9,only_127,resorption,apremilast@10,0.006818975691,17517
+day9,only_127,resorption,forskolin@25,0.03246692795,17517
+day9,only_127,resorption,roflumilast@0.1,0.1014511147,17517
+day9,only_127,resorption,rolipram@0.1,0.07470573242,17517
+day9,only_127,resorption,sulfasalazine@30,0.03333816041,17517
+day9,only_127,acp5,alendronate@10,-0.003653392766,17517
+day9,only_127,acp5,apremilast@0.1,0.002265790985,17517
+day9,only_127,acp5,apremilast@1,-0.001112977983,17517
+day9,only_127,acp5,apremilast@10,-0.0008642090505,17517
+day9,only_127,acp5,forskolin@25,0.05853536305,17517
+day9,only_127,acp5,roflumilast@0.1,0.1003213996,17517
+day9,only_127,acp5,rolipram@0.1,0.005715940274,17517
+day9,only_127,acp5,sulfasalazine@30,0.02864641055,17517
+day9,only_293,direct,alendronate@10,0.1063169288,17517
+day9,only_293,direct,apremilast@0.1,0.06115925437,17517
+day9,only_293,direct,apremilast@1,0.01499337142,17517
+day9,only_293,direct,apremilast@10,-0.006805699365,17517
+day9,only_293,direct,forskolin@25,0.06886004408,17517
+day9,only_293,direct,roflumilast@0.1,0.01671088771,17517
+day9,only_293,direct,rolipram@0.1,0.03478650902,17517
+day9,only_293,direct,sulfasalazine@30,-0.01742025212,17517
+day9,only_293,empirical,alendronate@10,0.09662168684,310
+day9,only_293,empirical,apremilast@0.1,0.0559415357,310
+day9,only_293,empirical,apremilast@1,-0.03317127212,310
+day9,only_293,empirical,apremilast@10,-0.006305173922,310
+day9,only_293,empirical,forskolin@25,0.09895742755,310
+day9,only_293,empirical,roflumilast@0.1,-0.00307646319,310
+day9,only_293,empirical,rolipram@0.1,0.04381652708,310
+day9,only_293,empirical,sulfasalazine@30,-0.1231619813,310
+day9,only_293,v17,alendronate@10,-0.01937364218,310
+day9,only_293,v17,apremilast@0.1,0.05828518014,310
+day9,only_293,v17,apremilast@1,0.0002916482741,310
+day9,only_293,v17,apremilast@10,0.05877655656,310
+day9,only_293,v17,forskolin@25,0.005842486928,310
+day9,only_293,v17,roflumilast@0.1,-0.02414685828,310
+day9,only_293,v17,rolipram@0.1,-0.09394994531,310
+day9,only_293,v17,sulfasalazine@30,-0.02052183622,310
+day9,only_293,separate,alendronate@10,0.09699011401,310
+day9,only_293,separate,apremilast@0.1,0.0544320938,310
+day9,only_293,separate,apremilast@1,-0.03927690249,310
+day9,only_293,separate,apremilast@10,-0.01516259644,310
+day9,only_293,separate,forskolin@25,0.09501679809,310
+day9,only_293,separate,roflumilast@0.1,-0.005441593497,310
+day9,only_293,separate,rolipram@0.1,0.04218904996,310
+day9,only_293,separate,sulfasalazine@30,-0.1278254136,310
+day9,only_293,whole_v17,alendronate@10,-0.01562669764,17517
+day9,only_293,whole_v17,apremilast@0.1,-0.03977474348,17517
+day9,only_293,whole_v17,apremilast@1,-0.02362248508,17517
+day9,only_293,whole_v17,apremilast@10,0.008381355826,17517
+day9,only_293,whole_v17,forskolin@25,-0.06487817616,17517
+day9,only_293,whole_v17,roflumilast@0.1,-0.02274946363,17517
+day9,only_293,whole_v17,rolipram@0.1,-0.02958494594,17517
+day9,only_293,whole_v17,sulfasalazine@30,-0.007107511285,17517
+day9,only_293,whole_separate,alendronate@10,0.1058896705,17517
+day9,only_293,whole_separate,apremilast@0.1,0.06298953741,17517
+day9,only_293,whole_separate,apremilast@1,0.01621358013,17517
+day9,only_293,whole_separate,apremilast@10,-0.006046316189,17517
+day9,only_293,whole_separate,forskolin@25,0.06908330547,17517
+day9,only_293,whole_separate,roflumilast@0.1,0.01556415828,17517
+day9,only_293,whole_separate,rolipram@0.1,0.03567675822,17517
+day9,only_293,whole_separate,sulfasalazine@30,-0.01519551072,17517
+day9,only_293,whole_direct,alendronate@10,0.1055316887,17517
+day9,only_293,whole_direct,apremilast@0.1,0.06272531941,17517
+day9,only_293,whole_direct,apremilast@1,0.01615036175,17517
+day9,only_293,whole_direct,apremilast@10,-0.006048835079,17517
+day9,only_293,whole_direct,forskolin@25,0.06936614238,17517
+day9,only_293,whole_direct,roflumilast@0.1,0.01574552217,17517
+day9,only_293,whole_direct,rolipram@0.1,0.03564575412,17517
+day9,only_293,whole_direct,sulfasalazine@30,-0.01518187495,17517
+day9,only_293,whole_empirical,alendronate@10,0.1059270922,17517
+day9,only_293,whole_empirical,apremilast@0.1,0.0628388685,17517
+day9,only_293,whole_empirical,apremilast@1,0.01617452322,17517
+day9,only_293,whole_empirical,apremilast@10,-0.00603425673,17517
+day9,only_293,whole_empirical,forskolin@25,0.06905447352,17517
+day9,only_293,whole_empirical,roflumilast@0.1,0.01553278163,17517
+day9,only_293,whole_empirical,rolipram@0.1,0.03556955539,17517
+day9,only_293,whole_empirical,sulfasalazine@30,-0.01529511479,17517
+day9,only_293,conditional 750,alendronate@10,-0.1322716848,17517
+day9,only_293,conditional 750,apremilast@0.1,-0.06272591255,17517
+day9,only_293,conditional 750,apremilast@1,-0.01119040173,17517
+day9,only_293,conditional 750,apremilast@10,0.002662998621,17517
+day9,only_293,conditional 750,forskolin@25,-0.05542448201,17517
+day9,only_293,conditional 750,roflumilast@0.1,-0.005404769289,17517
+day9,only_293,conditional 750,rolipram@0.1,-0.03621924997,17517
+day9,only_293,conditional 750,sulfasalazine@30,0.02123548385,17517
+day9,only_293,conditional 1500,alendronate@10,0.09308464996,17517
+day9,only_293,conditional 1500,apremilast@0.1,0.05597304576,17517
+day9,only_293,conditional 1500,apremilast@1,0.004499229257,17517
+day9,only_293,conditional 1500,apremilast@10,-0.01482479802,17517
+day9,only_293,conditional 1500,forskolin@25,0.058189311,17517
+day9,only_293,conditional 1500,roflumilast@0.1,0.01349959539,17517
+day9,only_293,conditional 1500,rolipram@0.1,0.02404730877,17517
+day9,only_293,conditional 1500,sulfasalazine@30,-0.01159826378,17517
+day9,only_293,separate 750,alendronate@10,0.1004530223,17517
+day9,only_293,separate 750,apremilast@0.1,0.06390164963,17517
+day9,only_293,separate 750,apremilast@1,0.01816092929,17517
+day9,only_293,separate 750,apremilast@10,-0.005007979541,17517
+day9,only_293,separate 750,forskolin@25,0.07053620728,17517
+day9,only_293,separate 750,roflumilast@0.1,0.01664818427,17517
+day9,only_293,separate 750,rolipram@0.1,0.0364513457,17517
+day9,only_293,separate 750,sulfasalazine@30,-0.01245819782,17517
+day9,only_293,separate 1500,alendronate@10,0.1009666276,17517
+day9,only_293,separate 1500,apremilast@0.1,0.06409642934,17517
+day9,only_293,separate 1500,apremilast@1,0.01801801406,17517
+day9,only_293,separate 1500,apremilast@10,-0.005024436232,17517
+day9,only_293,separate 1500,forskolin@25,0.0705044145,17517
+day9,only_293,separate 1500,roflumilast@0.1,0.01662664403,17517
+day9,only_293,separate 1500,rolipram@0.1,0.03630167007,17517
+day9,only_293,separate 1500,sulfasalazine@30,-0.01255035566,17517
+day9,only_293,resorption,alendronate@10,0.003943234181,17517
+day9,only_293,resorption,apremilast@0.1,0.02855685287,17517
+day9,only_293,resorption,apremilast@1,-0.004853539297,17517
+day9,only_293,resorption,apremilast@10,-0.002749500766,17517
+day9,only_293,resorption,forskolin@25,0.04305927516,17517
+day9,only_293,resorption,roflumilast@0.1,-0.05478323184,17517
+day9,only_293,resorption,rolipram@0.1,0.02711892088,17517
+day9,only_293,resorption,sulfasalazine@30,-0.06807476556,17517
+day9,only_293,acp5,alendronate@10,0.0174456944,17517
+day9,only_293,acp5,apremilast@0.1,0.01194269073,17517
+day9,only_293,acp5,apremilast@1,0.009532649307,17517
+day9,only_293,acp5,apremilast@10,0,17517
+day9,only_293,acp5,forskolin@25,0.1301341737,17517
+day9,only_293,acp5,roflumilast@0.1,0,17517
+day9,only_293,acp5,rolipram@0.1,-0.0003797892463,17517
+day9,only_293,acp5,sulfasalazine@30,0,17517
+day9,omit_61,direct,alendronate@10,0.07398840362,17517
+day9,omit_61,direct,apremilast@0.1,0.06260548778,17517
+day9,omit_61,direct,apremilast@1,0.01760360508,17517
+day9,omit_61,direct,apremilast@10,-0.002597527342,17517
+day9,omit_61,direct,forskolin@25,0.04616192051,17517
+day9,omit_61,direct,roflumilast@0.1,0.08042258772,17517
+day9,omit_61,direct,rolipram@0.1,0.02154713356,17517
+day9,omit_61,direct,sulfasalazine@30,0.0196787451,17517
+day9,omit_61,empirical,alendronate@10,0.1336942484,310
+day9,omit_61,empirical,apremilast@0.1,0.161599104,310
+day9,omit_61,empirical,apremilast@1,-0.0007083687328,310
+day9,omit_61,empirical,apremilast@10,0.03088127794,310
+day9,omit_61,empirical,forskolin@25,0.1885039163,310
+day9,omit_61,empirical,roflumilast@0.1,0.1571033684,310
+day9,omit_61,empirical,rolipram@0.1,0.1534976809,310
+day9,omit_61,empirical,sulfasalazine@30,-0.0240638804,310
+day9,omit_61,v17,alendronate@10,-0.006875545219,310
+day9,omit_61,v17,apremilast@0.1,-0.05778932625,310
+day9,omit_61,v17,apremilast@1,0.02807541563,310
+day9,omit_61,v17,apremilast@10,0.03247948013,310
+day9,omit_61,v17,forskolin@25,0.06694725311,310
+day9,omit_61,v17,roflumilast@0.1,-0.04198172677,310
+day9,omit_61,v17,rolipram@0.1,-0.004145445723,310
+day9,omit_61,v17,sulfasalazine@30,-0.04188427539,310
+day9,omit_61,separate,alendronate@10,0.1321162675,310
+day9,omit_61,separate,apremilast@0.1,0.1622350099,310
+day9,omit_61,separate,apremilast@1,-0.005158019446,310
+day9,omit_61,separate,apremilast@10,0.02438137273,310
+day9,omit_61,separate,forskolin@25,0.1820243336,310
+day9,omit_61,separate,roflumilast@0.1,0.1579418932,310
+day9,omit_61,separate,rolipram@0.1,0.1558411555,310
+day9,omit_61,separate,sulfasalazine@30,-0.02940248353,310
+day9,omit_61,whole_v17,alendronate@10,0.009657541948,17517
+day9,omit_61,whole_v17,apremilast@0.1,-0.02890955904,17517
+day9,omit_61,whole_v17,apremilast@1,-0.0143819624,17517
+day9,omit_61,whole_v17,apremilast@10,0.003127829309,17517
+day9,omit_61,whole_v17,forskolin@25,-0.02383536184,17517
+day9,omit_61,whole_v17,roflumilast@0.1,-0.05375665876,17517
+day9,omit_61,whole_v17,rolipram@0.1,0.02020766137,17517
+day9,omit_61,whole_v17,sulfasalazine@30,-0.04864209522,17517
+day9,omit_61,whole_separate,alendronate@10,0.07227292454,17517
+day9,omit_61,whole_separate,apremilast@0.1,0.06510178381,17517
+day9,omit_61,whole_separate,apremilast@1,0.01846970329,17517
+day9,omit_61,whole_separate,apremilast@10,-0.0016282767,17517
+day9,omit_61,whole_separate,forskolin@25,0.04347603954,17517
+day9,omit_61,whole_separate,roflumilast@0.1,0.08157994804,17517
+day9,omit_61,whole_separate,rolipram@0.1,0.02045090182,17517
+day9,omit_61,whole_separate,sulfasalazine@30,0.02290235317,17517
+day9,omit_61,whole_direct,alendronate@10,0.07162987006,17517
+day9,omit_61,whole_direct,apremilast@0.1,0.06464091398,17517
+day9,omit_61,whole_direct,apremilast@1,0.01819159668,17517
+day9,omit_61,whole_direct,apremilast@10,-0.001743758108,17517
+day9,omit_61,whole_direct,forskolin@25,0.04339883592,17517
+day9,omit_61,whole_direct,roflumilast@0.1,0.08124931895,17517
+day9,omit_61,whole_direct,rolipram@0.1,0.01989785607,17517
+day9,omit_61,whole_direct,sulfasalazine@30,0.02262921347,17517
+day9,omit_61,whole_empirical,alendronate@10,0.07232210628,17517
+day9,omit_61,whole_empirical,apremilast@0.1,0.0648897566,17517
+day9,omit_61,whole_empirical,apremilast@1,0.01841588359,17517
+day9,omit_61,whole_empirical,apremilast@10,-0.001582220746,17517
+day9,omit_61,whole_empirical,forskolin@25,0.04355946222,17517
+day9,omit_61,whole_empirical,roflumilast@0.1,0.08127103351,17517
+day9,omit_61,whole_empirical,rolipram@0.1,0.0202916912,17517
+day9,omit_61,whole_empirical,sulfasalazine@30,0.02270561655,17517
+day9,omit_61,conditional 750,alendronate@10,-0.09726557472,17517
+day9,omit_61,conditional 750,apremilast@0.1,-0.07526526089,17517
+day9,omit_61,conditional 750,apremilast@1,-0.01559286431,17517
+day9,omit_61,conditional 750,apremilast@10,-0.001853306713,17517
+day9,omit_61,conditional 750,forskolin@25,-0.03367564019,17517
+day9,omit_61,conditional 750,roflumilast@0.1,-0.07891533569,17517
+day9,omit_61,conditional 750,rolipram@0.1,-0.03528378352,17517
+day9,omit_61,conditional 750,sulfasalazine@30,-0.006579900283,17517
+day9,omit_61,conditional 1500,alendronate@10,0.06801465629,17517
+day9,omit_61,conditional 1500,apremilast@0.1,0.04863915305,17517
+day9,omit_61,conditional 1500,apremilast@1,0.008928361052,17517
+day9,omit_61,conditional 1500,apremilast@10,-0.007990037277,17517
+day9,omit_61,conditional 1500,forskolin@25,0.04520783988,17517
+day9,omit_61,conditional 1500,roflumilast@0.1,0.05433481441,17517
+day9,omit_61,conditional 1500,rolipram@0.1,0.01279413255,17517
+day9,omit_61,conditional 1500,sulfasalazine@30,0.01364896379,17517
+day9,omit_61,separate 750,alendronate@10,0.06569193275,17517
+day9,omit_61,separate 750,apremilast@0.1,0.06491874956,17517
+day9,omit_61,separate 750,apremilast@1,0.01894421904,17517
+day9,omit_61,separate 750,apremilast@10,-0.0006891196678,17517
+day9,omit_61,separate 750,forskolin@25,0.04102096533,17517
+day9,omit_61,separate 750,roflumilast@0.1,0.08158354095,17517
+day9,omit_61,separate 750,rolipram@0.1,0.01775212002,17517
+day9,omit_61,separate 750,sulfasalazine@30,0.02676203872,17517
+day9,omit_61,separate 1500,alendronate@10,0.06634737767,17517
+day9,omit_61,separate 1500,apremilast@0.1,0.06506078193,17517
+day9,omit_61,separate 1500,apremilast@1,0.01903638262,17517
+day9,omit_61,separate 1500,apremilast@10,-0.0006191475525,17517
+day9,omit_61,separate 1500,forskolin@25,0.04145396059,17517
+day9,omit_61,separate 1500,roflumilast@0.1,0.08163174336,17517
+day9,omit_61,separate 1500,rolipram@0.1,0.01821184855,17517
+day9,omit_61,separate 1500,sulfasalazine@30,0.02668272668,17517
+day9,omit_61,resorption,alendronate@10,0.03670246754,17517
+day9,omit_61,resorption,apremilast@0.1,0.06625073047,17517
+day9,omit_61,resorption,apremilast@1,-0.002539151617,17517
+day9,omit_61,resorption,apremilast@10,0.002347604023,17517
+day9,omit_61,resorption,forskolin@25,0.0507631968,17517
+day9,omit_61,resorption,roflumilast@0.1,0.0657281245,17517
+day9,omit_61,resorption,rolipram@0.1,0.07261130827,17517
+day9,omit_61,resorption,sulfasalazine@30,-0.003126636221,17517
+day9,omit_61,acp5,alendronate@10,0.009519848905,17517
+day9,omit_61,acp5,apremilast@0.1,0.008506465811,17517
+day9,omit_61,acp5,apremilast@1,0.007734332094,17517
+day9,omit_61,acp5,apremilast@10,-0.00050861752,17517
+day9,omit_61,acp5,forskolin@25,0.1199418844,17517
+day9,omit_61,acp5,roflumilast@0.1,0.08977101306,17517
+day9,omit_61,acp5,rolipram@0.1,0.004369476111,17517
+day9,omit_61,acp5,sulfasalazine@30,0.02441820298,17517
+day9,omit_127,direct,alendronate@10,0.08988341512,17517
+day9,omit_127,direct,apremilast@0.1,0.03773680577,17517
+day9,omit_127,direct,apremilast@1,0.0298072332,17517
+day9,omit_127,direct,apremilast@10,-0.002126371798,17517
+day9,omit_127,direct,forskolin@25,0.06878325841,17517
+day9,omit_127,direct,roflumilast@0.1,0.02949017258,17517
+day9,omit_127,direct,rolipram@0.1,0.06276606851,17517
+day9,omit_127,direct,sulfasalazine@30,0.001483327859,17517
+day9,omit_127,empirical,alendronate@10,0.09422544677,310
+day9,omit_127,empirical,apremilast@0.1,0.03839275318,310
+day9,omit_127,empirical,apremilast@1,0.0181956724,310
+day9,omit_127,empirical,apremilast@10,-0.04808748454,310
+day9,omit_127,empirical,forskolin@25,0.1920575074,310
+day9,omit_127,empirical,roflumilast@0.1,0.02592182448,310
+day9,omit_127,empirical,rolipram@0.1,0.1601268092,310
+day9,omit_127,empirical,sulfasalazine@30,-0.04588878791,310
+day9,omit_127,v17,alendronate@10,0.0236971462,310
+day9,omit_127,v17,apremilast@0.1,0.08547356592,310
+day9,omit_127,v17,apremilast@1,0.03823932789,310
+day9,omit_127,v17,apremilast@10,0.08237519586,310
+day9,omit_127,v17,forskolin@25,0.08380957751,310
+day9,omit_127,v17,roflumilast@0.1,0.02483090954,310
+day9,omit_127,v17,rolipram@0.1,-0.0004953360633,310
+day9,omit_127,v17,sulfasalazine@30,0.0515667716,310
+day9,omit_127,separate,alendronate@10,0.09534855664,310
+day9,omit_127,separate,apremilast@0.1,0.03875781142,310
+day9,omit_127,separate,apremilast@1,0.01437248223,310
+day9,omit_127,separate,apremilast@10,-0.05662933581,310
+day9,omit_127,separate,forskolin@25,0.1928847379,310
+day9,omit_127,separate,roflumilast@0.1,0.02778451543,310
+day9,omit_127,separate,rolipram@0.1,0.1634319438,310
+day9,omit_127,separate,sulfasalazine@30,-0.04933586438,310
+day9,omit_127,whole_v17,alendronate@10,0.01105556215,17517
+day9,omit_127,whole_v17,apremilast@0.1,0.02205946501,17517
+day9,omit_127,whole_v17,apremilast@1,-0.01176416827,17517
+day9,omit_127,whole_v17,apremilast@10,0.01330551207,17517
+day9,omit_127,whole_v17,forskolin@25,-0.004477252299,17517
+day9,omit_127,whole_v17,roflumilast@0.1,0.01970772862,17517
+day9,omit_127,whole_v17,rolipram@0.1,0.004915541784,17517
+day9,omit_127,whole_v17,sulfasalazine@30,0.04401767758,17517
+day9,omit_127,whole_separate,alendronate@10,0.08704484457,17517
+day9,omit_127,whole_separate,apremilast@0.1,0.03555004939,17517
+day9,omit_127,whole_separate,apremilast@1,0.03005966198,17517
+day9,omit_127,whole_separate,apremilast@10,-0.001647790689,17517
+day9,omit_127,whole_separate,forskolin@25,0.06614780179,17517
+day9,omit_127,whole_separate,roflumilast@0.1,0.02648527484,17517
+day9,omit_127,whole_separate,rolipram@0.1,0.06104905972,17517
+day9,omit_127,whole_separate,sulfasalazine@30,0.0008590857324,17517
+day9,omit_127,whole_direct,alendronate@10,0.08637687116,17517
+day9,omit_127,whole_direct,apremilast@0.1,0.0350109963,17517
+day9,omit_127,whole_direct,apremilast@1,0.02976463879,17517
+day9,omit_127,whole_direct,apremilast@10,-0.00184951707,17517
+day9,omit_127,whole_direct,forskolin@25,0.06591772585,17517
+day9,omit_127,whole_direct,roflumilast@0.1,0.02612088591,17517
+day9,omit_127,whole_direct,rolipram@0.1,0.06069438719,17517
+day9,omit_127,whole_direct,sulfasalazine@30,0.0006206590248,17517
+day9,omit_127,whole_empirical,alendronate@10,0.08697903898,17517
+day9,omit_127,whole_empirical,apremilast@0.1,0.03536005328,17517
+day9,omit_127,whole_empirical,apremilast@1,0.02995676818,17517
+day9,omit_127,whole_empirical,apremilast@10,-0.001717811036,17517
+day9,omit_127,whole_empirical,forskolin@25,0.06601895667,17517
+day9,omit_127,whole_empirical,roflumilast@0.1,0.0263226059,17517
+day9,omit_127,whole_empirical,rolipram@0.1,0.06084554014,17517
+day9,omit_127,whole_empirical,sulfasalazine@30,0.0007474906922,17517
+day9,omit_127,conditional 750,alendronate@10,-0.1091778474,17517
+day9,omit_127,conditional 750,apremilast@0.1,-0.04271655471,17517
+day9,omit_127,conditional 750,apremilast@1,-0.02954573205,17517
+day9,omit_127,conditional 750,apremilast@10,-0.001921102554,17517
+day9,omit_127,conditional 750,forskolin@25,-0.0689230312,17517
+day9,omit_127,conditional 750,roflumilast@0.1,-0.02774040974,17517
+day9,omit_127,conditional 750,rolipram@0.1,-0.07221342175,17517
+day9,omit_127,conditional 750,sulfasalazine@30,-0.0122272857,17517
+day9,omit_127,conditional 1500,alendronate@10,0.08426314272,17517
+day9,omit_127,conditional 1500,apremilast@0.1,0.03984069233,17517
+day9,omit_127,conditional 1500,apremilast@1,0.01910322955,17517
+day9,omit_127,conditional 1500,apremilast@10,-0.01079568588,17517
+day9,omit_127,conditional 1500,forskolin@25,0.06206495649,17517
+day9,omit_127,conditional 1500,roflumilast@0.1,0.03486617858,17517
+day9,omit_127,conditional 1500,rolipram@0.1,0.05412727752,17517
+day9,omit_127,conditional 1500,sulfasalazine@30,0.01887360535,17517
+day9,omit_127,separate 750,alendronate@10,0.0792426059,17517
+day9,omit_127,separate 750,apremilast@0.1,0.03152658647,17517
+day9,omit_127,separate 750,apremilast@1,0.0297651523,17517
+day9,omit_127,separate 750,apremilast@10,-0.001207208257,17517
+day9,omit_127,separate 750,forskolin@25,0.06173680728,17517
+day9,omit_127,separate 750,roflumilast@0.1,0.02203215887,17517
+day9,omit_127,separate 750,rolipram@0.1,0.05651346901,17517
+day9,omit_127,separate 750,sulfasalazine@30,-0.002557070786,17517
+day9,omit_127,separate 1500,alendronate@10,0.08032738415,17517
+day9,omit_127,separate 1500,apremilast@0.1,0.03259101823,17517
+day9,omit_127,separate 1500,apremilast@1,0.0300412576,17517
+day9,omit_127,separate 1500,apremilast@10,-0.0009836789131,17517
+day9,omit_127,separate 1500,forskolin@25,0.06268690203,17517
+day9,omit_127,separate 1500,roflumilast@0.1,0.02305810876,17517
+day9,omit_127,separate 1500,rolipram@0.1,0.0574333489,17517
+day9,omit_127,separate 1500,sulfasalazine@30,-0.001485043173,17517
+day9,omit_127,resorption,alendronate@10,0.03134604135,17517
+day9,omit_127,resorption,apremilast@0.1,0.02754843841,17517
+day9,omit_127,resorption,apremilast@1,0.01123401852,17517
+day9,omit_127,resorption,apremilast@10,0.003739317203,17517
+day9,omit_127,resorption,forskolin@25,0.07247986279,17517
+day9,omit_127,resorption,roflumilast@0.1,-0.004945757208,17517
+day9,omit_127,resorption,rolipram@0.1,0.07106133368,17517
+day9,omit_127,resorption,sulfasalazine@30,-0.02452253418,17517
+day9,omit_127,acp5,alendronate@10,-0.002934038646,17517
+day9,omit_127,acp5,apremilast@0.1,0.007024641767,17517
+day9,omit_127,acp5,apremilast@1,0.009299003448,17517
+day9,omit_127,acp5,apremilast@10,0,17517
+day9,omit_127,acp5,forskolin@25,0.05537297624,17517
+day9,omit_127,acp5,roflumilast@0.1,0,17517
+day9,omit_127,acp5,rolipram@0.1,0.0529046869,17517
+day9,omit_127,acp5,sulfasalazine@30,0.002104154946,17517
+day9,omit_293,direct,alendronate@10,0.03325553899,17517
+day9,omit_293,direct,apremilast@0.1,0.02644679265,17517
+day9,omit_293,direct,apremilast@1,0.03594257595,17517
+day9,omit_293,direct,apremilast@10,0.004003977964,17517
+day9,omit_293,direct,forskolin@25,0.04038167879,17517
+day9,omit_293,direct,roflumilast@0.1,0.06888559497,17517
+day9,omit_293,direct,rolipram@0.1,0.04185833577,17517
+day9,omit_293,direct,sulfasalazine@30,0.03572470538,17517
+day9,omit_293,empirical,alendronate@10,0.09555145656,310
+day9,omit_293,empirical,apremilast@0.1,0.1391827208,310
+day9,omit_293,empirical,apremilast@1,0.08365340736,310
+day9,omit_293,empirical,apremilast@10,-0.007134784552,310
+day9,omit_293,empirical,forskolin@25,0.2241386461,310
+day9,omit_293,empirical,roflumilast@0.1,0.149900721,310
+day9,omit_293,empirical,rolipram@0.1,0.2075185457,310
+day9,omit_293,empirical,sulfasalazine@30,0.1181544053,310
+day9,omit_293,v17,alendronate@10,0.04354284274,310
+day9,omit_293,v17,apremilast@0.1,-0.05353624355,310
+day9,omit_293,v17,apremilast@1,0.07365122898,310
+day9,omit_293,v17,apremilast@10,0.04336950066,310
+day9,omit_293,v17,forskolin@25,0.1180878569,310
+day9,omit_293,v17,roflumilast@0.1,1.036561212e-05,310
+day9,omit_293,v17,rolipram@0.1,0.06942994822,310
+day9,omit_293,v17,sulfasalazine@30,0.03741029785,310
+day9,omit_293,separate,alendronate@10,0.09471743068,310
+day9,omit_293,separate,apremilast@0.1,0.1416684068,310
+day9,omit_293,separate,apremilast@1,0.08624287187,310
+day9,omit_293,separate,apremilast@10,-0.01140522436,310
+day9,omit_293,separate,forskolin@25,0.2233448742,310
+day9,omit_293,separate,roflumilast@0.1,0.1536453452,310
+day9,omit_293,separate,rolipram@0.1,0.2131016876,310
+day9,omit_293,separate,sulfasalazine@30,0.1163056136,310
+day9,omit_293,whole_v17,alendronate@10,0.03789849907,17517
+day9,omit_293,whole_v17,apremilast@0.1,0.03535496917,17517
+day9,omit_293,whole_v17,apremilast@1,0.03119446558,17517
+day9,omit_293,whole_v17,apremilast@10,0.005808354044,17517
+day9,omit_293,whole_v17,forskolin@25,0.02776365049,17517
+day9,omit_293,whole_v17,roflumilast@0.1,-0.008683302338,17517
+day9,omit_293,whole_v17,rolipram@0.1,0.04117808013,17517
+day9,omit_293,whole_v17,sulfasalazine@30,-0.00690976111,17517
+day9,omit_293,whole_separate,alendronate@10,0.02934223881,17517
+day9,omit_293,whole_separate,apremilast@0.1,0.02483319527,17517
+day9,omit_293,whole_separate,apremilast@1,0.0339574128,17517
+day9,omit_293,whole_separate,apremilast@10,0.004542012528,17517
+day9,omit_293,whole_separate,forskolin@25,0.03609554386,17517
+day9,omit_293,whole_separate,roflumilast@0.1,0.06819367872,17517
+day9,omit_293,whole_separate,rolipram@0.1,0.03897096152,17517
+day9,omit_293,whole_separate,sulfasalazine@30,0.03636864491,17517
+day9,omit_293,whole_direct,alendronate@10,0.02851253025,17517
+day9,omit_293,whole_direct,apremilast@0.1,0.02420807407,17517
+day9,omit_293,whole_direct,apremilast@1,0.03310589464,17517
+day9,omit_293,whole_direct,apremilast@10,0.004215287769,17517
+day9,omit_293,whole_direct,forskolin@25,0.03563416766,17517
+day9,omit_293,whole_direct,roflumilast@0.1,0.06756312167,17517
+day9,omit_293,whole_direct,rolipram@0.1,0.03828393904,17517
+day9,omit_293,whole_direct,sulfasalazine@30,0.03591018679,17517
+day9,omit_293,whole_empirical,alendronate@10,0.02927376088,17517
+day9,omit_293,whole_empirical,apremilast@0.1,0.02462831334,17517
+day9,omit_293,whole_empirical,apremilast@1,0.03380399715,17517
+day9,omit_293,whole_empirical,apremilast@10,0.004505414942,17517
+day9,omit_293,whole_empirical,forskolin@25,0.03606182449,17517
+day9,omit_293,whole_empirical,roflumilast@0.1,0.06787028751,17517
+day9,omit_293,whole_empirical,rolipram@0.1,0.03876304932,17517
+day9,omit_293,whole_empirical,sulfasalazine@30,0.03618238295,17517
+day9,omit_293,conditional 750,alendronate@10,-0.04317409162,17517
+day9,omit_293,conditional 750,apremilast@0.1,-0.0408097684,17517
+day9,omit_293,conditional 750,apremilast@1,-0.04441237705,17517
+day9,omit_293,conditional 750,apremilast@10,-0.007481209961,17517
+day9,omit_293,conditional 750,forskolin@25,-0.04190783118,17517
+day9,omit_293,conditional 750,roflumilast@0.1,-0.07388389465,17517
+day9,omit_293,conditional 750,rolipram@0.1,-0.05895371578,17517
+day9,omit_293,conditional 750,sulfasalazine@30,-0.03471584938,17517
+day9,omit_293,conditional 1500,alendronate@10,0.03765143225,17517
+day9,omit_293,conditional 1500,apremilast@0.1,0.02106073261,17517
+day9,omit_293,conditional 1500,apremilast@1,0.03571936364,17517
+day9,omit_293,conditional 1500,apremilast@10,-5.862399289e-05,17517
+day9,omit_293,conditional 1500,forskolin@25,0.04177544969,17517
+day9,omit_293,conditional 1500,roflumilast@0.1,0.05638408894,17517
+day9,omit_293,conditional 1500,rolipram@0.1,0.03607009774,17517
+day9,omit_293,conditional 1500,sulfasalazine@30,0.03800575796,17517
+day9,omit_293,separate 750,alendronate@10,0.02191538686,17517
+day9,omit_293,separate 750,apremilast@0.1,0.02009667232,17517
+day9,omit_293,separate 750,apremilast@1,0.02777143986,17517
+day9,omit_293,separate 750,apremilast@10,0.004640405904,17517
+day9,omit_293,separate 750,forskolin@25,0.02951654317,17517
+day9,omit_293,separate 750,roflumilast@0.1,0.06412225274,17517
+day9,omit_293,separate 750,rolipram@0.1,0.03265507784,17517
+day9,omit_293,separate 750,sulfasalazine@30,0.03503078377,17517
+day9,omit_293,separate 1500,alendronate@10,0.02300403481,17517
+day9,omit_293,separate 1500,apremilast@0.1,0.02097519103,17517
+day9,omit_293,separate 1500,apremilast@1,0.02892089434,17517
+day9,omit_293,separate 1500,apremilast@10,0.004964653598,17517
+day9,omit_293,separate 1500,forskolin@25,0.03066063241,17517
+day9,omit_293,separate 1500,roflumilast@0.1,0.06494600531,17517
+day9,omit_293,separate 1500,rolipram@0.1,0.03386380527,17517
+day9,omit_293,separate 1500,sulfasalazine@30,0.03585734298,17517
+day9,omit_293,resorption,alendronate@10,0.05952420882,17517
+day9,omit_293,resorption,apremilast@0.1,0.05502543202,17517
+day9,omit_293,resorption,apremilast@1,0.03100714837,17517
+day9,omit_293,resorption,apremilast@10,0.009974539207,17517
+day9,omit_293,resorption,forskolin@25,0.06578451569,17517
+day9,omit_293,resorption,roflumilast@0.1,0.07913957841,17517
+day9,omit_293,resorption,rolipram@0.1,0.09315592413,17517
+day9,omit_293,resorption,sulfasalazine@30,0.03912357537,17517
+day9,omit_293,acp5,alendronate@10,-0.01501230073,17517
+day9,omit_293,acp5,apremilast@0.1,0.00146280216,17517
+day9,omit_293,acp5,apremilast@1,-0.0008262840971,17517
+day9,omit_293,acp5,apremilast@10,-0.0005543790385,17517
+day9,omit_293,acp5,forskolin@25,0.03381054715,17517
+day9,omit_293,acp5,roflumilast@0.1,0.06422802315,17517
+day9,omit_293,acp5,rolipram@0.1,0.04664334185,17517
+day9,omit_293,acp5,sulfasalazine@30,0.02518802559,17517
+oc_like,mean,direct,alendronate@10,0.008668945616,17517
+oc_like,mean,direct,apremilast@0.1,-0.01919813002,17517
+oc_like,mean,direct,apremilast@1,-0.03770655613,17517
+oc_like,mean,direct,apremilast@10,-0.02618374878,17517
+oc_like,mean,direct,forskolin@25,0.0574149837,17517
+oc_like,mean,direct,roflumilast@0.1,0.02889368732,17517
+oc_like,mean,direct,rolipram@0.1,0.08127471502,17517
+oc_like,mean,direct,sulfasalazine@30,0.03889552965,17517
+oc_like,mean,empirical,alendronate@10,-0.04315975439,310
+oc_like,mean,empirical,apremilast@0.1,-0.1131796626,310
+oc_like,mean,empirical,apremilast@1,-0.04354595306,310
+oc_like,mean,empirical,apremilast@10,-0.120664436,310
+oc_like,mean,empirical,forskolin@25,0.003808144659,310
+oc_like,mean,empirical,roflumilast@0.1,0.06920982839,310
+oc_like,mean,empirical,rolipram@0.1,0.06633251397,310
+oc_like,mean,empirical,sulfasalazine@30,0.01184837137,310
+oc_like,mean,v17,alendronate@10,0.03551713508,310
+oc_like,mean,v17,apremilast@0.1,0.05477039152,310
+oc_like,mean,v17,apremilast@1,0.01562084795,310
+oc_like,mean,v17,apremilast@10,-0.04073013285,310
+oc_like,mean,v17,forskolin@25,0.1952221467,310
+oc_like,mean,v17,roflumilast@0.1,0.04799682065,310
+oc_like,mean,v17,rolipram@0.1,0.1302468615,310
+oc_like,mean,v17,sulfasalazine@30,0.08705704217,310
+oc_like,mean,separate,alendronate@10,-0.04007273019,310
+oc_like,mean,separate,apremilast@0.1,-0.1176421491,310
+oc_like,mean,separate,apremilast@1,-0.0469974274,310
+oc_like,mean,separate,apremilast@10,-0.1221420746,310
+oc_like,mean,separate,forskolin@25,6.279436854e-05,310
+oc_like,mean,separate,roflumilast@0.1,0.07155390284,310
+oc_like,mean,separate,rolipram@0.1,0.07001166638,310
+oc_like,mean,separate,sulfasalazine@30,0.009758660138,310
+oc_like,mean,whole_v17,alendronate@10,-0.000998047704,17517
+oc_like,mean,whole_v17,apremilast@0.1,0.04744469571,17517
+oc_like,mean,whole_v17,apremilast@1,0.04491414666,17517
+oc_like,mean,whole_v17,apremilast@10,0.02218228262,17517
+oc_like,mean,whole_v17,forskolin@25,-0.03456224984,17517
+oc_like,mean,whole_v17,roflumilast@0.1,-0.01896369657,17517
+oc_like,mean,whole_v17,rolipram@0.1,0.002322101684,17517
+oc_like,mean,whole_v17,sulfasalazine@30,0.01957170358,17517
+oc_like,mean,whole_separate,alendronate@10,0.0111003589,17517
+oc_like,mean,whole_separate,apremilast@0.1,-0.06541903086,17517
+oc_like,mean,whole_separate,apremilast@1,-0.05456591153,17517
+oc_like,mean,whole_separate,apremilast@10,-0.04183629133,17517
+oc_like,mean,whole_separate,forskolin@25,0.01328078574,17517
+oc_like,mean,whole_separate,roflumilast@0.1,0.03264663935,17517
+oc_like,mean,whole_separate,rolipram@0.1,-0.01415376773,17517
+oc_like,mean,whole_separate,sulfasalazine@30,0.03488243326,17517
+oc_like,mean,whole_direct,alendronate@10,0.01014323194,17517
+oc_like,mean,whole_direct,apremilast@0.1,-0.06614123929,17517
+oc_like,mean,whole_direct,apremilast@1,-0.05526259973,17517
+oc_like,mean,whole_direct,apremilast@10,-0.04260868809,17517
+oc_like,mean,whole_direct,forskolin@25,0.01284712741,17517
+oc_like,mean,whole_direct,roflumilast@0.1,0.03191372896,17517
+oc_like,mean,whole_direct,rolipram@0.1,-0.01449242241,17517
+oc_like,mean,whole_direct,sulfasalazine@30,0.03435087605,17517
+oc_like,mean,whole_empirical,alendronate@10,0.01086920406,17517
+oc_like,mean,whole_empirical,apremilast@0.1,-0.06559206627,17517
+oc_like,mean,whole_empirical,apremilast@1,-0.05473949923,17517
+oc_like,mean,whole_empirical,apremilast@10,-0.04209827094,17517
+oc_like,mean,whole_empirical,forskolin@25,0.01324125246,17517
+oc_like,mean,whole_empirical,roflumilast@0.1,0.0324130366,17517
+oc_like,mean,whole_empirical,rolipram@0.1,-0.01433264039,17517
+oc_like,mean,whole_empirical,sulfasalazine@30,0.03468658652,17517
+oc_like,mean,conditional 750,alendronate@10,0.004309502961,17517
+oc_like,mean,conditional 750,apremilast@0.1,0.07972967648,17517
+oc_like,mean,conditional 750,apremilast@1,0.06532128907,17517
+oc_like,mean,conditional 750,apremilast@10,0.06116337563,17517
+oc_like,mean,conditional 750,forskolin@25,0.0129919111,17517
+oc_like,mean,conditional 750,roflumilast@0.1,-0.01226219278,17517
+oc_like,mean,conditional 750,rolipram@0.1,0.04113345599,17517
+oc_like,mean,conditional 750,sulfasalazine@30,-0.03975108023,17517
+oc_like,mean,conditional 1500,alendronate@10,0.01295758189,17517
+oc_like,mean,conditional 1500,apremilast@0.1,-0.05914827817,17517
+oc_like,mean,conditional 1500,apremilast@1,-0.05104484471,17517
+oc_like,mean,conditional 1500,apremilast@10,-0.04024139048,17517
+oc_like,mean,conditional 1500,forskolin@25,0.01716711198,17517
+oc_like,mean,conditional 1500,roflumilast@0.1,0.02632752293,17517
+oc_like,mean,conditional 1500,rolipram@0.1,-0.01183055031,17517
+oc_like,mean,conditional 1500,sulfasalazine@30,0.02686209272,17517
+oc_like,mean,separate 750,alendronate@10,0.008357489222,17517
+oc_like,mean,separate 750,apremilast@0.1,-0.06569635619,17517
+oc_like,mean,separate 750,apremilast@1,-0.05567641115,17517
+oc_like,mean,separate 750,apremilast@10,-0.04220514644,17517
+oc_like,mean,separate 750,forskolin@25,0.01388284807,17517
+oc_like,mean,separate 750,roflumilast@0.1,0.03034922006,17517
+oc_like,mean,separate 750,rolipram@0.1,-0.01399750217,17517
+oc_like,mean,separate 750,sulfasalazine@30,0.03118122643,17517
+oc_like,mean,separate 1500,alendronate@10,0.008900499199,17517
+oc_like,mean,separate 1500,apremilast@0.1,-0.06537064362,17517
+oc_like,mean,separate 1500,apremilast@1,-0.05529007692,17517
+oc_like,mean,separate 1500,apremilast@10,-0.04199225355,17517
+oc_like,mean,separate 1500,forskolin@25,0.01404394144,17517
+oc_like,mean,separate 1500,roflumilast@0.1,0.03083615019,17517
+oc_like,mean,separate 1500,rolipram@0.1,-0.01358935128,17517
+oc_like,mean,separate 1500,sulfasalazine@30,0.03210446695,17517
+oc_like,mean,resorption,alendronate@10,-0.02357308036,17517
+oc_like,mean,resorption,apremilast@0.1,-0.02345941208,17517
+oc_like,mean,resorption,apremilast@1,-0.02333959079,17517
+oc_like,mean,resorption,apremilast@10,-0.03086176996,17517
+oc_like,mean,resorption,forskolin@25,0.02083891388,17517
+oc_like,mean,resorption,roflumilast@0.1,0.01362629964,17517
+oc_like,mean,resorption,rolipram@0.1,0.05393944091,17517
+oc_like,mean,resorption,sulfasalazine@30,0.01295627207,17517
+oc_like,mean,acp5,alendronate@10,-0.003374588895,17517
+oc_like,mean,acp5,apremilast@0.1,-0.01227165355,17517
+oc_like,mean,acp5,apremilast@1,-0.003332676055,17517
+oc_like,mean,acp5,apremilast@10,-0.003553687643,17517
+oc_like,mean,acp5,forskolin@25,0.06156698698,17517
+oc_like,mean,acp5,roflumilast@0.1,0.0348727902,17517
+oc_like,mean,acp5,rolipram@0.1,0.03412681248,17517
+oc_like,mean,acp5,sulfasalazine@30,0.1068020201,17517
+oc_like,only_61,direct,alendronate@10,-0.05071650944,17517
+oc_like,only_61,direct,apremilast@0.1,-0.05478690614,17517
+oc_like,only_61,direct,apremilast@1,-0.04411046436,17517
+oc_like,only_61,direct,apremilast@10,-0.05420938222,17517
+oc_like,only_61,direct,forskolin@25,0.004478191087,17517
+oc_like,only_61,direct,roflumilast@0.1,0.01384828501,17517
+oc_like,only_61,direct,rolipram@0.1,0.0485508807,17517
+oc_like,only_61,direct,sulfasalazine@30,0.01550895918,17517
+oc_like,only_61,empirical,alendronate@10,-0.01744717895,310
+oc_like,only_61,empirical,apremilast@0.1,-0.1328219208,310
+oc_like,only_61,empirical,apremilast@1,-0.1482794957,310
+oc_like,only_61,empirical,apremilast@10,-0.1193163832,310
+oc_like,only_61,empirical,forskolin@25,0.006476769302,310
+oc_like,only_61,empirical,roflumilast@0.1,0.03158821326,310
+oc_like,only_61,empirical,rolipram@0.1,0.07239549791,310
+oc_like,only_61,empirical,sulfasalazine@30,0.01357521061,310
+oc_like,only_61,v17,alendronate@10,-0.1680043742,310
+oc_like,only_61,v17,apremilast@0.1,-0.03454044206,310
+oc_like,only_61,v17,apremilast@1,-0.007804847092,310
+oc_like,only_61,v17,apremilast@10,-0.07212122231,310
+oc_like,only_61,v17,forskolin@25,0.07547192828,310
+oc_like,only_61,v17,roflumilast@0.1,0.0280720043,310
+oc_like,only_61,v17,rolipram@0.1,0.02830579014,310
+oc_like,only_61,v17,sulfasalazine@30,0.05765047543,310
+oc_like,only_61,separate,alendronate@10,-0.0182168712,310
+oc_like,only_61,separate,apremilast@0.1,-0.1398307335,310
+oc_like,only_61,separate,apremilast@1,-0.155116689,310
+oc_like,only_61,separate,apremilast@10,-0.1252167602,310
+oc_like,only_61,separate,forskolin@25,-0.002316771595,310
+oc_like,only_61,separate,roflumilast@0.1,0.03198097385,310
+oc_like,only_61,separate,rolipram@0.1,0.07660454061,310
+oc_like,only_61,separate,sulfasalazine@30,0.009452152718,310
+oc_like,only_61,whole_v17,alendronate@10,-0.01002641065,17517
+oc_like,only_61,whole_v17,apremilast@0.1,0.05262046102,17517
+oc_like,only_61,whole_v17,apremilast@1,0.07004381974,17517
+oc_like,only_61,whole_v17,apremilast@10,0.0429565641,17517
+oc_like,only_61,whole_v17,forskolin@25,0.0002298512395,17517
+oc_like,only_61,whole_v17,roflumilast@0.1,-0.004757751682,17517
+oc_like,only_61,whole_v17,rolipram@0.1,-0.01847872512,17517
+oc_like,only_61,whole_v17,sulfasalazine@30,0.03219136915,17517
+oc_like,only_61,whole_separate,alendronate@10,0.0105513668,17517
+oc_like,only_61,whole_separate,apremilast@0.1,-0.08394168582,17517
+oc_like,only_61,whole_separate,apremilast@1,-0.0956998382,17517
+oc_like,only_61,whole_separate,apremilast@10,-0.06986740088,17517
+oc_like,only_61,whole_separate,forskolin@25,-0.02245461602,17517
+oc_like,only_61,whole_separate,roflumilast@0.1,0.03759538193,17517
+oc_like,only_61,whole_separate,rolipram@0.1,0.01790513782,17517
+oc_like,only_61,whole_separate,sulfasalazine@30,0.03520039477,17517
+oc_like,only_61,whole_direct,alendronate@10,0.00987009903,17517
+oc_like,only_61,whole_direct,apremilast@0.1,-0.08450463931,17517
+oc_like,only_61,whole_direct,apremilast@1,-0.09595996928,17517
+oc_like,only_61,whole_direct,apremilast@10,-0.07026057037,17517
+oc_like,only_61,whole_direct,forskolin@25,-0.02259926301,17517
+oc_like,only_61,whole_direct,roflumilast@0.1,0.03719660758,17517
+oc_like,only_61,whole_direct,rolipram@0.1,0.01768212436,17517
+oc_like,only_61,whole_direct,sulfasalazine@30,0.03488585175,17517
+oc_like,only_61,whole_empirical,alendronate@10,0.01044461253,17517
+oc_like,only_61,whole_empirical,apremilast@0.1,-0.08407256813,17517
+oc_like,only_61,whole_empirical,apremilast@1,-0.09568436385,17517
+oc_like,only_61,whole_empirical,apremilast@10,-0.06996008723,17517
+oc_like,only_61,whole_empirical,forskolin@25,-0.02224391879,17517
+oc_like,only_61,whole_empirical,roflumilast@0.1,0.03749396372,17517
+oc_like,only_61,whole_empirical,rolipram@0.1,0.01784889599,17517
+oc_like,only_61,whole_empirical,sulfasalazine@30,0.03513185113,17517
+oc_like,only_61,conditional 750,alendronate@10,-0.007329860046,17517
+oc_like,only_61,conditional 750,apremilast@0.1,0.09284143328,17517
+oc_like,only_61,conditional 750,apremilast@1,0.09684354584,17517
+oc_like,only_61,conditional 750,apremilast@10,0.07740271155,17517
+oc_like,only_61,conditional 750,forskolin@25,0.03000890378,17517
+oc_like,only_61,conditional 750,roflumilast@0.1,-0.03664987609,17517
+oc_like,only_61,conditional 750,rolipram@0.1,-0.006229768691,17517
+oc_like,only_61,conditional 750,sulfasalazine@30,-0.05714574613,17517
+oc_like,only_61,conditional 1500,alendronate@10,-0.000288653494,17517
+oc_like,only_61,conditional 1500,apremilast@0.1,-0.07897856739,17517
+oc_like,only_61,conditional 1500,apremilast@1,-0.07105135267,17517
+oc_like,only_61,conditional 1500,apremilast@10,-0.06037534711,17517
+oc_like,only_61,conditional 1500,forskolin@25,0.002556075546,17517
+oc_like,only_61,conditional 1500,roflumilast@0.1,0.03735576604,17517
+oc_like,only_61,conditional 1500,rolipram@0.1,0.02022512975,17517
+oc_like,only_61,conditional 1500,sulfasalazine@30,0.02581657728,17517
+oc_like,only_61,separate 750,alendronate@10,0.009924822932,17517
+oc_like,only_61,separate 750,apremilast@0.1,-0.08300363736,17517
+oc_like,only_61,separate 750,apremilast@1,-0.09591013054,17517
+oc_like,only_61,separate 750,apremilast@10,-0.06957479124,17517
+oc_like,only_61,separate 750,forskolin@25,-0.02318258366,17517
+oc_like,only_61,separate 750,roflumilast@0.1,0.03488496506,17517
+oc_like,only_61,separate 750,rolipram@0.1,0.01855331599,17517
+oc_like,only_61,separate 750,sulfasalazine@30,0.03127420447,17517
+oc_like,only_61,separate 1500,alendronate@10,0.009874279571,17517
+oc_like,only_61,separate 1500,apremilast@0.1,-0.0829259575,17517
+oc_like,only_61,separate 1500,apremilast@1,-0.09564209726,17517
+oc_like,only_61,separate 1500,apremilast@10,-0.06959021968,17517
+oc_like,only_61,separate 1500,forskolin@25,-0.0231898843,17517
+oc_like,only_61,separate 1500,roflumilast@0.1,0.03548840899,17517
+oc_like,only_61,separate 1500,rolipram@0.1,0.01878003778,17517
+oc_like,only_61,separate 1500,sulfasalazine@30,0.03207723887,17517
+oc_like,only_61,resorption,alendronate@10,-0.04167228164,17517
+oc_like,only_61,resorption,apremilast@0.1,-0.03692272826,17517
+oc_like,only_61,resorption,apremilast@1,-0.04346261098,17517
+oc_like,only_61,resorption,apremilast@10,-0.04799496365,17517
+oc_like,only_61,resorption,forskolin@25,0.01223718155,17517
+oc_like,only_61,resorption,roflumilast@0.1,-0.03946157943,17517
+oc_like,only_61,resorption,rolipram@0.1,0.05977184491,17517
+oc_like,only_61,resorption,sulfasalazine@30,-0.04518443377,17517
+oc_like,only_61,acp5,alendronate@10,0,17517
+oc_like,only_61,acp5,apremilast@0.1,0,17517
+oc_like,only_61,acp5,apremilast@1,0,17517
+oc_like,only_61,acp5,apremilast@10,0,17517
+oc_like,only_61,acp5,forskolin@25,0.122398016,17517
+oc_like,only_61,acp5,roflumilast@0.1,0,17517
+oc_like,only_61,acp5,rolipram@0.1,0.1360849307,17517
+oc_like,only_61,acp5,sulfasalazine@30,-0.001630493898,17517
+oc_like,only_127,direct,alendronate@10,0.06802047987,17517
+oc_like,only_127,direct,apremilast@0.1,0.01787055988,17517
+oc_like,only_127,direct,apremilast@1,-0.0007407467109,17517
+oc_like,only_127,direct,apremilast@10,-0.01326409336,17517
+oc_like,only_127,direct,forskolin@25,0.06599418055,17517
+oc_like,only_127,direct,roflumilast@0.1,0.02139777277,17517
+oc_like,only_127,direct,rolipram@0.1,0.04950309841,17517
+oc_like,only_127,direct,sulfasalazine@30,0.07610431188,17517
+oc_like,only_127,empirical,alendronate@10,-0.004177162486,310
+oc_like,only_127,empirical,apremilast@0.1,-0.04090307586,310
+oc_like,only_127,empirical,apremilast@1,0.1238302483,310
+oc_like,only_127,empirical,apremilast@10,-0.003338531575,310
+oc_like,only_127,empirical,forskolin@25,0.0426766787,310
+oc_like,only_127,empirical,roflumilast@0.1,0.07750610657,310
+oc_like,only_127,empirical,rolipram@0.1,0.1302411674,310
+oc_like,only_127,empirical,sulfasalazine@30,0.02018239743,310
+oc_like,only_127,v17,alendronate@10,0.1127451086,310
+oc_like,only_127,v17,apremilast@0.1,0.04437281364,310
+oc_like,only_127,v17,apremilast@1,-0.03122732338,310
+oc_like,only_127,v17,apremilast@10,-0.06622226156,310
+oc_like,only_127,v17,forskolin@25,0.1530344827,310
+oc_like,only_127,v17,roflumilast@0.1,0.01108455265,310
+oc_like,only_127,v17,rolipram@0.1,0.0387320844,310
+oc_like,only_127,v17,sulfasalazine@30,0.0411111456,310
+oc_like,only_127,separate,alendronate@10,0.001084739991,310
+oc_like,only_127,separate,apremilast@0.1,-0.04478165975,310
+oc_like,only_127,separate,apremilast@1,0.1221102138,310
+oc_like,only_127,separate,apremilast@10,-0.006309789213,310
+oc_like,only_127,separate,forskolin@25,0.0418354662,310
+oc_like,only_127,separate,roflumilast@0.1,0.07502881472,310
+oc_like,only_127,separate,rolipram@0.1,0.1323030661,310
+oc_like,only_127,separate,sulfasalazine@30,0.02110503312,310
+oc_like,only_127,whole_v17,alendronate@10,-0.03714819845,17517
+oc_like,only_127,whole_v17,apremilast@0.1,0.005958596905,17517
+oc_like,only_127,whole_v17,apremilast@1,-0.01983159246,17517
+oc_like,only_127,whole_v17,apremilast@10,-0.01993830929,17517
+oc_like,only_127,whole_v17,forskolin@25,-0.03740282178,17517
+oc_like,only_127,whole_v17,roflumilast@0.1,-0.04904761556,17517
+oc_like,only_127,whole_v17,rolipram@0.1,0.004128999774,17517
+oc_like,only_127,whole_v17,sulfasalazine@30,-0.02068081531,17517
+oc_like,only_127,whole_separate,alendronate@10,0.05647025223,17517
+oc_like,only_127,whole_separate,apremilast@0.1,-0.008169023857,17517
+oc_like,only_127,whole_separate,apremilast@1,0.03603853166,17517
+oc_like,only_127,whole_separate,apremilast@10,0.02140239977,17517
+oc_like,only_127,whole_separate,forskolin@25,0.03094426088,17517
+oc_like,only_127,whole_separate,roflumilast@0.1,0.071127315,17517
+oc_like,only_127,whole_separate,rolipram@0.1,0.02510800928,17517
+oc_like,only_127,whole_separate,sulfasalazine@30,0.06591467074,17517
+oc_like,only_127,whole_direct,alendronate@10,0.05631497542,17517
+oc_like,only_127,whole_direct,apremilast@0.1,-0.00824679412,17517
+oc_like,only_127,whole_direct,apremilast@1,0.03589405312,17517
+oc_like,only_127,whole_direct,apremilast@10,0.02123212936,17517
+oc_like,only_127,whole_direct,forskolin@25,0.03082990332,17517
+oc_like,only_127,whole_direct,roflumilast@0.1,0.07092934136,17517
+oc_like,only_127,whole_direct,rolipram@0.1,0.02505616315,17517
+oc_like,only_127,whole_direct,sulfasalazine@30,0.06605765257,17517
+oc_like,only_127,whole_empirical,alendronate@10,0.05629188673,17517
+oc_like,only_127,whole_empirical,apremilast@0.1,-0.008278633209,17517
+oc_like,only_127,whole_empirical,apremilast@1,0.03582771572,17517
+oc_like,only_127,whole_empirical,apremilast@10,0.02122461076,17517
+oc_like,only_127,whole_empirical,forskolin@25,0.03082129926,17517
+oc_like,only_127,whole_empirical,roflumilast@0.1,0.07088809965,17517
+oc_like,only_127,whole_empirical,rolipram@0.1,0.02489448169,17517
+oc_like,only_127,whole_empirical,sulfasalazine@30,0.06577445327,17517
+oc_like,only_127,conditional 750,alendronate@10,-0.04412809356,17517
+oc_like,only_127,conditional 750,apremilast@0.1,0.01771102733,17517
+oc_like,only_127,conditional 750,apremilast@1,-0.02750758461,17517
+oc_like,only_127,conditional 750,apremilast@10,-0.01104655964,17517
+oc_like,only_127,conditional 750,forskolin@25,-0.01219504014,17517
+oc_like,only_127,conditional 750,roflumilast@0.1,-0.05774414361,17517
+oc_like,only_127,conditional 750,rolipram@0.1,-0.02068784383,17517
+oc_like,only_127,conditional 750,sulfasalazine@30,-0.06612162125,17517
+oc_like,only_127,conditional 1500,alendronate@10,0.05689944234,17517
+oc_like,only_127,conditional 1500,apremilast@0.1,-0.01166838804,17517
+oc_like,only_127,conditional 1500,apremilast@1,0.01316922012,17517
+oc_like,only_127,conditional 1500,apremilast@10,0.001993444176,17517
+oc_like,only_127,conditional 1500,forskolin@25,0.02355772796,17517
+oc_like,only_127,conditional 1500,roflumilast@0.1,0.0501621214,17517
+oc_like,only_127,conditional 1500,rolipram@0.1,0.009396994397,17517
+oc_like,only_127,conditional 1500,sulfasalazine@30,0.05633804579,17517
+oc_like,only_127,separate 750,alendronate@10,0.05446468753,17517
+oc_like,only_127,separate 750,apremilast@0.1,-0.007673006458,17517
+oc_like,only_127,separate 750,apremilast@1,0.03572429697,17517
+oc_like,only_127,separate 750,apremilast@10,0.02209501541,17517
+oc_like,only_127,separate 750,forskolin@25,0.03255254408,17517
+oc_like,only_127,separate 750,roflumilast@0.1,0.07043085186,17517
+oc_like,only_127,separate 750,rolipram@0.1,0.0238368152,17517
+oc_like,only_127,separate 750,sulfasalazine@30,0.06398414668,17517
+oc_like,only_127,separate 1500,alendronate@10,0.05492809774,17517
+oc_like,only_127,separate 1500,apremilast@0.1,-0.007526287474,17517
+oc_like,only_127,separate 1500,apremilast@1,0.03593027862,17517
+oc_like,only_127,separate 1500,apremilast@10,0.02207408488,17517
+oc_like,only_127,separate 1500,forskolin@25,0.03270278213,17517
+oc_like,only_127,separate 1500,roflumilast@0.1,0.07057364195,17517
+oc_like,only_127,separate 1500,rolipram@0.1,0.02422752692,17517
+oc_like,only_127,separate 1500,sulfasalazine@30,0.06461866142,17517
+oc_like,only_127,resorption,alendronate@10,-0.01884246638,17517
+oc_like,only_127,resorption,apremilast@0.1,-0.006711560985,17517
+oc_like,only_127,resorption,apremilast@1,-0.009338639558,17517
+oc_like,only_127,resorption,apremilast@10,-0.03027815149,17517
+oc_like,only_127,resorption,forskolin@25,0.01444128164,17517
+oc_like,only_127,resorption,roflumilast@0.1,-0.008584649309,17517
+oc_like,only_127,resorption,rolipram@0.1,0.04360087339,17517
+oc_like,only_127,resorption,sulfasalazine@30,0.0298708279,17517
+oc_like,only_127,acp5,alendronate@10,-0.007866716763,17517
+oc_like,only_127,acp5,apremilast@0.1,-0.008083993422,17517
+oc_like,only_127,acp5,apremilast@1,-0.008381928128,17517
+oc_like,only_127,acp5,apremilast@10,-0.008349897034,17517
+oc_like,only_127,acp5,forskolin@25,0.01824453886,17517
+oc_like,only_127,acp5,roflumilast@0.1,-0.007177067138,17517
+oc_like,only_127,acp5,rolipram@0.1,-0.009122120383,17517
+oc_like,only_127,acp5,sulfasalazine@30,0.119734625,17517
+oc_like,only_293,direct,alendronate@10,-0.002807514228,17517
+oc_like,only_293,direct,apremilast@0.1,-0.0106338794,17517
+oc_like,only_293,direct,apremilast@1,-0.03526724152,17517
+oc_like,only_293,direct,apremilast@10,0.0009577364624,17517
+oc_like,only_293,direct,forskolin@25,0.02671716028,17517
+oc_like,only_293,direct,roflumilast@0.1,0.02318391105,17517
+oc_like,only_293,direct,rolipram@0.1,0.0616697002,17517
+oc_like,only_293,direct,sulfasalazine@30,-0.00122357384,17517
+oc_like,only_293,empirical,alendronate@10,-0.06434769636,310
+oc_like,only_293,empirical,apremilast@0.1,-0.09750839248,310
+oc_like,only_293,empirical,apremilast@1,-0.06847104242,310
+oc_like,only_293,empirical,apremilast@10,-0.1146071505,310
+oc_like,only_293,empirical,forskolin@25,-0.03858792984,310
+oc_like,only_293,empirical,roflumilast@0.1,0.04237414897,310
+oc_like,only_293,empirical,rolipram@0.1,-0.05284027012,310
+oc_like,only_293,empirical,sulfasalazine@30,-0.006617172658,310
+oc_like,only_293,v17,alendronate@10,0.1066183312,310
+oc_like,only_293,v17,apremilast@0.1,0.1093848276,310
+oc_like,only_293,v17,apremilast@1,0.0632986407,310
+oc_like,only_293,v17,apremilast@10,0.0311838138,310
+oc_like,only_293,v17,forskolin@25,0.155438965,310
+oc_like,only_293,v17,roflumilast@0.1,0.05774504045,310
+oc_like,only_293,v17,rolipram@0.1,0.1735100593,310
+oc_like,only_293,v17,sulfasalazine@30,0.1030747278,310
+oc_like,only_293,separate,alendronate@10,-0.06251483606,310
+oc_like,only_293,separate,apremilast@0.1,-0.0982187108,310
+oc_like,only_293,separate,apremilast@1,-0.06857480667,310
+oc_like,only_293,separate,apremilast@10,-0.1104658992,310
+oc_like,only_293,separate,forskolin@25,-0.03849960293,310
+oc_like,only_293,separate,roflumilast@0.1,0.04866969145,310
+oc_like,only_293,separate,rolipram@0.1,-0.05101358589,310
+oc_like,only_293,separate,sulfasalazine@30,-0.008473011436,310
+oc_like,only_293,whole_v17,alendronate@10,0.03014388264,17517
+oc_like,only_293,whole_v17,apremilast@0.1,0.04592924686,17517
+oc_like,only_293,whole_v17,apremilast@1,0.04485251471,17517
+oc_like,only_293,whole_v17,apremilast@10,0.02256531197,17517
+oc_like,only_293,whole_v17,forskolin@25,-0.01957396914,17517
+oc_like,only_293,whole_v17,roflumilast@0.1,0.009776576493,17517
+oc_like,only_293,whole_v17,rolipram@0.1,0.007736138815,17517
+oc_like,only_293,whole_v17,sulfasalazine@30,0.02561760437,17517
+oc_like,only_293,whole_separate,alendronate@10,-0.02752627018,17517
+oc_like,only_293,whole_separate,apremilast@0.1,-0.05584252732,17517
+oc_like,only_293,whole_separate,apremilast@1,-0.05580825621,17517
+oc_like,only_293,whole_separate,apremilast@10,-0.03842708689,17517
+oc_like,only_293,whole_separate,forskolin@25,0.002041227609,17517
+oc_like,only_293,whole_separate,roflumilast@0.1,-0.02873110581,17517
+oc_like,only_293,whole_separate,rolipram@0.1,-0.04223009182,17517
+oc_like,only_293,whole_separate,sulfasalazine@30,-0.01541395871,17517
+oc_like,only_293,whole_direct,alendronate@10,-0.02855809013,17517
+oc_like,only_293,whole_direct,apremilast@0.1,-0.05670791306,17517
+oc_like,only_293,whole_direct,apremilast@1,-0.05672251895,17517
+oc_like,only_293,whole_direct,apremilast@10,-0.03931301286,17517
+oc_like,only_293,whole_direct,forskolin@25,0.001529367876,17517
+oc_like,only_293,whole_direct,roflumilast@0.1,-0.02956163972,17517
+oc_like,only_293,whole_direct,rolipram@0.1,-0.0425765133,17517
+oc_like,only_293,whole_direct,sulfasalazine@30,-0.01621558131,17517
+oc_like,only_293,whole_empirical,alendronate@10,-0.02771235972,17517
+oc_like,only_293,whole_empirical,apremilast@0.1,-0.05598894568,17517
+oc_like,only_293,whole_empirical,apremilast@1,-0.05596948125,17517
+oc_like,only_293,whole_empirical,apremilast@10,-0.03867047136,17517
+oc_like,only_293,whole_empirical,forskolin@25,0.001999444913,17517
+oc_like,only_293,whole_empirical,roflumilast@0.1,-0.0288730792,17517
+oc_like,only_293,whole_empirical,rolipram@0.1,-0.04231939179,17517
+oc_like,only_293,whole_empirical,sulfasalazine@30,-0.0155990092,17517
+oc_like,only_293,conditional 750,alendronate@10,0.04194940448,17517
+oc_like,only_293,conditional 750,apremilast@0.1,0.06888977712,17517
+oc_like,only_293,conditional 750,apremilast@1,0.06750959702,17517
+oc_like,only_293,conditional 750,apremilast@10,0.05784547858,17517
+oc_like,only_293,conditional 750,forskolin@25,0.01843795069,17517
+oc_like,only_293,conditional 750,roflumilast@0.1,0.05327817239,17517
+oc_like,only_293,conditional 750,rolipram@0.1,0.07200294145,17517
+oc_like,only_293,conditional 750,sulfasalazine@30,0.02362406219,17517
+oc_like,only_293,conditional 1500,alendronate@10,-0.0183360631,17517
+oc_like,only_293,conditional 1500,apremilast@0.1,-0.04546160817,17517
+oc_like,only_293,conditional 1500,apremilast@1,-0.05009062661,17517
+oc_like,only_293,conditional 1500,apremilast@10,-0.02845178345,17517
+oc_like,only_293,conditional 1500,forskolin@25,0.003858075009,17517
+oc_like,only_293,conditional 1500,roflumilast@0.1,-0.02277035595,17517
+oc_like,only_293,conditional 1500,rolipram@0.1,-0.03001802819,17517
+oc_like,only_293,conditional 1500,sulfasalazine@30,-0.01511951073,17517
+oc_like,only_293,separate 750,alendronate@10,-0.03019434212,17517
+oc_like,only_293,separate 750,apremilast@0.1,-0.05730452816,17517
+oc_like,only_293,separate 750,apremilast@1,-0.05733829117,17517
+oc_like,only_293,separate 750,apremilast@10,-0.03968736172,17517
+oc_like,only_293,separate 750,forskolin@25,0.001811037605,17517
+oc_like,only_293,separate 750,roflumilast@0.1,-0.03014702735,17517
+oc_like,only_293,separate 750,rolipram@0.1,-0.04146377146,17517
+oc_like,only_293,separate 750,sulfasalazine@30,-0.01746818356,17517
+oc_like,only_293,separate 1500,alendronate@10,-0.02960770199,17517
+oc_like,only_293,separate 1500,apremilast@0.1,-0.0568758696,17517
+oc_like,only_293,separate 1500,apremilast@1,-0.05699390288,17517
+oc_like,only_293,separate 1500,apremilast@10,-0.03931817655,17517
+oc_like,only_293,separate 1500,forskolin@25,0.001927641734,17517
+oc_like,only_293,separate 1500,roflumilast@0.1,-0.02986537028,17517
+oc_like,only_293,separate 1500,rolipram@0.1,-0.04123716157,17517
+oc_like,only_293,separate 1500,sulfasalazine@30,-0.0169383769,17517
+oc_like,only_293,resorption,alendronate@10,-0.0001051335868,17517
+oc_like,only_293,resorption,apremilast@0.1,-0.01287799798,17517
+oc_like,only_293,resorption,apremilast@1,-0.005668788544,17517
+oc_like,only_293,resorption,apremilast@10,0.001186014077,17517
+oc_like,only_293,resorption,forskolin@25,0.01384182757,17517
+oc_like,only_293,resorption,roflumilast@0.1,0.06151420909,17517
+oc_like,only_293,resorption,rolipram@0.1,0.02348322791,17517
+oc_like,only_293,resorption,sulfasalazine@30,0.03421146842,17517
+oc_like,only_293,acp5,alendronate@10,0,17517
+oc_like,only_293,acp5,apremilast@0.1,-0.0162972981,17517
+oc_like,only_293,acp5,apremilast@1,0,17517
+oc_like,only_293,acp5,apremilast@10,0,17517
+oc_like,only_293,acp5,forskolin@25,0.02504015136,17517
+oc_like,only_293,acp5,roflumilast@0.1,0.06758234913,17517
+oc_like,only_293,acp5,rolipram@0.1,0,17517
+oc_like,only_293,acp5,sulfasalazine@30,0.09762242205,17517
+oc_like,omit_61,direct,alendronate@10,0.03344110798,17517
+oc_like,omit_61,direct,apremilast@0.1,0.00133549711,17517
+oc_like,omit_61,direct,apremilast@1,-0.02648269529,17517
+oc_like,omit_61,direct,apremilast@10,-0.006439495538,17517
+oc_like,omit_61,direct,forskolin@25,0.05901125377,17517
+oc_like,omit_61,direct,roflumilast@0.1,0.03012400682,17517
+oc_like,omit_61,direct,rolipram@0.1,0.07381128608,17517
+oc_like,omit_61,direct,sulfasalazine@30,0.03980764387,17517
+oc_like,omit_61,empirical,alendronate@10,-0.04563677884,310
+oc_like,omit_61,empirical,apremilast@0.1,-0.08566212176,310
+oc_like,omit_61,empirical,apremilast@1,0.02062878679,310
+oc_like,omit_61,empirical,apremilast@10,-0.0948185775,310
+oc_like,omit_61,empirical,forskolin@25,0.001493482174,310
+oc_like,omit_61,empirical,roflumilast@0.1,0.07565468599,310
+oc_like,omit_61,empirical,rolipram@0.1,0.04686152969,310
+oc_like,omit_61,empirical,sulfasalazine@30,0.008223182211,310
+oc_like,omit_61,v17,alendronate@10,0.1391667749,310
+oc_like,omit_61,v17,apremilast@0.1,0.09534087238,310
+oc_like,omit_61,v17,apremilast@1,0.02504589302,310
+oc_like,omit_61,v17,apremilast@10,-0.01138268839,310
+oc_like,omit_61,v17,forskolin@25,0.1853405728,310
+oc_like,omit_61,v17,roflumilast@0.1,0.0478754038,310
+oc_like,omit_61,v17,rolipram@0.1,0.1400903369,310
+oc_like,omit_61,v17,sulfasalazine@30,0.08329456068,310
+oc_like,omit_61,separate,alendronate@10,-0.04124838126,310
+oc_like,omit_61,separate,apremilast@0.1,-0.08807339612,310
+oc_like,omit_61,separate,apremilast@1,0.0196490955,310
+oc_like,omit_61,separate,apremilast@10,-0.0931049034,310
+oc_like,omit_61,separate,forskolin@25,0.001052207099,310
+oc_like,omit_61,separate,roflumilast@0.1,0.07872120803,310
+oc_like,omit_61,separate,rolipram@0.1,0.04937896142,310
+oc_like,omit_61,separate,sulfasalazine@30,0.007712257343,310
+oc_like,omit_61,whole_v17,alendronate@10,0.003306435778,17517
+oc_like,omit_61,whole_v17,apremilast@0.1,0.03613270531,17517
+oc_like,omit_61,whole_v17,apremilast@1,0.02336134629,17517
+oc_like,omit_61,whole_v17,apremilast@10,0.00692954896,17517
+oc_like,omit_61,whole_v17,forskolin@25,-0.03639884719,17517
+oc_like,omit_61,whole_v17,roflumilast@0.1,-0.02225508866,17517
+oc_like,omit_61,whole_v17,rolipram@0.1,0.008215835424,17517
+oc_like,omit_61,whole_v17,sulfasalazine@30,0.007027042146,17517
+oc_like,omit_61,whole_separate,alendronate@10,0.008767603257,17517
+oc_like,omit_61,whole_separate,apremilast@0.1,-0.04439734246,17517
+oc_like,omit_61,whole_separate,apremilast@1,-0.02342326442,17517
+oc_like,omit_61,whole_separate,apremilast@10,-0.01860637244,17517
+oc_like,omit_61,whole_separate,forskolin@25,0.02068115883,17517
+oc_like,omit_61,whole_separate,roflumilast@0.1,0.02144972591,17517
+oc_like,omit_61,whole_separate,rolipram@0.1,-0.02095740726,17517
+oc_like,omit_61,whole_separate,sulfasalazine@30,0.02434756504,17517
+oc_like,omit_61,whole_direct,alendronate@10,0.007908536872,17517
+oc_like,omit_61,whole_direct,apremilast@0.1,-0.04506075815,17517
+oc_like,omit_61,whole_direct,apremilast@1,-0.02417202702,17517
+oc_like,omit_61,whole_direct,apremilast@10,-0.01939522817,17517
+oc_like,omit_61,whole_direct,forskolin@25,0.02026861517,17517
+oc_like,omit_61,whole_direct,roflumilast@0.1,0.02071284919,17517
+oc_like,omit_61,whole_direct,rolipram@0.1,-0.02125859628,17517
+oc_like,omit_61,whole_direct,sulfasalazine@30,0.02385824628,17517
+oc_like,omit_61,whole_empirical,alendronate@10,0.008534068631,17517
+oc_like,omit_61,whole_empirical,apremilast@0.1,-0.04455819566,17517
+oc_like,omit_61,whole_empirical,apremilast@1,-0.02364736889,17517
+oc_like,omit_61,whole_empirical,apremilast@10,-0.01889413084,17517
+oc_like,omit_61,whole_empirical,forskolin@25,0.02057653789,17517
+oc_like,omit_61,whole_empirical,roflumilast@0.1,0.02120012939,17517
+oc_like,omit_61,whole_empirical,rolipram@0.1,-0.02113541241,17517
+oc_like,omit_61,whole_empirical,sulfasalazine@30,0.02414203504,17517
+oc_like,omit_61,conditional 750,alendronate@10,0.008557950848,17517
+oc_like,omit_61,conditional 750,apremilast@0.1,0.05861737154,17517
+oc_like,omit_61,conditional 750,apremilast@1,0.0363255372,17517
+oc_like,omit_61,conditional 750,apremilast@10,0.0394888334,17517
+oc_like,omit_61,conditional 750,forskolin@25,0.004674201665,17517
+oc_like,omit_61,conditional 750,roflumilast@0.1,0.004863381415,17517
+oc_like,omit_61,conditional 750,rolipram@0.1,0.04682489846,17517
+oc_like,omit_61,conditional 750,sulfasalazine@30,-0.0186640351,17517
+oc_like,omit_61,conditional 1500,alendronate@10,0.01592051617,17517
+oc_like,omit_61,conditional 1500,apremilast@0.1,-0.03867286592,17517
+oc_like,omit_61,conditional 1500,apremilast@1,-0.03054952559,17517
+oc_like,omit_61,conditional 1500,apremilast@10,-0.02128820539,17517
+oc_like,omit_61,conditional 1500,forskolin@25,0.01728009877,17517
+oc_like,omit_61,conditional 1500,roflumilast@0.1,0.01326206815,17517
+oc_like,omit_61,conditional 1500,rolipram@0.1,-0.01913409083,17517
+oc_like,omit_61,conditional 1500,sulfasalazine@30,0.01943749023,17517
+oc_like,omit_61,separate 750,alendronate@10,0.005707718294,17517
+oc_like,omit_61,separate 750,apremilast@0.1,-0.04520194725,17517
+oc_like,omit_61,separate 750,apremilast@1,-0.02471231929,17517
+oc_like,omit_61,separate 750,apremilast@10,-0.01922164439,17517
+oc_like,omit_61,separate 750,forskolin@25,0.02153190984,17517
+oc_like,omit_61,separate 750,roflumilast@0.1,0.0199773884,17517
+oc_like,omit_61,separate 750,rolipram@0.1,-0.02098605195,17517
+oc_like,omit_61,separate 750,sulfasalazine@30,0.02186613647,17517
+oc_like,omit_61,separate 1500,alendronate@10,0.00639223762,17517
+oc_like,omit_61,separate 1500,apremilast@0.1,-0.04481880601,17517
+oc_like,omit_61,separate 1500,apremilast@1,-0.0243549872,17517
+oc_like,omit_61,separate 1500,apremilast@10,-0.01894273593,17517
+oc_like,omit_61,separate 1500,forskolin@25,0.02170342808,17517
+oc_like,omit_61,separate 1500,roflumilast@0.1,0.02027282549,17517
+oc_like,omit_61,separate 1500,rolipram@0.1,-0.02061012645,17517
+oc_like,omit_61,separate 1500,sulfasalazine@30,0.02257913075,17517
+oc_like,omit_61,resorption,alendronate@10,-0.009929161384,17517
+oc_like,omit_61,resorption,apremilast@0.1,-0.01267152738,17517
+oc_like,omit_61,resorption,apremilast@1,-0.008836491429,17517
+oc_like,omit_61,resorption,apremilast@10,-0.01548592651,17517
+oc_like,omit_61,resorption,forskolin@25,0.01824197186,17517
+oc_like,omit_61,resorption,roflumilast@0.1,0.04058245295,17517
+oc_like,omit_61,resorption,rolipram@0.1,0.04051699794,17517
+oc_like,omit_61,resorption,sulfasalazine@30,0.0401074727,17517
+oc_like,omit_61,acp5,alendronate@10,-0.004112326698,17517
+oc_like,omit_61,acp5,apremilast@0.1,-0.01582959302,17517
+oc_like,omit_61,acp5,apremilast@1,-0.00416362359,17517
+oc_like,omit_61,acp5,apremilast@10,-0.004527747726,17517
+oc_like,omit_61,acp5,forskolin@25,0.02808002831,17517
+oc_like,omit_61,acp5,roflumilast@0.1,0.04594290196,17517
+oc_like,omit_61,acp5,rolipram@0.1,-0.004573991532,17517
+oc_like,omit_61,acp5,sulfasalazine@30,0.1328829783,17517
+oc_like,omit_127,direct,alendronate@10,-0.0259920214,17517
+oc_like,omit_127,direct,apremilast@0.1,-0.03365042722,17517
+oc_like,omit_127,direct,apremilast@1,-0.04696081963,17517
+oc_like,omit_127,direct,apremilast@10,-0.02453014796,17517
+oc_like,omit_127,direct,forskolin@25,0.02568616486,17517
+oc_like,omit_127,direct,roflumilast@0.1,0.02544714778,17517
+oc_like,omit_127,direct,rolipram@0.1,0.07230626852,17517
+oc_like,omit_127,direct,sulfasalazine@30,0.007727813852,17517
+oc_like,omit_127,empirical,alendronate@10,-0.05659440001,310
+oc_like,omit_127,empirical,apremilast@0.1,-0.1257739606,310
+oc_like,omit_127,empirical,apremilast@1,-0.1172785417,310
+oc_like,omit_127,empirical,apremilast@10,-0.1368465539,310
+oc_like,omit_127,empirical,forskolin@25,-0.02668943164,310
+oc_like,omit_127,empirical,roflumilast@0.1,0.04966114126,310
+oc_like,omit_127,empirical,rolipram@0.1,-0.005635644927,310
+oc_like,omit_127,empirical,sulfasalazine@30,0.004026101456,310
+oc_like,omit_127,v17,alendronate@10,-0.02372113045,310
+oc_like,omit_127,v17,apremilast@0.1,0.04965729393,310
+oc_like,omit_127,v17,apremilast@1,0.03545069721,310
+oc_like,omit_127,v17,apremilast@10,-0.01720944006,310
+oc_like,omit_127,v17,forskolin@25,0.1625197017,310
+oc_like,omit_127,v17,roflumilast@0.1,0.05740235457,310
+oc_like,omit_127,v17,rolipram@0.1,0.1544658698,310
+oc_like,omit_127,v17,sulfasalazine@30,0.100884376,310
+oc_like,omit_127,separate,alendronate@10,-0.0557381622,310
+oc_like,omit_127,separate,apremilast@0.1,-0.1296998092,310
+oc_like,omit_127,separate,apremilast@1,-0.120786561,310
+oc_like,omit_127,separate,apremilast@10,-0.1372176411,310
+oc_like,omit_127,separate,forskolin@25,-0.03138326201,310
+oc_like,omit_127,separate,roflumilast@0.1,0.05408918293,310
+oc_like,omit_127,separate,rolipram@0.1,-0.002010623547,310
+oc_like,omit_127,separate,sulfasalazine@30,0.0003342069302,310
+oc_like,omit_127,whole_v17,alendronate@10,0.0189301445,17517
+oc_like,omit_127,whole_v17,apremilast@0.1,0.05799107169,17517
+oc_like,omit_127,whole_v17,apremilast@1,0.06627534768,17517
+oc_like,omit_127,whole_v17,apremilast@10,0.03662809136,17517
+oc_like,omit_127,whole_v17,forskolin@25,-0.01740889228,17517
+oc_like,omit_127,whole_v17,roflumilast@0.1,0.004590078,17517
+oc_like,omit_127,whole_v17,rolipram@0.1,0.0005259778895,17517
+oc_like,omit_127,whole_v17,sulfasalazine@30,0.03677530786,17517
+oc_like,omit_127,whole_separate,alendronate@10,-0.01663162285,17517
+oc_like,omit_127,whole_separate,apremilast@0.1,-0.07998447191,17517
+oc_like,omit_127,whole_separate,apremilast@1,-0.08647918341,17517
+oc_like,omit_127,whole_separate,apremilast@10,-0.06084594779,17517
+oc_like,omit_127,whole_separate,forskolin@25,-0.007191547409,17517
+oc_like,omit_127,whole_separate,roflumilast@0.1,0.0001939883906,17517
+oc_like,omit_127,whole_separate,rolipram@0.1,-0.03172466235,17517
+oc_like,omit_127,whole_separate,sulfasalazine@30,0.008233947287,17517
+oc_like,omit_127,whole_direct,alendronate@10,-0.01776017237,17517
+oc_like,omit_127,whole_direct,apremilast@0.1,-0.08087371254,17517
+oc_like,omit_127,whole_direct,apremilast@1,-0.08728158253,17517
+oc_like,omit_127,whole_direct,apremilast@10,-0.06168190527,17517
+oc_like,omit_127,whole_direct,forskolin@25,-0.007707286684,17517
+oc_like,omit_127,whole_direct,roflumilast@0.1,-0.0006612279418,17517
+oc_like,omit_127,whole_direct,rolipram@0.1,-0.03211354397,17517
+oc_like,omit_127,whole_direct,sulfasalazine@30,0.007468629923,17517
+oc_like,omit_127,whole_empirical,alendronate@10,-0.01682759915,17517
+oc_like,omit_127,whole_empirical,apremilast@0.1,-0.08015184162,17517
+oc_like,omit_127,whole_empirical,apremilast@1,-0.08659186159,17517
+oc_like,omit_127,whole_empirical,apremilast@10,-0.06106846985,17517
+oc_like,omit_127,whole_empirical,forskolin@25,-0.007144300358,17517
+oc_like,omit_127,whole_empirical,roflumilast@0.1,2.852805589e-05,17517
+oc_like,omit_127,whole_empirical,rolipram@0.1,-0.03182447422,17517
+oc_like,omit_127,whole_empirical,sulfasalazine@30,0.008059540476,17517
+oc_like,omit_127,conditional 750,alendronate@10,0.02945087895,17517
+oc_like,omit_127,conditional 750,apremilast@0.1,0.09358705151,17517
+oc_like,omit_127,conditional 750,apremilast@1,0.09572203047,17517
+oc_like,omit_127,conditional 750,apremilast@10,0.07866517041,17517
+oc_like,omit_127,conditional 750,forskolin@25,0.02853550211,17517
+oc_like,omit_127,conditional 750,roflumilast@0.1,0.01880084984,17517
+oc_like,omit_127,conditional 750,rolipram@0.1,0.06254144535,17517
+oc_like,omit_127,conditional 750,sulfasalazine@30,-0.01439797168,17517
+oc_like,omit_127,conditional 1500,alendronate@10,-0.01451129352,17517
+oc_like,omit_127,conditional 1500,apremilast@0.1,-0.07016706112,17517
+oc_like,omit_127,conditional 1500,apremilast@1,-0.07064571982,17517
+oc_like,omit_127,conditional 1500,apremilast@10,-0.04907534651,17517
+oc_like,omit_127,conditional 1500,forskolin@25,0.00447591372,17517
+oc_like,omit_127,conditional 1500,roflumilast@0.1,0.004534601554,17517
+oc_like,omit_127,conditional 1500,rolipram@0.1,-0.01994303345,17517
+oc_like,omit_127,conditional 1500,sulfasalazine@30,0.003229824523,17517
+oc_like,omit_127,separate 750,alendronate@10,-0.01901736017,17517
+oc_like,omit_127,separate 750,apremilast@0.1,-0.08059001719,17517
+oc_like,omit_127,separate 750,apremilast@1,-0.08771628974,17517
+oc_like,omit_127,separate 750,apremilast@10,-0.06163855022,17517
+oc_like,omit_127,separate 750,forskolin@25,-0.007689675889,17517
+oc_like,omit_127,separate 750,roflumilast@0.1,-0.002440659079,17517
+oc_like,omit_127,separate 750,rolipram@0.1,-0.03081056356,17517
+oc_like,omit_127,separate 750,sulfasalazine@30,0.004536774926,17517
+oc_like,omit_127,separate 1500,alendronate@10,-0.01858113071,17517
+oc_like,omit_127,separate 1500,apremilast@0.1,-0.08024503834,17517
+oc_like,omit_127,separate 1500,apremilast@1,-0.08733415237,17517
+oc_like,omit_127,separate 1500,apremilast@10,-0.06137364372,17517
+oc_like,omit_127,separate 1500,forskolin@25,-0.007588351087,17517
+oc_like,omit_127,separate 1500,roflumilast@0.1,-0.00187932099,17517
+oc_like,omit_127,separate 1500,rolipram@0.1,-0.0305280652,17517
+oc_like,omit_127,separate 1500,sulfasalazine@30,0.005373713918,17517
+oc_like,omit_127,resorption,alendronate@10,-0.01963069087,17517
+oc_like,omit_127,resorption,apremilast@0.1,-0.0267833496,17517
+oc_like,omit_127,resorption,apremilast@1,-0.02463586079,17517
+oc_like,omit_127,resorption,apremilast@10,-0.02146892041,17517
+oc_like,omit_127,resorption,forskolin@25,0.01728987399,17517
+oc_like,omit_127,resorption,roflumilast@0.1,0.02336089015,17517
+oc_like,omit_127,resorption,rolipram@0.1,0.04189098161,17517
+oc_like,omit_127,resorption,sulfasalazine@30,5.35776726e-05,17517
+oc_like,omit_127,acp5,alendronate@10,0,17517
+oc_like,omit_127,acp5,apremilast@0.1,-0.01171391568,17517
+oc_like,omit_127,acp5,apremilast@1,0,17517
+oc_like,omit_127,acp5,apremilast@10,0,17517
+oc_like,omit_127,acp5,forskolin@25,0.0715372836,17517
+oc_like,omit_127,acp5,roflumilast@0.1,0.05078766726,17517
+oc_like,omit_127,acp5,rolipram@0.1,0.04732647571,17517
+oc_like,omit_127,acp5,sulfasalazine@30,0.07098168113,17517
+oc_like,omit_293,direct,alendronate@10,0.01629640734,17517
+oc_like,omit_293,direct,apremilast@0.1,-0.02107277083,17517
+oc_like,omit_293,direct,apremilast@1,-0.02747316639,17517
+oc_like,omit_293,direct,apremilast@10,-0.04250587844,17517
+oc_like,omit_293,direct,forskolin@25,0.06186833226,17517
+oc_like,omit_293,direct,roflumilast@0.1,0.02081666652,17517
+oc_like,omit_293,direct,rolipram@0.1,0.06383767717,17517
+oc_like,omit_293,direct,sulfasalazine@30,0.0594648618,17517
+oc_like,omit_293,empirical,alendronate@10,-0.01293883147,310
+oc_like,omit_293,empirical,apremilast@0.1,-0.1074136606,310
+oc_like,omit_293,empirical,apremilast@1,-0.01620129096,310
+oc_like,omit_293,empirical,apremilast@10,-0.08479398936,310
+oc_like,omit_293,empirical,forskolin@25,0.03834810318,310
+oc_like,omit_293,empirical,roflumilast@0.1,0.06068780107,310
+oc_like,omit_293,empirical,rolipram@0.1,0.1346516992,310
+oc_like,omit_293,empirical,sulfasalazine@30,0.02032059639,310
+oc_like,omit_293,v17,alendronate@10,-0.02740541481,310
+oc_like,omit_293,v17,apremilast@0.1,0.00383249465,310
+oc_like,omit_293,v17,apremilast@1,-0.02530470136,310
+oc_like,omit_293,v17,apremilast@10,-0.08936695783,310
+oc_like,omit_293,v17,forskolin@25,0.1679846838,310
+oc_like,omit_293,v17,roflumilast@0.1,0.0241509327,310
+oc_like,omit_293,v17,rolipram@0.1,0.0434637928,310
+oc_like,omit_293,v17,sulfasalazine@30,0.05848645671,310
+oc_like,omit_293,separate,alendronate@10,-0.01004946732,310
+oc_like,omit_293,separate,apremilast@0.1,-0.1140750464,310
+oc_like,omit_293,separate,apremilast@1,-0.0217615127,310
+oc_like,omit_293,separate,apremilast@10,-0.09065297453,310
+oc_like,omit_293,separate,forskolin@25,0.03253799312,310
+oc_like,omit_293,separate,roflumilast@0.1,0.05966922784,310
+oc_like,omit_293,separate,rolipram@0.1,0.1383293168,310
+oc_like,omit_293,separate,sulfasalazine@30,0.01854647437,310
+oc_like,omit_293,whole_v17,alendronate@10,-0.03076852444,17517
+oc_like,omit_293,whole_v17,apremilast@0.1,0.03460461868,17517
+oc_like,omit_293,whole_v17,apremilast@1,0.02996874158,17517
+oc_like,omit_293,whole_v17,apremilast@10,0.01310958967,17517
+oc_like,omit_293,whole_v17,forskolin@25,-0.03385969465,17517
+oc_like,omit_293,whole_v17,roflumilast@0.1,-0.03224486987,17517
+oc_like,omit_293,whole_v17,rolipram@0.1,-0.005798371244,17517
+oc_like,omit_293,whole_v17,sulfasalazine@30,0.007427090263,17517
+oc_like,omit_293,whole_separate,alendronate@10,0.04405346019,17517
+oc_like,omit_293,whole_separate,apremilast@0.1,-0.05437209734,17517
+oc_like,omit_293,whole_separate,apremilast@1,-0.03513239401,17517
+oc_like,omit_293,whole_separate,apremilast@10,-0.02877241904,17517
+oc_like,omit_293,whole_separate,forskolin@25,0.01832208597,17517
+oc_like,omit_293,whole_separate,roflumilast@0.1,0.06435866552,17517
+oc_like,omit_293,whole_separate,rolipram@0.1,0.02906066827,17517
+oc_like,omit_293,whole_separate,sulfasalazine@30,0.06560588508,17517
+oc_like,omit_293,whole_direct,alendronate@10,0.04355421879,17517
+oc_like,omit_293,whole_direct,apremilast@0.1,-0.0547510225,17517
+oc_like,omit_293,whole_direct,apremilast@1,-0.03538549089,17517
+oc_like,omit_293,whole_direct,apremilast@10,-0.02913074993,17517
+oc_like,omit_293,whole_direct,forskolin@25,0.01815529622,17517
+oc_like,omit_293,whole_direct,roflumilast@0.1,0.06401090308,17517
+oc_like,omit_293,whole_direct,rolipram@0.1,0.02890880546,17517
+oc_like,omit_293,whole_direct,sulfasalazine@30,0.06549494486,17517
+oc_like,omit_293,whole_empirical,alendronate@10,0.04387174896,17517
+oc_like,omit_293,whole_empirical,apremilast@0.1,-0.0545170576,17517
+oc_like,omit_293,whole_empirical,apremilast@1,-0.03525996862,17517
+oc_like,omit_293,whole_empirical,apremilast@10,-0.02894989518,17517
+oc_like,omit_293,whole_empirical,forskolin@25,0.01830215185,17517
+oc_like,omit_293,whole_empirical,roflumilast@0.1,0.06415656012,17517
+oc_like,omit_293,whole_empirical,rolipram@0.1,0.02886093915,17517
+oc_like,omit_293,whole_empirical,sulfasalazine@30,0.06547042981,17517
+oc_like,omit_293,conditional 750,alendronate@10,-0.03389447162,17517
+oc_like,omit_293,conditional 750,apremilast@0.1,0.06552679584,17517
+oc_like,omit_293,conditional 750,apremilast@1,0.04137788826,17517
+oc_like,omit_293,conditional 750,apremilast@10,0.04043208587,17517
+oc_like,omit_293,conditional 750,forskolin@25,0.001989283479,17517
+oc_like,omit_293,conditional 750,roflumilast@0.1,-0.05576250926,17517
+oc_like,omit_293,conditional 750,rolipram@0.1,-0.01973643377,17517
+oc_like,omit_293,conditional 750,sulfasalazine@30,-0.07995800713,17517
+oc_like,omit_293,conditional 1500,alendronate@10,0.03805791182,17517
+oc_like,omit_293,conditional 1500,apremilast@0.1,-0.05363139585,17517
+oc_like,omit_293,conditional 1500,apremilast@1,-0.03491621897,17517
+oc_like,omit_293,conditional 1500,apremilast@10,-0.03601253347,17517
+oc_like,omit_293,conditional 1500,forskolin@25,0.02250170467,17517
+oc_like,omit_293,conditional 1500,roflumilast@0.1,0.05160428513,17517
+oc_like,omit_293,conditional 1500,rolipram@0.1,0.01755354669,17517
+oc_like,omit_293,conditional 1500,sulfasalazine@30,0.05330796619,17517
+oc_like,omit_293,separate 750,alendronate@10,0.04234291203,17517
+oc_like,omit_293,separate 750,apremilast@0.1,-0.05351304659,17517
+oc_like,omit_293,separate 750,apremilast@1,-0.03546534617,17517
+oc_like,omit_293,separate 750,apremilast@10,-0.02812339057,17517
+oc_like,omit_293,separate 750,forskolin@25,0.01946546387,17517
+oc_like,omit_293,separate 750,roflumilast@0.1,0.06238562565,17517
+oc_like,omit_293,separate 750,rolipram@0.1,0.0283569631,17517
+oc_like,omit_293,separate 750,sulfasalazine@30,0.0618086692,17517
+oc_like,omit_293,separate 1500,alendronate@10,0.042624933,17517
+oc_like,omit_293,separate 1500,apremilast@0.1,-0.05337627609,17517
+oc_like,omit_293,separate 1500,apremilast@1,-0.03516743299,17517
+oc_like,omit_293,separate 1500,apremilast@10,-0.02814707917,17517
+oc_like,omit_293,separate 1500,forskolin@25,0.01959869421,17517
+oc_like,omit_293,separate 1500,roflumilast@0.1,0.06281751691,17517
+oc_like,omit_293,separate 1500,rolipram@0.1,0.02878355612,17517
+oc_like,omit_293,separate 1500,sulfasalazine@30,0.06274094294,17517
+oc_like,omit_293,resorption,alendronate@10,-0.03681554821,17517
+oc_like,omit_293,resorption,apremilast@0.1,-0.02585349461,17517
+oc_like,omit_293,resorption,apremilast@1,-0.03266590546,17517
+oc_like,omit_293,resorption,apremilast@10,-0.05015603421,17517
+oc_like,omit_293,resorption,forskolin@25,0.01843827704,17517
+oc_like,omit_293,resorption,roflumilast@0.1,-0.02778993791,17517
+oc_like,omit_293,resorption,rolipram@0.1,0.06462460557,17517
+oc_like,omit_293,resorption,sulfasalazine@30,-0.009877529824,17517
+oc_like,omit_293,acp5,alendronate@10,-0.005284887524,17517
+oc_like,omit_293,acp5,apremilast@0.1,-0.00502227823,17517
+oc_like,omit_293,acp5,apremilast@1,-0.005448776495,17517
+oc_like,omit_293,acp5,apremilast@10,-0.005641608429,17517
+oc_like,omit_293,acp5,forskolin@25,0.06984019958,17517
+oc_like,omit_293,acp5,roflumilast@0.1,-0.004319211455,17517
+oc_like,omit_293,acp5,rolipram@0.1,0.05984350877,17517
+oc_like,omit_293,acp5,sulfasalazine@30,0.0766913356,17517

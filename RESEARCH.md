@@ -1,14 +1,24 @@
 # Osteoporosis treatment research
 
-Which interventions merit testing for fracture prevention while preserving mobility? Six model-selected drugs outranked six controls on average in RNA confirmation. None qualified for the proposed bone-resorption assay.
+**Use fewer fractures as the benchmark.** In a [Japanese trial of daily minodronate](research/treatment/human_use/README.md) in women with prior vertebral fractures, new vertebral fractures on imaging occurred in 10.4% versus 24.0% on placebo over two years. In [men with osteoporosis](research/treatment/trial_effects/README.md), a different trial of zoledronic acid found 1.6% versus 4.9%. These trials do not compare the drugs with one another or establish hip protection.
+
+[All eight placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md) · [Fractures across drugs](research/treatment/fractures/share.md) · [Bone biopsy results](research/treatment/biopsy/DENOSUMAB.md)
 
 ## Research approach
 
-Reconcile active US Orange Book ingredients with ChEMBL phase-4 records and keep the exact structures, formulations and routes. CellGemma scored 2,265 distinct structures against two human osteoclast input profiles and two maturation signatures. We took the six highest-ranked US-listed candidates and six score-independent controls into 256 longer responses, including untreated prompts. The experiment measured model repeatability on a bone-cell RNA task. The patient outcomes are fragility fractures, mobility and harms. [Catalogue and coverage](results/catalog_screen/REPORT.md) · [Frozen protocol](protocols/catalog_screen.md)
+Look for less erosion while monitoring bone formation, cell survival and harms. [Human denosumab data](research/treatment/biopsy/DENOSUMAB.md) show why both sides of turnover matter. A marker of breakdown and a marker of formation fell together in all 24 treated women. For an experimental lead, [TUG-891](research/treatment/ffar4/model/README.md), a large decrease in erosion coincided with a low viability signal in another assay. [Apremilast](research/treatment/pde4/EXPOSURE.md) poses a separate question about the concentration reaching bone.
 
-Use a marketed antifracture drug to anchor the clinical endpoint. Search bone-cell studies for a peptide with a measured functional effect and supplement trials for a defined formulation and population. Osteoclast resorption and osteoblast formation need different controls. [Shared candidate search and ranking protocol](research/PROTOCOL.md)
+[ParticleGAN, Google CellGemma and the trained networks](research/treatment/mechanisms/README.md) supplied inputs to [16 learned preferences](research/treatment/feedback/README.md). A reduction in warnings from adding generated profiles reversed on [41 more bone compounds](research/treatment/feedback/extension/README.md). In the [marrow study](research/treatment/pde4/README.md), total cells fell more than the osteoclast marker count at the closest apremilast concentration to the free plasma estimate. Keep total cell counts, metabolic activity and function beside the marker. See also [estradiol in human biopsies](research/treatment/biopsy/ESTRADIOL.md).
+
+[Learning from the same screen](research/treatment/feedback/within/README.md) led one controller to four hits missed by regression in five slots. Two simpler pairings tied the best ten-slot result. [RG-108 and DMOG](research/treatment/feedback/within/FUNCTION.md) have mixed evidence on mineral formation and bone strength.
+
+[CellGemma and the trained networks](research/treatment/transfer/README.md) ranked odanacatib first in one comparison despite evidence of excess stroke. Every trial in that panel passed its specified efficacy threshold. There was no way to demonstrate an advantage over random selection.
+
+**How the earlier screen worked.** The [catalogue](results/catalog_screen/REPORT.md) scored 2,265 structures against two osteoclast profiles. The [original confirmation](protocols/catalog_screen.md) used a restricted subset of US-listed drugs. The [current search](research/PROTOCOL.md) starts from the needed function and includes medicines used elsewhere, experimental agents and other interventions.
 
 ## Candidate leaderboard
+
+**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
 
 The table shows the first three candidates in the longer confirmation, ordered by worst rank across the four settings, then mean rank and ID. Each rank compares the same 12 drugs. The advance rule also required a positive margin and at least six wins over untreated in eight draws in every setting. [All 12 confirmations](results/catalog_screen/confirmation_ranking.csv) · [All 2,265 first-pass ranks](results/catalog_screen/ranking.csv)
 
@@ -41,16 +51,475 @@ The six leaders averaged rank 4.96 of 12, versus 8.04 for the six controls. The 
 
 <!-- begin follow-ups -->
 
+### Bone formation warnings using CellGemma representations
 
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Measured difference | 2 / 5 | 0 |
+| Separate fit difference | 2 / 5 | 0 |
+| Reference input | 1 / 5 | 0 |
+| Measured case input | 1 / 5 | 0 |
+| Structure and measured case input | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 1 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Drug text | 0 / 5 | 0 |
+| Model before cell input | 0 / 5 | 0 |
+| Joint fit difference | 0 / 5 | 0 |
+| Structure and drug text | 0 / 5 | 0 |
+| Structure and model before cell input | 0 / 5 | 0 |
+| Structure and reference input | 0 / 5 | 0 |
+| Structure and measured difference | 0 / 5 | 0 |
+| Structure and joint fit difference | 0 / 5 | 0 |
+| Structure and separate fit difference | 0 / 5 | 0 |
+
+### Osteoporosis · retrieval of clinical development targets
+
+Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Human genetics | 4 / 20 | 0 |
+| Separate ParticleGAN and genetics | 4 / 20 | 0 |
+| Measured change and genetics | 4 / 20 | 0 |
+| Separate ParticleGAN | 2 / 20 | 0 |
+| Joint ParticleGAN | 2 / 20 | 0 |
+| Measured change | 2 / 20 | 0 |
+| Empirical reconstruction | 2 / 20 | 0 |
+| Number of drugs and genetics | 2 / 20 | 0 |
+| Number of drugs | 1 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| CellGemma residual | 0 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
+
+### Osteoporosis · predict drug RNA across chemical families
+
+Measured 24 h RNA opposition in THP1 at 10 µM above 0.070819 (full precision in forecast.csv). Retrospective transfer to 109 reserved compounds after fitting to 410. One slot per compound. No evidence of functional benefit from RNA alone. [Source](research/treatment/mechanisms/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-family-transfer/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 3 / 10 | 0 |
+| Assay networks | 3 / 10 | 0 |
+| Character counts | 2 / 10 | 0 |
+| ChemBERTa | 2 / 10 | 0 |
+| Combined chemistry | 2 / 10 | 0 |
+| Linked with prefix | 2 / 10 | 0 |
+| CellGemma with ParticleGAN | 2 / 10 | 0 |
+| Training mean | 1 / 10 | 0 |
+| Three neighbors | 1 / 10 | 0 |
+| CellGemma prefix | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+
+### FFAR4 calcium response
+
+FFAR4 EC50 at or below 300 nM. Source intervals restored after scoring. No FFAR1 selectivity test. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-calcium/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Chemical kernel ridge | 4 / 5 | 1 |
+| Three neighbors | 3 / 5 | 1 |
+| TUG-891 similarity | 2 / 5 | 2 |
+
+### Osteoclast erosion at 10 µM
+
+At least 20% lower median eroded area than vehicle across the complete reading range. One pick among four agonists. Price et al. 2025, Figure 5E. Retrospective calibration on known published directions. The imaging comparator uses the same study. This endpoint cannot establish cell survival, protection against fracture or safety. [Source](research/treatment/ffar4/model/ALLOCATION.md) · [Registered lists](research/rounds/2026-12-12-ffar4-erosion/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Component full RNA | 1 / 1 | 0 |
+| Conditional ParticleGAN | 1 / 1 | 0 |
+| Conditional full RNA | 1 / 1 | 0 |
+| Direct full RNA | 1 / 1 | 0 |
+| Erosion regression | 1 / 1 | 0 |
+| Measured nuclear signal | 1 / 1 | 0 |
+| Observed RNA | 1 / 1 | 0 |
+| Observed components | 1 / 1 | 0 |
+| Separate ParticleGAN | 1 / 1 | 0 |
+| Separate full RNA | 1 / 1 | 0 |
+| Target abundance | 1 / 1 | 0 |
+| Tied scores | 1 / 1 | 0 |
+
+### FFAR4 dynamic mass response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-mass/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 1 |
+
+### FFAR4 inositol phosphate response
+
+FFAR4 EC50 at or below 300 nM and FFAR1 EC50 at least 3,000 nM. Uninformative limits remain unresolved. This tests receptor activity. Retrospective export of ordered choices committed at ae27b99 before scoring. [Source](research/treatment/ffar4/ligands/README.md) · [Registered lists](research/rounds/2026-12-12-ffar4-phosphate/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| TUG-891 similarity | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Chemical kernel ridge | 0 / 5 | 0 |
+
+### GPR35 activity in a newer chemical series
+
+Agonist EC50 at or below 1 µM. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-dose/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 5 / 5 | 0 |
+| Chemical kernel ridge | 5 / 5 | 0 |
+| Acidity | 2 / 5 | 0 |
+
+### GPR35 activity in a different library
+
+Response at least 50% of maximum. Full held panel. Receptor activation alone cannot establish reduced erosion. Retrospective export of ordered choices committed at 28a62ef before scoring. [Source](research/treatment/gpr35/README.md) · [Registered lists](research/rounds/2026-12-12-gpr35-library/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest positive | 0 / 10 | 0 |
+| Chemical kernel ridge | 0 / 10 | 0 |
+| Acidity | 0 / 10 | 0 |
+
+### Bone formation warnings using independent RNA profiles
+
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 1 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three RNA neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| RNA kernel | 0 / 5 | 0 |
+| Chemistry plus RNA | 0 / 5 | 0 |
+| Cell line count and agreement | 0 / 5 | 0 |
+| Mixture with measured contrast | 0 / 5 | 0 |
+| Mixture with ParticleGAN | 0 / 5 | 0 |
+| Mixture with separate fits | 0 / 5 | 0 |
+
+### Bone formation warnings from an independent screen
+
+Day 14 ALP per DNA at most 70% of control. A hit is a warning. External transfer with choices stored before measuring supplementary bars. Selected article examples were known. Low ALP may reflect toxicity. No therapeutic effect is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 0 / 5 | 0 |
+| Three chemical neighbors | 0 / 5 | 0 |
+| Three image neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Image kernel | 0 / 5 | 0 |
+| Equal kernel mixture | 0 / 5 | 0 |
+| Image response length | 0 / 5 | 1 |
+
+### TRAP-positive cells adjusted for total human marrow cells
+
+At least 20% lower ratio of group means, retaining at least 80% of total cells across the reading interval. Retrospective. Two of five conditions, three concentrations of one drug. Published directions known. No erosion, survival or fracture endpoint. [Source](research/treatment/pde4/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pde4/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Panel conditional | 0 / 2 | 0 |
+| Panel measured difference | 0 / 2 | 0 |
+| Panel projected difference | 0 / 2 | 0 |
+| Panel separate | 0 / 2 | 0 |
+| Whole measured difference | 0 / 2 | 0 |
+| Whole projected difference | 0 / 2 | 0 |
+| Whole separate 3000 | 0 / 2 | 0 |
+| Whole conditional 3000 | 0 / 2 | 0 |
+| Whole conditional 750 | 0 / 2 | 0 |
+| Whole conditional 1500 | 0 / 2 | 0 |
+| Whole separate 750 | 0 / 2 | 0 |
+| Whole separate 1500 | 0 / 2 | 0 |
+| Resorption markers | 0 / 2 | 0 |
+| ACP5 only | 0 / 2 | 0 |
+| Lower concentration | 0 / 2 | 0 |
+| Higher concentration | 0 / 2 | 0 |
+| Constant score | 0 / 2 | 0 |
+
+### Osteoporosis · RNA rules applied to a cell experiment
+
+ALP per DNA at least equal to control and both MTS values at least 80% of control. Retrospective with known assay results. Five distinct parents among 47 eligible compounds in 40 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 3 / 5 | 0 |
+| Supervised ridge | 3 / 5 | 0 |
+| Elite mean (seed 251) | 3 / 5 | 0 |
+| Supervised ridge (seed 251) | 3 / 5 | 0 |
+| Three neighbors | 2 / 5 | 0 |
+| Initial draw | 2 / 5 | 0 |
+| Elite mean | 2 / 5 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 2 / 5 | 0 |
+| Initial draw (seed 251) | 2 / 5 | 0 |
+| Fresh uniform (seed 251) | 2 / 5 | 0 |
+| Controller settings (seed 251) | 2 / 5 | 0 |
+| Restore variation (seed 251) | 2 / 5 | 0 |
+| Development winner (seed 251) | 2 / 5 | 0 |
+| Prior linked fit | 2 / 5 | 0 |
+| Prior measured fit | 2 / 5 | 0 |
+| Prior reference state | 2 / 5 | 0 |
+| Linked with ParticleGAN | 1 / 5 | 0 |
+| Combined chemistry | 1 / 5 | 0 |
+| Linked with measured state | 1 / 5 | 0 |
+| ParticleGAN 20 at 1200 | 1 / 5 | 0 |
+| Gaussian | 1 / 5 | 0 |
+| Controller settings | 1 / 5 | 0 |
+| Restore variation | 1 / 5 | 0 |
+| Prior chemical fit | 1 / 5 | 0 |
+| Fresh uniform | 0 / 5 | 0 |
+| Development winner | 0 / 5 | 0 |
+| Gaussian (seed 251) | 0 / 5 | 0 |
+
+### Osteoporosis · placebo comparisons by mapped target
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Separate ParticleGAN | 5 / 5 | 0 |
+| Joint ParticleGAN | 5 / 5 | 0 |
+| Measured change | 5 / 5 | 0 |
+| Empirical reconstruction | 5 / 5 | 0 |
+| Reference abundance | 5 / 5 | 0 |
+| Number of drugs | 5 / 5 | 0 |
+| Other indications | 5 / 5 | 0 |
+| Study enrollment | 5 / 5 | 0 |
+
+### Osteoporosis · placebo comparisons by small molecule
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo-molecules/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Separate ParticleGAN | 2 / 2 | 0 |
+| Joint ParticleGAN | 2 / 2 | 0 |
+| Measured change | 2 / 2 | 0 |
+| Empirical reconstruction | 2 / 2 | 0 |
+| Reference abundance | 2 / 2 | 0 |
+| Number of drugs | 2 / 2 | 0 |
+| Other indications | 2 / 2 | 0 |
+| Study enrollment | 2 / 2 | 0 |
+| Separate ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Joint ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Measured state with CellGemma | 2 / 2 | 0 |
+
+### Osteoporosis · transfer from two reference interventions
+
+Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. [Source](research/treatment/transfer/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pretrained/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN with CellGemma, ChemBERTa and tau network | 2 / 2 | 0 |
+| Measured state with the same networks | 2 / 2 | 0 |
+| Joint ParticleGAN with the same networks | 2 / 2 | 0 |
+| Reference state with the same networks | 2 / 2 | 0 |
+| Before cell profile with the same networks | 2 / 2 | 0 |
+| ChemBERTa and tau network | 2 / 2 | 0 |
+| Separate state with ChemBERTa only | 2 / 2 | 0 |
+| Separate state with tau network only | 2 / 2 | 0 |
+| Morgan similarity | 2 / 2 | 0 |
+| Same target and action | 2 / 2 | 0 |
+| Shared mechanism target | 2 / 2 | 0 |
+| ChemBERTa | 2 / 2 | 0 |
+| Tau and viability network | 2 / 2 | 0 |
+| CellGemma on separate ParticleGAN | 2 / 2 | 0 |
+| CellGemma on joint ParticleGAN | 2 / 2 | 0 |
+| CellGemma on measured state | 2 / 2 | 0 |
+| CellGemma on reference state | 2 / 2 | 0 |
+| CellGemma before cell profile | 2 / 2 | 0 |
+| Separate ParticleGAN with CellGemma | 2 / 2 | 0 |
+| Measured state with CellGemma | 2 / 2 | 0 |
+| Separate ParticleGAN | 2 / 2 | 0 |
+| Measured change | 2 / 2 | 0 |
+| Other indications | 2 / 2 | 0 |
+| Study enrollment | 2 / 2 | 0 |
+
+### Osteoporosis · retrieval of human genetic support
+
+Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| CellGemma residual | 2 / 20 | 0 |
+| Separate ParticleGAN | 1 / 20 | 0 |
+| Joint ParticleGAN | 1 / 20 | 0 |
+| Measured change | 1 / 20 | 0 |
+| Empirical reconstruction | 1 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 1 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| Number of drugs | 0 / 20 | 0 |
+
+### Osteoporosis · ParticleGAN decision weights
+
+Same RNA outcome as the family test. Opposition above 0.070819 at 24 h in THP1 at 10 µM. Full precision in forecast.csv. Retrospective. One fixed set of 16 preferences per rule. Ten slots among 109 reserved drugs. Identical family holdout to the RNA test, no independent replication. [Source](research/treatment/mechanisms/SEARCH.md) · [Registered lists](research/rounds/2026-12-12-search/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Fresh uniform | 4 / 10 | 0 |
+| Development winner | 4 / 10 | 0 |
+| Fingerprint | 3 / 10 | 0 |
+| Gaussian | 3 / 10 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 3 / 10 | 0 |
+| Measured state substitution (seed 251) | 3 / 10 | 0 |
+| Combined chemistry | 2 / 10 | 0 |
+| Initial draw | 2 / 10 | 0 |
+| ParticleGAN 20 at 1200 | 2 / 10 | 0 |
+| ParticleGAN 24 at 3000 | 2 / 10 | 0 |
+| Controller settings | 2 / 10 | 0 |
+| Restore variation | 2 / 10 | 0 |
+| Initial draw (seed 251) | 2 / 10 | 0 |
+| ParticleGAN 20 at 3000 (seed 251) | 2 / 10 | 0 |
+| ParticleGAN 24 at 750 (seed 251) | 2 / 10 | 0 |
+| ParticleGAN 24 at 1200 (seed 251) | 2 / 10 | 0 |
+| ParticleGAN 24 at 3000 (seed 251) | 2 / 10 | 0 |
+| Fresh uniform (seed 251) | 2 / 10 | 0 |
+| Controller settings (seed 251) | 2 / 10 | 0 |
+| Development winner (seed 251) | 2 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Three neighbors | 1 / 10 | 0 |
+| ParticleGAN 20 at 750 | 1 / 10 | 0 |
+| ParticleGAN 20 at 3000 | 1 / 10 | 0 |
+| ParticleGAN 24 at 750 | 1 / 10 | 0 |
+| ParticleGAN 24 at 1200 | 1 / 10 | 0 |
+| Elite mean | 1 / 10 | 0 |
+| State removed | 1 / 10 | 0 |
+| Measured state substitution | 1 / 10 | 0 |
+| ParticleGAN 20 at 750 (seed 251) | 1 / 10 | 0 |
+| Gaussian (seed 251) | 1 / 10 | 0 |
+| Elite mean (seed 251) | 1 / 10 | 0 |
+| Restore variation (seed 251) | 1 / 10 | 0 |
+| State removed (seed 251) | 1 / 10 | 0 |
+| Supervised ridge | 0 / 10 | 0 |
+| Supervised ridge (seed 251) | 0 / 10 | 0 |
+
+### Osteoporosis · Five more measurements
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. [Source](research/treatment/feedback/within/COVERAGE.md) · [Registered lists](research/rounds/2026-12-13-coverage/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Ridge + Half initial families, Supervised ridge | 8 / 10 | 0 |
+| Ridge + Game settings within assay | 8 / 10 | 0 |
+| Ridge + Game settings within assay / no_state | 8 / 10 | 0 |
+| Ridge + Half initial families, Elite mean (251) | 8 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings (251) | 7 / 10 | 0 |
+| Supervised ridge | 6 / 10 | 0 |
+| Initial measurement | 6 / 10 | 0 |
+| Ridge + Initial measurement | 6 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings | 6 / 10 | 0 |
+| Ridge + Gaussian | 6 / 10 | 0 |
+| Ridge + Half initial families, Elite mean | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_state | 6 / 10 | 0 |
+| Ridge + Game settings within assay / no_early | 6 / 10 | 0 |
+| Ridge + Elite mean (251) | 6 / 10 | 0 |
+| Ridge + Fresh uniform (251) | 6 / 10 | 0 |
+| Ridge + Gaussian (251) | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_state | 6 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_early | 6 / 10 | 0 |
+| Ridge + Elite mean | 5 / 10 | 0 |
+| Ridge + Initial draws | 5 / 10 | 0 |
+| Ridge + Fresh uniform | 5 / 10 | 0 |
+| Ridge + ParticleGAN within assay | 5 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_early | 5 / 10 | 0 |
+| Ridge + Initial draws (251) | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_state | 5 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_early | 5 / 10 | 0 |
+| Ridge + Fixed linked | 4 / 10 | 0 |
+
+### Osteoporosis · Follow-up after an initial assay
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Retrospective. Five of 38 parents in 34 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Fresh uniform | 5 / 5 | 0 |
+| Gaussian | 5 / 5 | 0 |
+| Gaussian (251) | 5 / 5 | 0 |
+| Initial draws (251) | 4 / 5 | 0 |
+| ParticleGAN controller settings (251) | 4 / 5 | 0 |
+| Refit without generated profiles (251) | 4 / 5 | 0 |
+| Fresh uniform (251) | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Fixed linked | 2 / 5 | 0 |
+| RNA preferences | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| ParticleGAN controller settings | 2 / 5 | 0 |
+| RNA preferences (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Supervised ridge (251) | 2 / 5 | 0 |
+| Refit without initial measurement (251) | 2 / 5 | 0 |
+| Refit without initial measurement | 1 / 5 | 0 |
+| Elite mean | 0 / 5 | 0 |
+| Refit without generated profiles | 0 / 5 | 0 |
+
+### Osteoporosis · Does regression need the neural forecasts?
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. [Source](research/treatment/feedback/within/INPUTS.md) · [Registered lists](research/rounds/2026-12-13-inputs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Smaller ridge / all forecasts | 8 / 10 | 0 |
+| Paired ridge / all forecasts | 8 / 10 | 0 |
+| Smaller ridge / no generated profiles | 8 / 10 | 0 |
+| Smaller ridge / no CellGemma | 8 / 10 | 0 |
+| Paired ridge / no generated profiles | 7 / 10 | 0 |
+| Paired ridge / no CellGemma | 7 / 10 | 0 |
+| Initial measurement | 6 / 10 | 0 |
+| Ridge / all forecasts | 6 / 10 | 0 |
+| Ridge / no generated profiles | 6 / 10 | 0 |
+| Ridge / no CellGemma | 5 / 10 | 0 |
+| Ridge / no neural forecasts | 5 / 10 | 0 |
+| Smaller ridge / no neural forecasts | 5 / 10 | 0 |
+| Paired ridge / no neural forecasts | 5 / 10 | 0 |
+
+### Osteoporosis · Learn from the same assay
+
+Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical outcomes known. Choose five from 38 held parents in 34 families. Fit on 29, select on 12 from the same assay. Failed fits recorded separately. [Source](research/treatment/feedback/within/DESIGN.md) · [Registered lists](research/rounds/2026-12-13-within/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Half initial families, Elite mean (251) | 5 / 5 | 0 |
+| Supervised ridge | 4 / 5 | 0 |
+| Half initial families, Supervised ridge | 4 / 5 | 0 |
+| Game settings within assay | 4 / 5 | 0 |
+| Game settings within assay / no_state | 4 / 5 | 0 |
+| Other assays, ParticleGAN controller settings | 3 / 5 | 0 |
+| Half initial families, Elite mean | 3 / 5 | 0 |
+| Other assays, ParticleGAN controller settings (251) | 3 / 5 | 0 |
+| Elite mean (251) | 3 / 5 | 0 |
+| Fresh uniform (251) | 3 / 5 | 0 |
+| Gaussian (251) | 3 / 5 | 0 |
+| ParticleGAN within assay (251) | 3 / 5 | 0 |
+| ParticleGAN within assay (251) / no_state | 3 / 5 | 0 |
+| ParticleGAN within assay (251) / no_early | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Fresh uniform | 2 / 5 | 0 |
+| Gaussian | 2 / 5 | 0 |
+| ParticleGAN within assay / no_state | 2 / 5 | 0 |
+| ParticleGAN within assay / no_early | 2 / 5 | 0 |
+| Game settings within assay / no_early | 2 / 5 | 0 |
+| Initial draws (251) | 2 / 5 | 0 |
+| Game settings within assay (251) | 2 / 5 | 0 |
+| Game settings within assay (251) / no_state | 2 / 5 | 0 |
+| Game settings within assay (251) / no_early | 2 / 5 | 0 |
+| Fixed linked | 1 / 5 | 0 |
+| Elite mean | 1 / 5 | 0 |
+| ParticleGAN within assay | 1 / 5 | 0 |
 
 <!-- end follow-ups -->
 
 ## Next experiment
 
-Establish a functional benchmark before promoting another RNA leader. In independent human donors measure resorbed mineral area, viable mature osteoclasts and osteoblast formation. Use vehicle, zoledronic acid and octreotide, a peptide with published human osteoclast resorption data, to establish the assay range. Test OGP(10–14) in the formation arm. Use blinded controls to fix a minimum resorption change and acceptable cell loss. Once qualified, compare an exposure-supported evidence list and a revised model list at equal budget on held-out interventions. Advance candidates with replicated functional benefit at reachable, tolerated exposure. Fracture and mobility outcomes require follow-up in people. [Human resorption comparator](https://www.nature.com/articles/s41413-023-00312-6) · [Current functional and exposure questions](STATUS.md#what-evidence-would-change-the-decision)
+Determine how much of the [erosion difference](research/treatment/ffar4/model/query.md) remains per viable mature cell. Include measured active exposure, formation and controls with fracture data. For individual prediction, [repeat the six-variant result](research/treatment/pharmacogenetics/share.md) in different people. Its endpoint is spinal density. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
 Run `python3 -B research/build.py --check` from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. [Machine-readable leaderboard](docs/leaderboard.json) · [Round adapter](research/round.py) · [How to score the next round](research/PROTOCOL.md#replay-or-open-a-round)
 
-[Full catalogue study](results/catalog_screen/REPORT.md) · [Trained networks](STATUS.md#trained-networks) · [Reproduce the underlying screens](README.md#searching-approved-drugs)
+[Full catalogue study](results/catalog_screen/REPORT.md) · [Trained networks](STATUS.md#trained-networks) · [Reproduce the underlying screens](STUDY_GUIDE.md#searching-approved-drugs)

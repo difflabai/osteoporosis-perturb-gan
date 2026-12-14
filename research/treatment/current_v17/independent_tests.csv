@@ -1,0 +1,13 @@
+cohort,baseline,metric,folds,wins,separate,reference,reduction,required,passes
+GSE225974,pooled,energy,3,0,3.561751782,3.252954445,-0.3087973374,False,False
+GSE225974,pooled,contrast_error,3,0,5.095720936,4.717953037,-0.3777678986,False,False
+GSE225974,empirical,energy,3,1,3.561751782,3.527151896,-0.03459988637,True,False
+GSE225974,empirical,contrast_error,3,1,5.095720936,5.092420691,-0.003300244631,True,False
+GSE225974,alternating,energy,3,0,3.561751782,3.259390788,-0.3023609937,True,False
+GSE225974,alternating,contrast_error,3,0,5.095720936,4.717917295,-0.3778036406,True,False
+held_out,pooled,energy,3,3,1.921513294,2.151946583,0.2304332885,False,True
+held_out,pooled,contrast_error,3,3,3.316984095,4.322370951,1.005386856,False,True
+held_out,empirical,energy,3,1,1.921513294,1.918840564,-0.002672730159,True,False
+held_out,empirical,contrast_error,3,1,3.316984095,3.295914165,-0.02106992951,True,False
+held_out,alternating,energy,3,3,1.921513294,2.112585293,0.191071999,True,True
+held_out,alternating,contrast_error,3,3,3.316984095,4.32242419,1.005440095,True,True

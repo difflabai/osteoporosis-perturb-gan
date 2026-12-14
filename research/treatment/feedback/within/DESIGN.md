@@ -1,0 +1,3 @@
+# Can direct feedback from this assay change our five choices?
+
+Use the [shared design fixed before training](https://github.com/difflabai/copd-perturb-gan/blob/110b9b4/research/treatment/feedback/within/PROTOCOL.md). The measured target is the formation marker with adequate metabolic signal. Fit on a subset of the [41 additional entries](../extension/README.md) and select the controller using the remaining development families. Apply the same preferences to the 38 original entries without using their later outcomes. Compare with the first measurement and inexpensive competitors. Retain failures. Historical outcomes were known. [Training membership](membership.csv) · [Development labels](development.csv)

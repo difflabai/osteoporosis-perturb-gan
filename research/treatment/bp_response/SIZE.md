@@ -1,0 +1,5 @@
+# Does having fewer cells account for the weaker ordering?
+
+12 December 2026. The [matching check](DEPTH.md) retained only 60 cells per woman. Mean v17 ordering accuracy was 0.550 over 50 draws, compared with 0.736 for 200 cells at a fixed depth, 0.794 for 200 sampled among those with at least 500 common counts and 0.886 on all accepted cells. A 200-cell comparison cannot isolate the effect of matching when sample size also changes.
+
+For every matched draw save a comparison with 60 cells per person drawn uniformly without replacement from all accepted cells, using a new independent stream (seed 12508). Compute the same projections and technical comparisons. Also compare 60 cells randomly selected from only those falling in any of the 28 shared bins, regardless of bin frequencies (seed 12509). Report the difference of mean ordering accuracies across draws and the distribution within each condition. Restrict conclusions to these particular draws and donors. A loss due to subsets or quality cannot distinguish biological and processing differences. Do not change the initial decision rule.

@@ -1,0 +1,229 @@
+name,rule,check,score,id,method,rank,picked,unique_lead
+DL-175,whole_empirical,full,0.04832623199,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+TUG-891,whole_empirical,full,0.02304543758,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+4-CMTB,whole_empirical,full,0.01811881769,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+zaprinast,whole_empirical,full,0.01282221048,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+TUG-891,v17,full,0.1018219768,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+zaprinast,v17,full,0.07802788356,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+DL-175,v17,full,0.04742398444,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+4-CMTB,v17,full,0.01340263103,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+DL-175,whole_v17,full,0.02432108104,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+4-CMTB,whole_v17,full,0.01043341586,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,full,-0.008046611729,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,full,-0.03025233818,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+DL-175,whole_direct,full,0.04783115854,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+TUG-891,whole_direct,full,0.02271927083,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+4-CMTB,whole_direct,full,0.01794568014,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+zaprinast,whole_direct,full,0.01254860926,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,full,0.01689452855,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,full,-0.01857794036,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+4-CMTB,erosion,full,-0.0499505706,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+DL-175,erosion,full,-0.05504812822,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+4-CMTB,imaging,full,32.15664237,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Measured nuclear signal,1,True,True
+zaprinast,imaging,full,30.90712245,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Measured nuclear signal,2,False,False
+TUG-891,imaging,full,25.56645281,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Measured nuclear signal,3,False,False
+DL-175,imaging,full,-2.086435427,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Measured nuclear signal,4,False,False
+DL-175,direct,full,0.07022688709,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+TUG-891,direct,full,0.03720363634,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+zaprinast,direct,full,0.02904802553,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+4-CMTB,direct,full,0.01387301795,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,full,0.1157638001,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+TUG-891,empirical,full,0.03904822988,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+4-CMTB,empirical,full,0.01799783445,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+zaprinast,empirical,full,-0.02588325978,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,full,0.1144530556,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+TUG-891,separate,full,0.03615271617,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+4-CMTB,separate,full,0.01654075455,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+zaprinast,separate,full,-0.03541524299,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+DL-175,whole_separate,full,0.04845640742,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+TUG-891,whole_separate,full,0.02305927312,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+4-CMTB,whole_separate,full,0.01826910668,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+zaprinast,whole_separate,full,0.01275055933,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False
+DL-175,target,full,0.2873426811,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Target abundance,1,True,True
+zaprinast,target,full,0.09027459549,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Target abundance,2,False,False
+TUG-891,target,full,0.05247408991,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Target abundance,3,False,False
+4-CMTB,target,full,0.05210647695,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Target abundance,4,False,False
+4-CMTB,constant,full,0,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Tied scores,2.5,True,False
+DL-175,constant,full,0,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Tied scores,2.5,False,False
+TUG-891,constant,full,0,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Tied scores,2.5,False,False
+zaprinast,constant,full,0,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Tied scores,2.5,False,False
+DL-175,whole_empirical,omit_127,0.04135936008,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+4-CMTB,whole_empirical,omit_127,0.01618291812,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+zaprinast,whole_empirical,omit_127,0.01002159807,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+TUG-891,whole_empirical,omit_127,0.0003398684768,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+zaprinast,v17,omit_127,0.0885766645,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+TUG-891,v17,omit_127,0.08392975191,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+DL-175,v17,omit_127,0.04249795,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+4-CMTB,v17,omit_127,-0.02446176445,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+DL-175,whole_v17,omit_127,0.02568794264,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+4-CMTB,whole_v17,omit_127,0.01591210014,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,omit_127,0.01132739348,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,omit_127,-0.02561293415,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+DL-175,whole_direct,omit_127,0.0408961536,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+4-CMTB,whole_direct,omit_127,0.01601690315,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+zaprinast,whole_direct,omit_127,0.009779178865,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+TUG-891,whole_direct,omit_127,5.463332484e-05,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,omit_127,0.01125833114,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,omit_127,-0.01334957585,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+DL-175,erosion,omit_127,-0.04701932328,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+4-CMTB,erosion,omit_127,-0.05213059781,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+DL-175,direct,omit_127,0.06876314671,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+zaprinast,direct,omit_127,0.03594458833,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+4-CMTB,direct,omit_127,0.01931810706,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+TUG-891,direct,omit_127,0.01248259063,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,omit_127,0.09980537502,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+4-CMTB,empirical,omit_127,0.03072207707,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+TUG-891,empirical,omit_127,0.01095946359,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+zaprinast,empirical,omit_127,-0.04953412491,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,omit_127,0.0979041255,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+4-CMTB,separate,omit_127,0.03269342201,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+TUG-891,separate,omit_127,0.007202947059,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+zaprinast,separate,omit_127,-0.05771150683,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+DL-175,whole_separate,omit_127,0.04150103502,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+4-CMTB,whole_separate,omit_127,0.01640493447,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+zaprinast,whole_separate,omit_127,0.009986608616,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+TUG-891,whole_separate,omit_127,0.0003340629713,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False
+TUG-891,whole_empirical,omit_293,0.04799623532,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+DL-175,whole_empirical,omit_293,0.0444010509,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+4-CMTB,whole_empirical,omit_293,0.02155332829,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+zaprinast,whole_empirical,omit_293,0.0009181519889,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+TUG-891,v17,omit_293,0.08877241153,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+DL-175,v17,omit_293,0.04364336986,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+zaprinast,v17,omit_293,0.04234125562,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+4-CMTB,v17,omit_293,0.02926300302,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+DL-175,whole_v17,omit_293,0.02232023132,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+4-CMTB,whole_v17,omit_293,0.007176356108,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,omit_293,-0.01137832335,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,omit_293,-0.02249705874,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+TUG-891,whole_direct,omit_293,0.04760233575,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+DL-175,whole_direct,omit_293,0.04387321694,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+4-CMTB,whole_direct,omit_293,0.02143552208,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+zaprinast,whole_direct,omit_293,0.0006448145409,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,omit_293,0.02048797013,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,omit_293,-0.03100565223,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+4-CMTB,erosion,omit_293,-0.04619015571,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+DL-175,erosion,omit_293,-0.05459784052,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+DL-175,direct,omit_293,0.04853552968,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+TUG-891,direct,omit_293,0.04420634082,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+4-CMTB,direct,omit_293,0.01187756245,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+zaprinast,direct,omit_293,-0.001151015907,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,omit_293,0.1267623798,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+TUG-891,empirical,omit_293,0.07227973446,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+4-CMTB,empirical,omit_293,0.03332184283,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+zaprinast,empirical,omit_293,-0.01966330218,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,omit_293,0.1270785051,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+TUG-891,separate,omit_293,0.07277427581,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+4-CMTB,separate,omit_293,0.03223366376,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+zaprinast,separate,omit_293,-0.03040329828,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+TUG-891,whole_separate,omit_293,0.04804810224,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+DL-175,whole_separate,omit_293,0.04452677306,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+4-CMTB,whole_separate,omit_293,0.02168787794,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+zaprinast,whole_separate,omit_293,0.0008390677214,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False
+DL-175,whole_empirical,omit_61,0.0505269806,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+zaprinast,whole_empirical,omit_61,0.04280090732,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+4-CMTB,whole_empirical,omit_61,0.01788922892,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+TUG-891,whole_empirical,omit_61,0.01136685002,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+TUG-891,v17,omit_61,0.08580567725,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+zaprinast,v17,omit_61,0.05262361006,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+DL-175,v17,omit_61,0.05104993389,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+4-CMTB,v17,omit_61,0.01769483775,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+DL-175,whole_v17,omit_61,0.01659767414,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+4-CMTB,whole_v17,omit_61,0.006615908683,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,omit_61,-0.01673539212,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,omit_61,-0.03320970192,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+DL-175,whole_direct,omit_61,0.05015812082,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+zaprinast,whole_direct,omit_61,0.04264292851,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+4-CMTB,whole_direct,omit_61,0.01772305424,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+TUG-891,whole_direct,omit_61,0.0112043,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,omit_61,-0.002423104504,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,omit_61,-0.004354605662,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+4-CMTB,erosion,omit_61,-0.03953255444,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+DL-175,erosion,omit_61,-0.04847308897,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+DL-175,direct,omit_61,0.08124316133,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+zaprinast,direct,omit_61,0.05877615074,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+TUG-891,direct,omit_61,0.04110901729,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+4-CMTB,direct,omit_61,0.01317670443,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,omit_61,0.1007262116,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+TUG-891,empirical,omit_61,0.01713383591,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+zaprinast,empirical,omit_61,0.007810129418,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+4-CMTB,empirical,omit_61,0.001073525938,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,omit_61,0.09852999414,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+TUG-891,separate,omit_61,0.01246078782,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+zaprinast,separate,omit_61,0.002310742815,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+4-CMTB,separate,omit_61,-0.002341126506,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+DL-175,whole_separate,omit_61,0.05061191392,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+zaprinast,whole_separate,omit_61,0.04277350828,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+4-CMTB,whole_separate,omit_61,0.01800324893,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+TUG-891,whole_separate,omit_61,0.01132845478,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False
+TUG-891,whole_empirical,omit_day9,-0.002378697773,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+4-CMTB,whole_empirical,omit_day9,-0.007175544638,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+zaprinast,whole_empirical,omit_day9,-0.01683596702,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+DL-175,whole_empirical,omit_day9,-0.04050753658,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+TUG-891,v17,omit_day9,0.1125097448,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+zaprinast,v17,omit_day9,0.06899540446,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+4-CMTB,v17,omit_day9,0.05622725223,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+DL-175,v17,omit_day9,0.04738935946,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+DL-175,whole_v17,omit_day9,0.06872697037,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+4-CMTB,whole_v17,omit_day9,0.03146298397,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,omit_day9,0.01400485412,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,omit_day9,-0.01829736086,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+TUG-891,whole_direct,omit_day9,-0.002970056108,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+4-CMTB,whole_direct,omit_day9,-0.007585020557,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+zaprinast,whole_direct,omit_day9,-0.01724962013,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+DL-175,whole_direct,omit_day9,-0.04084458171,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,omit_day9,0.01667935185,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,omit_day9,-0.03812297163,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+DL-175,erosion,omit_day9,-0.06020299753,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+4-CMTB,erosion,omit_day9,-0.06721968472,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+TUG-891,direct,omit_day9,0.02448165659,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+zaprinast,direct,omit_day9,0.01501284501,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+DL-175,direct,omit_day9,0.003022647188,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+4-CMTB,direct,omit_day9,-0.01621611646,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,omit_day9,0.06895494282,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+4-CMTB,empirical,omit_day9,0.01500518314,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+TUG-891,empirical,omit_day9,-0.03044086052,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+zaprinast,empirical,omit_day9,-0.09565826753,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,omit_day9,0.06943448668,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+4-CMTB,separate,omit_day9,0.01298879595,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+TUG-891,separate,omit_day9,-0.02883239741,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+zaprinast,separate,omit_day9,-0.1055869556,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+TUG-891,whole_separate,omit_day9,-0.002238021405,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+4-CMTB,whole_separate,omit_day9,-0.00698574489,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+zaprinast,whole_separate,omit_day9,-0.01691397374,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+DL-175,whole_separate,omit_day9,-0.04035161547,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False
+DL-175,whole_empirical,omit_oc_like,0.1371600006,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Component full RNA,1,True,True
+TUG-891,whole_empirical,omit_oc_like,0.04846957293,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Component full RNA,2,False,False
+4-CMTB,whole_empirical,omit_oc_like,0.04341318001,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Component full RNA,3,False,False
+zaprinast,whole_empirical,omit_oc_like,0.04248038799,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Component full RNA,4,False,False
+TUG-891,v17,omit_oc_like,0.09113420875,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,1,True,True
+zaprinast,v17,omit_oc_like,0.08706036267,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,2,False,False
+DL-175,v17,omit_oc_like,0.04745860943,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,3,False,False
+4-CMTB,v17,omit_oc_like,-0.02942199017,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional ParticleGAN,4,False,False
+4-CMTB,whole_v17,omit_oc_like,-0.01059615225,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Conditional full RNA,1,True,True
+DL-175,whole_v17,omit_oc_like,-0.02008480829,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Conditional full RNA,2,False,False
+TUG-891,whole_v17,omit_oc_like,-0.03009807758,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Conditional full RNA,3,False,False
+zaprinast,whole_v17,omit_oc_like,-0.04220731551,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Conditional full RNA,4,False,False
+DL-175,whole_direct,omit_oc_like,0.1365068988,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Direct full RNA,1,True,True
+TUG-891,whole_direct,omit_oc_like,0.04840859777,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Direct full RNA,2,False,False
+4-CMTB,whole_direct,omit_oc_like,0.04347638084,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Direct full RNA,3,False,False
+zaprinast,whole_direct,omit_oc_like,0.04234683865,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Direct full RNA,4,False,False
+zaprinast,erosion,omit_oc_like,0.01710970526,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Erosion regression,1,True,True
+TUG-891,erosion,omit_oc_like,0.0009670909154,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Erosion regression,2,False,False
+4-CMTB,erosion,omit_oc_like,-0.03268145648,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Erosion regression,3,False,False
+DL-175,erosion,omit_oc_like,-0.04989325891,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Erosion regression,4,False,False
+DL-175,direct,omit_oc_like,0.137431127,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed RNA,1,True,True
+TUG-891,direct,omit_oc_like,0.0499256161,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed RNA,2,False,False
+4-CMTB,direct,omit_oc_like,0.04396215236,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed RNA,3,False,False
+zaprinast,direct,omit_oc_like,0.04308320605,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed RNA,4,False,False
+DL-175,empirical,omit_oc_like,0.1625726575,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Observed components,1,True,True
+TUG-891,empirical,omit_oc_like,0.1085373203,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Observed components,2,False,False
+zaprinast,empirical,omit_oc_like,0.04389174798,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Observed components,3,False,False
+4-CMTB,empirical,omit_oc_like,0.02099048576,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Observed components,4,False,False
+DL-175,separate,omit_oc_like,0.1594716245,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate ParticleGAN,1,True,True
+TUG-891,separate,omit_oc_like,0.1011378297,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,2,False,False
+zaprinast,separate,omit_oc_like,0.03475646963,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate ParticleGAN,3,False,False
+4-CMTB,separate,omit_oc_like,0.02009271314,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate ParticleGAN,4,False,False
+DL-175,whole_separate,omit_oc_like,0.1372644303,FXOVKEUUTXBOJZ-UHFFFAOYSA-N@10uM,Separate full RNA,1,True,True
+TUG-891,whole_separate,omit_oc_like,0.04835656764,LPGBXHWIQNZEJB-UHFFFAOYSA-N@10uM,Separate full RNA,2,False,False
+4-CMTB,whole_separate,omit_oc_like,0.04352395826,AZYDQCGCBQYFSE-UHFFFAOYSA-N@10uM,Separate full RNA,3,False,False
+zaprinast,whole_separate,omit_oc_like,0.0424150924,REZGGXNDEMKIQB-UHFFFAOYSA-N@10uM,Separate full RNA,4,False,False

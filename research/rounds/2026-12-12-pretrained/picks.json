@@ -1,0 +1,98 @@
+{
+  "ParticleGAN with CellGemma, ChemBERTa and tau network": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Measured state with the same networks": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Joint ParticleGAN with the same networks": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Reference state with the same networks": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Before cell profile with the same networks": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "ChemBERTa and tau network": [
+    "CHEMBL923",
+    "CHEMBL481611"
+  ],
+  "Separate state with ChemBERTa only": [
+    "CHEMBL481611",
+    "CHEMBL997"
+  ],
+  "Separate state with tau network only": [
+    "CHEMBL481611",
+    "CHEMBL924"
+  ],
+  "Morgan similarity": [
+    "CHEMBL997",
+    "CHEMBL924"
+  ],
+  "Same target and action": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Shared mechanism target": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "ChemBERTa": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Tau and viability network": [
+    "CHEMBL924",
+    "CHEMBL997"
+  ],
+  "CellGemma on separate ParticleGAN": [
+    "CHEMBL997",
+    "CHEMBL481611"
+  ],
+  "CellGemma on joint ParticleGAN": [
+    "CHEMBL481611",
+    "CHEMBL997"
+  ],
+  "CellGemma on measured state": [
+    "CHEMBL997",
+    "CHEMBL481611"
+  ],
+  "CellGemma on reference state": [
+    "CHEMBL481611",
+    "CHEMBL997"
+  ],
+  "CellGemma before cell profile": [
+    "CHEMBL481611",
+    "CHEMBL997"
+  ],
+  "Separate ParticleGAN with CellGemma": [
+    "CHEMBL924",
+    "CHEMBL923"
+  ],
+  "Measured state with CellGemma": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Separate ParticleGAN": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Measured change": [
+    "CHEMBL481611",
+    "CHEMBL923"
+  ],
+  "Other indications": [
+    "CHEMBL923",
+    "CHEMBL924"
+  ],
+  "Study enrollment": [
+    "CHEMBL924",
+    "CHEMBL481611"
+  ]
+}

@@ -1,0 +1,151 @@
+mode,method,rank,id,selected,outcome,warning
+full,Gaussian,1,61 UNC1999,355,pass,False
+full,Gaussian,2,54 Splitomicin,307,pass,False
+full,Gaussian,3,49 Tenovin-1,296,fail,False
+full,Gaussian,4,"78 2,4-DPD",278,pass,False
+full,Gaussian,5,1 AGK2,278,fail,True
+full,Fresh uniform,1,1 AGK2,309,fail,True
+full,Fresh uniform,2,61 UNC1999,280,pass,False
+full,Fresh uniform,3,49 Tenovin-1,280,fail,False
+full,Fresh uniform,4,22 (-)-Neplanocin A,258,fail,False
+full,Fresh uniform,5,74 Bromosporine,242,fail,True
+full,Elite mean,1,61 UNC1999,573,pass,False
+full,Elite mean,2,67 Chidamide,549,fail,True
+full,Elite mean,3,"78 2,4-DPD",475,pass,False
+full,Elite mean,4,31 3-Deazaneplanocin A,439,pass,False
+full,Elite mean,5,18 C646,426,fail,False
+full,Gaussian first,1,61 UNC1999,319,pass,False
+full,Gaussian first,2,1 AGK2,273,fail,True
+full,Gaussian first,3,22 (-)-Neplanocin A,271,fail,False
+full,Gaussian first,4,31 3-Deazaneplanocin A,258,pass,False
+full,Gaussian first,5,35 Chaetocin,251,fail,True
+full,Fresh uniform first,1,1 AGK2,295,fail,True
+full,Fresh uniform first,2,35 Chaetocin,286,fail,True
+full,Fresh uniform first,3,60 Mirin,268,fail,True
+full,Fresh uniform first,4,5 Octyl-α-ketoglutarate,263,fail,True
+full,Fresh uniform first,5,25 Phthalazinone pyrazole,258,fail,False
+no_state,Gaussian,1,61 UNC1999,482,pass,False
+no_state,Gaussian,2,67 Chidamide,332,fail,True
+no_state,Gaussian,3,31 3-Deazaneplanocin A,327,pass,False
+no_state,Gaussian,4,49 Tenovin-1,289,fail,False
+no_state,Gaussian,5,54 Splitomicin,285,pass,False
+no_state,Fresh uniform,1,61 UNC1999,337,pass,False
+no_state,Fresh uniform,2,1 AGK2,299,fail,True
+no_state,Fresh uniform,3,49 Tenovin-1,255,fail,False
+no_state,Fresh uniform,4,22 (-)-Neplanocin A,246,fail,False
+no_state,Fresh uniform,5,73 GSK 343,244,fail,False
+no_state,Elite mean,1,61 UNC1999,752,pass,False
+no_state,Elite mean,2,67 Chidamide,701,fail,True
+no_state,Elite mean,3,31 3-Deazaneplanocin A,672,pass,False
+no_state,Elite mean,4,"78 2,4-DPD",422,pass,False
+no_state,Elite mean,5,18 C646,359,fail,False
+no_state,Gaussian first,1,61 UNC1999,365,pass,False
+no_state,Gaussian first,2,31 3-Deazaneplanocin A,319,pass,False
+no_state,Gaussian first,3,22 (-)-Neplanocin A,273,fail,False
+no_state,Gaussian first,4,1 AGK2,264,fail,True
+no_state,Gaussian first,5,35 Chaetocin,233,fail,True
+no_state,Fresh uniform first,1,1 AGK2,295,fail,True
+no_state,Fresh uniform first,2,35 Chaetocin,289,fail,True
+no_state,Fresh uniform first,3,5 Octyl-α-ketoglutarate,263,fail,True
+no_state,Fresh uniform first,4,25 Phthalazinone pyrazole,260,fail,False
+no_state,Fresh uniform first,5,60 Mirin,255,fail,True
+no_cellgemma,Gaussian,1,61 UNC1999,650,pass,False
+no_cellgemma,Gaussian,2,67 Chidamide,430,fail,True
+no_cellgemma,Gaussian,3,1 AGK2,387,fail,True
+no_cellgemma,Gaussian,4,31 3-Deazaneplanocin A,381,pass,False
+no_cellgemma,Gaussian,5,22 (-)-Neplanocin A,332,fail,False
+no_cellgemma,Fresh uniform,1,61 UNC1999,364,pass,False
+no_cellgemma,Fresh uniform,2,49 Tenovin-1,307,fail,False
+no_cellgemma,Fresh uniform,3,22 (-)-Neplanocin A,274,fail,False
+no_cellgemma,Fresh uniform,4,31 3-Deazaneplanocin A,272,pass,False
+no_cellgemma,Fresh uniform,5,1 AGK2,261,fail,True
+no_cellgemma,Elite mean,1,61 UNC1999,1011,pass,False
+no_cellgemma,Elite mean,2,67 Chidamide,860,fail,True
+no_cellgemma,Elite mean,3,1 AGK2,688,fail,True
+no_cellgemma,Elite mean,4,31 3-Deazaneplanocin A,672,pass,False
+no_cellgemma,Elite mean,5,22 (-)-Neplanocin A,508,fail,False
+no_cellgemma,Gaussian first,1,61 UNC1999,522,pass,False
+no_cellgemma,Gaussian first,2,1 AGK2,349,fail,True
+no_cellgemma,Gaussian first,3,67 Chidamide,331,fail,True
+no_cellgemma,Gaussian first,4,22 (-)-Neplanocin A,325,fail,False
+no_cellgemma,Gaussian first,5,31 3-Deazaneplanocin A,320,pass,False
+no_cellgemma,Fresh uniform first,1,35 Chaetocin,313,fail,True
+no_cellgemma,Fresh uniform first,2,5 Octyl-α-ketoglutarate,311,fail,True
+no_cellgemma,Fresh uniform first,3,22 (-)-Neplanocin A,299,fail,False
+no_cellgemma,Fresh uniform first,4,61 UNC1999,268,pass,False
+no_cellgemma,Fresh uniform first,5,1 AGK2,251,fail,True
+no_neural,Gaussian,1,61 UNC1999,714,pass,False
+no_neural,Gaussian,2,67 Chidamide,655,fail,True
+no_neural,Gaussian,3,18 C646,427,fail,False
+no_neural,Gaussian,4,31 3-Deazaneplanocin A,371,pass,False
+no_neural,Gaussian,5,11 MI-2 (hydrochloride),363,pass,False
+no_neural,Fresh uniform,1,61 UNC1999,405,pass,False
+no_neural,Fresh uniform,2,44 Daminozide,343,pass,False
+no_neural,Fresh uniform,3,67 Chidamide,328,fail,True
+no_neural,Fresh uniform,4,49 Tenovin-1,323,fail,False
+no_neural,Fresh uniform,5,11 MI-2 (hydrochloride),305,pass,False
+no_neural,Elite mean,1,61 UNC1999,1022,pass,False
+no_neural,Elite mean,2,1 AGK2,942,fail,True
+no_neural,Elite mean,3,67 Chidamide,881,fail,True
+no_neural,Elite mean,4,31 3-Deazaneplanocin A,873,pass,False
+no_neural,Elite mean,5,22 (-)-Neplanocin A,785,fail,False
+no_neural,Gaussian first,1,61 UNC1999,675,pass,False
+no_neural,Gaussian first,2,31 3-Deazaneplanocin A,450,pass,False
+no_neural,Gaussian first,3,1 AGK2,440,fail,True
+no_neural,Gaussian first,4,67 Chidamide,419,fail,True
+no_neural,Gaussian first,5,22 (-)-Neplanocin A,393,fail,False
+no_neural,Fresh uniform first,1,5 Octyl-α-ketoglutarate,379,fail,True
+no_neural,Fresh uniform first,2,35 Chaetocin,367,fail,True
+no_neural,Fresh uniform first,3,61 UNC1999,339,pass,False
+no_neural,Fresh uniform first,4,31 3-Deazaneplanocin A,290,pass,False
+no_neural,Fresh uniform first,5,22 (-)-Neplanocin A,256,fail,False
+no_initial,Gaussian,1,22 (-)-Neplanocin A,466,fail,False
+no_initial,Gaussian,2,27 CCG-100602,360,fail,False
+no_initial,Gaussian,3,73 GSK 343,291,fail,False
+no_initial,Gaussian,4,54 Splitomicin,267,pass,False
+no_initial,Gaussian,5,18 C646,245,fail,False
+no_initial,Fresh uniform,1,22 (-)-Neplanocin A,404,fail,False
+no_initial,Fresh uniform,2,27 CCG-100602,315,fail,False
+no_initial,Fresh uniform,3,73 GSK 343,287,fail,False
+no_initial,Fresh uniform,4,84 CAY10591,261,pass,False
+no_initial,Fresh uniform,5,54 Splitomicin,253,pass,False
+no_initial,Elite mean,1,61 UNC1999,522,pass,False
+no_initial,Elite mean,2,22 (-)-Neplanocin A,487,fail,False
+no_initial,Elite mean,3,31 3-Deazaneplanocin A,430,pass,False
+no_initial,Elite mean,4,67 Chidamide,362,fail,True
+no_initial,Elite mean,5,18 C646,316,fail,False
+no_initial,Gaussian first,1,61 UNC1999,310,pass,False
+no_initial,Gaussian first,2,1 AGK2,295,fail,True
+no_initial,Gaussian first,3,22 (-)-Neplanocin A,287,fail,False
+no_initial,Gaussian first,4,25 Phthalazinone pyrazole,265,fail,False
+no_initial,Gaussian first,5,31 3-Deazaneplanocin A,260,pass,False
+no_initial,Fresh uniform first,1,1 AGK2,318,fail,True
+no_initial,Fresh uniform first,2,60 Mirin,280,fail,True
+no_initial,Fresh uniform first,3,25 Phthalazinone pyrazole,277,fail,False
+no_initial,Fresh uniform first,4,61 UNC1999,268,pass,False
+no_initial,Fresh uniform first,5,22 (-)-Neplanocin A,268,fail,False
+shuffle,Gaussian,1,49 Tenovin-1,281,fail,False
+shuffle,Gaussian,2,1 AGK2,270,fail,True
+shuffle,Gaussian,3,54 Splitomicin,257,pass,False
+shuffle,Gaussian,4,55 CBHA,249,pass,False
+shuffle,Gaussian,5,61 UNC1999,246,pass,False
+shuffle,Fresh uniform,1,1 AGK2,309,fail,True
+shuffle,Fresh uniform,2,49 Tenovin-1,284,fail,False
+shuffle,Fresh uniform,3,61 UNC1999,277,pass,False
+shuffle,Fresh uniform,4,22 (-)-Neplanocin A,253,fail,False
+shuffle,Fresh uniform,5,74 Bromosporine,241,fail,True
+shuffle,Elite mean,1,35 Chaetocin,316,fail,True
+shuffle,Elite mean,2,1 AGK2,315,fail,True
+shuffle,Elite mean,3,60 Mirin,263,fail,True
+shuffle,Elite mean,4,5 Octyl-α-ketoglutarate,262,fail,True
+shuffle,Elite mean,5,25 Phthalazinone pyrazole,249,fail,False
+shuffle,Gaussian first,1,35 Chaetocin,292,fail,True
+shuffle,Gaussian first,2,1 AGK2,283,fail,True
+shuffle,Gaussian first,3,60 Mirin,271,fail,True
+shuffle,Gaussian first,4,5 Octyl-α-ketoglutarate,270,fail,True
+shuffle,Gaussian first,5,61 UNC1999,246,pass,False
+shuffle,Fresh uniform first,1,1 AGK2,295,fail,True
+shuffle,Fresh uniform first,2,35 Chaetocin,286,fail,True
+shuffle,Fresh uniform first,3,60 Mirin,268,fail,True
+shuffle,Fresh uniform first,4,5 Octyl-α-ketoglutarate,263,fail,True
+shuffle,Fresh uniform first,5,25 Phthalazinone pyrazole,258,fail,False

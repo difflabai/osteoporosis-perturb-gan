@@ -1,0 +1,146 @@
+sample,trial,drug,endpoint,analysis,model,log_error
+other,Reid-2018,zoledronic acid,all,clinical,no_effect,0.46203546
+other,ARCH,romosozumab to alendronate,all,clinical,no_effect,0.31471074
+other,FRAME,romosozumab to denosumab,all,clinical,no_effect,0.40047757
+update,ACTIVExtend,abaloparatide to alendronate,all,clinical,no_effect,0.41551544
+update,FRAME,romosozumab to denosumab,all,clinical,no_effect,0.41551544
+update,ARCH,romosozumab to alendronate,all,clinical,no_effect,0.31471074
+other,Greenspan-2007,PTH 1-84,vertebral,clinical,no_effect,0.86750057
+other,McCloskey-2004,clodronic acid,vertebral,clinical,no_effect,0.61618614
+other,Reid-2018,zoledronic acid,vertebral,clinical,no_effect,0.7985077
+other,Miller-2016,abaloparatide,vertebral,clinical,no_effect,1.9661129
+other,ARCH,romosozumab to alendronate,vertebral,clinical,no_effect,0.65392647
+other,FRAME,romosozumab to denosumab,vertebral,clinical,no_effect,1.3862944
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,clinical,no_effect,1.89712
+update,FRAME,romosozumab to denosumab,vertebral,clinical,no_effect,1.3470736
+update,ARCH,romosozumab to alendronate,vertebral,clinical,no_effect,0.69314718
+other,Reid-2018,zoledronic acid,nonvertebral,clinical,no_effect,0.41551544
+other,Riggs-1990,sodium fluoride,nonvertebral,clinical,no_effect,-1.1631508
+other,Reid-2018,zoledronic acid,all,clinical,training_mean,0.11835102
+other,ARCH,romosozumab to alendronate,all,clinical,training_mean,-0.044485102
+other,FRAME,romosozumab to denosumab,all,clinical,training_mean,0.041281719
+update,ACTIVExtend,abaloparatide to alendronate,all,clinical,training_mean,0.056319597
+update,FRAME,romosozumab to denosumab,all,clinical,training_mean,0.056319597
+update,ARCH,romosozumab to alendronate,all,clinical,training_mean,-0.044485102
+other,Greenspan-2007,PTH 1-84,vertebral,clinical,training_mean,0.15069496
+other,McCloskey-2004,clodronic acid,vertebral,clinical,training_mean,-0.10061947
+other,Reid-2018,zoledronic acid,vertebral,clinical,training_mean,0.12396495
+other,Miller-2016,abaloparatide,vertebral,clinical,training_mean,1.2493072
+other,ARCH,romosozumab to alendronate,vertebral,clinical,training_mean,-0.06287914
+other,FRAME,romosozumab to denosumab,vertebral,clinical,training_mean,0.66948875
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,clinical,training_mean,1.1803144
+update,FRAME,romosozumab to denosumab,vertebral,clinical,training_mean,0.63026804
+update,ARCH,romosozumab to alendronate,vertebral,clinical,training_mean,-0.023658427
+other,Reid-2018,zoledronic acid,nonvertebral,clinical,training_mean,0.22548443
+other,Riggs-1990,sodium fluoride,nonvertebral,clinical,training_mean,-1.3633786
+other,Reid-2018,zoledronic acid,all,clinical,class,0.18973694
+other,ARCH,romosozumab to alendronate,all,clinical,class,-0.044485102
+other,FRAME,romosozumab to denosumab,all,clinical,class,0.041281719
+update,ACTIVExtend,abaloparatide to alendronate,all,clinical,class,0.056319597
+update,FRAME,romosozumab to denosumab,all,clinical,class,0.056319597
+update,ARCH,romosozumab to alendronate,all,clinical,class,-0.044485102
+other,Greenspan-2007,PTH 1-84,vertebral,clinical,class,-0.022994623
+other,McCloskey-2004,clodronic acid,vertebral,clinical,class,-0.075142935
+other,Reid-2018,zoledronic acid,vertebral,clinical,class,0.21370482
+other,Miller-2016,abaloparatide,vertebral,clinical,class,1.0756177
+other,ARCH,romosozumab to alendronate,vertebral,clinical,class,-0.06287914
+other,FRAME,romosozumab to denosumab,vertebral,clinical,class,0.66948875
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,clinical,class,1.1803144
+update,FRAME,romosozumab to denosumab,vertebral,clinical,class,0.63026804
+update,ARCH,romosozumab to alendronate,vertebral,clinical,class,-0.023658427
+other,Reid-2018,zoledronic acid,nonvertebral,clinical,class,0.23022707
+other,Riggs-1990,sodium fluoride,nonvertebral,clinical,class,-1.3633786
+other,Reid-2018,zoledronic acid,all,clinical,hip_change,0.10949752
+other,ARCH,romosozumab to alendronate,all,clinical,hip_change,-0.078409135
+other,FRAME,romosozumab to denosumab,all,clinical,hip_change,-0.23048732
+update,ACTIVExtend,abaloparatide to alendronate,all,clinical,hip_change,-0.042471255
+update,FRAME,romosozumab to denosumab,all,clinical,hip_change,-0.17544823
+update,ARCH,romosozumab to alendronate,all,clinical,hip_change,-0.090301386
+other,Greenspan-2007,PTH 1-84,vertebral,clinical,hip_change,0.39548365
+other,McCloskey-2004,clodronic acid,vertebral,clinical,hip_change,-0.040033802
+other,Reid-2018,zoledronic acid,vertebral,clinical,hip_change,0.095180656
+other,Miller-2016,abaloparatide,vertebral,clinical,hip_change,1.0511808
+other,ARCH,romosozumab to alendronate,vertebral,clinical,hip_change,-0.14717225
+other,FRAME,romosozumab to denosumab,vertebral,clinical,hip_change,0.12986232
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,clinical,hip_change,0.97183944
+update,FRAME,romosozumab to denosumab,vertebral,clinical,hip_change,0.16722038
+update,ARCH,romosozumab to alendronate,vertebral,clinical,hip_change,-0.13071821
+other,Reid-2018,zoledronic acid,nonvertebral,clinical,hip_change,0.22065269
+other,Riggs-1990,sodium fluoride,nonvertebral,clinical,hip_change,-1.4317355
+other,Reid-2018,zoledronic acid,all,clinical,hip_class,0.15618043
+other,ARCH,romosozumab to alendronate,all,clinical,hip_class,-0.092608396
+other,FRAME,romosozumab to denosumab,all,clinical,hip_class,-0.23338852
+update,ACTIVExtend,abaloparatide to alendronate,all,clinical,hip_class,-0.053589229
+update,FRAME,romosozumab to denosumab,all,clinical,hip_class,-0.18024958
+update,ARCH,romosozumab to alendronate,all,clinical,hip_class,-0.10393575
+other,Greenspan-2007,PTH 1-84,vertebral,clinical,hip_class,0.37381032
+other,McCloskey-2004,clodronic acid,vertebral,clinical,hip_class,-0.028251433
+other,Reid-2018,zoledronic acid,vertebral,clinical,hip_class,0.12774223
+other,Miller-2016,abaloparatide,vertebral,clinical,hip_class,1.0157557
+other,ARCH,romosozumab to alendronate,vertebral,clinical,hip_class,-0.14306926
+other,FRAME,romosozumab to denosumab,vertebral,clinical,hip_class,0.11982798
+update,ACTIVExtend,abaloparatide to alendronate,vertebral,clinical,hip_class,0.97208682
+update,FRAME,romosozumab to denosumab,vertebral,clinical,hip_class,0.15956372
+update,ARCH,romosozumab to alendronate,vertebral,clinical,hip_class,-0.12732207
+other,Reid-2018,zoledronic acid,nonvertebral,clinical,hip_class,0.21273543
+other,Riggs-1990,sodium fluoride,nonvertebral,clinical,hip_class,-1.4296847
+other,Reid-2018,zoledronic acid,all,model,no_effect,0.46203546
+other,McCloskey-2004,clodronic acid,vertebral,model,no_effect,0.61618614
+other,Reid-2018,zoledronic acid,vertebral,model,no_effect,0.7985077
+other,Reid-2018,zoledronic acid,nonvertebral,model,no_effect,0.41551544
+other,Reid-2018,zoledronic acid,all,model,training_mean,0.1954501
+other,McCloskey-2004,clodronic acid,vertebral,model,training_mean,0.0077634346
+other,Reid-2018,zoledronic acid,vertebral,model,training_mean,0.25646142
+other,Reid-2018,zoledronic acid,nonvertebral,model,training_mean,0.26074369
+other,Reid-2018,zoledronic acid,all,model,class,0.22057658
+other,McCloskey-2004,clodronic acid,vertebral,model,class,-0.039015294
+other,Reid-2018,zoledronic acid,vertebral,model,class,0.26670342
+other,Reid-2018,zoledronic acid,nonvertebral,model,class,0.24433077
+other,Reid-2018,zoledronic acid,all,model,hip_change,0.15590642
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_change,-0.019164018
+other,Reid-2018,zoledronic acid,vertebral,model,hip_change,0.18081835
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_change,0.22817833
+other,Reid-2018,zoledronic acid,all,model,hip_class,0.18805669
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_class,-0.022537669
+other,Reid-2018,zoledronic acid,vertebral,model,hip_class,0.19319828
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_class,0.22006212
+other,Reid-2018,zoledronic acid,all,model,chemistry,0.1961854
+other,McCloskey-2004,clodronic acid,vertebral,model,chemistry,-0.019453593
+other,Reid-2018,zoledronic acid,vertebral,model,chemistry,0.25633398
+other,Reid-2018,zoledronic acid,nonvertebral,model,chemistry,0.24168413
+other,Reid-2018,zoledronic acid,all,model,hip_chemistry,0.16399719
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_chemistry,-0.021296049
+other,Reid-2018,zoledronic acid,vertebral,model,hip_chemistry,0.18757868
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_chemistry,0.21509567
+other,Reid-2018,zoledronic acid,all,model,v17,0.17961859
+other,McCloskey-2004,clodronic acid,vertebral,model,v17,-0.093159694
+other,Reid-2018,zoledronic acid,vertebral,model,v17,0.30989694
+other,Reid-2018,zoledronic acid,nonvertebral,model,v17,0.21970302
+other,Reid-2018,zoledronic acid,all,model,hip_v17,0.13653751
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_v17,-0.045292776
+other,Reid-2018,zoledronic acid,vertebral,model,hip_v17,0.23429174
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_v17,0.18399032
+other,Reid-2018,zoledronic acid,all,model,separate,0.14636307
+other,McCloskey-2004,clodronic acid,vertebral,model,separate,-0.071792123
+other,Reid-2018,zoledronic acid,vertebral,model,separate,0.21875243
+other,Reid-2018,zoledronic acid,nonvertebral,model,separate,0.2184519
+other,Reid-2018,zoledronic acid,all,model,hip_separate,0.13133571
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_separate,-0.025477802
+other,Reid-2018,zoledronic acid,vertebral,model,hip_separate,0.17485365
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_separate,0.20648005
+other,Reid-2018,zoledronic acid,all,model,empirical,0.14520951
+other,McCloskey-2004,clodronic acid,vertebral,model,empirical,-0.073452523
+other,Reid-2018,zoledronic acid,vertebral,model,empirical,0.21841634
+other,Reid-2018,zoledronic acid,nonvertebral,model,empirical,0.21734793
+other,Reid-2018,zoledronic acid,all,model,hip_empirical,0.13039246
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_empirical,-0.025410101
+other,Reid-2018,zoledronic acid,vertebral,model,hip_empirical,0.17493926
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_empirical,0.20556328
+other,Reid-2018,zoledronic acid,all,model,direct,0.14543986
+other,McCloskey-2004,clodronic acid,vertebral,model,direct,-0.073113891
+other,Reid-2018,zoledronic acid,vertebral,model,direct,0.2182096
+other,Reid-2018,zoledronic acid,nonvertebral,model,direct,0.21750771
+other,Reid-2018,zoledronic acid,all,model,hip_direct,0.13073609
+other,McCloskey-2004,clodronic acid,vertebral,model,hip_direct,-0.025257772
+other,Reid-2018,zoledronic acid,vertebral,model,hip_direct,0.174929
+other,Reid-2018,zoledronic acid,nonvertebral,model,hip_direct,0.20582641

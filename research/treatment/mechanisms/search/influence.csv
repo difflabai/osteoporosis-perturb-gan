@@ -1,0 +1,336 @@
+seed,comparator,omitted,remaining_primary_hits,remaining_comparator_upper,margin
+22,Fresh uniform,CHEMBL103667,2,4,-2
+22,Fresh uniform,CHEMBL1234354,1,4,-3
+22,Fresh uniform,CHEMBL13485,2,3,-1
+22,Fresh uniform,CHEMBL136497,2,4,-2
+22,Fresh uniform,CHEMBL1421,2,3,-1
+22,Fresh uniform,CHEMBL2028663,2,4,-2
+22,Fresh uniform,CHEMBL230011,2,4,-2
+22,Fresh uniform,CHEMBL249697,1,3,-2
+22,Fresh uniform,CHEMBL255863,2,4,-2
+22,Fresh uniform,CHEMBL259551,2,4,-2
+22,Fresh uniform,CHEMBL272980,2,4,-2
+22,Fresh uniform,CHEMBL3128043,2,4,-2
+22,Fresh uniform,CHEMBL3707348,2,4,-2
+22,Fresh uniform,CHEMBL475251,2,3,-1
+22,Fresh uniform,CHEMBL477772,2,4,-2
+22,Fresh uniform,CHEMBL491473,2,4,-2
+22,Gaussian,CHEMBL103667,2,3,-1
+22,Gaussian,CHEMBL1201758,2,3,-1
+22,Gaussian,CHEMBL1234354,1,3,-2
+22,Gaussian,CHEMBL136497,2,3,-1
+22,Gaussian,CHEMBL1765740,2,2,0
+22,Gaussian,CHEMBL2028663,2,3,-1
+22,Gaussian,CHEMBL230011,2,3,-1
+22,Gaussian,CHEMBL249697,1,2,-1
+22,Gaussian,CHEMBL255863,2,3,-1
+22,Gaussian,CHEMBL259551,2,3,-1
+22,Gaussian,CHEMBL272980,2,3,-1
+22,Gaussian,CHEMBL3707348,2,3,-1
+22,Gaussian,CHEMBL475251,2,2,0
+22,Gaussian,CHEMBL491473,2,3,-1
+22,Initial draw,CHEMBL1171837,2,2,0
+22,Initial draw,CHEMBL1173055,2,1,1
+22,Initial draw,CHEMBL1230609,2,2,0
+22,Initial draw,CHEMBL1234354,1,1,0
+22,Initial draw,CHEMBL1241855,2,2,0
+22,Initial draw,CHEMBL136497,2,2,0
+22,Initial draw,CHEMBL2028663,2,2,0
+22,Initial draw,CHEMBL230011,2,2,0
+22,Initial draw,CHEMBL2311128,2,2,0
+22,Initial draw,CHEMBL249697,1,2,-1
+22,Initial draw,CHEMBL255863,2,2,0
+22,Initial draw,CHEMBL259084,2,2,0
+22,Initial draw,CHEMBL259551,2,2,0
+22,Initial draw,CHEMBL272980,2,2,0
+22,Initial draw,CHEMBL363648,2,2,0
+22,Initial draw,CHEMBL3707348,2,2,0
+22,Initial draw,CHEMBL491473,2,2,0
+22,Initial draw,CHEMBL564829,2,2,0
+22,Supervised ridge,CHEMBL1096,2,0,2
+22,Supervised ridge,CHEMBL1234354,1,0,1
+22,Supervised ridge,CHEMBL136497,2,0,2
+22,Supervised ridge,CHEMBL1657,2,0,2
+22,Supervised ridge,CHEMBL191958,2,0,2
+22,Supervised ridge,CHEMBL2028663,2,0,2
+22,Supervised ridge,CHEMBL209148,2,0,2
+22,Supervised ridge,CHEMBL230011,2,0,2
+22,Supervised ridge,CHEMBL2346976,2,0,2
+22,Supervised ridge,CHEMBL249697,1,0,1
+22,Supervised ridge,CHEMBL255863,2,0,2
+22,Supervised ridge,CHEMBL259551,2,0,2
+22,Supervised ridge,CHEMBL272980,2,0,2
+22,Supervised ridge,CHEMBL308954,2,0,2
+22,Supervised ridge,CHEMBL3137312,2,0,2
+22,Supervised ridge,CHEMBL363648,2,0,2
+22,Supervised ridge,CHEMBL3707348,2,0,2
+22,Supervised ridge,CHEMBL491473,2,0,2
+22,Supervised ridge,CHEMBL571987,2,0,2
+22,Supervised ridge,CHEMBL82301,2,0,2
+22,Elite mean,CHEMBL1234354,1,0,1
+22,Elite mean,CHEMBL136497,2,1,1
+22,Elite mean,CHEMBL2028663,2,1,1
+22,Elite mean,CHEMBL230011,2,1,1
+22,Elite mean,CHEMBL249697,1,1,0
+22,Elite mean,CHEMBL255863,2,1,1
+22,Elite mean,CHEMBL259551,2,1,1
+22,Elite mean,CHEMBL272980,2,1,1
+22,Elite mean,CHEMBL363648,2,1,1
+22,Elite mean,CHEMBL3707348,2,1,1
+22,Elite mean,CHEMBL491473,2,1,1
+22,Linked with ParticleGAN,CHEMBL103667,2,1,1
+22,Linked with ParticleGAN,CHEMBL1201758,2,1,1
+22,Linked with ParticleGAN,CHEMBL1234354,1,1,0
+22,Linked with ParticleGAN,CHEMBL136497,2,1,1
+22,Linked with ParticleGAN,CHEMBL1738699,2,1,1
+22,Linked with ParticleGAN,CHEMBL2028663,2,1,1
+22,Linked with ParticleGAN,CHEMBL223360,2,1,1
+22,Linked with ParticleGAN,CHEMBL230011,2,1,1
+22,Linked with ParticleGAN,CHEMBL249697,1,0,1
+22,Linked with ParticleGAN,CHEMBL255863,2,1,1
+22,Linked with ParticleGAN,CHEMBL259551,2,1,1
+22,Linked with ParticleGAN,CHEMBL272980,2,1,1
+22,Linked with ParticleGAN,CHEMBL3707348,2,1,1
+22,Linked with ParticleGAN,CHEMBL491473,2,1,1
+22,Linked with measured state,CHEMBL103667,2,1,1
+22,Linked with measured state,CHEMBL1201758,2,1,1
+22,Linked with measured state,CHEMBL1234354,1,1,0
+22,Linked with measured state,CHEMBL136497,2,1,1
+22,Linked with measured state,CHEMBL1738699,2,1,1
+22,Linked with measured state,CHEMBL2028663,2,1,1
+22,Linked with measured state,CHEMBL223360,2,1,1
+22,Linked with measured state,CHEMBL230011,2,1,1
+22,Linked with measured state,CHEMBL249697,1,0,1
+22,Linked with measured state,CHEMBL255863,2,1,1
+22,Linked with measured state,CHEMBL259551,2,1,1
+22,Linked with measured state,CHEMBL272980,2,1,1
+22,Linked with measured state,CHEMBL3707348,2,1,1
+22,Linked with measured state,CHEMBL491473,2,1,1
+22,Fingerprint,CHEMBL1234354,1,2,-1
+22,Fingerprint,CHEMBL136497,2,3,-1
+22,Fingerprint,CHEMBL2028663,2,3,-1
+22,Fingerprint,CHEMBL223360,2,3,-1
+22,Fingerprint,CHEMBL230011,2,3,-1
+22,Fingerprint,CHEMBL2374220,2,3,-1
+22,Fingerprint,CHEMBL249697,1,2,-1
+22,Fingerprint,CHEMBL255863,2,3,-1
+22,Fingerprint,CHEMBL259551,2,3,-1
+22,Fingerprint,CHEMBL272980,2,3,-1
+22,Fingerprint,CHEMBL3707348,2,3,-1
+22,Fingerprint,CHEMBL475251,2,2,0
+22,Fingerprint,CHEMBL491473,2,3,-1
+22,Combined chemistry,CHEMBL1201758,2,2,0
+22,Combined chemistry,CHEMBL1234354,1,1,0
+22,Combined chemistry,CHEMBL136497,2,2,0
+22,Combined chemistry,CHEMBL2028663,2,2,0
+22,Combined chemistry,CHEMBL223360,2,2,0
+22,Combined chemistry,CHEMBL230011,2,2,0
+22,Combined chemistry,CHEMBL249697,1,1,0
+22,Combined chemistry,CHEMBL255863,2,2,0
+22,Combined chemistry,CHEMBL259551,2,2,0
+22,Combined chemistry,CHEMBL272980,2,2,0
+22,Combined chemistry,CHEMBL3707348,2,2,0
+22,Combined chemistry,CHEMBL491473,2,2,0
+22,Three neighbors,CHEMBL1234354,1,0,1
+22,Three neighbors,CHEMBL136497,2,1,1
+22,Three neighbors,CHEMBL2028663,2,1,1
+22,Three neighbors,CHEMBL230011,2,1,1
+22,Three neighbors,CHEMBL2311128,2,1,1
+22,Three neighbors,CHEMBL2374220,2,1,1
+22,Three neighbors,CHEMBL249697,1,1,0
+22,Three neighbors,CHEMBL255863,2,1,1
+22,Three neighbors,CHEMBL259551,2,1,1
+22,Three neighbors,CHEMBL272980,2,1,1
+22,Three neighbors,CHEMBL3617964,2,1,1
+22,Three neighbors,CHEMBL3707348,2,1,1
+22,Three neighbors,CHEMBL4303309,2,1,1
+22,Three neighbors,CHEMBL491473,2,1,1
+22,Three neighbors,CHEMBL564829,2,1,1
+251,Fresh uniform (seed 251),CHEMBL103667,3,2,1
+251,Fresh uniform (seed 251),CHEMBL1173055,2,2,0
+251,Fresh uniform (seed 251),CHEMBL1201758,3,2,1
+251,Fresh uniform (seed 251),CHEMBL1234354,2,2,0
+251,Fresh uniform (seed 251),CHEMBL136497,3,2,1
+251,Fresh uniform (seed 251),CHEMBL16596,3,2,1
+251,Fresh uniform (seed 251),CHEMBL1801204,3,1,2
+251,Fresh uniform (seed 251),CHEMBL223360,3,2,1
+251,Fresh uniform (seed 251),CHEMBL230011,3,2,1
+251,Fresh uniform (seed 251),CHEMBL2311128,3,2,1
+251,Fresh uniform (seed 251),CHEMBL2374220,3,2,1
+251,Fresh uniform (seed 251),CHEMBL249697,3,1,2
+251,Fresh uniform (seed 251),CHEMBL255863,3,2,1
+251,Fresh uniform (seed 251),CHEMBL3545308,3,2,1
+251,Fresh uniform (seed 251),CHEMBL363648,3,2,1
+251,Fresh uniform (seed 251),CHEMBL3707348,3,2,1
+251,Fresh uniform (seed 251),CHEMBL3809489,3,2,1
+251,Fresh uniform (seed 251),CHEMBL564829,3,2,1
+251,Fresh uniform (seed 251),CHEMBL572881,2,2,0
+251,Fresh uniform (seed 251),CHEMBL90,3,2,1
+251,Gaussian (seed 251),CHEMBL1173055,2,1,1
+251,Gaussian (seed 251),CHEMBL1201758,3,1,2
+251,Gaussian (seed 251),CHEMBL1234354,2,0,2
+251,Gaussian (seed 251),CHEMBL1336,3,1,2
+251,Gaussian (seed 251),CHEMBL136497,3,1,2
+251,Gaussian (seed 251),CHEMBL1520,3,1,2
+251,Gaussian (seed 251),CHEMBL16596,3,1,2
+251,Gaussian (seed 251),CHEMBL2028663,3,1,2
+251,Gaussian (seed 251),CHEMBL2311128,3,1,2
+251,Gaussian (seed 251),CHEMBL2374220,3,1,2
+251,Gaussian (seed 251),CHEMBL272980,3,1,2
+251,Gaussian (seed 251),CHEMBL30,3,1,2
+251,Gaussian (seed 251),CHEMBL3182621,3,1,2
+251,Gaussian (seed 251),CHEMBL3545308,3,1,2
+251,Gaussian (seed 251),CHEMBL363648,3,1,2
+251,Gaussian (seed 251),CHEMBL564829,3,1,2
+251,Gaussian (seed 251),CHEMBL572881,2,1,1
+251,Gaussian (seed 251),CHEMBL90,3,1,2
+251,Initial draw (seed 251),CHEMBL1173055,2,2,0
+251,Initial draw (seed 251),CHEMBL1234354,2,2,0
+251,Initial draw (seed 251),CHEMBL136497,3,2,1
+251,Initial draw (seed 251),CHEMBL16596,3,2,1
+251,Initial draw (seed 251),CHEMBL1765740,3,1,2
+251,Initial draw (seed 251),CHEMBL191958,3,2,1
+251,Initial draw (seed 251),CHEMBL230011,3,2,1
+251,Initial draw (seed 251),CHEMBL2311128,3,2,1
+251,Initial draw (seed 251),CHEMBL2374220,3,2,1
+251,Initial draw (seed 251),CHEMBL249697,3,1,2
+251,Initial draw (seed 251),CHEMBL255863,3,2,1
+251,Initial draw (seed 251),CHEMBL272980,3,2,1
+251,Initial draw (seed 251),CHEMBL3137312,3,2,1
+251,Initial draw (seed 251),CHEMBL3545308,3,2,1
+251,Initial draw (seed 251),CHEMBL363648,3,2,1
+251,Initial draw (seed 251),CHEMBL3707348,3,2,1
+251,Initial draw (seed 251),CHEMBL491473,3,2,1
+251,Initial draw (seed 251),CHEMBL564829,3,2,1
+251,Initial draw (seed 251),CHEMBL572881,2,2,0
+251,Initial draw (seed 251),CHEMBL90,3,2,1
+251,Supervised ridge (seed 251),CHEMBL1096,3,0,3
+251,Supervised ridge (seed 251),CHEMBL1173055,2,0,2
+251,Supervised ridge (seed 251),CHEMBL1234354,2,0,2
+251,Supervised ridge (seed 251),CHEMBL1657,3,0,3
+251,Supervised ridge (seed 251),CHEMBL16596,3,0,3
+251,Supervised ridge (seed 251),CHEMBL191958,3,0,3
+251,Supervised ridge (seed 251),CHEMBL209148,3,0,3
+251,Supervised ridge (seed 251),CHEMBL2311128,3,0,3
+251,Supervised ridge (seed 251),CHEMBL2346976,3,0,3
+251,Supervised ridge (seed 251),CHEMBL2374220,3,0,3
+251,Supervised ridge (seed 251),CHEMBL308954,3,0,3
+251,Supervised ridge (seed 251),CHEMBL3137312,3,0,3
+251,Supervised ridge (seed 251),CHEMBL3545308,3,0,3
+251,Supervised ridge (seed 251),CHEMBL363648,3,0,3
+251,Supervised ridge (seed 251),CHEMBL564829,3,0,3
+251,Supervised ridge (seed 251),CHEMBL571987,3,0,3
+251,Supervised ridge (seed 251),CHEMBL572881,2,0,2
+251,Supervised ridge (seed 251),CHEMBL82301,3,0,3
+251,Supervised ridge (seed 251),CHEMBL90,3,0,3
+251,Elite mean (seed 251),CHEMBL1173055,2,1,1
+251,Elite mean (seed 251),CHEMBL1234354,2,0,2
+251,Elite mean (seed 251),CHEMBL136497,3,1,2
+251,Elite mean (seed 251),CHEMBL16596,3,1,2
+251,Elite mean (seed 251),CHEMBL2028663,3,1,2
+251,Elite mean (seed 251),CHEMBL230011,3,1,2
+251,Elite mean (seed 251),CHEMBL2311128,3,1,2
+251,Elite mean (seed 251),CHEMBL2374220,3,1,2
+251,Elite mean (seed 251),CHEMBL255863,3,1,2
+251,Elite mean (seed 251),CHEMBL259551,3,1,2
+251,Elite mean (seed 251),CHEMBL272980,3,1,2
+251,Elite mean (seed 251),CHEMBL3545308,3,1,2
+251,Elite mean (seed 251),CHEMBL363648,3,1,2
+251,Elite mean (seed 251),CHEMBL3707348,3,1,2
+251,Elite mean (seed 251),CHEMBL491473,3,1,2
+251,Elite mean (seed 251),CHEMBL564829,3,1,2
+251,Elite mean (seed 251),CHEMBL572881,2,1,1
+251,Elite mean (seed 251),CHEMBL90,3,1,2
+251,Linked with ParticleGAN,CHEMBL103667,3,1,2
+251,Linked with ParticleGAN,CHEMBL1173055,2,1,1
+251,Linked with ParticleGAN,CHEMBL1201758,3,1,2
+251,Linked with ParticleGAN,CHEMBL1234354,2,1,1
+251,Linked with ParticleGAN,CHEMBL136497,3,1,2
+251,Linked with ParticleGAN,CHEMBL16596,3,1,2
+251,Linked with ParticleGAN,CHEMBL1738699,3,1,2
+251,Linked with ParticleGAN,CHEMBL223360,3,1,2
+251,Linked with ParticleGAN,CHEMBL230011,3,1,2
+251,Linked with ParticleGAN,CHEMBL2311128,3,1,2
+251,Linked with ParticleGAN,CHEMBL2374220,3,1,2
+251,Linked with ParticleGAN,CHEMBL249697,3,0,3
+251,Linked with ParticleGAN,CHEMBL255863,3,1,2
+251,Linked with ParticleGAN,CHEMBL259551,3,1,2
+251,Linked with ParticleGAN,CHEMBL3545308,3,1,2
+251,Linked with ParticleGAN,CHEMBL363648,3,1,2
+251,Linked with ParticleGAN,CHEMBL3707348,3,1,2
+251,Linked with ParticleGAN,CHEMBL564829,3,1,2
+251,Linked with ParticleGAN,CHEMBL572881,2,1,1
+251,Linked with ParticleGAN,CHEMBL90,3,1,2
+251,Linked with measured state,CHEMBL103667,3,1,2
+251,Linked with measured state,CHEMBL1173055,2,1,1
+251,Linked with measured state,CHEMBL1201758,3,1,2
+251,Linked with measured state,CHEMBL1234354,2,1,1
+251,Linked with measured state,CHEMBL136497,3,1,2
+251,Linked with measured state,CHEMBL16596,3,1,2
+251,Linked with measured state,CHEMBL1738699,3,1,2
+251,Linked with measured state,CHEMBL223360,3,1,2
+251,Linked with measured state,CHEMBL230011,3,1,2
+251,Linked with measured state,CHEMBL2311128,3,1,2
+251,Linked with measured state,CHEMBL2374220,3,1,2
+251,Linked with measured state,CHEMBL249697,3,0,3
+251,Linked with measured state,CHEMBL255863,3,1,2
+251,Linked with measured state,CHEMBL259551,3,1,2
+251,Linked with measured state,CHEMBL3545308,3,1,2
+251,Linked with measured state,CHEMBL363648,3,1,2
+251,Linked with measured state,CHEMBL3707348,3,1,2
+251,Linked with measured state,CHEMBL564829,3,1,2
+251,Linked with measured state,CHEMBL572881,2,1,1
+251,Linked with measured state,CHEMBL90,3,1,2
+251,Fingerprint,CHEMBL1173055,2,3,-1
+251,Fingerprint,CHEMBL1234354,2,2,0
+251,Fingerprint,CHEMBL136497,3,3,0
+251,Fingerprint,CHEMBL16596,3,3,0
+251,Fingerprint,CHEMBL223360,3,3,0
+251,Fingerprint,CHEMBL230011,3,3,0
+251,Fingerprint,CHEMBL2311128,3,3,0
+251,Fingerprint,CHEMBL2374220,3,3,0
+251,Fingerprint,CHEMBL249697,3,2,1
+251,Fingerprint,CHEMBL255863,3,3,0
+251,Fingerprint,CHEMBL3545308,3,3,0
+251,Fingerprint,CHEMBL363648,3,3,0
+251,Fingerprint,CHEMBL3707348,3,3,0
+251,Fingerprint,CHEMBL475251,3,2,1
+251,Fingerprint,CHEMBL491473,3,3,0
+251,Fingerprint,CHEMBL564829,3,3,0
+251,Fingerprint,CHEMBL572881,2,3,-1
+251,Fingerprint,CHEMBL90,3,3,0
+251,Combined chemistry,CHEMBL1173055,2,2,0
+251,Combined chemistry,CHEMBL1201758,3,2,1
+251,Combined chemistry,CHEMBL1234354,2,1,1
+251,Combined chemistry,CHEMBL136497,3,2,1
+251,Combined chemistry,CHEMBL16596,3,2,1
+251,Combined chemistry,CHEMBL223360,3,2,1
+251,Combined chemistry,CHEMBL230011,3,2,1
+251,Combined chemistry,CHEMBL2311128,3,2,1
+251,Combined chemistry,CHEMBL2374220,3,2,1
+251,Combined chemistry,CHEMBL249697,3,1,2
+251,Combined chemistry,CHEMBL255863,3,2,1
+251,Combined chemistry,CHEMBL259551,3,2,1
+251,Combined chemistry,CHEMBL272980,3,2,1
+251,Combined chemistry,CHEMBL3545308,3,2,1
+251,Combined chemistry,CHEMBL363648,3,2,1
+251,Combined chemistry,CHEMBL3707348,3,2,1
+251,Combined chemistry,CHEMBL564829,3,2,1
+251,Combined chemistry,CHEMBL572881,2,2,0
+251,Combined chemistry,CHEMBL90,3,2,1
+251,Three neighbors,CHEMBL1173055,2,1,1
+251,Three neighbors,CHEMBL1234354,2,0,2
+251,Three neighbors,CHEMBL16596,3,1,2
+251,Three neighbors,CHEMBL2028663,3,1,2
+251,Three neighbors,CHEMBL230011,3,1,2
+251,Three neighbors,CHEMBL2311128,3,1,2
+251,Three neighbors,CHEMBL2374220,3,1,2
+251,Three neighbors,CHEMBL255863,3,1,2
+251,Three neighbors,CHEMBL259551,3,1,2
+251,Three neighbors,CHEMBL3545308,3,1,2
+251,Three neighbors,CHEMBL3617964,3,1,2
+251,Three neighbors,CHEMBL363648,3,1,2
+251,Three neighbors,CHEMBL4303309,3,1,2
+251,Three neighbors,CHEMBL564829,3,1,2
+251,Three neighbors,CHEMBL572881,2,1,1
+251,Three neighbors,CHEMBL90,3,1,2

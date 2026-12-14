@@ -1,0 +1,51 @@
+{
+  "Training mean": [
+    "52 Anacardic Acid",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "45 GSK-J1 (sodium salt)",
+    "79 DMOG",
+    "6 Cl-Amidine (trifluoroacetate salt)"
+  ],
+  "Three chemical neighbors": [
+    "70 WDR5-0103",
+    "33 PFI-1",
+    "11 MI-2 (hydrochloride)",
+    "36 Decitabine",
+    "50 Tenovin-6"
+  ],
+  "Three image neighbors": [
+    "3 M 344",
+    "30 ITF 2357",
+    "53 CAY10603",
+    "62 Pimelic Diphenylamide 106",
+    "49 Tenovin-1"
+  ],
+  "Chemical kernel": [
+    "73 GSK 343",
+    "61 UNC1999",
+    "70 WDR5-0103",
+    "46 GSKJ2 (sodium salt)",
+    "71 AMI-1 (sodium salt)"
+  ],
+  "Image kernel": [
+    "47 GSK-J4 (hydrochloride)",
+    "45 GSK-J1 (sodium salt)",
+    "42 Gemcitabine",
+    "76 I-CBP112 (hydrochloride)",
+    "3 M 344"
+  ],
+  "Equal kernel mixture": [
+    "47 GSK-J4 (hydrochloride)",
+    "42 Gemcitabine",
+    "45 GSK-J1 (sodium salt)",
+    "34 5-Azacytidine",
+    "36 Decitabine"
+  ],
+  "Image response length": [
+    "35 Chaetocin",
+    "42 Gemcitabine",
+    "67 Chidamide",
+    "68 Pyroxamide",
+    "36 Decitabine"
+  ]
+}

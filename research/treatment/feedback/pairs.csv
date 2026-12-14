@@ -1,0 +1,191 @@
+first,second,shared,shared_families,delta,lower_delta,upper_delta,min_after_one,max_after_one,paired_tail
+Initial measurement,Fixed linked,0,0,0,0,0,-1,1,1
+Initial measurement,RNA preferences,0,0,0,0,0,-1,1,1
+Initial measurement,Elite mean,0,0,2,2,2,1,1,0.5
+Initial measurement,Initial draws,2,2,0,0,0,-1,1,1
+Initial measurement,Fresh uniform,0,0,-3,-3,-3,-4,-2,0.453125
+Initial measurement,Gaussian,1,1,-3,-3,-3,-4,-2,0.375
+Initial measurement,Supervised ridge,0,0,0,0,0,-1,1,1
+Initial measurement,ParticleGAN controller settings,2,2,0,0,0,-1,1,1
+Initial measurement,Refit without generated profiles,0,1,2,2,2,1,1,0.5
+Initial measurement,Refit without initial measurement,0,0,1,1,1,0,2,1
+Initial measurement,RNA preferences (251),0,0,0,0,0,-1,1,1
+Initial measurement,Elite mean (251),1,1,0,0,0,-1,1,1
+Initial measurement,Initial draws (251),1,1,-2,-2,-2,-3,-1,0.6875
+Initial measurement,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+Initial measurement,Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+Initial measurement,Supervised ridge (251),0,0,0,0,0,-1,1,1
+Initial measurement,ParticleGAN controller settings (251),2,2,-2,-2,-2,-3,-1,0.625
+Initial measurement,Refit without generated profiles (251),1,1,-2,-2,-2,-3,-1,0.6875
+Initial measurement,Refit without initial measurement (251),1,1,0,0,0,-1,1,1
+Fixed linked,RNA preferences,3,3,0,0,0,-1,1,1
+Fixed linked,Elite mean,2,2,2,2,2,1,1,0.5
+Fixed linked,Initial draws,0,0,0,0,0,-1,1,1
+Fixed linked,Fresh uniform,1,1,-3,-3,-3,-4,-2,0.375
+Fixed linked,Gaussian,0,0,-3,-3,-3,-4,-2,0.453125
+Fixed linked,Supervised ridge,1,1,0,0,0,-1,1,1
+Fixed linked,ParticleGAN controller settings,0,0,0,0,0,-1,1,1
+Fixed linked,Refit without generated profiles,0,1,2,2,2,1,1,0.5
+Fixed linked,Refit without initial measurement,2,2,1,1,1,0,1,1
+Fixed linked,RNA preferences (251),1,1,0,0,0,-1,1,1
+Fixed linked,Elite mean (251),2,2,0,0,0,-1,1,1
+Fixed linked,Initial draws (251),0,0,-2,-2,-2,-3,-1,0.6875
+Fixed linked,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+Fixed linked,Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+Fixed linked,Supervised ridge (251),1,1,0,0,0,-1,1,1
+Fixed linked,ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+Fixed linked,Refit without generated profiles (251),1,1,-2,-2,-2,-3,-1,0.625
+Fixed linked,Refit without initial measurement (251),2,2,0,0,0,-1,1,1
+RNA preferences,Elite mean,2,2,2,2,2,1,1,0.5
+RNA preferences,Initial draws,0,0,0,0,0,-1,1,1
+RNA preferences,Fresh uniform,0,0,-3,-3,-3,-4,-2,0.453125
+RNA preferences,Gaussian,0,0,-3,-3,-3,-4,-2,0.453125
+RNA preferences,Supervised ridge,3,2,0,0,0,0,0,1
+RNA preferences,ParticleGAN controller settings,0,0,0,0,0,-1,1,1
+RNA preferences,Refit without generated profiles,0,1,2,2,2,1,1,0.5
+RNA preferences,Refit without initial measurement,3,3,1,1,1,0,1,1
+RNA preferences,RNA preferences (251),3,2,0,0,0,0,0,1
+RNA preferences,Elite mean (251),3,3,0,0,0,0,0,1
+RNA preferences,Initial draws (251),0,0,-2,-2,-2,-3,-1,0.6875
+RNA preferences,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+RNA preferences,Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+RNA preferences,Supervised ridge (251),3,2,0,0,0,0,0,1
+RNA preferences,ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+RNA preferences,Refit without generated profiles (251),2,2,-2,-2,-2,-2,-1,0.5
+RNA preferences,Refit without initial measurement (251),3,3,0,0,0,0,0,1
+Elite mean,Initial draws,0,0,-2,-2,-2,-1,-1,0.5
+Elite mean,Fresh uniform,0,0,-5,-5,-5,-4,-4,0.0625
+Elite mean,Gaussian,0,0,-5,-5,-5,-4,-4,0.0625
+Elite mean,Supervised ridge,1,1,-2,-2,-2,-1,-1,0.5
+Elite mean,ParticleGAN controller settings,0,0,-2,-2,-2,-1,-1,0.5
+Elite mean,Refit without generated profiles,2,2,0,0,0,0,0,1
+Elite mean,Refit without initial measurement,2,2,-1,-1,-1,0,0,1
+Elite mean,RNA preferences (251),1,1,-2,-2,-2,-1,-1,0.5
+Elite mean,Elite mean (251),1,1,-2,-2,-2,-1,-1,0.5
+Elite mean,Initial draws (251),0,0,-4,-4,-4,-3,-3,0.125
+Elite mean,Fresh uniform (251),0,0,-3,-3,-3,-2,-2,0.25
+Elite mean,Gaussian (251),0,0,-5,-5,-5,-4,-4,0.0625
+Elite mean,Supervised ridge (251),1,1,-2,-2,-2,-1,-1,0.5
+Elite mean,ParticleGAN controller settings (251),0,0,-4,-4,-4,-3,-3,0.125
+Elite mean,Refit without generated profiles (251),0,0,-4,-4,-4,-3,-3,0.125
+Elite mean,Refit without initial measurement (251),1,1,-2,-2,-2,-1,-1,0.5
+Initial draws,Fresh uniform,2,2,-3,-3,-3,-3,-2,0.25
+Initial draws,Gaussian,0,0,-3,-3,-3,-4,-2,0.453125
+Initial draws,Supervised ridge,0,0,0,0,0,-1,1,1
+Initial draws,ParticleGAN controller settings,5,5,0,0,0,0,0,1
+Initial draws,Refit without generated profiles,0,1,2,2,2,1,1,0.5
+Initial draws,Refit without initial measurement,0,0,1,1,1,0,2,1
+Initial draws,RNA preferences (251),0,0,0,0,0,-1,1,1
+Initial draws,Elite mean (251),1,1,0,0,0,-1,1,1
+Initial draws,Initial draws (251),1,1,-2,-2,-2,-3,-1,0.625
+Initial draws,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+Initial draws,Gaussian (251),1,1,-3,-3,-3,-4,-2,0.375
+Initial draws,Supervised ridge (251),0,0,0,0,0,-1,1,1
+Initial draws,ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+Initial draws,Refit without generated profiles (251),1,1,-2,-2,-2,-3,-1,0.6875
+Initial draws,Refit without initial measurement (251),1,1,0,0,0,-1,1,1
+Fresh uniform,Gaussian,2,2,0,0,0,-1,1,1
+Fresh uniform,Supervised ridge,0,0,3,3,3,2,4,0.453125
+Fresh uniform,ParticleGAN controller settings,2,2,3,3,3,2,3,0.25
+Fresh uniform,Refit without generated profiles,0,0,5,5,5,4,4,0.0625
+Fresh uniform,Refit without initial measurement,0,0,4,4,4,3,5,0.21875
+Fresh uniform,RNA preferences (251),0,0,3,3,3,2,4,0.453125
+Fresh uniform,Elite mean (251),0,0,3,3,3,2,4,0.453125
+Fresh uniform,Initial draws (251),2,2,1,1,1,0,2,1
+Fresh uniform,Fresh uniform (251),0,0,2,2,2,1,3,0.7265625
+Fresh uniform,Gaussian (251),2,2,0,0,0,-1,1,1
+Fresh uniform,Supervised ridge (251),0,0,3,3,3,2,4,0.453125
+Fresh uniform,ParticleGAN controller settings (251),0,0,1,1,1,0,2,1
+Fresh uniform,Refit without generated profiles (251),1,1,1,1,1,0,2,1
+Fresh uniform,Refit without initial measurement (251),0,0,3,3,3,2,4,0.453125
+Gaussian,Supervised ridge,0,0,3,3,3,2,4,0.453125
+Gaussian,ParticleGAN controller settings,0,0,3,3,3,2,4,0.453125
+Gaussian,Refit without generated profiles,0,0,5,5,5,4,4,0.0625
+Gaussian,Refit without initial measurement,0,0,4,4,4,3,5,0.21875
+Gaussian,RNA preferences (251),0,0,3,3,3,2,4,0.453125
+Gaussian,Elite mean (251),0,0,3,3,3,2,4,0.453125
+Gaussian,Initial draws (251),3,3,1,1,1,0,2,1
+Gaussian,Fresh uniform (251),0,0,2,2,2,1,3,0.7265625
+Gaussian,Gaussian (251),3,3,0,0,0,-1,1,1
+Gaussian,Supervised ridge (251),0,0,3,3,3,2,4,0.453125
+Gaussian,ParticleGAN controller settings (251),1,1,1,1,1,0,2,1
+Gaussian,Refit without generated profiles (251),1,1,1,1,1,0,2,1
+Gaussian,Refit without initial measurement (251),0,0,3,3,3,2,4,0.453125
+Supervised ridge,ParticleGAN controller settings,0,0,0,0,0,-1,1,1
+Supervised ridge,Refit without generated profiles,1,2,2,2,2,1,1,0.5
+Supervised ridge,Refit without initial measurement,2,2,1,1,1,0,1,1
+Supervised ridge,RNA preferences (251),3,2,0,0,0,0,0,1
+Supervised ridge,Elite mean (251),2,2,0,0,0,0,0,1
+Supervised ridge,Initial draws (251),0,0,-2,-2,-2,-3,-1,0.6875
+Supervised ridge,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+Supervised ridge,Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+Supervised ridge,Supervised ridge (251),5,4,0,0,0,0,0,1
+Supervised ridge,ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+Supervised ridge,Refit without generated profiles (251),2,2,-2,-2,-2,-2,-1,0.5
+Supervised ridge,Refit without initial measurement (251),2,2,0,0,0,0,0,1
+ParticleGAN controller settings,Refit without generated profiles,0,1,2,2,2,1,1,0.5
+ParticleGAN controller settings,Refit without initial measurement,0,0,1,1,1,0,2,1
+ParticleGAN controller settings,RNA preferences (251),0,0,0,0,0,-1,1,1
+ParticleGAN controller settings,Elite mean (251),1,1,0,0,0,-1,1,1
+ParticleGAN controller settings,Initial draws (251),1,1,-2,-2,-2,-3,-1,0.625
+ParticleGAN controller settings,Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+ParticleGAN controller settings,Gaussian (251),1,1,-3,-3,-3,-4,-2,0.375
+ParticleGAN controller settings,Supervised ridge (251),0,0,0,0,0,-1,1,1
+ParticleGAN controller settings,ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+ParticleGAN controller settings,Refit without generated profiles (251),1,1,-2,-2,-2,-3,-1,0.6875
+ParticleGAN controller settings,Refit without initial measurement (251),1,1,0,0,0,-1,1,1
+Refit without generated profiles,Refit without initial measurement,1,1,-1,-1,-1,0,0,1
+Refit without generated profiles,RNA preferences (251),0,1,-2,-2,-2,-1,-1,0.5
+Refit without generated profiles,Elite mean (251),1,1,-2,-2,-2,-1,-1,0.5
+Refit without generated profiles,Initial draws (251),0,0,-4,-4,-4,-3,-3,0.125
+Refit without generated profiles,Fresh uniform (251),1,1,-3,-3,-3,-2,-2,0.25
+Refit without generated profiles,Gaussian (251),0,0,-5,-5,-5,-4,-4,0.0625
+Refit without generated profiles,Supervised ridge (251),1,2,-2,-2,-2,-1,-1,0.5
+Refit without generated profiles,ParticleGAN controller settings (251),0,0,-4,-4,-4,-3,-3,0.125
+Refit without generated profiles,Refit without generated profiles (251),0,1,-4,-4,-4,-3,-3,0.125
+Refit without generated profiles,Refit without initial measurement (251),1,1,-2,-2,-2,-1,-1,0.5
+Refit without initial measurement,RNA preferences (251),3,3,-1,-1,-1,-1,0,1
+Refit without initial measurement,Elite mean (251),3,3,-1,-1,-1,-1,0,1
+Refit without initial measurement,Initial draws (251),0,0,-3,-3,-3,-4,-2,0.375
+Refit without initial measurement,Fresh uniform (251),0,0,-2,-2,-2,-3,-1,0.625
+Refit without initial measurement,Gaussian (251),0,0,-4,-4,-4,-5,-3,0.21875
+Refit without initial measurement,Supervised ridge (251),2,2,-1,-1,-1,-1,0,1
+Refit without initial measurement,ParticleGAN controller settings (251),0,0,-3,-3,-3,-4,-2,0.375
+Refit without initial measurement,Refit without generated profiles (251),1,2,-3,-3,-3,-3,-2,0.25
+Refit without initial measurement,Refit without initial measurement (251),3,3,-1,-1,-1,-1,0,1
+RNA preferences (251),Elite mean (251),2,2,0,0,0,0,0,1
+RNA preferences (251),Initial draws (251),0,0,-2,-2,-2,-3,-1,0.6875
+RNA preferences (251),Fresh uniform (251),1,1,-1,-1,-1,-2,0,1
+RNA preferences (251),Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+RNA preferences (251),Supervised ridge (251),3,2,0,0,0,0,0,1
+RNA preferences (251),ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+RNA preferences (251),Refit without generated profiles (251),2,2,-2,-2,-2,-2,-1,0.5
+RNA preferences (251),Refit without initial measurement (251),2,2,0,0,0,0,0,1
+Elite mean (251),Initial draws (251),0,0,-2,-2,-2,-3,-1,0.6875
+Elite mean (251),Fresh uniform (251),0,0,-1,-1,-1,-2,0,1
+Elite mean (251),Gaussian (251),0,0,-3,-3,-3,-4,-2,0.453125
+Elite mean (251),Supervised ridge (251),2,2,0,0,0,0,0,1
+Elite mean (251),ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+Elite mean (251),Refit without generated profiles (251),3,3,-2,-2,-2,-2,-1,0.5
+Elite mean (251),Refit without initial measurement (251),5,4,0,0,0,0,0,1
+Initial draws (251),Fresh uniform (251),0,0,1,1,1,0,2,1
+Initial draws (251),Gaussian (251),4,4,-1,-1,-1,-1,0,1
+Initial draws (251),Supervised ridge (251),0,0,2,2,2,1,3,0.6875
+Initial draws (251),ParticleGAN controller settings (251),2,2,0,0,0,-1,1,1
+Initial draws (251),Refit without generated profiles (251),1,1,0,0,0,-1,1,1
+Initial draws (251),Refit without initial measurement (251),0,0,2,2,2,1,3,0.6875
+Fresh uniform (251),Gaussian (251),1,1,-2,-2,-2,-3,-1,0.6875
+Fresh uniform (251),Supervised ridge (251),0,0,1,1,1,0,2,1
+Fresh uniform (251),ParticleGAN controller settings (251),0,0,-1,-1,-1,-2,0,1
+Fresh uniform (251),Refit without generated profiles (251),0,0,-1,-1,-1,-2,0,1
+Fresh uniform (251),Refit without initial measurement (251),0,0,1,1,1,0,2,1
+Gaussian (251),Supervised ridge (251),0,0,3,3,3,2,4,0.453125
+Gaussian (251),ParticleGAN controller settings (251),1,1,1,1,1,0,2,1
+Gaussian (251),Refit without generated profiles (251),1,1,1,1,1,0,2,1
+Gaussian (251),Refit without initial measurement (251),0,0,3,3,3,2,4,0.453125
+Supervised ridge (251),ParticleGAN controller settings (251),0,0,-2,-2,-2,-3,-1,0.6875
+Supervised ridge (251),Refit without generated profiles (251),2,2,-2,-2,-2,-2,-1,0.5
+Supervised ridge (251),Refit without initial measurement (251),2,2,0,0,0,0,0,1
+ParticleGAN controller settings (251),Refit without generated profiles (251),1,1,0,0,0,-1,1,1
+ParticleGAN controller settings (251),Refit without initial measurement (251),0,0,2,2,2,1,3,0.6875
+Refit without generated profiles (251),Refit without initial measurement (251),3,3,2,2,2,1,2,0.5

@@ -1,0 +1,67 @@
+method,other,common
+Component full RNA,Conditional ParticleGAN,0
+Component full RNA,Conditional full RNA,1
+Component full RNA,Direct full RNA,1
+Component full RNA,Erosion regression,0
+Component full RNA,Measured nuclear signal,0
+Component full RNA,Observed RNA,1
+Component full RNA,Observed components,1
+Component full RNA,Separate ParticleGAN,1
+Component full RNA,Separate full RNA,1
+Component full RNA,Target abundance,1
+Component full RNA,Tied scores,0
+Conditional ParticleGAN,Conditional full RNA,0
+Conditional ParticleGAN,Direct full RNA,0
+Conditional ParticleGAN,Erosion regression,0
+Conditional ParticleGAN,Measured nuclear signal,0
+Conditional ParticleGAN,Observed RNA,0
+Conditional ParticleGAN,Observed components,0
+Conditional ParticleGAN,Separate ParticleGAN,0
+Conditional ParticleGAN,Separate full RNA,0
+Conditional ParticleGAN,Target abundance,0
+Conditional ParticleGAN,Tied scores,0
+Conditional full RNA,Direct full RNA,1
+Conditional full RNA,Erosion regression,0
+Conditional full RNA,Measured nuclear signal,0
+Conditional full RNA,Observed RNA,1
+Conditional full RNA,Observed components,1
+Conditional full RNA,Separate ParticleGAN,1
+Conditional full RNA,Separate full RNA,1
+Conditional full RNA,Target abundance,1
+Conditional full RNA,Tied scores,0
+Direct full RNA,Erosion regression,0
+Direct full RNA,Measured nuclear signal,0
+Direct full RNA,Observed RNA,1
+Direct full RNA,Observed components,1
+Direct full RNA,Separate ParticleGAN,1
+Direct full RNA,Separate full RNA,1
+Direct full RNA,Target abundance,1
+Direct full RNA,Tied scores,0
+Erosion regression,Measured nuclear signal,0
+Erosion regression,Observed RNA,0
+Erosion regression,Observed components,0
+Erosion regression,Separate ParticleGAN,0
+Erosion regression,Separate full RNA,0
+Erosion regression,Target abundance,0
+Erosion regression,Tied scores,0
+Measured nuclear signal,Observed RNA,0
+Measured nuclear signal,Observed components,0
+Measured nuclear signal,Separate ParticleGAN,0
+Measured nuclear signal,Separate full RNA,0
+Measured nuclear signal,Target abundance,0
+Measured nuclear signal,Tied scores,1
+Observed RNA,Observed components,1
+Observed RNA,Separate ParticleGAN,1
+Observed RNA,Separate full RNA,1
+Observed RNA,Target abundance,1
+Observed RNA,Tied scores,0
+Observed components,Separate ParticleGAN,1
+Observed components,Separate full RNA,1
+Observed components,Target abundance,1
+Observed components,Tied scores,0
+Separate ParticleGAN,Separate full RNA,1
+Separate ParticleGAN,Target abundance,1
+Separate ParticleGAN,Tied scores,0
+Separate full RNA,Target abundance,1
+Separate full RNA,Tied scores,0
+Target abundance,Tied scores,0
