@@ -1,6 +1,6 @@
 # Fitting each stage separately recovers maturation but misses bone function
 
-**Keep the human erosion measurement ahead of the RNA rank.** Two generators reconstructed almost the entire training gap. The direction they learned put the active losartan metabolite and parent first on the 100 nM panel. The models missed the functional tests, and that exposure is far above the [regimen-specific free estimate](../README.md#why-these-concentrations) for the metabolite. This does not reopen the case for [losartan](../bone_exposure/README.md).
+**Keep the human erosion measurement ahead of the RNA rank.** Two generators reconstructed almost the entire training gap. The direction they learned put the active losartan metabolite and parent first on the 100 nM panel. The models missed the functional tests, and that exposure is far above the [regimen-specific free estimate](../EVIDENCE.md#why-these-concentrations) for the metabolite. This does not reopen the case for [losartan](../bone_exposure/README.md).
 
 ## The prespecified follow-up
 
