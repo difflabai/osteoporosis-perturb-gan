@@ -54,3 +54,7 @@ We [saved the plan and eligible records](https://github.com/difflabai/osteoporos
 - [Enrollment and exposure sources](enrolled.csv) · [Two levels and both estimates](results.csv) · [Counts](summary.json)
 - [Individual scores](single.csv.gz) · [Scores at each level](concentrations.csv.gz) · [Other reference patterns](signals.csv.gz)
 - [All 759 listed readings in range](in_range.csv) out of 2,335 measured combinations for listed medicines. We keep repeated records and shared growth measurements separate from biological sample counts.
+
+## What did we find beyond the product lists?
+
+Linifanib fell short on estimated free drug. Rabusertib lacks a reliable free level. Neither has repeated evidence at both levels. [Review all 5 compounds](../other_exposures/README.md)

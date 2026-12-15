@@ -55,6 +55,10 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
+### What did we find beyond the product lists?
+
+Linifanib fell short on estimated free drug. Rabusertib lacks a reliable free level. Neither has repeated evidence at both levels. [Review all 5 compounds](research/treatment/other_exposures/README.md)
+
 ## Earlier results
 
 These earlier analyses used different outcomes and candidate sets. Their results did not determine the order of medicines in the current search.
