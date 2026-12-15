@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](docs/decision.svg)
 
-Of 329 medicines, **157** fell short and **171** still lack evidence. **Bortezomib** is one reliable gene reading away from a full comparison. Its first result came from leukemia cells. [What would help most?](research/treatment/clinical_levels/README.md)
+Of 329 medicines, **157** fell short and **171** still lack evidence. **Bortezomib and secnidazole** each need one more gene test level. Bortezomib has stronger evidence for a repeat lab check. Both results came from leukemia cells. [What would help most?](research/treatment/common_levels/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?

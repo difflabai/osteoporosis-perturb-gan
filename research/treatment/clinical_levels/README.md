@@ -1,5 +1,7 @@
 # What is still missing for osteoporosis?
 
+**Earlier report.** See the [comparison at the same drug levels](../common_levels/README.md). The new review supports planning a second measurement for secnidazole too, bringing the total with growth data to 23.
+
 **Eight more drugs could be compared. All eight fell short on gene activity.** Of 329 medicines, 157 fell short, 171 need more data and [azacitidine](../coverage/README.md) still depends on which study we use.
 
 [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Every result](current.csv) · [New comparisons](updates.csv) · [Study sources](sources.csv)
