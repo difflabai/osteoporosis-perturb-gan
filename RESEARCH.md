@@ -6,14 +6,14 @@
 
 **Azacitidine** met both checks only when we used a brief blood peak from one study. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 329 medicines, 1 depends on the study, 149 fell short and 179 had too little data.](docs/decision.svg)
+![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](docs/decision.svg)
 
-Of 329 medicines, **149** fell short and **179** still lack evidence. **Bortezomib** is one reliable gene reading away from a full comparison. Its first result came from leukemia cells. [What would help most?](research/treatment/bounds/README.md)
+Of 329 medicines, **157** fell short and **171** still lack evidence. **Bortezomib** is one reliable gene reading away from a full comparison. Its first result came from leukemia cells. [What would help most?](research/treatment/clinical_levels/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t establish a benefit to patients. Drug levels in blood can differ from those in bone. [How we compared medicines](research/treatment/bounds/REPLAY.md)
+We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t establish a benefit to patients. Drug levels in blood can differ from those in bone. [How we compared medicines](research/treatment/clinical_levels/PLAN.md)
 
 ## Next experiment
 
