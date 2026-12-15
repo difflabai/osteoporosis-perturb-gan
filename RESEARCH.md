@@ -4,16 +4,16 @@
 
 ### No. One lab result needs a closer look.
 
-**Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones.
+**Azacitidine** met both checks only when we used a brief blood level from one study. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 186 medicines, 1 depends on the study, 82 fell short and 103 had too little data.](docs/decision.svg)
+![Osteoporosis. Of 329 medicines, 1 depends on the study, 140 fell short and 188 had too little data.](docs/decision.svg)
 
-We started with 71 medicines we could assess. A second database added 11. All 82 fell short. We looked at azacitidine separately. [What did the new data change?](research/treatment/coverage/README.md)
+Of 329 medicines, **140** fell short and **188** still lack data. We could assess 58 more by including tests at lower levels. All 58 fell short. [What changed?](research/treatment/extended/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-A second source supplied 16 missing estimates of blood levels. Only 11 gave us two lab measurements in range. These estimates can vary across studies and products. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in bone may differ.
+We checked medicines listed in the US or Canada. We needed a blood level estimate and two reliable lab readings within that range. These lab tests can’t establish a benefit to patients. Drug levels in blood can differ from those in bone. [How we checked blood levels](research/treatment/coverage/README.md)
 
 ## Next experiment
 
@@ -27,7 +27,7 @@ ParticleGAN picked azacitidine twice. The gene changes came from leukemia cells.
 
 ![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](docs/search.svg)
 
-[Study comparison](research/treatment/coverage/README.md) · [All measurements](research/treatment/repurpose/assays.csv)
+[Study comparison](research/treatment/coverage/README.md) · [Original measurements](research/treatment/repurpose/assays.csv)
 
 ## Model test
 
