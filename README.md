@@ -4,7 +4,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](docs/decision.svg)
 
-Of 329 medicines, **157** fell short and **171** still lack evidence. **Bortezomib and secnidazole** each need one more gene test level. Bortezomib has stronger evidence for a repeat lab check. Both results came from leukemia cells. [What would help most?](research/treatment/common_levels/README.md)
+Of 329 medicines, **157** fell short and **171** still lack data. Bortezomib and secnidazole each need one more lab level. **Neither is a treatment lead.** A myeloma study found no clear bone density benefit from bortezomib and reported more nerve problems. [What happened in people?](research/treatment/clinical_overlap/README.md)
 
 ## What’s worth testing next in the lab?
 

@@ -294,6 +294,12 @@ def build():
         ROOT / "docs/medicines.csv": explorer.export(original),
         ROOT / "docs/decisions.csv": decision.table(medicines),
         ROOT / "docs/bone.svg": (HERE / "treatment/common_levels/bone.svg").read_text(),
+        ROOT / "docs/trials.csv": (
+            HERE / "treatment/clinical_overlap/protocols.csv"
+        ).read_text(),
+        ROOT / "docs/estimates.csv": (
+            HERE / "treatment/clinical_overlap/alternatives.csv"
+        ).read_text(),
         ROOT / "docs/measurements.csv": (
             HERE / "treatment/common_levels/measurements.csv"
         ).read_text(),
