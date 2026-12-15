@@ -51,6 +51,8 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 **Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
 
+**Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](research/treatment/paired_cells/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
 ## Earlier results
