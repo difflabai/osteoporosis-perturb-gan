@@ -45,6 +45,23 @@ We compared nearby concentrations across experiment series. We required at least
 
 [Every concentration within the reference](in_range.csv) · [Nearby readings](nearby.csv) · [Individual series](series.csv.gz) · [Comparison rules](FOLLOWUP.md)
 
+## What about cells that form bone?
+
+We linked the current screen to our [earlier analysis of bone-forming cells](../morphology/README.md) by matching full chemical structures. Four of the 186 listed drugs had a match among those 79 compounds. **Azacitidine and decitabine were the only two to pass both the main RNA test and the earlier marker and cell activity test.** They are related drugs and we had already seen these historical measurements.
+
+| Drug | Main RNA test | Formation marker | Initial cell activity | Day 14 cell activity | Earlier test |
+| --- | --- | ---: | ---: | ---: | --- |
+| Azacitidine | Pass | 141% | 86% | 112% | Pass |
+| Decitabine | Pass | 251% | 125% | 92% | Pass |
+| Gemcitabine | Pass | 356% | 117% | 75% | Miss |
+| Valproic acid | Miss | No reading | 55% | 75% | Miss |
+
+We estimated percentages of control from the [published figures](https://pmc-oa-opendata.s3.amazonaws.com/PMC6215020.1/41598_2018_34511_MOESM1_ESM.pdf). We required a day-14 marker at least as high as control and metabolic activity at least 80% at both readings. The marker was alkaline phosphatase activity per unit of DNA. The metabolic test cannot rule out cell damage. Gemcitabine had the highest marker and missed on cell activity.
+
+The [human stromal cell screen](https://doi.org/10.1038/s41598-018-34511-7) used 24 hours of pretreatment before differentiation. The exact concentrations for these drugs are unclear. We cannot assign the leukemia-cell concentrations to the bone-forming cells. This comparison cannot show more mineral deposition, less bone removal or fewer fractures.
+
+[All four matches](other_cells.csv) · [Figure readings](../morphology/readings.csv) · [Earlier decisions](../feedback/within/development.csv)
+
 ## What would change the decision?
 
 Look for the same effect with a better safety margin and evidence of less bone removal by viable cells, together with preserved formation. A fracture claim needs measured outcomes in people.

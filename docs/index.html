@@ -31,7 +31,7 @@
     <div class="finding">
       <p class="eyebrow">Osteoporosis <span>/</span> Can an existing drug help?</p>
       <h1>Our model picked azacitidine twice</h1>
-      <p>We screened <strong>186 medicines listed in the US or Canada</strong> for changes in how bone-removing cells mature. ParticleGAN ranked <strong>azacitidine</strong> fourth and fifth. A related drug, <strong>decitabine</strong>, crossed our RNA cutoff at one-ninth the tested concentration.</p>
+      <p>We screened <strong>186 medicines listed in the US or Canada</strong> for changes in how bone-removing cells mature. ParticleGAN ranked <strong>azacitidine</strong> fourth and fifth. In leukemia cells, <strong>decitabine</strong> crossed the same RNA cutoff at 0.37 µM versus 3.33 µM for azacitidine.</p>
 
     </div>
     <figure>
@@ -44,11 +44,11 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p>Decitabine first passed at 0.37 µM and azacitidine at 3.33 µM in a leukemia cell line. Both drugs can <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#exposure-and-harm">suppress blood cell production</a>. These tests give us no evidence of fewer fractures.</p>
+      <p>We matched four drugs to a <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#what-about-cells-that-form-bone">test in bone-forming cells</a>. Only <strong>azacitidine and decitabine</strong> passed its checks for a formation marker and cell activity. Both can <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#exposure-and-harm">suppress blood cell production</a>. These results cannot tell us whether fractures would be less frequent.</p>
 
       <div class="question"><p><strong>Can we slow bone breakdown while keeping cells healthy and preserving new bone formation?</strong></p>
 </div>
-      <div class="sources"><p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#two-related-drugs">All six concentrations</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/concentrations.csv">Growth readings</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#another-view-of-maturation">Second cell dataset</a></p>
+      <div class="sources"><p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#two-related-drugs">All six concentrations</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#what-about-cells-that-form-bone">Bone formation check</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#another-view-of-maturation">Second cell dataset</a></p>
 </div>
     </div>
   </div>
@@ -87,6 +87,7 @@
 <li><strong>Test the mechanism behind the lower-dose signal.</strong> Decitabine also opposed a <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#another-view-of-maturation">second human cell comparison</a>. The deciding measurement is how much bone viable cells remove at plausible exposure.</li>
 <li><strong>Set gemcitabine aside.</strong> It was the only medicine to pass at two concentrations within an estimated free blood peak. The separate growth test fell to about 8% and 5% of control.</li>
 </ul>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#what-about-cells-that-form-bone">The bone formation comparison</a> also explains why a single marker can mislead. Gemcitabine had the highest marker reading, but metabolic activity fell below our cutoff.</p>
 <p>Only <strong>71 of 186</strong> medicines had two measurements within the estimated free blood peak. None passed both RNA and growth checks. Free drug levels in bone remain unknown.</p>
 <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md#do-lower-readings-hold-up">Lower-dose checks</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/repurpose/README.md">Search decisions</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/README.md">Treatment notes</a></p>
 

@@ -2,11 +2,11 @@
 
 ## Our model picked azacitidine twice
 
-We screened **186 medicines listed in the US or Canada** for changes in how bone-removing cells mature. ParticleGAN ranked **azacitidine** fourth and fifth. A related drug, **decitabine**, crossed our RNA cutoff at one-ninth the tested concentration.
+We screened **186 medicines listed in the US or Canada** for changes in how bone-removing cells mature. ParticleGAN ranked **azacitidine** fourth and fifth. In leukemia cells, **decitabine** crossed the same RNA cutoff at 0.37 µM versus 3.33 µM for azacitidine.
 
 ![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](docs/search.svg)
 
-Decitabine first passed at 0.37 µM and azacitidine at 3.33 µM in a leukemia cell line. Both drugs can [suppress blood cell production](research/treatment/repurpose/README.md#exposure-and-harm). These tests give us no evidence of fewer fractures.
+We matched four drugs to a [test in bone-forming cells](research/treatment/repurpose/README.md#what-about-cells-that-form-bone). Only **azacitidine and decitabine** passed its checks for a formation marker and cell activity. Both can [suppress blood cell production](research/treatment/repurpose/README.md#exposure-and-harm). These results cannot tell us whether fractures would be less frequent.
 
 ## What did ParticleGAN add?
 
