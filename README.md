@@ -1,26 +1,30 @@
-# Preventing fractures in osteoporosis
+# Can an existing medicine slow bone loss in osteoporosis?
 
-**RG-108 and DMOG passed both checks in human cells.** ParticleGAN picked them on its first shortlist. Both raised a bone formation marker while cell activity stayed above our cutoff. [Simpler methods](research/treatment/feedback/within/README.md) missed both in their first five picks.
+## Our model picked azacitidine twice
 
-![RG-108 and DMOG reached 122% and 121% of the untreated marker level, with cell activity at 84% and 92%. Daminozide and CBHA also passed. C646 missed the marker cutoff.](docs/candidates.svg)
+We screened **186 medicines listed in the US or Canada** for changes in how bone-removing cells mature. ParticleGAN ranked **azacitidine** fourth and fifth. A related drug, **decitabine**, crossed our RNA cutoff at one-ninth the tested concentration.
 
-## What to test next
+![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](docs/search.svg)
 
-Do the cells deposit more mineral at drug levels people could tolerate? [Other studies](research/treatment/feedback/within/FUNCTION.md) disagree. A marker alone cannot tell us whether bones get stronger.
+Decitabine first passed at 0.37 µM and azacitidine at 3.33 µM in a leukemia cell line. Both drugs can [suppress blood cell production](research/treatment/repurpose/README.md#exposure-and-harm). These tests give us no evidence of fewer fractures.
 
-## In people
+## What did ParticleGAN add?
 
-A [separate trial of minodronate](research/treatment/human_use/README.md) in Japanese women with previous spinal fractures found fewer new ones on imaging over two years.
+Using RNA responses in a different cell type found five hits in ten picks. ParticleGAN found two in each run. The repeat only finished after we changed the example order.
 
 <details>
-<summary>Compare spinal fracture risk with placebo</summary>
+<summary>Compare the ten-pick lists</summary>
 
-![Estimated risk of a new spinal fracture was 10.4% on minodronate and 24.0% on placebo.](docs/people.svg)
+![RNA passes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](docs/methods.svg)
+
+We compared how drugs look to a chemistry model, our trained assay networks and Google’s CellGemma. We also used gene activity measured in other cells. ParticleGAN 0.18.1 generated cell profiles for CellGemma and learned how to combine those signals. We saved each method’s ten picks before checking them against published measurements.
 
 </details>
 
-## What did the models add?
+## What to test next
 
-[Eight of ten compounds passed](research/treatment/feedback/within/README.md) when we combined five picks from ParticleGAN with five from a statistical model. The statistical model alone found six. We tried this after seeing the results. Two simpler combinations also found eight. With a second ParticleGAN run, the total fell to five.
+Can we slow bone breakdown while keeping cells healthy and preserving new bone formation?
 
-[Explore both charts](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Treatment decisions](research/treatment/README.md) · [Full report](RESEARCH.md) · [Methods and models](STUDY_GUIDE.md)
+[Explore all 186 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Search results](research/treatment/repurpose/README.md) · [Full report](RESEARCH.md) · [Methods and models](STUDY_GUIDE.md)
+
+[Treatment decisions](research/treatment/README.md) · [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
