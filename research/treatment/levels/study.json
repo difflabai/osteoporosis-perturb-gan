@@ -1,0 +1,39 @@
+{
+  "genes": 975,
+  "A549": {
+    "medicines": 15,
+    "conditions": 60,
+    "both_positive": 5,
+    "both_negative": 31,
+    "mixed": 24,
+    "score_r": 0.022950819672131154,
+    "median_genes_r": 0.01766910491487177,
+    "eligible_pairs": 5,
+    "new_pairs": 0,
+    "four_positive": 0
+  },
+  "K562": {
+    "medicines": 15,
+    "conditions": 60,
+    "both_positive": 6,
+    "both_negative": 24,
+    "mixed": 30,
+    "score_r": 0.05440400111141985,
+    "median_genes_r": 0.03350955685430562,
+    "eligible_pairs": 5,
+    "new_pairs": 0,
+    "four_positive": 0
+  },
+  "MCF7": {
+    "medicines": 15,
+    "conditions": 60,
+    "both_positive": 15,
+    "both_negative": 14,
+    "mixed": 31,
+    "score_r": -0.010447346485134762,
+    "median_genes_r": 0.04272488067330876,
+    "eligible_pairs": 5,
+    "new_pairs": 0,
+    "four_positive": 0
+  }
+}
