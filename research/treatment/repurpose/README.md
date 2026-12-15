@@ -27,11 +27,23 @@ We [rescored the same drug measurements](FOLLOWUP.md) against [GSE225974](https:
 
 Four drugs cleared the original RNA cutoff at both levels among 141 with a lower test. Colchicine, decitabine, pralatrexate and tirbanibulin all raised growth warnings at 10 µM. A separate scan of 1,235 adjacent concentration pairs in 178 drugs found six pairs from five medicines with both RNA and growth support. None had two levels documented within the original free plasma reference. [All concentrations](concentrations.csv)
 
+Both medicines are annotated as blocking DNMT1 and DNMT3A, but they also belong to the same chemical family. This limits what their agreement tells us about the mechanism. We found target and action records for 152 of 186 medicines in [Open Targets](https://platform-docs.opentargets.org/drug). [All annotations](mechanisms.csv) · [Counts by target](target_counts.csv)
+
 ## Exposure and harm
 
 - The [decitabine label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=358764ca-4c69-d516-af0c-bf8a348d26ca) reports a mean peak of 147 ng/mL in one intravenous regimen, about **0.64 µM** total using molecular weight 228.21. Binding was below 1%. That exceeds the 0.37 µM signal but falls short of 1.11 µM. The reported half-life was about half an hour. A 24-hour cell test is a very different exposure. Serious, sometimes fatal bone marrow suppression is a major concern.
 - The [azacitidine label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af) reports a mean peak of 750 ng/mL and a half-life of 41 minutes after subcutaneous administration. Anemia, low white blood cell counts and low platelets matter. Neither label supplies evidence of sustained active concentrations in bone for this purpose.
 - **[Gemcitabine](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc02a23b-3ff9-4441-aa91-8e9e629a7315)** was the only drug to pass the two RNA tests within a prior free plasma estimate. Just 71 drugs had both readings. The median [secondary growth signal](https://depmap.org/repurposing/) was about 8% and 5% of control at the closest anchors. The comparison failed the 80% minimum. Growth in a panel of cancer cells cannot establish bone safety.
+
+## Do lower readings hold up?
+
+Of 428 tested concentrations in 93 medicines at or below our free plasma reference, 11 passed the RNA test. **Albendazole** at 0.123 µM and **acetazolamide** at 0.769 µM also had growth support. Neither had another series that close to the same concentration. At the next higher tested level, albendazole raised a growth warning and acetazolamide missed on RNA.
+
+The ParticleGAN reconstruction of the maturation pattern retained those two readings and added **vorinostat** at 0.12 µM. Its score shifted from 0.07570 to 0.07662, barely crossing the 0.07635 cutoff. That is too little to change the decision.
+
+We compared nearby concentrations across experiment series. We required at least two series, with every reading passing on RNA and growth. None qualified, using a factor of 1.10 or either sensitivity check at 1.05 and 1.20. A missing repeat leaves the result open. A conflicting repeat reduces confidence. These are exploratory checks.
+
+[Every concentration within the reference](in_range.csv) · [Nearby readings](nearby.csv) · [Individual series](series.csv.gz) · [Comparison rules](FOLLOWUP.md)
 
 ## What would change the decision?
 
