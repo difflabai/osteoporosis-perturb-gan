@@ -1,14 +1,14 @@
 # Did we find a drug worth trying for osteoporosis?
 
-**No drug passed both lab checks.** We could assess **71 of 186 existing medicines**. Only one changed gene activity enough at both drug levels. It slowed cell growth too much. We lacked data for **115**.
+**No. One lab result needs a closer look.** **Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 186 medicines, 0 passed both checks, 71 fell short and 115 had too little data.](../../docs/decision.svg)
+![Osteoporosis. Of 186 medicines, 1 depends on the study, 82 fell short and 103 had too little data.](../../docs/decision.svg)
 
-These cell studies can’t tell us whether a drug would prevent broken bones. We found no reason to change treatment based on these results.
+We started with 71 medicines we could assess. A second database added 11. All 82 fell short. We looked at azacitidine separately. [What did the new data change?](coverage/README.md)
 
 ## What’s worth testing next in the lab?
 
-Gemcitabine was the only drug to meet the gene activity requirement. Cell growth dropped to 8% and 5% of normal in a separate test. The next question is whether we can slow bone breakdown while preserving new bone formation.
+In the study that met both checks, the average time at the higher lab level could be **at most about 35 minutes**. The lab measured gene activity after **24 hours**. Could a brief exposure slow bone breakdown without harming the cells that build bone? See the [study comparison](coverage/README.md) and [blood cell risks](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
 
 Measure how much bone healthy cells remove and how much new bone forms. A change in gene activity alone cannot answer either question.
 
@@ -20,7 +20,7 @@ Measure how much bone healthy cells remove and how much new bone forms. A change
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-Of the 71 medicines we could assess, 70 fell short on gene activity. One passed that check but slowed cell growth too much. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in bone may differ.
+In the first search, 70 of 71 medicines fell short on gene activity. One passed that check but slowed cell growth too much. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in bone may differ.
 
 [See the separate lab comparison](repurpose/README.md#exposure-and-harm)
 

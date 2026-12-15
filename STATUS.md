@@ -2,7 +2,7 @@
 
 **Existing medicines · 15 December 2026**
 
-**No drug passed both lab checks.** We could assess **71 of 186 existing medicines**. Only one changed gene activity enough at both drug levels. It slowed cell growth too much. We lacked data for **115**. These cell studies can’t tell us whether a drug would prevent broken bones. [See our decision](https://difflabai.github.io/osteoporosis-perturb-gan/).
+**No. One lab result needs a closer look.** **Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones. [What did the new data change?](research/treatment/coverage/README.md)
 
 **Earlier work · 12 December 2026**
 

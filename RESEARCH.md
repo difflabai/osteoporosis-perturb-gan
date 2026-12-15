@@ -2,32 +2,32 @@
 
 ## Drug search
 
-### No drug passed both lab checks.
+### No. One lab result needs a closer look.
 
-We could assess **71 of 186 existing medicines**. Only one changed gene activity enough at both drug levels. It slowed cell growth too much. We lacked data for **115**.
+**Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 186 medicines, 0 passed both checks, 71 fell short and 115 had too little data.](docs/decision.svg)
+![Osteoporosis. Of 186 medicines, 1 depends on the study, 82 fell short and 103 had too little data.](docs/decision.svg)
 
-These cell studies can’t tell us whether a drug would prevent broken bones. **We found no reason to change treatment based on these results.**
+We started with 71 medicines we could assess. A second database added 11. All 82 fell short. We looked at azacitidine separately. [What did the new data change?](research/treatment/coverage/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in bone may differ.
+A second source supplied 16 missing estimates of blood levels. Only 11 gave us two lab measurements in range. These estimates can vary across studies and products. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in bone may differ.
 
 ## Next experiment
 
-### Why did we set gemcitabine aside?
+### Why the timing matters
 
-Only **gemcitabine** changed gene activity enough at both levels. In a separate test, cells grew just **8% and 5%** as much as untreated cells. We wanted at least 80%. A drug that slows growth that much can give a misleading result.
+The lab checked gene activity after **24 hours**. In the study that cleared both checks, the average time at the higher lab level could have been **at most about 35 minutes**. Azacitidine can also [lower blood cell counts](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
 
-**What’s worth testing next?** Can we slow bone breakdown while keeping cells healthy enough to build new bone?
+**What’s worth testing next?** Could a brief exposure slow bone breakdown without interfering with new bone formation?
 
-Two other medicines, azacitidine and decitabine, also changed gene activity in a separate test in leukemia cells. This graph shows when that change first appeared. Both drugs can [reduce blood cell production](research/treatment/repurpose/README.md#exposure-and-harm), so we set them aside too.
+ParticleGAN picked azacitidine twice. The gene changes came from leukemia cells. Each level had just one reading. The separate growth check used cancer cells. In the first search, gemcitabine was the only medicine that changed gene activity enough at both levels. It slowed growth too much.
 
 ![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](docs/search.svg)
 
-[How we decided](research/treatment/repurpose/README.md#exposure-and-harm) · [All measurements](research/treatment/repurpose/assays.csv)
+[Study comparison](research/treatment/coverage/README.md) · [All measurements](research/treatment/repurpose/assays.csv)
 
 ## Model test
 
@@ -35,9 +35,9 @@ Two other medicines, azacitidine and decitabine, also changed gene activity in a
 
 **No.** We asked each method to pick ten drugs. ParticleGAN picked **two** with the gene change we wanted in an early test. A simpler model using measurements from another type of cell picked **five**.
 
-We scored the models at **one drug level**. None of their picks passed both lab checks.
+ParticleGAN did pick azacitidine twice. We scored the models on gene changes at one level. Blood levels and cell growth were separate checks.
 
-Both ParticleGAN runs found the same two drugs, azacitidine and crizotinib. Neither met the gene requirement at the lower fixed level. The [second model fit failed](research/treatment/repurpose/PROTOCOL.md#numerical-amendment-before-opening-outcomes) until we reversed the training order. Treat it as a check on how much the setup matters.
+Both ParticleGAN runs found the same two drugs, azacitidine and crizotinib. Both missed at the fixed lower level. Azacitidine met the requirement at an intermediate level. The [second model fit failed](research/treatment/repurpose/PROTOCOL.md#numerical-amendment-before-opening-outcomes) until we reversed the training order. Treat it as a check on how much the setup matters.
 
 ![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](docs/methods.svg)
 
