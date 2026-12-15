@@ -1,0 +1,34 @@
+{
+  "additional_peaks": 16,
+  "known_replayed": 126,
+  "median_fold": 1.542,
+  "needs": {
+    "already assessed": 71,
+    "growth warning at every gene match": 2,
+    "need peak and more lab levels": 1,
+    "need two lower readings": 33,
+    "no eligible pair meets gene target": 53,
+    "one in-range level missed": 22,
+    "peak could complete both checks": 4
+  },
+  "original": {
+    "RNA miss": 70,
+    "growth warning": 1,
+    "no level": 33,
+    "no peak": 60,
+    "one level": 22
+  },
+  "over_tenfold": 3,
+  "overlap": 37,
+  "reviewed": 186,
+  "second_results": {
+    "RNA miss": 11,
+    "no level": 4,
+    "one level": 1
+  },
+  "second_sensitivity": {
+    "RNA miss": 2,
+    "no level": 12,
+    "one level": 6
+  }
+}

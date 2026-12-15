@@ -1,0 +1,187 @@
+name,key,result,reason,first_screen,second_peak_uM,second_result,missing_evidence
+acalabrutinib,CHEMBL3707348,Too little data,Only one test level was within the estimated blood range.,one level,0.01735,one level,one in-range level missed
+acetaminophen,CHEMBL112,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.02224,one level,already assessed
+acetazolamide,CHEMBL20,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+adapalene,CHEMBL1265,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+adenosine,CHEMBL477,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+albendazole,CHEMBL1483,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+alectinib,CHEMBL1738797,Too little data,No tests were within the estimated blood range.,no level,0.0138,no level,need two lower readings
+alpelisib,CHEMBL2396661,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.616,RNA miss,no eligible pair meets gene target
+ambrisentan,CHEMBL1111,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+aminolevulinic acid,CHEMBL601,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+amoxapine,CHEMBL1113,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.0215,no level,already assessed
+atenolol,CHEMBL24,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+azacitidine,CHEMBL1489,Depends on the study,Both checks cleared with one brief peak in blood. Other estimates gave a different answer.,no peak,,,peak could complete both checks
+baricitinib,CHEMBL2105759,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+belinostat,CHEMBL408513,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+bepotastine,CHEMBL1201758,Too little data,Only one test level was within the estimated blood range.,one level,0.005913,no level,one in-range level missed
+bezafibrate,CHEMBL264374,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+bicalutamide,CHEMBL409,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+bisoprolol,CHEMBL645,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+bosentan,CHEMBL957,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+bosutinib,CHEMBL288441,Too little data,Only one test level was within the estimated blood range.,one level,0.0222,one level,one in-range level missed
+brexpiprazole,CHEMBL2105760,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+bupivacaine,CHEMBL1098,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+bupropion,CHEMBL894,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+butorphanol,CHEMBL33986,Too little data,No tests were within the estimated blood range.,no level,0.000636,no level,need two lower readings
+cabozantinib,CHEMBL2105717,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+caffeine,CHEMBL113,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,26.368,RNA miss,already assessed
+capsaicin,CHEMBL294199,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+cariprazine,CHEMBL2028019,Too little data,No tests were within the estimated blood range.,no level,0.0012,no level,need two lower readings
+celecoxib,CHEMBL118,Too little data,Only one test level was within the estimated blood range.,one level,0.0555,one level,one in-range level missed
+chlorambucil,CHEMBL515,Too little data,No tests were within the estimated blood range.,no level,0.016,no level,need two lower readings
+chlorpheniramine,CHEMBL505,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+cholic acid,CHEMBL205596,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+cimetidine,CHEMBL30,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+ciprofloxacin,CHEMBL8,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,11.41,RNA miss,already assessed
+clonazepam,CHEMBL452,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+clonidine,CHEMBL134,Too little data,No tests were within the estimated blood range.,no level,0.01146,no level,need two lower readings
+clozapine,CHEMBL42,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+cobimetinib,CHEMBL2146883,Too little data,Only one test level was within the estimated blood range.,one level,0.0257,one level,one in-range level missed
+colchicine,CHEMBL107,Too little data,No tests were within the estimated blood range.,no level,0.0038125,no level,need two lower readings
+crizotinib,CHEMBL601719,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+cyclobenzaprine,CHEMBL669,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+cyclophosphamide anhydrous,CHEMBL88,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+cytarabine,CHEMBL803,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+dabigatran etexilate,CHEMBL539697,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+dabrafenib,CHEMBL2028663,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+darunavir,CHEMBL1323,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+decitabine,CHEMBL1201129,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.644,RNA miss,peak could complete both checks
+deferiprone,CHEMBL70927,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,129.42,RNA miss,no eligible pair meets gene target
+dicloxacillin,CHEMBL893,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+docetaxel anhydrous,CHEMBL92,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+dopamine,CHEMBL59,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+doxapram,CHEMBL1754,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+doxazosin,CHEMBL707,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+dronedarone,CHEMBL184412,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+duvelisib,CHEMBL3039502,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.072,RNA miss,already assessed
+edaravone,CHEMBL290916,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+efavirenz,CHEMBL223228,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.0214,one level,already assessed
+emtricitabine,CHEMBL885,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,6.9888,RNA miss,no eligible pair meets gene target
+enalapril,CHEMBL578,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+erlotinib,CHEMBL553,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+esmolol,CHEMBL768,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+etodolac,CHEMBL622,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+etravirine,CHEMBL308954,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+eugenol,CHEMBL42710,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+famciclovir,CHEMBL880,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+famotidine,CHEMBL902,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.15023,RNA miss,already assessed
+fedratinib,CHEMBL1287853,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.2752,RNA miss,already assessed
+felodipine,CHEMBL1480,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+flavoxate,CHEMBL1493,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+fluconazole,CHEMBL106,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,8.76,RNA miss,already assessed
+flutamide,CHEMBL806,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+fomepizole,CHEMBL1308,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+furosemide,CHEMBL35,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+gefitinib,CHEMBL939,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+gemcitabine,CHEMBL888,Fell short,Cell growth fell below 80% of untreated growth.,growth warning,,,already assessed
+gliclazide,CHEMBL427216,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+histamine,CHEMBL90,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+hydroxychloroquine,CHEMBL1535,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+ibrutinib,CHEMBL1873475,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+ibutilide,CHEMBL533,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+idelalisib,CHEMBL2216870,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+imatinib,CHEMBL941,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+imipramine,CHEMBL11,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+isosorbide mononitrate,CHEMBL1311,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+isradipine,CHEMBL1648,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+ketoprofen,CHEMBL571,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+labetalol,CHEMBL429,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+lamivudine,CHEMBL141,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,9.664,RNA miss,already assessed
+lapatinib,CHEMBL554,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.0418,RNA miss,peak could complete both checks
+leflunomide,CHEMBL960,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+lenalidomide,CHEMBL848,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+lenvatinib,CHEMBL1289601,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+levetiracetam,CHEMBL1286,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+levothyroxine,CHEMBL1624,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+lofexidine,CHEMBL17860,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+lomitapide,CHEMBL354541,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+loperamide,CHEMBL841,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+losartan,CHEMBL191,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+macitentan,CHEMBL2103873,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+maribavir,CHEMBL515408,Too little data,The new blood estimate left only one eligible lab level.,no peak,0.914,one level,no eligible pair meets gene target
+mavorixafor,CHEMBL518924,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.6615,RNA miss,no eligible pair meets gene target
+mebendazole,CHEMBL685,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+mepivacaine,CHEMBL1087,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+metoclopramide,CHEMBL86,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+metoprolol,CHEMBL13,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+midodrine,CHEMBL1201212,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+midostaurin,CHEMBL608533,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+milnacipran,CHEMBL259209,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+minoxidil,CHEMBL802,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+mirdametinib,CHEMBL507361,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+moclobemide,CHEMBL86304,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+mycophenolate mofetil,CHEMBL1456,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+naftifine,CHEMBL626,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+naphazoline,CHEMBL761,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+naproxen,CHEMBL154,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,4.23,RNA miss,already assessed
+nateglinide,CHEMBL783,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+nelarabine,CHEMBL1201112,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,12.6,RNA miss,no eligible pair meets gene target
+nepafenac,CHEMBL1021,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+niacin,CHEMBL573,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,117.04,RNA miss,already assessed
+niacinamide,CHEMBL1140,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+nicotine,CHEMBL3,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.05225,RNA miss,no eligible pair meets gene target
+nilotinib,CHEMBL255863,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+nimodipine,CHEMBL1428,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+nintedanib,CHEMBL502835,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+olaparib,CHEMBL521686,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+olmesartan medoxomil,CHEMBL1200692,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+osimertinib,CHEMBL3353410,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+paricalcitol,CHEMBL1200622,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+paroxetine,CHEMBL490,Too little data,Only one test level was within the estimated blood range.,one level,0.01122,one level,one in-range level missed
+pazopanib,CHEMBL477772,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,1.329,RNA miss,no eligible pair meets gene target
+penicillin v,CHEMBL615,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+pentoxifylline,CHEMBL628,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+phentolamine,CHEMBL597,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+phenylephrine,CHEMBL1215,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+pilocarpine,CHEMBL550,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.197,RNA miss,no eligible pair meets gene target
+pimavanserin,CHEMBL2111101,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+pimozide,CHEMBL1423,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+pindolol,CHEMBL500,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+podofilox,CHEMBL61,Too little data,We lack a blood estimate. Every possible gene match also slowed cell growth.,no peak,,,growth warning at every gene match
+pomalidomide,CHEMBL43452,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+ponatinib,CHEMBL1171837,Too little data,No tests were within the estimated blood range.,no level,0.0013,no level,need two lower readings
+pralatrexate,CHEMBL1201746,Too little data,The blood measurements cannot tell us which pair of lab results to use.,no peak,,,peak could complete both checks
+pramipexole,CHEMBL301265,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+procainamide,CHEMBL640,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+protriptyline,CHEMBL668,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+quinidine,CHEMBL1294,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+quizartinib,CHEMBL576982,Too little data,All lab levels exceeded the new blood estimate.,no peak,0.00249,no level,no eligible pair meets gene target
+raloxifene,CHEMBL81,Too little data,No tests were within the estimated blood range.,no level,5.25e-05,no level,need two lower readings
+raltegravir,CHEMBL254316,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+ramipril,CHEMBL1168,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+regorafenib,CHEMBL1946170,Too little data,No tests were within the estimated blood range.,no level,0.0255,no level,need two lower readings
+rilpivirine,CHEMBL175691,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+rimantadine,CHEMBL959,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+riociguat,CHEMBL2107834,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+rizatriptan,CHEMBL905,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+roflumilast,CHEMBL193240,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+ruxolitinib,CHEMBL1789941,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+selumetinib,CHEMBL1614701,Too little data,Only one test level was within the estimated blood range.,one level,0.02784,one level,one in-range level missed
+sildenafil,CHEMBL192,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+sunitinib,CHEMBL535,Too little data,No tests were within the estimated blood range.,no level,0.010275,no level,need two lower readings
+tazarotene,CHEMBL1657,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+telmisartan,CHEMBL1017,Too little data,No tests were within the estimated blood range.,no level,,,need two lower readings
+temozolomide,CHEMBL810,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,1.88,RNA miss,already assessed
+tetracaine,CHEMBL698,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+thioguanine,CHEMBL727,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+thioridazine,CHEMBL479,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
+tioconazole,CHEMBL1200438,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+tirbanibulin,CHEMBL571546,Too little data,All lab levels exceeded the new blood estimate.,no peak,9.36e-05,no level,growth warning at every gene match
+tirofiban,CHEMBL916,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+tivozanib,CHEMBL1289494,Too little data,All lab levels exceeded the new blood estimate.,no peak,0.00191,no level,no eligible pair meets gene target
+tizanidine,CHEMBL1079,Too little data,Only one test level was within the estimated blood range.,one level,,,one in-range level missed
+tolnaftate,CHEMBL83668,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+tovorafenib,CHEMBL3348923,Fell short,"Using the second blood estimate, the gene change fell short at one or both levels.",no peak,0.34,RNA miss,no eligible pair meets gene target
+trametinib,CHEMBL2103875,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+triclosan,CHEMBL849,Too little data,We lack a blood estimate. No pair of existing tests could meet the gene target.,no peak,,,no eligible pair meets gene target
+trimethoprim,CHEMBL22,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,1.9264,RNA miss,already assessed
+valproic acid,CHEMBL109,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,101.34,RNA miss,already assessed
+valrubicin,CHEMBL1096885,Too little data,We need a blood estimate and more lab readings.,no peak,,,need peak and more lab levels
+vandetanib,CHEMBL24828,Too little data,Only one test level was within the estimated blood range.,one level,0.17,RNA miss,one in-range level missed
+vardenafil,CHEMBL1520,Too little data,No tests were within the estimated blood range.,no level,0.00184,no level,need two lower readings
+vemurafenib,CHEMBL1229517,Too little data,Only one test level was within the estimated blood range.,one level,1.26,RNA miss,one in-range level missed
+venetoclax,CHEMBL3137309,Too little data,All lab levels exceeded the new blood estimate.,no peak,0.00242,no level,no eligible pair meets gene target
+voriconazole,CHEMBL638,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,5.628,RNA miss,already assessed
+vorinostat,CHEMBL98,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,0.348,RNA miss,already assessed
+zonisamide,CHEMBL750,Fell short,The drug didn’t change gene activity enough at both levels.,RNA miss,,,already assessed
