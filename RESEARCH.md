@@ -55,6 +55,10 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
+### Could one reading save a second test?
+
+**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
+
 ### What did we find beyond the product lists?
 
 Linifanib fell short on estimated free drug. Rabusertib lacks a reliable free level. Neither has repeated evidence at both levels. [Review all 5 compounds](research/treatment/other_exposures/README.md)
