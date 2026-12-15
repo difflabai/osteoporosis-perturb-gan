@@ -1,0 +1,40 @@
+{
+  "study": "osteo",
+  "threshold": 0.07634574100324046,
+  "compounds": 1259,
+  "levels": 8586,
+  "signatures": 8750,
+  "excluded": 202,
+  "replayed": 2418,
+  "incomplete": 0,
+  "groups": {
+    "added": {
+      "RNA miss": 58,
+      "growth warning": 0,
+      "no level": 42,
+      "no peak": 29,
+      "one level": 14
+    },
+    "history": {
+      "RNA miss": 47,
+      "growth warning": 0,
+      "no level": 23,
+      "no peak": 131,
+      "one level": 4
+    },
+    "original": {
+      "RNA miss": 81,
+      "growth warning": 1,
+      "no level": 37,
+      "no peak": 44,
+      "one level": 23
+    },
+    "other": {
+      "RNA miss": 5,
+      "growth warning": 0,
+      "no level": 4,
+      "no peak": 713,
+      "one level": 3
+    }
+  }
+}
