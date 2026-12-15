@@ -1,8 +1,10 @@
 # What our osteoporosis search found
 
-**No. One lab result needs a closer look.** **Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones. [What did the new data change?](../coverage/README.md)
+**No. One lab result needs a closer look.** **Azacitidine** met both checks only when we used a brief blood level from one study. We found no evidence here that it prevents broken bones. [Expanded results](../extended/README.md)
 
-[Search all 186 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [All measurements and ranks](assays.csv)
+[Search all 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [Original measurements and ranks](assays.csv)
+
+This page describes the original 186-medicine model test. The wider search includes 143 more medicines that lacked a result at the level needed for ranking.
 
 ## Two related drugs
 

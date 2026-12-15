@@ -1,10 +1,10 @@
 # Did we find a drug worth trying for osteoporosis?
 
-**No. One lab result needs a closer look.** **Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones.
+**No. One lab result needs a closer look.** **Azacitidine** met both checks only when we used a brief blood level from one study. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 186 medicines, 1 depends on the study, 82 fell short and 103 had too little data.](../../docs/decision.svg)
+![Osteoporosis. Of 329 medicines, 1 depends on the study, 140 fell short and 188 had too little data.](../../docs/decision.svg)
 
-We started with 71 medicines we could assess. A second database added 11. All 82 fell short. We looked at azacitidine separately. [What did the new data change?](coverage/README.md)
+Of 329 medicines, **140** fell short and **188** still lack data. We could assess 58 more by including tests at lower levels. All 58 fell short. [What changed?](extended/README.md)
 
 ## What’s worth testing next in the lab?
 
