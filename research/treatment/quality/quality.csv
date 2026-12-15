@@ -1,0 +1,330 @@
+name,key,original,gap,repeat_check,original_levels,fewest_passing_plates,levels_to_repeat,two_plates,per_profile,all_pass,fixed_repeated_miss,reselected_direct,reselected_particle,single_level,single_passing_plates,single_all_pass,single_per_profile,planned_missing,rank_differences,two_attempted,one_plate_each,two_plates_each,two_plates_within_1_25,two_plates_within_1_5,example_1_5_uM,profiles_in_range,failed_profiles,failed_with_two_good_plates,samples_in_failed_profiles,good_in_failed_profiles,failed_count_cv,well_at_request,well_near_request
+acalabrutinib,CHEMBL3707348,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+acetaminophen,CHEMBL112,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+acetazolamide,CHEMBL20,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+acyclovir,CHEMBL184,Fell short,,Other levels fell short,2,1,1,0,0,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+adapalene,CHEMBL1265,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+adenosine,CHEMBL477,Too little data,blood,,0,,0,,,,,,,,,,,,33,,,,,,,,,,,,,,
+afatinib,CHEMBL1173655,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+albendazole,CHEMBL1483,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+alectinib,CHEMBL1738797,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,6,0,0,0,0,0,,0,0,0,0,0,0,0,0
+alpelisib,CHEMBL2396661,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+alvimopan,CHEMBL270190,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+amantadine,CHEMBL660,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+ambrisentan,CHEMBL1111,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+amiloride,CHEMBL945,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+aminocaproic acid,CHEMBL1046,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+aminolevulinic acid,CHEMBL601,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+amoxapine,CHEMBL1113,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+anagrelide,CHEMBL760,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+apixaban,CHEMBL231779,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+apomorphine,CHEMBL53,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+apremilast,CHEMBL514800,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+aripiprazole,CHEMBL1112,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+armodafinil,CHEMBL1201192,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+atenolol,CHEMBL24,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+avanafil,CHEMBL1963681,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+azacitidine,CHEMBL1489,Depends on the study,,Same levels,4,2,0,1,1,0,0,RNA miss | both clear,RNA miss | both clear,,,,,,34,,,,,,,,,,,,,,
+baricitinib,CHEMBL2105759,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+belinostat,CHEMBL408513,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+benazepril,CHEMBL838,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+bepotastine,CHEMBL1201758,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,1,1,0,0,0,,4,3,0,6,3,3,0,0
+bexarotene,CHEMBL1023,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+bezafibrate,CHEMBL264374,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+bicalutamide,CHEMBL409,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,1,1,0,0,0,,3,2,0,4,2,2,0,0
+bisoprolol,CHEMBL645,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+bortezomib,CHEMBL325041,Too little data,single,,0,,0,,,,,one level,one level,gene target met,2,0,1,1,0,1,0,0,0,0,,5,4,0,6,1,1,0,0
+bosentan,CHEMBL957,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+bosutinib,CHEMBL288441,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,2,0,0,0,0,0,,1,0,0,0,0,0,0,0
+brexpiprazole,CHEMBL2105760,Too little data,blood,,0,,0,,,,,,,,,,,,33,,,,,,,,,,,,,,
+bumetanide,CHEMBL1072,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+bupivacaine,CHEMBL1098,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+bupropion,CHEMBL894,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+buspirone,CHEMBL49,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+butorphanol,CHEMBL33986,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+cabozantinib,CHEMBL2105717,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,6,0,0,0,0,0,,0,0,0,0,0,0,0,0
+caffeine,CHEMBL113,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+capivasertib,CHEMBL2325741,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,1,0,0,0,0,,10,9,0,9,0,9,0,0
+capsaicin,CHEMBL294199,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+carbamazepine,CHEMBL108,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,1,1,0,0,0,,9,8,0,11,3,8,0,0
+carglumic acid,CHEMBL1201780,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+cariprazine,CHEMBL2028019,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,6,0,0,0,0,0,,0,0,0,0,0,0,0,0
+celecoxib,CHEMBL118,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,2,0,0,0,0,0,,1,0,0,0,0,0,0,0
+chlorambucil,CHEMBL515,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,1,1,0,2,1,1,0,1
+chlorpheniramine,CHEMBL505,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+cholic acid,CHEMBL205596,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+cilostazol,CHEMBL799,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+cimetidine,CHEMBL30,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ciprofloxacin,CHEMBL8,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+citalopram,CHEMBL549,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+cladribine,CHEMBL1619,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+clonazepam,CHEMBL452,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+clonidine,CHEMBL134,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+clozapine,CHEMBL42,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+cobimetinib,CHEMBL2146883,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+colchicine,CHEMBL107,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+crizotinib,CHEMBL601719,Fell short,,Same levels,2,2,0,1,1,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+cyclobenzaprine,CHEMBL669,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+cyclophosphamide anhydrous,CHEMBL88,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+cytarabine,CHEMBL803,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+dabigatran etexilate,CHEMBL539697,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,6,1,1,0,0,0,,2,2,0,4,2,2,0,0
+dabrafenib,CHEMBL2028663,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,14,0,0,0,0,0,,0,0,0,0,0,0,0,0
+dapsone,CHEMBL1043,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+darifenacin,CHEMBL1346,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+darunavir,CHEMBL1323,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+decitabine,CHEMBL1201129,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+deferasirox,CHEMBL550348,Fell short,,Needs more readings,3,1,3,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+deferiprone,CHEMBL70927,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+deoxycholic acid,CHEMBL406393,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+dicloxacillin,CHEMBL893,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+dipyridamole,CHEMBL932,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+docetaxel anhydrous,CHEMBL92,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+donepezil,CHEMBL502,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+dopamine,CHEMBL59,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+doxapram,CHEMBL1754,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+doxazosin,CHEMBL707,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+dronedarone,CHEMBL184412,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,2,0,0,0,0,0,,0,0,0,0,0,0,0,0
+droperidol,CHEMBL1108,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+duvelisib,CHEMBL3039502,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+edaravone,CHEMBL290916,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+efavirenz,CHEMBL223228,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+eflornithine,CHEMBL830,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+emtricitabine,CHEMBL885,Fell short,,Needs more readings,2,1,1,0,0,0,1,one level,one level,,,,,,0,,,,,,,,,,,,,,
+enalapril,CHEMBL578,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+enzalutamide,CHEMBL1082407,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+epinephrine,CHEMBL679,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+erlotinib,CHEMBL553,Fell short,,Other levels fell short,2,1,1,0,0,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+erythromycin,CHEMBL532,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+erythromycin ethylsuccinate,CHEMBL1200688,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+esmolol,CHEMBL768,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+ethacrynic acid,CHEMBL456,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+etodolac,CHEMBL622,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+etravirine,CHEMBL308954,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+eugenol,CHEMBL42710,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+everolimus,CHEMBL1908360,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,5,0,1,,0,0,0,0,0,0,,2,0,0,0,0,0,0,0
+famciclovir,CHEMBL880,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+famotidine,CHEMBL902,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+febuxostat,CHEMBL1164729,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+fedratinib,CHEMBL1287853,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+felbamate,CHEMBL1094,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+felodipine,CHEMBL1480,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+fexofenadine,CHEMBL914,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+fingolimod,CHEMBL314854,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+flavoxate,CHEMBL1493,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+fluconazole,CHEMBL106,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+fluphenazine,CHEMBL726,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+flutamide,CHEMBL806,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+fluticasone propionate,CHEMBL1473,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+fluvoxamine,CHEMBL814,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+fomepizole,CHEMBL1308,Too little data,blood,,0,,0,,,,,,,,,,,,6,,,,,,,,,,,,,,
+furosemide,CHEMBL35,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+gabapentin,CHEMBL940,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+gatifloxacin,CHEMBL31,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+gedatolisib,CHEMBL592445,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+gefitinib,CHEMBL939,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+gemcitabine,CHEMBL888,Fell short,,Same levels,2,2,0,1,1,0,0,growth warning,growth warning,,,,,,0,,,,,,,,,,,,,,
+gliclazide,CHEMBL427216,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+glipizide,CHEMBL1073,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,1,0,0,0,0,,2,2,0,2,0,2,0,0
+glyburide,CHEMBL472,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+glycopyrronium,CHEMBL1201335,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+haloperidol,CHEMBL54,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+histamine,CHEMBL90,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+hydroxychloroquine,CHEMBL1535,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+hydroxyurea,CHEMBL467,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ibrutinib,CHEMBL1873475,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+ibutilide,CHEMBL533,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+idelalisib,CHEMBL2216870,Fell short,,Other levels fell short,2,1,1,0,0,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ifosfamide,CHEMBL1024,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+imatinib,CHEMBL941,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+imipramine,CHEMBL11,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+indapamide,CHEMBL406,Fell short,,Other levels fell short,2,1,1,0,0,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+indomethacin,CHEMBL6,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,1,0,0,0,0,,2,1,0,1,0,1,0,0
+irbesartan,CHEMBL1513,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+isoniazid,CHEMBL64,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+isosorbide mononitrate,CHEMBL1311,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,0,1,,0,1,1,0,0,0,,5,4,0,12,1,11,0,0
+isradipine,CHEMBL1648,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,2,0,0,0,0,0,,0,0,0,0,0,0,0,0
+ivacaftor,CHEMBL2010601,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ixazomib,CHEMBL2141296,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+ketoprofen,CHEMBL571,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ketotifen,CHEMBL534,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+labetalol,CHEMBL429,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+lacosamide,CHEMBL58323,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,1,1,0,0,0,,11,10,0,15,5,10,0,0
+lamivudine,CHEMBL141,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+lamotrigine,CHEMBL741,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+lapatinib,CHEMBL554,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+leflunomide,CHEMBL960,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+lenalidomide,CHEMBL848,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+lenvatinib,CHEMBL1289601,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,8,0,0,0,0,0,,1,0,0,0,0,0,0,0
+letermovir,CHEMBL1241951,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+letrozole,CHEMBL1444,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+levetiracetam,CHEMBL1286,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+levothyroxine,CHEMBL1624,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+lidocaine,CHEMBL79,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+linezolid,CHEMBL126,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+lodoxamide,CHEMBL1201266,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+lofexidine,CHEMBL17860,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+lomitapide,CHEMBL354541,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,33,0,0,0,0,0,,0,0,0,0,0,0,0,0
+lonafarnib,CHEMBL298734,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+loperamide,CHEMBL841,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+lorazepam,CHEMBL580,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+losartan,CHEMBL191,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+luliconazole,CHEMBL2105689,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+lurasidone,CHEMBL1237021,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+macitentan,CHEMBL2103873,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+maribavir,CHEMBL515408,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,2,1,0,0,0,0,,3,2,0,2,0,0,0,0
+mavorixafor,CHEMBL518924,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+mebendazole,CHEMBL685,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+meclizine,CHEMBL1623,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+mefloquine,CHEMBL416956,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+melatonin,CHEMBL45,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+mepivacaine,CHEMBL1087,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+metformin,CHEMBL1431,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+methimazole,CHEMBL1515,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+methoxsalen,CHEMBL416,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+methyldopa,CHEMBL459,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+metoclopramide,CHEMBL86,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,1,1,0,0,0,,4,3,0,6,2,4,0,0
+metolazone,CHEMBL878,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+metoprolol,CHEMBL13,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+midodrine,CHEMBL1201212,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,4,1,1,0,0,0,,3,2,0,4,2,2,0,0
+midostaurin,CHEMBL608533,Too little data,uncertain,,0,,0,,,,,no level | one level,no level | one level,,,,,,6,0,0,0,0,0,,0,0,0,0,0,0,0,0
+miglustat,CHEMBL1029,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+milnacipran,CHEMBL259209,Fell short,,Other levels fell short,2,1,1,0,0,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+milrinone,CHEMBL189,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+minoxidil,CHEMBL802,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+mirdametinib,CHEMBL507361,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+mirtazapine,CHEMBL654,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+mitoxantrone,CHEMBL58,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+moclobemide,CHEMBL86304,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+molindone,CHEMBL460,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+moxifloxacin,CHEMBL32,Fell short,,Needs more readings,2,1,2,0,0,0,0,one level,one level,,,,,,0,,,,,,,,,,,,,,
+mycophenolate mofetil,CHEMBL1456,Fell short,,Other levels fell short,2,1,2,0,0,0,0,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+mycophenolic acid,CHEMBL866,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+naftifine,CHEMBL626,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+nalbuphine,CHEMBL895,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+naphazoline,CHEMBL761,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+naproxen,CHEMBL154,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+nateglinide,CHEMBL783,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+nefazodone,CHEMBL623,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+nelarabine,CHEMBL1201112,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+nepafenac,CHEMBL1021,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+niacin,CHEMBL573,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+niacinamide,CHEMBL1140,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+nicotine,CHEMBL3,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+nilotinib,CHEMBL255863,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,0,1,,42,0,0,0,0,0,,1,0,0,0,0,0,0,0
+nimodipine,CHEMBL1428,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+nintedanib,CHEMBL502835,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+nirogacestat,CHEMBL1770916,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+olaparib,CHEMBL521686,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+olmesartan medoxomil,CHEMBL1200692,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,2,0,0,0,0,0,,1,0,0,0,0,0,0,0
+omeprazole,CHEMBL1503,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,1,1,0,1,0,0,0,0
+orlistat,CHEMBL175247,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+orphenadrine,CHEMBL900,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+osimertinib,CHEMBL3353410,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,33,0,0,0,0,0,,0,0,0,0,0,0,0,0
+oxybutynin,CHEMBL1231,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+palbociclib,CHEMBL189963,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+paricalcitol,CHEMBL1200622,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+paroxetine,CHEMBL490,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,33,0,0,0,0,0,,1,0,0,0,0,0,0,0
+pazopanib,CHEMBL477772,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+penciclovir,CHEMBL1540,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+penicillin g,CHEMBL29,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+penicillin v,CHEMBL615,Fell short,,Same levels,3,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+pentoxifylline,CHEMBL628,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+phentermine,CHEMBL1574,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+phentolamine,CHEMBL597,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,8,1,1,0,0,0,,2,2,0,4,2,2,0,0
+phenylephrine,CHEMBL1215,Too little data,blood,,0,,0,,,,,,,,,,,,4,,,,,,,,,,,,,,
+pilocarpine,CHEMBL550,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+pimavanserin,CHEMBL2111101,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,33,0,0,0,0,0,,1,1,0,2,1,1,0,0
+pimozide,CHEMBL1423,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+pindolol,CHEMBL500,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,1,1,0,0,0,,3,2,0,4,2,2,0,0
+pioglitazone,CHEMBL595,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+pirfenidone,CHEMBL1256391,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+podofilox,CHEMBL61,Too little data,blood,,0,,0,,,,,,,,,,,,16,,,,,,,,,,,,,,
+pomalidomide,CHEMBL43452,Fell short,,Same levels,2,2,0,1,1,0,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ponatinib,CHEMBL1171837,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+pralatrexate,CHEMBL1201746,Fell short,,Same levels,2,2,0,1,1,1,0,growth warning,growth warning,,,,,,0,,,,,,,,,,,,,,
+pramipexole,CHEMBL301265,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,2,0,0,0,0,0,,1,0,0,0,0,0,0,0
+prazosin,CHEMBL2,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+pretomanid,CHEMBL227875,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+probenecid,CHEMBL897,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+procainamide,CHEMBL640,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+protriptyline,CHEMBL668,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+pyrilamine,CHEMBL511,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+quinapril,CHEMBL1592,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+quinidine,CHEMBL1294,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+quizartinib,CHEMBL576982,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,10,0,0,0,0,0,,0,0,0,0,0,0,0,0
+rabeprazole,CHEMBL1219,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,1,1,0,1,0,0,0,0
+raloxifene,CHEMBL81,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+raltegravir,CHEMBL254316,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+ramipril,CHEMBL1168,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+ranitidine,CHEMBL1790041,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,0,1,1,0,0,0,,9,8,0,11,3,8,0,0
+ranolazine,CHEMBL1404,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+rasagiline,CHEMBL887,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+regorafenib,CHEMBL1946170,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+repaglinide,CHEMBL1272,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+rilpivirine,CHEMBL175691,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+rimantadine,CHEMBL959,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+rimegepant,CHEMBL2178422,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+riociguat,CHEMBL2107834,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+risperidone,CHEMBL85,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+rizatriptan,CHEMBL905,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+roflumilast,CHEMBL193240,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+rosiglitazone,CHEMBL121,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+rotigotine,CHEMBL1303,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+rupatadine,CHEMBL91397,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+ruxolitinib,CHEMBL1789941,Too little data,close,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,2,0,0,0,0,0,,2,0,0,0,0,0,0,0
+safinamide,CHEMBL396778,Fell short,,Needs more readings,3,1,3,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+secnidazole,CHEMBL498847,Too little data,single,,0,,0,,,,,no level,no level,gene target met,1,0,0,1,0,1,1,0,0,0,,12,11,0,16,5,11,0,0
+selumetinib,CHEMBL1614701,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+sildenafil,CHEMBL192,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+sorbitol,CHEMBL1682,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+sumatriptan,CHEMBL128,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+sunitinib,CHEMBL535,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,8,0,0,0,0,0,,0,0,0,0,0,0,0,0
+suvorexant,CHEMBL1083659,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tadalafil,CHEMBL779,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+talazoparib,CHEMBL3137320,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+tamoxifen,CHEMBL83,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tamsulosin,CHEMBL836,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tazarotene,CHEMBL1657,Too little data,blood,,0,,0,,,,,,,,,,,,33,,,,,,,,,,,,,,
+telmisartan,CHEMBL1017,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,33,0,0,0,0,0,,0,0,0,0,0,0,0,0
+temazepam,CHEMBL967,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+temozolomide,CHEMBL810,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+tepotinib,CHEMBL3402762,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+terbinafine,CHEMBL822,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tetracaine,CHEMBL698,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+thalidomide,CHEMBL468,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+thioguanine,CHEMBL727,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+thioridazine,CHEMBL479,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+tiagabine,CHEMBL1027,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tioconazole,CHEMBL1200438,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+tirbanibulin,CHEMBL571546,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tirofiban,CHEMBL916,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+tivozanib,CHEMBL1289494,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,8,0,0,0,0,0,,0,0,0,0,0,0,0,0
+tizanidine,CHEMBL1079,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+tolnaftate,CHEMBL83668,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+tolvaptan,CHEMBL344159,Too little data,single,,0,,0,,,,,no level,no level,fixed miss,1,0,0,,0,0,0,0,0,0,,1,0,0,0,0,0,0,0
+tovorafenib,CHEMBL3348923,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+trametinib,CHEMBL2103875,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+trazodone,CHEMBL621,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+triclabendazole,CHEMBL1086440,Too little data,lower,,0,,0,,,,,no level,no level,,,,,2,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+triclosan,CHEMBL849,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+trimebutine,CHEMBL190044,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+trimethobenzamide,CHEMBL1201256,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+trimethoprim,CHEMBL22,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+umeclidinium,CHEMBL1187833,Too little data,blood,,0,,0,,,,,,,,,,,,0,,,,,,,,,,,,,,
+valproic acid,CHEMBL109,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+valrubicin,CHEMBL1096885,Too little data,blood,,0,,0,,,,,,,,,,,,2,,,,,,,,,,,,,,
+valsartan,CHEMBL1069,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+vandetanib,CHEMBL24828,Too little data,close,,0,,0,,,,,one level,one level,fixed miss,3,1,1,,4,1,1,0,0,0,,4,2,0,4,2,2,0,0
+vardenafil,CHEMBL1520,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+vemurafenib,CHEMBL1229517,Too little data,single,,0,,0,,,,,one level,one level,fixed miss,2,1,1,,33,1,1,0,0,0,,2,1,0,2,1,1,0,0
+venetoclax,CHEMBL3137309,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,4,0,0,0,0,0,,0,0,0,0,0,0,0,0
+venlafaxine,CHEMBL637,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+vilazodone,CHEMBL439849,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+vismodegib,CHEMBL473417,Too little data,uncertain,,0,,0,,,,,RNA miss | no level | one level,RNA miss | no level | one level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+voriconazole,CHEMBL638,Fell short,,Needs more readings,2,1,2,0,0,0,0,no level,no level,,,,,,0,,,,,,,,,,,,,,
+vorinostat,CHEMBL98,Fell short,,Same levels,2,3,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+vortioxetine,CHEMBL2104993,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+zafirlukast,CHEMBL603,Too little data,lower,,0,,0,,,,,no level,no level,,,,,,0,0,0,0,0,0,,0,0,0,0,0,0,0,0
+zaleplon,CHEMBL1521,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+zolpidem,CHEMBL911,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,
+zonisamide,CHEMBL750,Fell short,,Same levels,2,2,0,1,1,1,1,RNA miss,RNA miss,,,,,,0,,,,,,,,,,,,,,

@@ -1,0 +1,49 @@
+method,selection,pairs,families,ties,saved,won_vs_lower,lost_vs_lower,status
+Lower first,original,64,60,0,61,0,0,ok
+Lower first,two_plates,47,45,0,44,0,0,ok
+Lower first,per_profile,47,45,0,44,0,0,ok
+Lower first,all_pass,47,45,0,44,0,0,ok
+Higher first,original,64,60,0,61,2,2,ok
+Higher first,two_plates,47,45,0,44,2,2,ok
+Higher first,per_profile,47,45,0,44,2,2,ok
+Higher first,all_pass,47,45,0,44,2,2,ok
+ParticleGAN,original,64,60,0,60,0,1,ok
+ParticleGAN,two_plates,47,45,0,43,0,1,ok
+ParticleGAN,per_profile,47,45,0,43,0,1,ok
+ParticleGAN,all_pass,47,45,0,43,0,1,ok
+ParticleGAN repeat,original,64,60,,,,,failed fit
+ParticleGAN repeat,two_plates,47,45,,,,,failed fit
+ParticleGAN repeat,per_profile,47,45,,,,,failed fit
+ParticleGAN repeat,all_pass,47,45,,,,,failed fit
+Best component,original,64,60,0,61,0,0,ok
+Best component,two_plates,47,45,0,44,0,0,ok
+Best component,per_profile,47,45,0,44,0,0,ok
+Best component,all_pass,47,45,0,44,0,0,ok
+Ridge stack,original,64,60,0,63,2,0,ok
+Ridge stack,two_plates,47,45,0,46,2,0,ok
+Ridge stack,per_profile,47,45,0,46,2,0,ok
+Ridge stack,all_pass,47,45,0,46,2,0,ok
+CellGemma drug,original,64,60,0,61,0,0,ok
+CellGemma drug,two_plates,47,45,0,44,0,0,ok
+CellGemma drug,per_profile,47,45,0,44,0,0,ok
+CellGemma drug,all_pass,47,45,0,44,0,0,ok
+CellGemma measured,original,64,60,0,61,0,0,ok
+CellGemma measured,two_plates,47,45,0,44,0,0,ok
+CellGemma measured,per_profile,47,45,0,44,0,0,ok
+CellGemma measured,all_pass,47,45,0,44,0,0,ok
+CellGemma generated,original,64,60,0,61,0,0,ok
+CellGemma generated,two_plates,47,45,0,44,0,0,ok
+CellGemma generated,per_profile,47,45,0,44,0,0,ok
+CellGemma generated,all_pass,47,45,0,44,0,0,ok
+Dose trend,original,64,60,0,61,0,0,ok
+Dose trend,two_plates,47,45,0,44,0,0,ok
+Dose trend,per_profile,47,45,0,44,0,0,ok
+Dose trend,all_pass,47,45,0,44,0,0,ok
+Copy 10 µM,original,64,60,64,61,0,0,ok
+Copy 10 µM,two_plates,47,45,47,44,0,0,ok
+Copy 10 µM,per_profile,47,45,47,44,0,0,ok
+Copy 10 µM,all_pass,47,45,47,44,0,0,ok
+Reordered 251 step 1200,original,64,60,0,59,0,2,ok
+Reordered 251 step 1200,two_plates,47,45,0,42,0,2,ok
+Reordered 251 step 1200,per_profile,47,45,0,42,0,2,ok
+Reordered 251 step 1200,all_pass,47,45,0,42,0,2,ok

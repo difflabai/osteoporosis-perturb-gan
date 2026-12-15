@@ -59,6 +59,8 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 **Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
 
+**Did the results hold up when we required repeat measurements?** 120 of 157 medicines still fell short. We could recheck 114 at the original levels and 6 at other measured levels. The remaining 37 need more data. [Check the repeats](research/treatment/quality/README.md)
+
 ### What did we find beyond the product lists?
 
 Linifanib fell short on estimated free drug. Rabusertib lacks a reliable free level. Neither has repeated evidence at both levels. [Review all 5 compounds](research/treatment/other_exposures/README.md)
