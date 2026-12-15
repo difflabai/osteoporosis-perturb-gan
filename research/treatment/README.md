@@ -37,6 +37,8 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 ![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](../../docs/methods.svg)
 
+**Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](paired_cells/README.md)
+
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
 </details>

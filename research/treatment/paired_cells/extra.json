@@ -1,0 +1,32 @@
+{
+  "cell": "THP1",
+  "GSE70138": {
+    "all_rows": 0,
+    "linked_rows": 0,
+    "rows_in_range": 0,
+    "drugs_in_range": 0,
+    "pairs": 0
+  },
+  "GSE92742": {
+    "all_rows": 54,
+    "linked_rows": 0,
+    "rows_in_range": 0,
+    "drugs_in_range": 0,
+    "pairs": 0
+  },
+  "sciplex_added": [
+    {
+      "name": "thalidomide",
+      "id": "CHEMBL468",
+      "material": "Thalidomide",
+      "product": "S1193",
+      "deposited_parent": "UEJJHQNACJXSKW-UHFFFAOYSA-N",
+      "requested_parent": "UEJJHQNACJXSKW-UHFFFAOYSA-N",
+      "unique": true,
+      "line": "THP1",
+      "levels": [],
+      "missing_target_comparison": false,
+      "new_pair": false
+    }
+  ]
+}

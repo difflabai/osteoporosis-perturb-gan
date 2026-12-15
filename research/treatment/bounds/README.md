@@ -35,6 +35,8 @@ For 123 of the 179, we have a specific estimate to use for planning. We checked 
 
 We then looked for separate growth tests already in the archive. **22 medicines** have enough growth data for a plausible comparison if we can obtain the missing gene readings. One needs a single gene reading and 21 need two. Select **Growth data for follow-up** in the [lookup](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) to see them. This filter shows which questions cost fewer measurements to answer. It does not predict a benefit.
 
+**Can readings from other cells help?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [See how we checked](../paired_cells/README.md)
+
 ## Where the 9 additional comparisons came from
 
 | Source | New comparisons |
