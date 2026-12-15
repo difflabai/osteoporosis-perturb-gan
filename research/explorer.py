@@ -183,7 +183,7 @@ def row(r):
     return (
         f'<tr id="drug-{escape(r["key"])}" data-ranks="{ranks}" '
         f'data-follow="{int(r.get("can_check", False))}" '
-        f'data-gap="{decision.gap(r)}" data-reviewed="{int(reviewed)}" '
+        f'data-needed="{r.get("needs", "")}" data-gap="{decision.gap(r)}" data-reviewed="{int(reviewed)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
         f'data-dose="{r["two_doses"]}" data-peak="{r["pair"]}">'
         f'<th scope="row"><span class="ordinal" hidden></span>'
@@ -222,12 +222,25 @@ def panel(rows, url):
         r.get("audit", {}).get("source") in {"clinical study", "total upper bound"}
         for r in rows
     )
+    more = sum(r.get("needs") == "1" for r in rows)
+    cheapest = f'<option value="one">One more level ({more})</option>' if more else ""
     added = sum(bool(r.get("added")) for r in rows)
     ordered = sorted(rows, key=lambda r: r["name"].casefold())
     return f"""
 <section id="medicines" class="wrap medicines" aria-labelledby="browse-title">
   <h2 id="browse-title">Look up a medicine</h2>
   <p>See why a medicine fell short or what evidence is missing. The growth data filter shows where a new gene test could help.</p>
+  <details id="compare">
+    <summary>Why check bortezomib before secnidazole?</summary>
+    <div class="data-plan">
+      <div>
+        <p>Bortezomib met both gene targets at one level. Secnidazole missed the second target. The targets use different patterns of bone cell activity, applied to the same reading in leukemia cells. Both drugs need a repeat and one more level. Another 21 need two levels each.</p>
+        <p>The weaker reading came from just one sample. Choose <strong>One more level</strong> below for both drugs.</p>
+        <p><a href="measurements.csv" download>Download the 23 follow-ups (CSV)</a> · <a href="{url}/blob/main/research/treatment/common_levels/README.md">Compare the three searches</a></p>
+      </div>
+      <img src="bone.svg" alt="Bortezomib met the original and separate gene targets. Secnidazole met only the original. Each result uses just one reading." width="432" height="407">
+    </div>
+  </details>
   <details id="panel"><summary>Explore all {len(rows)} medicines</summary>
     <div class="filters" hidden>
       <label>Medicine name or ID<input type="search" id="query" autocomplete="off" placeholder="Name or ChEMBL ID"></label>
@@ -236,7 +249,7 @@ def panel(rows, url):
         <option value="added">Added medicines ({added})</option>
         <option value="follow">Growth data for follow-up ({sum(r.get("can_check", False) for r in rows)})</option>
         <option value="reviewed">New blood studies ({reviewed})</option>
-        {groups}
+        {cheapest}{groups}
         <optgroup label="What’s missing?">{gaps}</optgroup>
         <optgroup label="Earlier tests">
           <option value="ten">Top ten in a ranking</option>
@@ -264,6 +277,6 @@ def panel(rows, url):
         <tbody>{"".join(row(r) for r in ordered)}</tbody>
       </table>
     </div>
-    <p class="downloads"><a href="decisions.csv" download>Download all {len(rows)} results (CSV)</a> · <a href="medicines.csv" download>Original lab data and rankings</a> · <a href="{url}/blob/main/research/treatment/extended/products.csv">Product IDs and routes</a> · <a href="{url}/blob/main/research/treatment/clinical_levels/README.md">Which measurements are missing?</a> · <a href="{url}/blob/main/research/treatment/clinical_levels/sources.csv">New blood studies</a> · <a href="{url}/blob/main/research/treatment/bounds/ranges.csv">Earlier estimates</a></p>
+    <p class="downloads"><a href="decisions.csv" download>Download all {len(rows)} results (CSV)</a> · <a href="medicines.csv" download>Original lab data and rankings</a> · <a href="{url}/blob/main/research/treatment/extended/products.csv">Product IDs and routes</a> · <a href="{url}/blob/main/research/treatment/common_levels/README.md">Which measurements are missing?</a> · <a href="measurements.csv" download>Follow-up measurements (CSV)</a> · <a href="{url}/blob/main/research/treatment/clinical_levels/sources.csv">New blood studies</a> · <a href="{url}/blob/main/research/treatment/bounds/ranges.csv">Earlier estimates</a></p>
   </details>
 </section>"""
