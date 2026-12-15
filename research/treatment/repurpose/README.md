@@ -1,6 +1,6 @@
 # What our osteoporosis search found
 
-**Both ParticleGAN runs picked azacitidine. A related drug, decitabine, changed the same pattern at a lower concentration.** This comparison may help identify what drives the cell response. The drugs’ serious effects on blood cells make them poor leads for chronic fracture prevention.
+**No drug passed both lab checks.** We could assess **71 of 186 existing medicines**. Only one changed gene activity enough at both drug levels. It slowed cell growth too much. We lacked data for **115**. These cell studies can’t tell us whether a drug would prevent broken bones.
 
 [Search all 186 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [All measurements and ranks](assays.csv)
 

@@ -2,7 +2,7 @@
 
 **Existing medicines · 15 December 2026**
 
-We used ParticleGAN and other models to [rank 186 listed medicines](research/treatment/repurpose/README.md). Azacitidine appeared in both ParticleGAN lists. Decitabine shifted the same RNA pattern at a lower tested concentration. Both raise serious safety concerns. The next question is whether a safer compound reduces bone breakdown while preserving bone formation.
+**No drug passed both lab checks.** We could assess **71 of 186 existing medicines**. Only one changed gene activity enough at both drug levels. It slowed cell growth too much. We lacked data for **115**. These cell studies can’t tell us whether a drug would prevent broken bones. [See our decision](https://difflabai.github.io/osteoporosis-perturb-gan/).
 
 **Earlier work · 12 December 2026**
 
