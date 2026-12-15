@@ -1,5 +1,7 @@
 # What would help most in the Osteoporosis search?
 
+**Earlier comparison.** See the [updated counts and blood studies](../clinical_levels/README.md) for the latest results.
+
 **We resolved 9 more comparisons. All 9 fell short.** Bortezomib has the smallest remaining measurement gap. It is not a treatment recommendation.
 
 [Look up 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Every result and reason](current.csv) · [Which readings are missing?](opportunities.csv)
