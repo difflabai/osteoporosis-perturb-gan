@@ -4,6 +4,8 @@
 
 [Look up all 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Results with reasons](current.csv) · [How to reproduce this](REPLAY.md)
 
+This is the earlier comparison. [See which missing results we later resolved.](../bounds/README.md)
+
 ## We removed a requirement that was getting in the way
 
 Our original model needed a measurement at one fixed drug level (10 µM). Some experiments had tested lower levels only. We went back to the original archive and kept the same rules for drug identity, cells, timing and quality. That brought in **143 more listed medicines** without guessing any missing results.
@@ -31,7 +33,7 @@ A [separate study of cells that break down bone](https://pubmed.ncbi.nlm.nih.gov
 
 ## Where the gap remains
 
-Across all 329 listed medicines, 79 have no reading in the estimated range and 37 have just one. 73 lack a usable peak in the two reference databases. That last group includes azacitidine. Its separate human study review accounts for the one study-dependent result. Even if the blood estimate were known, **none of the 29 additions without one** has an existing pair that could pass the gene check. See [all possible blood ranges](windows.csv).
+Across all 329 listed medicines, 79 have no reading in the estimated range and 37 lack a second reading far enough apart. 73 lack a usable peak in the two reference databases. That last group includes azacitidine. Its separate human study review accounts for the one study-dependent result. Even if the blood estimate were known, **none of the 29 additions without one** has an existing pair that could pass the gene check. See [all possible blood ranges](windows.csv).
 
 ## Did the models change the answer?
 
