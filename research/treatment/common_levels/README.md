@@ -1,6 +1,6 @@
 # What can we compare next for osteoporosis?
 
-**Bortezomib is the stronger candidate for a repeat lab check.** Both it and secnidazole need just one more level to complete the comparison. Each has one qualifying measurement in leukemia cells. Neither has shown that it prevents broken bones here.
+**We set both drugs aside.** Bortezomib has the stronger gene result, but [the human study](../clinical_overlap/README.md) raised concerns about nerve problems and showed no clear bone density benefit. Both it and secnidazole need just one more level to complete the comparison. Each has one qualifying measurement in leukemia cells. Neither has shown that it prevents broken bones here.
 
 [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [23 follow-ups with the exact missing levels](measurements.csv) · [All 329 decisions](current.csv) · [Methods and sources](REPLAY.md)
 
@@ -17,7 +17,7 @@
 
 The second pattern comes from a separate study of cells that break down bone. We scored the **same drug reading** against both patterns. We have no independent repeat. All 15 excluded in-range records would miss the original gene target. [See the raw record audit](trace.csv).
 
-We would check that the first signal repeats before interpreting a new level. Then ask whether a realistic exposure slows bone breakdown while preserving new bone formation. **Harms matter**. Bortezomib carries risks including nerve injury and low platelets. Secnidazole’s label warns against chronic use. [Bortezomib label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41e3de39-8278-4a75-badf-601e4602080d) · [Secnidazole label and blood study](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
+Any future case would need a repeat and evidence of less bone breakdown with preserved bone formation at realistic exposure. **Harms matter**. Bortezomib carries risks including nerve injury and low platelets. Secnidazole’s label warns against chronic use. [Bortezomib label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41e3de39-8278-4a75-badf-601e4602080d) · [Secnidazole label and blood study](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
 
 **What changed?** [Previously](../clinical_levels/README.md) we planned follow-ups only with one blood estimate. The same comparison works across the full range for secnidazole. That brings the list from 22 to 23. [Azacitidine](../coverage/README.md) remains a separate, study-dependent result. A brief peak in one study could put higher levels in range. The lower levels shared across all three searches missed the target.
 
