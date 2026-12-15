@@ -35,6 +35,8 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 ![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](docs/methods.svg)
 
+**Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did) · [All model results](research/treatment/repurpose/performance.csv)
 
 </details>

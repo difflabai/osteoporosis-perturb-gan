@@ -49,6 +49,8 @@ ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its che
 
 Switching to measured profiles left all ten picks unchanged in each run. Reversing the order of the 24 examples allowed the second run to finish, so it provides a sensitivity check only.
 
+**Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
 ## Earlier results
@@ -594,6 +596,47 @@ Day 14 ALP/DNA at least control and MTS at least 80% at both times. Historical o
 | Fixed linked | 1 / 5 | 0 |
 | Elite mean | 1 / 5 | 0 |
 | ParticleGAN within assay | 1 / 5 | 0 |
+
+### Osteoporosis · predicting a missing concentration
+
+Measured 24-hour RNA opposition in THP1 above 0.076346 at the available lower level nearest 1 µM. Full precision in the freeze. Retrospective masking of 183 listed drugs. Every method sees the same 10 µM reading and chooses ten drugs to measure. These are single laboratory readings. [Source](research/treatment/levels/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-15-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 5 / 10 | 0 |
+| Assay networks | 5 / 10 | 0 |
+| Dose trend | 4 / 10 | 0 |
+| ChemBERTa | 4 / 10 | 0 |
+| CellGemma drug | 4 / 10 | 0 |
+| CellGemma generated | 4 / 10 | 0 |
+| Combined neighbors | 4 / 10 | 0 |
+| Best component | 4 / 10 | 0 |
+| Ridge stack | 4 / 10 | 0 |
+| Stack without generated cells | 4 / 10 | 0 |
+| Best initial | 4 / 10 | 0 |
+| Random search | 4 / 10 | 0 |
+| Gaussian search | 4 / 10 | 0 |
+| ParticleGAN 300 | 4 / 10 | 0 |
+| Example mean repeat | 4 / 10 | 0 |
+| Gaussian search repeat | 4 / 10 | 0 |
+| Reordered 251 step 750 | 4 / 10 | 0 |
+| Reordered 251 step 1200 | 4 / 10 | 0 |
+| Copy 10 µM | 3 / 10 | 0 |
+| Change in other cells | 3 / 10 | 0 |
+| Trees | 3 / 10 | 0 |
+| CellGemma measured | 3 / 10 | 0 |
+| Example mean | 3 / 10 | 0 |
+| ParticleGAN 750 | 3 / 10 | 0 |
+| ParticleGAN | 3 / 10 | 0 |
+| Best initial repeat | 3 / 10 | 0 |
+| Random search repeat | 3 / 10 | 0 |
+| Other cells | 2 / 10 | 0 |
+| PC3 | 2 / 10 | 0 |
+| Regression | 2 / 10 | 0 |
+| ParticleGAN repeat 300 | 2 / 10 | 0 |
+| Reordered 251 step 300 | 2 / 10 | 0 |
+| Mean | 1 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
 
 ### Osteoporosis · finding listed medicines
 
