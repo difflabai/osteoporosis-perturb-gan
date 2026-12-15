@@ -2,7 +2,7 @@
 
 **Existing medicines · 15 December 2026**
 
-**No. One lab result needs a closer look.** **Azacitidine** met both checks using a brief peak in blood from one study. Other estimates changed the answer. We found no evidence here that it prevents broken bones. [What did the new data change?](research/treatment/coverage/README.md)
+**No clear treatment lead.** Of **329 medicines**, 157 fell short and 171 still lack data. [Azacitidine](research/treatment/coverage/README.md) met both lab checks only at a brief blood peak in one study. We found no evidence here that it prevents broken bones. [Two medicines have one promising lab reading](research/treatment/first_result/README.md).
 
 **Earlier work · 12 December 2026**
 
