@@ -1,0 +1,38 @@
+{
+  "study": "osteo",
+  "target_line": "THP1",
+  "signatures": 2452,
+  "files": {
+    "inputs.csv": "3b95662536f8f00b8c08762d54f59dd069e018f5001dcd3d07d5a510395109c6",
+    "inputs_ids.csv.gz": "bf57df5afd627b68c2c41eb8a49b90a8dbdaa730fd675f4407825a115ee5864f"
+  },
+  "release": "0.18.1",
+  "recipe": "unified_v17",
+  "seeds": [
+    22,
+    251
+  ],
+  "cutoff": 0.07634574100324046,
+  "setting": "MKL_CBWR=COMPATIBLE for weight search",
+  "example_order": {
+    "22": "original",
+    "251": "reverse"
+  },
+  "checkpoints": [
+    300,
+    750,
+    1200
+  ],
+  "forecast_sha256": "a0187c341e18ab3796fd42a90adfe37038fb6d884afcff99aa698340bdbc80e9",
+  "hashes": {
+    "products.csv": "a11984b140f42ddf2075745609b89fde319678fe657864166f75d5ed14f81b12",
+    "universe.csv": "a6b9ef66c4955b84bb66fdd66f86ac13601118fb1ebde6e64e900392ed82e251",
+    "inputs.csv": "3b95662536f8f00b8c08762d54f59dd069e018f5001dcd3d07d5a510395109c6",
+    "refits.csv": "8466b0d1b8d30dacdab6606515ccf8f2e7a87dd180326f2602b44951addf39ef",
+    "rankings.csv": "428299a47fd3dd47feceb44b3e5b927604d08ab98dc55236d7dfe362e309813d",
+    "weights.csv": "e14a467404708664711c010f9fa0c4d9747fb2533d5e05febd8b4e916bdb5a0b",
+    "search.csv": "ec4a3a022c2c3c361b7f03569344e602c00939b82e6978cd6dd7e11246aa045b",
+    "development.csv": "773ac0c95c0a43b55f7f61d67571f2f68b5742e08622e290d4d51d2bd798430c"
+  },
+  "picks_sha256": "f6e1450532c49cb6255bbe3585a8a58cc0c3c0c8f5f278eab80a798ad1edd4da"
+}

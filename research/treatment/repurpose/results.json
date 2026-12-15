@@ -1,0 +1,44 @@
+{
+  "study": "osteo",
+  "listed": 186,
+  "families": 170,
+  "prior_rna": 16,
+  "prior_tau": 102,
+  "observed": 186,
+  "passes": 22,
+  "lower_measured": 141,
+  "two_doses": 4,
+  "early_measured": 9,
+  "two_times": 0,
+  "estimated_peak": 126,
+  "two_levels_within_peak": 71,
+  "two_passes_within_peak": 1,
+  "exposure_review": {
+    "RNA miss": 70,
+    "no peak": 60,
+    "no level": 33,
+    "one level": 22,
+    "growth warning": 1
+  },
+  "first": 2,
+  "repeat": 2,
+  "common_picks": 4,
+  "best_comparator": 5,
+  "comparison_methods": [
+    "PC3 transfer"
+  ],
+  "smallest_advantage": -3,
+  "smallest_lower_bound": -7.0,
+  "advance_ranker": false,
+  "cleared_rna_and_growth_at_peak": 0,
+  "checks": {
+    "study": "osteo",
+    "target_line": "THP1",
+    "signatures": 574,
+    "files": {
+      "checks.csv": "e155a50abae07dcc89e01b066e368004fad4b39bb584a72d271b12a334a27cc6",
+      "checks_ids.csv.gz": "ebc92b22448914cdc8988d095b3057c4439f9c6c7d5bddccb410f019dc03f0c2"
+    }
+  },
+  "freeze_sha256": "f1b86499b744255225fa11513cdba69a483d477716984ba728cce849bd35721a"
+}

@@ -1,6 +1,10 @@
 # Osteoporosis research status
 
-**Treatment decision · 12 December 2026**
+**Existing medicines · 15 December 2026**
+
+We used ParticleGAN and other models to [rank 186 listed medicines](research/treatment/repurpose/README.md). Azacitidine appeared in both ParticleGAN lists. Decitabine shifted the same RNA pattern at a lower tested concentration. Both raise serious safety concerns. The next question is whether a safer compound reduces bone breakdown while preserving bone formation.
+
+**Earlier work · 12 December 2026**
 
 [Test the six-variant result in a new cohort](research/treatment/pharmacogenetics/share.md). It concerns selected spine density changes during treatment. Across [randomized trials of 11 drugs](research/treatment/fractures/share.md), differences in total hip density predicted vertebral fracture effects better than a simple average. Including refitting widened the interval to include a tie. [Verify the TUG-891 concentration](research/treatment/ffar4/clarification.md) before translation. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
