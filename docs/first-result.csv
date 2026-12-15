@@ -1,0 +1,24 @@
+key,name,cell,current_gap,needed,first_uM,if_gene_target_met_uM,existing_uM,sensitivity,both_references_uM,reason,early_lists,first_pg,repeat_pg
+CHEMBL325041,bortezomib,THP1,single,1,0.00244140625,,0.00976562,one estimate,0.00244140625,check limitations first,0,0,0
+CHEMBL498847,secnidazole,THP1,single,1,2.5,,1.11111,stable across range,2.5,check limitations first,0,0,0
+CHEMBL1738797,alectinib,THP1,lower,2,0.0006103515625,0.00244140625,,same levels,0.00244140625|0.0006103515625,research only,3,0,0
+CHEMBL2105717,cabozantinib,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,3,0,0
+CHEMBL452,clonazepam,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL580,lorazepam,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL1237021,lurasidone,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL2,prazosin,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL576982,quizartinib,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,5,0,0
+CHEMBL1946170,regorafenib,THP1,lower,2,0.00244140625,0.009765625,,same levels,0.009765625|0.00244140625,research only,2,0,0
+CHEMBL535,sunitinib,THP1,lower,2,0.0006103515625,0.00244140625,,same levels,0.00244140625|0.0006103515625,research only,4,0,0
+CHEMBL1173655,afatinib,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL2028663,dabrafenib,THP1,lower,2,0.00244140625,0.009765625,,one estimate,0.009765625|0.00244140625,research only,7,0,0
+CHEMBL1873475,ibrutinib,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,2,0,0
+CHEMBL685,mebendazole,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL1027,tiagabine,THP1,lower,2,0.00244140625,0.009765625,,one estimate,0.009765625|0.00244140625,research only,0,0,0
+CHEMBL760,anagrelide,THP1,lower,2,0.0006103515625,0.00244140625,,one estimate,0.00244140625|0.0006103515625,research only,0,0,0
+CHEMBL515,chlorambucil,THP1,lower,2,0.00244140625,0.009765625,,same levels,0.009765625|0.00244140625,research only,0,0,0
+CHEMBL298734,lonafarnib,THP1,lower,2,0.00244140625,0.009765625,,one estimate,0.009765625|0.00244140625,research only,0,0,0
+CHEMBL1503,omeprazole,THP1,lower,2,0.009765625,0.0390625,,one estimate,0.0390625|0.009765625,research only,0,0,0
+CHEMBL1219,rabeprazole,THP1,lower,2,0.009765625,0.0390625,,one estimate,0.0390625|0.009765625,research only,0,0,0
+CHEMBL2107834,riociguat,THP1,lower,2,0.00244140625,0.009765625,,one estimate,0.009765625|0.00244140625,research only,2,0,0
+CHEMBL1086440,triclabendazole,THP1,lower,2,0.00244140625,0.009765625,,one estimate,0.009765625|0.00244140625,research only,0,0,0
