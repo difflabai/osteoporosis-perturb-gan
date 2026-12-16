@@ -43,6 +43,8 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
+**Could a better estimate change the result?** Acalabrutinib is the only one of 82 additional comparisons that could meet the gene target at two levels. We still need matching growth data. [What binding could explain](media_limits/README.md)
+
 **Did the results hold up when we required repeat measurements?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
 
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)

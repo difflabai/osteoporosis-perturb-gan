@@ -47,7 +47,7 @@
     </figure>
     <div class="context">
       <p>Of 329 medicines, <strong>160</strong> fell short and <strong>168</strong> still lack data. We found patient comparisons for three of those 168. <strong>Melatonin deserves a closer look.</strong> One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/direct_trials/README.md">What the studies measured</a></p>
-<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">Three more drugs fell short</a> after we checked blood levels.</p>
+<p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">Three more drugs fell short</a> after we checked blood levels. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/media_limits/README.md">Could drug binding explain the gaps?</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -138,6 +138,13 @@
     <p>Of 13 medicines with new blood data, we could compare three. Avanafil, doxapram and nalbuphine fell short on gene activity. For six, every lab level was too high. The other four lacked a clear pair.</p>
     <p>Some studies measured all of the drug in blood. Only part may be free. If even the total is below the lowest lab level, we know to look for a lower test. That still counts as missing data.</p>
     <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">What changed for each medicine</a> · <a href="blood.csv" download>Measurements and sources (CSV)</a></p>
+  </details>
+  <details id="binding">
+    <summary>Could the cells have received less drug than we thought?</summary>
+    <p>Yes. Some drug can stick to proteins in the dish. We checked every pair the same rules would select if less of the drug reached the cells.</p>
+    <p><strong>For 82 of the 168 open cases, that could bring two readings into range.</strong> Only acalabrutinib would meet the gene target twice. It still lacks matching growth tests.</p>
+    <p>Seventeen of the 168 need more lab readings at any blood level. Even if we drop the blood limit entirely, none of the 168 would pass both checks. We don’t know how much was free in these experiments. The results above haven’t changed.</p>
+    <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/media_limits/README.md">What could change the result</a> · <a href="binding.csv" download>All comparisons (CSV)</a></p>
   </details>
   <details id="people">
     <summary>Could trials help with the 168 gaps?</summary>
