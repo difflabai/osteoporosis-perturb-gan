@@ -1,0 +1,961 @@
+kind,name,key,high_uM,low_uM,gene_and_growth,particle,screen,high_match,high_ratio,high_ptc,high_net,high_A549,high_A549_net,high_THP1,high_lines,high_state,low_match,low_ratio,low_ptc,low_net,low_A549,low_A549_net,low_THP1,low_lines,low_state,one_reading_reused,two_distinct,within_sqrt2,check
+original,acetaminophen,CHEMBL112,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetaminophen,CHEMBL112,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetaminophen,CHEMBL112,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetaminophen,CHEMBL112,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetaminophen,CHEMBL112,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetazolamide,CHEMBL20,2.30769,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetazolamide,CHEMBL20,2.30769,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetazolamide,CHEMBL20,2.30769,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acetazolamide,CHEMBL20,2.30769,1.11111,RNA miss,RNA miss,PRISM,2.5,1.08333441666775,118.81368098940399,,140.931032778201,,,466,at least 80%,0.625,1.777776,140.186043966406,,106.60556802819501,,,466,at least 80%,0,1,0,at least 80%
+original,acetazolamide,CHEMBL20,2.30769,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acyclovir,CHEMBL184,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acyclovir,CHEMBL184,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acyclovir,CHEMBL184,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acyclovir,CHEMBL184,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,acyclovir,CHEMBL184,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,albendazole,CHEMBL1483,1.11111,0.37037,RNA miss,RNA miss,legacy,1.0,1.11111,51.31625,25.35805,38.1109,23.28865,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,albendazole,CHEMBL1483,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,albendazole,CHEMBL1483,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,albendazole,CHEMBL1483,1.11111,0.37037,RNA miss,RNA miss,PRISM,0.625,1.777776,51.609322868631004,,64.8544093168816,,,446,below 80%,0.625,1.6875016875016875,51.609322868631004,,64.8544093168816,,,446,below 80%,1,0,0,below 80%
+original,albendazole,CHEMBL1483,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,alpelisib,CHEMBL2396661,0.15625,0.0390625,RNA miss,RNA miss,legacy,0.1,1.5625,92.10995,87.5361,90.85295,88.5853,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,alpelisib,CHEMBL2396661,0.15625,0.0390625,RNA miss,RNA miss,HTS384,0.1,1.5625,99.807875,99.853325,97.1106,96.7582,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,alpelisib,CHEMBL2396661,0.15625,0.0390625,RNA miss,RNA miss,CTRP,0.13,1.2019230769230769,96.775,,91.79,,94.35,494,at least 80%,0.032,1.220703125,99.025,,103.2,,118.9,494,at least 80%,0,1,1,at least 80%
+original,alpelisib,CHEMBL2396661,0.15625,0.0390625,RNA miss,RNA miss,PRISM,0.15625,1.0,94.3833749001966,,105.562670671019,,,438,at least 80%,0.0390625,1.0,103.086540623798,,92.6875085694055,,,438,at least 80%,0,1,1,at least 80%
+original,alpelisib,CHEMBL2396661,0.15625,0.0390625,RNA miss,RNA miss,earlier PRISM,0.15625,1.0,107.200122399107,,86.1948018567424,,,371,at least 80%,0.0390625,1.0,116.248365412611,,154.968996378396,,,371,at least 80%,0,1,1,at least 80%
+original,amantadine,CHEMBL660,0.769231,0.25641,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amantadine,CHEMBL660,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amantadine,CHEMBL660,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amantadine,CHEMBL660,0.769231,0.25641,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amantadine,CHEMBL660,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amiloride,CHEMBL945,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amiloride,CHEMBL945,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amiloride,CHEMBL945,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amiloride,CHEMBL945,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amiloride,CHEMBL945,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminocaproic acid,CHEMBL1046,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminocaproic acid,CHEMBL1046,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminocaproic acid,CHEMBL1046,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminocaproic acid,CHEMBL1046,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminocaproic acid,CHEMBL1046,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminolevulinic acid,CHEMBL601,10.0,3.33333,RNA miss,RNA miss,legacy,10.0,1.0,95.8794,93.48415,100.4563,100.42225,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,aminolevulinic acid,CHEMBL601,10.0,3.33333,RNA miss,RNA miss,HTS384,10.0,1.0,103.80035,108.44565,103.5819,104.3099,,56,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,aminolevulinic acid,CHEMBL601,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminolevulinic acid,CHEMBL601,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,aminolevulinic acid,CHEMBL601,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amoxapine,CHEMBL1113,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.1,1.23457,95.9169,94.33675,95.3403,94.6214,,58,at least 80%,0,0,0,no match
+original,amoxapine,CHEMBL1113,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amoxapine,CHEMBL1113,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amoxapine,CHEMBL1113,0.37037,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,amoxapine,CHEMBL1113,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apixaban,CHEMBL231779,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apixaban,CHEMBL231779,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apixaban,CHEMBL231779,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apixaban,CHEMBL231779,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apixaban,CHEMBL231779,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apremilast,CHEMBL514800,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apremilast,CHEMBL514800,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apremilast,CHEMBL514800,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apremilast,CHEMBL514800,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,apremilast,CHEMBL514800,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,atenolol,CHEMBL24,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,atenolol,CHEMBL24,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,atenolol,CHEMBL24,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,atenolol,CHEMBL24,3.33333,1.11111,RNA miss,RNA miss,PRISM,2.5,1.333332,114.451051192616,,127.813459484592,,,446,at least 80%,0.625,1.777776,109.323229138147,,132.400826203523,,,447,at least 80%,0,1,0,at least 80%
+original,atenolol,CHEMBL24,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,avanafil,CHEMBL1963681,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,avanafil,CHEMBL1963681,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,avanafil,CHEMBL1963681,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,avanafil,CHEMBL1963681,0.02849,0.00949668,RNA miss,RNA miss,PRISM,0.0390625,1.371095121095121,133.100466674917,,130.001863809616,,,445,at least 80%,0.009765625,1.0283198970587615,94.2020194535494,,109.577697848969,,,445,at least 80%,0,1,1,at least 80%
+original,avanafil,CHEMBL1963681,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,azacitidine,CHEMBL1489,1.11,0.37,RNA miss,RNA miss,legacy,1.0,1.11,70.5636,54.9836,59.8179,50.599,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,azacitidine,CHEMBL1489,1.11,0.37,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,azacitidine,CHEMBL1489,1.11,0.37,RNA miss,RNA miss,CTRP,1.0,1.11,102.5,,101.3,,153.9,675,at least 80%,0.52,1.4054054054054055,103.6,,97.58,,121.1,675,at least 80%,0,1,1,at least 80%
+original,azacitidine,CHEMBL1489,1.11,0.37,RNA miss,RNA miss,PRISM,0.625,1.7760000000000002,102.20623126444599,,92.0448190807744,,,459,at least 80%,0.625,1.6891891891891893,102.20623126444599,,92.0448190807744,,,459,at least 80%,1,0,0,no match
+original,azacitidine,CHEMBL1489,1.11,0.37,RNA miss,RNA miss,earlier PRISM,0.625,1.7760000000000002,105.934556258361,,125.140903883138,,,472,at least 80%,0.625,1.6891891891891893,105.934556258361,,125.140903883138,,,472,at least 80%,1,0,0,no match
+original,azacitidine,CHEMBL1489,3.33,1.11,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.11,70.5636,54.9836,59.8179,50.599,,60,below 80%,0,0,0,below 80%
+original,azacitidine,CHEMBL1489,3.33,1.11,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,azacitidine,CHEMBL1489,3.33,1.11,RNA miss,RNA miss,CTRP,4.2,1.2612612612612613,104.1,,102.4,,104.7,677,at least 80%,1.0,1.11,102.5,,101.3,,153.9,675,at least 80%,0,1,1,at least 80%
+original,azacitidine,CHEMBL1489,3.33,1.11,RNA miss,RNA miss,PRISM,2.5,1.332,87.1536290831031,,83.3257419186603,,,459,at least 80%,0.625,1.7760000000000002,102.20623126444599,,92.0448190807744,,,459,at least 80%,0,1,0,at least 80%
+original,azacitidine,CHEMBL1489,3.33,1.11,RNA miss,RNA miss,earlier PRISM,2.5,1.332,69.0226621773991,,100.240176236743,,,472,below 80%,0.625,1.7760000000000002,105.934556258361,,125.140903883138,,,472,at least 80%,0,1,0,below 80%
+original,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,legacy,10.0,1.0,32.06025,2.9627,25.0975,7.9473,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,CTRP,8.3,1.2048192771084336,102.8,,89.17,,66.23,669,below 80%,4.2,1.2612612612612613,104.1,,102.4,,104.7,677,at least 80%,0,1,1,below 80%
+original,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,PRISM,10.0,1.0,108.427469478249,,116.45575524879,,,459,at least 80%,2.5,1.332,87.1536290831031,,83.3257419186603,,,459,at least 80%,0,1,1,at least 80%
+original,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,earlier PRISM,10.0,1.0,33.855442906169,,48.2697453476874,,,472,below 80%,2.5,1.332,69.0226621773991,,100.240176236743,,,472,below 80%,0,1,1,below 80%
+original,baricitinib,CHEMBL2105759,0.0390625,0.00976562,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,baricitinib,CHEMBL2105759,0.0390625,0.00976562,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,baricitinib,CHEMBL2105759,0.0390625,0.00976562,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,baricitinib,CHEMBL2105759,0.0390625,0.00976562,RNA miss,RNA miss,PRISM,0.0390625,1.0,146.028239171619,,159.986148764337,,,470,at least 80%,0.009765625,1.0000005120002622,132.948902163597,,125.43301060958001,,,470,at least 80%,0,1,1,at least 80%
+original,baricitinib,CHEMBL2105759,0.0390625,0.00976562,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,belinostat,CHEMBL408513,3.33,1.11,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.11,52.243675,26.643075,40.892,28.2169,,60,below 80%,0,0,0,below 80%
+original,belinostat,CHEMBL408513,3.33,1.11,RNA miss,RNA miss,HTS384,,,,,,,,,no match,1.0,1.11,40.347875,12.878675,28.3136,20.05955,,60,below 80%,0,0,0,below 80%
+original,belinostat,CHEMBL408513,3.33,1.11,RNA miss,RNA miss,CTRP,4.2,1.2612612612612613,26.0,,,,,363,below 80%,1.0,1.11,65.09,,,,,363,below 80%,0,1,1,below 80%
+original,belinostat,CHEMBL408513,3.33,1.11,RNA miss,RNA miss,PRISM,2.5,1.332,73.7604532768062,,93.7826344686433,,,458,below 80%,0.625,1.7760000000000002,102.49918230510599,,90.5324124187977,,,458,at least 80%,0,1,0,below 80%
+original,belinostat,CHEMBL408513,3.33,1.11,RNA miss,RNA miss,earlier PRISM,2.5,1.332,19.7776269530383,,37.2521450686348,,,462,below 80%,0.625,1.7760000000000002,71.7969986483327,,128.416917023045,,,463,below 80%,0,1,0,below 80%
+original,bezafibrate,CHEMBL264374,0.769231,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bezafibrate,CHEMBL264374,0.769231,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bezafibrate,CHEMBL264374,0.769231,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bezafibrate,CHEMBL264374,0.769231,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bezafibrate,CHEMBL264374,0.769231,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bisoprolol,CHEMBL645,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bisoprolol,CHEMBL645,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bisoprolol,CHEMBL645,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bisoprolol,CHEMBL645,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bisoprolol,CHEMBL645,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bosentan,CHEMBL957,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bosentan,CHEMBL957,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bosentan,CHEMBL957,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bosentan,CHEMBL957,0.123457,0.0411523,RNA miss,RNA miss,PRISM,0.15625,1.2656228484411576,140.96233755963502,,128.973913574016,,,446,at least 80%,0.0390625,1.05349888,131.29047008208,,91.14068528330121,,,446,at least 80%,0,1,1,at least 80%
+original,bosentan,CHEMBL957,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupivacaine,CHEMBL1098,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupivacaine,CHEMBL1098,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupivacaine,CHEMBL1098,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupivacaine,CHEMBL1098,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupivacaine,CHEMBL1098,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupropion,CHEMBL894,0.0854701,0.0411523,RNA miss,RNA miss,legacy,0.1,1.1699998011000339,99.90405,99.85,100.0614,100.0,,42,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,bupropion,CHEMBL894,0.0854701,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupropion,CHEMBL894,0.0854701,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupropion,CHEMBL894,0.0854701,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,bupropion,CHEMBL894,0.0854701,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,caffeine,CHEMBL113,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,caffeine,CHEMBL113,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,caffeine,CHEMBL113,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,caffeine,CHEMBL113,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,caffeine,CHEMBL113,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cilostazol,CHEMBL799,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cilostazol,CHEMBL799,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cilostazol,CHEMBL799,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cilostazol,CHEMBL799,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cilostazol,CHEMBL799,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cimetidine,CHEMBL30,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.11111,100.9946,101.5973,99.2359,99.0177,,56,at least 80%,0,0,0,no match
+original,cimetidine,CHEMBL30,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cimetidine,CHEMBL30,3.33333,1.11111,RNA miss,RNA miss,CTRP,4.2,1.26000126000126,101.8,,118.3,,,201,no match,1.0,1.11111,102.55,,118.9,,,198,no match,0,0,0,no match
+original,cimetidine,CHEMBL30,3.33333,1.11111,RNA miss,RNA miss,PRISM,2.5,1.333332,113.092331433428,,122.857808690564,,,466,at least 80%,0.625,1.777776,115.340931569731,,106.219365828552,,,466,at least 80%,0,1,0,at least 80%
+original,cimetidine,CHEMBL30,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ciprofloxacin,CHEMBL8,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.11111,95.78295,93.57865,98.663,98.1181,,52,at least 80%,0,0,0,no match
+original,ciprofloxacin,CHEMBL8,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ciprofloxacin,CHEMBL8,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ciprofloxacin,CHEMBL8,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ciprofloxacin,CHEMBL8,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,citalopram,CHEMBL549,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,citalopram,CHEMBL549,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,citalopram,CHEMBL549,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,citalopram,CHEMBL549,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,citalopram,CHEMBL549,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cladribine,CHEMBL1619,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cladribine,CHEMBL1619,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cladribine,CHEMBL1619,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cladribine,CHEMBL1619,0.0854701,0.02849,RNA miss,RNA miss,PRISM,0.15625,1.828124689218803,85.9951869972756,,148.13311470163498,,,338,at least 80%,0.0390625,1.371095121095121,108.61600450236699,,122.234446228438,,,282,at least 80%,0,1,0,at least 80%
+original,cladribine,CHEMBL1619,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,clozapine,CHEMBL42,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,clozapine,CHEMBL42,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,clozapine,CHEMBL42,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,clozapine,CHEMBL42,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,clozapine,CHEMBL42,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,crizotinib,CHEMBL601719,0.0411523,0.00976562,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.0240005242882686,97.6722,96.6524,95.7525,95.0241,,60,at least 80%,0,0,0,no match
+original,crizotinib,CHEMBL601719,0.0411523,0.00976562,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.01,1.0240005242882686,110.584125,114.62525,109.63445,110.77475,,60,at least 80%,0,0,0,no match
+original,crizotinib,CHEMBL601719,0.0411523,0.00976562,RNA miss,RNA miss,CTRP,0.032,1.2860093750000001,100.705,,101.5,,118.2,695,at least 80%,0.0081,1.205632098765432,99.01,,98.09,,105.3,698,at least 80%,0,1,1,at least 80%
+original,crizotinib,CHEMBL601719,0.0411523,0.00976562,RNA miss,RNA miss,PRISM,0.0390625,1.05349888,84.6940206366343,,110.809922126733,,,467,at least 80%,0.009765625,1.0000005120002622,107.995200058446,,99.878949877522,,,467,at least 80%,0,1,1,at least 80%
+original,crizotinib,CHEMBL601719,0.0411523,0.00976562,RNA miss,RNA miss,earlier PRISM,0.0390625,1.05349888,110.289400580463,,131.770119406882,,,472,at least 80%,0.009765625,1.0000005120002622,114.132003267753,,122.758164710861,,,472,at least 80%,0,1,1,at least 80%
+original,cyclophosphamide anhydrous,CHEMBL88,10.0,2.5,RNA miss,RNA miss,legacy,,,,,,,,,no match,2.49976970217851,1.0000921276153116,100.12185,100.25,99.5878,99.4,,59,at least 80%,0,0,0,no match
+original,cyclophosphamide anhydrous,CHEMBL88,10.0,2.5,RNA miss,RNA miss,HTS384,10.0,1.0,100.05225,100.0707,103.2518,103.9116,,56,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,cyclophosphamide anhydrous,CHEMBL88,10.0,2.5,RNA miss,RNA miss,CTRP,8.3,1.2048192771084336,101.6,,94.25,,109.3,365,at least 80%,2.1,1.1904761904761905,100.3,,101.6,,110.1,365,at least 80%,0,1,1,at least 80%
+original,cyclophosphamide anhydrous,CHEMBL88,10.0,2.5,RNA miss,RNA miss,PRISM,10.0,1.0,26.902068926671802,,30.5439774230067,,,309,below 80%,2.5,1.0,114.979187589505,,138.107936093644,,,309,at least 80%,0,1,1,below 80%
+original,cyclophosphamide anhydrous,CHEMBL88,10.0,2.5,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cytarabine,CHEMBL803,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cytarabine,CHEMBL803,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cytarabine,CHEMBL803,1.11111,0.37037,RNA miss,RNA miss,CTRP,1.0,1.11111,80.85,,96.07,,100.1,705,at least 80%,0.52,1.4040014040014042,82.49,,99.54,,103.9,653,at least 80%,0,1,1,at least 80%
+original,cytarabine,CHEMBL803,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,cytarabine,CHEMBL803,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dapsone,CHEMBL1043,0.769231,0.25641,RNA miss,RNA miss,legacy,1.0,1.299999610000117,98.64635,97.9321,98.605,98.1087,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,dapsone,CHEMBL1043,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dapsone,CHEMBL1043,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dapsone,CHEMBL1043,0.769231,0.25641,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dapsone,CHEMBL1043,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,darunavir,CHEMBL1323,0.123457,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,darunavir,CHEMBL1323,0.123457,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,darunavir,CHEMBL1323,0.123457,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,darunavir,CHEMBL1323,0.123457,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,darunavir,CHEMBL1323,0.123457,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,decitabine,CHEMBL1201129,0.37,0.12,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,decitabine,CHEMBL1201129,0.37,0.12,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,decitabine,CHEMBL1201129,0.37,0.12,RNA miss,RNA miss,CTRP,0.52,1.4054054054054055,92.78,,95.675,,105.0,705,at least 80%,0.13,1.0833333333333335,97.44,,97.44,,106.4,715,at least 80%,0,1,1,at least 80%
+original,decitabine,CHEMBL1201129,0.37,0.12,RNA miss,RNA miss,PRISM,0.625,1.6891891891891893,95.99614506492429,,100.235707747056,,,467,at least 80%,0.15625,1.3020833333333335,97.9987591265321,,119.936832623763,,,467,at least 80%,0,1,0,at least 80%
+original,decitabine,CHEMBL1201129,0.37,0.12,RNA miss,RNA miss,earlier PRISM,0.625,1.6891891891891893,52.8132424392543,,78.7590900608253,,,365,below 80%,0.15625,1.3020833333333335,87.5012424786669,,94.3311978496224,,,365,at least 80%,0,1,0,below 80%
+original,deferasirox,CHEMBL550348,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.25641,0.0854701,RNA miss,RNA miss,PRISM,0.15625,1.6410240000000003,121.49281608302101,,115.134263587562,,,469,at least 80%,0.15625,1.828124689218803,121.49281608302101,,115.134263587562,,,469,at least 80%,1,0,0,no match
+original,deferasirox,CHEMBL550348,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.769231,0.25641,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferasirox,CHEMBL550348,0.769231,0.25641,RNA miss,RNA miss,PRISM,0.625,1.2307696,133.982114646337,,170.928170291922,,,469,at least 80%,0.15625,1.6410240000000003,121.49281608302101,,115.134263587562,,,469,at least 80%,0,1,0,at least 80%
+original,deferasirox,CHEMBL550348,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferiprone,CHEMBL70927,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferiprone,CHEMBL70927,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferiprone,CHEMBL70927,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferiprone,CHEMBL70927,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,deferiprone,CHEMBL70927,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dicloxacillin,CHEMBL893,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dicloxacillin,CHEMBL893,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dicloxacillin,CHEMBL893,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dicloxacillin,CHEMBL893,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dicloxacillin,CHEMBL893,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dipyridamole,CHEMBL932,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.052999574588172,98.697,98.4499,100.2819,100.3183,,54,at least 80%,0,0,0,no match
+original,dipyridamole,CHEMBL932,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dipyridamole,CHEMBL932,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dipyridamole,CHEMBL932,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dipyridamole,CHEMBL932,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,docetaxel anhydrous,CHEMBL92,0.15625,0.0390625,RNA miss,RNA miss,legacy,0.1,1.5625,48.51465,19.2556,39.0121,24.65,,58,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,docetaxel anhydrous,CHEMBL92,0.15625,0.0390625,RNA miss,RNA miss,HTS384,0.1,1.5625,30.74205,-9.3958,20.08185,10.88605,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,docetaxel anhydrous,CHEMBL92,0.15625,0.0390625,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,docetaxel anhydrous,CHEMBL92,0.15625,0.0390625,RNA miss,RNA miss,PRISM,0.15625,1.0,58.8791498533725,,104.68183579619298,,,463,below 80%,0.0390625,1.0,60.7631062586669,,90.4143851647609,,,463,below 80%,0,1,1,below 80%
+original,docetaxel anhydrous,CHEMBL92,0.15625,0.0390625,RNA miss,RNA miss,earlier PRISM,0.15625,1.0,12.0815415425828,,18.6446933164297,,,455,below 80%,0.0390625,1.0,27.5844939715235,,36.6074599819419,,,469,below 80%,0,1,1,below 80%
+original,dopamine,CHEMBL59,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dopamine,CHEMBL59,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dopamine,CHEMBL59,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dopamine,CHEMBL59,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,dopamine,CHEMBL59,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,doxapram,CHEMBL1754,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,doxapram,CHEMBL1754,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,doxapram,CHEMBL1754,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,doxapram,CHEMBL1754,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,doxapram,CHEMBL1754,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,duvelisib,CHEMBL3039502,0.0390625,0.00976563,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.0239994757122683,96.40595,95.04775,102.4986,103.6203,,59,at least 80%,0,0,0,no match
+original,duvelisib,CHEMBL3039502,0.0390625,0.00976563,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.01,1.0239994757122683,96.1986,94.750675,96.5046,96.0937,,58,at least 80%,0,0,0,no match
+original,duvelisib,CHEMBL3039502,0.0390625,0.00976563,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,duvelisib,CHEMBL3039502,0.0390625,0.00976563,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,duvelisib,CHEMBL3039502,0.0390625,0.00976563,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,edaravone,CHEMBL290916,2.5,0.625,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,edaravone,CHEMBL290916,2.5,0.625,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,edaravone,CHEMBL290916,2.5,0.625,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,edaravone,CHEMBL290916,2.5,0.625,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,edaravone,CHEMBL290916,2.5,0.625,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,efavirenz,CHEMBL223228,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,efavirenz,CHEMBL223228,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,efavirenz,CHEMBL223228,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,efavirenz,CHEMBL223228,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,efavirenz,CHEMBL223228,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,eflornithine,CHEMBL830,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.299999610000117,101.4925,102.0,101.6731,102.2,,47,at least 80%,0,0,0,no match
+original,eflornithine,CHEMBL830,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,eflornithine,CHEMBL830,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,eflornithine,CHEMBL830,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,eflornithine,CHEMBL830,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,emtricitabine,CHEMBL885,3.33333,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,emtricitabine,CHEMBL885,3.33333,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,emtricitabine,CHEMBL885,3.33333,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,emtricitabine,CHEMBL885,3.33333,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,emtricitabine,CHEMBL885,3.33333,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enalapril,CHEMBL578,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enalapril,CHEMBL578,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enalapril,CHEMBL578,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enalapril,CHEMBL578,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enalapril,CHEMBL578,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enzalutamide,CHEMBL1082407,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.1,1.23457,97.35115,95.5679,99.98395,100.1799,,60,at least 80%,0,0,0,no match
+original,enzalutamide,CHEMBL1082407,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.1,1.23457,103.7343,105.5611,104.3753,104.8659,,57,at least 80%,0,0,0,no match
+original,enzalutamide,CHEMBL1082407,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,enzalutamide,CHEMBL1082407,0.37037,0.123457,RNA miss,RNA miss,PRISM,0.625,1.6875016875016875,135.453796521146,,,,,299,at least 80%,0.15625,1.2656228484411576,128.443337504684,,141.282446195689,,,383,at least 80%,0,1,0,at least 80%
+original,enzalutamide,CHEMBL1082407,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,erlotinib,CHEMBL553,0.0854701,0.0390625,RNA miss,RNA miss,legacy,0.1,1.1699998011000339,95.083275,92.3465,90.82375,88.7854,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,erlotinib,CHEMBL553,0.0854701,0.0390625,RNA miss,RNA miss,HTS384,0.1,1.1699998011000339,104.185925,105.644775,92.1887,91.31415,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,erlotinib,CHEMBL553,0.0854701,0.0390625,RNA miss,RNA miss,CTRP,0.065,1.3149246153846152,101.3,,87.15,,124.5,705,at least 80%,0.032,1.220703125,100.9,,91.93,,126.6,705,at least 80%,0,1,1,at least 80%
+original,erlotinib,CHEMBL553,0.0854701,0.0390625,RNA miss,RNA miss,PRISM,0.15625,1.828124689218803,99.0750433758812,,100.503667289474,,,458,at least 80%,0.0390625,1.0,109.17186554497,,109.892974976681,,,458,at least 80%,0,1,0,at least 80%
+original,erlotinib,CHEMBL553,0.0854701,0.0390625,RNA miss,RNA miss,earlier PRISM,0.15625,1.828124689218803,108.805667804832,,119.651580280416,,,466,at least 80%,0.0390625,1.0,103.27372272048,,120.423503806298,,,466,at least 80%,0,1,0,at least 80%
+original,erythromycin,CHEMBL532,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,erythromycin,CHEMBL532,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,erythromycin,CHEMBL532,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,erythromycin,CHEMBL532,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,erythromycin,CHEMBL532,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,esmolol,CHEMBL768,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,esmolol,CHEMBL768,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,esmolol,CHEMBL768,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,esmolol,CHEMBL768,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,esmolol,CHEMBL768,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ethacrynic acid,CHEMBL456,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.299999610000117,97.1472,95.9114,94.90785,93.5896,,59,at least 80%,0,0,0,no match
+original,ethacrynic acid,CHEMBL456,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ethacrynic acid,CHEMBL456,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ethacrynic acid,CHEMBL456,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ethacrynic acid,CHEMBL456,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,etodolac,CHEMBL622,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,etodolac,CHEMBL622,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,etodolac,CHEMBL622,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,etodolac,CHEMBL622,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,etodolac,CHEMBL622,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famciclovir,CHEMBL880,10.0,2.30769,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famciclovir,CHEMBL880,10.0,2.30769,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famciclovir,CHEMBL880,10.0,2.30769,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famciclovir,CHEMBL880,10.0,2.30769,RNA miss,RNA miss,PRISM,10.0,1.0,112.015763856133,,116.966470949401,,,365,at least 80%,2.5,1.08333441666775,98.83280194898501,,131.567862498398,,,365,at least 80%,0,1,1,at least 80%
+original,famciclovir,CHEMBL880,10.0,2.30769,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famotidine,CHEMBL902,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famotidine,CHEMBL902,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famotidine,CHEMBL902,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,famotidine,CHEMBL902,0.37037,0.123457,RNA miss,RNA miss,PRISM,0.625,1.6875016875016875,134.854277288449,,143.310675411619,,,378,at least 80%,0.15625,1.2656228484411576,139.79000154061902,,158.94562008556,,,397,at least 80%,0,1,0,at least 80%
+original,famotidine,CHEMBL902,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,febuxostat,CHEMBL1164729,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,febuxostat,CHEMBL1164729,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,febuxostat,CHEMBL1164729,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,febuxostat,CHEMBL1164729,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,febuxostat,CHEMBL1164729,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fedratinib,CHEMBL1287853,0.0390625,0.00976563,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.0239994757122683,96.673575,95.264825,97.422,96.87865,,60,at least 80%,0,0,0,no match
+original,fedratinib,CHEMBL1287853,0.0390625,0.00976563,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.01,1.0239994757122683,104.793225,107.787475,101.09575,101.23125,,58,at least 80%,0,0,0,no match
+original,fedratinib,CHEMBL1287853,0.0390625,0.00976563,RNA miss,RNA miss,CTRP,0.036,1.0850694444444444,103.0,,99.6,,128.6,698,at least 80%,0.009,1.0850700000000002,99.355,,95.93,,110.5,698,at least 80%,0,1,1,at least 80%
+original,fedratinib,CHEMBL1287853,0.0390625,0.00976563,RNA miss,RNA miss,PRISM,0.0390625,1.0,139.146711881075,,117.442279207188,,,468,at least 80%,0.009765625,1.0000005120000002,135.47361938229,,119.91223793996998,,,468,at least 80%,0,1,1,at least 80%
+original,fedratinib,CHEMBL1287853,0.0390625,0.00976563,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,felbamate,CHEMBL1094,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,felbamate,CHEMBL1094,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,felbamate,CHEMBL1094,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,felbamate,CHEMBL1094,0.25641,0.0854701,RNA miss,RNA miss,PRISM,0.15625,1.6410240000000003,127.846899903561,,134.031209091086,,,479,at least 80%,0.15625,1.828124689218803,127.846899903561,,134.031209091086,,,479,at least 80%,1,0,0,no match
+original,felbamate,CHEMBL1094,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fexofenadine,CHEMBL914,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fexofenadine,CHEMBL914,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fexofenadine,CHEMBL914,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fexofenadine,CHEMBL914,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fexofenadine,CHEMBL914,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flavoxate,CHEMBL1493,0.0854701,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flavoxate,CHEMBL1493,0.0854701,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flavoxate,CHEMBL1493,0.0854701,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flavoxate,CHEMBL1493,0.0854701,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flavoxate,CHEMBL1493,0.0854701,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluconazole,CHEMBL106,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluconazole,CHEMBL106,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluconazole,CHEMBL106,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluconazole,CHEMBL106,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluconazole,CHEMBL106,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flutamide,CHEMBL806,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flutamide,CHEMBL806,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flutamide,CHEMBL806,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,flutamide,CHEMBL806,0.37037,0.123457,RNA miss,RNA miss,PRISM,0.625,1.6875016875016875,124.50971383161101,,127.54256982885599,,,469,at least 80%,0.15625,1.2656228484411576,116.85354598969799,,97.58630441125,,,469,at least 80%,0,1,0,at least 80%
+original,flutamide,CHEMBL806,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluvoxamine,CHEMBL814,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluvoxamine,CHEMBL814,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluvoxamine,CHEMBL814,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluvoxamine,CHEMBL814,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,fluvoxamine,CHEMBL814,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,furosemide,CHEMBL35,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,furosemide,CHEMBL35,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,furosemide,CHEMBL35,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,furosemide,CHEMBL35,0.37037,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,furosemide,CHEMBL35,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gabapentin,CHEMBL940,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gabapentin,CHEMBL940,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gabapentin,CHEMBL940,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gabapentin,CHEMBL940,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gabapentin,CHEMBL940,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gatifloxacin,CHEMBL31,0.769231,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gatifloxacin,CHEMBL31,0.769231,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gatifloxacin,CHEMBL31,0.769231,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gatifloxacin,CHEMBL31,0.769231,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gatifloxacin,CHEMBL31,0.769231,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gedatolisib,CHEMBL592445,0.15625,0.0390625,RNA miss,RNA miss,legacy,0.1,1.5625,44.1972,15.52905,24.3226,4.794,,60,below 80%,0.0249976970217851,1.5626439493989244,65.5156,49.3442,53.9029,43.3465,,60,below 80%,0,1,0,below 80%
+original,gedatolisib,CHEMBL592445,0.15625,0.0390625,RNA miss,RNA miss,HTS384,0.1,1.5625,43.7109,22.8615,26.374,12.7199,,55,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,gedatolisib,CHEMBL592445,0.15625,0.0390625,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gedatolisib,CHEMBL592445,0.15625,0.0390625,RNA miss,RNA miss,PRISM,0.15625,1.0,59.269468341754404,,90.2431008058858,,,476,below 80%,0.0390625,1.0,115.07537464829001,,181.298739719234,,,471,at least 80%,0,1,1,below 80%
+original,gedatolisib,CHEMBL592445,0.15625,0.0390625,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gefitinib,CHEMBL939,0.15625,0.0390625,RNA miss,RNA miss,legacy,0.1,1.5625,95.294825,92.800775,91.3796,89.29515,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,gefitinib,CHEMBL939,0.15625,0.0390625,RNA miss,RNA miss,HTS384,0.1,1.5625,97.0796,93.9032,82.6779,80.7469,,57,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,gefitinib,CHEMBL939,0.15625,0.0390625,RNA miss,RNA miss,CTRP,0.13,1.2019230769230769,99.535,,102.4,,99.19,684,at least 80%,0.032,1.220703125,100.5,,103.7,,95.81,684,at least 80%,0,1,1,at least 80%
+original,gefitinib,CHEMBL939,0.15625,0.0390625,RNA miss,RNA miss,PRISM,0.15625,1.0,87.5999072078447,,95.29073970770409,,,423,at least 80%,0.0390625,1.0,99.048701956954,,112.13012214670499,,,438,at least 80%,0,1,1,at least 80%
+original,gefitinib,CHEMBL939,0.15625,0.0390625,RNA miss,RNA miss,earlier PRISM,0.15625,1.0,119.442973076462,,119.955671838613,,,383,at least 80%,0.0390625,1.0,124.677350160717,,167.10063876438,,,383,at least 80%,0,1,1,at least 80%
+original,gemcitabine,CHEMBL888,10.0,3.33333,growth warning,growth warning,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gemcitabine,CHEMBL888,10.0,3.33333,growth warning,growth warning,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gemcitabine,CHEMBL888,10.0,3.33333,growth warning,growth warning,CTRP,8.3,1.2048192771084336,41.65,,49.21,,,656,below 80%,4.2,1.26000126000126,41.32,,48.3,,,652,below 80%,0,1,1,below 80%
+original,gemcitabine,CHEMBL888,10.0,3.33333,growth warning,growth warning,PRISM,10.0,1.0,5.13331001635325,,20.3099051532132,,,466,below 80%,2.5,1.333332,7.9751574912443,,17.9495295949678,,,466,below 80%,0,1,1,below 80%
+original,gemcitabine,CHEMBL888,10.0,3.33333,growth warning,growth warning,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gliclazide,CHEMBL427216,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gliclazide,CHEMBL427216,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gliclazide,CHEMBL427216,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gliclazide,CHEMBL427216,0.37037,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,gliclazide,CHEMBL427216,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxychloroquine,CHEMBL1535,0.15625,0.0390625,RNA miss,RNA miss,legacy,0.1,1.5625,100.2535,100.5557,96.4768,95.3914,,53,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,hydroxychloroquine,CHEMBL1535,0.15625,0.0390625,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxychloroquine,CHEMBL1535,0.15625,0.0390625,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxychloroquine,CHEMBL1535,0.15625,0.0390625,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxychloroquine,CHEMBL1535,0.15625,0.0390625,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxyurea,CHEMBL467,2.30769,0.769231,RNA miss,RNA miss,legacy,2.49976970217851,1.0832346208453085,100.163,100.15,99.5163,99.35,,59,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,hydroxyurea,CHEMBL467,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,1.0,1.299999610000117,104.5506,105.7494,103.5956,103.8754,,56,at least 80%,0,0,0,no match
+original,hydroxyurea,CHEMBL467,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,hydroxyurea,CHEMBL467,2.30769,0.769231,RNA miss,RNA miss,PRISM,2.5,1.08333441666775,88.0024468086157,,83.6857003289602,,,469,at least 80%,0.625,1.2307696,115.20849207895,,120.933658670596,,,469,at least 80%,0,1,1,at least 80%
+original,hydroxyurea,CHEMBL467,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ibutilide,CHEMBL533,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ibutilide,CHEMBL533,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ibutilide,CHEMBL533,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ibutilide,CHEMBL533,0.123457,0.0411523,RNA miss,RNA miss,PRISM,0.15625,1.2656228484411576,127.157805176074,,115.36694486178001,,,445,at least 80%,0.0390625,1.05349888,135.268380852207,,149.710230613328,,,447,at least 80%,0,1,1,at least 80%
+original,ibutilide,CHEMBL533,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,idelalisib,CHEMBL2216870,0.37037,0.15625,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.1,1.5625,95.6706,93.1825,98.3051,97.88625,,59,at least 80%,0,0,0,no match
+original,idelalisib,CHEMBL2216870,0.37037,0.15625,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.1,1.5625,104.563525,107.025425,107.32135,108.1737,,60,at least 80%,0,0,0,no match
+original,idelalisib,CHEMBL2216870,0.37037,0.15625,RNA miss,RNA miss,CTRP,0.52,1.4040014040014042,95.55,,89.6,,78.39,694,below 80%,0.13,1.2019230769230769,99.1,,98.41,,92.07,709,at least 80%,0,1,1,below 80%
+original,idelalisib,CHEMBL2216870,0.37037,0.15625,RNA miss,RNA miss,PRISM,0.625,1.6875016875016875,99.0864252789981,,101.291013218088,,,458,at least 80%,0.15625,1.0,92.0684078623719,,94.9037609230079,,,458,at least 80%,0,1,0,at least 80%
+original,idelalisib,CHEMBL2216870,0.37037,0.15625,RNA miss,RNA miss,earlier PRISM,0.625,1.6875016875016875,124.371733421418,,114.11450311982,,,364,at least 80%,0.15625,1.0,130.627538748723,,142.424086929514,,,362,at least 80%,0,1,0,at least 80%
+original,ifosfamide,CHEMBL1024,0.25641,0.0854701,RNA miss,RNA miss,legacy,0.500034534976978,1.9501366365468507,100.2987,100.4,100.3167,100.4,,59,at least 80%,0.0500034534976978,1.7092839398369775,99.49,99.2,99.429,99.2,,59,at least 80%,0,1,0,at least 80%
+original,ifosfamide,CHEMBL1024,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.1,1.1699998011000339,102.7127,103.607,105.9881,106.4595,,56,at least 80%,0,0,0,no match
+original,ifosfamide,CHEMBL1024,0.25641,0.0854701,RNA miss,RNA miss,CTRP,0.26,1.0140010140010138,103.3,,96.645,,,300,no match,0.065,1.3149246153846152,101.35,,92.8,,106.0,270,at least 80%,0,0,0,no match
+original,ifosfamide,CHEMBL1024,0.25641,0.0854701,RNA miss,RNA miss,PRISM,0.15625,1.6410240000000003,126.608871735991,,146.68928423921702,,,446,at least 80%,0.15625,1.828124689218803,126.608871735991,,146.68928423921702,,,446,at least 80%,1,0,0,no match
+original,ifosfamide,CHEMBL1024,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imatinib,CHEMBL941,0.25641,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imatinib,CHEMBL941,0.25641,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imatinib,CHEMBL941,0.25641,0.02849,RNA miss,RNA miss,CTRP,0.26,1.0140010140010138,99.73,,104.9,,132.4,681,at least 80%,0.032,1.1232011232011232,101.3,,109.7,,144.7,698,at least 80%,0,1,1,at least 80%
+original,imatinib,CHEMBL941,0.25641,0.02849,RNA miss,RNA miss,PRISM,0.15625,1.6410240000000003,92.69906412439511,,100.94908943370599,,,473,at least 80%,0.0390625,1.371095121095121,95.4526968068781,,106.10709841952499,,,473,at least 80%,0,1,0,at least 80%
+original,imatinib,CHEMBL941,0.25641,0.02849,RNA miss,RNA miss,earlier PRISM,0.15625,1.6410240000000003,117.538335180548,,130.966705753785,,,473,at least 80%,0.0390625,1.371095121095121,119.89377000745,,122.407098830884,,,473,at least 80%,0,1,0,at least 80%
+original,imipramine,CHEMBL11,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imipramine,CHEMBL11,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imipramine,CHEMBL11,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imipramine,CHEMBL11,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,imipramine,CHEMBL11,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,indapamide,CHEMBL406,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,indapamide,CHEMBL406,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,indapamide,CHEMBL406,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,indapamide,CHEMBL406,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,indapamide,CHEMBL406,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,irbesartan,CHEMBL1513,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,irbesartan,CHEMBL1513,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,irbesartan,CHEMBL1513,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,irbesartan,CHEMBL1513,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,irbesartan,CHEMBL1513,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,isoniazid,CHEMBL64,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,isoniazid,CHEMBL64,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,isoniazid,CHEMBL64,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,isoniazid,CHEMBL64,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,isoniazid,CHEMBL64,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ivacaftor,CHEMBL2010601,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ivacaftor,CHEMBL2010601,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ivacaftor,CHEMBL2010601,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ivacaftor,CHEMBL2010601,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ivacaftor,CHEMBL2010601,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ketoprofen,CHEMBL571,0.769231,0.25641,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ketoprofen,CHEMBL571,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ketoprofen,CHEMBL571,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ketoprofen,CHEMBL571,0.769231,0.25641,RNA miss,RNA miss,PRISM,0.625,1.2307696,141.931396552754,,112.72497301494799,,,446,at least 80%,0.15625,1.6410240000000003,129.794622596314,,138.404521604199,,,445,at least 80%,0,1,0,at least 80%
+original,ketoprofen,CHEMBL571,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,labetalol,CHEMBL429,0.25641,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,labetalol,CHEMBL429,0.25641,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,labetalol,CHEMBL429,0.25641,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,labetalol,CHEMBL429,0.25641,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,labetalol,CHEMBL429,0.25641,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamivudine,CHEMBL141,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamivudine,CHEMBL141,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamivudine,CHEMBL141,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamivudine,CHEMBL141,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamivudine,CHEMBL141,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamotrigine,CHEMBL741,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamotrigine,CHEMBL741,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamotrigine,CHEMBL741,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamotrigine,CHEMBL741,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lamotrigine,CHEMBL741,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lapatinib,CHEMBL554,0.0390625,0.00976562,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.0240005242882686,96.88575,95.198425,92.2411,90.07295,,60,at least 80%,0,0,0,no match
+original,lapatinib,CHEMBL554,0.0390625,0.00976562,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.01,1.0240005242882686,108.58465,113.648025,107.47525,108.36765,,60,at least 80%,0,0,0,no match
+original,lapatinib,CHEMBL554,0.0390625,0.00976562,RNA miss,RNA miss,CTRP,0.032,1.220703125,97.17,,91.495,,,611,no match,0.0081,1.205632098765432,100.5,,102.1,,90.14,623,at least 80%,0,0,0,no match
+original,lapatinib,CHEMBL554,0.0390625,0.00976562,RNA miss,RNA miss,PRISM,0.0390625,1.0,95.94634986744039,,95.5209779215194,,,467,at least 80%,0.009765625,1.0000005120002622,92.8690480072932,,101.0163068715,,,467,at least 80%,0,1,1,at least 80%
+original,lapatinib,CHEMBL554,0.0390625,0.00976562,RNA miss,RNA miss,earlier PRISM,0.0390625,1.0,121.540394073081,,105.283475643017,,,472,at least 80%,0.009765625,1.0000005120002622,113.243398210663,,107.541124500445,,,472,at least 80%,0,1,1,at least 80%
+original,lenalidomide,CHEMBL848,0.625,0.15625,RNA miss,RNA miss,legacy,1.0,1.6,96.711925,95.45145,94.41855,92.89945,,60,at least 80%,0.1,1.5625,99.35435,98.91795,102.64555,103.4088,,60,at least 80%,0,1,0,at least 80%
+original,lenalidomide,CHEMBL848,0.625,0.15625,RNA miss,RNA miss,HTS384,1.0,1.6,104.4868,107.8479,99.585,99.537,,57,at least 80%,0.1,1.5625,104.0598,106.1108,103.1075,103.4519,,57,at least 80%,0,1,0,at least 80%
+original,lenalidomide,CHEMBL848,0.625,0.15625,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lenalidomide,CHEMBL848,0.625,0.15625,RNA miss,RNA miss,PRISM,0.625,1.0,125.514040068453,,104.570076409392,,,472,at least 80%,0.15625,1.0,110.14370902543101,,116.960123301154,,,472,at least 80%,0,1,1,at least 80%
+original,lenalidomide,CHEMBL848,0.625,0.15625,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letermovir,CHEMBL1241951,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letermovir,CHEMBL1241951,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letermovir,CHEMBL1241951,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letermovir,CHEMBL1241951,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letermovir,CHEMBL1241951,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letrozole,CHEMBL1444,0.0854701,0.02849,RNA miss,RNA miss,legacy,0.1,1.1699998011000339,97.6955,96.13135,94.08,92.1758,,58,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,letrozole,CHEMBL1444,0.0854701,0.02849,RNA miss,RNA miss,HTS384,0.1,1.1699998011000339,99.4913,98.9416,100.3251,100.3627,,57,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,letrozole,CHEMBL1444,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,letrozole,CHEMBL1444,0.0854701,0.02849,RNA miss,RNA miss,PRISM,0.15625,1.828124689218803,142.000837891775,,148.485595575702,,,471,at least 80%,0.0390625,1.371095121095121,131.090204491074,,114.428492452437,,,473,at least 80%,0,1,0,at least 80%
+original,letrozole,CHEMBL1444,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,levetiracetam,CHEMBL1286,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,levetiracetam,CHEMBL1286,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,levetiracetam,CHEMBL1286,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,levetiracetam,CHEMBL1286,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,levetiracetam,CHEMBL1286,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lidocaine,CHEMBL79,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lidocaine,CHEMBL79,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lidocaine,CHEMBL79,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,lidocaine,CHEMBL79,2.30769,0.769231,RNA miss,RNA miss,PRISM,2.5,1.08333441666775,129.778275818389,,115.03679641105799,,,473,at least 80%,0.625,1.2307696,123.88107142973399,,95.1636827706707,,,473,at least 80%,0,1,1,at least 80%
+original,lidocaine,CHEMBL79,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,linezolid,CHEMBL126,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,linezolid,CHEMBL126,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,linezolid,CHEMBL126,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,linezolid,CHEMBL126,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,linezolid,CHEMBL126,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mavorixafor,CHEMBL518924,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.1,1.23457,96.903025,94.805575,97.3831,96.6337,,60,at least 80%,0,0,0,no match
+original,mavorixafor,CHEMBL518924,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.1,1.23457,97.619,97.1032,104.0676,104.5784,,59,at least 80%,0,0,0,no match
+original,mavorixafor,CHEMBL518924,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mavorixafor,CHEMBL518924,0.37037,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mavorixafor,CHEMBL518924,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mepivacaine,CHEMBL1087,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mepivacaine,CHEMBL1087,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mepivacaine,CHEMBL1087,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mepivacaine,CHEMBL1087,1.11111,0.37037,RNA miss,RNA miss,PRISM,0.625,1.777776,107.419238948335,,135.017581639187,,,466,at least 80%,0.625,1.6875016875016875,107.419238948335,,135.017581639187,,,466,at least 80%,1,0,0,no match
+original,mepivacaine,CHEMBL1087,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metformin,CHEMBL1431,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metformin,CHEMBL1431,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metformin,CHEMBL1431,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metformin,CHEMBL1431,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metformin,CHEMBL1431,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methimazole,CHEMBL1515,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methimazole,CHEMBL1515,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methimazole,CHEMBL1515,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methimazole,CHEMBL1515,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methimazole,CHEMBL1515,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methoxsalen,CHEMBL416,0.0854701,0.02849,RNA miss,RNA miss,legacy,0.1,1.1699998011000339,96.453825,94.9985,98.14375,97.8131,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,methoxsalen,CHEMBL416,0.0854701,0.02849,RNA miss,RNA miss,HTS384,0.1,1.1699998011000339,95.18805,91.65865,99.7461,99.6949,,56,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,methoxsalen,CHEMBL416,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methoxsalen,CHEMBL416,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methoxsalen,CHEMBL416,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methyldopa,CHEMBL459,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methyldopa,CHEMBL459,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methyldopa,CHEMBL459,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,methyldopa,CHEMBL459,3.33333,1.11111,RNA miss,RNA miss,PRISM,2.5,1.333332,120.165140465076,,124.657813098578,,,470,at least 80%,0.625,1.777776,130.69755822953698,,125.31849115573499,,,470,at least 80%,0,1,0,at least 80%
+original,methyldopa,CHEMBL459,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metoprolol,CHEMBL13,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metoprolol,CHEMBL13,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metoprolol,CHEMBL13,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,metoprolol,CHEMBL13,0.37037,0.123457,RNA miss,RNA miss,PRISM,0.625,1.6875016875016875,140.260977125998,,166.047042345519,,,469,at least 80%,0.15625,1.2656228484411576,127.379269952277,,111.35093124367701,,,469,at least 80%,0,1,0,at least 80%
+original,metoprolol,CHEMBL13,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,miglustat,CHEMBL1029,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,miglustat,CHEMBL1029,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,miglustat,CHEMBL1029,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,miglustat,CHEMBL1029,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,miglustat,CHEMBL1029,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milnacipran,CHEMBL259209,0.769231,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milnacipran,CHEMBL259209,0.769231,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milnacipran,CHEMBL259209,0.769231,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milnacipran,CHEMBL259209,0.769231,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milnacipran,CHEMBL259209,0.769231,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milrinone,CHEMBL189,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milrinone,CHEMBL189,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milrinone,CHEMBL189,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milrinone,CHEMBL189,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,milrinone,CHEMBL189,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,minoxidil,CHEMBL802,0.123457,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,minoxidil,CHEMBL802,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,minoxidil,CHEMBL802,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,minoxidil,CHEMBL802,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,minoxidil,CHEMBL802,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mirtazapine,CHEMBL654,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mirtazapine,CHEMBL654,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mirtazapine,CHEMBL654,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mirtazapine,CHEMBL654,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mirtazapine,CHEMBL654,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mitoxantrone,CHEMBL58,0.156186,0.04,RNA miss,RNA miss,legacy,0.1,1.5618599999999998,62.94365,37.0097,44.88975,30.31155,,59,below 80%,0.0500034534976978,1.2500863374424451,68.351875,50.376875,43.99495,30.05605,,60,below 80%,0,1,0,below 80%
+original,mitoxantrone,CHEMBL58,0.156186,0.04,RNA miss,RNA miss,HTS384,0.1,1.5618599999999998,40.68375,22.59,26.2734,20.5075,,56,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,mitoxantrone,CHEMBL58,0.156186,0.04,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mitoxantrone,CHEMBL58,0.156186,0.04,RNA miss,RNA miss,PRISM,0.15625,1.0004097678409076,22.5550582483651,,34.5904761195047,,,411,below 80%,0.0390625,1.024,26.7602867798359,,30.987350342172,,,421,below 80%,0,1,1,below 80%
+original,mitoxantrone,CHEMBL58,0.156186,0.04,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moclobemide,CHEMBL86304,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moclobemide,CHEMBL86304,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moclobemide,CHEMBL86304,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moclobemide,CHEMBL86304,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moclobemide,CHEMBL86304,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moxifloxacin,CHEMBL32,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moxifloxacin,CHEMBL32,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moxifloxacin,CHEMBL32,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moxifloxacin,CHEMBL32,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,moxifloxacin,CHEMBL32,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolate mofetil,CHEMBL1456,0.769231,0.25641,RNA miss,RNA miss,legacy,1.0,1.299999610000117,54.002725,32.984225,33.19725,17.75435,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,mycophenolate mofetil,CHEMBL1456,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolate mofetil,CHEMBL1456,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolate mofetil,CHEMBL1456,0.769231,0.25641,RNA miss,RNA miss,PRISM,0.625,1.2307696,106.744928352501,,104.60357423295099,,,351,at least 80%,0.15625,1.6410240000000003,135.53092461686,,136.841072490754,,,365,at least 80%,0,1,0,at least 80%
+original,mycophenolate mofetil,CHEMBL1456,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolic acid,CHEMBL866,0.769231,0.25641,RNA miss,RNA miss,legacy,1.0,1.299999610000117,60.25805,39.61765,44.1048,28.189,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+original,mycophenolic acid,CHEMBL866,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolic acid,CHEMBL866,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,mycophenolic acid,CHEMBL866,0.769231,0.25641,RNA miss,RNA miss,PRISM,0.625,1.2307696,90.1033295595665,,162.75873461413698,,,338,at least 80%,0.15625,1.6410240000000003,114.27578725149701,,112.52663237906799,,,338,at least 80%,0,1,0,at least 80%
+original,mycophenolic acid,CHEMBL866,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nalbuphine,CHEMBL895,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nalbuphine,CHEMBL895,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nalbuphine,CHEMBL895,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nalbuphine,CHEMBL895,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nalbuphine,CHEMBL895,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,naproxen,CHEMBL154,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,naproxen,CHEMBL154,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,naproxen,CHEMBL154,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,naproxen,CHEMBL154,3.33333,1.11111,RNA miss,RNA miss,PRISM,2.5,1.333332,97.79953180760211,,78.1234563361512,,,383,at least 80%,0.625,1.777776,119.256218538051,,131.79729969400898,,,383,at least 80%,0,1,0,at least 80%
+original,naproxen,CHEMBL154,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nateglinide,CHEMBL783,0.25641,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nateglinide,CHEMBL783,0.25641,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nateglinide,CHEMBL783,0.25641,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nateglinide,CHEMBL783,0.25641,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nateglinide,CHEMBL783,0.25641,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nefazodone,CHEMBL623,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nefazodone,CHEMBL623,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nefazodone,CHEMBL623,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nefazodone,CHEMBL623,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nefazodone,CHEMBL623,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nelarabine,CHEMBL1201112,10.0,3.33333,RNA miss,RNA miss,legacy,10.0,1.0,97.575275,96.06085,97.73655,97.2829,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,nelarabine,CHEMBL1201112,10.0,3.33333,RNA miss,RNA miss,HTS384,10.0,1.0,104.5836,107.1344,104.2616,104.7497,,57,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,nelarabine,CHEMBL1201112,10.0,3.33333,RNA miss,RNA miss,CTRP,8.3,1.2048192771084336,101.75,,94.05,,,655,no match,4.2,1.26000126000126,102.8,,102.6,,,653,no match,0,0,0,no match
+original,nelarabine,CHEMBL1201112,10.0,3.33333,RNA miss,RNA miss,PRISM,10.0,1.0,136.517214272329,,109.26890715234401,,,469,at least 80%,2.5,1.333332,150.719998066413,,155.20965969231,,,469,at least 80%,0,1,1,at least 80%
+original,nelarabine,CHEMBL1201112,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,niacin,CHEMBL573,10.0,3.33333,RNA miss,RNA miss,legacy,10.0,1.0,99.3827,99.0203,100.9712,101.0838,,53,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,niacin,CHEMBL573,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,niacin,CHEMBL573,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,niacin,CHEMBL573,10.0,3.33333,RNA miss,RNA miss,PRISM,10.0,1.0,62.7197833736832,,57.280925594324394,,,364,below 80%,2.5,1.333332,115.92579778048699,,163.773201552012,,,364,at least 80%,0,1,1,below 80%
+original,niacin,CHEMBL573,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nicotine,CHEMBL3,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nicotine,CHEMBL3,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nicotine,CHEMBL3,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nicotine,CHEMBL3,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,nicotine,CHEMBL3,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,olaparib,CHEMBL521686,1.11111,0.37037,RNA miss,RNA miss,legacy,1.0,1.11111,94.443975,91.26275,92.9636,91.2113,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,olaparib,CHEMBL521686,1.11111,0.37037,RNA miss,RNA miss,HTS384,1.0,1.11111,102.46185,104.99655,100.70605,100.79275,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,olaparib,CHEMBL521686,1.11111,0.37037,RNA miss,RNA miss,CTRP,1.2,1.08000108000108,98.59,,99.68,,100.1,711,at least 80%,0.29,1.2771379310344828,99.46,,102.2,,120.4,709,at least 80%,0,1,1,at least 80%
+original,olaparib,CHEMBL521686,1.11111,0.37037,RNA miss,RNA miss,PRISM,0.625,1.777776,107.03040308229099,,79.4775695814085,,,467,at least 80%,0.625,1.6875016875016875,107.03040308229099,,79.4775695814085,,,467,at least 80%,1,0,0,no match
+original,olaparib,CHEMBL521686,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,0.625,1.777776,120.032043162534,,133.409004862189,,,469,at least 80%,0.625,1.6875016875016875,120.032043162534,,133.409004862189,,,469,at least 80%,1,0,0,no match
+original,orlistat,CHEMBL175247,0.0854701,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,orlistat,CHEMBL175247,0.0854701,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,orlistat,CHEMBL175247,0.0854701,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,orlistat,CHEMBL175247,0.0854701,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,orlistat,CHEMBL175247,0.0854701,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pazopanib,CHEMBL477772,1.11111,0.37037,RNA miss,RNA miss,legacy,1.0,1.11111,94.6331,91.91455,95.5269,93.9597,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,pazopanib,CHEMBL477772,1.11111,0.37037,RNA miss,RNA miss,HTS384,1.0,1.11111,101.1771,101.7752,100.7779,100.8471,,57,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,pazopanib,CHEMBL477772,1.11111,0.37037,RNA miss,RNA miss,CTRP,1.0,1.11111,98.64,,99.93,,112.4,700,at least 80%,0.52,1.4040014040014042,98.67,,98.59,,107.3,702,at least 80%,0,1,1,at least 80%
+original,pazopanib,CHEMBL477772,1.11111,0.37037,RNA miss,RNA miss,PRISM,0.625,1.777776,83.4102429968594,,76.92198436733551,,,467,at least 80%,0.625,1.6875016875016875,83.4102429968594,,76.92198436733551,,,467,at least 80%,1,0,0,no match
+original,pazopanib,CHEMBL477772,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,0.625,1.777776,125.743368125955,,136.726592008987,,,463,at least 80%,0.625,1.6875016875016875,125.743368125955,,136.726592008987,,,463,at least 80%,1,0,0,no match
+original,penciclovir,CHEMBL1540,3.33333,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penciclovir,CHEMBL1540,3.33333,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penciclovir,CHEMBL1540,3.33333,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penciclovir,CHEMBL1540,3.33333,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penciclovir,CHEMBL1540,3.33333,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin g,CHEMBL29,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin g,CHEMBL29,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin g,CHEMBL29,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin g,CHEMBL29,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin g,CHEMBL29,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,2.30769,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,2.30769,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,2.30769,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,2.30769,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,2.30769,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,penicillin v,CHEMBL615,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pentoxifylline,CHEMBL628,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pentoxifylline,CHEMBL628,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pentoxifylline,CHEMBL628,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pentoxifylline,CHEMBL628,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pentoxifylline,CHEMBL628,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,phentermine,CHEMBL1574,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,phentermine,CHEMBL1574,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,phentermine,CHEMBL1574,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,phentermine,CHEMBL1574,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,phentermine,CHEMBL1574,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pilocarpine,CHEMBL550,0.123457,0.0411523,RNA miss,RNA miss,legacy,0.1,1.23457,98.835,97.7214,92.8289,91.8476,,59,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,pilocarpine,CHEMBL550,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pilocarpine,CHEMBL550,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pilocarpine,CHEMBL550,0.123457,0.0411523,RNA miss,RNA miss,PRISM,0.15625,1.2656228484411576,135.85129902953602,,145.44324188162102,,,411,at least 80%,0.0390625,1.05349888,130.153289771716,,182.54440555029302,,,411,at least 80%,0,1,1,at least 80%
+original,pilocarpine,CHEMBL550,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pioglitazone,CHEMBL595,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pioglitazone,CHEMBL595,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pioglitazone,CHEMBL595,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pioglitazone,CHEMBL595,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pioglitazone,CHEMBL595,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pirfenidone,CHEMBL1256391,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pirfenidone,CHEMBL1256391,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pirfenidone,CHEMBL1256391,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pirfenidone,CHEMBL1256391,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pirfenidone,CHEMBL1256391,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pomalidomide,CHEMBL43452,10.0,3.33333,RNA miss,RNA miss,legacy,10.0,1.0,97.2582,95.56825,95.28235,93.7671,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,pomalidomide,CHEMBL43452,10.0,3.33333,RNA miss,RNA miss,HTS384,10.0,1.0,105.0703,107.563225,101.501,101.6986,,58,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,pomalidomide,CHEMBL43452,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pomalidomide,CHEMBL43452,10.0,3.33333,RNA miss,RNA miss,PRISM,10.0,1.0,118.94202753862899,,141.915335796943,,,466,at least 80%,2.5,1.333332,120.753824836974,,118.677344324895,,,466,at least 80%,0,1,1,at least 80%
+original,pomalidomide,CHEMBL43452,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pralatrexate,CHEMBL1201746,3.33333,1.11111,growth warning,growth warning,legacy,,,,,,,,,no match,1.0,1.11111,52.376325,28.024275,34.4304,16.788,,60,below 80%,0,0,0,below 80%
+original,pralatrexate,CHEMBL1201746,3.33333,1.11111,growth warning,growth warning,HTS384,,,,,,,,,no match,1.0,1.11111,21.3826,-38.9135,4.5433,-54.726,,57,below 80%,0,0,0,below 80%
+original,pralatrexate,CHEMBL1201746,3.33333,1.11111,growth warning,growth warning,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pralatrexate,CHEMBL1201746,3.33333,1.11111,growth warning,growth warning,PRISM,2.5,1.333332,21.187069231724102,,29.340071118686,,,464,below 80%,0.625,1.777776,85.59751109717661,,75.5854724857658,,,461,at least 80%,0,1,0,below 80%
+original,pralatrexate,CHEMBL1201746,3.33333,1.11111,growth warning,growth warning,earlier PRISM,,,,,,,,,no match,0.625,1.777776,21.4670836530901,,28.4641749528284,,,459,below 80%,0,0,0,below 80%
+original,pretomanid,CHEMBL227875,0.769231,0.25641,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pretomanid,CHEMBL227875,0.769231,0.25641,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pretomanid,CHEMBL227875,0.769231,0.25641,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pretomanid,CHEMBL227875,0.769231,0.25641,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,pretomanid,CHEMBL227875,0.769231,0.25641,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,probenecid,CHEMBL897,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,probenecid,CHEMBL897,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,probenecid,CHEMBL897,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,probenecid,CHEMBL897,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,probenecid,CHEMBL897,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,procainamide,CHEMBL640,10.0,3.33333,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,procainamide,CHEMBL640,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,procainamide,CHEMBL640,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,procainamide,CHEMBL640,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,procainamide,CHEMBL640,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,protriptyline,CHEMBL668,0.0854701,0.0411523,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,protriptyline,CHEMBL668,0.0854701,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,protriptyline,CHEMBL668,0.0854701,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,protriptyline,CHEMBL668,0.0854701,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,protriptyline,CHEMBL668,0.0854701,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinapril,CHEMBL1592,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinapril,CHEMBL1592,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinapril,CHEMBL1592,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinapril,CHEMBL1592,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinapril,CHEMBL1592,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinidine,CHEMBL1294,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinidine,CHEMBL1294,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinidine,CHEMBL1294,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,quinidine,CHEMBL1294,1.11111,0.37037,RNA miss,RNA miss,PRISM,0.625,1.777776,147.55419081858201,,136.423709494874,,,464,at least 80%,0.625,1.6875016875016875,147.55419081858201,,136.423709494874,,,464,at least 80%,1,0,0,no match
+original,quinidine,CHEMBL1294,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,raltegravir,CHEMBL254316,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,raltegravir,CHEMBL254316,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,raltegravir,CHEMBL254316,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,raltegravir,CHEMBL254316,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,raltegravir,CHEMBL254316,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ranolazine,CHEMBL1404,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ranolazine,CHEMBL1404,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ranolazine,CHEMBL1404,2.30769,0.769231,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ranolazine,CHEMBL1404,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,ranolazine,CHEMBL1404,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rimantadine,CHEMBL959,1.11111,0.37037,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rimantadine,CHEMBL959,1.11111,0.37037,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rimantadine,CHEMBL959,1.11111,0.37037,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rimantadine,CHEMBL959,1.11111,0.37037,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rimantadine,CHEMBL959,1.11111,0.37037,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,risperidone,CHEMBL85,0.0854701,0.02849,RNA miss,RNA miss,legacy,0.0500034534976978,1.7092839398369775,97.77805,96.50675,109.5485,115.5261,,58,at least 80%,0.0500034534976978,1.7551229728921658,97.77805,96.50675,109.5485,115.5261,,58,at least 80%,1,0,0,no match
+original,risperidone,CHEMBL85,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,risperidone,CHEMBL85,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,risperidone,CHEMBL85,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,risperidone,CHEMBL85,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rizatriptan,CHEMBL905,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rizatriptan,CHEMBL905,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rizatriptan,CHEMBL905,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rizatriptan,CHEMBL905,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,rizatriptan,CHEMBL905,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,safinamide,CHEMBL396778,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sildenafil,CHEMBL192,0.0411523,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.052999574588172,97.4364,96.0685,96.8772,96.0212,,60,at least 80%,0,0,0,no match
+original,sildenafil,CHEMBL192,0.0411523,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sildenafil,CHEMBL192,0.0411523,0.00949668,RNA miss,RNA miss,CTRP,0.032,1.2860093750000001,101.1,,106.7,,120.3,687,at least 80%,0.016,1.6847993193410749,100.7525,,107.1,,107.9,686,at least 80%,0,1,0,at least 80%
+original,sildenafil,CHEMBL192,0.0411523,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sildenafil,CHEMBL192,0.0411523,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sumatriptan,CHEMBL128,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sumatriptan,CHEMBL128,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sumatriptan,CHEMBL128,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sumatriptan,CHEMBL128,0.0854701,0.02849,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,sumatriptan,CHEMBL128,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tadalafil,CHEMBL779,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tadalafil,CHEMBL779,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tadalafil,CHEMBL779,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tadalafil,CHEMBL779,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tadalafil,CHEMBL779,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,temazepam,CHEMBL967,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,temazepam,CHEMBL967,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,temazepam,CHEMBL967,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,temazepam,CHEMBL967,0.0854701,0.02849,RNA miss,RNA miss,PRISM,0.15625,1.828124689218803,124.69158881351,,131.396861202005,,,461,at least 80%,0.0390625,1.371095121095121,58.7890601567952,,69.51006022751261,,,469,below 80%,0,1,0,below 80%
+original,temazepam,CHEMBL967,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,temozolomide,CHEMBL810,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.11111,97.78565,96.859625,96.2528,94.8469,,60,at least 80%,0,0,0,no match
+original,temozolomide,CHEMBL810,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,1.0,1.11111,103.04565,103.8464,103.9487,104.2573,,56,at least 80%,0,0,0,no match
+original,temozolomide,CHEMBL810,3.33333,1.11111,RNA miss,RNA miss,CTRP,4.2,1.26000126000126,103.4,,103.8,,130.8,707,at least 80%,1.0,1.11111,102.0,,102.9,,116.1,706,at least 80%,0,1,1,at least 80%
+original,temozolomide,CHEMBL810,3.33333,1.11111,RNA miss,RNA miss,PRISM,2.5,1.333332,116.926969330191,,114.55958195523499,,,466,at least 80%,0.625,1.777776,112.226319118611,,110.761666171759,,,466,at least 80%,0,1,0,at least 80%
+original,temozolomide,CHEMBL810,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tepotinib,CHEMBL3402762,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.01,1.052999574588172,97.932125,96.77825,96.1918,95.2932,,60,at least 80%,0,0,0,no match
+original,tepotinib,CHEMBL3402762,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.01,1.052999574588172,106.012,110.1468,104.4278,104.9282,,57,at least 80%,0,0,0,no match
+original,tepotinib,CHEMBL3402762,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tepotinib,CHEMBL3402762,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tepotinib,CHEMBL3402762,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thalidomide,CHEMBL468,2.30769,0.769231,RNA miss,RNA miss,legacy,,,,,,,,,no match,1.0,1.299999610000117,95.9003,94.0364,97.06785,96.2359,,60,at least 80%,0,0,0,no match
+original,thalidomide,CHEMBL468,2.30769,0.769231,RNA miss,RNA miss,HTS384,,,,,,,,,no match,1.0,1.299999610000117,104.1285,105.8742,107.3795,107.9584,,56,at least 80%,0,0,0,no match
+original,thalidomide,CHEMBL468,2.30769,0.769231,RNA miss,RNA miss,CTRP,2.1,1.0989,98.505,,,,,352,no match,1.0,1.299999610000117,97.495,,,,,352,no match,0,0,0,no match
+original,thalidomide,CHEMBL468,2.30769,0.769231,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thalidomide,CHEMBL468,2.30769,0.769231,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thioridazine,CHEMBL479,0.123457,0.0411523,RNA miss,RNA miss,legacy,0.1,1.23457,100.6461,100.8895,95.1464,94.13175,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+original,thioridazine,CHEMBL479,0.123457,0.0411523,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thioridazine,CHEMBL479,0.123457,0.0411523,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thioridazine,CHEMBL479,0.123457,0.0411523,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,thioridazine,CHEMBL479,0.123457,0.0411523,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tovorafenib,CHEMBL3348923,0.25641,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,0.1,1.23457,100.33495,100.56905,101.5381,102.2141,,59,at least 80%,0,0,0,no match
+original,tovorafenib,CHEMBL3348923,0.25641,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,0.1,1.23457,106.424,111.0375,105.0044,105.5716,,58,at least 80%,0,0,0,no match
+original,tovorafenib,CHEMBL3348923,0.25641,0.123457,RNA miss,RNA miss,CTRP,0.26,1.0140010140010138,101.8,,,,,359,no match,0.13,1.0529982099030433,102.0,,,,,359,no match,0,0,0,no match
+original,tovorafenib,CHEMBL3348923,0.25641,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,tovorafenib,CHEMBL3348923,0.25641,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trazodone,CHEMBL621,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trazodone,CHEMBL621,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trazodone,CHEMBL621,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trazodone,CHEMBL621,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trazodone,CHEMBL621,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trimethoprim,CHEMBL22,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trimethoprim,CHEMBL22,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trimethoprim,CHEMBL22,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trimethoprim,CHEMBL22,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,trimethoprim,CHEMBL22,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valproic acid,CHEMBL109,10.0,3.33333,RNA miss,RNA miss,legacy,10.0,1.0,97.932,96.3499,97.0674,96.3499,,57,at least 80%,1.99986186963274,1.6667801164748153,104.91745,107.53335,105.171,106.5051,,58,at least 80%,0,1,0,at least 80%
+original,valproic acid,CHEMBL109,10.0,3.33333,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valproic acid,CHEMBL109,10.0,3.33333,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valproic acid,CHEMBL109,10.0,3.33333,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valproic acid,CHEMBL109,10.0,3.33333,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valsartan,CHEMBL1069,0.37037,0.123457,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valsartan,CHEMBL1069,0.37037,0.123457,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valsartan,CHEMBL1069,0.37037,0.123457,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valsartan,CHEMBL1069,0.37037,0.123457,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,valsartan,CHEMBL1069,0.37037,0.123457,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,venlafaxine,CHEMBL637,0.25641,0.0854701,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,venlafaxine,CHEMBL637,0.25641,0.0854701,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,venlafaxine,CHEMBL637,0.25641,0.0854701,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,venlafaxine,CHEMBL637,0.25641,0.0854701,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,venlafaxine,CHEMBL637,0.25641,0.0854701,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,voriconazole,CHEMBL638,3.33333,1.11111,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,voriconazole,CHEMBL638,3.33333,1.11111,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,voriconazole,CHEMBL638,3.33333,1.11111,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,voriconazole,CHEMBL638,3.33333,1.11111,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,voriconazole,CHEMBL638,3.33333,1.11111,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,vorinostat,CHEMBL98,0.63,0.16,RNA miss,RNA miss,legacy,1.0,1.5873015873015872,69.9734,53.7894,70.8444,63.9736,,60,below 80%,0.1,1.5999999999999999,94.5327,91.27195,100.0887,100.114,,60,at least 80%,0,1,0,below 80%
+original,vorinostat,CHEMBL98,0.63,0.16,RNA miss,RNA miss,HTS384,1.0,1.5873015873015872,73.1384,58.985875,69.18465,65.629,,60,below 80%,0.1,1.5999999999999999,101.63015,102.284225,108.00225,108.94625,,60,at least 80%,0,1,0,below 80%
+original,vorinostat,CHEMBL98,0.63,0.16,RNA miss,RNA miss,CTRP,0.52,1.2115384615384615,97.54,,102.0,,92.48,695,at least 80%,0.13,1.2307692307692308,99.96,,99.54,,107.8,695,at least 80%,0,1,1,at least 80%
+original,vorinostat,CHEMBL98,0.63,0.16,RNA miss,RNA miss,PRISM,0.625,1.008,90.6800007893067,,76.6216180950119,,,459,at least 80%,0.15625,1.024,91.4006571056846,,106.097068118653,,,459,at least 80%,0,1,1,at least 80%
+original,vorinostat,CHEMBL98,0.63,0.16,RNA miss,RNA miss,earlier PRISM,0.625,1.008,113.69094865483,,97.8087873431006,,,467,at least 80%,0.15625,1.024,126.687176057671,,102.658369673849,,,467,at least 80%,0,1,1,at least 80%
+original,zaleplon,CHEMBL1521,0.0854701,0.02849,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zaleplon,CHEMBL1521,0.0854701,0.02849,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zaleplon,CHEMBL1521,0.0854701,0.02849,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zaleplon,CHEMBL1521,0.0854701,0.02849,RNA miss,RNA miss,PRISM,0.15625,1.828124689218803,122.905514938703,,109.562245979383,,,472,at least 80%,0.0390625,1.371095121095121,97.6289435525133,,141.842683318515,,,472,at least 80%,0,1,0,at least 80%
+original,zaleplon,CHEMBL1521,0.0854701,0.02849,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zolpidem,CHEMBL911,0.02849,0.00949668,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zolpidem,CHEMBL911,0.02849,0.00949668,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zolpidem,CHEMBL911,0.02849,0.00949668,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zolpidem,CHEMBL911,0.02849,0.00949668,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zolpidem,CHEMBL911,0.02849,0.00949668,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zonisamide,CHEMBL750,10.0,2.30769,RNA miss,RNA miss,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zonisamide,CHEMBL750,10.0,2.30769,RNA miss,RNA miss,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zonisamide,CHEMBL750,10.0,2.30769,RNA miss,RNA miss,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zonisamide,CHEMBL750,10.0,2.30769,RNA miss,RNA miss,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+original,zonisamide,CHEMBL750,10.0,2.30769,RNA miss,RNA miss,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,bortezomib,CHEMBL325041,0.00976562,0.00244140625,unfinished,unfinished,legacy,0.01,1.0240005242882686,37.89185,6.37225,45.6538,32.97,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+planned,bortezomib,CHEMBL325041,0.00976562,0.00244140625,unfinished,unfinished,HTS384,0.01,1.0240005242882686,19.15345,-51.173975,42.43425,35.77935,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+planned,bortezomib,CHEMBL325041,0.00976562,0.00244140625,unfinished,unfinished,CTRP,0.0083,1.1765807228915661,63.15,,98.4,,91.94,625,below 80%,0.0021,1.1625744047619049,95.03,,97.94,,,536,no match,0,0,0,below 80%
+planned,bortezomib,CHEMBL325041,0.00976562,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0000005120002622,96.6081325725026,,106.959929121242,,,463,at least 80%,0.00244140625,1.0,96.7532952942782,,124.253366304749,,,463,at least 80%,0,1,1,at least 80%
+planned,bortezomib,CHEMBL325041,0.00976562,0.00244140625,unfinished,unfinished,earlier PRISM,0.009765625,1.0000005120002622,108.331851340888,,84.3160478597964,,,464,at least 80%,0.00244140625,1.0,117.350130940647,,89.8078073088685,,,464,at least 80%,0,1,1,at least 80%
+planned,secnidazole,CHEMBL498847,2.5,1.11111,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,secnidazole,CHEMBL498847,2.5,1.11111,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,secnidazole,CHEMBL498847,2.5,1.11111,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,secnidazole,CHEMBL498847,2.5,1.11111,unfinished,unfinished,PRISM,2.5,1.0,105.864575844748,,151.77411345220898,,,469,at least 80%,0.625,1.777776,117.637576001052,,97.35787506013929,,,469,at least 80%,0,1,0,at least 80%
+planned,secnidazole,CHEMBL498847,2.5,1.11111,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,alectinib,CHEMBL1738797,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,0.001,1.6384,99.881,99.8443,100.1667,100.2408,,60,at least 80%,0,0,0,no match
+planned,alectinib,CHEMBL1738797,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,alectinib,CHEMBL1738797,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,alectinib,CHEMBL1738797,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,94.2181629044216,,114.07688089316801,,,458,at least 80%,0.0006103515625,1.0,97.5824245880104,,87.1890300661923,,,458,at least 80%,0,1,1,at least 80%
+planned,alectinib,CHEMBL1738797,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,0.00244140625,1.0,134.627947081756,,171.715776109604,,,418,at least 80%,0.0006103515625,1.0,116.008531532867,,97.6392199758065,,,397,at least 80%,0,1,1,at least 80%
+planned,cabozantinib,CHEMBL2105717,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,0.001,1.6384,97.6324,96.4227,96.6428,95.9163,,59,at least 80%,0,0,0,no match
+planned,cabozantinib,CHEMBL2105717,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,cabozantinib,CHEMBL2105717,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,0.002,1.220703125,101.0,,98.69,,104.0,651,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,cabozantinib,CHEMBL2105717,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,121.440503538582,,113.703165176288,,,466,at least 80%,0.0006103515625,1.0,131.09007465059,,135.930485139869,,,466,at least 80%,0,1,1,at least 80%
+planned,cabozantinib,CHEMBL2105717,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,clonazepam,CHEMBL452,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,clonazepam,CHEMBL452,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,clonazepam,CHEMBL452,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,clonazepam,CHEMBL452,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,124.40439201381801,,109.37477627812,,,466,at least 80%,0.0006103515625,1.0,122.33696404331799,,122.481618766314,,,466,at least 80%,0,1,1,at least 80%
+planned,clonazepam,CHEMBL452,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lorazepam,CHEMBL580,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lorazepam,CHEMBL580,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lorazepam,CHEMBL580,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lorazepam,CHEMBL580,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,132.681697815079,,116.255131959432,,,466,at least 80%,0.0006103515625,1.0,126.61219909414201,,121.329868256681,,,466,at least 80%,0,1,1,at least 80%
+planned,lorazepam,CHEMBL580,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lurasidone,CHEMBL1237021,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lurasidone,CHEMBL1237021,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lurasidone,CHEMBL1237021,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lurasidone,CHEMBL1237021,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,115.24169916878499,,108.94554423256699,,,470,at least 80%,0.0006103515625,1.0,151.61141678572702,,167.408782709105,,,470,at least 80%,0,1,1,at least 80%
+planned,lurasidone,CHEMBL1237021,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,prazosin,CHEMBL2,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,prazosin,CHEMBL2,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,prazosin,CHEMBL2,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,prazosin,CHEMBL2,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,102.930697565714,,89.475899237047,,,468,at least 80%,0.0006103515625,1.0,99.0766092772556,,104.97026985989599,,,473,at least 80%,0,1,1,at least 80%
+planned,prazosin,CHEMBL2,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,quizartinib,CHEMBL576982,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,0.001,1.6384,95.6231,94.0134,92.0413,90.1106,,59,at least 80%,0,0,0,no match
+planned,quizartinib,CHEMBL576982,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,quizartinib,CHEMBL576982,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,0.002,1.220703125,102.2,,108.2,,128.6,689,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,quizartinib,CHEMBL576982,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,135.777358126856,,119.468020129302,,,470,at least 80%,0.0006103515625,1.0,156.454419146306,,188.592857723847,,,470,at least 80%,0,1,1,at least 80%
+planned,quizartinib,CHEMBL576982,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,regorafenib,CHEMBL1946170,0.009765625,0.00244140625,unfinished,unfinished,legacy,0.01,1.024,99.4405,99.1354,103.6949,104.7766,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,regorafenib,CHEMBL1946170,0.009765625,0.00244140625,unfinished,unfinished,HTS384,0.01,1.024,100.252175,100.132825,101.3466,101.501,,58,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,regorafenib,CHEMBL1946170,0.009765625,0.00244140625,unfinished,unfinished,CTRP,0.0081,1.2056327160493827,101.8,,101.95,,117.5,513,at least 80%,0.002,1.220703125,104.0,,102.35,,96.64,566,at least 80%,0,1,1,at least 80%
+planned,regorafenib,CHEMBL1946170,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,109.891984323078,,87.21325488955361,,,467,at least 80%,0.00244140625,1.0,92.6066626542657,,95.46915821611161,,,467,at least 80%,0,1,1,at least 80%
+planned,regorafenib,CHEMBL1946170,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,0.009765625,1.0,133.813566037287,,159.368396134381,,,466,at least 80%,0.00244140625,1.0,121.252087057857,,131.538884525833,,,466,at least 80%,0,1,1,at least 80%
+planned,sunitinib,CHEMBL535,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,0.00199986186963274,1.2207874389086415,98.6817,98.2931,97.7425,96.7494,,59,at least 80%,0.001,1.6384,96.9409,95.409,95.3559,94.1575,,60,at least 80%,0,1,0,at least 80%
+planned,sunitinib,CHEMBL535,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,sunitinib,CHEMBL535,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,0.002,1.220703125,100.325,,103.1,,97.23,697,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,sunitinib,CHEMBL535,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,108.556250339098,,112.449501360087,,,459,at least 80%,0.0006103515625,1.0,114.563097624317,,117.455556443322,,,459,at least 80%,0,1,1,at least 80%
+planned,sunitinib,CHEMBL535,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,0.00244140625,1.0,77.3296945970405,,58.0598682451808,,,446,below 80%,0.0006103515625,1.0,96.108399404864,,112.272926916942,,,446,at least 80%,0,1,1,below 80%
+planned,afatinib,CHEMBL1173655,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,0.001,1.6384,93.70625,89.770175,85.73135,82.85915,,60,at least 80%,0,0,0,no match
+planned,afatinib,CHEMBL1173655,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,afatinib,CHEMBL1173655,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,0.002,1.220703125,97.745,,94.18,,105.1,622,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,afatinib,CHEMBL1173655,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,113.01487170320199,,110.241875988048,,,458,at least 80%,0.0006103515625,1.0,93.6299788979977,,82.86633945438649,,,458,at least 80%,0,1,1,at least 80%
+planned,afatinib,CHEMBL1173655,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,0.00244140625,1.0,125.418441584377,,177.7256708188,,,411,at least 80%,0.0006103515625,1.0,127.483887754893,,136.938186972215,,,411,at least 80%,0,1,1,at least 80%
+planned,dabrafenib,CHEMBL2028663,0.009765625,0.00244140625,unfinished,unfinished,legacy,0.01,1.024,98.0593,97.76695,105.71745,107.4464,,59,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,dabrafenib,CHEMBL2028663,0.009765625,0.00244140625,unfinished,unfinished,HTS384,0.01,1.024,102.1756,103.6459,101.4684,101.6555,,60,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,dabrafenib,CHEMBL2028663,0.009765625,0.00244140625,unfinished,unfinished,CTRP,0.0081,1.2056327160493827,101.4,,,,,355,no match,0.002,1.220703125,101.6,,,,,355,no match,0,0,0,no match
+planned,dabrafenib,CHEMBL2028663,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,91.6013836188973,,85.3564164739071,,,459,at least 80%,0.00244140625,1.0,101.24745628460401,,92.0273290590208,,,459,at least 80%,0,1,1,at least 80%
+planned,dabrafenib,CHEMBL2028663,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,0.009765625,1.0,130.528571300239,,124.182706941921,,,397,at least 80%,0.00244140625,1.0,147.155905417578,,121.799761849452,,,418,at least 80%,0,1,1,at least 80%
+planned,ibrutinib,CHEMBL1873475,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,0.001,1.6384,96.86265,95.192125,93.38955,92.09265,,60,at least 80%,0,0,0,no match
+planned,ibrutinib,CHEMBL1873475,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,ibrutinib,CHEMBL1873475,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,0.002,1.220703125,100.8,,95.415,,,491,no match,,,,,,,,,no match,0,0,0,no match
+planned,ibrutinib,CHEMBL1873475,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,110.00651441786499,,94.1392088369779,,,458,at least 80%,0.0006103515625,1.0,105.006228817225,,98.6508374792714,,,458,at least 80%,0,1,1,at least 80%
+planned,ibrutinib,CHEMBL1873475,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,0.00244140625,1.0,46.879817072103,,57.2862873799579,,,469,below 80%,0.0006103515625,1.0,122.682573064466,,138.438734543244,,,469,at least 80%,0,1,1,below 80%
+planned,mebendazole,CHEMBL685,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,mebendazole,CHEMBL685,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,mebendazole,CHEMBL685,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,mebendazole,CHEMBL685,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,114.77210101961599,,116.558643345818,,,338,at least 80%,0.0006103515625,1.0,117.25757502922,,96.7419479864342,,,337,at least 80%,0,1,1,at least 80%
+planned,mebendazole,CHEMBL685,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,tiagabine,CHEMBL1027,0.009765625,0.00244140625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,tiagabine,CHEMBL1027,0.009765625,0.00244140625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,tiagabine,CHEMBL1027,0.009765625,0.00244140625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,tiagabine,CHEMBL1027,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,122.852001706003,,176.04303116123802,,,364,at least 80%,0.00244140625,1.0,130.205161945585,,117.44224402249901,,,364,at least 80%,0,1,1,at least 80%
+planned,tiagabine,CHEMBL1027,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,anagrelide,CHEMBL760,0.00244140625,0.0006103515625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,anagrelide,CHEMBL760,0.00244140625,0.0006103515625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,anagrelide,CHEMBL760,0.00244140625,0.0006103515625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,anagrelide,CHEMBL760,0.00244140625,0.0006103515625,unfinished,unfinished,PRISM,0.00244140625,1.0,84.1039142721428,,79.8980128989596,,,459,at least 80%,0.0006103515625,1.0,89.5432668162871,,85.7772117079228,,,459,at least 80%,0,1,1,at least 80%
+planned,anagrelide,CHEMBL760,0.00244140625,0.0006103515625,unfinished,unfinished,earlier PRISM,0.00244140625,1.0,104.418116752746,,139.089354378358,,,447,at least 80%,0.0006103515625,1.0,116.405563198985,,115.690664193487,,,447,at least 80%,0,1,1,at least 80%
+planned,chlorambucil,CHEMBL515,0.009765625,0.00244140625,unfinished,unfinished,legacy,0.01,1.024,99.462,99.0,98.3819,97.6,,50,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,chlorambucil,CHEMBL515,0.009765625,0.00244140625,unfinished,unfinished,HTS384,0.01,1.024,96.313,95.3162,97.8885,97.7213,,56,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,chlorambucil,CHEMBL515,0.009765625,0.00244140625,unfinished,unfinished,CTRP,0.0081,1.2056327160493827,103.7,,106.8,,117.0,685,at least 80%,,,,,,,,,no match,0,0,0,no match
+planned,chlorambucil,CHEMBL515,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,123.681959286894,,81.6644667113644,,,466,at least 80%,0.00244140625,1.0,118.56080222247101,,71.8692163936641,,,466,at least 80%,0,1,1,at least 80%
+planned,chlorambucil,CHEMBL515,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lonafarnib,CHEMBL298734,0.009765625,0.00244140625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lonafarnib,CHEMBL298734,0.009765625,0.00244140625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lonafarnib,CHEMBL298734,0.009765625,0.00244140625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,lonafarnib,CHEMBL298734,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,148.707603812829,,165.524038853891,,,470,at least 80%,0.00244140625,1.0,140.640404643004,,138.396935698252,,,470,at least 80%,0,1,1,at least 80%
+planned,lonafarnib,CHEMBL298734,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,omeprazole,CHEMBL1503,0.0390625,0.009765625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,omeprazole,CHEMBL1503,0.0390625,0.009765625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,omeprazole,CHEMBL1503,0.0390625,0.009765625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,omeprazole,CHEMBL1503,0.0390625,0.009765625,unfinished,unfinished,PRISM,0.0390625,1.0,116.30418820902399,,89.26195507626839,,,381,at least 80%,0.009765625,1.0,107.976552716016,,65.3651410713413,,,353,at least 80%,0,1,1,at least 80%
+planned,omeprazole,CHEMBL1503,0.0390625,0.009765625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,rabeprazole,CHEMBL1219,0.0390625,0.009765625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,rabeprazole,CHEMBL1219,0.0390625,0.009765625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,rabeprazole,CHEMBL1219,0.0390625,0.009765625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,rabeprazole,CHEMBL1219,0.0390625,0.009765625,unfinished,unfinished,PRISM,0.0390625,1.0,119.712626641306,,134.825471117881,,,267,at least 80%,0.009765625,1.0,118.20642988243499,,83.0715315765664,,,282,at least 80%,0,1,1,at least 80%
+planned,rabeprazole,CHEMBL1219,0.0390625,0.009765625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,riociguat,CHEMBL2107834,0.009765625,0.00244140625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,riociguat,CHEMBL2107834,0.009765625,0.00244140625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,riociguat,CHEMBL2107834,0.009765625,0.00244140625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,riociguat,CHEMBL2107834,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,127.03084323187099,,87.2917106743759,,,407,at least 80%,0.00244140625,1.0,125.342839001246,,135.644320885956,,,418,at least 80%,0,1,1,at least 80%
+planned,riociguat,CHEMBL2107834,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,triclabendazole,CHEMBL1086440,0.009765625,0.00244140625,unfinished,unfinished,legacy,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,triclabendazole,CHEMBL1086440,0.009765625,0.00244140625,unfinished,unfinished,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,triclabendazole,CHEMBL1086440,0.009765625,0.00244140625,unfinished,unfinished,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+planned,triclabendazole,CHEMBL1086440,0.009765625,0.00244140625,unfinished,unfinished,PRISM,0.009765625,1.0,136.446714807091,,131.110049117835,,,469,at least 80%,0.00244140625,1.0,131.388270223439,,157.074466865159,,,469,at least 80%,0,1,1,at least 80%
+planned,triclabendazole,CHEMBL1086440,0.009765625,0.00244140625,unfinished,unfinished,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,acalabrutinib,CHEMBL3707348,0.15625,0.0390625,growth missing,growth missing,legacy,0.1,1.5625,96.5367,94.77375,97.7398,97.1443,,59,at least 80%,,,,,,,,,no match,0,0,0,no match
+binding,acalabrutinib,CHEMBL3707348,0.15625,0.0390625,growth missing,growth missing,HTS384,0.1,1.5625,101.16795,101.910225,100.4318,100.4822,,58,at least 80%,,,,,,,,,no match,0,0,0,no match
+binding,acalabrutinib,CHEMBL3707348,0.15625,0.0390625,growth missing,growth missing,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,acalabrutinib,CHEMBL3707348,0.15625,0.0390625,growth missing,growth missing,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,acalabrutinib,CHEMBL3707348,0.15625,0.0390625,growth missing,growth missing,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,legacy,10.0,1.0,32.06025,2.9627,25.0975,7.9473,,60,below 80%,,,,,,,,,no match,0,0,0,below 80%
+binding,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,HTS384,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,CTRP,8.3,1.2048192771084336,102.8,,89.17,,66.23,669,below 80%,4.2,1.2612612612612613,104.1,,102.4,,104.7,677,at least 80%,0,1,1,below 80%
+binding,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,PRISM,10.0,1.0,108.427469478249,,116.45575524879,,,459,at least 80%,2.5,1.332,87.1536290831031,,83.3257419186603,,,459,at least 80%,0,1,1,at least 80%
+binding,azacitidine,CHEMBL1489,10.0,3.33,both clear,both clear,earlier PRISM,10.0,1.0,33.855442906169,,48.2697453476874,,,472,below 80%,2.5,1.332,69.0226621773991,,100.240176236743,,,472,below 80%,0,1,1,below 80%
+binding,duvelisib,CHEMBL3039502,2.5,0.625,growth missing,growth missing,legacy,,,,,,,,,no match,1.0,1.6,87.633,80.5271,100.9439,101.3677,,59,at least 80%,0,0,0,no match
+binding,duvelisib,CHEMBL3039502,2.5,0.625,growth missing,growth missing,HTS384,,,,,,,,,no match,1.0,1.6,88.67105,83.048925,92.2327,91.3318,,58,at least 80%,0,0,0,no match
+binding,duvelisib,CHEMBL3039502,2.5,0.625,growth missing,growth missing,CTRP,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,duvelisib,CHEMBL3039502,2.5,0.625,growth missing,growth missing,PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
+binding,duvelisib,CHEMBL3039502,2.5,0.625,growth missing,growth missing,earlier PRISM,,,,,,,,,no match,,,,,,,,,no match,0,0,0,no match
