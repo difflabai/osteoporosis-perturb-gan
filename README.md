@@ -4,9 +4,18 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](research/treatment/original_screens/README.md)
+
+**38 of the 168 medicines missing data had a result in a different lab test.** 38 had no clear result in our earlier cell search. Those results can help us decide what to measure next. [Look up the medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#screenknown)
+
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](research/treatment/paired_trials/README.md)
 
+<details>
+<summary>Which measurements could we reuse?</summary>
+
 **Neither of the two best documented plans held up.** Mebendazole fits only some groups. A recorded test changes which levels to use for triclabendazole. Lower levels let us reuse one lab’s data for omeprazole. [Which tests still fit?](research/treatment/active_parent/README.md)
+
+</details>
 
 **115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](research/treatment/equal_repeats/README.md)
 
