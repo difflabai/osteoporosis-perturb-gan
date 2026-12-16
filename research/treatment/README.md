@@ -40,6 +40,8 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 ![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](../../docs/methods.svg)
 
+**Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](growth_transfer/README.md)
+
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](paired_cells/README.md)
 
 **Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
