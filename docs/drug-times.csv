@@ -1,0 +1,22 @@
+Medicine,Hours,Level in lab (uM),Free blood peak estimate (uM),Plates,Gene target met,ParticleGAN target met,Gene target met on every plate (at least two),ParticleGAN target met on every plate (at least two),Gene target after solvent correction,Gene target at 24 hours,ParticleGAN target at 24 hours,Growth near this level,Overall result in original search,Drug ID
+bortezomib,6,0.040000000000000001,0.054688999999999995,1,no,no,unavailable,unavailable,no,unavailable,unavailable,warning,Too little data,CHEMBL325041
+cyclophosphamide anhydrous,6,0.0097656199999999992,124.41,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL88
+cyclophosphamide anhydrous,6,0.15625,124.41,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL88
+cyclophosphamide anhydrous,6,2.5,124.41,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL88
+cyclophosphamide anhydrous,6,10,124.41,1,no,no,unavailable,unavailable,unavailable,no,no,warning,Fell short,CHEMBL88
+edaravone,6,0.0390625,5.3399999999999999,1,yes,yes,unavailable,unavailable,unavailable,no,no,unknown,Fell short,CHEMBL290916
+edaravone,6,0.625,5.3399999999999999,1,no,no,unavailable,unavailable,unavailable,no,no,unknown,Fell short,CHEMBL290916
+enzalutamide,6,0.25,0.57300000000000006,2,no,no,no,no,no,unavailable,unavailable,clear,Fell short,CHEMBL1082407
+everolimus,3,0.0097656199999999992,0.016551522614848362,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Too little data,CHEMBL1908360
+gemcitabine,6,0.080000000000000002,20,1,no,no,unavailable,unavailable,no,unavailable,unavailable,warning,Fell short,CHEMBL888
+hydroxychloroquine,4,0.0097656199999999992,0.17949999999999999,1,no,no,unavailable,unavailable,unavailable,no,no,unknown,Fell short,CHEMBL1535
+imatinib,6,0.15625,0.37478981382062798,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL941
+lapatinib,3,0.0390625,0.041799999999999997,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL554
+mitoxantrone,6,0.01,0.15739740820734338,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL58
+mitoxantrone,6,0.040000000000000001,0.15739740820734338,1,no,no,unavailable,unavailable,unavailable,no,no,warning,Fell short,CHEMBL58
+mycophenolate mofetil,6,0.0390625,1.6850000000000003,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL1456
+valproic acid,6,10,48.510000000000005,2,no,no,no,no,no,no,no,unknown,Fell short,CHEMBL109
+vorinostat,3,0.16,0.9192999999999999,2,no,no,no,no,unavailable,no,no,clear,Fell short,CHEMBL98
+vorinostat,3,0.63,0.9192999999999999,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL98
+vorinostat,6,0.16,0.9192999999999999,1,no,no,unavailable,unavailable,unavailable,no,no,clear,Fell short,CHEMBL98
+vorinostat,6,0.63,0.9192999999999999,2,no,no,no,no,unavailable,no,no,clear,Fell short,CHEMBL98
