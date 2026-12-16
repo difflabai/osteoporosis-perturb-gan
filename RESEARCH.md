@@ -10,7 +10,7 @@
 
 Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
 
-**We found two levels to test for 3 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
+**We recovered 37 readings, including five for secnidazole.** None of the 14 medicines we could recheck met the gene target twice. [See the 14 pairs](#individual)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -63,7 +63,11 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 **Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+**We found two levels to test for 3 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
+
+**Did the original results hold up if we required two usable plates?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+
+**Did the individual plates agree?** At their originally chosen levels, 114 medicines missed the gene target on repeated plates, 45 lacked repeats, one showed a repeatable gene change with a growth warning and one had mixed readings. This time we recalculated the gene change on each plate. [Compare the readings](#individual)
 
 ### What did we find beyond the product lists?
 

@@ -230,6 +230,32 @@ RECHECK = {k for k, r in QUALITY.items() if r["repeat_check"] == "Needs more rea
 NEARBY = {k for k, r in QUALITY.items() if r["well_near_request"] == "1"}
 
 
+WELLS = {r["key"]: r for r in read("individual_wells/review.csv")}
+RECOVERED = {
+    key for key, row in WELLS.items()
+    if row["original"] == "Too little data" and int(row["added"] or 0)
+}
+WITH_PAIR = {key for key in RECOVERED if WELLS[key]["paired"] == "1"}
+WELL_NOTES = {
+    "CHEMBL498847": "All five extra levels fell short. We’d put this test lower on the list.",
+    "CHEMBL325041": "All three plates at the earlier promising level missed when we scored them separately.",
+    "CHEMBL1489": "Both plates passed at the higher level. The two lower readings disagreed.",
+    "CHEMBL1201746": "The gene result repeated at both levels. The upper growth reading was only 21% of control."
+}
+
+
+def individual_note(key):
+    note = WELL_NOTES.get(key, "")
+    if key in RECOVERED:
+        n = int(WELLS[key]["added"])
+        extra = "one extra reading" if n == 1 else f"{n} extra readings"
+        pair = "We can now compare two levels, but need repeats." if key in WITH_PAIR else "We still lack a second level."
+        note = f"We recovered {extra}. {pair} {note}".strip()
+    if not note:
+        return ""
+    return f'<span class="human-note">{escape(note)} <a href="#individual">Individual samples</a></span>'
+
+
 def plate_note(key):
     r = QUALITY[key]
     if key in REPEATED:
@@ -349,7 +375,9 @@ def row(r):
     result, why = decision.outcome(r)
     key = r["key"]
     link = int(TRIALS.get(key, {}).get("records", 0)) > 0
-    text = study_note(key, name) + measurement_note(key) + external_note(key)
+    text = study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key)
+    if key in RECOVERED:
+        why = "The original study lacked two reliable levels within the blood estimate."
     reviewed = r.get("audit", {}).get("source") in {
         "clinical study",
         "adult study",
@@ -367,6 +395,7 @@ def row(r):
     )
     return (
         f'<tr id="drug-{escape(r["key"])}" data-ranks="{ranks}" '
+        f'data-recovered="{int(key in RECOVERED)}" data-twoadded="{int(key in WITH_PAIR)}" '
         f'data-newtests="{int(key in EXTRA_TESTS)}" data-caution="{int(key in CONFLICTS)}" '
         f'data-backed="{int(key in COVERED)}" '
         f'data-recent="{int(key in ADDED_BLOOD)}" '
@@ -422,6 +451,12 @@ def panel(rows, url):
         PARTIAL
     ) != {r["key"] for r in rows if decision.gap(r) in {"single", "close"}}:
         raise ValueError("Stale measurement plan")
+    if (
+        set(WELLS) != set(QUALITY) or not set(WELL_NOTES) <= set(WELLS)
+        or any(WELLS[k]["original"] != QUALITY[k]["original"] for k in WELLS)
+        or (len(RECOVERED), len(WITH_PAIR)) != (16, 14)
+    ):
+        raise ValueError("Stale individual readings")
     if len(QUALITY) != len(rows) or any(
         QUALITY[r["key"]]["original"] != decision.outcome(r)[0]
         or QUALITY[r["key"]]["name"] != r["name"]
@@ -431,6 +466,8 @@ def panel(rows, url):
     quality_filters = "".join(
         f'<option value="{code}">{text} ({len(ids)})</option>'
         for code, text, ids in [
+            ("recovered", "Recovered individual readings", RECOVERED),
+            ("twoadded", "Two levels to recheck", WITH_PAIR),
             ("repeated", "Fell short with repeat samples", REPEATED),
             ("replaced", "Rechecked at other levels", OTHER_LEVELS),
             ("recheck", "Needs repeat samples", RECHECK),
@@ -457,6 +494,20 @@ def panel(rows, url):
 <section id="medicines" class="wrap medicines" aria-labelledby="browse-title">
   <h2 id="browse-title">Look up a medicine</h2>
   <p>See why a medicine fell short or what evidence is missing. Each result below is from the lab screen. A linked trial may test a combination or a different outcome.</p>
+  <details id="individual">
+    <summary>Did the extra readings change the answer?</summary>
+    <div class="data-plan">
+      <div>
+        <p><strong>We recovered 37 gene readings for 16 medicines. Fourteen had two levels to compare. None met the target twice.</strong> Each extra level came from just one usable lab plate. We kept these results separate from the main count.</p>
+        <p>We found five extra readings for secnidazole. All five fell short. Bortezomib’s earlier signal also fell short when we rechecked the individual plates.</p>
+      </div>
+      <img src="plates.svg" width="540" height="249" alt="Of the first readings above the gene target, 8 of 19 repeated for lung, 23 of 36 for bone and 3 of 24 for brain.">
+    </div>
+    <p><strong>Can we trust one reading?</strong> We checked every drug level with usable samples on at least two lab plates, including levels above the estimated blood range. We chose one plate by its ID. When it met the gene target, we asked if the average on the remaining plates did too. Each bar counts drug levels, so one medicine can appear several times.</p>
+    <p>None of 1,450 solvent wells crossed the threshold. The chart measures agreement in the lab. It cannot tell us whether a medicine helps people.</p>
+    <details><summary>See the numbers</summary><div class="table-scroll">{figures.plates().table()}</div></details>
+    <p><a href="{url}/blob/main/research/treatment/individual_wells/README.md">Which results changed?</a> · <a href="{url}/blob/main/research/treatment/individual_wells/overview.csv">Chart data</a> · <a href="individual.csv" download>By medicine (CSV)</a> · <a href="individual-levels.csv" download>By level (CSV)</a></p>
+  </details>
   <details id="growth-data">
     <summary>Which lab tests could we do next?</summary>
     <p><strong>We found two levels to test for {len(EXTRA_TESTS)} more medicines.</strong> We matched the chemical structure in three other studies of cancer cells. They measured cell growth for 115 of the 329 medicines. We still need the gene results.</p>

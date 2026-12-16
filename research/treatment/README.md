@@ -6,7 +6,7 @@
 
 Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](direct_trials/README.md)
 
-**We can plan gene tests for 3 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](growth_panels/README.md) · [Blood levels](exposure_gaps/README.md)
+**We recovered 37 readings, including five for secnidazole.** None of the 14 medicines we could recheck met the gene target twice. [See the 14 pairs](individual_wells/README.md)
 
 ## Why we’d set azacitidine aside
 
@@ -48,7 +48,11 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Could a better estimate change the result?** Acalabrutinib is the only one of 82 additional comparisons that could meet the gene target at two levels. We still need matching growth data. [What binding could explain](media_limits/README.md)
 
-**Did the results hold up when we required repeat measurements?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
+**We can plan gene tests for 3 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](growth_panels/README.md) · [Blood levels](exposure_gaps/README.md)
+
+**Did the original results hold up if we required two usable plates?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
+
+**Did the individual plates agree?** At their originally chosen levels, 114 medicines missed the gene target on repeated plates, 45 lacked repeats, one showed a repeatable gene change with a growth warning and one had mixed readings. This time we recalculated the gene change on each plate. [Compare the readings](individual_wells/README.md)
 
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
