@@ -1,0 +1,52 @@
+group,method,reference,overlap,difference,lower,upper,strongest,only_here,only_there,error_reduction,error_low,error_high
+all,Ridge all,Ridge original,5,-1,-4,2,0,azacitidine,alpelisib|sunitinib,-5.5533217357943938e-05,-0.0002775682750516161,0.00014787750296197478
+all,Ridge all,Ridge coverage,8,0,-3,3,0,azacitidine,sunitinib,5.9842327828070978e-05,-0.00011537771324976959,0.00023448334199792641
+all,Ridge all,Training mean,0,-1,-5,2,0,azacitidine,colchicine|valrubicin,7.3831250564159541e-05,-0.00033418745835832602,0.00046719412040915925
+all,Ridge all,Same action,0,0,-3,3,0,azacitidine,tirbanibulin,-0.00015456635160844922,-0.00062457768719670836,0.00028924617869076228
+all,Ridge all,Original PC3 transfer,1,-4,-9,0,1,azacitidine,pralatrexate|alpelisib|bosutinib|sunitinib|midostaurin,,,
+all,Ridge all,Original ParticleGAN,2,0,0,0,0,,,,,
+all,Ridge all,Original ParticleGAN repeat,6,0,0,0,0,,,,,
+all,Target ParticleGAN,Ridge original,5,0,-3,3,0,azacitidine,sunitinib,-9.1670585828773033e-05,-0.00036643334689547187,0.00015083680478788586
+all,Target ParticleGAN,Ridge coverage,6,1,-2,4,0,azacitidine|alpelisib,sunitinib,2.3704959357241894e-05,-0.00022305983727650175,0.00025213014445028814
+all,Target ParticleGAN,Training mean,0,0,-4,4,0,azacitidine|alpelisib,colchicine|valrubicin,3.7693882093330392e-05,-0.00032169476000190052,0.00039304202513332925
+all,Target ParticleGAN,Same action,1,1,-2,4.0249999999996362,0,azacitidine|alpelisib,tirbanibulin,-0.00019070372007927837,-0.0006228034239809852,0.00022363497942713939
+all,Target ParticleGAN,Original PC3 transfer,3,-3,-8,1,1,azacitidine,pralatrexate|bosutinib|sunitinib|midostaurin,,,
+all,Target ParticleGAN,Original ParticleGAN,2,1,0,3,0,alpelisib,,,,
+all,Target ParticleGAN,Original ParticleGAN repeat,4,1,0,3,0,alpelisib,,,,
+all,Target ParticleGAN,Ridge all,6,1,0,3,0,alpelisib,,-3.6137368470829101e-05,-0.00026904454868802559,0.0002099215488149685
+all,Target ParticleGAN,Target measured,10,0,0,0,0,,,2.0045152942668889e-06,-2.7179133598412559e-06,6.2706046843853519e-06
+all,Target ParticleGAN,Target omitted,7,0,0,0,0,,,-6.3080970114614209e-05,-0.00013416032201293406,1.5216102208537482e-06
+with proxy,Ridge all,Ridge original,6,2,0,5,0,pralatrexate|tirbanibulin,,-0.0001134275895510032,-0.00056790688275091736,0.00030506297097244203
+with proxy,Ridge all,Ridge coverage,6,2,0,5,0,pralatrexate|tirbanibulin,,0.00011414117677762009,-0.00024675278457794708,0.00047596942217289253
+with proxy,Ridge all,Training mean,0,4,0,9,0,pralatrexate|azacitidine|alpelisib|sunitinib|tirbanibulin,valrubicin,-4.2760543444896035e-05,-0.00078860581919792418,0.00062582031506738973
+with proxy,Ridge all,Same action,2,4,1,8,0,pralatrexate|azacitidine|alpelisib|sunitinib,,-0.00053594872848996774,-0.0014131830790562656,0.00027317077536839491
+with proxy,Ridge all,Original PC3 transfer,4,0,-4,4,1,azacitidine|tirbanibulin,bosutinib|midostaurin,,,
+with proxy,Ridge all,Original ParticleGAN,3,4,1,8,0,pralatrexate|alpelisib|sunitinib|tirbanibulin,,,,
+with proxy,Ridge all,Original ParticleGAN repeat,4,4,1,8,0,pralatrexate|alpelisib|sunitinib|tirbanibulin,,,,
+with proxy,Target ParticleGAN,Ridge original,8,-1,-3,0,0,,sunitinib,-0.00017738280943206338,-0.00071615170365552842,0.00031085396451247183
+with proxy,Target ParticleGAN,Ridge coverage,8,-1,-3,0,0,,sunitinib,5.0185956896560031e-05,-0.00042652559892832536,0.00051427850249329964
+with proxy,Target ParticleGAN,Training mean,0,1,-2,5,0,azacitidine|alpelisib,valrubicin,-0.00010671576332595618,-0.00069941345864994503,0.00047161197403301238
+with proxy,Target ParticleGAN,Same action,1,1,-2,4,0,azacitidine|alpelisib,tirbanibulin,-0.00059990394837102781,-0.001377240405734118,0.0001329881458206343
+with proxy,Target ParticleGAN,Original PC3 transfer,2,-3,-7.0249999999999773,1,1,azacitidine,pralatrexate|bosutinib|sunitinib|midostaurin,,,
+with proxy,Target ParticleGAN,Original ParticleGAN,4,1,0,3,0,alpelisib,,,,
+with proxy,Target ParticleGAN,Original ParticleGAN repeat,6,1,0,3,0,alpelisib,,,,
+with proxy,Target ParticleGAN,Ridge all,6,-3,-7,0,0,,pralatrexate|sunitinib|tirbanibulin,-6.3955219881060076e-05,-0.00050293226435510203,0.0004234139825383136
+with proxy,Target ParticleGAN,Target measured,10,0,0,0,0,,,1.2207662185681129e-06,-6.6995800470701067e-06,8.6434377991349625e-06
+with proxy,Target ParticleGAN,Target omitted,10,0,0,0,0,,,-0.00011151523423629387,-0.00025646824073859869,1.7497821981760068e-05
+unseen targets,Ridge all,Ridge original,9,0,0,0,0,,,-6.8882056994615322e-05,-0.00022015237787027751,7.4332022648471944e-05
+unseen targets,Ridge all,Ridge coverage,9,0,0,0,0,,,7.650408779384477e-06,-0.00015298225316459147,0.0001684783171558843
+unseen targets,Ridge all,Training mean,2,1,-2,4,0,azacitidine|alpelisib,valrubicin,0.0002049422309570634,-0.0004659388066167544,0.00080247587851667659
+unseen targets,Ridge all,Same action,2,1,-2,4,0,azacitidine|alpelisib,valrubicin,0.0002049422309570634,-0.0004659388066167544,0.00080247587851667659
+unseen targets,Ridge all,Original CellGemma drug,3,0,-3,3,1,pralatrexate,valrubicin,,,
+unseen targets,Ridge all,Original ParticleGAN,4,2,0,5,0,pralatrexate|alpelisib,,,,
+unseen targets,Ridge all,Original ParticleGAN repeat,5,1,0,3,0,pralatrexate,,,,
+unseen targets,Target ParticleGAN,Ridge original,6,0,0,0,0,,,-0.00013794519240957427,-0.00050722028961630551,0.00028081436529092544
+unseen targets,Target ParticleGAN,Ridge coverage,7,0,0,0,0,,,-6.1412726635574506e-05,-0.00038923491383028328,0.00030736477775228577
+unseen targets,Target ParticleGAN,Training mean,2,1,-2,4,0,azacitidine|alpelisib,valrubicin,0.00013587909554210444,-0.00051322860744875613,0.0007475663183283065
+unseen targets,Target ParticleGAN,Same action,2,1,-2,4,0,azacitidine|alpelisib,valrubicin,0.00013587909554210444,-0.00051322860744875613,0.0007475663183283065
+unseen targets,Target ParticleGAN,Original CellGemma drug,6,0,-3,3,1,pralatrexate,valrubicin,,,
+unseen targets,Target ParticleGAN,Original ParticleGAN,5,2,0,5,0,pralatrexate|alpelisib,,,,
+unseen targets,Target ParticleGAN,Original ParticleGAN repeat,6,1,0,3,0,pralatrexate,,,,
+unseen targets,Target ParticleGAN,Ridge all,6,0,0,0,0,,,-6.9063135414958949e-05,-0.00038632934161569508,0.00027492938274697082
+unseen targets,Target ParticleGAN,Target measured,9,0,0,0,0,,,-2.4821918951301357e-06,-1.2872251739703298e-05,5.6554795753995306e-06
+unseen targets,Target ParticleGAN,Target omitted,9,0,0,0,0,,,-6.0738506857882129e-05,-0.00015805879350990116,3.4905415300628961e-05
