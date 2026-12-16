@@ -28,6 +28,8 @@
 
 </details>
 
+**Did knowing the proteins a drug acts on help?** We found the same two signals with a simple average. The alpelisib test was above our blood estimate. For azacitidine, the answer still depends on which blood study we use. [See the protein check](target_check/README.md)
+
 **Could we skip a lower drug level?** A shortcut kept both repeat signals. Changing the cutoff cut the saving from 88 tests to one. [See the repeat check](lower_dose/README.md)
 
 **Can we use a six-hour test to fill a gap?** All three early signals fell short at 24 hours. The early test missed the one later signal. [Compare the same drug levels](other_times/README.md)
