@@ -8,6 +8,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials)
+
 **115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
 **Neither of the two best documented plans held up.** Mebendazole fits only some groups. A recorded test changes which levels to use for triclabendazole. Lower levels let us reuse one lab’s data for omeprazole. [Which tests still fit?](#blood-fit)
@@ -79,7 +81,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### Could one reading save a second test?
 
-**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+**We found comparisons in people for 7 of 168 medicines missing lab data, up from 6.** The one medicine with a first comparison was raloxifene. We also found another trial for melatonin. In the raloxifene trial, women with a prior spinal fracture had fewer new ones. Blood clots were more common. This is a known treatment. [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Methods and sources](research/treatment/paired_trials/README.md)
 
 **Did the lab test the same drug?** We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](#drug-form)
 
