@@ -1,0 +1,327 @@
+task,method,comparator,overlap,difference,families,raw,adjusted
+10 µM,ParticleGAN for pairs,Fingerprint,0,0,2,1,1
+10 µM,ParticleGAN for pairs,Three neighbors,1,0,0,1,1
+10 µM,ParticleGAN for pairs,ChemBERTa,0,0,2,1,1
+10 µM,ParticleGAN for pairs,Assay networks,0,0,2,1,1
+10 µM,ParticleGAN for pairs,CellGemma drug,2,-2,2,0.5,1
+10 µM,ParticleGAN for pairs,CellGemma measured,3,1,1,1,1
+10 µM,ParticleGAN for pairs,CellGemma generated,3,1,1,1,1
+10 µM,ParticleGAN for pairs,Linked measured,2,0,2,1,1
+10 µM,ParticleGAN for pairs,Linked generated,2,0,2,1,1
+10 µM,ParticleGAN for pairs,PC3,1,0,2,1,1
+10 µM,ParticleGAN for pairs,MCF7,5,0,0,1,1
+10 µM,ParticleGAN for pairs,PC3 transfer,1,-4,6,0.21875,1
+10 µM,ParticleGAN for pairs,MCF7 transfer,6,1,1,1,1
+10 µM,ParticleGAN for pairs,Joint transfer,5,-2,4,0.625,1
+10 µM,ParticleGAN for pairs,Full measured,3,-1,3,1,1
+10 µM,ParticleGAN for pairs,Full generated,3,0,2,1,1
+10 µM,ParticleGAN for pairs,Other cells,3,0,0,1,1
+10 µM,ParticleGAN for pairs,Regression,5,-2,2,0.5,1
+10 µM,ParticleGAN for pairs,Regression without ParticleGAN,5,-2,2,0.5,1
+10 µM,ParticleGAN for pairs,Example mean,5,0,0,1,1
+10 µM,ParticleGAN for pairs,Gaussian search,2,-1,1,1,1
+10 µM,ParticleGAN for pairs,Random search,4,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN 300,1,1,1,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN 750,4,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN,4,0,0,1,1
+10 µM,ParticleGAN for pairs,Example mean repeat,6,0,0,1,1
+10 µM,ParticleGAN for pairs,Gaussian search repeat,2,-1,3,1,1
+10 µM,ParticleGAN for pairs,Random search repeat,1,-1,3,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN 300 repeat,5,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN 750 repeat,6,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN repeat,6,0,0,1,1
+10 µM,ParticleGAN for pairs,Measured substitute,4,0,0,1,1
+10 µM,ParticleGAN for pairs,Measured substitute repeat,6,0,0,1,1
+10 µM,ParticleGAN for pairs,Constant,0,-1,3,1,1
+10 µM,ParticleGAN for pairs,Best input for pairs,1,-4,6,0.21875,1
+10 µM,ParticleGAN for pairs,Average for pairs,3,-1,1,1,1
+10 µM,ParticleGAN for pairs,Ridge for pairs,5,-1,3,1,1
+10 µM,ParticleGAN for pairs,Pair search initial,2,0,2,1,1
+10 µM,ParticleGAN for pairs,Pair example mean,9,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair Gaussian,2,1,1,1,1
+10 µM,ParticleGAN for pairs,Pair random,7,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN for pairs 300,1,1,1,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN for pairs 750,9,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair measured substitute,9,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair without other cells,1,1,1,1,1
+10 µM,ParticleGAN for pairs,Pair search initial repeat,4,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair example mean repeat,4,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair Gaussian repeat,4,-1,3,1,1
+10 µM,ParticleGAN for pairs,Pair random repeat,2,1,1,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN for pairs repeat 300,5,0,2,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN for pairs repeat 750,4,0,0,1,1
+10 µM,ParticleGAN for pairs,ParticleGAN for pairs repeat,5,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair measured substitute repeat,5,0,0,1,1
+10 µM,ParticleGAN for pairs,Pair without other cells repeat,0,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Fingerprint,0,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,Three neighbors,1,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ChemBERTa,0,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,Assay networks,1,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,CellGemma drug,1,-2,2,0.5,1
+10 µM,ParticleGAN for pairs repeat,CellGemma measured,1,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,CellGemma generated,1,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Linked measured,2,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,Linked generated,2,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,PC3,2,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,MCF7,3,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,PC3 transfer,2,-4,6,0.21875,1
+10 µM,ParticleGAN for pairs repeat,MCF7 transfer,5,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Joint transfer,5,-2,4,0.625,1
+10 µM,ParticleGAN for pairs repeat,Full measured,3,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Full generated,3,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,Other cells,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Regression,8,-2,2,0.5,1
+10 µM,ParticleGAN for pairs repeat,Regression without ParticleGAN,8,-2,2,0.5,1
+10 µM,ParticleGAN for pairs repeat,Example mean,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Gaussian search,5,-1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Random search,2,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN 300,1,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN 750,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Example mean repeat,7,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Gaussian search repeat,5,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Random search repeat,1,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN 300 repeat,7,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN 750 repeat,8,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN repeat,8,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Measured substitute,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Measured substitute repeat,8,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Constant,0,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Best input for pairs,2,-4,6,0.21875,1
+10 µM,ParticleGAN for pairs repeat,Average for pairs,5,-1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Ridge for pairs,4,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Pair search initial,1,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,Pair example mean,6,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair Gaussian,4,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Pair random,4,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN for pairs 300,1,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN for pairs 750,5,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN for pairs,5,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair measured substitute,5,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair without other cells,0,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,Pair search initial repeat,6,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair example mean repeat,9,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair Gaussian repeat,4,-1,3,1,1
+10 µM,ParticleGAN for pairs repeat,Pair random repeat,4,1,1,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 300,6,0,2,1,1
+10 µM,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 750,9,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair measured substitute repeat,10,0,0,1,1
+10 µM,ParticleGAN for pairs repeat,Pair without other cells repeat,2,-1,3,1,1
+Lower,ParticleGAN for pairs,Mean,0,1,3,1,1
+Lower,ParticleGAN for pairs,Copy 10 µM,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Dose trend,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Other cells,2,1,1,1,1
+Lower,ParticleGAN for pairs,PC3,1,1,1,1,1
+Lower,ParticleGAN for pairs,MCF7,1,1,1,1,1
+Lower,ParticleGAN for pairs,Change in other cells,4,0,0,1,1
+Lower,ParticleGAN for pairs,Regression,9,0,0,1,1
+Lower,ParticleGAN for pairs,Trees,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Fingerprint,5,-1,1,1,1
+Lower,ParticleGAN for pairs,ChemBERTa,7,-1,1,1,1
+Lower,ParticleGAN for pairs,Assay networks,8,-1,1,1,1
+Lower,ParticleGAN for pairs,CellGemma drug,5,-2,2,0.5,1
+Lower,ParticleGAN for pairs,CellGemma measured,6,-1,1,1,1
+Lower,ParticleGAN for pairs,CellGemma generated,7,-1,1,1,1
+Lower,ParticleGAN for pairs,Combined neighbors,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Best component,5,-2,2,0.5,1
+Lower,ParticleGAN for pairs,Ridge stack,5,-1,1,1,1
+Lower,ParticleGAN for pairs,Stack without generated cells,5,-1,1,1,1
+Lower,ParticleGAN for pairs,Best initial,7,0,0,1,1
+Lower,ParticleGAN for pairs,Example mean,6,0,0,1,1
+Lower,ParticleGAN for pairs,Random search,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Gaussian search,5,-2,2,0.5,1
+Lower,ParticleGAN for pairs,ParticleGAN 300,7,-1,1,1,1
+Lower,ParticleGAN for pairs,ParticleGAN 750,6,0,0,1,1
+Lower,ParticleGAN for pairs,ParticleGAN,6,0,0,1,1
+Lower,ParticleGAN for pairs,Best initial repeat,5,-1,1,1,1
+Lower,ParticleGAN for pairs,Example mean repeat,7,0,0,1,1
+Lower,ParticleGAN for pairs,Random search repeat,7,0,0,1,1
+Lower,ParticleGAN for pairs,Gaussian search repeat,7,-1,1,1,1
+Lower,ParticleGAN for pairs,ParticleGAN repeat 300,6,0,0,1,1
+Lower,ParticleGAN for pairs,Reordered 251 step 300,6,0,0,1,1
+Lower,ParticleGAN for pairs,Reordered 251 step 750,7,0,0,1,1
+Lower,ParticleGAN for pairs,Reordered 251 step 1200,7,0,0,1,1
+Lower,ParticleGAN for pairs,Constant,0,1,3,1,1
+Lower,ParticleGAN for pairs,Best input for pairs,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Average for pairs,7,0,0,1,1
+Lower,ParticleGAN for pairs,Ridge for pairs,7,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair search initial,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair example mean,9,0,0,1,1
+Lower,ParticleGAN for pairs,Pair Gaussian,6,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair random,6,0,2,1,1
+Lower,ParticleGAN for pairs,ParticleGAN for pairs 300,8,1,1,1,1
+Lower,ParticleGAN for pairs,ParticleGAN for pairs 750,10,0,0,1,1
+Lower,ParticleGAN for pairs,Pair measured substitute,10,0,0,1,1
+Lower,ParticleGAN for pairs,Pair without other cells,7,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair search initial repeat,9,0,0,1,1
+Lower,ParticleGAN for pairs,Pair example mean repeat,8,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair Gaussian repeat,6,-2,2,0.5,1
+Lower,ParticleGAN for pairs,Pair random repeat,7,0,2,1,1
+Lower,ParticleGAN for pairs,ParticleGAN for pairs repeat 300,7,-1,1,1,1
+Lower,ParticleGAN for pairs,ParticleGAN for pairs repeat 750,8,-1,1,1,1
+Lower,ParticleGAN for pairs,ParticleGAN for pairs repeat,8,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair measured substitute repeat,8,-1,1,1,1
+Lower,ParticleGAN for pairs,Pair without other cells repeat,7,-1,1,1,1
+Lower,ParticleGAN for pairs repeat,Mean,1,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,Copy 10 µM,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Dose trend,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Other cells,2,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,PC3,1,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,MCF7,1,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,Change in other cells,5,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Regression,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Trees,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Fingerprint,7,0,0,1,1
+Lower,ParticleGAN for pairs repeat,ChemBERTa,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Assay networks,9,0,2,1,1
+Lower,ParticleGAN for pairs repeat,CellGemma drug,7,-1,1,1,1
+Lower,ParticleGAN for pairs repeat,CellGemma measured,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,CellGemma generated,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Combined neighbors,7,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Best component,7,-1,1,1,1
+Lower,ParticleGAN for pairs repeat,Ridge stack,7,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Stack without generated cells,7,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Best initial,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Example mean,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Random search,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Gaussian search,7,-1,1,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN 300,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN 750,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Best initial repeat,6,0,2,1,1
+Lower,ParticleGAN for pairs repeat,Example mean repeat,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Random search repeat,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Gaussian search repeat,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN repeat 300,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Reordered 251 step 300,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Reordered 251 step 750,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Reordered 251 step 1200,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Constant,1,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,Best input for pairs,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Average for pairs,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Ridge for pairs,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair search initial,7,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair example mean,9,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Pair Gaussian,8,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair random,7,1,1,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN for pairs 300,8,2,2,0.5,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN for pairs 750,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN for pairs,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Pair measured substitute,8,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Pair without other cells,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair search initial repeat,9,1,1,1,1
+Lower,ParticleGAN for pairs repeat,Pair example mean repeat,10,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair Gaussian repeat,8,-1,1,1,1
+Lower,ParticleGAN for pairs repeat,Pair random repeat,6,1,1,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 300,9,0,0,1,1
+Lower,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 750,10,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair measured substitute repeat,10,0,0,1,1
+Lower,ParticleGAN for pairs repeat,Pair without other cells repeat,9,0,0,1,1
+History,ParticleGAN for pairs,Fingerprint,1,-1,1,1,1
+History,ParticleGAN for pairs,Three neighbors,4,0,0,1,1
+History,ParticleGAN for pairs,ChemBERTa,2,0,0,1,1
+History,ParticleGAN for pairs,Assay networks,2,0,0,1,1
+History,ParticleGAN for pairs,CellGemma drug,2,0,0,1,1
+History,ParticleGAN for pairs,CellGemma measured,0,-2,2,0.5,1
+History,ParticleGAN for pairs,CellGemma generated,0,-2,2,0.5,1
+History,ParticleGAN for pairs,Linked measured,1,-1,1,1,1
+History,ParticleGAN for pairs,Linked generated,1,-1,1,1,1
+History,ParticleGAN for pairs,PC3,0,0,0,1,1
+History,ParticleGAN for pairs,MCF7,7,0,0,1,1
+History,ParticleGAN for pairs,PC3 transfer,3,-1,1,1,1
+History,ParticleGAN for pairs,MCF7 transfer,3,0,0,1,1
+History,ParticleGAN for pairs,Joint transfer,6,-1,1,1,1
+History,ParticleGAN for pairs,Full measured,3,-2,2,0.5,1
+History,ParticleGAN for pairs,Full generated,3,-2,2,0.5,1
+History,ParticleGAN for pairs,Other cells,4,0,0,1,1
+History,ParticleGAN for pairs,Regression,5,-1,1,1,1
+History,ParticleGAN for pairs,Regression without ParticleGAN,5,-1,1,1,1
+History,ParticleGAN for pairs,Example mean,7,0,0,1,1
+History,ParticleGAN for pairs,Gaussian search,4,0,0,1,1
+History,ParticleGAN for pairs,Random search,4,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN 300,0,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN 750,7,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN,7,0,0,1,1
+History,ParticleGAN for pairs,Example mean repeat,7,0,0,1,1
+History,ParticleGAN for pairs,Gaussian search repeat,3,-1,1,1,1
+History,ParticleGAN for pairs,Random search repeat,2,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN 300 repeat,7,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN 750 repeat,7,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN repeat,7,0,0,1,1
+History,ParticleGAN for pairs,Measured substitute,7,0,0,1,1
+History,ParticleGAN for pairs,Measured substitute repeat,7,0,0,1,1
+History,ParticleGAN for pairs,Constant,0,0,0,1,1
+History,ParticleGAN for pairs,Best input for pairs,3,-1,1,1,1
+History,ParticleGAN for pairs,Average for pairs,4,-1,1,1,1
+History,ParticleGAN for pairs,Ridge for pairs,5,-1,1,1,1
+History,ParticleGAN for pairs,Pair search initial,1,-1,1,1,1
+History,ParticleGAN for pairs,Pair example mean,9,0,0,1,1
+History,ParticleGAN for pairs,Pair Gaussian,3,0,0,1,1
+History,ParticleGAN for pairs,Pair random,5,-2,2,0.5,1
+History,ParticleGAN for pairs,ParticleGAN for pairs 300,0,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN for pairs 750,9,0,0,1,1
+History,ParticleGAN for pairs,Pair measured substitute,10,0,0,1,1
+History,ParticleGAN for pairs,Pair without other cells,2,0,0,1,1
+History,ParticleGAN for pairs,Pair search initial repeat,3,-1,1,1,1
+History,ParticleGAN for pairs,Pair example mean repeat,6,0,0,1,1
+History,ParticleGAN for pairs,Pair Gaussian repeat,1,-2,2,0.5,1
+History,ParticleGAN for pairs,Pair random repeat,5,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN for pairs repeat 300,6,-1,1,1,1
+History,ParticleGAN for pairs,ParticleGAN for pairs repeat 750,6,0,0,1,1
+History,ParticleGAN for pairs,ParticleGAN for pairs repeat,6,0,0,1,1
+History,ParticleGAN for pairs,Pair measured substitute repeat,6,0,0,1,1
+History,ParticleGAN for pairs,Pair without other cells repeat,2,0,0,1,1
+History,ParticleGAN for pairs repeat,Fingerprint,2,-1,1,1,1
+History,ParticleGAN for pairs repeat,Three neighbors,4,0,0,1,1
+History,ParticleGAN for pairs repeat,ChemBERTa,1,0,0,1,1
+History,ParticleGAN for pairs repeat,Assay networks,1,0,0,1,1
+History,ParticleGAN for pairs repeat,CellGemma drug,1,0,0,1,1
+History,ParticleGAN for pairs repeat,CellGemma measured,0,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,CellGemma generated,0,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,Linked measured,1,-1,1,1,1
+History,ParticleGAN for pairs repeat,Linked generated,1,-1,1,1,1
+History,ParticleGAN for pairs repeat,PC3,2,0,0,1,1
+History,ParticleGAN for pairs repeat,MCF7,6,0,0,1,1
+History,ParticleGAN for pairs repeat,PC3 transfer,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,MCF7 transfer,4,0,0,1,1
+History,ParticleGAN for pairs repeat,Joint transfer,6,-1,1,1,1
+History,ParticleGAN for pairs repeat,Full measured,3,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,Full generated,3,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,Other cells,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Regression,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,Regression without ParticleGAN,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,Example mean,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Gaussian search,5,0,0,1,1
+History,ParticleGAN for pairs repeat,Random search,3,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN 300,0,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN 750,6,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Example mean repeat,8,0,0,1,1
+History,ParticleGAN for pairs repeat,Gaussian search repeat,5,-1,1,1,1
+History,ParticleGAN for pairs repeat,Random search repeat,3,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN 300 repeat,8,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN 750 repeat,8,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN repeat,8,0,0,1,1
+History,ParticleGAN for pairs repeat,Measured substitute,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Measured substitute repeat,8,0,0,1,1
+History,ParticleGAN for pairs repeat,Constant,0,0,0,1,1
+History,ParticleGAN for pairs repeat,Best input for pairs,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,Average for pairs,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,Ridge for pairs,4,-1,1,1,1
+History,ParticleGAN for pairs repeat,Pair search initial,0,-1,1,1,1
+History,ParticleGAN for pairs repeat,Pair example mean,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair Gaussian,4,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair random,3,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,ParticleGAN for pairs 300,0,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN for pairs 750,6,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN for pairs,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair measured substitute,6,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair without other cells,1,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair search initial repeat,5,-1,1,1,1
+History,ParticleGAN for pairs repeat,Pair example mean repeat,9,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair Gaussian repeat,1,-2,2,0.5,1
+History,ParticleGAN for pairs repeat,Pair random repeat,7,0,0,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 300,6,-1,1,1,1
+History,ParticleGAN for pairs repeat,ParticleGAN for pairs repeat 750,10,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair measured substitute repeat,10,0,0,1,1
+History,ParticleGAN for pairs repeat,Pair without other cells repeat,3,0,0,1,1
