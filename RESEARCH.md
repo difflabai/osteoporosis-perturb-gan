@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+**We found one trimebutine reading in range.** It missed the target. A lower reading alone can’t make that pair pass. [What we learned from blood studies](#blood-studies)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](#needed)
 
@@ -61,9 +61,11 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 ### Could one reading save a second test?
 
+**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+
 **Did the lab test the same drug?** We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](#drug-form)
 
-**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
+**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
 **We found two levels to test for 3 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
 

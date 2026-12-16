@@ -1,0 +1,44 @@
+name,key,priority,pair_here,first_pair_uM,first_database,previous,adme,selected,activity_ids,decision,source_ids,current,result,other_check,url
+acetaminophen,CHEMBL112,0,0,0.02849,matched,first reference,325,12,110783|110784|14760471|15449875|16534895|17805888|26020505|26020511|2993193|3216210|456047|5080371,sensitivity only,AP1|AP2|AP3,first reference,Fell short,,
+adapalene,CHEMBL1265,0,0,0.123457,missing or unsuitable peak,total upper bound,42,1,18529256,no observation added,,total upper bound,Too little data,,
+adenosine,CHEMBL477,1,1,0.123457,missing or unsuitable peak,none,76,0,,no observation added,,none,Too little data,,
+amiloride,CHEMBL945,0,0,0.02849,matched,first reference,160,3,14760473|14760489|22935508,sensitivity only,AM20|AMA|AMB,first reference,Fell short,,
+amoxapine,CHEMBL1113,0,0,0.123457,matched,first reference,52,3,14763083|14763148|2606985,sensitivity only,AO1,first reference,Fell short,,
+armodafinil,CHEMBL1201192,1,1,0.02849,different full structure,none,7,0,,new limit,AR1.100|AR1.200|AR1.250|AR1.300|AR1.400|AR1.50|AR14.100|AR14.200|AR14.250|AR14.300|AR14.50|AR7.100|AR7.200|AR7.250|AR7.300|AR7.400|AR7.50,total upper bound,Too little data,No formal human study of single-isomer binding identified. Do not import binding from modafinil.,https://www.tga.gov.au/sites/default/files/auspar-armodafinil-160526.pdf#page=17
+brexpiprazole,CHEMBL2105760,0,0,0.123457,no reference,adult study,4,0,,no observation added,,adult study,Too little data,,
+capsaicin,CHEMBL294199,1,1,0.02849,missing or unsuitable peak,none,21,0,,no observation added,,none,Too little data,,
+carglumic acid,CHEMBL1201780,0,0,,missing or unsuitable peak,none,0,0,,no observation added,,none,Too little data,,
+cholic acid,CHEMBL205596,1,1,0.02849,missing or unsuitable peak,none,46,2,22450516|2948262,no observation added,,none,Too little data,Inconsistent concentration units across the tables. Conjugates contribute to total cholic acid. Do not rescale.,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/205750Orig1s000ClinPharmR.pdf#page=14
+erythromycin ethylsuccinate,CHEMBL1200688,1,1,0.02849,no reference,none,27,0,,no observation added,,none,Too little data,,
+eugenol,CHEMBL42710,1,1,0.123457,no reference,none,27,0,,no observation added,,none,Too little data,,
+fingolimod,CHEMBL314854,1,1,0.02849,no reference,none,103,2,15049478|15064848,no observation added,,none,Too little data,Human whole blood and rat peaks do not supply a human plasma peak.,https://www.accessdata.fda.gov/drugsatfda_docs/pediatric/277_22527S024-fingolimod-clinpharm-both.pdf#page=11
+fomepizole,CHEMBL1308,1,1,0.123457,missing or unsuitable peak,none,17,0,,sensitivity only,FO1,none,Too little data,Two-person preliminary summary with unclear fitting. Final study abstract does not establish an observed group peak.,https://pubmed.ncbi.nlm.nih.gov/18344099/
+histamine,CHEMBL90,1,1,0.123457,missing or unsuitable peak,none,26,0,,no observation added,,none,Too little data,,
+leflunomide,CHEMBL960,1,1,0.02849,metabolite review,none,40,1,15449863,no observation added,,none,Too little data,Do not transfer active metabolite A771726 exposure to the assayed parent.,https://www.ema.europa.eu/en/documents/product-information/leflunomide-zentiva-epar-product-information_en.pdf#page=49
+lodoxamide,CHEMBL1201266,1,1,0.02849,no reference,none,35,0,,no observation added,,none,Too little data,,
+macitentan,CHEMBL2103873,0,0,0.0854701,no reference,adult study,18,2,12090393|12090401,no observation added,,adult study,Too little data,,
+mefloquine,CHEMBL416956,1,1,0.02849,different full structure,none,227,0,,sensitivity only,MF4r|MF4t|MF6r|MF6t,none,Too little data,Non-isomeric record can represent the racemate. Lab lot composition not confirmed. Test as sensitivity only.,https://www.guidetoimmunopharmacology.org/GRAC/LigandDisplayForward?ligandId=4252&tab=refs
+midostaurin,CHEMBL608533,0,0,0.02849,no reference,clinical review,10,3,16609112|26023199|3444939,no observation added,,clinical review,Too little data,,
+mirdametinib,CHEMBL507361,0,0,0.02849,no reference,clinical study,20,1,5242913,no observation added,,clinical study,Too little data,,
+molindone,CHEMBL460,1,1,0.02849,missing or unsuitable peak,none,22,0,,no observation added,,none,Too little data,,
+naftifine,CHEMBL626,0,0,0.02849,missing or unsuitable peak,total upper bound,38,0,,no observation added,,total upper bound,Too little data,,
+naphazoline,CHEMBL761,1,1,0.123457,missing or unsuitable peak,none,19,0,,no observation added,,none,Too little data,,
+nepafenac,CHEMBL1021,0,0,0.02849,no reference,total upper bound,0,0,,no observation added,,total upper bound,Too little data,,
+niacinamide,CHEMBL1140,1,1,0.123457,missing or unsuitable peak,none,24,0,,no observation added,,none,Too little data,,
+paricalcitol,CHEMBL1200622,0,0,0.37037,no reference,adult study,31,2,2990450|5079917,no observation added,,adult study,Too little data,,
+phenylephrine,CHEMBL1215,1,1,0.123457,missing or unsuitable peak,none,9,0,,no observation added,,none,Too little data,,
+podofilox,CHEMBL61,1,1,0.0411523,missing or unsuitable peak,none,231,1,24816770,no observation added,,none,Too little data,,
+pyrilamine,CHEMBL511,1,1,0.02849,missing or unsuitable peak,none,28,0,,no observation added,,none,Too little data,,
+sorbitol,CHEMBL1682,1,1,0.02849,ambiguous connectivity,none,6,0,,no observation added,,none,Too little data,,
+tazarotene,CHEMBL1657,1,1,0.02849,missing or unsuitable peak,none,36,0,,no observation added,,none,Too little data,,
+tetracaine,CHEMBL698,1,1,3.33333,missing or unsuitable peak,none,12,0,,no observation added,,none,Too little data,Nasal route did not match the products.,https://clinicaltrials.gov/study/NCT01304316?tab=results
+thioguanine,CHEMBL727,1,1,0.0854701,missing or unsuitable peak,none,46,0,,no observation added,,none,Too little data,Missing unit prefix in the source. Do not guess a power of ten or use intracellular nucleotides.,https://www.geneesmiddeleninformatiebank.nl/pars/h114681.pdf#page=12
+tioconazole,CHEMBL1200438,1,1,0.123457,missing or unsuitable peak,none,18,0,,no observation added,,none,Too little data,,
+tirofiban,CHEMBL916,1,1,0.02849,missing or unsuitable peak,none,26,1,5080222,no observation added,,none,Too little data,Binding only. No observed numerical group peak verified for this route.,https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020912s018%2C020913s017lbl.pdf
+tolnaftate,CHEMBL83668,1,1,0.02849,missing or unsuitable peak,none,15,0,,no observation added,,none,Too little data,,
+triclosan,CHEMBL849,1,1,1.11111,missing or unsuitable peak,none,19,0,,no observation added,,none,Too little data,,
+trimebutine,CHEMBL190044,1,1,0.02849,missing or unsuitable peak,none,170,0,,new limit,TR1R|TR1T|TR2R|TR2T|TR3R|TR3T|TR4R|TR4T,adult study,Too little data,5% binding to albumin is not serum binding. Use the human serum measurements.,https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=5573
+trimethobenzamide,CHEMBL1201256,0,0,0.02849,missing or unsuitable peak,total upper bound,159,0,,no observation added,,total upper bound,Too little data,,
+umeclidinium,CHEMBL1187833,1,1,0.02849,missing or unsuitable peak,none,1,0,,no observation added,,none,Too little data,Topical group did not match the inhaled product.,https://clinicaltrials.gov/study/NCT02563899?tab=results
+valrubicin,CHEMBL1096885,1,0,,no reference,none,24,0,,no observation added,,none,Too little data,,
+vismodegib,CHEMBL473417,0,0,0.0854701,missing or unsuitable peak,product table,119,15,13903611|13923680|16461918|16470072|16470098|18304582|18304583|18304584|18304585|18445005|20631762|20631773|20631814|24984928|3004871,no observation added,,product table,Too little data,,

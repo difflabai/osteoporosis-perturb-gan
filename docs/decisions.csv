@@ -21,7 +21,7 @@ apixaban,CHEMBL231779,Fell short,The drug didn’t change gene activity enough a
 apomorphine,CHEMBL53,Too little data,All gene tests were above the estimated blood level.,first reference,0.0016384366770409388,0.0016384366770409388,0,no level,two levels,0,lower,
 apremilast,CHEMBL514800,Fell short,The drug didn’t change gene activity enough at both levels.,first reference,0.3712,0.3712,4,RNA miss,assessed,0,,
 aripiprazole,CHEMBL1112,Too little data,We have just one gene reading in range.,first reference,0.01,0.01,1,one level,two levels,0,single,
-armodafinil,CHEMBL1201192,Too little data,We lack a blood estimate. No choice of blood level would make the existing tests pass.,none,,,,,no qualifying window,0,blood,
+armodafinil,CHEMBL1201192,Too little data,We know the total level in blood. We need the share that was free to reach the lab levels.,total upper bound,0.0,48.98356361827207,,RNA miss | no level | one level,uncertain coverage,0,uncertain,
 atenolol,CHEMBL24,Fell short,The drug didn’t change gene activity enough at both levels.,full identity,3.5719999999999996,3.5719999999999996,11,RNA miss,assessed,0,,
 avanafil,CHEMBL1963681,Fell short,The drug didn’t change gene activity enough at both levels.,adult study,0.04754525167369204,0.0704810314902058,2,RNA miss,assessed,0,,
 azacitidine,CHEMBL1489,Depends on the study,A brief blood peak in one study put both readings in range. Other studies gave different results.,clinical review,2.702625231872961,16.05113694529641,,RNA miss | both clear,study dependent,0,,
@@ -307,7 +307,7 @@ trametinib,CHEMBL2103875,Too little data,All gene tests were above the estimated
 trazodone,CHEMBL621,Fell short,The drug didn’t change gene activity enough at both levels.,first reference,0.3542,0.3542,3,RNA miss,assessed,0,,
 triclabendazole,CHEMBL1086440,Too little data,All gene tests were above the estimated blood level. Growth data cover two lower levels.,second reference,0.03827999999999996,0.03827999999999996,0,no level,two levels,1,lower,2
 triclosan,CHEMBL849,Too little data,We lack a blood estimate. No choice of blood level would make the existing tests pass.,none,,,,,no qualifying window,0,blood,
-trimebutine,CHEMBL190044,Too little data,We lack a blood estimate. No choice of blood level would make the existing tests pass.,none,,,,,no qualifying window,0,blood,
+trimebutine,CHEMBL190044,Too little data,Only one gene reading was within the blood range.,adult study,0.011990420051822565,0.024574425254725456,1,one level,one reading throughout range,0,single,
 trimethobenzamide,CHEMBL1201256,Too little data,We know the total amount in blood. We need to know how much was free to reach both lab levels.,total upper bound,0.0,13.414370443593228,,RNA miss | no level | one level,uncertain coverage,0,uncertain,
 trimethoprim,CHEMBL22,Fell short,The drug didn’t change gene activity enough at both levels.,first reference,5.5873,5.5873,10,RNA miss,assessed,0,,
 umeclidinium,CHEMBL1187833,Too little data,We lack a blood estimate. No choice of blood level would make the existing tests pass.,none,,,,,no qualifying window,0,blood,
