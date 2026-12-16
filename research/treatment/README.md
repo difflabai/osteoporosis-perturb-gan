@@ -34,11 +34,15 @@ In the first search, 70 of 71 medicines fell short on gene activity. One passed 
 <details>
 <summary>Did ParticleGAN improve the search?</summary>
 
-**No.** We asked each method to pick ten drugs. ParticleGAN picked **two** with the gene change we wanted in an early test. A simpler model using measurements from another type of cell picked **five**.
+**ParticleGAN had no clear advantage.** Each run picked one medicine with a repeat gene change, azacitidine. A model using another cell type found five in ten. Four of the five had growth warnings.
 
-This comparison counted gene changes at a single level. Both ParticleGAN runs found the same two drugs, azacitidine and crizotinib. Neither met the gene requirement at the lower fixed level. The [second model fit failed](repurpose/PROTOCOL.md#numerical-amendment-before-opening-outcomes) until we reversed the training order. Treat it as a check on how much the setup matters.
+At two levels within the blood estimates, only pralatrexate repeated the change at both. Near the higher level, growth was just 21% of the control signal.
 
-![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](../../docs/methods.svg)
+We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain.
+
+![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](../../docs/methods.svg)
+
+[Check all 33 methods](shared_tests/README.md) · [Earlier single-reading chart](shared_tests/original.svg)
 
 **Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](growth_transfer/README.md)
 

@@ -1,0 +1,133 @@
+scope,method,eligible,budget,families,overlap_with_original,shared_first,shared_repeat,first,other,other_unknown,pass,pg_pass,strict,strict_unknown,adjusted_strict,adjusted_strict_unknown,mean,warning_all,warning_hits,clear_hits,in_range_hits,clear_and_in_range,signals
+10 µM,Fingerprint,158,10,9,9,0,0,1,1,0,1,1,0,0,0,0,1,4,0,1,0,0,alpelisib
+10 µM,Three neighbors,158,10,8,8,1,1,1,1,0,1,1,1,0,1,0,1,2,0,1,0,0,azacitidine
+10 µM,ChemBERTa,158,10,10,8,1,1,1,1,0,1,1,1,0,1,0,1,5,1,0,0,0,colchicine
+10 µM,Assay networks,158,10,10,6,0,1,1,1,0,1,1,0,0,0,0,1,2,0,1,0,0,alpelisib
+10 µM,CellGemma drug,158,10,10,10,2,1,3,4,0,3,3,3,0,2,1,3,2,2,1,0,0,azacitidine|valrubicin|colchicine
+10 µM,CellGemma measured,158,10,10,10,1,3,0,0,0,0,0,0,0,0,1,0,3,0,0,0,0,
+10 µM,CellGemma generated,158,10,10,10,1,3,0,0,0,0,0,0,0,0,1,0,3,0,0,0,0,
+10 µM,Linked measured,158,10,10,10,1,4,1,1,0,1,1,0,0,0,0,1,4,0,1,0,0,alpelisib
+10 µM,Linked generated,158,10,10,10,1,4,1,1,0,1,1,0,0,0,0,1,4,0,1,0,0,alpelisib
+10 µM,PC3,158,10,10,9,2,2,2,1,0,1,1,1,0,1,0,2,4,1,0,0,0,pralatrexate
+10 µM,MCF7,158,10,10,10,5,3,2,1,0,1,1,1,0,1,0,2,3,0,1,0,0,azacitidine
+10 µM,PC3 transfer,158,10,10,10,1,2,6,5,0,5,5,2,0,2,0,6,7,4,1,0,0,midostaurin|pralatrexate|alpelisib|sunitinib|bosutinib
+10 µM,MCF7 transfer,158,10,10,9,2,5,2,0,0,0,0,0,0,0,0,1,3,0,0,0,0,
+10 µM,Joint transfer,158,10,10,9,1,5,5,3,0,3,3,2,0,2,0,4,6,3,0,0,0,midostaurin|sunitinib|pralatrexate
+10 µM,Full measured,158,10,10,10,1,4,3,2,0,2,2,1,0,1,0,3,4,1,1,0,0,alpelisib|sunitinib
+10 µM,Full generated,158,10,10,10,1,4,2,1,0,1,1,0,0,0,0,2,4,0,1,0,0,alpelisib
+10 µM,Other cells,158,10,10,10,6,3,2,1,0,1,1,1,0,1,0,2,3,0,1,0,0,azacitidine
+10 µM,Regression,158,10,10,10,3,6,4,3,0,3,3,2,0,2,0,4,3,1,2,0,0,alpelisib|azacitidine|pralatrexate
+10 µM,Regression without ParticleGAN,158,10,10,10,3,6,4,3,0,3,3,2,0,2,0,4,3,1,2,0,0,alpelisib|azacitidine|pralatrexate
+10 µM,Example mean,158,10,10,10,9,4,2,1,0,1,1,1,0,1,0,2,3,0,1,0,0,azacitidine
+10 µM,Gaussian search,158,10,9,10,3,3,3,2,0,2,2,2,0,2,0,3,6,1,1,0,0,azacitidine|pralatrexate
+10 µM,Random search,158,10,10,10,4,2,2,2,0,1,1,1,0,1,0,3,4,0,1,0,0,azacitidine
+10 µM,ParticleGAN 300,158,10,10,10,0,1,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 µM,ParticleGAN 750,158,10,10,10,9,3,2,1,0,1,1,1,0,1,0,2,3,0,1,0,0,azacitidine
+10 µM,ParticleGAN,158,10,10,10,10,4,2,1,0,1,1,1,0,1,0,2,4,0,1,0,0,azacitidine
+10 µM,Example mean repeat,158,10,10,10,4,9,2,1,0,1,1,1,0,1,0,2,4,0,1,0,0,azacitidine
+10 µM,Gaussian search repeat,158,10,10,10,2,5,4,2,0,2,2,1,0,1,0,3,6,1,1,0,0,alpelisib|sunitinib
+10 µM,Random search repeat,158,10,10,9,1,1,3,2,0,2,2,1,0,1,0,3,6,2,0,0,0,pralatrexate|midostaurin
+10 µM,ParticleGAN 300 repeat,158,10,10,10,4,9,3,1,0,1,1,1,0,1,0,2,6,0,1,0,0,azacitidine
+10 µM,ParticleGAN 750 repeat,158,10,10,10,4,10,3,1,0,1,1,1,0,1,0,2,5,0,1,0,0,azacitidine
+10 µM,ParticleGAN repeat,158,10,10,10,4,10,3,1,0,1,1,1,0,1,0,2,5,0,1,0,0,azacitidine
+10 µM,Measured substitute,158,10,10,10,10,4,2,1,0,1,1,1,0,1,0,2,4,0,1,0,0,azacitidine
+10 µM,Measured substitute repeat,158,10,10,10,4,10,3,1,0,1,1,1,0,1,0,2,5,0,1,0,0,azacitidine
+10 and near 1 µM,Fingerprint,120,10,7,4,3,3,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 and near 1 µM,Three neighbors,120,10,7,4,3,2,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 and near 1 µM,ChemBERTa,120,10,10,7,1,2,1,1,0,1,1,1,0,1,0,1,5,1,0,0,0,colchicine
+10 and near 1 µM,Assay networks,120,10,10,5,0,2,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,CellGemma drug,120,10,10,6,2,1,1,1,0,1,1,1,0,1,0,1,2,1,0,0,0,colchicine
+10 and near 1 µM,CellGemma measured,120,10,10,5,1,4,1,1,0,1,1,1,0,1,0,1,5,1,0,0,0,colchicine
+10 and near 1 µM,CellGemma generated,120,10,10,5,1,4,1,1,0,1,1,1,0,1,0,1,5,1,0,0,0,colchicine
+10 and near 1 µM,Linked measured,120,10,10,7,1,4,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,
+10 and near 1 µM,Linked generated,120,10,10,7,1,5,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,
+10 and near 1 µM,PC3,120,10,10,8,1,2,1,1,0,1,1,1,0,1,0,1,3,1,0,0,0,pralatrexate
+10 and near 1 µM,MCF7,120,10,10,9,7,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,PC3 transfer,120,10,10,8,1,2,1,1,0,1,1,1,0,1,0,1,8,1,0,0,0,pralatrexate
+10 and near 1 µM,MCF7 transfer,120,10,10,6,3,7,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,
+10 and near 1 µM,Joint transfer,120,10,10,8,1,4,1,1,0,1,1,1,0,1,0,1,6,1,0,0,0,pralatrexate
+10 and near 1 µM,Full measured,120,10,10,8,1,5,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,
+10 and near 1 µM,Full generated,120,10,10,7,1,6,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,
+10 and near 1 µM,Other cells,120,10,10,9,6,3,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 and near 1 µM,Regression,120,10,10,8,3,6,1,1,0,1,1,1,0,1,0,1,4,1,0,0,0,pralatrexate
+10 and near 1 µM,Regression without ParticleGAN,120,10,9,8,3,6,1,1,0,1,1,1,0,1,0,1,4,1,0,0,0,pralatrexate
+10 and near 1 µM,Example mean,120,10,10,9,9,4,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,Gaussian search,120,10,9,8,3,4,2,2,0,2,2,2,0,2,0,2,6,2,0,0,0,pralatrexate|colchicine
+10 and near 1 µM,Random search,120,10,10,8,4,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,ParticleGAN 300,120,10,10,9,0,1,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 and near 1 µM,ParticleGAN 750,120,10,10,9,8,2,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+10 and near 1 µM,ParticleGAN,120,10,10,9,10,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,Example mean repeat,120,10,10,8,3,9,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,
+10 and near 1 µM,Gaussian search repeat,120,10,10,7,1,5,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,
+10 and near 1 µM,Random search repeat,120,10,10,8,1,1,1,1,0,1,1,1,0,1,0,1,6,1,0,0,0,pralatrexate
+10 and near 1 µM,ParticleGAN 300 repeat,120,10,10,9,4,9,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,
+10 and near 1 µM,ParticleGAN 750 repeat,120,10,10,8,3,10,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,
+10 and near 1 µM,ParticleGAN repeat,120,10,10,8,3,10,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,
+10 and near 1 µM,Measured substitute,120,10,10,9,9,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+10 and near 1 µM,Measured substitute repeat,120,10,10,8,3,9,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,
+Two in range,Fingerprint,62,10,8,5,3,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,Three neighbors,62,10,8,4,4,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,ChemBERTa,62,10,9,2,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Two in range,Assay networks,62,10,10,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Two in range,CellGemma drug,62,10,10,2,3,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,CellGemma measured,62,10,10,3,1,3,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+Two in range,CellGemma generated,62,10,10,3,1,3,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+Two in range,Linked measured,62,10,10,5,3,4,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,Linked generated,62,10,10,5,3,4,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,PC3,62,10,10,3,2,3,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,MCF7,62,10,10,4,8,6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,PC3 transfer,62,10,10,3,1,2,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,MCF7 transfer,62,10,9,2,3,6,1,1,0,1,1,1,0,1,0,1,3,1,0,1,0,pralatrexate
+Two in range,Joint transfer,62,10,10,3,2,4,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,Full measured,62,10,10,3,4,6,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+Two in range,Full generated,62,10,10,4,4,6,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,
+Two in range,Other cells,62,10,9,4,5,5,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,Regression,62,10,9,5,3,5,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,Regression without ParticleGAN,62,10,9,5,3,5,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,Example mean,62,10,10,4,9,7,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,Gaussian search,62,10,9,4,2,4,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,Random search,62,10,10,4,5,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Two in range,ParticleGAN 300,62,10,10,6,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Two in range,ParticleGAN 750,62,10,10,5,10,6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,ParticleGAN,62,10,10,5,10,6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,Example mean repeat,62,10,9,4,6,10,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+Two in range,Gaussian search repeat,62,10,10,3,2,5,1,1,0,1,1,1,0,1,0,1,3,1,0,1,0,pralatrexate
+Two in range,Random search repeat,62,10,10,6,3,3,1,1,0,1,1,1,0,1,0,1,2,1,0,1,0,pralatrexate
+Two in range,ParticleGAN 300 repeat,62,10,9,4,5,9,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+Two in range,ParticleGAN 750 repeat,62,10,9,4,6,10,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+Two in range,ParticleGAN repeat,62,10,9,4,6,10,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+Two in range,Measured substitute,62,10,10,5,10,6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+Two in range,Measured substitute repeat,62,10,9,4,6,10,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+"Two in range, one plate allowed",Fingerprint,102,10,9,9,0,0,0,0,4,0,0,0,4,0,4,0,0,0,0,0,0,
+"Two in range, one plate allowed",Three neighbors,102,10,8,5,2,2,0,0,3,0,0,0,3,0,3,0,0,0,0,0,0,
+"Two in range, one plate allowed",ChemBERTa,102,10,10,3,3,3,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,
+"Two in range, one plate allowed",Assay networks,102,10,10,4,2,3,0,0,5,0,0,0,5,0,5,0,0,0,0,0,0,
+"Two in range, one plate allowed",CellGemma drug,102,10,10,5,1,1,0,0,5,0,0,0,5,0,5,0,0,0,0,0,0,
+"Two in range, one plate allowed",CellGemma measured,102,10,10,6,2,4,0,0,4,0,0,0,4,0,4,0,1,0,0,0,0,
+"Two in range, one plate allowed",CellGemma generated,102,10,10,6,2,4,0,0,5,0,0,0,5,0,5,0,1,0,0,0,0,
+"Two in range, one plate allowed",Linked measured,102,10,10,6,2,4,0,0,4,0,0,0,4,0,4,0,1,0,0,0,0,
+"Two in range, one plate allowed",Linked generated,102,10,10,6,2,4,0,0,4,0,0,0,4,0,4,0,1,0,0,0,0,
+"Two in range, one plate allowed",PC3,102,10,10,5,2,2,1,1,5,1,1,1,5,1,5,1,1,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",MCF7,102,10,10,5,7,4,0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,
+"Two in range, one plate allowed",PC3 transfer,102,10,10,4,1,1,1,1,4,1,1,1,4,1,4,1,1,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",MCF7 transfer,102,10,9,2,3,5,1,1,2,1,1,1,2,1,2,1,3,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",Joint transfer,102,10,10,4,3,4,1,1,4,1,1,1,4,1,4,1,1,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",Full measured,102,10,10,4,3,5,0,0,3,0,0,0,3,0,3,0,2,0,0,0,0,
+"Two in range, one plate allowed",Full generated,102,10,10,5,3,5,0,0,3,0,0,0,3,0,3,0,2,0,0,0,0,
+"Two in range, one plate allowed",Other cells,102,10,9,5,5,5,0,0,2,0,0,0,2,0,2,0,1,0,0,0,0,
+"Two in range, one plate allowed",Regression,102,10,9,5,3,4,1,1,4,1,1,1,4,1,4,1,1,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",Regression without ParticleGAN,102,10,9,5,3,4,1,1,4,1,1,1,4,1,4,1,1,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",Example mean,102,10,10,5,8,7,0,0,2,0,0,0,2,0,2,0,0,0,0,0,0,
+"Two in range, one plate allowed",Gaussian search,102,10,9,5,2,4,1,1,2,1,1,1,2,1,2,1,2,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",Random search,102,10,10,6,5,4,0,0,3,0,0,0,3,0,3,0,0,0,0,0,0,
+"Two in range, one plate allowed",ParticleGAN 300,102,10,10,7,0,1,0,0,3,0,0,0,3,0,3,0,0,0,0,0,0,
+"Two in range, one plate allowed",ParticleGAN 750,102,10,10,5,10,7,0,0,2,0,0,0,2,0,2,0,1,0,0,0,0,
+"Two in range, one plate allowed",ParticleGAN,102,10,10,5,10,7,0,0,2,0,0,0,2,0,2,0,1,0,0,0,0,
+"Two in range, one plate allowed",Example mean repeat,102,10,10,6,8,9,0,0,2,0,0,0,2,0,2,0,2,0,0,0,0,
+"Two in range, one plate allowed",Gaussian search repeat,102,10,10,4,2,4,0,0,4,0,0,0,4,0,4,0,1,0,0,0,0,
+"Two in range, one plate allowed",Random search repeat,102,10,10,7,2,2,1,1,3,1,1,1,3,1,3,1,2,1,0,1,0,pralatrexate
+"Two in range, one plate allowed",ParticleGAN 300 repeat,102,10,9,5,7,10,0,0,2,0,0,0,2,0,2,0,3,0,0,0,0,
+"Two in range, one plate allowed",ParticleGAN 750 repeat,102,10,9,5,7,10,0,0,2,0,0,0,2,0,2,0,3,0,0,0,0,
+"Two in range, one plate allowed",ParticleGAN repeat,102,10,9,5,7,10,0,0,2,0,0,0,2,0,2,0,3,0,0,0,0,
+"Two in range, one plate allowed",Measured substitute,102,10,10,5,10,7,0,0,2,0,0,0,2,0,2,0,1,0,0,0,0,
+"Two in range, one plate allowed",Measured substitute repeat,102,10,9,5,7,10,0,0,2,0,0,0,2,0,2,0,3,0,0,0,0,

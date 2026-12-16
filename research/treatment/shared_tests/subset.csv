@@ -1,0 +1,4 @@
+key,name,gap,lists,first,repeat,differences,ref_count,other_count,equal_cost_order,fixed_high,growth_covered,smallest,high_uM,low_uM,growth,in_methods
+CHEMBL2028663,dabrafenib,lower,7,0,0,14,0,14,13,,1,1,0.00244140625,0.0006103515625,PRISM,Three neighbors|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated
+CHEMBL107,colchicine,lower,2,0,0,4,0,4,25,,1,1,0.00062502875801513,6.2502875801513e-05,legacy,ChemBERTa|CellGemma drug
+CHEMBL1946170,regorafenib,lower,2,0,0,4,0,4,30,,1,1,0.009765625,0.00244140625,PRISM,MCF7 transfer|Random search repeat
