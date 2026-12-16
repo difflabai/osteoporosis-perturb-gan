@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](docs/decision.svg)
 
-Of 329 medicines, **157** fell short and **171** still lack data. Bortezomib and secnidazole each need one more lab level. **Neither is a treatment lead.** A myeloma study found no clear bone density benefit from bortezomib and reported more nerve problems. [What happened in people?](research/treatment/clinical_overlap/README.md)
+Of 329 medicines, **157** fell short and **171** still lack data. We found patient comparisons for three of those 171. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
