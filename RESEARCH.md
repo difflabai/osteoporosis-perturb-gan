@@ -10,7 +10,7 @@
 
 **We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
-**We kept 34 extra readings after checking drug identity, including five for secnidazole.** None of the 13 medicines we could recheck met the gene target twice. [See the original readings](#individual)
+**Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](#needed)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?

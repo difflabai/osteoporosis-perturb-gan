@@ -6,7 +6,7 @@
 
 **We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
 
-**We kept 34 extra readings after checking drug identity, including five for secnidazole.** None of the 13 medicines we could recheck met the gene target twice. [See the original readings](individual_wells/README.md)
+**Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
 
 We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](available_peaks/README.md)
 
