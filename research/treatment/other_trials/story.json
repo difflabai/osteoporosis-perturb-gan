@@ -1,0 +1,35 @@
+{
+  "question": "Did we find another way to prevent fractures?",
+  "answer": "No new evidence of fracture prevention.",
+  "why": "We found bone measurements for three more medicines. They came from studies in myeloma, COPD and kidney transplant recipients. Another trial gave us a warning about fractures.",
+  "focus": "A fracture risk hidden in a stroke trial",
+  "context": "Our search for fractures found a trial of pioglitazone after a stroke or a brief interruption of blood supply to the brain. More people taking pioglitazone had a fracture that required hospital care or surgery.",
+  "caption": "People with a serious fracture over 2 to 5 years",
+  "bars": [
+    [
+      "Pioglitazone",
+      99,
+      1939
+    ],
+    [
+      "Placebo",
+      62,
+      1937
+    ]
+  ],
+  "detail": "That’s about 19 more people per 1,000. The same study found fewer strokes or heart attacks combined. These results apply to that group of patients.",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/26886418/",
+  "sourceTitle": "Read the study",
+  "after": "We also found a spine-density table that puts the greater loss under a different treatment than the original report does. We excluded those 15 results.",
+  "key": "CHEMBL121",
+  "keyLink": "Check the disputed table",
+  "tips": {
+    "CHEMBL121": "We withheld the spine results in NCT00386100. The original report and the registry disagree about the treatment groups.",
+    "CHEMBL595": "IRIS found more serious fractures on pioglitazone. See the safety reports below.",
+    "CHEMBL325041": "We’d set this aside. A myeloma study found no convincing improvement in bone density and more nerve problems.",
+    "CHEMBL1201335": "This was an inhaler safety study in COPD. It did not test fracture prevention.",
+    "CHEMBL1200622": "The kidney transplant study showed no clear difference in hip or spine density.",
+    "CHEMBL1431": "Adding metformin to the same diet and exercise program made no clear difference to hip or spine density over six months."
+  },
+  "program": "Osteoporosis"
+}

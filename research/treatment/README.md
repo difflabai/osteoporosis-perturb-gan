@@ -4,7 +4,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](direct_trials/README.md)
+**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
 
 **We recovered 37 readings, including five for secnidazole.** None of the 14 medicines we could recheck met the gene target twice. [See the 14 pairs](individual_wells/README.md)
 
