@@ -4,6 +4,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](research/treatment/outside_growth/README.md)
+
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](research/treatment/donor_check/FRACTURES.md)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](research/treatment/missing_levels/README.md)
