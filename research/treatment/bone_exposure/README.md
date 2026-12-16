@@ -4,7 +4,7 @@
 
 ## Check in people
 
-We compared current, long-term use of single-ingredient treatments in examined adults aged 50 and older with self-reported hypertension. A valid hip scan was available for 362 of 495 losartan users, 1,020 of 1,328 lisinopril users and 375 of 490 users of other angiotensin receptor blockers (ARBs). The metabolite itself was never measured. All estimates below are losartan minus the comparator in femoral-neck bone mineral density, g/cm².
+We compared current, long-term use of single-ingredient treatments in examined adults aged 50 and older with self-reported hypertension. A valid hip scan was available for 362 of 475 losartan users, 1,020 of 1,295 lisinopril users and 375 of 472 users of other angiotensin receptor blockers (ARBs). The metabolite itself was never measured. All estimates below are losartan minus the comparator in femoral-neck bone mineral density, g/cm².
 
 | Analysis | Versus lisinopril | Versus other ARBs |
 | --- | ---: | ---: |
@@ -15,7 +15,9 @@ We compared current, long-term use of single-ingredient treatments in examined a
 | 2013–14 and 2017–18 only | −0.0007 | −0.0137 |
 | Exclude thiazide users | −0.0111 | −0.0345 |
 | At least three years of reported use | −0.0165 | −0.0181 |
-| Weight for predicted scan availability | −0.0107 | −0.0277 |
+| Weight for predicted scan availability | −0.0139 | −0.0279 |
+
+**Correction, 16 December 2026.** The file reader turned some zero exam weights into tiny positive numbers. Removing those entries reduced the eligible counts by 20, 33 and 18, respectively. The number of measured scans and the main result stayed the same. The last row changed from −0.0107 and −0.0277 because it uses the full eligible groups to predict scan availability. See the [reader check](../survey_exams/REPLAY.md).
 
 Our operational criterion started at **+0.020** with the primary interval above zero. Even the upper end of the primary interval falls short. The estimates change substantially between periods. Only 100 losartan users with scans contributed in the early period, when separation in prescribing patterns was greater. The other-ARB contrast was secondary. Its interval barely excludes zero. Neither result establishes harm.
 

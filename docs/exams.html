@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hip bone density and medicines · DiffLab</title>
+<link rel="icon" href="brand/favicon-32.png"><link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="brand/fonts.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f9fb;color:#1b2b43;font:1.04rem/1.5 var(--dl-font-family-sans,system-ui,sans-serif)}
+a{color:#0a5694;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #bc6a00;outline-offset:4px}
+.wrap{max-width:70rem;margin:auto;padding:0 clamp(1rem,4vw,2.8rem)}
+header{background:#1a2b44;color:#fff;margin:0 0 2rem;padding:1.2rem 0 1.8rem}
+nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.98rem}
+nav a{color:#fff}h1,h2,h3{font-family:var(--dl-font-family-display,system-ui);line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(1.8rem,4.6vw,3.3rem);max-width:29ch;margin:1.6rem 0 .7rem;letter-spacing:-.024em}
+header p{font-size:1.15rem;color:#e4eef8;margin:.6rem 0;max-width:64ch}
+h2{font-size:clamp(1.38rem,3vw,1.96rem);margin:1.4rem 0 .6rem}
+p{max-width:72ch;margin:.65rem 0}
+.intro{display:grid;grid-template-columns:1.28fr 1fr;gap:2.1rem;align-items:start}
+.note{border-left:4px solid #b9710c;background:#fff3d7;padding:.85rem 1rem}
+figure{margin:1.5rem 0;background:white;border:1px solid #c9d5df;border-radius:.6rem;padding:.8rem 1.2rem}
+figcaption h2{margin:.5rem 0}figcaption p{font-size:.99rem;color:#455a72}
+ul{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:1fr 1.34fr .64fr;gap:1rem;align-items:center;border-top:1px solid #dbe3eb;padding:.8rem 0}
+.axis{padding:.5rem 0;font-size:.85rem;color:#42526a;border-top:none}
+.axis>div:nth-child(2){position:relative;display:flex;justify-content:space-between;text-align:center;gap:.4rem}
+.number{text-align:right;font-variant-numeric:tabular-nums}
+small{display:block;font-size:.88rem;color:#465a73}
+.drug span{display:block;font-size:.82rem;font-weight:700;color:#845108}
+.plot{position:relative;height:2.35rem;background:linear-gradient(to right,#f5f8fb 49.85%,#637589 49.85% 50.15%,#f5f8fb 50.15%)}
+.bar,i{position:absolute;top:50%;background:#145c90}
+.bar{height:3px;transform:translateY(-50%)}
+i{width:.88rem;height:.88rem;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+details{border-top:1px solid #c0cddc;padding:.9rem 0}
+summary{font-weight:650;cursor:pointer;color:#124e7d}
+#omitted li{display:inline-block;font-size:.93rem;margin:0 .65rem .45rem 0}
+#omitted h3{font-size:1.04rem;margin-bottom:.6rem}
+footer{padding:1.2rem 0 3.5rem;color:#425269;border-top:1px solid #c0cddc;margin-top:1rem;font-size:.96rem}
+.sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
+:target{scroll-margin:1rem;background:#fff6df}
+@media(max-width:850px){.intro{display:block}figure{padding:1rem}
+.row{grid-template-columns:1fr auto;gap:.65rem}.plot,.axis>div:nth-child(2){grid-column:1/-1;grid-row:2}
+.axis>div:first-child,.axis>div:last-child{display:none}.number,.drug{font-size:.95rem}small{font-size:.82rem}}
+@media(max-width:490px){body{font-size:1rem}header p{font-size:1.05rem}figure{padding:.8rem}.row{display:block}
+.axis>div:nth-child(2){font-size:.78rem}.number{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;text-align:left;flex-wrap:wrap}
+.plot{height:1.75rem;margin:.6rem 0}nav{font-size:.92rem;gap:.5rem}.drug{font-size:1rem}}
+@media print{.row{break-inside:avoid}header{color:black;background:white}header p{color:black}nav{display:none}*{print-color-adjust:exact}}
+</style></head>
+<body><header><div class="wrap"><nav><a href="index.html#medicines">← osteoporosis report</a><a href="trials.html">Randomized trials</a></nav>
+<h1>None of 14 differences held up under all our checks.</h1><p>We found 12 medicines with missing lab results that we could compare in a health survey. Our earlier searches had found neither a separate cell test nor a relevant trial comparison for them.</p></div></header>
+<main class="wrap"><div class="intro"><div><strong>Who took part?</strong><p>US adults aged 50 or older, 2005–10, 2013–14 and 2017–18. Many had no reported osteoporosis diagnosis.</p><p>In our first comparison, 288 people taking esomeprazole had slightly lower hip density than 707 taking omeprazole. The range includes no difference.</p></div>
+<p class="note"><strong>What we can learn</strong><br>We compared people already taking different medicines at one visit. We can’t tell whether a drug changed their health. These results give no reason to start, stop or switch a medicine.</p></div>
+<figure><figcaption><h2>Total hip bone density</h2>
+<p>Each dot is the difference between the two groups after adjustment. The line shows a 95% interval. If the line crosses zero, the data fit no difference too. We subtract the second group’s average from the first.</p></figcaption>
+<div class="row axis" aria-hidden="true"><div>First group vs second</div><div><span>← Lower density</span><b style="position:absolute;left:50%;transform:translateX(-50%)">0</b><span>Higher density →</span></div><div>Difference</div></div>
+<ul><li id="esomeprazole" class="row">
+    <div class="drug"><div><span>First question</span></div><b>Esomeprazole</b> vs omeprazole
+    <small>288 vs 707 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:30.1937%;width:25.2755%" class="bar"></div><i style="left:42.8314%"></i></div>
+    <div class="number"><b>−0.011 g/cm²</b><small><span class="sr">95% interval </span>−0.032 to +0.009</small></div></li><li id="clonazepam" class="row">
+    <div class="drug"><div></div><b>Clonazepam</b> vs alprazolam
+    <small>91 vs 181 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:10.6231%;width:43.2979%" class="bar"></div><i style="left:32.2720%"></i></div>
+    <div class="number"><b>−0.028 g/cm²</b><small><span class="sr">95% interval </span>−0.063 to +0.006</small></div></li><li id="lorazepam" class="row">
+    <div class="drug"><div></div><b>Lorazepam</b> vs alprazolam
+    <small>95 vs 181 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:27.5951%;width:38.6102%" class="bar"></div><i style="left:46.9002%"></i></div>
+    <div class="number"><b>−0.005 g/cm²</b><small><span class="sr">95% interval </span>−0.036 to +0.026</small></div></li><li id="ranitidine" class="row">
+    <div class="drug"><div></div><b>Ranitidine</b> vs famotidine
+    <small>211 vs 81 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:50.7680%;width:36.7089%" class="bar"></div><i style="left:69.1224%"></i></div>
+    <div class="number"><b>+0.031 g/cm²</b><small><span class="sr">95% interval </span>+0.001 to +0.060</small></div></li><li id="glimepiride" class="row">
+    <div class="drug"><div></div><b>Glimepiride</b> vs glipizide
+    <small>137 vs 332 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:19.7924%;width:45.8505%" class="bar"></div><i style="left:42.7177%"></i></div>
+    <div class="number"><b>−0.012 g/cm²</b><small><span class="sr">95% interval </span>−0.048 to +0.025</small></div></li><li id="glyburide" class="row">
+    <div class="drug"><div></div><b>Glyburide</b> vs glipizide
+    <small>138 vs 332 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:42.1513%;width:32.7676%" class="bar"></div><i style="left:58.5351%"></i></div>
+    <div class="number"><b>+0.014 g/cm²</b><small><span class="sr">95% interval </span>−0.013 to +0.040</small></div></li><li id="benazepril" class="row">
+    <div class="drug"><div></div><b>Benazepril</b> vs lisinopril
+    <small>98 vs 1080 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:20.0909%;width:37.0048%" class="bar"></div><i style="left:38.5933%"></i></div>
+    <div class="number"><b>−0.018 g/cm²</b><small><span class="sr">95% interval </span>−0.048 to +0.011</small></div></li><li id="ramipril" class="row">
+    <div class="drug"><div></div><b>Ramipril</b> vs lisinopril
+    <small>95 vs 1080 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:17.1707%;width:42.0293%" class="bar"></div><i style="left:38.1853%"></i></div>
+    <div class="number"><b>−0.019 g/cm²</b><small><span class="sr">95% interval </span>−0.053 to +0.015</small></div></li><li id="celecoxib" class="row">
+    <div class="drug"><div></div><b>Celecoxib</b> vs naproxen
+    <small>102 vs 80 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:35.1346%;width:45.0904%" class="bar"></div><i style="left:57.6798%"></i></div>
+    <div class="number"><b>+0.012 g/cm²</b><small><span class="sr">95% interval </span>−0.024 to +0.048</small></div></li><li id="lansoprazole" class="row">
+    <div class="drug"><div></div><b>Lansoprazole</b> vs omeprazole
+    <small>134 vs 707 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:19.1360%;width:35.2150%" class="bar"></div><i style="left:36.7435%"></i></div>
+    <div class="number"><b>−0.021 g/cm²</b><small><span class="sr">95% interval </span>−0.049 to +0.007</small></div></li><li id="pantoprazole" class="row">
+    <div class="drug"><div></div><b>Pantoprazole</b> vs omeprazole
+    <small>191 vs 707 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:36.3221%;width:26.0165%" class="bar"></div><i style="left:49.3303%"></i></div>
+    <div class="number"><b>−0.001 g/cm²</b><small><span class="sr">95% interval </span>−0.022 to +0.020</small></div></li><li id="rabeprazole" class="row">
+    <div class="drug"><div></div><b>Rabeprazole</b> vs omeprazole
+    <small>51 vs 707 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:49.1723%;width:42.2219%" class="bar"></div><i style="left:70.2832%"></i></div>
+    <div class="number"><b>+0.032 g/cm²</b><small><span class="sr">95% interval </span>−0.001 to +0.066</small></div></li><li id="paroxetine" class="row">
+    <div class="drug"><div></div><b>Paroxetine</b> vs sertraline
+    <small>99 vs 216 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:50.4967%;width:31.9069%" class="bar"></div><i style="left:66.4502%"></i></div>
+    <div class="number"><b>+0.026 g/cm²</b><small><span class="sr">95% interval </span>+0.001 to +0.052</small></div></li><li id="losartan" class="row">
+    <div class="drug"><div></div><b>Losartan</b> vs valsartan
+    <small>389 vs 218 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:15.0693%;width:29.7430%" class="bar"></div><i style="left:29.9408%"></i></div>
+    <div class="number"><b>−0.032 g/cm²</b><small><span class="sr">95% interval </span>−0.056 to −0.008</small></div></li></ul>
+</figure>
+<h2>What would settle it?</h2><p>Losartan users had lower hip density than valsartan users. The difference fell short after allowing for 18 comparisons. We can’t tell whether it was due to treatment or to earlier differences between the groups.</p><p><strong>Look for repeat hip scans and fractures after people start treatment. The scans here show density at a single visit.</strong></p>
+<details id="omitted"><summary>Why we left out 4 of 18 comparisons</summary>
+<p>We only report the first reason each pair failed our checks. A missing comparison says nothing about which medicine is better.</p><h3>Fewer than 50 users in one group</h3><ul><li id="telmisartan"><b>Telmisartan</b> vs valsartan</li><li id="raloxifene"><b>Raloxifene</b> vs alendronate</li></ul><h3>Too few similar people after weighting</h3><ul><li id="felodipine"><b>Felodipine</b> vs amlodipine</li><li id="rosiglitazone"><b>Rosiglitazone</b> vs pioglitazone</li></ul></details>
+<details id="method"><summary>How we compared people</summary>
+<p>We used US health exam surveys. People reported a prescription in the last month and at least 180 days of use. We compared medicines used for similar reasons. We rarely know why an individual took one.</p>
+<p>We gave more weight to people with similar ages, health histories and other measured characteristics. Some people appear in more than one comparison. Access to care, other illnesses and who stayed on treatment could still explain a difference.</p>
+<p>The intervals describe each comparison separately. For follow-up we allowed for all 18 planned comparisons and required the direction to hold across survey periods, at least a year of use, another measure and assumptions about missing results. No pair met our rule for further study.</p>
+<p>These exams can’t replace the gene and cell tests in our drug search. The lab counts stay the same.</p></details>
+<footer><p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/survey_exams/README.md">Research notes</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/survey_exams/PLAN.md">Plan</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/survey_exams/sources.csv">CDC survey files</a> · <a href="exams.csv" download>All comparisons (CSV)</a></p>
+<a href="index.html#medicines">Look up a medicine</a></footer></main></body></html>

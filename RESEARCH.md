@@ -95,6 +95,8 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ## Earlier results
 
+**We found a way to compare 12 more medicines in people.** We checked hip scans. No difference held up under all our checks, and a single scan can’t tell us whether a drug prevented fractures. [See the comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](research/treatment/survey_exams/README.md)
+
 These earlier analyses used different outcomes and candidate sets. Their results did not determine the order of medicines in the current search.
 
 ### In the lab
