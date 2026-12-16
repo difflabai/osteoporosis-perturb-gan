@@ -4,11 +4,9 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
+**We found one trimebutine reading in range.** It missed the target. A lower reading alone can’t make that pair pass. [What we learned from blood studies](plasma_review/README.md)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
-
-We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](available_peaks/README.md)
 
 ## Why we’d set azacitidine aside
 
@@ -46,7 +44,11 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](paired_cells/README.md)
 
-**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
+We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](available_peaks/README.md)
+
+**We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
+
+**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
 **Could a better estimate change the result?** Acalabrutinib is the only one of 82 additional comparisons that could meet the gene target at two levels. We still need matching growth data. [What binding could explain](media_limits/README.md)
 
