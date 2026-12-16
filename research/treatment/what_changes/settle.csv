@@ -1,0 +1,34 @@
+scope,allow_up_to,distinct_medicines,gene_readings,comparisons_covered,total_theoretically_coverable,comparisons_considered,with_prior_growth,without_growth_plan,selected,keys
+all,0,0,0,0,27,528,0,0,,
+all,1,1,2,3,27,528,0,1,vemurafenib,CHEMBL1229517
+all,2,2,4,5,27,528,0,2,sunitinib|tivozanib,CHEMBL1289494|CHEMBL535
+all,3,3,6,8,27,528,0,3,sunitinib|tivozanib|vemurafenib,CHEMBL1229517|CHEMBL1289494|CHEMBL535
+all,4,3,6,8,27,528,0,3,sunitinib|tivozanib|vemurafenib,CHEMBL1229517|CHEMBL1289494|CHEMBL535
+all,5,5,10,11,27,528,0,5,osimertinib|phentolamine|sunitinib|tivozanib|vemurafenib,CHEMBL1229517|CHEMBL1289494|CHEMBL3353410|CHEMBL535|CHEMBL597
+all,6,6,12,12,27,528,0,6,butorphanol|osimertinib|phentolamine|telmisartan|tivozanib|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL1289494|CHEMBL3353410|CHEMBL33986|CHEMBL597
+all,7,7,14,15,27,528,0,7,butorphanol|osimertinib|phentolamine|sunitinib|telmisartan|tivozanib|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL1289494|CHEMBL3353410|CHEMBL33986|CHEMBL535|CHEMBL597
+all,8,8,16,16,27,528,0,8,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|telmisartan|tivozanib|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL1289494|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL576982|CHEMBL597
+all,9,9,18,19,27,528,0,9,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|sunitinib|telmisartan|tivozanib|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL1289494|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL535|CHEMBL576982|CHEMBL597
+all,10,9,18,19,27,528,0,9,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|sunitinib|telmisartan|tivozanib|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL1289494|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL535|CHEMBL576982|CHEMBL597
+involving ParticleGAN,0,0,0,0,4,63,0,0,,
+involving ParticleGAN,1,1,2,1,4,63,0,1,vemurafenib,CHEMBL1229517
+involving ParticleGAN,2,1,2,1,4,63,0,1,vemurafenib,CHEMBL1229517
+involving ParticleGAN,3,3,6,2,4,63,0,3,osimertinib|phentolamine|vemurafenib,CHEMBL1229517|CHEMBL3353410|CHEMBL597
+involving ParticleGAN,4,3,6,2,4,63,0,3,osimertinib|phentolamine|vemurafenib,CHEMBL1229517|CHEMBL3353410|CHEMBL597
+involving ParticleGAN,5,5,10,3,4,63,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+involving ParticleGAN,6,5,10,3,4,63,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+involving ParticleGAN,7,7,14,4,4,63,0,7,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL576982|CHEMBL597
+involving ParticleGAN,8,7,14,4,4,63,0,7,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL576982|CHEMBL597
+involving ParticleGAN,9,7,14,4,4,63,0,7,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL576982|CHEMBL597
+involving ParticleGAN,10,7,14,4,4,63,0,7,butorphanol|osimertinib|phentolamine|pimavanserin|quizartinib|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL2111101|CHEMBL3353410|CHEMBL33986|CHEMBL576982|CHEMBL597
+final runs against controls,0,0,0,0,3,54,0,0,,
+final runs against controls,1,1,2,1,3,54,0,1,vemurafenib,CHEMBL1229517
+final runs against controls,2,1,2,1,3,54,0,1,vemurafenib,CHEMBL1229517
+final runs against controls,3,3,6,2,3,54,0,3,osimertinib|phentolamine|vemurafenib,CHEMBL1229517|CHEMBL3353410|CHEMBL597
+final runs against controls,4,3,6,2,3,54,0,3,osimertinib|phentolamine|vemurafenib,CHEMBL1229517|CHEMBL3353410|CHEMBL597
+final runs against controls,5,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+final runs against controls,6,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+final runs against controls,7,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+final runs against controls,8,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+final runs against controls,9,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597
+final runs against controls,10,5,10,3,3,54,0,5,butorphanol|osimertinib|phentolamine|telmisartan|vemurafenib,CHEMBL1017|CHEMBL1229517|CHEMBL3353410|CHEMBL33986|CHEMBL597

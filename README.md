@@ -4,11 +4,20 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](research/treatment/what_changes/README.md)
+
 **Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](research/treatment/outside_growth/README.md)
 
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](research/treatment/donor_check/FRACTURES.md)
 
-**Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](research/treatment/missing_levels/README.md)
+**Could more data show that ParticleGAN chose better medicines?** Using measured cells instead of generated ones gave exactly the same ten picks in both runs. Across all 186 medicines, measurements from other cells predicted the gene changes better. [Compare all rankings](research/treatment/what_changes/MODELS.md)
+
+<details>
+<summary>Earlier plans for missing readings</summary>
+
+**Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. Our earlier plan found 12 medicines where we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](research/treatment/missing_levels/README.md)
+
+</details>
 
 **We could follow three pairs of medicines through a second year.** No group showed a clear advantage for fracture records. Ten more pairs had enough people but too few events to compare. [Follow-up results](https://difflabai.github.io/osteoporosis-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](research/treatment/daily_function/README.md)
 
