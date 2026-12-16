@@ -2,6 +2,7 @@
 
 import itertools
 import json
+from statistics import median
 
 from charts import ACCENT, BLUE, HERE, INK, MUTED, PALE, Chart, box, read, text
 
@@ -114,6 +115,46 @@ def airway():
 
 
 def bone():
+    source="growth_panels/same_lines.csv"
+    measured=read(source)
+    if (len(measured)!=31 or len({v["row_name"]for v in measured})!=31
+        or len({v["cell"]for v in measured})!=31 or any(float(v["dose"])!=10 for v in measured)):
+        raise ValueError("Review common cells and azacitidine concentration")
+    groups=[("PRISM repeat","MTS010",8,99),("First PRISM run","HTS002",29,31),
+            ("NCI screen","M_PTC",31,31)]
+    rows=[]
+    def at(p):return 182+2.57*p
+    marks=[
+        text(at(80),107,"80% minimum",size=17,weight=700,anchor="middle",fill=ACCENT),
+    ]
+    for i,(label,column,warn,rounded) in enumerate(groups):
+        sample=[float(r[column]) for r in measured]
+        below=sum(n<80 for n in sample)
+        value=median(sample)
+        if (below,round(value))!=(warn,rounded):raise ValueError("Review azacitidine evidence")
+        rows.append((label,f"{value:.1f}%",f"{below} of 31"))
+        y=144+i*53
+        color=TEAL if value>=80 else ACCENT
+        marks.extend([
+          text(24,y+6,label,size=19,weight=600),
+          box(at(0),y-10,at(100)-at(0),20,PALE,4),
+          box(at(0),y-10,at(value)-at(0),20,color,3),
+          text(516,y+7,f"{value:.0f}%",size=22,anchor="end",weight=700,fill=color)
+        ])
+    marks.extend([
+        line(at(80),116,at(80),271,INK,2,"4 4"),
+        line(24,285,516,285),
+        text(24,314,"Each bar shows the median across 31 cell lines.",size=18,fill=MUTED),
+        text(24,338,"Below 80%, the gene result is harder to interpret.",size=18,fill=MUTED)
+    ])
+    return Chart(
+        "Two tests raised a growth warning",
+        "Azacitidine at 10 µM · signal vs untreated cells",
+        ("Test","Median vs control","Cell lines below 80%"),rows,marks,359,source
+    )
+
+
+def bone_rna():
     source = "repurpose/series.csv.gz"
     chosen = ["decitabine", "azacitidine"]
     data = {k: [] for k in chosen}

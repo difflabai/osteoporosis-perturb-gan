@@ -2,15 +2,15 @@
 
 ## Drug search
 
-### No. One lab result needs a closer look.
+### No. The growth tests disagreed.
 
-**Azacitidine** met both checks only when we used a brief blood peak from one study. We found no evidence here that it prevents broken bones.
+**Azacitidine** looked promising once. Two other tests found much less cell growth at the same drug level. We’d set it aside. We found no evidence here that it prevents fractures.
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
 Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
 
-[Three more drugs fell short](research/treatment/exposure_gaps/README.md) after we checked blood levels. [Could drug binding explain the gaps?](research/treatment/media_limits/README.md)
+**We found two levels to test for 3 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -19,17 +19,17 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 ## Next experiment
 
-### Why the timing matters
+### Why we’d set azacitidine aside
 
-The lab checked gene activity after **24 hours**. In the study that cleared both checks, the average time at the higher lab level could have been **at most about 35 minutes**. Azacitidine can also [lower blood cell counts](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
+ParticleGAN picked it twice. The drug changed gene activity in leukemia cells, but slowing cell growth can also change gene activity. We compared **31 cancer cell lines** by name across three tests.
 
-**What’s worth testing next?** Could a brief exposure slow bone breakdown without interfering with new bone formation?
+**At the same drug level, two tests gave just 31% of the untreated signal.** The test we originally used gave 99%. In another study, the type of leukemia cell we used for the gene test gave 66% at a nearby level.
 
-ParticleGAN picked azacitidine twice. The gene changes came from leukemia cells. Each level had just one reading. The separate growth check used cancer cells. In the first search, gemcitabine was the only medicine that changed gene activity enough at both levels. It slowed growth too much.
+The original result also depended on a brief peak in one blood study. The higher level could have lasted **at most about 35 minutes** on average. The gene test ran for **24 hours**, with one reading at each level. Azacitidine can [lower blood cell counts](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
 
-![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](docs/search.svg)
+![At the same azacitidine level, median signals were 99% of control in the PRISM repeat, 31% in the first run and 31% in the NCI screen.](docs/search.svg)
 
-[Study comparison](research/treatment/coverage/README.md) · [Original measurements](research/treatment/repurpose/assays.csv)
+[Compare the growth tests](research/treatment/growth_panels/README.md) · [Blood studies](research/treatment/coverage/README.md) · [Original gene chart](docs/gene-levels.svg)
 
 ## Model test
 

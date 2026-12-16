@@ -1,18 +1,20 @@
 # Did we find a drug worth trying for osteoporosis?
 
-**No. One lab result needs a closer look.** **Azacitidine** met both checks only when we used a brief blood peak from one study. We found no evidence here that it prevents broken bones.
+**No. The growth tests disagreed.** **Azacitidine** looked promising once. Two other tests found much less cell growth at the same drug level. We’d set it aside. We found no evidence here that it prevents fractures.
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
 Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](direct_trials/README.md)
 
-Blood studies let us check avanafil, doxapram and nalbuphine. All three fell short on gene activity. Only doxapram had repeat samples at both levels. [What changed](exposure_gaps/README.md)
+**We can plan gene tests for 3 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](growth_panels/README.md) · [Blood levels](exposure_gaps/README.md)
 
-## What’s worth testing next in the lab?
+## Why we’d set azacitidine aside
 
-In the study that met both checks, the average time at the higher lab level could be **at most about 35 minutes**. The lab measured gene activity after **24 hours**. Could a brief exposure slow bone breakdown without harming the cells that build bone? See the [study comparison](coverage/README.md) and [blood cell risks](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
+Across 31 cancer cell lines matched by name, the original growth check gave **99%** of the untreated signal. The first run and a separate study each gave **31%** at the same drug level. Slowing growth can also change gene activity. [See the comparison](growth_panels/README.md)
 
-Measure how much bone healthy cells remove and how much new bone forms. A change in gene activity alone cannot answer either question.
+![At the same azacitidine level, median signals were 99% of control in the PRISM repeat, 31% in the first run and 31% in the NCI screen.](../../docs/search.svg)
+
+The higher level could have lasted at most about 35 minutes on average in [one blood study](coverage/README.md). The lab checked gene activity after 24 hours. Azacitidine can [lower blood cell counts](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3495a71a-cc04-4776-851f-f185956f32af).
 
 [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [View the report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Data and methods](repurpose/README.md)
 
@@ -26,7 +28,6 @@ In the first search, 70 of 71 medicines fell short on gene activity. One passed 
 
 [See the separate lab comparison](repurpose/README.md#exposure-and-harm)
 
-![In one THP1 cell series, decitabine first crossed the 0.076 RNA cutoff at 0.37 µM and azacitidine at 3.33 µM. Both passed at 10 µM.](../../docs/search.svg)
 
 </details>
 

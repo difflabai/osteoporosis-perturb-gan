@@ -1,0 +1,330 @@
+key,name,lab,gap,screens,current_plan,warnings_near_plan,earlier_checks,if_binding_changed,new_high_uM,new_low_uM,new_panel,also_covered_by,intervening_misses,within_half_peak,other_study_or_parent_review,other_runs
+CHEMBL3707348,acalabrutinib,Too little data,single,legacy|HTS384,,,,partial coverage,,,,,,,,0
+CHEMBL112,acetaminophen,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL20,acetazolamide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL184,acyclovir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1265,adapalene,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL477,adenosine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1173655,afatinib,Too little data,lower,legacy|HTS384|CTRP,partial coverage,,,,,,,,,,,1
+CHEMBL1483,albendazole,Fell short,,legacy,,,growth warning,,,,,,,,,0
+CHEMBL1738797,alectinib,Too little data,lower,legacy|HTS384,partial coverage,,,,,,,,,,,1
+CHEMBL2396661,alpelisib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL270190,alvimopan,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL660,amantadine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1111,ambrisentan,Too little data,single,,,,,,,,,,,,,0
+CHEMBL945,amiloride,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1046,aminocaproic acid,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL601,aminolevulinic acid,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL1113,amoxapine,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL760,anagrelide,Too little data,lower,,no other readings,,,,,,,,,,,1
+CHEMBL231779,apixaban,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL53,apomorphine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL514800,apremilast,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1112,aripiprazole,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1201192,armodafinil,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL24,atenolol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1963681,avanafil,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1489,azacitidine,Depends on the study,,legacy|CTRP,,,disagreement|growth warning,growth warning,,,,,,,,1
+CHEMBL2105759,baricitinib,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL408513,belinostat,Fell short,,legacy|HTS384|CTRP,,,growth warning,,,,,,,,,1
+CHEMBL838,benazepril,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1201758,bepotastine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1023,bexarotene,Too little data,lower,CTRP,,,,,,,,,,,,1
+CHEMBL264374,bezafibrate,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL409,bicalutamide,Too little data,single,,,,,,,,,,,,,0
+CHEMBL645,bisoprolol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL325041,bortezomib,Too little data,single,legacy|HTS384|CTRP,growth warning,CTRP|HTS384|legacy,,,,,,,,,,1
+CHEMBL957,bosentan,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL288441,bosutinib,Too little data,single,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL2105760,brexpiprazole,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1072,bumetanide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1098,bupivacaine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL894,bupropion,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL49,buspirone,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL33986,butorphanol,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL2105717,cabozantinib,Too little data,lower,legacy|HTS384|CTRP,partial coverage,,,,,,,,,,,0
+CHEMBL113,caffeine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL2325741,capivasertib,Too little data,single,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL294199,capsaicin,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL108,carbamazepine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1201780,carglumic acid,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL2028019,cariprazine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL118,celecoxib,Too little data,single,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL515,chlorambucil,Too little data,lower,legacy|HTS384|CTRP,partial coverage,,,,,,,,,,,0
+CHEMBL505,chlorpheniramine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL205596,cholic acid,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL799,cilostazol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL30,cimetidine,Fell short,,legacy|CTRP,,,partial coverage,,,,,,,,,0
+CHEMBL8,ciprofloxacin,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL549,citalopram,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1619,cladribine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL452,clonazepam,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL134,clonidine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL42,clozapine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL2146883,cobimetinib,Too little data,single,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL107,colchicine,Too little data,lower,legacy,,,,,0.00062502875801513,6.2502875801513e-05,legacy,,0,1,,0
+CHEMBL601719,crizotinib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL669,cyclobenzaprine,Too little data,single,legacy,,,,,,,,,,,,0
+CHEMBL88,cyclophosphamide anhydrous,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL803,cytarabine,Fell short,,CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL539697,dabigatran etexilate,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL2028663,dabrafenib,Too little data,lower,legacy|HTS384|CTRP,partial coverage,,,,,,,,,,,1
+CHEMBL1043,dapsone,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL1346,darifenacin,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1323,darunavir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1201129,decitabine,Fell short,,CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL550348,deferasirox,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL70927,deferiprone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL406393,deoxycholic acid,Too little data,single,legacy,,,,,,,,,,,,0
+CHEMBL893,dicloxacillin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL932,dipyridamole,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL92,docetaxel anhydrous,Fell short,,legacy|HTS384,,,growth warning,,,,,,,,,1
+CHEMBL502,donepezil,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL59,dopamine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1754,doxapram,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL707,doxazosin,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL184412,dronedarone,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1108,droperidol,Too little data,single,legacy,,,,,,,,,,,,0
+CHEMBL3039502,duvelisib,Fell short,,legacy|HTS384,,,partial coverage,partial coverage,,,,,,,,0
+CHEMBL290916,edaravone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL223228,efavirenz,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL830,eflornithine,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL885,emtricitabine,Fell short,,legacy,,,no other readings,,,,,,,,,0
+CHEMBL578,enalapril,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1082407,enzalutamide,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL679,epinephrine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL553,erlotinib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL532,erythromycin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1200688,erythromycin ethylsuccinate,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL768,esmolol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL456,ethacrynic acid,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL622,etodolac,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL308954,etravirine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL42710,eugenol,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1908360,everolimus,Too little data,single,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL880,famciclovir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL902,famotidine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1164729,febuxostat,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1287853,fedratinib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL1094,felbamate,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1480,felodipine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL914,fexofenadine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL314854,fingolimod,Too little data,blood,legacy|CTRP,,,,,,,,,,,,0
+CHEMBL1493,flavoxate,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL106,fluconazole,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL726,fluphenazine,Too little data,lower,legacy,,,,,,,,,,,,0
+CHEMBL806,flutamide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1473,fluticasone propionate,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL814,fluvoxamine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1308,fomepizole,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL35,furosemide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL940,gabapentin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL31,gatifloxacin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL592445,gedatolisib,Fell short,,legacy|HTS384,,,growth warning,,,,,,,,,0
+CHEMBL939,gefitinib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL888,gemcitabine,Fell short,,CTRP,,,growth warning,,,,,,,,,0
+CHEMBL427216,gliclazide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1073,glipizide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL472,glyburide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1201335,glycopyrronium,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL54,haloperidol,Too little data,lower,legacy,,,,,,,,,,,,0
+CHEMBL90,histamine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1535,hydroxychloroquine,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL467,hydroxyurea,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL1873475,ibrutinib,Too little data,lower,legacy|CTRP,partial coverage,earlier PRISM,,,,,,,,,,1
+CHEMBL533,ibutilide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL2216870,idelalisib,Fell short,,legacy|HTS384|CTRP,,,growth warning,,,,,,,,,1
+CHEMBL1024,ifosfamide,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL941,imatinib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL11,imipramine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL406,indapamide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL6,indomethacin,Too little data,single,legacy,,,,,,,,,,,,0
+CHEMBL1513,irbesartan,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL64,isoniazid,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1311,isosorbide mononitrate,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1648,isradipine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL2010601,ivacaftor,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL2141296,ixazomib,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,0
+CHEMBL571,ketoprofen,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL534,ketotifen,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL429,labetalol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL58323,lacosamide,Too little data,single,,,,,,,,,,,,,0
+CHEMBL141,lamivudine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL741,lamotrigine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL554,lapatinib,Fell short,,legacy|HTS384|CTRP,,,partial coverage,,,,,,,,,1
+CHEMBL960,leflunomide,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL848,lenalidomide,Fell short,,legacy|HTS384,,,both levels covered,,,,,,,,,0
+CHEMBL1289601,lenvatinib,Too little data,single,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL1241951,letermovir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1444,letrozole,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL1286,levetiracetam,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1624,levothyroxine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL79,lidocaine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL126,linezolid,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1201266,lodoxamide,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL17860,lofexidine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL354541,lomitapide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL298734,lonafarnib,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL841,loperamide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL580,lorazepam,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL191,losartan,Too little data,single,,,,,,,,,,,,,0
+CHEMBL2105689,luliconazole,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1237021,lurasidone,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL2103873,macitentan,Too little data,uncertain,,,,,,,,,,,,,0
+CHEMBL515408,maribavir,Too little data,single,,,,,,,,,,,,,0
+CHEMBL518924,mavorixafor,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL685,mebendazole,Too little data,lower,legacy,no other readings,,,,,,,,,,,0
+CHEMBL1623,meclizine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL416956,mefloquine,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL45,melatonin,Too little data,lower,legacy,,,,,,,,,,,,0
+CHEMBL1087,mepivacaine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1431,metformin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1515,methimazole,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL416,methoxsalen,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL459,methyldopa,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL86,metoclopramide,Too little data,single,,,,,,,,,,,,,0
+CHEMBL878,metolazone,Too little data,single,,,,,,,,,,,,,0
+CHEMBL13,metoprolol,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1201212,midodrine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL608533,midostaurin,Too little data,uncertain,legacy,,,,,,,,,,,,0
+CHEMBL1029,miglustat,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL259209,milnacipran,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL189,milrinone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL802,minoxidil,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL507361,mirdametinib,Too little data,lower,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL654,mirtazapine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL58,mitoxantrone,Fell short,,legacy|HTS384,,,growth warning,,,,,,,,,0
+CHEMBL86304,moclobemide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL460,molindone,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL32,moxifloxacin,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1456,mycophenolate mofetil,Fell short,,legacy,,,growth warning,,,,,,,,,0
+CHEMBL866,mycophenolic acid,Fell short,,legacy,,,growth warning,,,,,,,,,0
+CHEMBL626,naftifine,Too little data,uncertain,,,,,,,,,,,,,0
+CHEMBL895,nalbuphine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL761,naphazoline,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL154,naproxen,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL783,nateglinide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL623,nefazodone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1201112,nelarabine,Fell short,,legacy|HTS384|CTRP,,,partial coverage,,,,,,,,,0
+CHEMBL1021,nepafenac,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL573,niacin,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL1140,niacinamide,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL3,nicotine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL255863,nilotinib,Too little data,single,legacy|HTS384|CTRP,,,,,0.016,0.0041,CTRP,,1,0,,0
+CHEMBL1428,nimodipine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL502835,nintedanib,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,0
+CHEMBL1770916,nirogacestat,Too little data,lower,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL521686,olaparib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL1200692,olmesartan medoxomil,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1503,omeprazole,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL175247,orlistat,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL900,orphenadrine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL3353410,osimertinib,Too little data,lower,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL1231,oxybutynin,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL189963,palbociclib,Too little data,single,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL1200622,paricalcitol,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL490,paroxetine,Too little data,single,legacy,,,,,,,,,,,,0
+CHEMBL477772,pazopanib,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,1
+CHEMBL1540,penciclovir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL29,penicillin g,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL615,penicillin v,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL628,pentoxifylline,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1574,phentermine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL597,phentolamine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1215,phenylephrine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL550,pilocarpine,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL2111101,pimavanserin,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1423,pimozide,Too little data,lower,legacy,,,,,,,,,,,,0
+CHEMBL500,pindolol,Too little data,single,,,,,,,,,,,,,0
+CHEMBL595,pioglitazone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1256391,pirfenidone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL61,podofilox,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL43452,pomalidomide,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL1171837,ponatinib,Too little data,lower,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL1201746,pralatrexate,Fell short,,legacy|HTS384,,,growth warning,,,,,,,,,1
+CHEMBL301265,pramipexole,Too little data,single,,,,,,,,,,,,,0
+CHEMBL2,prazosin,Too little data,lower,legacy,no other readings,,,,,,,,,,,0
+CHEMBL227875,pretomanid,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL897,probenecid,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL640,procainamide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL668,protriptyline,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL511,pyrilamine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1592,quinapril,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1294,quinidine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL576982,quizartinib,Too little data,lower,legacy|HTS384|CTRP,partial coverage,,,,,,,,,,,0
+CHEMBL1219,rabeprazole,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL81,raloxifene,Too little data,lower,legacy|HTS384,,,,,,,,,,,,0
+CHEMBL254316,raltegravir,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1168,ramipril,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1790041,ranitidine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL1404,ranolazine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL887,rasagiline,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1946170,regorafenib,Too little data,lower,legacy|HTS384|CTRP,both levels covered,,,,,,,,,,,1
+CHEMBL1272,repaglinide,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL175691,rilpivirine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL959,rimantadine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL2178422,rimegepant,Too little data,single,,,,,,,,,,,,,0
+CHEMBL2107834,riociguat,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL85,risperidone,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL905,rizatriptan,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL193240,roflumilast,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL121,rosiglitazone,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1303,rotigotine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL91397,rupatadine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1789941,ruxolitinib,Too little data,close,legacy|HTS384|CTRP,,,,,0.032,0.016,CTRP,,0,0,,1
+CHEMBL396778,safinamide,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL498847,secnidazole,Too little data,single,,no other readings,,,,,,,,,,,0
+CHEMBL1614701,selumetinib,Too little data,single,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL192,sildenafil,Fell short,,legacy|CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL1682,sorbitol,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL128,sumatriptan,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL535,sunitinib,Too little data,lower,legacy|HTS384|CTRP,both levels covered,earlier PRISM,,,,,,,,,,1
+CHEMBL1083659,suvorexant,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL779,tadalafil,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL3137320,talazoparib,Too little data,single,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL83,tamoxifen,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,0
+CHEMBL836,tamsulosin,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1657,tazarotene,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1017,telmisartan,Too little data,lower,legacy,,,,,,,,,,,,0
+CHEMBL967,temazepam,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL810,temozolomide,Fell short,,legacy|HTS384|CTRP,,,both levels covered,,,,,,,,,0
+CHEMBL3402762,tepotinib,Fell short,,legacy|HTS384,,,partial coverage,,,,,,,,,0
+CHEMBL822,terbinafine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL698,tetracaine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL468,thalidomide,Fell short,,legacy|HTS384|CTRP,,,partial coverage,,,,,,,,,0
+CHEMBL727,thioguanine,Too little data,blood,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL479,thioridazine,Fell short,,legacy,,,partial coverage,,,,,,,,,0
+CHEMBL1027,tiagabine,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL1200438,tioconazole,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL571546,tirbanibulin,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,0
+CHEMBL916,tirofiban,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1289494,tivozanib,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL1079,tizanidine,Too little data,single,,,,,,,,,,,,,0
+CHEMBL83668,tolnaftate,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL344159,tolvaptan,Too little data,single,,,,,,,,,,,,,0
+CHEMBL3348923,tovorafenib,Fell short,,legacy|HTS384|CTRP,,,partial coverage,,,,,,,,,0
+CHEMBL2103875,trametinib,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL621,trazodone,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1086440,triclabendazole,Too little data,lower,,no other readings,,,,,,,,,,,0
+CHEMBL849,triclosan,Too little data,blood,legacy,,,,,,,,,,,,0
+CHEMBL190044,trimebutine,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1201256,trimethobenzamide,Too little data,uncertain,,,,,,,,,,,,,0
+CHEMBL22,trimethoprim,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL1187833,umeclidinium,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL109,valproic acid,Fell short,,legacy,,,both levels covered,,,,,,,,,0
+CHEMBL1096885,valrubicin,Too little data,blood,,,,,,,,,,,,,0
+CHEMBL1069,valsartan,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL24828,vandetanib,Too little data,close,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL1520,vardenafil,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1229517,vemurafenib,Too little data,single,legacy|HTS384|CTRP,,,,,,,,,,,different blood estimates,1
+CHEMBL3137309,venetoclax,Too little data,lower,legacy|HTS384|CTRP,,,,,,,,,,,,1
+CHEMBL637,venlafaxine,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL439849,vilazodone,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL473417,vismodegib,Too little data,uncertain,legacy|HTS384,,,,,,,,,,,,1
+CHEMBL638,voriconazole,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL98,vorinostat,Fell short,,legacy|HTS384|CTRP,,,disagreement,,,,,,,,,1
+CHEMBL2104993,vortioxetine,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL603,zafirlukast,Too little data,lower,,,,,,,,,,,,,0
+CHEMBL1521,zaleplon,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL911,zolpidem,Fell short,,,,,no other readings,,,,,,,,,0
+CHEMBL750,zonisamide,Fell short,,,,,no other readings,,,,,,,,,0
