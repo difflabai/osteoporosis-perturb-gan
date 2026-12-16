@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
+**115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
 **Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](#paired-checks)
 
@@ -52,6 +52,8 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
 **Can we use a six-hour test to fill a gap?** All three early signals fell short at 24 hours. The early test missed the one later signal. [Compare the same drug levels](#time-check)
 
