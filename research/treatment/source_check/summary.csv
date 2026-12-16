@@ -1,0 +1,13 @@
+name,key,result,flagged,old_low_uM,first_pair_uM,group_summaries,always_pair,sometimes_pair,never_pair,two_plates_at_low,possible_passes,wells_possible_passes,result_in_groups,sensitivity_only,including_sensitivity
+pomalidomide,CHEMBL43452,Fell short,1,90.64,0.02849,2,2,0,0,1,,,pair across studies,,pair across studies
+cladribine,CHEMBL1619,Fell short,1,0.08560000000000001,0.02849,1,1,0,0,1,,,pair across studies,CL1,pair across studies
+enalapril,CHEMBL578,Fell short,1,0.18000000000000002,0.123457,6,2,0,4,2,,,depends on study or binding,,depends on study or binding
+amiloride,CHEMBL945,Fell short,1,77.748,0.02849,3,1,0,2,1,,,depends on study or binding,AM20,depends on study or binding
+azacitidine,CHEMBL1489,Depends on the study,1,2.702625231872961,0.12,8,8,0,0,8,AZ1|AZ3,,pair across studies,AZ5,pair across studies
+ibutilide,CHEMBL533,Fell short,1,0.144,0.123457,2,0,0,2,0,,,no pair in checked studies,IB3,no pair in checked studies
+levetiracetam,CHEMBL1286,Fell short,1,258.4,0.0854701,5,5,0,0,5,,,pair across studies,,pair across studies
+risperidone,CHEMBL85,Fell short,1,0.198,0.02849,2,0,0,2,0,,,no pair in checked studies,,no pair in checked studies
+acyclovir,CHEMBL184,Fell short,1,18.869999999999997,0.02849,8,8,0,0,8,,,pair across studies,,pair across studies
+lidocaine,CHEMBL79,Fell short,1,4.5,0.02849,3,3,0,0,3,,,pair across studies,,pair across studies
+pilocarpine,CHEMBL550,Fell short,0,0.19699999999999998,0.0411523,4,4,0,0,4,,,pair across studies,,pair across studies
+amoxapine,CHEMBL1113,Fell short,1,0.4570000000000001,0.123457,1,0,0,1,0,,,no pair in checked studies,,no pair in checked studies
