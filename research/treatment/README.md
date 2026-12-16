@@ -54,6 +54,8 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Did the individual plates agree?** At their originally chosen levels, 114 medicines missed the gene target on repeated plates, 45 lacked repeats, one showed a repeatable gene change with a growth warning and one had mixed readings. This time we recalculated the gene change on each plate. [Compare the readings](individual_wells/README.md)
 
+**Can we use the rejected measurements?** We checked 78 samples the lab had flagged. Including them would let us compare three more medicines. None would meet the gene target twice. [Check the evidence](flagged_samples/README.md)
+
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
 </details>
