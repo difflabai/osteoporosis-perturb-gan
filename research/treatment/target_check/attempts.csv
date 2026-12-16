@@ -1,0 +1,29 @@
+seed,method,fold,drugs,proposals,distinct,flat,best_mse,keep,failure,search
+22,Initial,0-2,113,64,64,35,0.0034418572855294703,24,,all
+22,Target Gaussian,3,37,24,24,0,0.0044840452909290099,4,,all
+22,Target Gaussian,4,32,4,4,0,0.0033119982739069596,1,,all
+22,Target random,3,37,24,24,15,0.0046309479734825878,4,,all
+22,Target random,4,32,4,4,0,0.0034578000571734999,1,,all
+22,Target ParticleGAN 300,3,37,24,24,0,0.0044541054098997824,4,,all
+22,Target ParticleGAN 300,4,32,4,4,0,0.0033822439225139707,1,,all
+22,Target ParticleGAN 750,3,37,24,24,0,0.0046329082401380568,4,,all
+22,Target ParticleGAN 750,4,32,4,4,0,0.0033301029200010781,1,,all
+22,Target ParticleGAN,3,37,24,24,0,0.0046320432168510204,4,,all
+22,Target ParticleGAN,4,32,4,4,0,0.0033051604211990783,1,,all
+22,Initial,0-2,113,64,64,34,0.0034585210525922864,24,,original signals
+22,Earlier ParticleGAN,0-2,,,,,,,Numerical failure at step 11,original signals
+22,Earlier ParticleGAN retry,0-2,,,,,,,Numerical failure at step 4,original signals
+251,Initial,0-2,113,64,64,31,0.0032319745259744397,24,,all
+251,Target ParticleGAN,0-2,,,,,,,Numerical failure at step 5,all
+251,Target ParticleGAN retry,0-2,,,,,,,Numerical failure at step 4,all
+251,Target Gaussian,3,37,24,24,2,0.0045360347139874477,4,,all
+251,Target Gaussian,4,32,4,4,0,0.0033121356284941525,1,,all
+251,Target random,3,37,24,24,11,0.0044951782763420316,4,,all
+251,Target random,4,32,4,4,0,0.0036919528823750949,1,,all
+251,Initial,0-2,113,64,64,28,0.0034083963816433664,24,,original signals
+251,Earlier ParticleGAN 300,3,37,24,24,0,0.0047200688243905307,4,,original signals
+251,Earlier ParticleGAN 300,4,32,4,4,0,0.0033405861246447802,1,,original signals
+251,Earlier ParticleGAN 750,3,37,24,24,0,0.0047055817676635936,4,,original signals
+251,Earlier ParticleGAN 750,4,32,4,4,0,0.0034505600727959213,1,,original signals
+251,Earlier ParticleGAN,3,37,24,24,0,0.0046946352358630799,4,,original signals
+251,Earlier ParticleGAN,4,32,4,4,0,0.0034440347889852199,1,,original signals

@@ -1,0 +1,36 @@
+{
+  "earlier": 33,
+  "files": {
+    "MODELS.md": "bbc2c5c71d91b8d2d490a5b5d8325237b2bac61eed20024d4b94910606ad0e68",
+    "PLAN.md": "57aed6bbb0f0596b5c5b36fafadc56337d92713850d371a9a6880a3a9cd16b0f",
+    "attempts.csv": "8f061065b3daf219557f6a40e63300bdcd608a89cf63db4028ae4d4c8d270102",
+    "binding.py": "00843ff89d1b17294ee2642441e2022cc7bf14dd5b27c3848de678690e812b4e",
+    "by_drug.csv": "027e34b55da8a56ae952976809569bdcd33abc98fbb34eb43c8f8a187808ed5c",
+    "common.py": "c12e57aec6d017ea8cfefd5e1b63ff862322c06edc0fbf53ea6ec17c584bcbf7",
+    "inputs.csv": "7d6817faefa904be28af7d9654ed03611178b66ed0b87f7ebb0bd9374823207b",
+    "learning.csv.gz": "544233fa84f4fccf61b0f7b7aa9d10aff57c20dd892603f816dd3b67c258ba9d",
+    "link_scores.csv": "e08383ec4f987812b25cb240f300a06ae7dc673e7cdaec8dee7ccecf8dee1b3a",
+    "neighbors.csv": "fb679aadce6d99e221082e11e9a8e282cd51c2ec9b14409bc62ff1d3d4f018b3",
+    "orders.json": "4a88909948ce880d4b3bec60d72838880ea223beebe5475403fc7cf860dd5b2c",
+    "panel.py": "5c0b0a4a763b99cd8706364832a782f08ab529554ea44fc481a90a77cb1ee5ff",
+    "picks.json": "d2afdc81c372a597cfd1bad2f925a601e01663a371fad87284c7762e536152ba",
+    "predict.py": "515abda0ce7993c2133a99d55b7e38edc5dfd5cd983a31df7f340a65d0646ef8",
+    "predictions.csv": "73a28c72b3701f9d976598ed37481e48b0f2165a65f3079aec4767f15f7e107c",
+    "proposals.csv.gz": "cc596a6d6995177893268a474c41eec89f2a768c5a10d4eb3877d823495a6db3",
+    "roster.json": "9089d848e8ad924c57be9c4dfa0e7d2c35fba3d0bb539d239c407133f4c93d1c",
+    "shuffled.csv.gz": "4073c8fb15d9bd41f420448f4792df5221c13f1576e3c99f410e55914f3ccba4",
+    "summaries.py": "b5de4870d5a322585148e1d0e1aafc2bc7b517bab1e2b91fda2bc55059bf930e",
+    "train.csv": "794dea00776f13ea8a8097fad6aafd8155eb894548d92e824b1948d8cdc15c23",
+    "weights.csv": "2b6d73f30f993e7aaaf4f70d7863e35bc7da153b5f82ff295df31d9b65e0086f"
+  },
+  "fit": 182,
+  "held": 158,
+  "models": 30,
+  "ranks": 63,
+  "study": "osteo",
+  "subsets": [
+    "all",
+    "with proxy",
+    "unseen targets"
+  ]
+}
