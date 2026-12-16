@@ -1,0 +1,34 @@
+scope,panel,methods,pairs,with_open_differences,feasible_choices,medicines,gene_readings,sets_checked,sets_tied_for_reach,touches,covers_all_open,single_success_could_lead,strict,total_disagreements_covered,selected,keys
+all incomplete,strict,all lists,528,519,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,matched_pair,all lists,528,519,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,all lists,528,519,4,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,all lists,528,519,4,1,2,4,1,182,0,0,0,182,dabrafenib,CHEMBL2028663
+all incomplete,all,all lists,528,519,4,2,4,6,2,230,0,0,0,244,colchicine|dabrafenib,CHEMBL107|CHEMBL2028663
+all incomplete,all,all lists,528,519,4,3,6,4,1,274,0,1,0,306,colchicine|dabrafenib|regorafenib,CHEMBL107|CHEMBL2028663|CHEMBL1946170
+all incomplete,all,all lists,528,519,4,4,8,1,1,284,0,1,0,368,colchicine|dabrafenib|regorafenib|riociguat,CHEMBL107|CHEMBL2028663|CHEMBL1946170|CHEMBL2107834
+all incomplete,strict,distinct tens,351,350,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,matched_pair,distinct tens,351,350,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,distinct tens,351,350,4,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,distinct tens,351,350,4,1,2,4,1,110,0,0,0,110,dabrafenib,CHEMBL2028663
+all incomplete,all,distinct tens,351,350,4,2,4,6,2,150,0,0,0,160,colchicine|dabrafenib,CHEMBL107|CHEMBL2028663
+all incomplete,all,distinct tens,351,350,4,3,6,4,1,186,0,1,0,210,colchicine|dabrafenib|regorafenib,CHEMBL107|CHEMBL2028663|CHEMBL1946170
+all incomplete,all,distinct tens,351,350,4,4,8,1,1,190,0,1,0,236,colchicine|dabrafenib|regorafenib|riociguat,CHEMBL107|CHEMBL2028663|CHEMBL1946170|CHEMBL2107834
+all incomplete,strict,involving ParticleGAN,63,59,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,matched_pair,involving ParticleGAN,63,59,0,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,involving ParticleGAN,63,59,4,0,0,1,1,0,0,0,0,0,,
+all incomplete,all,involving ParticleGAN,63,59,4,1,2,4,1,14,0,0,0,14,dabrafenib,CHEMBL2028663
+all incomplete,all,involving ParticleGAN,63,59,4,2,4,6,2,18,0,0,0,18,colchicine|dabrafenib,CHEMBL107|CHEMBL2028663
+all incomplete,all,involving ParticleGAN,63,59,4,3,6,4,1,22,0,0,0,22,colchicine|dabrafenib|regorafenib,CHEMBL107|CHEMBL2028663|CHEMBL1946170
+all incomplete,all,involving ParticleGAN,63,59,4,4,8,1,1,22,0,0,0,26,colchicine|dabrafenib|regorafenib|riociguat,CHEMBL107|CHEMBL2028663|CHEMBL1946170|CHEMBL2107834
+unpaired or mixed only,strict,all lists,528,519,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,matched_pair,all lists,528,519,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,all lists,528,519,1,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,all lists,528,519,1,1,2,1,1,62,0,0,0,62,riociguat,CHEMBL2107834
+unpaired or mixed only,strict,distinct tens,351,350,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,matched_pair,distinct tens,351,350,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,distinct tens,351,350,1,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,distinct tens,351,350,1,1,2,1,1,26,0,0,0,26,riociguat,CHEMBL2107834
+unpaired or mixed only,strict,involving ParticleGAN,63,59,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,matched_pair,involving ParticleGAN,63,59,0,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,involving ParticleGAN,63,59,1,0,0,1,1,0,0,0,0,0,,
+unpaired or mixed only,all,involving ParticleGAN,63,59,1,1,2,1,1,4,0,0,0,4,riociguat,CHEMBL2107834

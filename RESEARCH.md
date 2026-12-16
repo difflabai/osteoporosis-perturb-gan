@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](#donor-check)
+**For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
 **Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](#paired-checks)
 
@@ -53,13 +53,17 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
+**Could more data show that ParticleGAN chose better medicines?** Using measured cells instead of generated ones gave exactly the same ten picks in both runs. Across all 186 medicines, measurements from other cells predicted the gene changes better. [Compare all rankings](research/treatment/what_changes/MODELS.md)
+
+**Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](#donor-check)
+
 ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
 The earlier test counted a single gene result. A model using one other cell type found five in ten. Each ParticleGAN run found two. [Original scores](research/treatment/repurpose/performance.csv)
 
 Using measured cell profiles in place of the generated ones left the repeat counts unchanged. A training failure required reversing the examples for the second run. We treat it as a sensitivity check. [See the runs](research/treatment/shared_tests/methods.csv)
 
-**How much testing could we save?** We can reuse growth data for 12 pairs. Just 3 pairs would check at least one drug on every side of a model disagreement those 12 could reach. Even all 12 would leave too many missing results to settle a new comparison. [See the minimum set](research/treatment/shared_tests/README.md#which-gaps-should-we-close-first)
+**What could we settle with one complete result?** Vemurafenib is the last unknown in three comparisons, but the blood studies disagree about the levels to use. We’d need new gene and growth measurements. [Which comparisons?](research/treatment/what_changes/README.md)
 
 **Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
 
