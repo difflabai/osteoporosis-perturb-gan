@@ -10,7 +10,7 @@
 
 **115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
-**Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](#paired-checks)
+**Neither of the two best documented plans held up.** Mebendazole fits only some groups. A recorded test changes which levels to use for triclabendazole. Lower levels let us reuse one lab’s data for omeprazole. [Which tests still fit?](#blood-fit)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
