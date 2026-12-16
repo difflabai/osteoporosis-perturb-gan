@@ -1,0 +1,17 @@
+{
+  "lead": "Mitoxantrone looked promising until we checked cell health.",
+  "why": "As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells.",
+  "short": "We found another lab result for 38 of the 168 medicines missing data. Including salt forms raised that to 75.",
+  "explain": "We looked for drugs that might release a brake on bone formation. The lab measured a light signal tied to a protein called Schnurri-3. A drop in light could also mean the cells were struggling.",
+  "chartTitle": "Both signals fell together",
+  "alt": "Mitoxantrone. At 0.5 µM the bone signal fell 41% and the cell energy signal fell 40%. At 2.1 µM the signals fell 69% and 71%. Both changes make the result harder to interpret.",
+  "chartNote": "Two readings in the first test looked strong. A follow-up with a salt of the same drug found a nearly matching drop in cell energy. Another control showed that the drug can interfere with the light measurement itself.",
+  "next": "The useful next result would be more mineral laid down by healthy human bone cells at a realistic drug level. A dimmer light alone can’t show that bone got stronger.",
+  "model": "Every one of the 53 ranked drugs in this test fell short. All 33 methods tied at zero out of ten, including both ParticleGAN runs. Even a complete comparison can’t tell us who finds the best drugs if there are no hits to find.",
+  "title": "Did any drug help bone cells without harming them?",
+  "tip": {
+    "CHEMBL58": "In follow-ups with a salt, the bone signal fell alongside a cell health measure. A control flagged interference.",
+    "CHEMBL893": "One salt sample gave a signal and another didn’t. The repeat estimate was above the highest level tested.",
+    "CHEMBL1619": "The bone screen lacked a complete set of repeats."
+  }
+}

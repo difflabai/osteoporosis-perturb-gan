@@ -1,0 +1,17 @@
+panel,pool,rule,reference,comparison,compared,changed,different_medicines,first_only,second_only,first_tied,second_tied,both_right,both_wrong,both_tied,auc_gain_low,auc_gain_high,usable_draws
+bone,exact,outcome,ParticleGAN,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,outcome,ParticleGAN,Measured substitute,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,outcome,ParticleGAN repeat,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,outcome,ParticleGAN repeat,Measured substitute repeat,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,lab_calls,ParticleGAN,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,lab_calls,ParticleGAN,Measured substitute,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,lab_calls,ParticleGAN repeat,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,exact,lab_calls,ParticleGAN repeat,Measured substitute repeat,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,outcome,ParticleGAN,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,outcome,ParticleGAN,Measured substitute,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,outcome,ParticleGAN repeat,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,outcome,ParticleGAN repeat,Measured substitute repeat,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,lab_calls,ParticleGAN,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,lab_calls,ParticleGAN,Measured substitute,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,lab_calls,ParticleGAN repeat,Fingerprint,0,0,0,0,0,0,0,0,0,0,,,0
+bone,including salts,lab_calls,ParticleGAN repeat,Measured substitute repeat,0,0,0,0,0,0,0,0,0,0,,,0
