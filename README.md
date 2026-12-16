@@ -66,6 +66,8 @@ We set aside the ranitidine readings because we couldn’t verify the drug form.
 
 **Can we use the rejected measurements?** We checked 78 samples the lab had flagged. Including them would let us compare three more medicines. None would meet the gene target twice. [Check the evidence](research/treatment/flagged_samples/README.md)
 
+**We’d set linifanib and rabusertib aside.** None of six plates met the gene target for linifanib. One of five did for rabusertib. [What changed beyond the product lists](research/treatment/wider_plates/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did) · [All model results](research/treatment/repurpose/performance.csv)
 
 </details>

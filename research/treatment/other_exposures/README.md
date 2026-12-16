@@ -1,6 +1,10 @@
 # Did going beyond the product lists help with osteoporosis?
 
-**Two signals are worth explaining. Neither establishes a treatment.** Linifanib and rabusertib both matched a second bone pattern and our ParticleGAN profile. Each had two growth tests and only one gene measurement per level. For linifanib, the estimated free drug level was too low. For rabusertib, we could not verify the free level.
+**We’d set linifanib and rabusertib aside.** None of six plates met the gene target for linifanib. One of five did for rabusertib. [Check the separate plates](../wider_plates/README.md)
+
+## What the original combined readings showed
+
+The earlier combined measurements agreed with two gene comparisons. We could now test how often the change repeated.
 
 We screened 930 additional compounds outside the two product lists. **5** could pass both checks at some assumed blood level. None had consistent repeats at both levels. Some may be sold elsewhere or under another name. Our screen cannot establish availability.
 
