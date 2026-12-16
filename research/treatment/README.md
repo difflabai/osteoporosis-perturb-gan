@@ -8,6 +8,8 @@
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
 
+**We found a way to compare 12 more medicines in people.** We checked hip scans. No difference held up under all our checks, and a single scan can’t tell us whether a drug prevented fractures. [See the comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](survey_exams/README.md)
+
 ## Why we’d set azacitidine aside
 
 Across 31 cancer cell lines matched by name, the original growth check gave **99%** of the untreated signal. The first run and a separate study each gave **31%** at the same drug level. Slowing growth can also change gene activity. [See the comparison](growth_panels/README.md)

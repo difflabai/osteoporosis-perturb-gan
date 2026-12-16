@@ -63,7 +63,12 @@ def read(cache, series, cycle):
         warnings.simplefilter("ignore", category=pd.errors.PerformanceWarning)
         frame = pd.read_sas(io.BytesIO(data), format="xport", encoding="latin-1")
     frame.columns = frame.columns.str.upper()
-    return frame.set_index("SEQN")
+    return transport_zeros(frame).set_index("SEQN")
+
+
+def transport_zeros(frame):
+    # pandas 1.5.3 can read XPORT zeros as 2**-260, including zero exam weights.
+    return frame.replace(2.0**-260, 0.0)
 
 
 def exposure(records):

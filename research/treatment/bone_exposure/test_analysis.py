@@ -6,10 +6,16 @@ import numpy as np
 import pandas as pd
 
 from compare import adjusted, ess, summary
-from survey import exposure
+from survey import exposure, transport_zeros
 
 
 class SurveyChecks(unittest.TestCase):
+    def test_exam_zeros(self):
+        frame = pd.DataFrame({"WTMEC2YR": [np.nan, 0, 2.0**-260, 35.5]})
+        values = transport_zeros(frame).WTMEC2YR
+        self.assertEqual(values.gt(0).tolist(), [False, False, False, True])
+        self.assertTrue(pd.isna(values.iloc[0]))
+
     def test_prescription_rules(self):
         records = pd.DataFrame(
             [
