@@ -4,7 +4,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-**We could check nine more medicines under some study conditions. All nine fell short.** Other studies put the blood levels too low to compare. We kept these nine in the incomplete count. [Which studies changed the comparison?](parent_levels/README.md)
+**Three earlier results need a second look.** Other blood studies put amoxapine, ibutilide and risperidone below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
 
