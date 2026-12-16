@@ -47,6 +47,12 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ## What did the models add?
 
+**Google’s CellGemma picked all four repeat signals in ten choices at the lower test levels.** Three had low growth and one lacked a growth result. Two ParticleGAN runs found two and three. None gave us a treatment lead. [Did the order repeat?](research/treatment/plate_order/README.md)
+
+**How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
+
+![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
 ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
 The earlier test counted a single gene result. A model using one other cell type found five in ten. Each ParticleGAN run found two. [Original scores](research/treatment/repurpose/performance.csv)
@@ -874,6 +880,193 @@ A hit means the other lab’s median signal was below 80% of control when the pr
 | Highest level | 4 / 10 | 0 |
 | Lowest PRISM median | 4 / 10 | 0 |
 | Prevalence | 0 / 10 | 0 |
+
+### Osteoporosis · choosing by paired comparisons (History)
+
+At 10 µM in THP1 at 24 hours, the first plate and the other plates together must each clear the existing gene threshold. Retrospective. Ten picks from 92 compounds outside the product lists. Same cell, chemical family exclusions and held material rules. No measurement here demonstrates a treatment effect. [Source](research/treatment/plate_order/PLAN.md) · [Registered lists](research/rounds/2026-12-16-order-history/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma measured | 2 / 10 | 0 |
+| CellGemma generated | 2 / 10 | 0 |
+| Full measured | 2 / 10 | 0 |
+| Full generated | 2 / 10 | 0 |
+| Pair random | 2 / 10 | 0 |
+| Pair Gaussian repeat | 2 / 10 | 0 |
+| Fingerprint | 1 / 10 | 0 |
+| Linked measured | 1 / 10 | 0 |
+| Linked generated | 1 / 10 | 0 |
+| PC3 transfer | 1 / 10 | 0 |
+| Joint transfer | 1 / 10 | 0 |
+| Regression | 1 / 10 | 0 |
+| Regression without ParticleGAN | 1 / 10 | 0 |
+| Gaussian search repeat | 1 / 10 | 0 |
+| Best input for pairs | 1 / 10 | 0 |
+| Average for pairs | 1 / 10 | 0 |
+| Ridge for pairs | 1 / 10 | 0 |
+| Pair search initial | 1 / 10 | 0 |
+| Pair search initial repeat | 1 / 10 | 0 |
+| ParticleGAN for pairs repeat 300 | 1 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| ChemBERTa | 0 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
+| CellGemma drug | 0 / 10 | 0 |
+| PC3 | 0 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| Other cells | 0 / 10 | 0 |
+| Example mean | 0 / 10 | 0 |
+| Gaussian search | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| ParticleGAN 300 | 0 / 10 | 0 |
+| ParticleGAN 750 | 0 / 10 | 0 |
+| ParticleGAN | 0 / 10 | 0 |
+| Example mean repeat | 0 / 10 | 0 |
+| Random search repeat | 0 / 10 | 0 |
+| ParticleGAN 300 repeat | 0 / 10 | 0 |
+| ParticleGAN 750 repeat | 0 / 10 | 0 |
+| ParticleGAN repeat | 0 / 10 | 0 |
+| Measured substitute | 0 / 10 | 0 |
+| Measured substitute repeat | 0 / 10 | 0 |
+| Constant | 0 / 10 | 0 |
+| Pair example mean | 0 / 10 | 0 |
+| Pair Gaussian | 0 / 10 | 0 |
+| ParticleGAN for pairs 300 | 0 / 10 | 0 |
+| ParticleGAN for pairs 750 | 0 / 10 | 0 |
+| ParticleGAN for pairs | 0 / 10 | 0 |
+| Pair measured substitute | 0 / 10 | 0 |
+| Pair without other cells | 0 / 10 | 0 |
+| Pair example mean repeat | 0 / 10 | 0 |
+| Pair random repeat | 0 / 10 | 0 |
+| ParticleGAN for pairs repeat 750 | 0 / 10 | 0 |
+| ParticleGAN for pairs repeat | 0 / 10 | 0 |
+| Pair measured substitute repeat | 0 / 10 | 0 |
+| Pair without other cells repeat | 0 / 10 | 0 |
+
+### Osteoporosis · choosing by paired comparisons (Lower)
+
+At the highest repeated predicted level per drug between 0.01 and 5 µM in THP1 at 24 hours, the first plate and the other plates together must each clear the existing gene threshold. Retrospective. Ten picks from 158 listed medicines. Same cell, chemical family exclusions and held material rules. No measurement here demonstrates a treatment effect. Every method can see the 10 µM response. [Source](research/treatment/plate_order/PLAN.md) · [Registered lists](research/rounds/2026-12-16-order-lower/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma drug | 4 / 10 | 0 |
+| Best component | 4 / 10 | 0 |
+| Gaussian search | 4 / 10 | 0 |
+| Pair Gaussian repeat | 4 / 10 | 0 |
+| Copy 10 µM | 3 / 10 | 0 |
+| Dose trend | 3 / 10 | 0 |
+| Trees | 3 / 10 | 0 |
+| Fingerprint | 3 / 10 | 0 |
+| ChemBERTa | 3 / 10 | 0 |
+| Assay networks | 3 / 10 | 0 |
+| CellGemma measured | 3 / 10 | 0 |
+| CellGemma generated | 3 / 10 | 0 |
+| Combined neighbors | 3 / 10 | 0 |
+| Ridge stack | 3 / 10 | 0 |
+| Stack without generated cells | 3 / 10 | 0 |
+| Random search | 3 / 10 | 0 |
+| ParticleGAN 300 | 3 / 10 | 0 |
+| Best initial repeat | 3 / 10 | 0 |
+| Gaussian search repeat | 3 / 10 | 0 |
+| Best input for pairs | 3 / 10 | 0 |
+| Ridge for pairs | 3 / 10 | 0 |
+| Pair search initial | 3 / 10 | 0 |
+| Pair Gaussian | 3 / 10 | 0 |
+| Pair without other cells | 3 / 10 | 0 |
+| Pair example mean repeat | 3 / 10 | 0 |
+| ParticleGAN for pairs repeat 300 | 3 / 10 | 0 |
+| ParticleGAN for pairs repeat 750 | 3 / 10 | 0 |
+| ParticleGAN for pairs repeat | 3 / 10 | 0 |
+| Pair measured substitute repeat | 3 / 10 | 0 |
+| Pair without other cells repeat | 3 / 10 | 0 |
+| Change in other cells | 2 / 10 | 0 |
+| Regression | 2 / 10 | 0 |
+| Best initial | 2 / 10 | 0 |
+| Example mean | 2 / 10 | 0 |
+| ParticleGAN 750 | 2 / 10 | 0 |
+| ParticleGAN | 2 / 10 | 0 |
+| Example mean repeat | 2 / 10 | 0 |
+| Random search repeat | 2 / 10 | 0 |
+| ParticleGAN repeat 300 | 2 / 10 | 0 |
+| Reordered 251 step 300 | 2 / 10 | 0 |
+| Reordered 251 step 750 | 2 / 10 | 0 |
+| Reordered 251 step 1200 | 2 / 10 | 0 |
+| Average for pairs | 2 / 10 | 0 |
+| Pair example mean | 2 / 10 | 0 |
+| Pair random | 2 / 10 | 0 |
+| ParticleGAN for pairs 750 | 2 / 10 | 0 |
+| ParticleGAN for pairs | 2 / 10 | 0 |
+| Pair measured substitute | 2 / 10 | 0 |
+| Pair search initial repeat | 2 / 10 | 0 |
+| Pair random repeat | 2 / 10 | 0 |
+| Mean | 1 / 10 | 0 |
+| Other cells | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| MCF7 | 1 / 10 | 0 |
+| Constant | 1 / 10 | 0 |
+| ParticleGAN for pairs 300 | 1 / 10 | 0 |
+
+### Osteoporosis · choosing by paired comparisons (10 µM)
+
+At 10 µM in THP1 at 24 hours, the first plate and the other plates together must each clear the existing gene threshold. Retrospective. Ten picks from 158 listed medicines. Same cell, chemical family exclusions and held material rules. No measurement here demonstrates a treatment effect. [Source](research/treatment/plate_order/PLAN.md) · [Registered lists](research/rounds/2026-12-16-order-ten/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| PC3 transfer | 5 / 10 | 0 |
+| Best input for pairs | 5 / 10 | 0 |
+| CellGemma drug | 3 / 10 | 0 |
+| Joint transfer | 3 / 10 | 0 |
+| Regression | 3 / 10 | 0 |
+| Regression without ParticleGAN | 3 / 10 | 0 |
+| Full measured | 2 / 10 | 0 |
+| Gaussian search | 2 / 10 | 0 |
+| Gaussian search repeat | 2 / 10 | 0 |
+| Random search repeat | 2 / 10 | 0 |
+| Constant | 2 / 10 | 0 |
+| Average for pairs | 2 / 10 | 0 |
+| Ridge for pairs | 2 / 10 | 0 |
+| Pair Gaussian repeat | 2 / 10 | 0 |
+| Pair without other cells repeat | 2 / 10 | 0 |
+| Fingerprint | 1 / 10 | 0 |
+| Three neighbors | 1 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| Assay networks | 1 / 10 | 0 |
+| Linked measured | 1 / 10 | 0 |
+| Linked generated | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| MCF7 | 1 / 10 | 0 |
+| Full generated | 1 / 10 | 0 |
+| Other cells | 1 / 10 | 0 |
+| Example mean | 1 / 10 | 0 |
+| Random search | 1 / 10 | 0 |
+| ParticleGAN 750 | 1 / 10 | 0 |
+| ParticleGAN | 1 / 10 | 0 |
+| Example mean repeat | 1 / 10 | 0 |
+| ParticleGAN 300 repeat | 1 / 10 | 0 |
+| ParticleGAN 750 repeat | 1 / 10 | 0 |
+| ParticleGAN repeat | 1 / 10 | 0 |
+| Measured substitute | 1 / 10 | 0 |
+| Measured substitute repeat | 1 / 10 | 0 |
+| Pair search initial | 1 / 10 | 0 |
+| Pair example mean | 1 / 10 | 0 |
+| Pair random | 1 / 10 | 0 |
+| ParticleGAN for pairs 750 | 1 / 10 | 0 |
+| ParticleGAN for pairs | 1 / 10 | 0 |
+| Pair measured substitute | 1 / 10 | 0 |
+| Pair search initial repeat | 1 / 10 | 0 |
+| Pair example mean repeat | 1 / 10 | 0 |
+| ParticleGAN for pairs repeat 300 | 1 / 10 | 0 |
+| ParticleGAN for pairs repeat 750 | 1 / 10 | 0 |
+| ParticleGAN for pairs repeat | 1 / 10 | 0 |
+| Pair measured substitute repeat | 1 / 10 | 0 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| ParticleGAN 300 | 0 / 10 | 0 |
+| Pair Gaussian | 0 / 10 | 0 |
+| ParticleGAN for pairs 300 | 0 / 10 | 0 |
+| Pair without other cells | 0 / 10 | 0 |
+| Pair random repeat | 0 / 10 | 0 |
 
 ### Osteoporosis · did the gene response repeat?
 

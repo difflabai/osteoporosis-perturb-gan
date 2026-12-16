@@ -44,6 +44,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 [Check all 33 methods](shared_tests/README.md) · [Earlier single-reading chart](shared_tests/original.svg)
 
+**Google’s CellGemma picked all four repeat signals in ten choices at the lower test levels.** Three had low growth and one lacked a growth result. Two ParticleGAN runs found two and three. None gave us a treatment lead. [Did the order repeat?](plate_order/README.md)
+
+![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](../../docs/order.svg)
+
 **Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](growth_transfer/README.md)
 
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](paired_cells/README.md)
