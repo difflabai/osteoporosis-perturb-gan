@@ -1,0 +1,4 @@
+trial,outcome,type,analysis,groups,method,test,estimate_type,estimate,interval_percent,sides,lower,upper,reported_p
+NCT00355342,1,PRIMARY,1,OG000|OG001,,EQUIVALENCE,Mean Difference (Final Values),0.8,95,TWO_SIDED,0.06,1.49,
+NCT00609362,1,PRIMARY,1,OG000|OG001,"t-test, 2 sided",SUPERIORITY_OR_OTHER,,,95,,,,0.055
+NCT01690000,1,PRIMARY,1,OG000|OG001,"t-test, 2 sided",SUPERIORITY_OR_OTHER,,,,,,,<0.05
