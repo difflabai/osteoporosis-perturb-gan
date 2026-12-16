@@ -8,7 +8,7 @@
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](research/treatment/missing_levels/README.md)
 
-**We found a way to compare 12 more medicines in people.** We checked hip scans. No difference held up under all our checks, and a single scan can’t tell us whether a drug prevented fractures. [See the comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](research/treatment/survey_exams/README.md)
+**We could follow three pairs of medicines through a second year.** No group showed a clear advantage for fracture records. Ten more pairs had enough people but too few events to compare. [Follow-up results](https://difflabai.github.io/osteoporosis-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](research/treatment/daily_function/README.md)
 
 ## Why we’d set azacitidine aside
 

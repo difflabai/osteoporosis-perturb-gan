@@ -1,0 +1,19 @@
+first,second,primary,group,decision,holm,follow,first_start,first_n,first_sustained,first_matched,first_diagnosed,second_start,second_n,second_sustained,second_matched,second_diagnosed,earlier,later,sustained,related,pharmacy,women,df,first_clusters,second_clusters,first_effective,second_effective,before,after,worst,first_events,second_events,unadjusted,first_pct,second_pct,difference,low,high,se,p,direction_holds
+felodipine,amlodipine,0,calcium,few users,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+benazepril,lisinopril,0,ace,few outcomes,,0,267,254,221,152,<10,3010,2795,2348,1805,87,,,,,,,,,,,,,,,,,,,,,,,,,
+ramipril,lisinopril,0,ace,few outcomes,,0,182,171,142,116,<10,3010,2795,2348,1805,87,,,,,,,,,,,,,,,,,,,,,,,,,
+losartan,valsartan,0,arb,comparable,1.0,0,1523,1435,1179,939,37,425,397,317,222,18,,,-0.8615171079437154,-1.095191810956891,,,318,530,272,556.57194,236.50184,0.41908757,0.0029461408,age_squared,23,13,-2.3422842,2.1146954,3.2023393,-1.0876439,-3.5816893,1.4064015,1.2676525,0.39153953,0
+telmisartan,valsartan,0,arb,few users,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+glyburide,glipizide,0,sulfonylurea,few outcomes,,0,225,207,180,110,<10,708,655,528,456,12,,,,,,,,,,,,,,,,,,,,,,,,,
+glimepiride,glipizide,0,sulfonylurea,few outcomes,,0,388,348,281,235,<10,708,655,528,456,12,,,,,,,,,,,,,,,,,,,,,,,,,
+rosiglitazone,pioglitazone,0,glitazone,few users,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+esomeprazole,omeprazole,1,ppi,comparable,1.0,0,388,358,299,216,15,1905,1744,1434,1170,77,-0.7018883302266388,,-1.2569871324012913,-0.36164725520814134,,-1.9325765698901707,319,228,570,236.76224,695.56344,0.35421054,0.0024717856,RACEBX_2,15,61,0.54042409,3.1876272,4.395219,-1.2075918,-3.5123228,1.0971392,1.1714434,0.30338835,0
+pantoprazole,omeprazole,0,ppi,comparable,1.0,0,735,659,530,462,33,1905,1744,1434,1170,77,,0.5342048844680884,-0.6321082902091066,0.2303470813354611,-1.334952825398263,-0.9203564700982758,338,371,570,474.99934,903.14355,0.22314513,0.00090766891,WLKLIM1_unknown,21,61,-0.58582628,3.1124485,3.8621593,-0.74971079,-2.5374548,1.0380332,0.90886496,0.41001757,0
+lansoprazole,omeprazole,0,ppi,few outcomes,,0,131,122,96,77,<10,1905,1744,1434,1170,77,,,,,,,,,,,,,,,,,,,,,,,,,
+rabeprazole,omeprazole,0,ppi,few users,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ranitidine,famotidine,0,h2,few outcomes,,0,374,338,263,218,12,262,234,173,145,11,,,,,,,,,,,,,,,,,,,,,,,,,
+paroxetine,sertraline,0,ssri,few outcomes,,0,252,228,197,157,10,516,455,386,304,17,,,,,,,,,,,,,,,,,,,,,,,,,
+lorazepam,alprazolam,0,benzodiazepine,few outcomes,,0,297,241,200,175,11,408,362,311,243,16,,,,,,,,,,,,,,,,,,,,,,,,,
+clonazepam,alprazolam,0,benzodiazepine,few outcomes,,0,216,201,169,138,<10,408,362,311,243,16,,,,,,,,,,,,,,,,,,,,,,,,,
+celecoxib,naproxen,0,nsaid,few outcomes,,0,236,225,172,144,12,208,196,129,132,<10,,,,,,,,,,,,,,,,,,,,,,,,,
+raloxifene,alendronate,0,bone,few users,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,5 +1,7 @@
 # Did either group have denser bones?
 
+[**Follow-up** · Three pairs had enough fracture records to compare. No clear winner emerged.](../daily_function/README.md)
+
 **None of the differences held up under all our checks.** For 12 medicines that lacked a lab verdict we could now compare people’s hip scans. We hadn’t found a second cell test or a trial comparison for any of those 12 in our earlier searches.
 
 The first question concerned two medicines for stomach acid. Among 288 people taking esomeprazole and 707 taking omeprazole, average hip density differed by −0.011 g/cm² (95% interval −0.032 to +0.009). Leaving out 2013–14 because of a [source discrepancy](REPLAY.md) gave −0.010 g/cm². All 14 comparisons still had enough information without that cycle.
