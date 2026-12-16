@@ -8,11 +8,11 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens)
+
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials)
 
-**115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
-
-**Neither of the two best documented plans held up.** Mebendazole fits only some groups. A recorded test changes which levels to use for triclabendazole. Lower levels let us reuse one lab’s data for omeprazole. [Which tests still fit?](#blood-fit)
+**115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -894,6 +894,46 @@ A hit means the other lab’s median signal was below 80% of control when the pr
 | Highest level | 4 / 10 | 0 |
 | Lowest PRISM median | 4 / 10 | 0 |
 | Prevalence | 0 / 10 | 0 |
+
+### Osteoporosis · Bone cell reporter
+
+Active at 12.46 µM with all four Shn3 reporter values at least 75%. Retrospective, exact matches. Ten choices per method from 53 previously scored drugs. The models predicted gene changes. This test measures a different property. It cannot show a health benefit. [Source](research/treatment/original_screens/PLAN.md) · [Registered lists](research/rounds/2026-12-16-library-bone/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| ChemBERTa | 0 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
+| CellGemma drug | 0 / 10 | 0 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| Linked measured | 0 / 10 | 0 |
+| Linked generated | 0 / 10 | 0 |
+| PC3 | 0 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
+| PC3 transfer | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| Joint transfer | 0 / 10 | 0 |
+| Full measured | 0 / 10 | 0 |
+| Full generated | 0 / 10 | 0 |
+| Other cells | 0 / 10 | 0 |
+| Regression | 0 / 10 | 0 |
+| Regression without ParticleGAN | 0 / 10 | 0 |
+| Example mean | 0 / 10 | 0 |
+| Gaussian search | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| ParticleGAN 300 | 0 / 10 | 0 |
+| ParticleGAN 750 | 0 / 10 | 0 |
+| ParticleGAN | 0 / 10 | 0 |
+| Example mean repeat | 0 / 10 | 0 |
+| Gaussian search repeat | 0 / 10 | 0 |
+| Random search repeat | 0 / 10 | 0 |
+| ParticleGAN 300 repeat | 0 / 10 | 0 |
+| ParticleGAN 750 repeat | 0 / 10 | 0 |
+| ParticleGAN repeat | 0 / 10 | 0 |
+| Measured substitute | 0 / 10 | 0 |
+| Measured substitute repeat | 0 / 10 | 0 |
 
 ### Osteoporosis · choosing by paired comparisons (History)
 
