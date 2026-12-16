@@ -438,6 +438,34 @@ def measurement_note(key):
     return f'<span class="human-note">{" ".join(extra)}</span>' if extra else ""
 
 
+
+DONORS = {}
+for record in read("donor_check/levels.csv"):
+    if record["primary"] == "True" and record["enough"] == "True":
+        DONORS.setdefault(record["key"], []).append(record)
+
+
+def donor_note(key):
+    notes = []
+    for item in sorted(DONORS.get(key, []), key=lambda row: float(row["level"])):
+        level = float(item["level"])
+        passed, units = int(item["above"]), int(item["units"])
+        if not 0 <= passed <= units:
+            raise ValueError("invalid donor count")
+        note = f"At {level} µM, {passed} of {units} donors cleared the gene target in blood cells."
+        if item["under_high"] == "False":
+            note += " That level exceeded our blood estimates."
+        elif item["under_low"] != "True":
+            note += " We couldn’t place that level within the lower blood estimate."
+        notes.append(note)
+    if not notes:
+        return ""
+    return (
+        f'<span class="human-note">{" ".join(notes)} '
+        '<a href="#donor-check">See the separate test</a></span>'
+    )
+
+
 def row(r):
     ranks = "" if r.get("added") else " ".join(str(int(r[k])) for k in RANKS)
     places = escape(r["listing"].replace("|", " · "))
@@ -448,6 +476,7 @@ def row(r):
     text = study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key) + flag_note(key)
     text += publish.drug_note(WIDER[key])
     text += cell_tests.note(key)
+    text = donor_note(key) + text
     if key in SOURCE_CHECK:
         caution = SOURCE_MESSAGES[SOURCE_CHECK[key]]
         text = (
@@ -499,6 +528,7 @@ def row(r):
         f'data-firsttrial="{int(key in FIRST_GAP)}" data-wider="{int(key in ADDITIONAL)}" '
         f'data-seriousterms="{int(key in SERIOUS_TERMS)}" '
         f'data-comparable="{int(key in COMPARABLE)}" data-open-pair="{int(key in OPEN_COMPARABLE)}" '
+        f'data-donors="{int(key in DONORS)}" '
         f'data-sourcecheck="{int(key in SOURCE_CHECK)}" '
         f'data-trial="{int(link)}" data-changes="{int(key in CHANGES)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
@@ -610,6 +640,19 @@ def panel(rows, url):
     <p><strong>Growth data cover two levels we could use for {len(NEW_PAIRS)} medicines.</strong> We still need {len(NEW_PAIRS)*2} gene readings before repeats. Those levels fit both versions of the lab data, even with a lower blood limit. We don’t yet know whether any would help people.</p>
     <p>A lower reading alone would leave a failed result for 41 medicines. Only bortezomib and secnidazole had a favorable first reading in range. Other growth tests raised warnings for bortezomib. Secnidazole missed the second bone check.</p>
     <p><a href="#next-pairs">See the {len(NEW_PAIRS)} medicines</a> · <a href="{url}/blob/main/research/treatment/missing_levels/README.md">How we checked the gaps</a> · <a href="next-pairs.csv" download>Lab levels (CSV)</a> · <a href="gaps.csv" download>All {len(LEVEL_GAPS)} gaps (CSV)</a></p>
+  </details>
+  <span id="other-lab"></span>
+  <details id="donor-check">
+    <summary>Which bone results repeated across three donors?</summary>
+    <p><strong>Azacitidine cleared the gene target in only one of three donors.</strong> In blood cells from three people, 35 medicines on our list had enough data. Colchicine and midostaurin cleared the gene target in all three people, at roughly 100 times estimated blood levels. No medicine did it within our lower estimates.</p>
+    <figure style="max-width:34rem;margin:1rem 0">
+      <img src="donors.svg" alt="Azacitidine passed in one of three donors. Colchicine, midostaurin and pitavastatin passed in three of three, at high concentrations.">
+      <figcaption>*Lab concentration divided by an estimated peak of free drug in blood. Azacitidine was within four of eight study estimates. Pitavastatin came from a wider search. These were blood cells. We didn’t measure bone strength.</figcaption>
+    </figure>
+    <p><strong>What about pitavastatin?</strong> It stood out in a wider search at about 1,000 times one estimate of free drug in blood. We checked the fracture reports. Even the biggest randomized study grouped fractures with dislocations. <a href="{url}/blob/main/research/treatment/donor_check/FRACTURES.md">What we could tell from 31 studies</a></p>
+    <p>These separate measurements cover 20 medicines that lacked data in the first search. We still need two readings under the original conditions.</p>
+    <p>Among the 30 medicines all models could rank, ParticleGAN’s first ten missed both high-level hits. Regression found one. No model supplied a missing lab reading.</p>
+    <p><a href="#other-lab">See all {len(DONORS)} medicines</a> · <a href="{url}/blob/main/research/treatment/donor_check/README.md">Donor results and methods</a> · <a href="donors.csv" download>Measurements by level (CSV)</a> · <a href="donor-models.csv" download>Model comparison (CSV)</a></p>
   </details>
   <details id="source-check">
     <summary>Would a different blood study change the answer?</summary>
@@ -757,6 +800,7 @@ def panel(rows, url):
           <option value="comparable">Earlier comparable groups ({len(COMPARABLE)})</option>
           <option value="trial">Earlier trial mentions ({trials})</option>
         </optgroup>
+        <option value="donors">Separate gene test ({len(DONORS)})</option>
         <option value="sourcecheck">Blood studies we checked ({len(SOURCE_CHECK)})</option>
         <option value="changes">Earlier blood estimates disagree ({changes})</option>
         <option value="newtests">New pairs to test ({len(EXTRA_TESTS)})</option>

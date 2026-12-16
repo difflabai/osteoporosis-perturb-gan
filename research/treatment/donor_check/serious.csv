@@ -1,0 +1,16 @@
+trial,comparison,category,set,labels,pit_low,pit_high,pit_n,other_low,other_high,other_n,diff_low,diff_high,outer_low,outer_high,terms
+NCT00257686,another statin,serious,Femoral neck fracture,1,1,1,641,0,0,301,1.560062402496,1.560062402496,-11.10674393249,8.783309523494,Femoral neck fracture
+NCT00309751,another statin,serious,Humerus fracture,1,0,0,275,1,1,137,-7.299270072993,-7.299270072993,-40.18575658574,7.730941419904,Humerus fracture
+NCT00344370,extension of NCT00309751,serious,Rib fracture,1,1,1,143,0,0,71,6.993006993007,6.993006993007,-44.65684775679,38.54521317655,Rib fracture
+NCT01301066,another statin,serious,Multiple fractures,1,1,1,126,0,0,126,7.936507936508,7.936507936508,-22.36221287999,43.58679998516,Multiple fractures
+NCT02344290,placebo,serious,Fracture complications,1,0,0,3888,1,1,3881,-0.2576655501159,-0.2576655501159,-1.458168621316,0.7519365733586,Fracture complications
+NCT02344290,placebo,serious,Fractures NEC,1,1,1,3888,0,0,3881,0.2572016460905,0.2572016460905,-0.7540592976802,1.455545992481,Fractures NEC
+NCT02344290,placebo,serious,Fractures and dislocations NEC,1,7,7,3888,3,3,3881,1.027414872286,1.027414872286,-0.7342168465035,3.00581108477,Fractures and dislocations NEC
+NCT02344290,placebo,serious,Limb fractures and dislocations,1,43,43,3888,50,50,3881,-1.823606723904,-1.823606723904,-6.77769919048,3.081366416096,Limb fractures and dislocations
+NCT02344290,placebo,serious,Pelvic fractures and dislocations,1,1,1,3888,1,1,3881,-0.0004639040254145,-0.0004639040254145,-1.219506942975,1.216519843757,Pelvic fractures and dislocations
+NCT02344290,placebo,serious,"Skull fractures, facial bone fractures and dislocations",1,1,1,3888,3,3,3881,-0.5157950042573,-0.5157950042573,-2.028077878056,0.7865892123807,"Skull fractures, facial bone fractures and dislocations"
+NCT02344290,placebo,serious,Spinal fractures and dislocations,1,4,4,3888,3,3,3881,0.2558099340143,0.2558099340143,-1.368180891894,1.948183362838,Spinal fractures and dislocations
+NCT02344290,placebo,serious,Thoracic cage fractures and dislocations,1,6,6,3888,3,3,3881,0.7702132261954,0.7702132261954,-0.9446135850354,2.660112591136,Thoracic cage fractures and dislocations
+NCT02344290,placebo,serious,any listed category including injury and complications,8,43,63,3888,50,64,3881,-5.430924425528,3.320426197906,-10.76078537075,8.760867324439,"Fractures and dislocations NEC | Limb fractures and dislocations | Pelvic fractures and dislocations | Skull fractures, facial bone fractures and dislocations | Spinal fractures and dislocations | Thoracic cage fractures and dislocations | Fracture complications | Fractures NEC"
+NCT02344290,placebo,serious,"excluding trauma, skull, face and complications",6,43,62,3888,50,60,3881,-4.400262225064,3.063224551816,-9.626358325398,8.478548662342,Fractures and dislocations NEC | Limb fractures and dislocations | Pelvic fractures and dislocations | Spinal fractures and dislocations | Thoracic cage fractures and dislocations | Fractures NEC
+NCT02344290,placebo,serious,"limb, pelvis or spine, including dislocations",3,43,48,3888,50,54,3881,-2.854268924368,-0.5375984934518,-7.919466010473,4.508415556615,Limb fractures and dislocations | Pelvic fractures and dislocations | Spinal fractures and dislocations

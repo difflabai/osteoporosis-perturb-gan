@@ -4,11 +4,18 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-**Three earlier results need a second look.** Other blood studies put amoxapine, ibutilide and risperidone below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
+**Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](donor_check/FRACTURES.md)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
 
 **We could follow three pairs of medicines through a second year.** No group showed a clear advantage for fracture records. Ten more pairs had enough people but too few events to compare. [Follow-up results](https://difflabai.github.io/osteoporosis-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/exams.html) · [Methods and limits](daily_function/README.md)
+
+<details>
+<summary>Which results depend on the blood study?</summary>
+
+**Three earlier results need a second look.** Other blood studies put amoxapine, ibutilide and risperidone below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
+
+</details>
 
 ## Why we’d set azacitidine aside
 
