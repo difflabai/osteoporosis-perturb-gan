@@ -1,0 +1,65 @@
+reference,comparison,shared,low,high,reference_open,other_open,reference_reachable,other_reachable,all_reference_tests,all_other_tests,all_both_sides,all_if_all_miss_low,all_if_all_miss_high,all_reference_needs,all_reference_can_win,all_other_needs,all_other_can_win,all_settled,smallest_reference_tests,smallest_other_tests,smallest_both_sides,smallest_if_all_miss_low,smallest_if_all_miss_high,smallest_reference_needs,smallest_reference_can_win,smallest_other_needs,smallest_other_can_win,smallest_settled
+ParticleGAN,Fingerprint,0,-1,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,quizartinib,,,0,0,0,-1,6,2,0,7,0,0,0,0,0,-1,6,2,0,7,0,0
+ParticleGAN,Three neighbors,0,-5,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,cariprazine|dabrafenib|ibrutinib|pramipexole|vardenafil,,dabrafenib,0,1,0,-4,6,5,0,7,0,0,0,1,0,-4,6,5,0,7,0,0
+ParticleGAN,ChemBERTa,1,-8,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,celecoxib|colchicine|macitentan|maribavir|midodrine|paricalcitol|podofilox|vardenafil,,colchicine,0,1,0,-7,6,8,0,7,0,0,0,1,0,-7,6,8,0,7,0,0
+ParticleGAN,Assay networks,0,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dronedarone|eugenol|lomitapide|naftifine|rilpivirine|tioconazole,,,0,0,0,-6,6,7,0,7,0,0,0,0,0,-6,6,7,0,7,0,0
+ParticleGAN,CellGemma drug,2,-5,4,adenosine|nilotinib|tazarotene|telmisartan,colchicine|dabigatran etexilate|niacinamide|phenylephrine|valrubicin,,colchicine,0,1,0,-4,4,5,0,5,0,0,0,1,0,-4,4,5,0,5,0,0
+ParticleGAN,CellGemma measured,1,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabigatran etexilate|dabrafenib|fomepizole|podofilox|riociguat|vemurafenib,,dabrafenib|riociguat,0,2,0,-4,6,5,0,7,0,0,0,1,0,-5,6,6,0,7,0,0
+ParticleGAN,CellGemma generated,1,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabigatran etexilate|dabrafenib|fomepizole|podofilox|riociguat|vemurafenib,,dabrafenib|riociguat,0,2,0,-4,6,5,0,7,0,0,0,1,0,-5,6,6,0,7,0,0
+ParticleGAN,Linked measured,1,-5,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabrafenib|lenvatinib|lomitapide|podofilox|vemurafenib,,dabrafenib,0,1,0,-4,6,5,0,7,0,0,0,1,0,-4,6,5,0,7,0,0
+ParticleGAN,Linked generated,1,-5,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabrafenib|lenvatinib|lomitapide|podofilox|vemurafenib,,dabrafenib,0,1,0,-4,6,5,0,7,0,0,0,1,0,-4,6,5,0,7,0,0
+ParticleGAN,PC3,2,-6,5,adenosine|azacitidine|brexpiprazole|tazarotene|telmisartan,cariprazine|leflunomide|naphazoline|phentolamine|phenylephrine|vandetanib,,,0,0,0,-6,5,7,0,6,0,0,0,0,0,-6,5,7,0,6,0,0
+ParticleGAN,MCF7,5,-4,3,adenosine|brexpiprazole|nilotinib,butorphanol|fomepizole|phentolamine|pimavanserin,,,0,0,0,-4,3,5,0,4,0,0,0,0,0,-4,3,5,0,4,0,0
+ParticleGAN,PC3 transfer,1,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,bosutinib|cabozantinib|isradipine|lomitapide|midostaurin|sunitinib,,,0,0,0,-6,6,7,0,7,0,0,0,0,0,-6,6,7,0,7,0,0
+ParticleGAN,MCF7 transfer,2,-7,5,adenosine|azacitidine|nilotinib|tazarotene|telmisartan,osimertinib|paroxetine|pimavanserin|quizartinib|regorafenib|thioguanine|venetoclax,,regorafenib,0,1,0,-6,5,7,0,6,0,0,0,1,0,-6,5,7,0,6,0,0
+ParticleGAN,Joint transfer,1,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,cabozantinib|midostaurin|osimertinib|pimavanserin|sunitinib|venetoclax,,,0,0,0,-6,6,7,0,7,0,0,0,0,0,-6,6,7,0,7,0,0
+ParticleGAN,Full measured,1,-7,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabrafenib|lenvatinib|lomitapide|podofilox|sunitinib|tivozanib|vemurafenib,,dabrafenib,0,1,0,-6,6,7,0,7,0,0,0,1,0,-6,6,7,0,7,0,0
+ParticleGAN,Full generated,1,-6,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,dabrafenib|lenvatinib|lomitapide|podofilox|tivozanib|vemurafenib,,dabrafenib,0,1,0,-5,6,6,0,7,0,0,0,1,0,-5,6,6,0,7,0,0
+ParticleGAN,Other cells,6,-2,1,telmisartan,butorphanol|phentolamine,,,0,0,0,-2,1,3,0,2,0,0,0,0,0,-2,1,3,0,2,0,0
+ParticleGAN,Regression,3,-4,4,brexpiprazole|nilotinib|tazarotene|telmisartan,alectinib|lomitapide|paroxetine|pimavanserin,,,0,0,0,-4,4,5,0,5,0,0,0,0,0,-4,4,5,0,5,0,0
+ParticleGAN,Regression without ParticleGAN,3,-4,4,brexpiprazole|nilotinib|tazarotene|telmisartan,alectinib|lomitapide|paroxetine|pimavanserin,,,0,0,0,-4,4,5,0,5,0,0,0,0,0,-4,4,5,0,5,0,0
+ParticleGAN,Example mean,9,-1,0,,vemurafenib,,,0,0,0,-1,0,2,0,1,0,0,0,0,0,-1,0,2,0,1,0,0
+ParticleGAN,Gaussian search,3,-4,4,brexpiprazole|nilotinib|tazarotene|telmisartan,alectinib|ibrutinib|lomitapide|quizartinib,,,0,0,0,-4,4,5,0,5,0,0,0,0,0,-4,4,5,0,5,0,0
+ParticleGAN,Random search,4,-3,4,adenosine|nilotinib|tazarotene|telmisartan,cabozantinib|olmesartan medoxomil|ruxolitinib,,,0,0,0,-3,4,4,0,5,0,0,0,0,0,-3,4,4,0,5,0,0
+ParticleGAN,ParticleGAN 300,0,-4,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,midodrine|podofilox|tirofiban|tivozanib,,,0,0,0,-4,6,5,0,7,0,0,0,0,0,-4,6,5,0,7,0,0
+ParticleGAN,ParticleGAN 750,9,0,0,,,,,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,1,0,1
+ParticleGAN,Example mean repeat,4,-5,4,adenosine|brexpiprazole|tazarotene|telmisartan,lomitapide|paroxetine|phentolamine|pimavanserin|vemurafenib,,,0,0,0,-5,4,6,0,5,0,0,0,0,0,-5,4,6,0,5,0,0
+ParticleGAN,Gaussian search repeat,2,-5,5,adenosine|azacitidine|brexpiprazole|tazarotene|telmisartan,lomitapide|osimertinib|quizartinib|sunitinib|tivozanib,,,0,0,0,-5,5,6,0,6,0,0,0,0,0,-5,5,6,0,6,0,0
+ParticleGAN,Random search repeat,1,-4,6,adenosine|azacitidine|brexpiprazole|nilotinib|tazarotene|telmisartan,cariprazine|midostaurin|regorafenib|vandetanib,,regorafenib,0,1,0,-3,6,4,0,7,0,0,0,1,0,-3,6,4,0,7,0,0
+ParticleGAN,ParticleGAN 300 repeat,4,-5,4,adenosine|brexpiprazole|tazarotene|telmisartan,lomitapide|osimertinib|paroxetine|quizartinib|vemurafenib,,,0,0,0,-5,4,6,0,5,0,0,0,0,0,-5,4,6,0,5,0,0
+ParticleGAN,ParticleGAN 750 repeat,4,-5,4,adenosine|brexpiprazole|tazarotene|telmisartan,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,,,0,0,0,-5,4,6,0,5,0,0,0,0,0,-5,4,6,0,5,0,0
+ParticleGAN,ParticleGAN repeat,4,-5,4,adenosine|brexpiprazole|tazarotene|telmisartan,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,,,0,0,0,-5,4,6,0,5,0,0,0,0,0,-5,4,6,0,5,0,0
+ParticleGAN,Measured substitute,10,0,0,,,,,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,1,0,1
+ParticleGAN,Measured substitute repeat,4,-5,4,adenosine|brexpiprazole|tazarotene|telmisartan,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,,,0,0,0,-5,4,6,0,5,0,0,0,0,0,-5,4,6,0,5,0,0
+ParticleGAN repeat,Fingerprint,0,-1,7,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,quizartinib,,,0,0,0,-1,7,2,0,8,0,0,0,0,0,-1,7,2,0,8,0,0
+ParticleGAN repeat,Three neighbors,0,-5,7,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,cariprazine|dabrafenib|ibrutinib|pramipexole|vardenafil,,dabrafenib,0,1,0,-4,7,5,0,8,0,0,0,1,0,-4,7,5,0,8,0,0
+ParticleGAN repeat,ChemBERTa,1,-8,7,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,celecoxib|colchicine|macitentan|maribavir|midodrine|paricalcitol|podofilox|vardenafil,,colchicine,0,1,0,-7,7,8,0,8,0,0,0,1,0,-7,7,8,0,8,0,0
+ParticleGAN repeat,Assay networks,1,-5,6,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,dronedarone|eugenol|naftifine|rilpivirine|tioconazole,,,0,0,0,-5,6,6,0,7,0,0,0,0,0,-5,6,6,0,7,0,0
+ParticleGAN repeat,CellGemma drug,1,-6,6,lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,brexpiprazole|colchicine|dabigatran etexilate|niacinamide|phenylephrine|valrubicin,,colchicine,0,1,0,-5,6,6,0,7,0,0,0,1,0,-5,6,6,0,7,0,0
+ParticleGAN repeat,CellGemma measured,3,-5,6,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin,dabigatran etexilate|dabrafenib|fomepizole|podofilox|riociguat,,dabrafenib|riociguat,0,2,0,-3,6,4,0,7,0,0,0,1,0,-4,6,5,0,7,0,0
+ParticleGAN repeat,CellGemma generated,3,-5,6,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin,dabigatran etexilate|dabrafenib|fomepizole|podofilox|riociguat,,dabrafenib|riociguat,0,2,0,-3,6,4,0,7,0,0,0,1,0,-4,6,5,0,7,0,0
+ParticleGAN repeat,Linked measured,4,-3,5,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin,dabrafenib|lenvatinib|podofilox,,dabrafenib,0,1,0,-2,5,3,0,6,0,0,0,1,0,-2,5,3,0,6,0,0
+ParticleGAN repeat,Linked generated,4,-3,5,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin,dabrafenib|lenvatinib|podofilox,,dabrafenib,0,1,0,-2,5,3,0,6,0,0,0,1,0,-2,5,3,0,6,0,0
+ParticleGAN repeat,PC3,2,-6,6,azacitidine|lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,cariprazine|leflunomide|naphazoline|phentolamine|phenylephrine|vandetanib,,,0,0,0,-6,6,7,0,7,0,0,0,0,0,-6,6,7,0,7,0,0
+ParticleGAN repeat,MCF7,3,-5,5,lomitapide|nilotinib|osimertinib|paroxetine|vemurafenib,butorphanol|fomepizole|phentolamine|tazarotene|telmisartan,,,0,0,0,-5,5,6,0,6,0,0,0,0,0,-5,5,6,0,6,0,0
+ParticleGAN repeat,PC3 transfer,2,-5,6,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,bosutinib|cabozantinib|isradipine|midostaurin|sunitinib,,,0,0,0,-5,6,6,0,7,0,0,0,0,0,-5,6,6,0,7,0,0
+ParticleGAN repeat,MCF7 transfer,5,-5,4,azacitidine|lomitapide|nilotinib|vemurafenib,brexpiprazole|quizartinib|regorafenib|thioguanine|venetoclax,,regorafenib,0,1,0,-4,4,5,0,5,0,0,0,1,0,-4,4,5,0,5,0,0
+ParticleGAN repeat,Joint transfer,4,-4,5,azacitidine|lomitapide|nilotinib|paroxetine|vemurafenib,cabozantinib|midostaurin|sunitinib|venetoclax,,,0,0,0,-4,5,5,0,6,0,0,0,0,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,Full measured,4,-5,5,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin,dabrafenib|lenvatinib|podofilox|sunitinib|tivozanib,,dabrafenib,0,1,0,-4,5,5,0,6,0,0,0,1,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,Full generated,4,-4,5,azacitidine|nilotinib|osimertinib|paroxetine|pimavanserin,dabrafenib|lenvatinib|podofilox|tivozanib,,dabrafenib,0,1,0,-3,5,4,0,6,0,0,0,1,0,-3,5,4,0,6,0,0
+ParticleGAN repeat,Other cells,3,-5,5,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,adenosine|brexpiprazole|butorphanol|phentolamine|tazarotene,,,0,0,0,-5,5,6,0,6,0,0,0,0,0,-5,5,6,0,6,0,0
+ParticleGAN repeat,Regression,6,-2,3,nilotinib|osimertinib|vemurafenib,adenosine|alectinib,,,0,0,0,-2,3,3,0,4,0,0,0,0,0,-2,3,3,0,4,0,0
+ParticleGAN repeat,Regression without ParticleGAN,6,-2,3,nilotinib|osimertinib|vemurafenib,adenosine|alectinib,,,0,0,0,-2,3,3,0,4,0,0,0,0,0,-2,3,3,0,4,0,0
+ParticleGAN repeat,Example mean,4,-4,4,lomitapide|osimertinib|paroxetine|pimavanserin,adenosine|brexpiprazole|tazarotene|telmisartan,,,0,0,0,-4,4,5,0,5,0,0,0,0,0,-4,4,5,0,5,0,0
+ParticleGAN repeat,Gaussian search,3,-4,5,nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,adenosine|alectinib|ibrutinib|quizartinib,,,0,0,0,-4,5,5,0,6,0,0,0,0,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,Random search,2,-4,6,lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,brexpiprazole|cabozantinib|olmesartan medoxomil|ruxolitinib,,,0,0,0,-4,6,5,0,7,0,0,0,0,0,-4,6,5,0,7,0,0
+ParticleGAN repeat,ParticleGAN 300,1,-4,7,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,midodrine|podofilox|tirofiban|tivozanib,,,0,0,0,-4,7,5,0,8,0,0,0,0,0,-4,7,5,0,8,0,0
+ParticleGAN repeat,ParticleGAN 750,3,-4,5,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,adenosine|brexpiprazole|tazarotene|telmisartan,,,0,0,0,-4,5,5,0,6,0,0,0,0,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,ParticleGAN,4,-4,5,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,adenosine|brexpiprazole|tazarotene|telmisartan,,,0,0,0,-4,5,5,0,6,0,0,0,0,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,Example mean repeat,9,-1,1,osimertinib,phentolamine,,,0,0,0,-1,1,2,0,2,0,0,0,0,0,-1,1,2,0,2,0,0
+ParticleGAN repeat,Gaussian search repeat,5,-3,4,azacitidine|paroxetine|pimavanserin|vemurafenib,quizartinib|sunitinib|tivozanib,,,0,0,0,-3,4,4,0,5,0,0,0,0,0,-3,4,4,0,5,0,0
+ParticleGAN repeat,Random search repeat,1,-4,7,azacitidine|lomitapide|nilotinib|osimertinib|paroxetine|pimavanserin|vemurafenib,cariprazine|midostaurin|regorafenib|vandetanib,,regorafenib,0,1,0,-3,7,4,0,8,0,0,0,1,0,-3,7,4,0,8,0,0
+ParticleGAN repeat,ParticleGAN 300 repeat,9,-1,1,pimavanserin,quizartinib,,,0,0,0,-1,1,2,0,2,0,0,0,0,0,-1,1,2,0,2,0,0
+ParticleGAN repeat,ParticleGAN 750 repeat,10,0,0,,,,,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,1,0,1
+ParticleGAN repeat,Measured substitute,4,-4,5,lomitapide|osimertinib|paroxetine|pimavanserin|vemurafenib,adenosine|brexpiprazole|tazarotene|telmisartan,,,0,0,0,-4,5,5,0,6,0,0,0,0,0,-4,5,5,0,6,0,0
+ParticleGAN repeat,Measured substitute repeat,10,0,0,,,,,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,1,0,1

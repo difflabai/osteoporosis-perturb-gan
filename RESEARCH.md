@@ -35,21 +35,25 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ### Did ParticleGAN improve the search?
 
-**No.** We asked each method to pick ten drugs. ParticleGAN picked **two** with the gene change we wanted in an early test. A simpler model using measurements from another type of cell picked **five**.
+**ParticleGAN had no clear advantage.** Each run picked one medicine with a repeat gene change, azacitidine. A model using another cell type found five in ten. Four of the five had growth warnings.
 
-ParticleGAN did pick azacitidine twice. We scored the models on gene changes at one level. Blood levels and cell growth were separate checks.
+At two levels within the blood estimates, only pralatrexate repeated the change at both. Near the higher level, growth was just 21% of the control signal.
 
-Both ParticleGAN runs found the same two drugs, azacitidine and crizotinib. Both missed at the fixed lower level. Azacitidine met the requirement at an intermediate level. The [second model fit failed](research/treatment/repurpose/PROTOCOL.md#numerical-amendment-before-opening-outcomes) until we reversed the training order. Treat it as a check on how much the setup matters.
+We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain.
 
-![Early gene changes in ten picks. The model using PC3 cells found five, each CellGemma profile one, average weights two and each ParticleGAN run two.](docs/methods.svg)
+![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[How we searched](research/treatment/repurpose/PROTOCOL.md) · [Model scores](research/treatment/repurpose/performance.csv) · [Saved picks](research/rounds/2026-12-15-products/picks.json)
+[Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 ## What did the models add?
 
 ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
-Switching to measured profiles left all ten picks unchanged in each run. Reversing the order of the 24 examples allowed the second run to finish, so it provides a sensitivity check only.
+The earlier test counted a single gene result. A model using one other cell type found five in ten. Each ParticleGAN run found two. [Original scores](research/treatment/repurpose/performance.csv)
+
+Using measured cell profiles in place of the generated ones left the repeat counts unchanged. A training failure required reversing the examples for the second run. We treat it as a sensitivity check. [See the runs](research/treatment/shared_tests/methods.csv)
+
+**How much testing could we save?** We can reuse growth data for 12 pairs. Just 3 pairs would check at least one drug on every side of a model disagreement those 12 could reach. Even all 12 would leave too many missing results to settle a new comparison. [See the minimum set](research/treatment/shared_tests/README.md#which-gaps-should-we-close-first)
 
 **Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
 
@@ -866,6 +870,46 @@ A hit means the other lab’s median signal was below 80% of control when the pr
 | Highest level | 4 / 10 | 0 |
 | Lowest PRISM median | 4 / 10 | 0 |
 | Prevalence | 0 / 10 | 0 |
+
+### Osteoporosis · did the gene response repeat?
+
+At 10 µM in THP1 after 24 hours, the first plate and the remaining plates together must each clear the gene threshold. Retrospective comparison of 158 medicines with at least two usable plates. Frozen scores from the listed-drug search. Repeats in the same lab do not establish benefit in people. [Source](research/treatment/shared_tests/PLAN.md) · [Registered lists](research/rounds/2026-12-16-repeat/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| PC3 transfer | 5 / 10 | 0 |
+| CellGemma drug | 3 / 10 | 0 |
+| Joint transfer | 3 / 10 | 0 |
+| Regression | 3 / 10 | 0 |
+| Regression without ParticleGAN | 3 / 10 | 0 |
+| Full measured | 2 / 10 | 0 |
+| Gaussian search | 2 / 10 | 0 |
+| Gaussian search repeat | 2 / 10 | 0 |
+| Random search repeat | 2 / 10 | 0 |
+| Fingerprint | 1 / 10 | 0 |
+| Three neighbors | 1 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| Assay networks | 1 / 10 | 0 |
+| Linked measured | 1 / 10 | 0 |
+| Linked generated | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| MCF7 | 1 / 10 | 0 |
+| Full generated | 1 / 10 | 0 |
+| Other cells | 1 / 10 | 0 |
+| Example mean | 1 / 10 | 0 |
+| Random search | 1 / 10 | 0 |
+| ParticleGAN 750 | 1 / 10 | 0 |
+| ParticleGAN | 1 / 10 | 0 |
+| Example mean repeat | 1 / 10 | 0 |
+| ParticleGAN 300 repeat | 1 / 10 | 0 |
+| ParticleGAN 750 repeat | 1 / 10 | 0 |
+| ParticleGAN repeat | 1 / 10 | 0 |
+| Measured substitute | 1 / 10 | 0 |
+| Measured substitute repeat | 1 / 10 | 0 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| ParticleGAN 300 | 0 / 10 | 0 |
 
 ### Can we spot growth warnings in another lab? Sanger
 
