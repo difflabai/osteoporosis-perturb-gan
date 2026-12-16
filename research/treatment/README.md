@@ -4,7 +4,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-**We found one trimebutine reading in range.** It missed the target. A lower reading alone can’t make that pair pass. [What we learned from blood studies](plasma_review/README.md)
+**We could check nine more medicines under some study conditions. All nine fell short.** Other studies put the blood levels too low to compare. We kept these nine in the incomplete count. [Which studies changed the comparison?](parent_levels/README.md)
 
 **Only two medicines had a promising first reading in range.** Bortezomib slowed cell growth in other tests. Secnidazole’s result didn’t hold up. For 12 medicines we could reuse growth data and measure gene activity at two new levels. [Which measurements could help?](missing_levels/README.md)
 

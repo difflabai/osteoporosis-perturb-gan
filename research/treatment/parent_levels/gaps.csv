@@ -1,0 +1,169 @@
+name,key,gap,free_min,free_max,source,growth_plan,lists,pg_first,pg_repeat,question,need_pair,need_gene_match,with_checks,higher_miss,match_variable,without_cap,any_pair_wells,match_wells,with_checks_wells
+acalabrutinib,CHEMBL3707348,single,0.03125,0.03125,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+adapalene,CHEMBL1265,lower,0.0,0.0004363329608342686,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
+adenosine,CHEMBL477,blood,,,none,,8,1,0,no peak,,,,,,,,,
+afatinib,CHEMBL1173655,lower,0.0034000000000000002,0.0034000000000000002,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+alectinib,CHEMBL1738797,lower,0.004829999999999921,0.004829999999999921,first reference,earlier plan,3,0,0,two to compare,2,2,2,0,2,2,2,2,2
+alvimopan,CHEMBL270190,lower,0.0048000000000000004,0.0048000000000000004,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ambrisentan,CHEMBL1111,single,0.019680000000000045,0.019680000000000045,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+anagrelide,CHEMBL760,lower,0.006527999999999998,0.006527999999999998,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+apomorphine,CHEMBL53,lower,0.0016384366770409388,0.0016384366770409388,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+aripiprazole,CHEMBL1112,single,0.01,0.01,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+armodafinil,CHEMBL1201192,uncertain,0.0,48.98356361827207,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
+benazepril,CHEMBL838,single,0.015179999999999989,0.015179999999999989,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+bepotastine,CHEMBL1201758,single,0.117,0.117,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+bexarotene,CHEMBL1023,lower,0.0024300000000000922,0.0024300000000000922,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+bicalutamide,CHEMBL409,single,0.0788,0.0788,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+bortezomib,CHEMBL325041,single,0.054688999999999995,0.054688999999999995,second reference,conflicting growth,0,0,0,one to pursue a match,1,1,1,0,1,1,1,2,2
+bosutinib,CHEMBL288441,single,0.0144,0.0144,first reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+brexpiprazole,CHEMBL2105760,lower,0.0,0.012634434022099881,adult study,,8,1,0,no positive lower estimate,,,,,,,,,
+bumetanide,CHEMBL1072,lower,0.000823,0.000823,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+buspirone,CHEMBL49,lower,0.007980000000000001,0.007980000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+butorphanol,CHEMBL33986,lower,0.0010400000000000008,0.0010400000000000008,first reference,,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+cabozantinib,CHEMBL2105717,lower,0.004769999999999955,0.004769999999999955,first reference,earlier plan,3,0,0,two to compare,2,2,2,0,2,2,2,2,2
+capivasertib,CHEMBL2325741,single,2.4960000000000004,2.4960000000000004,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+capsaicin,CHEMBL294199,blood,,,none,,0,0,0,no peak,,,,,,,,,
+carbamazepine,CHEMBL108,single,1.92,1.92,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+carglumic acid,CHEMBL1201780,blood,,,none,,0,0,0,no peak,,,,,,,,,
+cariprazine,CHEMBL2028019,lower,0.001344,0.001344,first reference,,3,0,0,two to compare,2,2,2,0,2,2,2,2,2
+celecoxib,CHEMBL118,single,0.054,0.054,first reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+chlorambucil,CHEMBL515,lower,0.0229,0.0229,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,1,2,2
+chlorpheniramine,CHEMBL505,single,0.012767999999999998,0.012767999999999998,full identity,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+cholic acid,CHEMBL205596,blood,,,none,,0,0,0,no peak,,,,,,,,,
+clonazepam,CHEMBL452,lower,0.0045,0.0045,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+clonidine,CHEMBL134,lower,0.008,0.008,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+cobimetinib,CHEMBL2146883,single,0.025500000000000002,0.025500000000000002,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+colchicine,CHEMBL107,lower,0.0096,0.0096,first reference,new plan,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+cyclobenzaprine,CHEMBL669,single,0.0105,0.0105,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+dabigatran etexilate,CHEMBL539697,lower,0.264,0.264,first reference,,3,0,0,two to compare,2,2,2,0,2,2,0,2,2
+dabrafenib,CHEMBL2028663,lower,0.014580000000000013,0.014580000000000013,product table,earlier plan,7,0,0,two to compare,2,2,2,0,2,2,2,2,2
+darifenacin,CHEMBL1346,lower,0.0003,0.0003,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+deoxycholic acid,CHEMBL406393,single,0.052000000000000005,0.052000000000000005,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+donepezil,CHEMBL502,lower,0.005200000000000001,0.005200000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+doxazosin,CHEMBL707,lower,0.002068000000000003,0.002068000000000003,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+dronedarone,CHEMBL184412,lower,0.0010394999999999753,0.0010394999999999753,first reference,,1,0,0,two to compare,2,2,2,0,2,2,2,2,2
+droperidol,CHEMBL1108,single,0.016,0.016,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+epinephrine,CHEMBL679,lower,0.0019524999999999998,0.0019524999999999998,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+erythromycin ethylsuccinate,CHEMBL1200688,blood,,,none,,0,0,0,no peak,,,,,,,,,
+etravirine,CHEMBL308954,lower,0.0016999999999999034,0.0016999999999999034,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+eugenol,CHEMBL42710,blood,,,none,,1,0,0,no peak,,,,,,,,,
+everolimus,CHEMBL1908360,single,0.016551522614848362,0.016551522614848362,product table,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+felodipine,CHEMBL1480,lower,0.0007000000000000001,0.0007000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+fingolimod,CHEMBL314854,blood,,,none,,0,0,0,no peak,,,,,,,,,
+fluphenazine,CHEMBL726,lower,1.8625000000000002e-05,1.8625000000000002e-05,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+fluticasone propionate,CHEMBL1473,lower,0.00021959999999999997,0.00021959999999999997,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+fomepizole,CHEMBL1308,blood,,,none,,3,0,0,no peak,,,,,,,,,
+glipizide,CHEMBL1073,lower,0.0336,0.0336,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+glyburide,CHEMBL472,lower,0.004050000000000001,0.004050000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+glycopyrronium,CHEMBL1201335,lower,0.0004424,0.0004424,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+haloperidol,CHEMBL54,lower,0.0036,0.0036,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+histamine,CHEMBL90,blood,,,none,,0,0,0,no peak,,,,,,,,,
+ibrutinib,CHEMBL1873475,lower,0.008640000000000009,0.008640000000000009,first reference,conflicting growth,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+indomethacin,CHEMBL6,single,0.22769999999999999,0.22769999999999999,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+isosorbide mononitrate,CHEMBL1311,single,4.6834999999999996,4.6834999999999996,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+isradipine,CHEMBL1648,lower,0.000162,0.000162,first reference,,1,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ixazomib,CHEMBL2141296,lower,0.00181,0.00181,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ketotifen,CHEMBL534,lower,0.00016101999999999997,0.00016101999999999997,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+lacosamide,CHEMBL58323,single,7.67485157692031,18.17833142893671,clinical study,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,blocked,blocked,blocked
+leflunomide,CHEMBL960,blood,,,none,,1,0,0,no peak,,,,,,,,,
+lenvatinib,CHEMBL1289601,single,0.010349999999999998,0.010349999999999998,first reference,,4,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+levothyroxine,CHEMBL1624,lower,7.280000000001138e-05,7.280000000001138e-05,full identity,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+lodoxamide,CHEMBL1201266,blood,,,none,,0,0,0,no peak,,,,,,,,,
+lofexidine,CHEMBL17860,lower,0.0081,0.0081,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+lomitapide,CHEMBL354541,lower,5.2400000000000745e-05,5.2400000000000745e-05,first reference,,15,0,1,two to compare,2,2,2,0,2,2,2,2,2
+lonafarnib,CHEMBL298734,lower,0.027999999999999997,0.027999999999999997,second reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+loperamide,CHEMBL841,lower,0.00024,0.00024,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+lorazepam,CHEMBL580,lower,0.009,0.009,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+losartan,CHEMBL191,single,0.0103,0.0103,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+luliconazole,CHEMBL2105689,lower,0.00020800000000000001,0.00020800000000000001,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+lurasidone,CHEMBL1237021,lower,0.0044,0.0044,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+macitentan,CHEMBL2103873,uncertain,0.0,0.013428933742660834,adult study,,1,0,0,no positive lower estimate,,,,,,,,,
+maribavir,CHEMBL515408,single,0.914,0.914,second reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+mebendazole,CHEMBL685,lower,0.006500000000000001,0.006500000000000001,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+meclizine,CHEMBL1623,lower,0.0003839999999999782,0.0003839999999999782,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+mefloquine,CHEMBL416956,blood,,,none,,0,0,0,no peak,,,,,,,,,
+melatonin,CHEMBL45,lower,0.0029352999999999996,0.0029352999999999996,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+metoclopramide,CHEMBL86,single,0.0917,0.0917,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+metolazone,CHEMBL878,single,0.0106,0.0106,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+midodrine,CHEMBL1201212,single,0.06509999999999999,0.06509999999999999,first reference,,2,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+midostaurin,CHEMBL608533,uncertain,0.0,0.010304057310185568,clinical review,,3,0,0,no positive lower estimate,,,,,,,,,
+mirdametinib,CHEMBL507361,lower,0.0,0.00396104488631179,clinical study,,0,0,0,no positive lower estimate,,,,,,,,,
+molindone,CHEMBL460,blood,,,none,,0,0,0,no peak,,,,,,,,,
+naftifine,CHEMBL626,uncertain,0.0,0.01287377438188486,total upper bound,,1,0,0,no positive lower estimate,,,,,,,,,
+naphazoline,CHEMBL761,blood,,,none,,1,0,0,no peak,,,,,,,,,
+nepafenac,CHEMBL1021,lower,0.0,0.003621863313002136,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
+niacinamide,CHEMBL1140,blood,,,none,,1,0,0,no peak,,,,,,,,,
+nilotinib,CHEMBL255863,single,0.027199999999999905,0.027199999999999905,first reference,new plan,12,1,1,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+nimodipine,CHEMBL1428,lower,0.020000000000000004,0.020000000000000004,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+nintedanib,CHEMBL502835,lower,0.00048400000000000065,0.00048400000000000065,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+nirogacestat,CHEMBL1770916,lower,0.0041200000000000585,0.0041200000000000585,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+olmesartan medoxomil,CHEMBL1200692,single,0.01776000000000004,0.01776000000000004,first reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+omeprazole,CHEMBL1503,lower,0.1085,0.1085,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+orphenadrine,CHEMBL900,single,0.009850000000000001,0.009850000000000001,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+osimertinib,CHEMBL3353410,lower,0.0012600000000000011,0.0012600000000000011,product table,,7,0,1,two to compare,2,2,2,0,2,2,2,2,2
+oxybutynin,CHEMBL1231,lower,0.00018700000000000002,0.00018700000000000002,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+palbociclib,CHEMBL189963,single,0.019698000000000004,0.019698000000000004,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+paricalcitol,CHEMBL1200622,lower,0.0,2.760136902790378e-06,adult study,,1,0,0,no positive lower estimate,,,,,,,,,
+paroxetine,CHEMBL490,single,0.015,0.015,first reference,,8,0,1,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+phentolamine,CHEMBL597,lower,0.03956,0.03956,first reference,,4,0,0,two to compare,2,2,2,0,2,2,0,2,2
+phenylephrine,CHEMBL1215,lower,0.0,0.02686474331371705,total upper bound,,2,0,0,no positive lower estimate,,,,,,,,,
+pimavanserin,CHEMBL2111101,lower,0.011664099999999995,0.011664099999999995,first reference,,9,0,1,two to compare,2,2,2,0,2,2,1,2,2
+pimozide,CHEMBL1423,lower,0.0055000000000000005,0.0055000000000000005,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+pindolol,CHEMBL500,single,0.07447999999999999,0.07447999999999999,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+podofilox,CHEMBL61,blood,,,none,,8,0,0,no peak,,,,,,,,,
+ponatinib,CHEMBL1171837,lower,0.00023999999999999486,0.00023999999999999486,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+pramipexole,CHEMBL301265,single,0.0204,0.0204,first reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+prazosin,CHEMBL2,lower,0.00255,0.00255,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+pyrilamine,CHEMBL511,blood,,,none,,0,0,0,no peak,,,,,,,,,
+quizartinib,CHEMBL576982,lower,0.00249,0.00249,second reference,earlier plan,5,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rabeprazole,CHEMBL1219,lower,0.0576,0.0576,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+raloxifene,CHEMBL81,lower,6.2e-05,6.2e-05,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ramipril,CHEMBL1168,lower,0.02862,0.02862,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ranitidine,CHEMBL1790041,material,1.275,1.275,first reference,,0,0,0,form,,,,,,,,,
+rasagiline,CHEMBL887,lower,0.007644000000000001,0.007644000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+regorafenib,CHEMBL1946170,lower,0.037000000000000005,0.037000000000000005,first reference,earlier plan,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+repaglinide,CHEMBL1272,lower,0.0017263999999999962,0.0017263999999999962,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rilpivirine,CHEMBL175691,lower,0.0007368432543364591,0.0016701780431626406,adult study,,1,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rimegepant,CHEMBL2178422,single,0.07011282028258385,0.07056178177852356,adult study,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+riociguat,CHEMBL2107834,lower,0.0141,0.0141,first reference,earlier plan,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+roflumilast,CHEMBL193240,lower,0.0006599999999999966,0.0006599999999999966,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rosiglitazone,CHEMBL121,lower,0.001840000000000026,0.001840000000000026,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rotigotine,CHEMBL1303,lower,0.00035628023151875534,0.00035628023151875534,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+rupatadine,CHEMBL91397,lower,0.00011106623586429726,0.0006573822986383569,adult study,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+ruxolitinib,CHEMBL1789941,close,0.03279000000000003,0.03279000000000003,product table,new plan,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+secnidazole,CHEMBL498847,single,232.9047482760296,245.16289292213645,clinical study,earlier plan,0,0,0,one to pursue a match,1,1,2,0,1,1,0,blocked,blocked
+selumetinib,CHEMBL1614701,single,0.020800000000000003,0.020800000000000003,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+sorbitol,CHEMBL1682,blood,,,none,,0,0,0,no peak,,,,,,,,,
+sunitinib,CHEMBL535,lower,0.00625,0.00625,first reference,conflicting growth,4,0,0,two to compare,2,2,2,0,2,2,2,2,2
+suvorexant,CHEMBL1083659,lower,0.0068000000000000005,0.0068000000000000005,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+talazoparib,CHEMBL3137320,single,0.01118,0.01118,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+tamoxifen,CHEMBL83,lower,0.0017000000000000001,0.0017000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tamsulosin,CHEMBL836,lower,0.0017000000000000001,0.0017000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tazarotene,CHEMBL1657,lower,0.0,3.596313778377163e-05,total upper bound,,6,1,0,no positive lower estimate,,,,,,,,,
+telmisartan,CHEMBL1017,lower,0.00585,0.00585,first reference,,5,1,0,two to compare,2,2,2,0,2,2,2,2,2
+terbinafine,CHEMBL822,lower,0.000235,0.000235,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tetracaine,CHEMBL698,blood,,,none,,0,0,0,no peak,,,,,,,,,
+thioguanine,CHEMBL727,blood,,,none,,1,0,0,no peak,,,,,,,,,
+tiagabine,CHEMBL1027,lower,0.02556,0.02556,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tioconazole,CHEMBL1200438,blood,,,none,,1,0,0,no peak,,,,,,,,,
+tirbanibulin,CHEMBL571546,lower,9.36e-05,9.36e-05,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tirofiban,CHEMBL916,blood,,,none,,1,0,0,no peak,,,,,,,,,
+tivozanib,CHEMBL1289494,lower,0.00191,0.00191,second reference,,4,0,0,two to compare,2,2,2,0,2,2,2,2,2
+tizanidine,CHEMBL1079,single,0.0133,0.0133,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+tolnaftate,CHEMBL83668,blood,,,none,,0,0,0,no peak,,,,,,,,,
+tolvaptan,CHEMBL344159,single,0.014159999999999999,0.014159999999999999,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+trametinib,CHEMBL2103875,lower,0.0005460000000000005,0.0005460000000000005,product table,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+triclabendazole,CHEMBL1086440,lower,0.03827999999999996,0.03827999999999996,second reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+triclosan,CHEMBL849,blood,,,none,,0,0,0,no peak,,,,,,,,,
+trimebutine,CHEMBL190044,single,0.011990420051822565,0.024574425254725456,adult study,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
+trimethobenzamide,CHEMBL1201256,uncertain,0.0,13.414370443593228,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
+umeclidinium,CHEMBL1187833,blood,,,none,,0,0,0,no peak,,,,,,,,,
+valrubicin,CHEMBL1096885,blood,,,none,,1,0,0,no peak,,,,,,,,,
+vandetanib,CHEMBL24828,close,0.056999999999999995,0.056999999999999995,first reference,,2,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+vardenafil,CHEMBL1520,lower,0.00229,0.00229,first reference,,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+vemurafenib,CHEMBL1229517,single,0.1750000000000007,0.1750000000000007,first reference,,12,0,1,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
+venetoclax,CHEMBL3137309,lower,0.0024199999999998624,0.0024199999999998624,second reference,,2,0,0,two to compare,2,2,2,0,2,2,2,2,2
+vilazodone,CHEMBL439849,lower,0.006999999999999999,0.006999999999999999,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+vismodegib,CHEMBL473417,uncertain,0.0,0.3390000000000003,product table,,0,0,0,no positive lower estimate,,,,,,,,,
+vortioxetine,CHEMBL2104993,lower,0.0022,0.0022,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
+zafirlukast,CHEMBL603,lower,0.009290000000000001,0.009290000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
