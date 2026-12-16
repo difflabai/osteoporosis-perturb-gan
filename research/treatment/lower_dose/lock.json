@@ -1,0 +1,30 @@
+{
+  "study": "osteo",
+  "training": 137,
+  "eligible": 158,
+  "test": 120,
+  "threshold": 0.12399936261927398,
+  "alternative": 0.07183532003593344,
+  "cross_validation": {
+    "Training mean": 0.0025245222553169824,
+    "High regression": 0.0019443998685384303
+  },
+  "reference": "High regression",
+  "calibration_drugs": 25,
+  "calibration_families": 25,
+  "rank": 24,
+  "radius": 0.10460900568540155,
+  "files": {
+    "PLAN.md": "09a7c15eaff724c6cf2c650c0130f934bb60b94a4ea94bff580544b8274cf154",
+    "MODELS.md": "e6b6c8b7ba8dc68be774ddf2dd9f4565386af6c5e2b1a0f0ede69b82d23bcb8b",
+    "train.csv": "9353c00ca68e44f29a8992582996cf68d9affb9514c8297ab61773d9bfd43805",
+    "inputs.csv": "d912e930b27b2316b4eb026b436d6e90206759f75e8cc97377af9abaf496f65a",
+    "predictions.csv": "85a128c01a512d2f820d3dc6551cf0e4bd97ababd0a70ab5fa5169523f7d46c0",
+    "intervals.csv": "4bff137c97c31cd7245fcfaf66de602125410f73f8e99a8a0c4cb39a71e02da4",
+    "weights.csv": "96625a553a444ee193d72bd2f8fea79d422ab173e5f5a5fd07745ef72760a9e7",
+    "proposals.csv.gz": "e2a52785e712d10abf36c63377af8c529e82fe9a272c522dc49ba17b3045f5aa",
+    "learning.csv.gz": "355eb6ea61e7277ecf56c9e56b9a5ae2c2021caa36c1a1796353336f18ea6c52",
+    "attempts.csv": "73c99de138f4397ddd1517a54cac1a1cfe0892eba49b7f7037c627ab07b1a77d",
+    "orders.json": "ce2aab0f6f1908e64b7b5cfc96bc40f8f2ae2f7fc795ecf01a40137c587b26e3"
+  }
+}

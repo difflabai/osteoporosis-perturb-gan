@@ -28,6 +28,8 @@
 
 </details>
 
+**Could we skip a lower drug level?** A shortcut kept both repeat signals. Changing the cutoff cut the saving from 88 tests to one. [See the repeat check](research/treatment/lower_dose/README.md)
+
 **Can we use a six-hour test to fill a gap?** All three early signals fell short at 24 hours. The early test missed the one later signal. [Compare the same drug levels](research/treatment/other_times/README.md)
 
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](research/treatment/donor_check/FRACTURES.md)

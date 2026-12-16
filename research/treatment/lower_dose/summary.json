@@ -1,0 +1,45 @@
+{
+  "study": "osteo",
+  "train": 137,
+  "all": 158,
+  "measured": 120,
+  "families": 110,
+  "covered": 119,
+  "full_families": 109,
+  "covered_rate": 0.990909090909091,
+  "repeats": 2,
+  "hits": 3,
+  "high": 11,
+  "both": 3,
+  "missed": [],
+  "missed_by_high": [],
+  "skipped": 88,
+  "lost_repeats": 0,
+  "repeat_names": [
+    "colchicine",
+    "pralatrexate"
+  ],
+  "estimated": 25,
+  "plausible_repeats": 1,
+  "incomplete": 64,
+  "no_level": 17,
+  "missing_below": 12,
+  "missing_fit": 1,
+  "projected": 1,
+  "unknown_peak": 3,
+  "plate_overlap": 120,
+  "disjoint": 117,
+  "particle": {
+    "Dose ParticleGAN retry": {
+      "better": false,
+      "shared": 10,
+      "repeats": 1
+    },
+    "Dose ParticleGAN repeat": {
+      "better": false,
+      "shared": 10,
+      "repeats": 0
+    }
+  },
+  "adopt": false
+}
