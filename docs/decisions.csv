@@ -256,7 +256,7 @@ rabeprazole,CHEMBL1219,Too little data,All gene tests were above the estimated b
 raloxifene,CHEMBL81,Too little data,All gene tests were above the estimated blood level.,first reference,6.2e-05,6.2e-05,0,no level,two levels,0,lower,
 raltegravir,CHEMBL254316,Fell short,The drug didn’t change gene activity enough at both levels.,first reference,1.564,1.564,4,RNA miss,assessed,0,,
 ramipril,CHEMBL1168,Too little data,All gene tests were above the estimated blood level.,first reference,0.02862,0.02862,0,no level,two levels,0,lower,
-ranitidine,CHEMBL1790041,Too little data,We have just one gene reading in range.,first reference,1.275,1.275,1,one level,two levels,0,single,
+ranitidine,CHEMBL1790041,Too little data,The lab and blood records don’t identify the same form clearly enough to compare them.,first reference,1.275,1.275,0,identity unresolved,verify drug form,0,material,
 ranolazine,CHEMBL1404,Fell short,The drug didn’t change gene activity enough at both levels.,first reference,2.736,2.736,6,RNA miss,assessed,0,,
 rasagiline,CHEMBL887,Too little data,All gene tests were above the estimated blood level.,first reference,0.007644000000000001,0.007644000000000001,0,no level,two levels,0,lower,
 regorafenib,CHEMBL1946170,Too little data,All gene tests were above the estimated blood level. Growth data cover two lower levels.,first reference,0.037000000000000005,0.037000000000000005,0,no level,two levels,1,lower,2
