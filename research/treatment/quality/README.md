@@ -1,5 +1,7 @@
 # Which osteoporosis results have repeat measurements?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **120 of the 157 medicines still fell short with repeated measurements.** We could use the original levels for 114 and other levels for 6. **37** need more data. Azacitidine remains uncertain.
 
 Bortezomib’s one encouraging level had quality-passing samples on two plates. Secnidazole’s had only one. Both still need another level and an independent check. The [bortezomib study](../clinical_overlap/README.md) found no clear bone benefit and raised a concern about nerve damage.

@@ -1,5 +1,7 @@
 # Can we answer more questions with fewer tests for osteoporosis?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **Yes, when the two levels are fixed in advance.** Both must change gene activity enough. If the first misses, the second cannot make that pair pass. A missing measurement by itself tells us nothing.
 
 **40 of 42 incomplete comparisons** already missed the gene target at the higher level. Adding only a lower reading cannot rescue those pairs. All 42 still count as incomplete. A repeat or different levels could give another answer.
