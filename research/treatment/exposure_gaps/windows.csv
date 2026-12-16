@@ -1,0 +1,144 @@
+mode,name,key,source,row,active,peak_min,peak_max,level_boundary,high,low,result,pg_result,lower_plates,higher_plates
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.1.1.OG000,1,0.0,0.00024240720046348258,0,,,no level,no level,,
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.1.1.OG001,1,0.0,4.848144009269652e-05,0,,,no level,no level,,
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.2.1.OG000,1,0.0,0.0004363329608342686,0,,,no level,no level,,
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.2.1.OG001,1,0.0,9.696288018539303e-05,0,,,no level,no level,,
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.3.1.OG000,1,0.0,0.0003636108006952238,0,,,no level,no level,,
+source,adapalene,CHEMBL1265,total upper bound,NCT00660985.3.1.OG001,1,0.0,7.272216013904476e-05,0,,,no level,no level,,
+continuous,adapalene,CHEMBL1265,total upper bound,across studies,1,0.0,0.0004363329608342686,0,,,no level,no level,,
+half to double,adapalene,CHEMBL1265,total upper bound,across studies,0,0.0,0.0008726659216685372,0,,,no level,no level,,
+two plates,adapalene,CHEMBL1265,total upper bound,across studies,1,0.0,0.0004363329608342686,0,,,no level,no level,,
+source,avanafil,CHEMBL1963681,adult study,AV1.1,1,0.0704810314902058,0.0704810314902058,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,avanafil,CHEMBL1963681,adult study,AV1.2,1,0.0645094635920324,0.0645094635920324,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,avanafil,CHEMBL1963681,adult study,AV1.3,1,0.04754525167369204,0.04754525167369204,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,avanafil,CHEMBL1963681,adult study,AV1.4,1,0.0475659145383916,0.0475659145383916,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+continuous,avanafil,CHEMBL1963681,adult study,across studies,1,0.04754525167369204,0.0704810314902058,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+half to double,avanafil,CHEMBL1963681,adult study,across studies,0,0.02377262583684602,0.1409620629804116,0.00949668,0.00949668,,one level,one level,,1
+half to double,avanafil,CHEMBL1963681,adult study,across studies,0,0.02377262583684602,0.1409620629804116,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+half to double,avanafil,CHEMBL1963681,adult study,across studies,0,0.02377262583684602,0.1409620629804116,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,1,1
+two plates,avanafil,CHEMBL1963681,adult study,across studies,1,0.04754525167369204,0.0704810314902058,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT01854944.6.1.OG000,1,0.0,0.004359087313210801,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT01854944.6.1.OG001,1,0.0,0.0016087107941611294,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT01854944.6.1.OG002,1,0.0,0.002452851511957507,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT03902574.1.1.OG000,1,0.0,0.0008064311529439983,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT03902574.1.1.OG001,1,0.0,0.0008386053688272209,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT03902574.1.1.OG002,1,0.0,0.0008216533626091789,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT06036108.1.1.OG000,1,0.0,0.007676837101599023,0,,,no level,no level,,
+source,brexpiprazole,CHEMBL2105760,adult study,NCT06036108.1.1.OG001,1,0.0,0.012634434022099881,0,,,no level,no level,,
+continuous,brexpiprazole,CHEMBL2105760,adult study,across studies,1,0.0,0.012634434022099881,0,,,no level,no level,,
+half to double,brexpiprazole,CHEMBL2105760,adult study,across studies,0,0.0,0.025268868044199762,0,,,no level,no level,,
+two plates,brexpiprazole,CHEMBL2105760,adult study,across studies,1,0.0,0.012634434022099881,0,,,no level,no level,,
+source,doxapram,CHEMBL1754,adult study,DX1.1,1,3.9436113664944146,4.614864365046656,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,doxapram,CHEMBL1754,adult study,DX2.1,1,2.582717771507677,3.022329307083452,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,doxapram,CHEMBL1754,adult study,DX3.1,1,2.980058967124243,3.4873030466347523,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+continuous,doxapram,CHEMBL1754,adult study,across studies,1,2.582717771507677,4.614864365046656,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+half to double,doxapram,CHEMBL1754,adult study,across studies,0,1.2913588857538385,9.229728730093312,0.769231,0.769231,0.37037,RNA miss,RNA miss,2,2
+half to double,doxapram,CHEMBL1754,adult study,across studies,0,1.2913588857538385,9.229728730093312,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+two plates,doxapram,CHEMBL1754,adult study,across studies,1,2.582717771507677,4.614864365046656,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,macitentan,CHEMBL2103873,adult study,MA1.1,1,0.0,0.00038586936197265937,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.2,1,0.0,0.0005133592392764014,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.3,1,0.0,0.0011423093006415292,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.4,1,0.0,0.0018018569325595549,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.5,1,0.0,0.004436647730170225,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.6,1,0.0,0.006306499263958442,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.7,1,0.0,0.007904372392832008,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.8,1,0.0,0.013428933742660834,0,,,no level,no level,,
+source,macitentan,CHEMBL2103873,adult study,MA1.8,1,0.0,0.013428933742660834,0.00949668,0.00949668,,one level,one level,,2
+continuous,macitentan,CHEMBL2103873,adult study,across studies,1,0.0,0.013428933742660834,0,,,no level,no level,,
+continuous,macitentan,CHEMBL2103873,adult study,across studies,1,0.0,0.013428933742660834,0.00949668,0.00949668,,one level,one level,,2
+half to double,macitentan,CHEMBL2103873,adult study,across studies,0,0.0,0.02685786748532167,0,,,no level,no level,,
+half to double,macitentan,CHEMBL2103873,adult study,across studies,0,0.0,0.02685786748532167,0.00949668,0.00949668,,one level,one level,,2
+two plates,macitentan,CHEMBL2103873,adult study,across studies,1,0.0,0.013428933742660834,0,,,no level,no level,,
+two plates,macitentan,CHEMBL2103873,adult study,across studies,1,0.0,0.013428933742660834,0.00949668,0.00949668,,one level,one level,,2
+source,naftifine,CHEMBL626,total upper bound,NA1.1,1,0.0,0.0031314586334314524,0,,,no level,no level,,
+source,naftifine,CHEMBL626,total upper bound,NA1.2,1,0.0,0.01287377438188486,0,,,no level,no level,,
+source,naftifine,CHEMBL626,total upper bound,NA1.2,1,0.0,0.01287377438188486,0.00949668,0.00949668,,one level,one level,,2
+continuous,naftifine,CHEMBL626,total upper bound,across studies,1,0.0,0.01287377438188486,0,,,no level,no level,,
+continuous,naftifine,CHEMBL626,total upper bound,across studies,1,0.0,0.01287377438188486,0.00949668,0.00949668,,one level,one level,,2
+half to double,naftifine,CHEMBL626,total upper bound,across studies,0,0.0,0.02574754876376972,0,,,no level,no level,,
+half to double,naftifine,CHEMBL626,total upper bound,across studies,0,0.0,0.02574754876376972,0.00949668,0.00949668,,one level,one level,,2
+two plates,naftifine,CHEMBL626,total upper bound,across studies,1,0.0,0.01287377438188486,0,,,no level,no level,,
+two plates,naftifine,CHEMBL626,total upper bound,across studies,1,0.0,0.01287377438188486,0.00949668,0.00949668,,one level,one level,,2
+source,nalbuphine,CHEMBL895,adult study,NL1.1,1,0.040565114001958315,0.040565114001958315,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,nalbuphine,CHEMBL895,adult study,NL1.2,1,0.0839278220730172,0.0839278220730172,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,nalbuphine,CHEMBL895,adult study,NL2.1,1,0.04336270807105889,0.04336270807105889,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+source,nalbuphine,CHEMBL895,adult study,NL2.2,1,0.07833263393481606,0.07833263393481606,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+continuous,nalbuphine,CHEMBL895,adult study,across studies,1,0.040565114001958315,0.0839278220730172,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+half to double,nalbuphine,CHEMBL895,adult study,across studies,0,0.020282557000979157,0.1678556441460344,0.00949668,0.00949668,,one level,one level,,1
+half to double,nalbuphine,CHEMBL895,adult study,across studies,0,0.020282557000979157,0.1678556441460344,0.02849,0.02849,0.00949668,RNA miss,RNA miss,1,1
+half to double,nalbuphine,CHEMBL895,adult study,across studies,0,0.020282557000979157,0.1678556441460344,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,1,1
+two plates,nalbuphine,CHEMBL895,adult study,across studies,1,0.040565114001958315,0.0839278220730172,0,,,no level,no level,,
+source,nepafenac,CHEMBL1021,total upper bound,NE1.1,1,0.0,0.003621863313002136,0,,,no level,no level,,
+source,nepafenac,CHEMBL1021,total upper bound,NE1.2,1,0.0,0.0033308558372560355,0,,,no level,no level,,
+continuous,nepafenac,CHEMBL1021,total upper bound,across studies,1,0.0,0.003621863313002136,0,,,no level,no level,,
+half to double,nepafenac,CHEMBL1021,total upper bound,across studies,0,0.0,0.007243726626004272,0,,,no level,no level,,
+two plates,nepafenac,CHEMBL1021,total upper bound,across studies,1,0.0,0.003621863313002136,0,,,no level,no level,,
+source,paricalcitol,CHEMBL1200622,adult study,PA1.1,1,0.0,5.280261900990288e-07,0,,,no level,no level,,
+source,paricalcitol,CHEMBL1200622,adult study,PA1.2,1,0.0,2.880142855085612e-07,0,,,no level,no level,,
+source,paricalcitol,CHEMBL1200622,adult study,PA1.3,1,0.0,2.760136902790378e-06,0,,,no level,no level,,
+source,paricalcitol,CHEMBL1200622,adult study,PA1.4,1,0.0,1.982498331917263e-06,0,,,no level,no level,,
+continuous,paricalcitol,CHEMBL1200622,adult study,across studies,1,0.0,2.760136902790378e-06,0,,,no level,no level,,
+half to double,paricalcitol,CHEMBL1200622,adult study,across studies,0,0.0,5.520273805580756e-06,0,,,no level,no level,,
+two plates,paricalcitol,CHEMBL1200622,adult study,across studies,1,0.0,2.760136902790378e-06,0,,,no level,no level,,
+source,rilpivirine,CHEMBL175691,adult study,RL1.1,1,0.0007368432543364591,0.0007368432543364591,0,,,no level,no level,,
+source,rilpivirine,CHEMBL175691,adult study,RL1.2,1,0.0016701780431626406,0.0016701780431626406,0,,,no level,no level,,
+continuous,rilpivirine,CHEMBL175691,adult study,across studies,1,0.0007368432543364591,0.0016701780431626406,0,,,no level,no level,,
+half to double,rilpivirine,CHEMBL175691,adult study,across studies,0,0.00036842162716822953,0.003340356086325281,0,,,no level,no level,,
+two plates,rilpivirine,CHEMBL175691,adult study,across studies,1,0.0007368432543364591,0.0016701780431626406,0,,,no level,no level,,
+source,rimegepant,CHEMBL2178422,adult study,RI1.1,1,0.07011282028258385,0.07011282028258385,0.0411523,0.0411523,,one level,one level,,2
+source,rimegepant,CHEMBL2178422,adult study,RI1.2,1,0.07056178177852356,0.07056178177852356,0.0411523,0.0411523,,one level,one level,,2
+continuous,rimegepant,CHEMBL2178422,adult study,across studies,1,0.07011282028258385,0.07056178177852356,0.0411523,0.0411523,,one level,one level,,2
+half to double,rimegepant,CHEMBL2178422,adult study,across studies,0,0.035056410141291926,0.1411235635570471,0,,,no level,no level,,
+half to double,rimegepant,CHEMBL2178422,adult study,across studies,0,0.035056410141291926,0.1411235635570471,0.0411523,0.0411523,,one level,one level,,2
+two plates,rimegepant,CHEMBL2178422,adult study,across studies,1,0.07011282028258385,0.07056178177852356,0.0411523,0.0411523,,one level,one level,,2
+source,rupatadine,CHEMBL91397,adult study,RU1.1,1,0.00011106623586429726,0.00016659935379644588,0,,,no level,no level,,
+source,rupatadine,CHEMBL91397,adult study,RU1.2,1,0.00012068236018155242,0.00018102354027232863,0,,,no level,no level,,
+source,rupatadine,CHEMBL91397,adult study,RU1.3,1,0.00016539733825678897,0.00024809600738518345,0,,,no level,no level,,
+source,rupatadine,CHEMBL91397,adult study,RU1.4,1,0.000256029309946919,0.0003840439649203785,0,,,no level,no level,,
+source,rupatadine,CHEMBL91397,adult study,RU1.5,1,0.00043585083467959074,0.0006537762520193861,0,,,no level,no level,,
+source,rupatadine,CHEMBL91397,adult study,RU1.6,1,0.00043825486575890457,0.0006573822986383569,0,,,no level,no level,,
+continuous,rupatadine,CHEMBL91397,adult study,across studies,1,0.00011106623586429726,0.0006573822986383569,0,,,no level,no level,,
+half to double,rupatadine,CHEMBL91397,adult study,across studies,0,5.553311793214863e-05,0.0013147645972767137,0,,,no level,no level,,
+two plates,rupatadine,CHEMBL91397,adult study,across studies,1,0.00011106623586429726,0.0006573822986383569,0,,,no level,no level,,
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,0,,,no level,no level,,
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,0.00949668,0.00949668,,one level,one level,,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB1.1,1,0.0,9.59934511306067,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,0,,,no level,no level,,
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,0.00949668,0.00949668,,one level,one level,,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.1,1,0.0,9.825878331068001,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,0,,,no level,no level,,
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,0.00949668,0.00949668,,one level,one level,,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.2,1,0.0,13.414370443593228,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,0,,,no level,no level,,
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,0.00949668,0.00949668,,one level,one level,,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+source,trimethobenzamide,CHEMBL1201256,total upper bound,TB2.3,1,0.0,13.380905309114873,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0,,,no level,no level,,
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.00949668,0.00949668,,one level,one level,,2
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+continuous,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,0,,,no level,no level,,
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,0.00949668,0.00949668,,one level,one level,,2
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+half to double,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,0,0.0,26.828740887186456,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0,,,no level,no level,,
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.00949668,0.00949668,,one level,one level,,2
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.02849,0.02849,0.00949668,RNA miss,RNA miss,2,2
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.0854701,0.0854701,0.02849,RNA miss,RNA miss,2,2
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,0.769231,0.769231,0.0854701,RNA miss,RNA miss,2,2
+two plates,trimethobenzamide,CHEMBL1201256,total upper bound,across studies,1,0.0,13.414370443593228,2.30769,2.30769,0.769231,RNA miss,RNA miss,2,2

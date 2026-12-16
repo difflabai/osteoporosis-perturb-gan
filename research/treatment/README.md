@@ -2,9 +2,11 @@
 
 **No. One lab result needs a closer look.** **Azacitidine** met both checks only when we used a brief blood peak from one study. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](../../docs/decision.svg)
+![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
-Of 329 medicines, **157** fell short and **171** still lack data. We found patient comparisons for three of those 171. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](direct_trials/README.md)
+Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](direct_trials/README.md)
+
+Blood studies let us check avanafil, doxapram and nalbuphine. All three fell short on gene activity. Only doxapram had repeat samples at both levels. [What changed](exposure_gaps/README.md)
 
 ## What’s worth testing next in the lab?
 
@@ -39,9 +41,9 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](paired_cells/README.md)
 
-**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](first_result/README.md)
+**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 120 of 157 medicines still fell short. We could recheck 114 at the original levels and 6 at other measured levels. The remaining 37 need more data. [Check the repeats](quality/README.md)
+**Did the results hold up when we required repeat measurements?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
 
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 

@@ -1,5 +1,7 @@
 # What can we compare next for osteoporosis?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **We set both drugs aside.** Bortezomib has the stronger gene result, but [the human study](../clinical_overlap/README.md) raised concerns about nerve problems and showed no clear bone density benefit. Both it and secnidazole need just one more level to complete the comparison. Each has one qualifying measurement in leukemia cells. Neither has shown that it prevents broken bones here.
 
 [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [23 follow-ups with the exact missing levels](measurements.csv) · [All 329 decisions](current.csv) · [Methods and sources](REPLAY.md)

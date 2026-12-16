@@ -1,5 +1,7 @@
 # What can trials tell us about the gaps in our osteoporosis search?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **Melatonin is worth a second look as a research question.** Over one year, women with low bone mass lost less bone at the narrow part of the hip on melatonin than on placebo. The study cannot tell us whether melatonin prevents fractures. It did not test treatment of established osteoporosis.
 
 ## Check the hip result before calling it a lead

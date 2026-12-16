@@ -6,14 +6,16 @@
 
 **Azacitidine** met both checks only when we used a brief blood peak from one study. We found no evidence here that it prevents broken bones.
 
-![Osteoporosis. Of 329 medicines, 1 depends on the study, 157 fell short and 171 had too little data.](docs/decision.svg)
+![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-Of 329 medicines, **157** fell short and **171** still lack data. We found patient comparisons for three of those 171. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
+Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
+
+[Three more drugs fell short](research/treatment/exposure_gaps/README.md) after we checked blood levels.
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t establish a benefit to patients. Drug levels in blood can differ from those in bone. [How we compared medicines](research/treatment/clinical_levels/PLAN.md)
+We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t establish a benefit to patients. Drug levels in blood can differ from those in bone. [How we compared medicines](research/treatment/exposure_gaps/PLAN.md)
 
 ## Next experiment
 
@@ -57,9 +59,9 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 ### Could one reading save a second test?
 
-**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
+**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 120 of 157 medicines still fell short. We could recheck 114 at the original levels and 6 at other measured levels. The remaining 37 need more data. [Check the repeats](research/treatment/quality/README.md)
+**Did the results hold up when we required repeat measurements?** 121 of 160 medicines still fell short. We could recheck 115 at the original levels and 6 at other measured levels. The remaining 39 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
 
 ### What did we find beyond the product lists?
 
