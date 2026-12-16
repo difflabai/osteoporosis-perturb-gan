@@ -1,0 +1,5 @@
+key,name,sid,archive,missing,low_peak,high_peak,after,retained,side,target,matched,percent,excluded,result
+CHEMBL1503,omeprazole,124882677,same,1,0.03138331441938024,0.03890204502292835,change pair,1,low,0.0006103515625,,,,unknown
+CHEMBL1503,omeprazole,124882677,same,1,0.03138331441938024,0.03890204502292835,change pair,1,high,0.00244140625,0.00232,93.9973,0,no warning
+CHEMBL1946170,regorafenib,137275982,same,1,0.0258895118480762,0.040387638482998874,no alternative,0,low,0.00244140625,0.00232,130.652,0,no warning
+CHEMBL1946170,regorafenib,137275982,same,1,0.0258895118480762,0.040387638482998874,no alternative,0,high,0.009765625,,,,unknown
