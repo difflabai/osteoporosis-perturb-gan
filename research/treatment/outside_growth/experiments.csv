@@ -1,0 +1,13 @@
+key,name,study,original_high,original_low,initial_match,initial_warning,original_still_fits,smallest,additional_groups,failed_groups,design_limit,original_same_test,other_growth_pair,sanger_pair,same_test,plan,high,low,tests_fit,at_high,at_low,common_lines,common_assays,high_activity,low_activity,high_line_warnings,low_line_warnings,warning,nearby,warnings,any_low_line,strict,moved
+CHEMBL760,anagrelide,osteo,0.00244140625,0.0006103515625,no match,,True,0.0065279999999999982,0,,0.0032639999999999991,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL107,colchicine,osteo,0.00062502875801512996,6.2502875801512996e-05,one level,False,True,0.0038125000000000004,0,,0.0038125000000000004,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL2028663,dabrafenib,osteo,0.00244140625,0.0006103515625,no match,,True,0.014580000000000013,0,,0.0072900000000000065,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL298734,lonafarnib,osteo,0.009765625,0.00244140625,no match,,True,0.027999999999999997,0,,0.013999999999999999,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL580,lorazepam,osteo,0.00244140625,0.0006103515625,no match,,True,0.0089999999999999993,0,,0.0044999999999999997,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL685,mebendazole,osteo,0.00244140625,0.0006103515625,both,False,True,0.0065000000000000006,0,,0.0032500000000000003,True,True,False,True,146,0.00244140625,0.0006103515625,PRISM,0.0029479001382488501,0.00058958004608294901,5,10,3.1616605607000001,1.7684218866999999,0,0,False,9,0,0,True,False
+CHEMBL1503,omeprazole,osteo,0.0390625,0.009765625,no match,,True,0.1085,0,,0.05425,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL1219,rabeprazole,osteo,0.00244140625,0.0006103515625,no match,,True,0.057599999999999998,0,,0.028799999999999999,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL1946170,regorafenib,osteo,0.009765625,0.00244140625,no match,,True,0.025499999999999998,0,,0.018500000000000003,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL2107834,riociguat,osteo,0.00244140625,0.0006103515625,no match,,True,0.0141,0,,0.0070499999999999998,False,True,False,False,,,,,,,,,,,,,,,,,,False
+CHEMBL1027,tiagabine,osteo,0.009765625,0.00244140625,one level,False,True,0.025559999999999999,0,,0.01278,False,True,False,True,245,0.00244140625,0.0006103515625,PRISM,0.00294930875576037,0.00058986175115207404,5,22,-0.6517915084,-1.7475507877000001,0,0,False,6,0,0,False,True
+CHEMBL1086440,triclabendazole,osteo,0.009765625,0.00244140625,one level,False,True,0.03827999999999996,0,,0.01913999999999998,False,True,False,True,249,0.00244140625,0.0006103515625,PRISM,0.00294930875576037,0.00058986175115207404,5,10,-1.3282740723999999,-2.1101666577999998,0,0,False,3,0,0,True,True
