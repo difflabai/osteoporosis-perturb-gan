@@ -1,0 +1,29 @@
+study,key,name,plan,result,identity,lists,particle,earlier_low,earlier_high,total_groups,free_groups,max_total,min_free,max_free,profile,wells,all_direct_short,any_direct_clear,all_have_pair
+osteo,CHEMBL1483,albendazole,False,Fell short,consistent,0,False,1.2833999999999999,1.2833999999999999,4,4,0.48579547595896555,0.018112746760735363,0.05343750235548621,no pair,no pair|gene change fell short,False,False,False
+osteo,CHEMBL760,anagrelide,True,Too little data,consistent,0,False,0.006527999999999998,0.006527999999999998,2,0,0.01983662121425113,,,,,,,
+osteo,CHEMBL1112,aripiprazole,False,Too little data,consistent,0,False,0.01,0.01,5,5,0.1226599820693408,0.0,0.001226599820693408,no pair,no pair,False,False,False
+osteo,CHEMBL2105759,baricitinib,False,Fell short,consistent,2,False,0.132616,0.132616,1,1,0.09476988686844756,0.04738494343422378,0.04738494343422378,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL409,bicalutamide,False,Too little data,consistent,0,False,0.0788,0.0788,0,0,,,,,,,,
+osteo,CHEMBL288441,bosutinib,False,Too little data,consistent,1,False,0.0144,0.0144,2,2,0.3223641546141433,0.00957666611368332,0.019341849276848597,no pair,no pair,False,False,False
+osteo,CHEMBL30,cimetidine,False,Fell short,consistent,0,False,3.6450000000000005,3.6450000000000005,2,2,4.184713905851862,3.0992244805763494,3.34777112468149,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL107,colchicine,True,Too little data,consistent,2,False,0.0096,0.0096,2,2,0.015521613847282342,0.0038178163092105755,0.009468184446842227,no pair,no pair,False,False,False
+osteo,CHEMBL2028663,dabrafenib,True,Too little data,consistent,7,False,0.014580000000000013,0.014580000000000013,1,1,2.8446381073725786,0.008533914322117735,0.008533914322117735,no pair,no pair,False,False,False
+osteo,CHEMBL92,docetaxel anhydrous,False,Fell short,consistent,5,False,0.1784,0.1784,0,1,,0.0877594722053745,0.0877594722053745,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL941,imatinib,False,Fell short,consistent,0,False,0.374789813820628,0.374789813820628,2,2,7.784812049876928,0.37731835539843805,0.3892406024938464,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL79,lidocaine,False,Fell short,consistent,0,False,4.5,4.5,3,3,0.9601310898981408,0.16642272224901106,0.28803932696944223,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL298734,lonafarnib,True,Too little data,consistent,0,False,0.027999999999999997,0.027999999999999997,2,2,1.5090039321762216,0.0,0.015090039321762217,no pair,no pair,False,False,False
+osteo,CHEMBL580,lorazepam,True,Too little data,consistent,0,False,0.009,0.009,1,1,0.06227367411563598,0.009341051117345397,0.009341051117345397,no pair,no pair,False,False,False
+osteo,CHEMBL685,mebendazole,True,Too little data,consistent,0,False,0.006500000000000001,0.006500000000000001,4,4,0.4652926873869786,0.002370486762524636,0.046529268738697865,no pair,no pair,False,False,False
+osteo,CHEMBL13,metoprolol,False,Fell short,consistent,0,False,0.74385,0.74385,4,4,0.4469478510971728,0.33695005778530784,0.40225306598745547,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL1201212,midodrine,False,Too little data,consistent,2,False,0.06509999999999999,0.06509999999999999,2,2,0.0440448943315794,0.026242747130666863,0.03083142603210558,no pair,no pair|gene change fell short,False,False,False
+osteo,CHEMBL255863,nilotinib,False,Too little data,consistent,12,True,0.027199999999999905,0.027199999999999905,4,4,4.267967956247664,0.01144419726321276,0.08535935912495328,no pair|gene change fell short,no pair|gene change fell short,False,False,False
+osteo,CHEMBL1503,omeprazole,True,Too little data,consistent,0,False,0.1085,0.1085,4,4,0.778040900458567,0.03138331441938024,0.03890204502292835,no pair,no pair,False,False,False
+osteo,CHEMBL500,pindolol,False,Too little data,consistent,0,False,0.07447999999999999,0.07447999999999999,2,2,0.5839098604254086,0.20102607056852687,0.35034591625524514,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL1294,quinidine,False,Fell short,consistent,0,False,3.15,3.15,2,2,3.0731388553251304,0.32217098611693346,0.6146277710650261,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL1219,rabeprazole,True,Too little data,consistent,0,False,0.0576,0.0576,4,4,1.700899427182008,0.04210134343763127,0.0629332788057343,no pair,no pair,False,False,False
+osteo,CHEMBL1946170,regorafenib,True,Too little data,consistent,2,False,0.037000000000000005,0.037000000000000005,2,2,8.077527696599775,0.0258895118480762,0.040387638482998874,no pair,no pair,False,False,False
+osteo,CHEMBL2107834,riociguat,True,Too little data,consistent,2,False,0.0141,0.0141,8,8,0.19932579588280971,0.0018701588924871695,0.009966289794140486,no pair,no pair,False,False,False
+osteo,CHEMBL810,temozolomide,False,Fell short,consistent,0,False,5.4,5.4,2,0,38.629129453938624,,,,,,,
+osteo,CHEMBL468,thalidomide,False,Fell short,consistent,0,False,4.905,4.905,4,4,13.321302854398935,0.8163170470079347,5.994586284479521,gene change fell short,gene change fell short,True,False,True
+osteo,CHEMBL1027,tiagabine,True,Too little data,consistent,0,False,0.02556,0.02556,11,11,1.4698090047103116,0.003408252764545651,0.05879236018841247,no pair,no pair,False,False,False
+osteo,CHEMBL1086440,triclabendazole,True,Too little data,consistent,0,False,0.03827999999999996,0.03827999999999996,1,1,2.1408810976881263,0.07064907622370815,0.07064907622370815,no pair,no pair,False,False,False
