@@ -106,7 +106,7 @@ palbociclib,CHEMBL189963,single,0.019698000000000004,0.019698000000000004,first 
 paricalcitol,CHEMBL1200622,lower,0.0,2.760136902790378e-06,adult study,,1,0,0,no positive lower estimate,,,,,,,,,
 paroxetine,CHEMBL490,single,0.015,0.015,first reference,,8,0,1,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
 phentolamine,CHEMBL597,lower,0.03956,0.03956,first reference,,4,0,0,two to compare,2,2,2,0,2,2,0,2,2
-phenylephrine,CHEMBL1215,blood,,,none,,2,0,0,no peak,,,,,,,,,
+phenylephrine,CHEMBL1215,lower,0.0,0.02686474331371705,total upper bound,,2,0,0,no positive lower estimate,,,,,,,,,
 pimavanserin,CHEMBL2111101,lower,0.011664099999999995,0.011664099999999995,first reference,,9,0,1,two to compare,2,2,2,0,2,2,1,2,2
 pimozide,CHEMBL1423,lower,0.0055000000000000005,0.0055000000000000005,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 pindolol,CHEMBL500,single,0.07447999999999999,0.07447999999999999,first reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,0,2,2
@@ -139,7 +139,7 @@ suvorexant,CHEMBL1083659,lower,0.0068000000000000005,0.0068000000000000005,first
 talazoparib,CHEMBL3137320,single,0.01118,0.01118,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
 tamoxifen,CHEMBL83,lower,0.0017000000000000001,0.0017000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 tamsulosin,CHEMBL836,lower,0.0017000000000000001,0.0017000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
-tazarotene,CHEMBL1657,blood,,,none,,6,1,0,no peak,,,,,,,,,
+tazarotene,CHEMBL1657,lower,0.0,3.596313778377163e-05,total upper bound,,6,1,0,no positive lower estimate,,,,,,,,,
 telmisartan,CHEMBL1017,lower,0.00585,0.00585,first reference,,5,1,0,two to compare,2,2,2,0,2,2,2,2,2
 terbinafine,CHEMBL822,lower,0.000235,0.000235,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 tetracaine,CHEMBL698,blood,,,none,,0,0,0,no peak,,,,,,,,,

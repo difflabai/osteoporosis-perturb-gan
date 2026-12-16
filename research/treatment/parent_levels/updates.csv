@@ -1,0 +1,3 @@
+name,key,result,source,peak_min,peak_max,levels_in_range,possible_results,pg_possible_results,priority,lowest,first_possible_pair,levels_at_min,levels_at_max,stress_results,stress_pg,repeat_check,fewest_passing_plates,repeat_result,sources
+phenylephrine,CHEMBL1215,Too little data,total upper bound,0.0,0.02686474331371705,0,no level,no level,all readings above range,0.0411523,0.123457,0,0,no level | one level,no level | one level,,,no level,FR.P1|FR.P2|FR.P3
+tazarotene,CHEMBL1657,Too little data,total upper bound,0.0,3.596313778377163e-05,0,no level,no level,all readings above range,0.00949668,0.02849,0,0,no level,no level,,,no level,FR.T1|FR.T2|FR.T3|FR.T4|FR.T5|FR.T6|FR.T7|FR.T8|FR.T9
