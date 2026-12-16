@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens)
+**Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
 
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials)
 

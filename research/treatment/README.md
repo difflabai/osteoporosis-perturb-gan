@@ -8,6 +8,8 @@
 
 **38 of the 168 medicines missing data had a result in a different lab test.** 38 had no clear result in our earlier cell search. Those results can help us decide what to measure next. [Look up the medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#screenknown)
 
+**We recovered 17 growth tests from the original experiment.** 6 raised a warning at two neighboring drug levels. For bortezomib the warning came near the promising gene reading. We’d keep it off the shortlist. [See what changed](cell_functions/README.md)
+
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](paired_trials/README.md)
 
 <details>
