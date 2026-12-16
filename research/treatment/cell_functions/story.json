@@ -1,0 +1,10 @@
+{
+  "title": "Did the extra growth data change the case for bortezomib?",
+  "lead": "A second look at bortezomib reinforces the reason to set it aside.",
+  "focus": "One gene reading looked promising for bone loss. In another test at two levels around it, the cells gave only 66% of the usual signal. Other growth tests had already raised concerns.",
+  "take": "The growth readings came from human cells in a lymphoma study. They tell us to question a gene change when cell growth also slowed. They don’t measure bone strength.",
+  "model": "CellGemma’s drug list had one growth warning in ten. ParticleGAN’s two lists had four and five, with one unknown in the second list. Generated inputs changed one of 20 choices and avoided one warning in the first list.",
+  "detail": "Bortezomib had one gene reading at 0.00977 µM. Its original growth panel looked reassuring near that level. In this experiment the signal fell to 65.6% at 0.00703 µM and 66.0% at 0.021 µM. Both levels lie below the earlier 0.0547 µM estimate. The comparison uses the full series, as neither concentration is within 1.25-fold of the gene reading. The [earlier growth checks](../growth_panels/warnings.csv) and [human comparison](../clinical_overlap/README.md) already argued against pursuing it. These are not human fracture data.\n\n[One calcification experiment](https://pubmed.ncbi.nlm.nih.gov/19339083/) marked raloxifene and ipriflavone active without comparable magnitudes. In [human bone-forming cells](https://pubmed.ncbi.nlm.nih.gov/17088489/), concentrations associated with 20% less DNA synthesis for four antibiotics were above the blood estimates. The larger Saos-2 panel used bone cancer cells. The three raloxifene entries in people refer to a single source and add no independent patient group.",
+  "sample": "Only bortezomib",
+  "short": "[Why we’d set bortezomib aside](#growth-records)"
+}

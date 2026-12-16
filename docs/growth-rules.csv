@@ -1,0 +1,397 @@
+pool,outcome,model,n,known,observed,chosen,warnings,no_warning,unknown,max_warnings,names
+exact,Submitted call,Fingerprint,36,36,0,10,0,10,0,0,
+exact,Submitted call,Three neighbors,36,36,0,10,0,10,0,0,
+exact,Submitted call,ChemBERTa,36,36,0,10,0,10,0,0,
+exact,Submitted call,Assay networks,36,36,0,10,0,10,0,0,
+exact,Submitted call,CellGemma drug,36,36,0,10,0,10,0,0,
+exact,Submitted call,CellGemma measured,36,36,0,10,0,10,0,0,
+exact,Submitted call,CellGemma generated,36,36,0,10,0,10,0,0,
+exact,Submitted call,Linked measured,36,36,0,10,0,10,0,0,
+exact,Submitted call,Linked generated,36,36,0,10,0,10,0,0,
+exact,Submitted call,PC3,36,36,0,10,0,10,0,0,
+exact,Submitted call,MCF7,36,36,0,10,0,10,0,0,
+exact,Submitted call,PC3 transfer,36,36,0,10,0,10,0,0,
+exact,Submitted call,MCF7 transfer,36,36,0,10,0,10,0,0,
+exact,Submitted call,Joint transfer,36,36,0,10,0,10,0,0,
+exact,Submitted call,Full measured,36,36,0,10,0,10,0,0,
+exact,Submitted call,Full generated,36,36,0,10,0,10,0,0,
+exact,Submitted call,Other cells,36,36,0,10,0,10,0,0,
+exact,Submitted call,Regression,36,36,0,10,0,10,0,0,
+exact,Submitted call,Regression without ParticleGAN,36,36,0,10,0,10,0,0,
+exact,Submitted call,Example mean,36,36,0,10,0,10,0,0,
+exact,Submitted call,Gaussian search,36,36,0,10,0,10,0,0,
+exact,Submitted call,Random search,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN 300,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN 750,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN,36,36,0,10,0,10,0,0,
+exact,Submitted call,Example mean repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,Gaussian search repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,Random search repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN 300 repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN 750 repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,ParticleGAN repeat,36,36,0,10,0,10,0,0,
+exact,Submitted call,Measured substitute,36,36,0,10,0,10,0,0,
+exact,Submitted call,Measured substitute repeat,36,36,0,10,0,10,0,0,
+exact,Near 1 µM,Fingerprint,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Three neighbors,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,ChemBERTa,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Assay networks,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,CellGemma drug,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,CellGemma measured,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,CellGemma generated,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Linked measured,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Linked generated,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,PC3,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,MCF7,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,PC3 transfer,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,MCF7 transfer,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Joint transfer,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Full measured,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Full generated,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Other cells,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Regression,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Regression without ParticleGAN,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Example mean,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Gaussian search,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Random search,36,6,0,10,0,2,8,8,
+exact,Near 1 µM,ParticleGAN 300,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,ParticleGAN 750,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,ParticleGAN,36,6,0,10,0,2,8,8,
+exact,Near 1 µM,Example mean repeat,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Gaussian search repeat,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,Random search repeat,36,6,0,10,0,0,10,10,
+exact,Near 1 µM,ParticleGAN 300 repeat,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,ParticleGAN 750 repeat,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,ParticleGAN repeat,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Measured substitute,36,6,0,10,0,1,9,9,
+exact,Near 1 µM,Measured substitute repeat,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Fingerprint,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Three neighbors,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,ChemBERTa,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Assay networks,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,CellGemma drug,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,CellGemma measured,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,CellGemma generated,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Linked measured,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Linked generated,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,PC3,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,MCF7,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,PC3 transfer,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,MCF7 transfer,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Joint transfer,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Full measured,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Full generated,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Other cells,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Regression,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Regression without ParticleGAN,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Example mean,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Gaussian search,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Random search,36,6,0,10,0,2,8,8,
+exact,Near 10 µM,ParticleGAN 300,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,ParticleGAN 750,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,ParticleGAN,36,6,0,10,0,2,8,8,
+exact,Near 10 µM,Example mean repeat,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Gaussian search repeat,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,Random search repeat,36,6,0,10,0,0,10,10,
+exact,Near 10 µM,ParticleGAN 300 repeat,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,ParticleGAN 750 repeat,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,ParticleGAN repeat,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Measured substitute,36,6,0,10,0,1,9,9,
+exact,Near 10 µM,Measured substitute repeat,36,6,0,10,0,1,9,9,
+exact,Any level,Fingerprint,36,31,25,10,7,2,1,8,quizartinib|fedratinib|nilotinib|pazopanib|azacitidine|crizotinib|erlotinib
+exact,Any level,Three neighbors,36,31,25,10,7,0,3,10,ibrutinib|azacitidine|fedratinib|crizotinib|nilotinib|quizartinib|trametinib
+exact,Any level,ChemBERTa,36,31,25,10,7,0,3,10,podofilox|quizartinib|lenvatinib|trametinib|crizotinib|azacitidine|cabozantinib
+exact,Any level,Assay networks,36,31,25,10,8,1,1,9,pazopanib|vemurafenib|vorinostat|nilotinib|fedratinib|azacitidine|podofilox|lenvatinib
+exact,Any level,CellGemma drug,36,31,25,10,5,5,0,5,azacitidine|idelalisib|ponatinib|vemurafenib|cabozantinib
+exact,Any level,CellGemma measured,36,31,25,10,7,2,1,8,pazopanib|podofilox|vemurafenib|tivozanib|trametinib|lenvatinib|lapatinib
+exact,Any level,CellGemma generated,36,31,25,10,7,2,1,8,pazopanib|podofilox|vemurafenib|tivozanib|trametinib|lenvatinib|lapatinib
+exact,Any level,Linked measured,36,31,25,10,7,1,2,9,lenvatinib|pazopanib|podofilox|vemurafenib|tivozanib|nilotinib|quizartinib
+exact,Any level,Linked generated,36,31,25,10,8,1,1,9,pazopanib|podofilox|lenvatinib|vemurafenib|tivozanib|nilotinib|quizartinib|trametinib
+exact,Any level,PC3,36,31,25,10,8,1,1,9,crizotinib|vandetanib|nilotinib|quizartinib|erlotinib|trametinib|regorafenib|pazopanib
+exact,Any level,MCF7,36,31,25,10,8,2,0,8,azacitidine|crizotinib|nilotinib|regorafenib|pazopanib|vemurafenib|gemcitabine|cabozantinib
+exact,Any level,PC3 transfer,36,31,25,10,8,0,2,10,midostaurin|crizotinib|cabozantinib|fedratinib|erlotinib|vandetanib|tivozanib|ibrutinib
+exact,Any level,MCF7 transfer,36,31,25,10,10,0,0,10,crizotinib|pazopanib|quizartinib|regorafenib|midostaurin|vemurafenib|azacitidine|gemcitabine|tivozanib|cabozantinib
+exact,Any level,Joint transfer,36,31,25,10,10,0,0,10,crizotinib|midostaurin|cabozantinib|pazopanib|regorafenib|tivozanib|erlotinib|vemurafenib|fedratinib|azacitidine
+exact,Any level,Full measured,36,31,25,10,8,1,1,9,pazopanib|vemurafenib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib|quizartinib
+exact,Any level,Full generated,36,31,25,10,8,1,1,9,pazopanib|vemurafenib|crizotinib|podofilox|tivozanib|lenvatinib|quizartinib|nilotinib
+exact,Any level,Other cells,36,31,25,10,8,2,0,8,azacitidine|crizotinib|nilotinib|vandetanib|regorafenib|pazopanib|quizartinib|erlotinib
+exact,Any level,Regression,36,31,25,10,9,1,0,9,crizotinib|azacitidine|pazopanib|vemurafenib|midostaurin|erlotinib|nilotinib|cabozantinib|fedratinib
+exact,Any level,Regression without ParticleGAN,36,31,25,10,9,1,0,9,crizotinib|azacitidine|pazopanib|vemurafenib|midostaurin|erlotinib|cabozantinib|nilotinib|fedratinib
+exact,Any level,Example mean,36,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+exact,Any level,Gaussian search,36,31,25,10,8,1,1,9,crizotinib|azacitidine|quizartinib|fedratinib|ibrutinib|pazopanib|nilotinib|cabozantinib
+exact,Any level,Random search,36,31,25,10,7,1,2,9,crizotinib|azacitidine|idelalisib|cabozantinib|vemurafenib|efavirenz|quizartinib
+exact,Any level,ParticleGAN 300,36,31,25,10,10,0,0,10,pazopanib|tivozanib|lapatinib|podofilox|quizartinib|vorinostat|ponatinib|nilotinib|erlotinib|lenvatinib
+exact,Any level,ParticleGAN 750,36,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+exact,Any level,ParticleGAN,36,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|efavirenz
+exact,Any level,Example mean repeat,36,31,25,10,8,1,1,9,crizotinib|pazopanib|azacitidine|nilotinib|vemurafenib|quizartinib|gemcitabine|lenvatinib
+exact,Any level,Gaussian search repeat,36,31,25,10,9,0,1,10,pazopanib|crizotinib|nilotinib|quizartinib|tivozanib|erlotinib|lapatinib|lenvatinib|vemurafenib
+exact,Any level,Random search repeat,36,31,25,10,9,0,1,10,crizotinib|regorafenib|vandetanib|midostaurin|cabozantinib|quizartinib|erlotinib|lapatinib|nilotinib
+exact,Any level,ParticleGAN 300 repeat,36,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+exact,Any level,ParticleGAN 750 repeat,36,31,25,10,8,1,1,9,crizotinib|pazopanib|azacitidine|nilotinib|vemurafenib|quizartinib|gemcitabine|lenvatinib
+exact,Any level,ParticleGAN repeat,36,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+exact,Any level,Measured substitute,36,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+exact,Any level,Measured substitute repeat,36,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+exact,Adjacent levels,Fingerprint,36,32,11,10,4,5,1,5,nilotinib|pazopanib|crizotinib|erlotinib
+exact,Adjacent levels,Three neighbors,36,32,11,10,2,5,3,5,crizotinib|nilotinib
+exact,Adjacent levels,ChemBERTa,36,32,11,10,3,5,2,5,podofilox|lenvatinib|crizotinib
+exact,Adjacent levels,Assay networks,36,32,11,10,4,5,1,5,pazopanib|nilotinib|podofilox|lenvatinib
+exact,Adjacent levels,CellGemma drug,36,32,11,10,1,9,0,1,ponatinib
+exact,Adjacent levels,CellGemma measured,36,32,11,10,4,5,1,5,pazopanib|podofilox|tivozanib|lenvatinib
+exact,Adjacent levels,CellGemma generated,36,32,11,10,4,5,1,5,pazopanib|podofilox|tivozanib|lenvatinib
+exact,Adjacent levels,Linked measured,36,32,11,10,5,4,1,6,lenvatinib|pazopanib|podofilox|tivozanib|nilotinib
+exact,Adjacent levels,Linked generated,36,32,11,10,5,4,1,6,pazopanib|podofilox|lenvatinib|tivozanib|nilotinib
+exact,Adjacent levels,PC3,36,32,11,10,5,4,1,6,crizotinib|vandetanib|nilotinib|erlotinib|pazopanib
+exact,Adjacent levels,MCF7,36,32,11,10,4,6,0,4,crizotinib|nilotinib|pazopanib|gemcitabine
+exact,Adjacent levels,PC3 transfer,36,32,11,10,5,3,2,7,midostaurin|crizotinib|erlotinib|vandetanib|tivozanib
+exact,Adjacent levels,MCF7 transfer,36,32,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|gemcitabine|tivozanib
+exact,Adjacent levels,Joint transfer,36,32,11,10,5,5,0,5,crizotinib|midostaurin|pazopanib|tivozanib|erlotinib
+exact,Adjacent levels,Full measured,36,32,11,10,6,3,1,7,pazopanib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib
+exact,Adjacent levels,Full generated,36,32,11,10,6,3,1,7,pazopanib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib
+exact,Adjacent levels,Other cells,36,32,11,10,5,5,0,5,crizotinib|nilotinib|vandetanib|pazopanib|erlotinib
+exact,Adjacent levels,Regression,36,32,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|erlotinib|nilotinib
+exact,Adjacent levels,Regression without ParticleGAN,36,32,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|erlotinib|nilotinib
+exact,Adjacent levels,Example mean,36,32,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+exact,Adjacent levels,Gaussian search,36,32,11,10,3,6,1,4,crizotinib|pazopanib|nilotinib
+exact,Adjacent levels,Random search,36,32,11,10,1,8,1,2,crizotinib
+exact,Adjacent levels,ParticleGAN 300,36,32,11,10,7,3,0,7,pazopanib|tivozanib|podofilox|ponatinib|nilotinib|erlotinib|lenvatinib
+exact,Adjacent levels,ParticleGAN 750,36,32,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+exact,Adjacent levels,ParticleGAN,36,32,11,10,4,6,0,4,crizotinib|nilotinib|pazopanib|gemcitabine
+exact,Adjacent levels,Example mean repeat,36,32,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+exact,Adjacent levels,Gaussian search repeat,36,32,11,10,6,3,1,7,pazopanib|crizotinib|nilotinib|tivozanib|erlotinib|lenvatinib
+exact,Adjacent levels,Random search repeat,36,32,11,10,5,4,1,6,crizotinib|vandetanib|midostaurin|erlotinib|nilotinib
+exact,Adjacent levels,ParticleGAN 300 repeat,36,32,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+exact,Adjacent levels,ParticleGAN 750 repeat,36,32,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+exact,Adjacent levels,ParticleGAN repeat,36,32,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+exact,Adjacent levels,Measured substitute,36,32,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+exact,Adjacent levels,Measured substitute repeat,36,32,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+exact,Adjacent in range,Fingerprint,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Three neighbors,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,ChemBERTa,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,Assay networks,36,26,0,10,0,7,3,3,
+exact,Adjacent in range,CellGemma drug,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,CellGemma measured,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,CellGemma generated,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,Linked measured,36,26,0,10,0,7,3,3,
+exact,Adjacent in range,Linked generated,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,PC3,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,MCF7,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,PC3 transfer,36,26,0,10,0,6,4,4,
+exact,Adjacent in range,MCF7 transfer,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,Joint transfer,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,Full measured,36,26,0,10,0,7,3,3,
+exact,Adjacent in range,Full generated,36,26,0,10,0,7,3,3,
+exact,Adjacent in range,Other cells,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,Regression,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Regression without ParticleGAN,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Example mean,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,Gaussian search,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Random search,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,ParticleGAN 300,36,26,0,10,0,7,3,3,
+exact,Adjacent in range,ParticleGAN 750,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,ParticleGAN,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,Example mean repeat,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Gaussian search repeat,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,Random search repeat,36,26,0,10,0,8,2,2,
+exact,Adjacent in range,ParticleGAN 300 repeat,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,ParticleGAN 750 repeat,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,ParticleGAN repeat,36,26,0,10,0,9,1,1,
+exact,Adjacent in range,Measured substitute,36,26,0,10,0,10,0,0,
+exact,Adjacent in range,Measured substitute repeat,36,26,0,10,0,9,1,1,
+with salts,Submitted call,Fingerprint,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Three neighbors,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ChemBERTa,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Assay networks,38,38,0,10,0,10,0,0,
+with salts,Submitted call,CellGemma drug,38,38,0,10,0,10,0,0,
+with salts,Submitted call,CellGemma measured,38,38,0,10,0,10,0,0,
+with salts,Submitted call,CellGemma generated,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Linked measured,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Linked generated,38,38,0,10,0,10,0,0,
+with salts,Submitted call,PC3,38,38,0,10,0,10,0,0,
+with salts,Submitted call,MCF7,38,38,0,10,0,10,0,0,
+with salts,Submitted call,PC3 transfer,38,38,0,10,0,10,0,0,
+with salts,Submitted call,MCF7 transfer,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Joint transfer,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Full measured,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Full generated,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Other cells,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Regression,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Regression without ParticleGAN,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Example mean,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Gaussian search,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Random search,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN 300,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN 750,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Example mean repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Gaussian search repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Random search repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN 300 repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN 750 repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,ParticleGAN repeat,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Measured substitute,38,38,0,10,0,10,0,0,
+with salts,Submitted call,Measured substitute repeat,38,38,0,10,0,10,0,0,
+with salts,Near 1 µM,Fingerprint,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Three neighbors,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,ChemBERTa,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Assay networks,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,CellGemma drug,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,CellGemma measured,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,CellGemma generated,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Linked measured,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Linked generated,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,PC3,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,MCF7,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,PC3 transfer,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,MCF7 transfer,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Joint transfer,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Full measured,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Full generated,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Other cells,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Regression,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Regression without ParticleGAN,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Example mean,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Gaussian search,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Random search,38,6,0,10,0,2,8,8,
+with salts,Near 1 µM,ParticleGAN 300,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,ParticleGAN 750,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,ParticleGAN,38,6,0,10,0,2,8,8,
+with salts,Near 1 µM,Example mean repeat,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Gaussian search repeat,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,Random search repeat,38,6,0,10,0,0,10,10,
+with salts,Near 1 µM,ParticleGAN 300 repeat,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,ParticleGAN 750 repeat,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,ParticleGAN repeat,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Measured substitute,38,6,0,10,0,1,9,9,
+with salts,Near 1 µM,Measured substitute repeat,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Fingerprint,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Three neighbors,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,ChemBERTa,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Assay networks,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,CellGemma drug,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,CellGemma measured,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,CellGemma generated,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Linked measured,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Linked generated,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,PC3,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,MCF7,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,PC3 transfer,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,MCF7 transfer,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Joint transfer,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Full measured,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Full generated,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Other cells,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Regression,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Regression without ParticleGAN,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Example mean,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Gaussian search,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Random search,38,6,0,10,0,2,8,8,
+with salts,Near 10 µM,ParticleGAN 300,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,ParticleGAN 750,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,ParticleGAN,38,6,0,10,0,2,8,8,
+with salts,Near 10 µM,Example mean repeat,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Gaussian search repeat,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,Random search repeat,38,6,0,10,0,0,10,10,
+with salts,Near 10 µM,ParticleGAN 300 repeat,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,ParticleGAN 750 repeat,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,ParticleGAN repeat,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Measured substitute,38,6,0,10,0,1,9,9,
+with salts,Near 10 µM,Measured substitute repeat,38,6,0,10,0,1,9,9,
+with salts,Any level,Fingerprint,38,31,25,10,7,2,1,8,quizartinib|fedratinib|nilotinib|pazopanib|azacitidine|crizotinib|erlotinib
+with salts,Any level,Three neighbors,38,31,25,10,6,0,4,10,ibrutinib|azacitidine|fedratinib|crizotinib|nilotinib|quizartinib
+with salts,Any level,ChemBERTa,38,31,25,10,6,0,4,10,podofilox|quizartinib|lenvatinib|trametinib|crizotinib|azacitidine
+with salts,Any level,Assay networks,38,31,25,10,7,1,2,9,pazopanib|vemurafenib|vorinostat|nilotinib|fedratinib|azacitidine|podofilox
+with salts,Any level,CellGemma drug,38,31,25,10,5,4,1,6,azacitidine|idelalisib|ponatinib|vemurafenib|cabozantinib
+with salts,Any level,CellGemma measured,38,31,25,10,7,2,1,8,pazopanib|podofilox|vemurafenib|tivozanib|trametinib|lenvatinib|lapatinib
+with salts,Any level,CellGemma generated,38,31,25,10,7,2,1,8,pazopanib|podofilox|vemurafenib|tivozanib|trametinib|lenvatinib|lapatinib
+with salts,Any level,Linked measured,38,31,25,10,7,1,2,9,lenvatinib|pazopanib|podofilox|vemurafenib|tivozanib|nilotinib|quizartinib
+with salts,Any level,Linked generated,38,31,25,10,8,1,1,9,pazopanib|podofilox|lenvatinib|vemurafenib|tivozanib|nilotinib|quizartinib|trametinib
+with salts,Any level,PC3,38,31,25,10,8,1,1,9,crizotinib|vandetanib|nilotinib|quizartinib|erlotinib|trametinib|regorafenib|pazopanib
+with salts,Any level,MCF7,38,31,25,10,8,2,0,8,azacitidine|crizotinib|nilotinib|regorafenib|pazopanib|vemurafenib|gemcitabine|cabozantinib
+with salts,Any level,PC3 transfer,38,31,25,10,7,0,3,10,midostaurin|crizotinib|cabozantinib|fedratinib|erlotinib|vandetanib|tivozanib
+with salts,Any level,MCF7 transfer,38,31,25,10,10,0,0,10,crizotinib|pazopanib|quizartinib|regorafenib|midostaurin|vemurafenib|azacitidine|gemcitabine|tivozanib|cabozantinib
+with salts,Any level,Joint transfer,38,31,25,10,10,0,0,10,crizotinib|midostaurin|cabozantinib|pazopanib|regorafenib|tivozanib|erlotinib|vemurafenib|fedratinib|azacitidine
+with salts,Any level,Full measured,38,31,25,10,8,1,1,9,pazopanib|vemurafenib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib|quizartinib
+with salts,Any level,Full generated,38,31,25,10,8,1,1,9,pazopanib|vemurafenib|crizotinib|podofilox|tivozanib|lenvatinib|quizartinib|nilotinib
+with salts,Any level,Other cells,38,31,25,10,8,2,0,8,azacitidine|crizotinib|nilotinib|vandetanib|regorafenib|pazopanib|quizartinib|erlotinib
+with salts,Any level,Regression,38,31,25,10,9,1,0,9,crizotinib|azacitidine|pazopanib|vemurafenib|midostaurin|erlotinib|nilotinib|cabozantinib|fedratinib
+with salts,Any level,Regression without ParticleGAN,38,31,25,10,9,1,0,9,crizotinib|azacitidine|pazopanib|vemurafenib|midostaurin|erlotinib|cabozantinib|nilotinib|fedratinib
+with salts,Any level,Example mean,38,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+with salts,Any level,Gaussian search,38,31,25,10,8,0,2,10,crizotinib|azacitidine|quizartinib|fedratinib|ibrutinib|pazopanib|nilotinib|cabozantinib
+with salts,Any level,Random search,38,31,25,10,6,1,3,9,crizotinib|azacitidine|idelalisib|cabozantinib|vemurafenib|efavirenz
+with salts,Any level,ParticleGAN 300,38,31,25,10,10,0,0,10,pazopanib|tivozanib|lapatinib|podofilox|quizartinib|vorinostat|ponatinib|nilotinib|erlotinib|lenvatinib
+with salts,Any level,ParticleGAN 750,38,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+with salts,Any level,ParticleGAN,38,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|efavirenz
+with salts,Any level,Example mean repeat,38,31,25,10,8,1,1,9,crizotinib|pazopanib|azacitidine|nilotinib|vemurafenib|quizartinib|gemcitabine|lenvatinib
+with salts,Any level,Gaussian search repeat,38,31,25,10,9,0,1,10,pazopanib|crizotinib|nilotinib|quizartinib|tivozanib|erlotinib|lapatinib|lenvatinib|vemurafenib
+with salts,Any level,Random search repeat,38,31,25,10,8,0,2,10,crizotinib|regorafenib|vandetanib|midostaurin|cabozantinib|quizartinib|erlotinib|lapatinib
+with salts,Any level,ParticleGAN 300 repeat,38,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+with salts,Any level,ParticleGAN 750 repeat,38,31,25,10,8,1,1,9,crizotinib|pazopanib|azacitidine|nilotinib|vemurafenib|quizartinib|gemcitabine|lenvatinib
+with salts,Any level,ParticleGAN repeat,38,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+with salts,Any level,Measured substitute,38,31,25,10,8,2,0,8,crizotinib|azacitidine|nilotinib|vemurafenib|pazopanib|gemcitabine|quizartinib|lenvatinib
+with salts,Any level,Measured substitute repeat,38,31,25,10,8,1,1,9,crizotinib|pazopanib|nilotinib|azacitidine|vemurafenib|quizartinib|gemcitabine|lenvatinib
+with salts,Adjacent levels,Fingerprint,38,34,11,10,4,5,1,5,nilotinib|pazopanib|crizotinib|erlotinib
+with salts,Adjacent levels,Three neighbors,38,34,11,10,2,5,3,5,crizotinib|nilotinib
+with salts,Adjacent levels,ChemBERTa,38,34,11,10,3,5,2,5,podofilox|lenvatinib|crizotinib
+with salts,Adjacent levels,Assay networks,38,34,11,10,3,6,1,4,pazopanib|nilotinib|podofilox
+with salts,Adjacent levels,CellGemma drug,38,34,11,10,1,9,0,1,ponatinib
+with salts,Adjacent levels,CellGemma measured,38,34,11,10,4,5,1,5,pazopanib|podofilox|tivozanib|lenvatinib
+with salts,Adjacent levels,CellGemma generated,38,34,11,10,4,5,1,5,pazopanib|podofilox|tivozanib|lenvatinib
+with salts,Adjacent levels,Linked measured,38,34,11,10,5,4,1,6,lenvatinib|pazopanib|podofilox|tivozanib|nilotinib
+with salts,Adjacent levels,Linked generated,38,34,11,10,5,4,1,6,pazopanib|podofilox|lenvatinib|tivozanib|nilotinib
+with salts,Adjacent levels,PC3,38,34,11,10,5,4,1,6,crizotinib|vandetanib|nilotinib|erlotinib|pazopanib
+with salts,Adjacent levels,MCF7,38,34,11,10,4,6,0,4,crizotinib|nilotinib|pazopanib|gemcitabine
+with salts,Adjacent levels,PC3 transfer,38,34,11,10,5,3,2,7,midostaurin|crizotinib|erlotinib|vandetanib|tivozanib
+with salts,Adjacent levels,MCF7 transfer,38,34,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|gemcitabine|tivozanib
+with salts,Adjacent levels,Joint transfer,38,34,11,10,5,5,0,5,crizotinib|midostaurin|pazopanib|tivozanib|erlotinib
+with salts,Adjacent levels,Full measured,38,34,11,10,6,3,1,7,pazopanib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib
+with salts,Adjacent levels,Full generated,38,34,11,10,6,3,1,7,pazopanib|crizotinib|podofilox|tivozanib|lenvatinib|nilotinib
+with salts,Adjacent levels,Other cells,38,34,11,10,5,5,0,5,crizotinib|nilotinib|vandetanib|pazopanib|erlotinib
+with salts,Adjacent levels,Regression,38,34,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|erlotinib|nilotinib
+with salts,Adjacent levels,Regression without ParticleGAN,38,34,11,10,5,5,0,5,crizotinib|pazopanib|midostaurin|erlotinib|nilotinib
+with salts,Adjacent levels,Example mean,38,34,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+with salts,Adjacent levels,Gaussian search,38,34,11,10,3,6,1,4,crizotinib|pazopanib|nilotinib
+with salts,Adjacent levels,Random search,38,34,11,10,1,8,1,2,crizotinib
+with salts,Adjacent levels,ParticleGAN 300,38,34,11,10,7,3,0,7,pazopanib|tivozanib|podofilox|ponatinib|nilotinib|erlotinib|lenvatinib
+with salts,Adjacent levels,ParticleGAN 750,38,34,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+with salts,Adjacent levels,ParticleGAN,38,34,11,10,4,6,0,4,crizotinib|nilotinib|pazopanib|gemcitabine
+with salts,Adjacent levels,Example mean repeat,38,34,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+with salts,Adjacent levels,Gaussian search repeat,38,34,11,10,6,3,1,7,pazopanib|crizotinib|nilotinib|tivozanib|erlotinib|lenvatinib
+with salts,Adjacent levels,Random search repeat,38,34,11,10,4,5,1,5,crizotinib|vandetanib|midostaurin|erlotinib
+with salts,Adjacent levels,ParticleGAN 300 repeat,38,34,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+with salts,Adjacent levels,ParticleGAN 750 repeat,38,34,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+with salts,Adjacent levels,ParticleGAN repeat,38,34,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+with salts,Adjacent levels,Measured substitute,38,34,11,10,5,5,0,5,crizotinib|nilotinib|pazopanib|gemcitabine|lenvatinib
+with salts,Adjacent levels,Measured substitute repeat,38,34,11,10,5,4,1,6,crizotinib|pazopanib|nilotinib|gemcitabine|lenvatinib
+with salts,Adjacent in range,Fingerprint,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Three neighbors,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,ChemBERTa,38,28,0,10,0,6,4,4,
+with salts,Adjacent in range,Assay networks,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,CellGemma drug,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,CellGemma measured,38,28,0,10,0,6,4,4,
+with salts,Adjacent in range,CellGemma generated,38,28,0,10,0,6,4,4,
+with salts,Adjacent in range,Linked measured,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,Linked generated,38,28,0,10,0,6,4,4,
+with salts,Adjacent in range,PC3,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,MCF7,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,PC3 transfer,38,28,0,10,0,6,4,4,
+with salts,Adjacent in range,MCF7 transfer,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,Joint transfer,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,Full measured,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,Full generated,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,Other cells,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,Regression,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Regression without ParticleGAN,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Example mean,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,Gaussian search,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Random search,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,ParticleGAN 300,38,28,0,10,0,7,3,3,
+with salts,Adjacent in range,ParticleGAN 750,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,ParticleGAN,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,Example mean repeat,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Gaussian search repeat,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,Random search repeat,38,28,0,10,0,8,2,2,
+with salts,Adjacent in range,ParticleGAN 300 repeat,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,ParticleGAN 750 repeat,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,ParticleGAN repeat,38,28,0,10,0,9,1,1,
+with salts,Adjacent in range,Measured substitute,38,28,0,10,0,10,0,0,
+with salts,Adjacent in range,Measured substitute repeat,38,28,0,10,0,9,1,1,
