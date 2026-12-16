@@ -401,6 +401,13 @@ def panel(rows, url):
     <p>Some studies measured all of the drug in blood. Only part may be free. If even the total is below the lowest lab level, we know to look for a lower test. That still counts as missing data.</p>
     <p><a href="{url}/blob/main/research/treatment/exposure_gaps/README.md">What changed for each medicine</a> · <a href="blood.csv" download>Measurements and sources (CSV)</a></p>
   </details>
+  <details id="binding">
+    <summary>Could the cells have received less drug than we thought?</summary>
+    <p>Yes. Some drug can stick to proteins in the dish. We checked every pair the same rules would select if less of the drug reached the cells.</p>
+    <p><strong>For 82 of the 168 open cases, that could bring two readings into range.</strong> Only acalabrutinib would meet the gene target twice. It still lacks matching growth tests.</p>
+    <p>Seventeen of the 168 need more lab readings at any blood level. Even if we drop the blood limit entirely, none of the 168 would pass both checks. We don’t know how much was free in these experiments. The results above haven’t changed.</p>
+    <p><a href="{url}/blob/main/research/treatment/media_limits/README.md">What could change the result</a> · <a href="binding.csv" download>All comparisons (CSV)</a></p>
+  </details>
   <details id="people">
     <summary>Could trials help with the 168 gaps?</summary>
     <p>Five medicines were mentioned. We could compare groups for three. None of those comparisons showed that the medicine prevented fractures.</p>

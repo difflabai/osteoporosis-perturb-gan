@@ -10,7 +10,7 @@
 
 Of 329 medicines, **160** fell short and **168** still lack data. We found patient comparisons for three of those 168. **Melatonin deserves a closer look.** One study found less bone loss at a hip site in women with low bone mass. We still don’t know whether it prevents fractures. [What the studies measured](research/treatment/direct_trials/README.md)
 
-[Three more drugs fell short](research/treatment/exposure_gaps/README.md) after we checked blood levels.
+[Three more drugs fell short](research/treatment/exposure_gaps/README.md) after we checked blood levels. [Could drug binding explain the gaps?](research/treatment/media_limits/README.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
