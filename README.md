@@ -6,7 +6,9 @@
 
 **We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
-**We recovered 37 readings, including five for secnidazole.** None of the 14 medicines we could recheck met the gene target twice. [See the 14 pairs](research/treatment/individual_wells/README.md)
+**We kept 34 extra readings after checking drug identity, including five for secnidazole.** None of the 13 medicines we could recheck met the gene target twice. [See the original readings](research/treatment/individual_wells/README.md)
+
+We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](research/treatment/available_peaks/README.md)
 
 ## Why we’d set azacitidine aside
 
@@ -46,7 +48,7 @@ This comparison counted gene changes at a single level. Both ParticleGAN runs fo
 
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](research/treatment/paired_cells/README.md)
 
-**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
+**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
 **Could a better estimate change the result?** Acalabrutinib is the only one of 82 additional comparisons that could meet the gene target at two levels. We still need matching growth data. [What binding could explain](research/treatment/media_limits/README.md)
 

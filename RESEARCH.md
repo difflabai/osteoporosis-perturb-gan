@@ -10,7 +10,7 @@
 
 **We found comparisons in people for 6 of the 168 medicines missing lab data, up from 3.** None showed that a drug prevents fractures in osteoporosis. **Melatonin is still worth studying.** One trial found less bone loss at a hip site in women with low bone mass. [Which drugs raised fracture concerns](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
-**We recovered 37 readings, including five for secnidazole.** None of the 14 medicines we could recheck met the gene target twice. [See the 14 pairs](#individual)
+**We kept 34 extra readings after checking drug identity, including five for secnidazole.** None of the 13 medicines we could recheck met the gene target twice. [See the original readings](#individual)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -61,7 +61,9 @@ Switching to measured profiles left all ten picks unchanged in each run. Reversi
 
 ### Could one reading save a second test?
 
-**Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
+**Did the lab test the same drug?** We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](#drug-form)
+
+**Can a lower reading fill the gap?** For 40 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
 **We found two levels to test for 3 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
 
