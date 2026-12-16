@@ -53,6 +53,8 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
+**Can we use a six-hour test to fill a gap?** All three early signals fell short at 24 hours. The early test missed the one later signal. [Compare the same drug levels](#time-check)
+
 **Could more data show that ParticleGAN chose better medicines?** Using measured cells instead of generated ones gave exactly the same ten picks in both runs. Across all 186 medicines, measurements from other cells predicted the gene changes better. [Compare all rankings](research/treatment/what_changes/MODELS.md)
 
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](#donor-check)

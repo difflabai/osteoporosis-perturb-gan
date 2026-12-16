@@ -6,6 +6,8 @@
 
 **For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](what_changes/README.md)
 
+**Can we use a six-hour test to fill a gap?** All three early signals fell short at 24 hours. The early test missed the one later signal. [Compare the same drug levels](other_times/README.md)
+
 **Two medicines have the data we need to plan the next tests.** Mebendazole and triclabendazole have cell checks from two labs. Both still need two gene readings. [See the 2 medicines](outside_growth/README.md)
 
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](donor_check/FRACTURES.md)
