@@ -1,0 +1,108 @@
+id,name,old_family,family,overlap,outcome,original,plates,growth,in_range,average,all_plates,pg_split,pg_all,other_reference,selected_by
+CHEMBL1078685,topiroxostat,CHEMBL1078685,CHEMBL1078685,0,fail,fail,3,unknown,,0,0,0,0,0,MCF7 transfer|Random search
+CHEMBL1079905,propentofylline,CHEMBL1079905,CHEMBL1079905,0,fail,fail,2,unknown,,0,0,0,0,0,ParticleGAN 300
+CHEMBL1096,amlexanox,CHEMBL1096,CHEMBL1096,0,fail,fail,2,unknown,,0,0,0,0,0,Fingerprint|CellGemma drug|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Gaussian search
+CHEMBL1101,biperiden,CHEMBL1101,CHEMBL1101,0,fail,fail,3,unknown,0,0,0,0,0,0,
+CHEMBL111,rimonabant,CHEMBL111,CHEMBL111,0,fail,fail,2,unknown,0,0,0,0,0,0,Fingerprint
+CHEMBL1114,theobromine,CHEMBL1079905,CHEMBL1079905,0,fail,fail,2,unknown,,0,0,0,0,0,Assay networks
+CHEMBL11672,roquinimex,CHEMBL11672,CHEMBL11672,0,fail,fail,3,clear,,0,0,0,0,0,PC3|Random search repeat
+CHEMBL1169,aminosalicylic acid,CHEMBL1169,CHEMBL1169,0,fail,fail,2,unknown,1,0,0,0,0,0,PC3|Other cells
+CHEMBL1173055,rucaparib,CHEMBL1173055,CHEMBL1173055,0,fail,pass,3,unknown,0,0,0,0,0,0,CellGemma drug
+CHEMBL1200,benoxinate,CHEMBL1196,CHEMBL1200,0,unknown,fail,1,unknown,,0,,,,0,Assay networks
+CHEMBL1201752,ixabepilone,CHEMBL1201752,CHEMBL1201752,0,unknown,fail,1,warning,0,0,,,,1,
+CHEMBL1208,cinoxacin,CHEMBL1208,CHEMBL1208,0,fail,fail,2,unknown,1,0,0,0,0,0,ChemBERTa|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full generated
+CHEMBL1214192,bemegride,CHEMBL1214192,CHEMBL1214192,0,fail,fail,2,unknown,,0,0,0,0,0,MCF7 transfer
+CHEMBL121626,tolfenamic acid,CHEMBL121626,CHEMBL121626,0,fail,fail,2,unknown,1,0,0,0,0,0,PC3
+CHEMBL1255891,narlaprevir,CHEMBL1255891,CHEMBL1255891,0,unknown,fail,1,warning,,0,,,,0,Assay networks|CellGemma drug|PC3|PC3 transfer|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Gaussian search|Gaussian search repeat|Random search repeat
+CHEMBL1257030,lonidamine,CHEMBL1257030,CHEMBL1257030,0,fail,fail,2,unknown,,0,0,0,0,0,Random search repeat
+CHEMBL1257051,tedizolid,CHEMBL1257051,CHEMBL1257051,0,fail,fail,2,warning,,0,0,0,0,0,Fingerprint|Three neighbors|MCF7|PC3 transfer|Joint transfer|Full measured|Full generated|Other cells|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Random search|ParticleGAN 750|ParticleGAN|Example mean repeat|Gaussian search repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL1262,oxiconazole,CHEMBL1262,CHEMBL1262,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL136497,irsogladine,CHEMBL136497,CHEMBL136497,0,fail,fail,2,unknown,,0,0,0,0,0,Fingerprint|ChemBERTa|Assay networks|ParticleGAN 300|Gaussian search repeat
+CHEMBL1372950,nicergoline,CHEMBL1372950,CHEMBL1372950,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL13828,oxatomide,CHEMBL13828,CHEMBL13828,0,fail,fail,3,unknown,0,0,0,0,0,0,MCF7|MCF7 transfer|Joint transfer|Other cells|Example mean repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL1421,dasatinib anhydrous,CHEMBL1421,CHEMBL1421,0,pass,pass,12,warning,0,1,0,1,0,1,CellGemma measured|CellGemma generated|PC3 transfer|Joint transfer|Full measured|Full generated|Regression|Regression without ParticleGAN
+CHEMBL142635,naftopidil,CHEMBL142635,CHEMBL142635,0,fail,fail,3,unknown,,0,0,0,0,0,MCF7|PC3 transfer|Joint transfer|Other cells|Random search repeat
+CHEMBL1441961,sofalcone,CHEMBL129795,CHEMBL139702,0,fail,fail,3,unknown,,0,0,0,0,0,
+CHEMBL1451633,etofenamate,CHEMBL121626,CHEMBL121626,0,unknown,fail,1,unknown,,0,,,,0,CellGemma drug|MCF7 transfer|Regression|Regression without ParticleGAN|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL1466,dicumarol,CHEMBL1466,CHEMBL1466,0,fail,fail,2,unknown,,0,0,0,0,0,CellGemma drug|MCF7|PC3 transfer|Joint transfer|Random search repeat
+CHEMBL1476605,clofoctol,CHEMBL107400,CHEMBL107400,0,fail,fail,3,warning,,0,0,0,0,0,
+CHEMBL151,luteolin,CHEMBL117,CHEMBL150,0,unknown,fail,1,unknown,,0,,,,0,Assay networks|Full measured|Full generated
+CHEMBL153479,ambroxol,CHEMBL153479,CHEMBL153479,0,unknown,fail,1,unknown,,0,,,,0,Random search
+CHEMBL15870,indoprofen,CHEMBL15870,CHEMBL15870,0,fail,fail,3,warning,,0,0,0,0,0,
+CHEMBL1639,aliskiren,CHEMBL1639,CHEMBL1639,0,fail,fail,2,unknown,0,0,0,0,0,0,ChemBERTa|Random search
+CHEMBL165,resveratrol,CHEMBL165,CHEMBL165,0,fail,fail,3,unknown,,0,0,0,0,0,
+CHEMBL1684,bendroflumethiazide,CHEMBL1684,CHEMBL1684,0,fail,fail,3,clear,,0,0,0,0,0,CellGemma drug
+CHEMBL1729,cisapride,CHEMBL1729,CHEMBL1729,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL1755,conivaptan,CHEMBL1755,CHEMBL1755,0,fail,fail,3,unknown,0,0,0,0,0,0,MCF7|Joint transfer|Example mean|ParticleGAN 750|ParticleGAN|Example mean repeat|Random search repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute
+CHEMBL1852688,infigratinib,CHEMBL1852688,CHEMBL1852688,0,fail,fail,3,unknown,0,0,0,0,0,0,CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated|ParticleGAN 300
+CHEMBL1874750,cinepazide,CHEMBL1874750,CHEMBL1874750,0,fail,fail,2,unknown,,0,0,0,0,0,Three neighbors|ChemBERTa|MCF7|Example mean|Gaussian search|Random search|ParticleGAN 750|ParticleGAN|Example mean repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL1885632,actarit,CHEMBL1885632,CHEMBL1885632,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL18901,efaproxiral,CHEMBL18901,CHEMBL18901,0,fail,fail,3,unknown,,0,0,0,0,0,Linked measured|Linked generated|Full measured
+CHEMBL1908391,masitinib,CHEMBL1908391,CHEMBL1908391,0,fail,fail,6,clear,,0,0,0,0,0,PC3|MCF7 transfer|Other cells|Gaussian search|Example mean repeat|Gaussian search repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL19299,loxoprofen,CHEMBL19299,CHEMBL19299,0,fail,fail,3,unknown,,0,0,0,0,1,PC3|MCF7|Other cells|Example mean|ParticleGAN 750|ParticleGAN|Example mean repeat|Gaussian search repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL2051955,levosimendan,CHEMBL1256712,CHEMBL1256712,0,fail,fail,3,unknown,,0,0,0,0,0,
+CHEMBL2106822,nizofenone,CHEMBL2106822,CHEMBL2106822,0,fail,fail,2,warning,,0,0,0,0,0,
+CHEMBL2107430,flutrimazole,CHEMBL104,CHEMBL104,0,fail,fail,3,unknown,,0,0,0,0,0,PC3|Other cells
+CHEMBL2110732,dacomitinib anhydrous,CHEMBL2110732,CHEMBL2110732,0,fail,fail,4,warning,0,0,0,0,0,0,ParticleGAN 300|Gaussian search repeat
+CHEMBL2374220,ledipasvir,CHEMBL2374220,CHEMBL2374220,0,unknown,fail,1,unknown,0,0,,,,0,Fingerprint|Three neighbors|CellGemma measured|Regression|Regression without ParticleGAN|Gaussian search|ParticleGAN 300 repeat
+CHEMBL24147,resorcinol,CHEMBL24147,CHEMBL24147,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL248702,dexfenfluramine,CHEMBL248702,CHEMBL248702,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL272427,taurursodiol,CHEMBL1568698,CHEMBL1568698,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL273264,nafamostat,CHEMBL273264,CHEMBL273264,0,unknown,fail,1,unknown,,0,,,,0,
+CHEMBL27759,entinostat,CHEMBL27759,CHEMBL27759,0,fail,fail,3,warning,,0,0,0,0,0,ParticleGAN 300
+CHEMBL278819,minaprine,CHEMBL278819,CHEMBL278819,0,fail,fail,2,unknown,,0,0,0,0,0,Fingerprint|Random search
+CHEMBL279516,indoramin,CHEMBL279516,CHEMBL279516,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL289480,rilmenidine,CHEMBL289480,CHEMBL289480,0,fail,fail,2,unknown,0,0,0,0,0,1,CellGemma drug|CellGemma measured|CellGemma generated
+CHEMBL290194,alizapride,CHEMBL290194,CHEMBL290194,0,fail,fail,3,unknown,,0,0,0,0,0,
+CHEMBL29292,ubenimex,CHEMBL29292,CHEMBL29292,0,unknown,fail,1,warning,,0,,,,0,ChemBERTa
+CHEMBL295124,berberine,CHEMBL295124,CHEMBL295124,0,fail,fail,2,warning,,0,0,0,0,0,ChemBERTa|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated|Gaussian search|ParticleGAN 300 repeat
+CHEMBL311498,cianidanol,CHEMBL206452,CHEMBL311498,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL3137301,sacubitril,CHEMBL1277001,CHEMBL1277001,0,fail,fail,3,unknown,,0,0,0,0,0,MCF7|Example mean|Random search|ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL3137312,dasabuvir,CHEMBL3137312,CHEMBL3137312,0,fail,fail,3,unknown,0,0,0,0,0,0,Fingerprint|Three neighbors|ChemBERTa|Example mean|Gaussian search|Random search|ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL316561,proglumide,CHEMBL316561,CHEMBL316561,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL319111,linopirdine,CHEMBL319111,CHEMBL319111,0,fail,fail,2,unknown,,0,0,0,0,0,PC3|ParticleGAN 300|Random search repeat
+CHEMBL3218576,copanlisib,CHEMBL3218576,CHEMBL3218576,0,pass,pass,3,unknown,0,1,1,1,1,0,Fingerprint|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated|Gaussian search repeat
+CHEMBL3545308,rociletinib,CHEMBL3545308,CHEMBL3545308,0,fail,fail,2,warning,,0,0,0,0,0,CellGemma measured|CellGemma generated
+CHEMBL357995,bopindolol,CHEMBL357995,CHEMBL357995,0,unknown,fail,1,unknown,,0,,,,0,
+CHEMBL36506,novobiocin,CHEMBL36506,CHEMBL36506,0,fail,fail,2,warning,0,0,0,0,0,0,
+CHEMBL36591,alaproclate,CHEMBL36591,CHEMBL36591,0,fail,fail,2,unknown,,0,0,0,0,0,Linked measured|Linked generated
+CHEMBL38380,fasudil,CHEMBL1233300,CHEMBL1233300,0,fail,fail,3,unknown,,0,0,0,0,0,MCF7 transfer|Measured substitute repeat
+CHEMBL408,troglitazone,CHEMBL408,CHEMBL408,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL41355,ezogabine,CHEMBL1194287,CHEMBL1241,0,unknown,fail,1,unknown,,0,,,,1,MCF7 transfer|Other cells
+CHEMBL420762,mozavaptan,CHEMBL344159,CHEMBL344159,0,fail,pass,2,warning,,0,0,0,0,0,PC3 transfer|Random search repeat
+CHEMBL426559,laropiprant,CHEMBL426559,CHEMBL426559,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL428,trovafloxacin,CHEMBL273348,CHEMBL273348,0,fail,fail,3,warning,0,0,0,0,0,0,
+CHEMBL4296717,resminostat,CHEMBL4296717,CHEMBL4296717,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL430,gemifloxacin,CHEMBL430,CHEMBL430,0,fail,fail,3,unknown,0,0,0,0,0,0,Three neighbors|PC3|ParticleGAN 300
+CHEMBL43064,cinnarizine,CHEMBL1612198,CHEMBL30008,0,unknown,fail,1,clear,,0,,,,0,
+CHEMBL461522,metamizole,CHEMBL157337,CHEMBL277474,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL465026,nefopam,CHEMBL465026,CHEMBL465026,0,fail,fail,3,unknown,0,0,0,0,0,0,MCF7|MCF7 transfer|Other cells|Random search repeat
+CHEMBL46516,fluspirilene,CHEMBL267930,CHEMBL267930,0,fail,fail,2,unknown,,0,0,0,0,0,Assay networks|MCF7 transfer|Joint transfer|Regression|Regression without ParticleGAN
+CHEMBL469,ketorolac,CHEMBL469,CHEMBL469,0,fail,fail,3,unknown,0,0,0,0,0,0,
+CHEMBL48802,sulforaphane,CHEMBL48802,CHEMBL48802,0,unknown,fail,1,unknown,,0,,,,0,
+CHEMBL49080,clenbuterol,CHEMBL49080,CHEMBL49080,0,fail,fail,2,warning,0,0,0,0,0,1,Three neighbors|Assay networks|Linked measured|Linked generated|PC3 transfer|Full measured|Full generated|Regression|Regression without ParticleGAN|Example mean|Gaussian search|ParticleGAN 750|ParticleGAN|Example mean repeat|Gaussian search repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL491473,cediranib,CHEMBL491473,CHEMBL491473,0,fail,fail,2,warning,,0,0,0,0,0,Fingerprint|Three neighbors|PC3 transfer|Regression|Regression without ParticleGAN|Random search
+CHEMBL498,chlorpropamide,CHEMBL498,CHEMBL498,0,fail,fail,3,warning,1,0,0,0,0,0,MCF7|MCF7 transfer|Example mean|ParticleGAN 750|ParticleGAN|Example mean repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL506,primaquine,CHEMBL1086,CHEMBL1200596,0,fail,fail,2,warning,0,0,0,0,0,0,Three neighbors|ChemBERTa|CellGemma drug|Joint transfer|Full measured|Full generated|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Random search|ParticleGAN 750|ParticleGAN|Example mean repeat|ParticleGAN 300 repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute|Measured substitute repeat
+CHEMBL506871,veliparib,CHEMBL506871,CHEMBL506871,0,fail,fail,5,unknown,,0,0,0,0,0,
+CHEMBL507674,cefoperazone,CHEMBL507674,CHEMBL507674,0,fail,fail,3,unknown,1,0,0,0,0,0,Three neighbors
+CHEMBL509,meclofenamic acid,CHEMBL121626,CHEMBL121626,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL51,ketanserin,CHEMBL51,CHEMBL51,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL512351,betrixaban,CHEMBL512351,CHEMBL512351,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL55,pentamidine,CHEMBL55,CHEMBL55,0,fail,fail,2,warning,0,0,0,0,0,0,
+CHEMBL56367,nimesulide,CHEMBL1072,CHEMBL1072,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL590,menadione,CHEMBL259223,CHEMBL590,0,fail,pass,3,warning,,0,0,0,0,1,PC3 transfer|Joint transfer|Random search repeat
+CHEMBL594,emedastine,CHEMBL594,CHEMBL594,0,fail,fail,2,unknown,,0,0,0,0,0,
+CHEMBL625,thiabendazole,CHEMBL625,CHEMBL625,0,fail,fail,2,unknown,0,0,0,0,0,0,CellGemma drug
+CHEMBL66115,doxecitine,CHEMBL1076257,CHEMBL1201129,0,fail,fail,3,unknown,,0,0,0,0,0,Fingerprint|Three neighbors|ChemBERTa
+CHEMBL7568,quinacrine,CHEMBL7568,CHEMBL7568,0,fail,fail,2,unknown,0,0,0,0,0,1,Assay networks|PC3 transfer|Regression|Regression without ParticleGAN|Gaussian search repeat
+CHEMBL782,tolbutamide,CHEMBL782,CHEMBL782,0,fail,fail,2,unknown,1,0,0,0,0,0,
+CHEMBL817,tolazamide,CHEMBL427216,CHEMBL427216,0,fail,fail,2,unknown,0,0,0,0,0,0,
+CHEMBL826,enoxacin,CHEMBL826,CHEMBL826,0,fail,fail,2,unknown,0,0,0,0,0,0,CellGemma measured|CellGemma generated|Linked measured|Linked generated|ParticleGAN 300
+CHEMBL83063,ritodrine,CHEMBL32800,CHEMBL83063,0,unknown,fail,1,unknown,,0,,,,0,CellGemma drug|PC3|ParticleGAN 300
+CHEMBL833,ticlopidine,CHEMBL1771,CHEMBL833,0,fail,fail,3,unknown,0,0,0,0,0,0,Assay networks
+CHEMBL84158,tiapride,CHEMBL84158,CHEMBL84158,0,fail,fail,2,unknown,,0,0,0,0,0,Assay networks
+CHEMBL865,valdecoxib,CHEMBL1206690,CHEMBL1206690,0,fail,fail,2,unknown,0,0,0,0,0,0,ChemBERTa|Linked measured|Linked generated|Full measured|Full generated|Example mean|ParticleGAN 300|ParticleGAN 750|ParticleGAN|Gaussian search repeat|Measured substitute
+CHEMBL8809,raclopride,CHEMBL22242,CHEMBL22242,0,unknown,fail,1,warning,,0,,,,0,CellGemma generated
+CHEMBL936,diphenidol,CHEMBL936,CHEMBL936,0,fail,fail,3,unknown,,0,0,0,0,0,
+CHEMBL95,tacrine,CHEMBL51934,CHEMBL51934,0,fail,fail,2,unknown,0,0,0,0,0,0,
