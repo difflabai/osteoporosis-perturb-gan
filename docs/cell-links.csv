@@ -1,0 +1,36 @@
+key,name,panel,dose_uM,outcome,warning,group,listed,lab_decision,role,calibration,prior_rna,prior_tau,low_peak,high_peak,ceiling_only,above_ceiling,within_low,within_high,available_levels,nearest,exact,within_at_nearest,within_at_nearest_high,repeat_level,different_level,plates,score,average,split,repeat,pg_score,pg_average,pg_split,pg_repeat,other,growth,anchor,repeated_plates,repeated_score,repeated_average,repeated_split,repeated_repeat,repeated_pg_score,repeated_pg_average,repeated_pg_split,repeated_pg_repeat,repeated_other,repeated_growth,repeated_anchor
+CHEMBL1090771,avagacestat,Signaling,3,unknown,0,other,0,outside product lists,fit,1,True,False,,,,,,,3,3.33333,0,,,,,1,-0.020690984748379437,0,,,-0.01998064918592404,0,,,0,unknown,,,,,,,,,,,,,
+CHEMBL2333941,ly-2811376,Signaling,3,unknown,0,other,0,outside product lists,,0,,,,,,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL565612,sotrastaurin,Signaling,3,unknown,1,other,0,outside product lists,fit,1,True,False,,,,,,,6,2.5,0,,,2.5,0,3,-0.0019398394111076178,0,0,0,-0.0016114876001219903,0,0,0,0,unknown,,3,-0.0019398394111076178,0,0,0,-0.0016114876001219903,0,0,0,0,unknown,
+CHEMBL1256391,pirfenidone,Signaling,3,unknown,0,added,1,Fell short,,0,,,27.921200000000002,27.921200000000002,,,1,1,10,3.33333,0,1,1,,,1,0.0020550354479392315,0,,,0.002202192026802289,0,,,0,unknown,,,,,,,,,,,,,
+DKPQHFZUICCZHF-UHFFFAOYSA-N,SB-525334,Signaling,3,unknown,1,other,0,outside product lists,,0,,,,,,,,,6,3.33,0,,,3.33,0,3,0.01873202898762199,0,0,0,0.018342767483275183,0,0,0,0,clear,2.5,3,0.01873202898762199,0,0,0,0.018342767483275183,0,0,0,0,clear,2.5
+CHEMBL2364611,galunisertib,Signaling,3,unknown,1,other,0,outside product lists,fit,1,True,False,,,,,,,12,3.33333,0,,,3.33333,0,3,0.016744722720185706,0,0,0,0.01657072373673884,0,0,0,0,unknown,,3,0.016744722720185706,0,0,0,0.01657072373673884,0,0,0,0,unknown,
+CHEMBL1789941,ruxolitinib,Signaling,3,unknown,1,original,1,Too little data,listed,0,True,False,0.03279000000000003,0.03279000000000003,,,0,0,7,2.5,0,0,0,2.5,0,6,-0.02340600411693718,0,0,0,-0.02333630780572807,0,0,0,0,clear,2.5,6,-0.02340600411693718,0,0,0,-0.02333630780572807,0,0,0,0,clear,2.5
+CHEMBL1287853,fedratinib,Signaling,3,unknown,1,original,1,Fell short,listed,0,True,False,0.23600000000000002,0.23600000000000002,,,0,0,6,2.5,0,0,0,2.5,0,3,0.10985288058383663,0,0,0,0.11146385755402512,0,0,0,0,clear,2.5,3,0.10985288058383663,0,0,0,0.11146385755402512,0,0,0,0,clear,2.5
+CHEMBL596674,chembl596674,Signaling,3,unknown,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,2.5,0,,,2.5,0,3,-0.023240593153731552,0,0,0,-0.02326191007939385,0,0,0,0,unknown,,3,-0.023240593153731552,0,0,0,-0.02326191007939385,0,0,0,0,unknown,
+CHEMBL300138,enzastaurin,Signaling,3,unknown,0,other,0,outside product lists,fit,1,True,False,,,,,,,17,3.33333,0,,,3.33333,0,2,-0.008585437180926662,0,0,0,-0.008548443414678182,0,0,0,0,unknown,,2,-0.008585437180926662,0,0,0,-0.008548443414678182,0,0,0,0,unknown,
+CHEMBL473417,vismodegib,Signaling,3,unknown,1,added,1,Too little data,,0,,,,,0.3390000000000003,1,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OLIIUAHHAZEXEX-UHFFFAOYSA-N,GSK-429286A,Signaling,3,unknown,1,other,0,outside product lists,,0,,,,,,,,,6,3.33,0,,,,,1,0.03353461458238623,0,,,0.03382021833302478,0,,,0,clear,2.5,,,,,,,,,,,,
+CHEMBL38380,fasudil,Signaling,3,unknown,1,history,0,outside product lists,history,0,True,False,,,,,,,12,3.33333,0,,,3.33333,0,3,-0.011521313890573794,0,0,0,-0.011322564061251953,0,0,0,0,unknown,,3,-0.011521313890573794,0,0,0,-0.011322564061251953,0,0,0,0,unknown,
+CHEMBL50,quercetin,Signaling,3,unknown,0,history,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL2105759,baricitinib,Signaling,3,unknown,1,original,1,Fell short,listed,0,True,False,0.132616,0.132616,,,0,0,6,2.5,0,0,0,2.5,0,3,-0.035275318983310947,0,0,0,-0.03533424484323619,0,0,0,0,warning,2.5,3,-0.035275318983310947,0,0,0,-0.03533424484323619,0,0,0,0,warning,2.5
+CHEMBL102714,sb-216763,Signaling,3,unknown,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,3.33,0,,,3.33,0,3,-0.05071097625596971,0,0,0,-0.051045881065073025,0,0,0,0,unknown,,3,-0.05071097625596971,0,0,0,-0.051045881065073025,0,0,0,0,unknown,
+SVENPFFEMUOOGK-SDNWHVSQSA-N,AGK-2,Epigenetic,3.5,fail,0,other,0,outside product lists,,0,,,,,,,,,6,3.33,0,,,3.33,0,3,0.0022721219368176124,0,0,0,0.0026368656433264403,0,0,0,0,unknown,,3,0.0022721219368176124,0,0,0,0.0026368656433264403,0,0,0,0,unknown,
+CHEMBL109,valproic acid,Epigenetic,,fail,1,original,1,Fell short,listed,0,True,True,48.510000000000005,48.510000000000005,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL165,resveratrol,Epigenetic,,fail,0,history,0,outside product lists,history,0,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL1231795,unc 0638,Epigenetic,,pass,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL2179387,pf-6405761,Epigenetic,,pass,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL1489,azacitidine,Epigenetic,,pass,0,original,1,Depends on the study,listed,0,True,True,2.702625231872961,16.05113694529641,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL1201129,decitabine,Epigenetic,2.5,pass,0,original,1,Fell short,listed,0,True,False,0.644,0.644,,,0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL1957266,(+)-jq-1,Epigenetic,,pass,0,other,0,outside product lists,fit,1,True,False,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+DNVXATUJJDPFDM-QGZVFWFLSA-N,JQ-1-R,Epigenetic,,pass,0,other,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL1170047,iniparib,Epigenetic,,pass,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL888,gemcitabine,Epigenetic,0.07,fail,1,original,1,Fell short,listed,0,True,True,20.0,20.0,,,1,1,12,0.0854701,0,1,1,,,1,0.045270508127265116,0,,,0.04568887519162671,0,,,0,warning,0.15625,,,,,,,,,,,,
+NOQGZXFMHARMLW-UHFFFAOYSA-N,daminozide,Epigenetic,,pass,0,other,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL3188597,gsk j1,Epigenetic,0.05,fail,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,0.04,0,,,0.04,0,3,-0.028874698375807042,0,0,0,-0.028979604683792858,0,0,0,0,unknown,,3,-0.028874698375807042,0,0,0,-0.028979604683792858,0,0,0,0,unknown,
+LJIFOCRGDDQFJF-UHFFFAOYSA-N,GSK-J2,Epigenetic,,fail,0,other,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL3183531,gsk j4,Epigenetic,,fail,0,other,0,outside product lists,fit,1,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ADFWQBGTDJIESE-UHFFFAOYSA-N,anacardic-acid,Epigenetic,,pass,0,other,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL27759,entinostat,Epigenetic,4,pass,0,history,0,outside product lists,history,0,True,False,,,,,,,11,3.33,0,,,3.33,0,3,0.07086162463084043,0,0,0,0.0720043417825966,0,0,0,0,warning,2.5,3,0.07086162463084043,0,0,0,0.0720043417825966,0,0,0,0,warning,2.5
+HPTXLHAHLXOAKV-INIZCTEOSA-N,RG-108,Epigenetic,,pass,0,other,0,outside product lists,,0,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CHEMBL2426364,unc 1215,Epigenetic,,fail,1,other,0,outside product lists,fit,1,True,False,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
