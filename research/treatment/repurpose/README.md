@@ -60,7 +60,7 @@ We linked the current screen to our [earlier analysis of bone-forming cells](../
 
 We estimated percentages of control from the [published figures](https://pmc-oa-opendata.s3.amazonaws.com/PMC6215020.1/41598_2018_34511_MOESM1_ESM.pdf). We required a day-14 marker at least as high as control and metabolic activity at least 80% at both readings. The marker was alkaline phosphatase activity per unit of DNA. The metabolic test cannot rule out cell damage. Gemcitabine had the highest marker and missed on cell activity.
 
-The [human stromal cell screen](https://doi.org/10.1038/s41598-018-34511-7) used 24 hours of pretreatment before differentiation. The exact concentrations for these drugs are unclear. We cannot assign the leukemia-cell concentrations to the bone-forming cells. This comparison cannot show more mineral deposition, less bone removal or fewer fractures.
+The [human stromal cell screen](https://doi.org/10.1038/s41598-018-34511-7) used 24 hours of pretreatment before differentiation. We [found the reported levels](../cell_checks/README.md) for decitabine (2.5 µM) and gemcitabine (0.07 µM). The supplement does not establish the concentrations for azacitidine or valproic acid. This comparison cannot show more mineral deposition, less bone removal or fewer fractures.
 
 [All four matches](other_cells.csv) · [Figure readings](../morphology/readings.csv) · [Earlier decisions](../feedback/within/development.csv)
 

@@ -1,0 +1,5 @@
+panel,id,name,outcome,warning,family,prior_tau,prior_rna,selected_by
+Epigenetic,CHEMBL109,valproic acid,fail,1,CHEMBL109,True,True,
+Epigenetic,CHEMBL1201129,decitabine,pass,0,CHEMBL1201129,False,True,
+Epigenetic,CHEMBL1489,azacitidine,pass,0,CHEMBL1201129,True,True,
+Epigenetic,CHEMBL888,gemcitabine,fail,1,CHEMBL1201129,True,True,

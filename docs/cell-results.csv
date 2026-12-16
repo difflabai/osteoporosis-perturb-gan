@@ -1,0 +1,10 @@
+key,name,original,gap,panels,in_range,signal,signal_in_range,warning,warning_in_range,note
+CHEMBL109,valproic acid,Fell short,0,Epigenetic,0,0,0,1,0,Cell activity was low in the bone formation test. The formation reading was missing. We couldn’t verify the drug level.
+CHEMBL1201129,decitabine,Fell short,0,Epigenetic,0,1,0,0,0,The bone formation marker and both cell activity readings met the targets. The lab level was above the blood estimate.
+CHEMBL1256391,pirfenidone,Fell short,0,Signaling,1,0,0,0,0,The bone formation marker was above the warning level. This study lacked a separate cell health check. The lab level fit the blood estimate.
+CHEMBL1287853,fedratinib,Fell short,0,Signaling,0,0,0,1,0,The bone formation marker was low. This study lacked a separate cell health check. The lab level was above the blood estimate.
+CHEMBL1489,azacitidine,Depends on the study,0,Epigenetic,0,1,0,0,0,The bone formation marker and both cell activity readings met the targets. We couldn’t verify the drug level.
+CHEMBL1789941,ruxolitinib,Too little data,1,Signaling,0,0,0,1,0,The bone formation marker was low. This study lacked a separate cell health check. The lab level was above the blood estimate.
+CHEMBL2105759,baricitinib,Fell short,0,Signaling,0,0,0,1,0,The bone formation marker was low. This study lacked a separate cell health check. The lab level was above the blood estimate.
+CHEMBL473417,vismodegib,Too little data,1,Signaling,0,0,0,1,0,The bone formation marker was low. This study lacked a separate cell health check. The lab level was above the blood estimate.
+CHEMBL888,gemcitabine,Fell short,0,Epigenetic,1,0,0,1,1,Cell activity was low in the bone formation test. The lab level fit the blood estimate.

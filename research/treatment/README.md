@@ -64,6 +64,8 @@ We set aside the ranitidine readings because we couldn’t verify the drug form.
 
 **Can we use the rejected measurements?** We checked 78 samples the lab had flagged. Including them would let us compare three more medicines. None would meet the gene target twice. [Check the evidence](flagged_samples/README.md)
 
+**The strongest bone marker came with low cell activity.** Gemcitabine raised the marker to 356% of control. Cell activity fell to 75%. We also found that the promising decitabine test used nearly four times the blood estimate. [What did other cell tests show?](cell_checks/README.md)
+
 **We’d set linifanib and rabusertib aside.** None of six plates met the gene target for linifanib. One of five did for rabusertib. [What changed beyond the product lists](wider_plates/README.md)
 
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)

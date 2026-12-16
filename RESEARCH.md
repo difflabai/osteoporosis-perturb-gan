@@ -79,6 +79,10 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 **Can we use the rejected measurements?** We checked 78 samples the lab had flagged. Including them would let us compare three more medicines. None would meet the gene target twice. [Check the evidence](#flags)
 
+### Did other cell tests find a lead?
+
+**The strongest bone marker came with low cell activity.** Gemcitabine raised the marker to 356% of control. Cell activity fell to 75%. We also found that the promising decitabine test used nearly four times the blood estimate. [Review the measurements](research/treatment/cell_checks/README.md)
+
 ### What did we find beyond the product lists?
 
 **We’d set linifanib and rabusertib aside.** None of six plates met the gene target for linifanib. One of five did for rabusertib. Of 55 compounds we could check at two levels within the blood estimate, none met the gene target twice. Three of the 55 had too little data before. [See the repeat measurements](research/treatment/wider_plates/README.md)
