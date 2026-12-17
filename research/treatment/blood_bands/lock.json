@@ -1,0 +1,25 @@
+{
+  "cases": 9388,
+  "files": {
+    "../borrow_cells/features_100.csv.gz": "976e4e6c506863ce47e47c6c1d29b67608c24689bfc47b10d525e709ffe358d0",
+    "../close_calls/lock.json": "1458ae112fd593140ce737af15a6d709cc6cb14e79705437605e5c054acfb7be",
+    "../close_calls/rules.csv": "ace4955962c4f143df68a76f8b999131ce2311d96b5fee71a6a6c2529dfe1f1b",
+    "../close_calls/selective.py": "b7c645a2826f85077a213dffa8d167c03e20388b688790318b46d3b8430460da",
+    "../growth_transfer/families.csv": "edb87818e6e30d087472b3bc217dea8c79d34d825556af4f0748285225869a03",
+    "../individual_wells/cutoffs.csv": "2c79526909327de7b517ad44929beca5230eb125414f2f79de304deb65693d95",
+    "../individual_wells/plates.csv.gz": "7b4ec272cd09227858a2ef89995ed52fdbfe2224d1539480923a63f1485cb7f2",
+    "../individual_wells/solvent_wells.csv.gz": "28f0b5f725934fdb6bacb208a7513fea8617297a5d157a078f7348cb8ca8a1d2",
+    "../parent_levels/current.csv": "b435dcf130088a6906e520bcdab2b06d8090d8651c66f685b9d90f8c714c9ebd",
+    "../plate_references/catalog.py": "a66595bf713662482fca4185dec61977385c4f41e25881cf9d88d315344f5e3a",
+    "PLAN.md": "f55e58422c44e9c1470a06ed56b9a40b39a1a173aac5da4794d93c48ce4a593c",
+    "cohort.py": "e248b043ef7c75defdb147ae0ca92fe51569e54e50c5ad3dcce46b364e36dab3",
+    "counts.json": "c0c82ced908926c240c0b9009ac9ee32b5a35952bb639a25583bfb1f3dddd745",
+    "coverage.csv": "11321fb447ef6584c8ebaf2357ac969ae392880d60b9cf8051bb32d61e218f94",
+    "lock.py": "285b5c0dbe5fb84233d345bb219a2d987bd265e614ce1782b318ab6935d73d5d",
+    "measurements.csv": "93b08bbc3e02ba1701ef9a2dd3eb92b07b1bd665c05815d4244ef5f55edd0762",
+    "pairs.csv.gz": "50f5ceeeb1fd6f948c8609c687e05b257288a248d127fd61ed4759c5d323348d",
+    "predictions.csv.gz": "437875741924b345171ce96e791b6b7a1e44bb8a621f816decd68fea7c91c762"
+  },
+  "models": 6176,
+  "study": "osteo"
+}
