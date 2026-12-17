@@ -28,6 +28,8 @@
 
 </details>
 
+**Five of six later blood measurements let us check vismodegib. It fell short every time we could check.** Three groups were tested twice in one study. [Check the levels](research/treatment/human_observations/README.md)
+
 **Did knowing the proteins a drug acts on help?** We found the same two signals with a simple average. The alpelisib test was above our blood estimate. For azacitidine, the answer still depends on which blood study we use. [See the protein check](research/treatment/target_check/README.md)
 
 **Could we skip a lower drug level?** A shortcut kept both repeat signals. Changing the cutoff cut the saving from 88 tests to one. [See the repeat check](research/treatment/lower_dose/README.md)
