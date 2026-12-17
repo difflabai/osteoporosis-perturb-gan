@@ -17,6 +17,8 @@
 <details>
 <summary>Which measurements could we reuse?</summary>
 
+**What did the early test miss?** 5 of 132 medicines showed a warning at two drug levels that the early test missed. [See the change over time](tracked_times/README.md)
+
 **Did the signal hold up?** 2 of 168 medicines appeared to switch on the vitamin D receptor. Both lost nearly all the cell energy signal. [Check the second reading](cell_readouts/README.md)
 
 **Can we skip some repeat tests?** Cutting repeats in half lost about a third of the signals. A limit of ten worked better, but it still lost at least one in 29% of replays. [See what we’d miss](repeat_value/README.md)
