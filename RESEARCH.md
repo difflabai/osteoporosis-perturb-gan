@@ -12,7 +12,7 @@
 
 **Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](#study-peaks) · [Check the drug forms](#active-forms)
 
-**Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
+**Images filled a gap for four medicines.** We could compare cell counts with gene changes at two levels. None of the 13 first gene readings reached our target. [What did the images add?](#image-counts) · [Mitoxantrone in bone cells]](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
 
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
