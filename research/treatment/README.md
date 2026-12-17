@@ -8,6 +8,8 @@
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](trial_events/README.md)
 
+**Fracture records were similar with atenolol and related drugs.** We could compare 3,373 older adults. Only 108 women had a prior record of osteoporosis, too few to answer the question for them. [Compare the fracture counts](follow_up_groups/README.md)
+
 **Atenolol improved bone density at one wrist site.** We found a two-year hip study in 420 women, but couldn’t verify its results. Whether atenolol prevents fractures remains unknown. [What the wrist result tells us](missing_reports/README.md)
 
 **Two trials compared drugs in women with low bone density.** One measured hip scores and the other a marker of bone breakdown. Neither showed whether the drugs prevent fractures. [What did the hip scans show?](active_comparisons/README.md)
