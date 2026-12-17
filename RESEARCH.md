@@ -8,11 +8,11 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. [What the second lab found](#second-lab)
+
 **Did rosiglitazone prevent fractures?** We found no clear protection. We recovered fracture counts for 2,947 people in two Alzheimer’s trials. The share with fractures was higher on the larger dose in both studies, though the differences were uncertain. [Compare both trials](#matched-trials)
 
-**Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](#study-peaks) · [Check the drug forms](#active-forms)
-
-**Images filled a gap for four medicines.** We could compare cell counts with gene changes at two levels. None of the 13 first gene readings reached our target. [What did the images add?](#image-counts) · [Mitoxantrone in bone cells]](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
+**Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
 
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 

@@ -6,6 +6,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. [What the second lab found](reframe/README.md)
+
 **Images filled a gap for four medicines.** We could compare cell counts with gene changes at two levels. None of the 13 first gene readings reached our target. [What did the images add?](image_counts/README.md)
 
 **Did rosiglitazone prevent fractures?** We found no clear protection. We recovered fracture counts for 2,947 people in two Alzheimer’s trials. The share with fractures was higher on the larger dose in both studies, though the differences were uncertain. [Compare both trials](matched_trials/README.md)
