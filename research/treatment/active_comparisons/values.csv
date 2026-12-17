@@ -1,0 +1,40 @@
+trial,index,category,series,label,group,treatment,reported_n,n_source,summary,value,units,spread_type,spread,lower,upper
+NCT00038467,11,0.0,,,OG000,Exemestane,101,outcome,NUMBER,7,participants,,,,
+NCT00038467,11,0.0,,,OG001,Tamoxifen,105,outcome,NUMBER,10,participants,,,,
+NCT00053898,5,0.0,,,OG000,Group 1: Tamoxifen + Anastrozole Placebo,1542,outcome,NUMBER,96.0,percentage of participants event-free,,,,
+NCT00053898,5,0.0,,,OG001,Group 2: Anastrozole + Tamoxifen Placebo,1539,outcome,NUMBER,95.3,percentage of participants event-free,,,,
+NCT00171704,0,0.0,,,OG000,Letrozole,63,outcome,MEDIAN,-4.63,Percent Change,Full Range,,-14.21,4.32
+NCT00171704,0,0.0,,,OG001,Tam-Let,68,outcome,MEDIAN,0.37,Percent Change,Full Range,,-6.98,15.21
+NCT00248170,6,0.0,,,OG000,Letrozole,2049,outcome,NUMBER,9.3,Percentage of participants,,,,
+NCT00248170,6,0.0,,,OG001,Anastrozole,2062,outcome,NUMBER,8.1,Percentage of participants,,,,
+NCT00394355,0,0.0,,,OG000,MF DPI 200 mcg QD PM,117,outcome,MEAN,0.7,percentage of BMD,Standard Deviation,2.56,,
+NCT00394355,0,0.0,,,OG001,MF DPI 400 mcg QD PM,121,outcome,MEAN,0.9,percentage of BMD,Standard Deviation,2.56,,
+NCT00394355,0,0.0,,,OG002,FP MDI 250 mcg BID,131,outcome,MEAN,1.1,percentage of BMD,Standard Deviation,2.56,,
+NCT00394355,0,0.0,,,OG003,ML 10 mg QD PM,127,outcome,MEAN,1.2,percentage of BMD,Standard Deviation,2.56,,
+NCT00431444,0,0.0,"Baseline (n = 52, 53)",,OG000,Zoledronic Acid,52,row label,MEAN,49.054,nM BCE/mM Cr,Standard Deviation,20.4515,,
+NCT00431444,0,0.0,"Baseline (n = 52, 53)",,OG001,Raloxifene,53,row label,MEAN,44.460,nM BCE/mM Cr,Standard Deviation,23.2789,,
+NCT00431444,0,1.0,"6 months (n = 49, 47)",,OG000,Zoledronic Acid,49,row label,MEAN,23.676,nM BCE/mM Cr,Standard Deviation,11.9152,,
+NCT00431444,0,1.0,"6 months (n = 49, 47)",,OG001,Raloxifene,47,row label,MEAN,34.183,nM BCE/mM Cr,Standard Deviation,16.4667,,
+NCT00431444,0,2.0,"Change from baseline to Month 6 (n= 48, 47)",,OG000,Zoledronic Acid,48,row label,MEAN,-24.646,nM BCE/mM Cr,Standard Deviation,13.9893,,
+NCT00431444,0,2.0,"Change from baseline to Month 6 (n= 48, 47)",,OG001,Raloxifene,47,row label,MEAN,-8.362,nM BCE/mM Cr,Standard Deviation,15.3852,,
+NCT00605267,3,0.0,,,OG000,Anastrozole 1 mg,80,outcome,MEAN,-5.8,PercentageBMD=Patient's BMD/standard BMD,Standard Deviation,3.4,,
+NCT00605267,3,0.0,,,OG001,Tamoxifen 20 mg,78,outcome,MEAN,-2.9,PercentageBMD=Patient's BMD/standard BMD,Standard Deviation,2.5,,
+NCT00679939,3,0.0,"Femoral neck, n=52, 54",,OG000,Rosiglitazone in DB Period; Metformin in OL Period,52,row label,MEAN,-1.24,percent change,Standard Error,0.619,,
+NCT00679939,3,0.0,"Femoral neck, n=52, 54",,OG001,Metformin in DB Period; Metformin in OL Period,54,row label,MEAN,0.72,percent change,Standard Error,0.659,,
+NCT00679939,3,1.0,"Total hip, n=52, 54",,OG000,Rosiglitazone in DB Period; Metformin in OL Period,52,row label,MEAN,-0.77,percent change,Standard Error,0.417,,
+NCT00679939,3,1.0,"Total hip, n=52, 54",,OG001,Metformin in DB Period; Metformin in OL Period,54,row label,MEAN,-0.38,percent change,Standard Error,0.440,,
+NCT00679939,3,2.0,"Trochanter, n=52, 54",,OG000,Rosiglitazone in DB Period; Metformin in OL Period,52,row label,MEAN,-0.21,percent change,Standard Error,0.725,,
+NCT00679939,3,2.0,"Trochanter, n=52, 54",,OG001,Metformin in DB Period; Metformin in OL Period,54,row label,MEAN,-0.78,percent change,Standard Error,0.768,,
+NCT00679939,3,3.0,"Lumbar spine, n=51, 53",,OG000,Rosiglitazone in DB Period; Metformin in OL Period,51,row label,MEAN,-1.21,percent change,Standard Error,0.473,,
+NCT00679939,3,3.0,"Lumbar spine, n=51, 53",,OG001,Metformin in DB Period; Metformin in OL Period,53,row label,MEAN,0.12,percent change,Standard Error,0.505,,
+NCT02278185,3,0.0,,,OG000,Enzalutamide,4,outcome,MEAN,-0.23,score on a scale,Standard Deviation,0.26,,
+NCT02278185,3,0.0,,,OG001,Androgen Deprivation Therapy,5,outcome,MEAN,0,score on a scale,Standard Deviation,0.29,,
+NCT02355821,3,0.0,Baseline,,OG000,Moxonidine,57,outcome,MEDIAN,-1.0,g/cm2,Inter-Quartile Range,,-1.7,-0.2
+NCT02355821,3,0.0,Baseline,,OG001,Bisoprolol,57,outcome,MEDIAN,-0.55,g/cm2,Inter-Quartile Range,,-1.3,-0.2
+NCT02355821,3,1.0,12 months,,OG000,Moxonidine,57,outcome,MEDIAN,-0.6,g/cm2,Inter-Quartile Range,,-0.9,-0.1
+NCT02355821,3,1.0,12 months,,OG001,Bisoprolol,57,outcome,MEDIAN,-1.2,g/cm2,Inter-Quartile Range,,-1.9,-0.75
+NCT03749616,2,0.0,,,OG000,Acetaminophen,9,outcome,COUNT_OF_PARTICIPANTS,9,Participants,,,,
+NCT03749616,2,0.0,,,OG001,NSAID,9,outcome,COUNT_OF_PARTICIPANTS,9,Participants,,,,
+NCT04157088,14,0.0,Falls,,OG000,Participants Treated With Darolutamide,30,outcome,COUNT_OF_PARTICIPANTS,1,Participants,,,,
+NCT04157088,14,1.0,Fractures,,OG000,Participants Treated With Darolutamide,30,outcome,COUNT_OF_PARTICIPANTS,1,Participants,,,,
+NCT04157088,14,2.0,Hypothyroidism,,OG000,Participants Treated With Darolutamide,30,outcome,COUNT_OF_PARTICIPANTS,0,Participants,,,,
