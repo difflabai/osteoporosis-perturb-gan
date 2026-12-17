@@ -46,8 +46,8 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p><strong>ParticleGAN and simple regression were close.</strong> When we matched drug amounts, Two runs of ParticleGAN got 420 and 430 of 659 comparisons right. Regression got 417. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&amp;disease=osteo">Four missing tests</a> could check both versions of our search.</p>
-<p><strong>We could compare 121 medicines at levels within our blood estimates, up from 36.</strong> Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. <a href="#paired-levels">How we gained 85 comparisons</a></p>
+      <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
+<p><strong>We could check predictions for 122 medicines, up from 36.</strong> Only pralatrexate repeated the gene signal. A separate growth test gave just 21% of the untreated signal. We’d set it aside too. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#added">How we compared more drugs</a></p>
 <p><strong>Our broad gene score missed a known change in bone.</strong> A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. <a href="#tissue-check">See what the broad score missed</a></p>
 <p><strong>We checked 550 compounds against a separate bone study.</strong> Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. <a href="#formation-library">What the bone screen could tell us</a></p>
 <p><strong>What did the models add?</strong> A simple model found both gene signals in ten picks. ParticleGAN found one and then none. <a href="#trial-events">What happened in people?</a></p>
@@ -6063,6 +6063,51 @@
 <tr>
 <td>Without TNFRSF11A</td>
 <td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--using-each-medicines-blood-estimate" class="level3">
+<h3>Osteoporosis · using each medicine’s blood estimate</h3>
+<p>Both the first plate and the remaining plates combined must clear the earlier direct gene threshold at both levels after 24 hours in THP1. Historical sensitivity check. Ten picks among 122 medicines. Kept the original pairs and used fewer reference cell lines only for new comparisons where needed. No treatment inference. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-17-individual-limits/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-17-individual-limits/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct ridge</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full ridge</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Mean</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Median</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 22</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 251</td>
+<td style="text-align: right;">1 / 10</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>

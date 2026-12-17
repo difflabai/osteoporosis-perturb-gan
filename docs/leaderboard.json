@@ -43006,6 +43006,334 @@
       }
     },
     {
+      "id": "2026-12-17-individual-limits",
+      "status": "Scored",
+      "title": "Osteoporosis · using each medicine’s blood estimate",
+      "endpoint": "Both the first plate and the remaining plates combined must clear the earlier direct gene threshold at both levels after 24 hours in THP1.",
+      "design": "Historical sensitivity check. Ten picks among 122 medicines. Kept the original pairs and used fewer reference cell lines only for new comparisons where needed. No treatment inference.",
+      "source": "research/rounds/2026-12-17-individual-limits/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Direct ridge",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL803",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL902",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL184",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL592445",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL514800",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full ridge",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL803",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL902",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL184",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL592445",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL514800",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mean",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL468",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL92",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Median",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL468",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1029",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL905",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 22",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL592445",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL20",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL803",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL911",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 251",
+          "hits": 1,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1483",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL803",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3039502",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL911",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL20",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL592445",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-individual-limits/round.json": "57f655bc39bf08bae20cc247d0e9411b21161b7da73226dd262d1333bea3f2c0",
+        "research/rounds/2026-12-17-individual-limits/picks.json": "6526e0e1e8836e62a385255c8df7f0fdcdda8650ae425077eea068c7036d0e5c",
+        "research/rounds/2026-12-17-individual-limits/PROTOCOL.md": "cc599dbff3d3b7968de5be7f3910a657cf0325956a202b4b641b290717d1bff2",
+        "research/rounds/2026-12-17-individual-limits/outcomes.csv": "183f3a7fdb142df2b04a065a5216c2bad46eda01cd351d2f529450574cbf92cd"
+      }
+    },
+    {
       "id": "2026-12-17-matched-cells",
       "status": "Scored",
       "title": "Osteoporosis · repeated changes at two lower levels",
