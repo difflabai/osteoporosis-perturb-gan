@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 15 medicines. Eight pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=osteo)
+**ParticleGAN and simple regression were close.** When we matched drug amounts, Two runs of ParticleGAN got 420 and 430 of 659 comparisons right. Regression got 417. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) could check both versions of our search.
 
 **We could compare 121 medicines at levels within our blood estimates, up from 36.** Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. [How we gained 85 comparisons](#paired-levels)
 
@@ -1256,6 +1256,52 @@ First and remaining plates both exceed the gene cutoff at 10 µM after 24 hours 
 | ParticleGAN repeat | 0 / 10 | 1 |
 | Measured substitute | 0 / 10 | 0 |
 | Measured substitute repeat | 0 / 10 | 1 |
+
+### Osteoporosis · ranking by cell response at two levels
+
+The first plate and the remaining plates together must each clear the earlier direct gene threshold at both levels in THP1 at 24 hours. Historical replay of ten choices among 121 medicines with two repeated levels inside the blood estimate. Whole drug families held out. Cell response replaces concentration as a predictor. No treatment inference. [Source](research/rounds/2026-12-17-cell-responses/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-17-cell-responses/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Centered Direct ridge | 1 / 10 | 0 |
+| Centered Full ridge | 1 / 10 | 0 |
+| Centered ParticleGAN 22 | 1 / 10 | 0 |
+| Centered ParticleGAN 251 | 1 / 10 | 0 |
+| Direct ridge | 1 / 10 | 0 |
+| Direct ridge 25% | 1 / 10 | 0 |
+| Direct ridge 50% | 1 / 10 | 0 |
+| Direct ridge 75% | 1 / 10 | 0 |
+| Direct swap 22 | 1 / 10 | 0 |
+| Direct swap 251 | 1 / 10 | 0 |
+| Example mean 22 | 1 / 10 | 0 |
+| Example mean 251 | 1 / 10 | 0 |
+| Full ridge | 1 / 10 | 0 |
+| Full ridge 25% | 1 / 10 | 0 |
+| Full ridge 50% | 1 / 10 | 0 |
+| Full ridge 75% | 1 / 10 | 0 |
+| Gaussian 22 | 1 / 10 | 0 |
+| Gaussian 251 | 1 / 10 | 0 |
+| Higher response | 1 / 10 | 0 |
+| Lower response | 1 / 10 | 0 |
+| Mean | 1 / 10 | 0 |
+| Median | 1 / 10 | 0 |
+| Old Direct ridge | 1 / 10 | 0 |
+| Old Full ridge | 1 / 10 | 0 |
+| Old Mean | 1 / 10 | 0 |
+| Old Median | 1 / 10 | 0 |
+| Old ParticleGAN 22 | 1 / 10 | 0 |
+| Old ParticleGAN 251 | 1 / 10 | 0 |
+| ParticleGAN 22 | 1 / 10 | 0 |
+| ParticleGAN 251 | 1 / 10 | 0 |
+| Starting examples 22 | 1 / 10 | 0 |
+| Starting examples 251 | 1 / 10 | 0 |
+| Step 300 22 | 1 / 10 | 0 |
+| Step 300 251 | 1 / 10 | 0 |
+| Step 750 22 | 1 / 10 | 0 |
+| Step 750 251 | 1 / 10 | 0 |
+| Weaker median | 1 / 10 | 0 |
+| Uniform 22 | 0 / 10 | 0 |
+| Uniform 251 | 0 / 10 | 0 |
 
 ### Can bone tissue scores flag low formation?
 

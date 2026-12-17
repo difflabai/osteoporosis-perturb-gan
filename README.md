@@ -6,7 +6,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 15 medicines. Eight pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=osteo)
+**ParticleGAN and simple regression were close.** When we matched drug amounts, Two runs of ParticleGAN got 420 and 430 of 659 comparisons right. Regression got 417. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) could check both versions of our search.
 
 **We could compare 121 medicines at levels within our blood estimates, up from 36.** Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. [How we gained 85 comparisons](research/treatment/paired_levels/README.md)
 
