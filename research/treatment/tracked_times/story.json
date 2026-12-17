@@ -1,0 +1,22 @@
+{
+  "disease": "Osteoporosis",
+  "drug": "bortezomib",
+  "name": "Bortezomib",
+  "id": "CHEMBL325041",
+  "code": "lf",
+  "at": 0.01226,
+  "counts": [
+    168,
+    132,
+    5,
+    40
+  ],
+  "question": "What did the early test miss?",
+  "take": "5 of 132 medicines showed a warning at two drug levels that the early test missed.",
+  "example": "Bortezomib looked clear at 24 hours too. The warning appeared at both later times in liver cells. It repeated at a second concentration, where another test also changed.",
+  "read": "Membrane damage signal in liver cells",
+  "note": "These readings add a reason to set bortezomib aside. They do not measure bone strength.",
+  "next": "Azacitidine still has conflicting growth evidence. This series raised no sustained warning for it. That cannot resolve the earlier disagreement or show it prevents fractures.",
+  "near": "None of five plans had a pair near the proposed levels. Widening the tolerance to a factor of two gave one reading near the higher colchicine level. It flagged at 32 and 40 hours but didn’t repeat at another nearby concentration.",
+  "detail": "Different samples disagreed on edaravone and niacin. The signal for docetaxel repeated at three levels under the updated blood estimate, all on one sample."
+}

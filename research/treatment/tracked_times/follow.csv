@@ -1,0 +1,9 @@
+name,key,result,limit,samples,late_samples,new_samples,at_two,channels,same_in_two_samples,with_quality,samples_with_new,disagree,two_methods,earliest_level,latest_level,updated
+bortezomib,CHEMBL325041,Too little data,0.054688999999999995,1,1,1,True,lf,,,Tox21_112672_1,False,False,0.0122605363984674,0.027415392835248999,
+docetaxel anhydrous,CHEMBL92,Fell short,0.1784,1,1,1,True,lf,,,Tox21_112781_1,False,False,0.0122605363984674,0.137076964137931,0.0877594722053745
+edaravone,CHEMBL290916,Fell short,5.3399999999999999,3,1,1,True,lf,,lf,Tox21_302819,True,False,0.0109663334099617,0.27415833490421498,
+gemcitabine,CHEMBL888,Fell short,20,1,1,0,False,,,,,False,False,1.5325670498084301,1.5325670498084301,
+mitoxantrone,CHEMBL58,Fell short,0.15739740820734338,1,1,1,True,hg,,,Tox21_110197_1,False,False,0.027415392835248999,0.061302681992337203,
+mycophenolate mofetil,CHEMBL1456,Fell short,1.6850000000000003,1,1,0,False,,,,,False,False,,,
+nelarabine,CHEMBL1201112,Fell short,12.6,1,1,0,False,,,,,False,False,0.00548307858237548,0.00548307858237548,
+niacin,CHEMBL573,Fell short,98.280000000000001,4,1,1,True,lf,,,Tox21_301221,True,False,0.010966157126436799,0.054830785670498101,

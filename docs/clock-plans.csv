@@ -1,0 +1,11 @@
+key,name,method,required,proposed_high,proposed_low,tolerance,comparisons,particle,series,at_high,at_low,one,high_warn,low_warn,any_late,any_new,any_paired_late,any_repeat,paired,candidates,spid,high,low,distance,qc,match,late_high,late_low,new_high,new_low
+CHEMBL107,colchicine,one lab,0.0038178163092105755,0.00062502875801512996,6.2502875801512996e-05,1.25,62,4,7,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL107,colchicine,one lab,0.0038178163092105755,0.00062502875801512996,6.2502875801512996e-05,2,62,4,7,4,0,True,True,False,True,False,False,False,False,0,,,,,,,,,,
+CHEMBL2028663,dabrafenib,one lab,0.0085339143221177353,0.00244140625,0.0006103515625,1.25,182,14,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL2028663,dabrafenib,one lab,0.0085339143221177353,0.00244140625,0.0006103515625,2,182,14,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL580,lorazepam,one lab,0.0093410511173453968,0.00244140625,0.0006103515625,1.25,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL580,lorazepam,one lab,0.0093410511173453968,0.00244140625,0.0006103515625,2,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL1503,omeprazole,one lab,0.031383314419380241,0.00244140625,0.0006103515625,1.25,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL1503,omeprazole,one lab,0.031383314419380241,0.00244140625,0.0006103515625,2,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL1219,rabeprazole,one lab,0.042101343437631271,0.00244140625,0.0006103515625,1.25,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
+CHEMBL1219,rabeprazole,one lab,0.042101343437631271,0.00244140625,0.0006103515625,2,0,0,0,0,0,False,False,False,False,False,False,False,False,0,,,,,,,,,,
