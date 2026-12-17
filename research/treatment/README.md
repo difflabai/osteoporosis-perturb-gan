@@ -2,6 +2,8 @@
 
 **No. The growth tests disagreed.** **Azacitidine** looked promising once. Two other tests found much less cell growth at the same drug level. We’d set it aside. We found no evidence here that it prevents fractures.
 
+[Compare all three diseases](https://difflabai.github.io/copd-perturb-gan/searches/) · [See the 5 osteoporosis plans for missing tests](https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&disease=osteo)
+
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
 **Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](reported_peaks/README.md)
