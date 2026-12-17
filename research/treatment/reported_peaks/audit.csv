@@ -1,0 +1,81 @@
+name,trial,outcome,review,reason
+acalabrutinib,NCT02029443,9,inspect groups,Blood cancers. Day 1 and day 8 may repeat people. Use each day’s n. One entry lacks an SD.
+acalabrutinib,NCT03932331,5,inspect groups,Chinese adults with B cell cancers. Single and multiple treatment periods can include the same people. Exclude ACP-5862.
+afatinib,NCT00727506,10,set aside,Temozolomide.
+afatinib,NCT00906698,13,set aside,Vinorelbine.
+afatinib,NCT01647711,3,set aside,Afatinib peak but sample matrix not established here.
+ambrisentan,NCT01530464,4,set aside,Theophylline arms.
+apomorphine,NCT03187301,2,set aside,Apomorphine sulfate metabolite.
+benazepril,NCT00834977,5,set aside,Benazeprilat.
+celecoxib,NCT00068770,1,set aside,Blood draws reported without a confirmed plasma or serum measure.
+chlorambucil,NCT00748189,12,set aside,Ofatumumab.
+cobimetinib,NCT00467779,13,inspect groups,Dose escalation in advanced solid tumors. Several different schedules and amounts. The largest amount exceeded the tolerated schedule.
+cobimetinib,NCT00467779,15,inspect groups,Solid tumors. The first day and steady state results may include the same people.
+cobimetinib,NCT00467779,23,inspect groups,Solid tumors. The highest cohort exceeded the tolerated amount on the reported schedule. Only three people contributed to that group mean.
+cobimetinib,NCT00996892,28,set aside,Matrix not verified for these exact measurements.
+cobimetinib,NCT00996892,31,set aside,Matrix not verified for these exact measurements.
+cobimetinib,NCT00996892,80,set aside,Matrix not verified and one person in the relevant group.
+cobimetinib,NCT00996892,83,set aside,Matrix not verified for these exact measurements.
+cobimetinib,NCT01562275,6,inspect groups,Cancer study with ipatasertib. Use the cobimetinib rows and n by column from their titles. The two collections can overlap.
+cobimetinib,NCT02457793,15,inspect groups,Solid tumors. Serum peak with GDC-0994. Oral route confirmed by the trial paper. Groups as small as one.
+cobimetinib,NCT03989115,3,set aside,The two agents share a row. Cannot assign one peak to cobimetinib.
+colchicine,NCT01601132,2,set aside,Theophylline.
+dabrafenib,NCT02130466,12,set aside,Pembrolizumab.
+dabrafenib,NCT02130466,13,set aside,Pembrolizumab.
+donepezil,NCT01260922,1,set aside,Donepezil scale needs source confirmation. Do not assume pg/mL.
+donepezil,NCT01260948,1,set aside,Donepezil scale needs source confirmation. Do not assume pg/mL.
+donepezil,NCT02769065,30,set aside,TAK-071.
+everolimus,NCT00876395,14,set aside,Paclitaxel.
+everolimus,NCT00876395,15,set aside,Trastuzumab.
+everolimus,NCT01136733,12,set aside,Lenvatinib.
+everolimus,NCT02454478,3,set aside,Lenvatinib rows.
+everolimus,NCT02454478,4,set aside,Lenvatinib rows.
+ibrutinib,NCT02401048,9,set aside,MEDI4736.
+ibrutinib,NCT02910583,23,set aside,Venetoclax.
+lenvatinib,NCT01433991,24,set aside,Golvatinib rows.
+lenvatinib,NCT01433991,25,set aside,Golvatinib rows.
+losartan,NCT01766050,26,set aside,Caffeine.
+maribavir,NCT01611974,6,set aside,Eligibility from 12 years. Adults not isolated.
+maribavir,NCT02927067,14,set aside,One contributor and eligibility from 16 years.
+maribavir,NCT04497883,1,inspect groups,Healthy participants. Several formulations or amounts. Keep the whole binding range.
+nintedanib,NCT06717100,3,set aside,LYT-100 arms.
+palbociclib,NCT00721409,8,inspect groups,Breast cancer. Palbociclib alone then with letrozole. Same participants can contribute twice.
+palbociclib,NCT00721409,14,set aside,Letrozole.
+palbociclib,NCT01823835,15,set aside,GDC-0810.
+palbociclib,NCT01823835,19,set aside,Palbociclib scale and matrix need confirmation.
+palbociclib,NCT01823835,23,set aside,LHRH agonist.
+palbociclib,NCT02349633,38,set aside,PF-06747775.
+palbociclib,NCT02499146,12,inspect groups,Breast cancer. Repeated oral treatment with letrozole. Keep the first period separately.
+palbociclib,NCT02501902,17,inspect groups,Pancreatic cancer. Exclude the combined result scaled to a common amount. Some original values missing.
+palbociclib,NCT03284957,29,inspect groups,Breast cancer. Palbociclib with amcenestrant. Keep the two days separate.
+palbociclib,NCT03709680,18,set aside,Pediatric eligibility. Includes other drugs.
+palbociclib,NCT03709680,34,set aside,Pediatric eligibility. Includes other drugs.
+palbociclib,NCT04072952,31,inspect groups,Breast cancer with vepdegestrant. Exclude both other measured chemicals. Retain missing rows and the reported group counts.
+selumetinib,NCT01586624,4,inspect groups,Cancer study with vandetanib. Cohort counts refer to the outcome. Values are medians.
+selumetinib,NCT01605916,1,inspect groups,Japanese cancer study. Keep single treatment separate from the repeated schedule.
+selumetinib,NCT01605916,7,inspect groups,"Japanese cancer study. Repeated oral treatment, some with docetaxel."
+selumetinib,NCT01605916,13,set aside,Docetaxel.
+sunitinib,NCT00553696,5,set aside,Tegafur rows.
+sunitinib,NCT00732992,7,set aside,Pemetrexed.
+sunitinib,NCT02401815,22,set aside,CGT9486.
+talazoparib,NCT02116777,4,set aside,Pediatric eligibility. Time and concentration terms disagree.
+talazoparib,NCT02116777,15,set aside,Temozolomide with pediatric eligibility.
+talazoparib,NCT03330405,14,set aside,Avelumab concentrations.
+tamoxifen,NCT02093351,1,set aside,Tamoxifen scale and specimen need confirmation. Product rows excluded.
+tamoxifen,NCT02093351,2,set aside,Olaparib.
+terbinafine,NCT00833586,1,inspect groups,Healthy adults. Crossover comparing tablets while fasting. The binding report gives only an upper limit for the free fraction.
+terbinafine,NCT00833664,1,inspect groups,Healthy adults. Crossover comparing tablets after food. The binding report gives only an upper limit for the free fraction.
+tizanidine,NCT01839279,4,inspect groups,Healthy adults in a heart rhythm study. The two days can include the same people. The smaller peak barely covers both levels.
+trametinib,NCT01072175,22,set aside,Dabrafenib GSK2118436.
+trametinib,NCT01072175,33,set aside,GSK2298683.
+trametinib,NCT01072175,48,set aside,Dabrafenib products.
+trametinib,NCT02079740,6,set aside,Navitoclax rows.
+trametinib,NCT02124772,19,set aside,Dabrafenib. Pediatric eligibility.
+trametinib,NCT02130466,12,set aside,Pembrolizumab.
+trametinib,NCT02130466,13,set aside,Pembrolizumab.
+trametinib,NCT02130466,14,set aside,Pembrolizumab.
+vandetanib,NCT01496313,6,set aside,Concentrations at visits. No verified within-dose peak.
+vandetanib,NCT01586624,3,inspect groups,Cancer study with selumetinib. Different amounts. Cohort counts refer to the outcome. Values are medians.
+vandetanib,NCT01586624,4,set aside,Selumetinib.
+venetoclax,NCT02055820,11,set aside,Rituximab.
+venetoclax,NCT02055820,13,set aside,Obinutuzumab.
