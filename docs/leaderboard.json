@@ -43088,6 +43088,630 @@
         "research/treatment/matched_cells/PLAN.md": "3ffd7ef7f47ce56d6ee4b708c4fe6947efbe7848b0cf43babe4538ec82563864",
         "research/rounds/2026-12-17-matched-cells/outcomes.csv": "8dd517763ce1c2a4693bf002fa50b2c9e625bdbc9879c9071f5bbd39ab0911d0"
       }
+    },
+    {
+      "id": "2026-12-17-wider-tests",
+      "status": "Scored",
+      "title": "Low formation in a separate study",
+      "endpoint": "ALP per DNA at day 14 at most 70% of control including reading error. A hit is a warning.",
+      "design": "Retrospective. Five slots per method for the same 37 compounds. Whole chemical families withheld. All drug RNA profiles within a factor of two of the reference level. Historical outcomes.",
+      "source": "research/treatment/wider_tests/PLAN.md",
+      "results": [
+        {
+          "method": "breakdown_all",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Delphinidin chloride (JKHRCGUTYDNCLE-UHFFFAOYSA-O)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "breakdown_best",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Sinefungin (LMXOHSDXUQEUSF-YECHIGJVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "I-CBP112 (hydrochloride) (YKNAKDFZAWQEEO-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma prefix",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Coverage",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(+)-JQ1 (DNVXATUJJDPFDM-KRWDZBQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lomeguatrib (JUJPKFNFCWJBCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Denosumab",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Gemcitabine (SDUQYLNIPVEERB-QPPQHZFASA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Gemcitabine (SDUQYLNIPVEERB-QPPQHZFASA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Delphinidin chloride (JKHRCGUTYDNCLE-UHFFFAOYSA-O)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Anacardic Acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ellagic Acid (AFSDNFLWKVMVRB-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "formation_all",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Delphinidin chloride (JKHRCGUTYDNCLE-UHFFFAOYSA-O)",
+              "hit": false
+            },
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "formation_best",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "Delphinidin chloride (JKHRCGUTYDNCLE-UHFFFAOYSA-O)",
+              "hit": false
+            },
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "formation_measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-wider-tests/round.json": "8fb53e85a47cad97dc5ba610647858fcff3205307d5f7c2302783d6223093475",
+        "research/rounds/2026-12-17-wider-tests/picks.json": "78f691f181340abc4c8ae267dd841256440fb896858aab50e37ea94444a42b13",
+        "research/treatment/wider_tests/PLAN.md": "227c0d6e16ee4e233ecfbdff0cf81c1e7e2d2e5e33af28e484fb143a9b5dc719",
+        "research/rounds/2026-12-17-wider-tests/outcomes.csv": "6a436ff95c815e49a4e36ba775bd959d5087e43f8540d1c8e50498d892d9aa42"
+      }
     }
   ]
 }

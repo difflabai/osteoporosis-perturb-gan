@@ -1,0 +1,28 @@
+{
+  "study": "osteo",
+  "genes": {
+    "Denosumab": 952,
+    "Disease reversal": 975,
+    "ParticleGAN reversal": 975
+  },
+  "main": "Denosumab",
+  "primary": "Combined with ParticleGAN",
+  "seed": 17122026,
+  "hashes": {
+    "identity.csv": "9075b5e47963d2162dc5b8dec3cbb0aaca28ba19b70c1723a226351a9e7cc278",
+    "compounds.csv": "d06e172a0709fbedca001d587c72d8ffd5690198b91a1cc3b7fcacc74b429fdd",
+    "vectors.csv.gz": "ecff66a0ac37400b627353243ae3ac5989463d8b54f2053b8832a78c8a3dc594",
+    "selected.csv.gz": "c47c10d9783bc0beaea6bc45a75dd839a43e1979518edb84feaa4962f09953b8",
+    "coverage.csv": "0db9f14a6bcbb1eed09c983f71a219e3cff8dfdb8da2a423e65097ada1403a56",
+    "sources.csv.gz": "854bda1e8788c9f873bb68e582d8af48849e701fe42764153704477d2ada2083",
+    "links.csv": "9455958beb050a1508b8615b3c033cb901c8eb81256e2a147d91c3e4f1970c4b",
+    "amounts.csv": "e4757f26735186f6409ffd9d2fa8cfd50b352ba872e7f40a1260982259c9ad81",
+    "signals.csv": "cfed4716d6c2400b406e1e54c2c7c7cac7934a9e9dc505f86ac3c2a6c9a5526e",
+    "prompts.csv.gz": "3be652bc774a4a9c935b0c8bb0b00734a4176467de2d43b0369eff8502ea33c8",
+    "inference.json": "800db731c9ab26c6a1da5dca87c1cf86e8c6f707c91edfcc85a1455ea11d7c4f",
+    "groups.csv": "b4be51fb8f2be862ea1b96f4ffa12959bab4b7e6d12ac0af744e2b3f0319b607",
+    "markers.csv": "3502266add453b9bbb21e97d1183508a9332d4292d1e8e15cc7a2dd8cfaf13bf",
+    "../repurpose/contrasts.csv.gz": "3351d1749c9991a69bd9ae40bdabdb8babeaa1238d131e998c34754b465b1bb3",
+    "../tissue_check/changes.csv.gz": "a9872d69d52f48a4edcd73de61304375cb51abe9ff7f9cb9587bf12d02d83643"
+  }
+}
