@@ -1,0 +1,50 @@
+method,rule,mode,seed,subset,training_drugs,training_families
+First unchanged,First unchanged,,0,100,0,0
+First adjusted,First adjusted,,0,100,0,0
+Training mean,Training mean,,0,100,182,177
+Level,Level,,0,100,182,177
+First linear,First linear,,0,100,182,177
+First and level,First and level,,0,100,182,177
+Prior and level,Prior and level,,0,100,182,177
+Combined ridge,Combined ridge,,0,100,182,177
+Measured ridge,Measured ridge,,0,100,182,177
+First ridge,First ridge,,0,100,182,177
+Shuffled first,Shuffled first,,0,100,182,177
+First and level 25%,First and level,,0,25,46,45
+Prior and level 25%,Prior and level,,0,25,46,45
+Combined ridge 25%,Combined ridge,,0,25,46,45
+Measured ridge 25%,Measured ridge,,0,25,46,45
+First ridge 25%,First ridge,,0,25,46,45
+First and level 50%,First and level,,0,50,92,89
+Prior and level 50%,Prior and level,,0,50,92,89
+Combined ridge 50%,Combined ridge,,0,50,92,89
+Measured ridge 50%,Measured ridge,,0,50,92,89
+First ridge 50%,First ridge,,0,50,92,89
+First and level 75%,First and level,,0,75,137,133
+Prior and level 75%,Prior and level,,0,75,137,133
+Combined ridge 75%,Combined ridge,,0,75,137,133
+Measured ridge 75%,Measured ridge,,0,75,137,133
+First ridge 75%,First ridge,,0,75,137,133
+Combined ridge fit folds,Combined ridge,fit folds,0,100,113,110
+First and level fit folds,First and level,fit folds,0,100,113,110
+First ridge fit folds,First ridge,fit folds,0,100,113,110
+Initial / 22,Initial,baseline,22,100,113,110
+Mean / 22,Mean,baseline,22,100,113,110
+Random / 22,Random,baseline,22,100,113,110
+Gaussian / 22,Gaussian,baseline,22,100,113,110
+ParticleGAN 300 / 22,ParticleGAN 300,diagnostic,22,100,113,110
+ParticleGAN 300 measured / 22,ParticleGAN 300 measured,diagnostic,22,100,113,110
+ParticleGAN 750 / 22,ParticleGAN 750,diagnostic,22,100,113,110
+ParticleGAN 750 measured / 22,ParticleGAN 750 measured,diagnostic,22,100,113,110
+ParticleGAN 1200 / 22,ParticleGAN 1200,diagnostic,22,100,113,110
+ParticleGAN 1200 measured / 22,ParticleGAN 1200 measured,diagnostic,22,100,113,110
+Initial / 251,Initial,baseline,251,100,113,110
+Mean / 251,Mean,baseline,251,100,113,110
+Random / 251,Random,baseline,251,100,113,110
+Gaussian / 251,Gaussian,baseline,251,100,113,110
+ParticleGAN 300 / 251,ParticleGAN 300,released,251,100,113,110
+ParticleGAN 300 measured / 251,ParticleGAN 300 measured,released,251,100,113,110
+ParticleGAN 750 / 251,ParticleGAN 750,released,251,100,113,110
+ParticleGAN 750 measured / 251,ParticleGAN 750 measured,released,251,100,113,110
+ParticleGAN 1200 / 251,ParticleGAN 1200,released,251,100,113,110
+ParticleGAN 1200 measured / 251,ParticleGAN 1200 measured,released,251,100,113,110

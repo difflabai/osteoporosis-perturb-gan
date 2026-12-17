@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "all": [
+      258,
+      237,
+      1790,
+      4292
+    ],
+    "common": [
+      161,
+      150,
+      1257,
+      3185
+    ],
+    "train": [
+      182,
+      177,
+      1350,
+      3349
+    ]
+  },
+  "hashes": {
+    "../equal_repeats/levels.csv.gz": "1d0617eaeea2802ecf320f847bae9982db326b0b7f446563de3fd43b9958dab9",
+    "../equal_repeats/plates.csv.gz": "a19c7f65bc4c95901cc8098ccf340da18048851d0ded2da853ded79548b5c72b",
+    "../growth_transfer/families.csv": "edb87818e6e30d087472b3bc217dea8c79d34d825556af4f0748285225869a03",
+    "../individual_wells/cutoffs.csv": "2c79526909327de7b517ad44929beca5230eb125414f2f79de304deb65693d95",
+    "../repurpose/rankings.csv": "428299a47fd3dd47feceb44b3e5b927604d08ab98dc55236d7dfe362e309813d",
+    "../repurpose/search.py": "795842dfa9edc109cbec21b9a0fd748137bd2f7185e31220a7b7c8c99740c428",
+    "../target_check/diagnostic.py": "75309e4317ae8231f984fe6fed3198fb85121b2f09dfa3fcf20d3e0a8476643b",
+    "../target_check/inputs.csv": "7d6817faefa904be28af7d9654ed03611178b66ed0b87f7ebb0bd9374823207b",
+    "../target_check/train.csv": "794dea00776f13ea8a8097fad6aafd8155eb894548d92e824b1948d8cdc15c23",
+    "../wider_plates/levels.csv.gz": "708fc5f02caca745049afbd29aa054e7c077ef5475c431e7bfc9fe33230f326d",
+    "../wider_plates/plates.csv.gz": "65dda967db315b6f6ad0fca1c64c4fc39b242e71c6bd49b5b3873a1ee215e53c",
+    "PLAN.md": "f2892a166e8598470b7f8793cc7d8d287b4f3a4245e781577acc9da17edd2ca3",
+    "banks_22.csv.gz": "70ab1c3b42defa5111658b367f3022393e3f2bd2ac8a3b5d5fe3f6a9b0c1f16f",
+    "banks_251.csv.gz": "a3b4bcf70aab2707b9f8726c76521af7b412c5ccaaa01f788a8c635cdbd150f6",
+    "chosen_22.csv": "85c6fdfe152511c03adfb1eb313aa3b62f7ce934d57a0a8aa8ae0730866f3691",
+    "chosen_251.csv": "962d229930670d2b9fd26cdf676b4050ddf5fb1d4e218f30e728d42d261f0173",
+    "forecast.py": "f9a372ae0ba50ae6160dcf842eeb912bc1529dff4144163dac7657ccd73997c0",
+    "forecasts.csv.gz": "0d4dfc532a9dd777dee5edd4153a4e91cc51b6303cf35f575dc2df6f7d4d818e",
+    "learn.py": "9834dae286b7ec1cd4ec010310237248983325932f5a2f38194227eed4ac216f",
+    "models.csv": "5977c4509633c4db01e9787416aadb7e1ec94f19546c29f79f4ad97cd8133128",
+    "roster.py": "b13361dd7b6559aa5e971123c67af491b3eff2564641d4fa4a2c1b44386fbca7",
+    "search_22.json": "6ab0fa26b708cc6b4282e49269424aec75cd6ad71767b305bbab7d8a5541baf7",
+    "search_251.json": "270b9086bdacdd8b259b0dac9332478411048fb8d13e44fc3b4d63b563e46cfa"
+  },
+  "study": "osteo"
+}
