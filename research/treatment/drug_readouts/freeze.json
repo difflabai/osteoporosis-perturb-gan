@@ -1,0 +1,22 @@
+{
+  "project": "osteo",
+  "main": "Denosumab",
+  "compounds": 48,
+  "families": 33,
+  "genes": {
+    "Disease reversal": 975,
+    "ParticleGAN reversal": 975,
+    "Denosumab": 952,
+    "Without SPP1": 951,
+    "Enriched": 952,
+    "Estradiol": 943
+  },
+  "sources": {
+    "repurpose/contrasts.csv.gz": "3351d1749c9991a69bd9ae40bdabdb8babeaa1238d131e998c34754b465b1bb3",
+    "tissue_check/changes.csv.gz": "a9872d69d52f48a4edcd73de61304375cb51abe9ff7f9cb9587bf12d02d83643",
+    "lincs/vectors.csv.gz": "1afb2cb62b9a7080f13bbd0426426d2d6f52b893a4515ac3c3ccf53c417e828a",
+    "lincs/summary.csv": "6a9115a1effbf9fa16fc22cb11fc4f69b9904d1ea35cb148c679495103c8c439",
+    "lincs/predictions.csv": "4aa6d3b03b28938d41c051c1f74aa88a1c646719a196eac99558edbd96aacb5e",
+    "cell_state/predictions.csv": "780d12c874fda0fab648364f426c829ebdae8f9318c201ea2eebcd032d70291d"
+  }
+}

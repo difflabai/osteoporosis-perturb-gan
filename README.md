@@ -10,6 +10,8 @@
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](research/treatment/tissue_check/README.md)
 
+**Every ranking missed both warnings in its first five picks.** We can’t use the models to rule out a problem with bone formation. [Check missed warnings](research/treatment/drug_readouts/README.md)
+
 **What did the models add?** A simple model combining the earlier predictions and new measurements found both signals among ten picks. ParticleGAN found one, then none.
 
 **What would change the answer?** Compare bone breakdown and formation in the same samples and check for cell injury before prioritizing a drug for fracture research.

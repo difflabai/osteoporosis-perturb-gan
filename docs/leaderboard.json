@@ -39650,6 +39650,726 @@
       }
     },
     {
+      "id": "2026-12-17-drug-readouts",
+      "status": "Scored",
+      "title": "Can bone tissue scores flag low formation?",
+      "endpoint": "ALP per DNA at most 70% of control. A hit is a warning.",
+      "design": "Retrospective. Same 48 compounds for every method, with five slots each. Historical outcomes. Cell tests only.",
+      "source": "research/treatment/drug_readouts/PLAN.md",
+      "results": [
+        {
+          "method": "CellGemma case",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "13 Suberohydroxamic Acid",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma control",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma drug text",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "24 UNC0638",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "61 UNC1999",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "46 GSKJ2 (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "24 UNC0638",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "46 GSKJ2 (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "63 MS-275",
+              "hit": false
+            },
+            {
+              "id": "44 Daminozide",
+              "hit": false
+            },
+            {
+              "id": "53 CAY10603",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Coverage",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "63 MS-275",
+              "hit": false
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "37 (+)-JQ1",
+              "hit": false
+            },
+            {
+              "id": "80 Trichostatin A",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Denosumab",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            },
+            {
+              "id": "18 C646",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "45 GSK-J1 (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            },
+            {
+              "id": "34 5-Azacytidine",
+              "hit": false
+            },
+            {
+              "id": "36 Decitabine",
+              "hit": false
+            },
+            {
+              "id": "42 Gemcitabine",
+              "hit": false
+            },
+            {
+              "id": "4 HNHA",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Enriched",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "18 C646",
+              "hit": false
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            },
+            {
+              "id": "33 PFI-1",
+              "hit": false
+            },
+            {
+              "id": "37 (+)-JQ1",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Estradiol",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "38 (—)-JQ1",
+              "hit": false
+            },
+            {
+              "id": "33 PFI-1",
+              "hit": false
+            },
+            {
+              "id": "19 Ellagic Acid",
+              "hit": null
+            },
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "14 Valproic Acid",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            },
+            {
+              "id": "34 5-Azacytidine",
+              "hit": false
+            },
+            {
+              "id": "36 Decitabine",
+              "hit": false
+            },
+            {
+              "id": "42 Gemcitabine",
+              "hit": false
+            },
+            {
+              "id": "4 HNHA",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "46 GSKJ2 (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "63 MS-275",
+              "hit": false
+            },
+            {
+              "id": "44 Daminozide",
+              "hit": false
+            },
+            {
+              "id": "29 Delphinidin chloride",
+              "hit": false
+            },
+            {
+              "id": "2 CAY10433",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + conditional model",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "29 Delphinidin chloride",
+              "hit": false
+            },
+            {
+              "id": "53 CAY10603",
+              "hit": false
+            },
+            {
+              "id": "44 Daminozide",
+              "hit": false
+            },
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "2 CAY10433",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "36 Decitabine",
+              "hit": false
+            },
+            {
+              "id": "28 Zebularine",
+              "hit": false
+            },
+            {
+              "id": "15 Resveratol",
+              "hit": false
+            },
+            {
+              "id": "42 Gemcitabine",
+              "hit": false
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + separate models",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "36 Decitabine",
+              "hit": false
+            },
+            {
+              "id": "28 Zebularine",
+              "hit": false
+            },
+            {
+              "id": "15 Resveratol",
+              "hit": false
+            },
+            {
+              "id": "42 Gemcitabine",
+              "hit": false
+            },
+            {
+              "id": "2 CAY10433",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "32 Suramin (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "72 UNC1215",
+              "hit": false
+            },
+            {
+              "id": "50 Tenovin-6",
+              "hit": false
+            },
+            {
+              "id": "49 Tenovin-1",
+              "hit": false
+            },
+            {
+              "id": "46 GSKJ2 (sodium salt)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + CellGemma",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "47 GSK-J4 (hydrochloride)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + CellGemma + ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "68 Pyroxamide",
+              "hit": false
+            },
+            {
+              "id": "3 M 344",
+              "hit": false
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "74 Bromosporine",
+              "hit": false
+            },
+            {
+              "id": "47 GSK-J4 (hydrochloride)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "52 Anacardic Acid",
+              "hit": false
+            },
+            {
+              "id": "19 Ellagic Acid",
+              "hit": null
+            },
+            {
+              "id": "21 UNC0321 (trifluoroacetate salt)",
+              "hit": false
+            },
+            {
+              "id": "45 GSK-J1 (sodium salt)",
+              "hit": false
+            },
+            {
+              "id": "50 Tenovin-6",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without SPP1",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "18 C646",
+              "hit": false
+            },
+            {
+              "id": "54 Splitomicin",
+              "hit": false
+            },
+            {
+              "id": "47 GSK-J4 (hydrochloride)",
+              "hit": false
+            },
+            {
+              "id": "28 Zebularine",
+              "hit": false
+            },
+            {
+              "id": "45 GSK-J1 (sodium salt)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-drug-readouts/round.json": "dacfa0bd7fb08474629849733a2272544c7afb0ed1b8a9173bad5b7ea9a3ef02",
+        "research/rounds/2026-12-17-drug-readouts/picks.json": "553adb875c7185275e3c4639438ccd2f121185ede23c2c4296d55fbf131a9705",
+        "research/treatment/drug_readouts/PLAN.md": "fc390305e43d5133e541ffcc5fc3ddf4990f82d508ba2c4d43508466f8ae0e49",
+        "research/rounds/2026-12-17-drug-readouts/outcomes.csv": "40bbe1a4573c550bee53cde2e28639ee8aef6e18f0e943b1232ba5571012aaeb"
+      }
+    },
+    {
       "id": "2026-12-17-matched-cells",
       "status": "Scored",
       "title": "Osteoporosis · repeated changes at two lower levels",

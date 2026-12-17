@@ -1,0 +1,156 @@
+{
+  "CellGemma case": [
+    "61 UNC1999",
+    "3 M 344",
+    "68 Pyroxamide",
+    "74 Bromosporine",
+    "13 Suberohydroxamic Acid"
+  ],
+  "CellGemma control": [
+    "61 UNC1999",
+    "74 Bromosporine",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "32 Suramin (sodium salt)",
+    "68 Pyroxamide"
+  ],
+  "CellGemma drug text": [
+    "61 UNC1999",
+    "74 Bromosporine",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "32 Suramin (sodium salt)",
+    "24 UNC0638"
+  ],
+  "CellGemma generated": [
+    "61 UNC1999",
+    "74 Bromosporine",
+    "68 Pyroxamide",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "32 Suramin (sodium salt)"
+  ],
+  "CellGemma measured": [
+    "61 UNC1999",
+    "74 Bromosporine",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "68 Pyroxamide",
+    "32 Suramin (sodium salt)"
+  ],
+  "Chemistry": [
+    "21 UNC0321 (trifluoroacetate salt)",
+    "61 UNC1999",
+    "74 Bromosporine",
+    "46 GSKJ2 (sodium salt)",
+    "24 UNC0638"
+  ],
+  "Chemistry + RNA": [
+    "46 GSKJ2 (sodium salt)",
+    "74 Bromosporine",
+    "63 MS-275",
+    "44 Daminozide",
+    "53 CAY10603"
+  ],
+  "Coverage": [
+    "63 MS-275",
+    "32 Suramin (sodium salt)",
+    "3 M 344",
+    "37 (+)-JQ1",
+    "80 Trichostatin A"
+  ],
+  "Denosumab": [
+    "49 Tenovin-1",
+    "18 C646",
+    "68 Pyroxamide",
+    "45 GSK-J1 (sodium salt)",
+    "54 Splitomicin"
+  ],
+  "Disease reversal": [
+    "49 Tenovin-1",
+    "34 5-Azacytidine",
+    "36 Decitabine",
+    "42 Gemcitabine",
+    "4 HNHA"
+  ],
+  "Enriched": [
+    "68 Pyroxamide",
+    "18 C646",
+    "49 Tenovin-1",
+    "33 PFI-1",
+    "37 (+)-JQ1"
+  ],
+  "Estradiol": [
+    "38 (—)-JQ1",
+    "33 PFI-1",
+    "19 Ellagic Acid",
+    "32 Suramin (sodium salt)",
+    "14 Valproic Acid"
+  ],
+  "ParticleGAN reversal": [
+    "49 Tenovin-1",
+    "34 5-Azacytidine",
+    "36 Decitabine",
+    "42 Gemcitabine",
+    "4 HNHA"
+  ],
+  "RNA": [
+    "46 GSKJ2 (sodium salt)",
+    "63 MS-275",
+    "44 Daminozide",
+    "29 Delphinidin chloride",
+    "2 CAY10433"
+  ],
+  "RNA + conditional model": [
+    "29 Delphinidin chloride",
+    "53 CAY10603",
+    "44 Daminozide",
+    "68 Pyroxamide",
+    "2 CAY10433"
+  ],
+  "RNA + measured cells": [
+    "36 Decitabine",
+    "28 Zebularine",
+    "15 Resveratol",
+    "42 Gemcitabine",
+    "49 Tenovin-1"
+  ],
+  "RNA + separate models": [
+    "36 Decitabine",
+    "28 Zebularine",
+    "15 Resveratol",
+    "42 Gemcitabine",
+    "2 CAY10433"
+  ],
+  "Three neighbors": [
+    "32 Suramin (sodium salt)",
+    "72 UNC1215",
+    "50 Tenovin-6",
+    "49 Tenovin-1",
+    "46 GSKJ2 (sodium salt)"
+  ],
+  "Tissue + CellGemma": [
+    "68 Pyroxamide",
+    "3 M 344",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "74 Bromosporine",
+    "47 GSK-J4 (hydrochloride)"
+  ],
+  "Tissue + CellGemma + ParticleGAN": [
+    "68 Pyroxamide",
+    "3 M 344",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "74 Bromosporine",
+    "47 GSK-J4 (hydrochloride)"
+  ],
+  "Training mean": [
+    "52 Anacardic Acid",
+    "19 Ellagic Acid",
+    "21 UNC0321 (trifluoroacetate salt)",
+    "45 GSK-J1 (sodium salt)",
+    "50 Tenovin-6"
+  ],
+  "Without SPP1": [
+    "18 C646",
+    "54 Splitomicin",
+    "47 GSK-J4 (hydrochloride)",
+    "28 Zebularine",
+    "45 GSK-J1 (sodium salt)"
+  ]
+}
