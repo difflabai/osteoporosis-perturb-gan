@@ -8,6 +8,8 @@
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](research/treatment/trial_events/README.md)
 
+**Separate tests gave us a clue at high drug levels.** They got the order right 77% of the time. That dropped to 57% among 30 medicines that fit our blood estimates and growth checks. [Where the shortcut breaks down](research/treatment/plate_references/README.md)
+
 **Tirbanibulin missed at both lower levels.** It had looked promising in two labs at a high level. Three readings from lower levels all missed. We have just one reading at the lowest level. [See how close it came](research/treatment/other_routes/README.md)
 
 **We found fracture reports for two ParticleGAN picks.** The trials recorded too few fractures to tell if brexpiprazole or nilotinib protects bones. Both drugs still lack the lab results we need. [Check the two drug choices](research/treatment/shared_placebo/README.md)
