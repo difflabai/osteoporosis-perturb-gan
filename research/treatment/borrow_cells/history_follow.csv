@@ -1,0 +1,57 @@
+method,repeats,unknown,strict,warnings,growth_unknown,names
+Fingerprint,1,1,1,2,8,copanlisib
+Three neighbors,0,2,0,3,7,
+ChemBERTa,0,1,0,2,8,
+Assay networks,0,3,0,2,8,
+CellGemma drug,0,2,0,2,7,
+CellGemma measured,2,1,1,3,7,copanlisib|dasatinib anhydrous
+CellGemma generated,2,2,1,3,7,copanlisib|dasatinib anhydrous
+Linked measured,1,1,1,3,7,copanlisib
+Linked generated,1,1,1,3,7,copanlisib
+Other cells,0,1,0,3,7,
+Joint transfer,0,1,0,4,6,
+Full measured,2,0,1,4,6,copanlisib|dasatinib anhydrous
+Full generated,2,0,1,5,5,copanlisib|dasatinib anhydrous
+THP-1 measured,1,0,0,4,6,dasatinib anhydrous
+THP-1 reconstruction,1,0,0,4,6,dasatinib anhydrous
+THP-1 transfer,1,0,0,4,5,dasatinib anhydrous
+Without THP-1,0,3,0,5,5,
+With THP-1,1,1,0,5,5,dasatinib anhydrous
+Availability only,0,2,0,5,5,
+Scrambled THP-1,0,2,0,5,5,
+Example mean • with • 22,0,3,0,4,6,
+Gaussian search • with • 22,1,1,0,2,7,dasatinib anhydrous
+Random search • with • 22,1,3,0,3,7,dasatinib anhydrous
+ParticleGAN 300 • with • 22,0,1,0,3,7,
+ParticleGAN 750 • with • 22,0,3,0,5,5,
+ParticleGAN • with • 22,0,2,0,5,5,
+Unchanged • with • 22,1,1,1,3,7,copanlisib
+Centered • with • 22,1,1,1,3,7,copanlisib
+Measured swap • with • 22,0,2,0,5,5,
+Example mean • with • 251,2,2,1,6,4,dasatinib anhydrous|copanlisib
+Gaussian search • with • 251,1,1,0,5,5,dasatinib anhydrous
+Random search • with • 251,1,2,1,1,9,copanlisib
+ParticleGAN 300 • with • 251,2,1,1,3,7,dasatinib anhydrous|copanlisib
+ParticleGAN 750 • with • 251,1,2,0,6,4,dasatinib anhydrous
+ParticleGAN • with • 251,1,2,0,6,4,dasatinib anhydrous
+Unchanged • with • 251,0,2,0,4,6,
+Centered • with • 251,0,2,0,4,6,
+Measured swap • with • 251,1,2,0,6,4,dasatinib anhydrous
+Example mean • without • 22,0,3,0,5,5,
+Gaussian search • without • 22,0,1,0,4,6,
+Random search • without • 22,1,1,1,1,9,copanlisib
+ParticleGAN 300 • without • 22,0,2,0,3,7,
+ParticleGAN 750 • without • 22,0,2,0,5,5,
+ParticleGAN • without • 22,0,2,0,3,7,
+Unchanged • without • 22,1,1,1,3,7,copanlisib
+Centered • without • 22,1,1,1,3,7,copanlisib
+Measured swap • without • 22,0,2,0,3,7,
+Example mean • without • 251,0,2,0,5,5,
+Gaussian search • without • 251,1,1,1,3,7,copanlisib
+Random search • without • 251,1,1,1,2,8,copanlisib
+ParticleGAN 300 • without • 251,1,1,1,2,8,copanlisib
+ParticleGAN 750 • without • 251,1,2,1,5,5,copanlisib
+ParticleGAN • without • 251,0,2,0,5,5,
+Unchanged • without • 251,0,2,0,4,6,
+Centered • without • 251,0,2,0,4,6,
+Measured swap • without • 251,1,2,1,5,5,copanlisib

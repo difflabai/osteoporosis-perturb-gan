@@ -1,0 +1,476 @@
+outcome,method,hits,unknown,maximum,signals
+Original,Assay networks,0,0,0,
+Original,Availability only,4,0,4,crizotinib|pralatrexate|azacitidine|decitabine
+Original,CellGemma drug,3,0,3,colchicine|azacitidine|valrubicin
+Original,CellGemma generated,3,0,3,riociguat|colchicine|alpelisib
+Original,CellGemma measured,1,0,1,riociguat
+Original,Centered • with • 22,2,0,2,alpelisib|colchicine
+Original,Centered • with • 251,3,0,3,crizotinib|azacitidine|decitabine
+Original,Centered • without • 22,2,0,2,colchicine|alpelisib
+Original,Centered • without • 251,3,0,3,crizotinib|azacitidine|decitabine
+Original,ChemBERTa,1,0,1,colchicine
+Original,Earlier • Assay networks,0,0,0,
+Original,Earlier • CellGemma drug,3,0,3,azacitidine|valrubicin|colchicine
+Original,Earlier • CellGemma generated,1,0,1,riociguat
+Original,Earlier • CellGemma measured,1,0,1,riociguat
+Original,Earlier • ChemBERTa,1,0,1,colchicine
+Original,Earlier • Example mean,2,0,2,crizotinib|azacitidine
+Original,Earlier • Example mean repeat,2,0,2,crizotinib|azacitidine
+Original,Earlier • Fingerprint,2,0,2,decitabine|alpelisib
+Original,Earlier • Full generated,2,0,2,crizotinib|alpelisib
+Original,Earlier • Full measured,3,0,3,crizotinib|alpelisib|sunitinib
+Original,Earlier • Gaussian search,4,0,4,crizotinib|azacitidine|decitabine|pralatrexate
+Original,Earlier • Gaussian search repeat,3,0,3,crizotinib|alpelisib|sunitinib
+Original,Earlier • Joint transfer,4,0,4,crizotinib|midostaurin|sunitinib|pralatrexate
+Original,Earlier • Linked generated,1,0,1,alpelisib
+Original,Earlier • Linked measured,1,0,1,alpelisib
+Original,Earlier • MCF7,2,0,2,azacitidine|crizotinib
+Original,Earlier • MCF7 transfer,2,0,2,crizotinib|thioguanine
+Original,Earlier • Measured substitute,2,0,2,crizotinib|azacitidine
+Original,Earlier • Measured substitute repeat,2,0,2,crizotinib|azacitidine
+Original,Earlier • Other cells,2,0,2,azacitidine|crizotinib
+Original,Earlier • PC3,2,0,2,crizotinib|pralatrexate
+Original,Earlier • PC3 transfer,5,0,5,midostaurin|pralatrexate|crizotinib|alpelisib|sunitinib
+Original,Earlier • ParticleGAN,2,0,2,crizotinib|azacitidine
+Original,Earlier • ParticleGAN 300,1,0,1,lapatinib
+Original,Earlier • ParticleGAN 300 repeat,2,0,2,crizotinib|azacitidine
+Original,Earlier • ParticleGAN 750,2,0,2,crizotinib|azacitidine
+Original,Earlier • ParticleGAN 750 repeat,2,0,2,crizotinib|azacitidine
+Original,Earlier • ParticleGAN repeat,2,0,2,crizotinib|azacitidine
+Original,Earlier • Random search,3,0,3,crizotinib|azacitidine|idelalisib
+Original,Earlier • Random search repeat,4,0,4,crizotinib|pralatrexate|midostaurin|decitabine
+Original,Earlier • Regression,4,0,4,crizotinib|alpelisib|azacitidine|pralatrexate
+Original,Earlier • Regression without ParticleGAN,4,0,4,crizotinib|alpelisib|azacitidine|pralatrexate
+Original,Earlier • Three neighbors,1,0,1,decitabine
+Original,Example mean • with • 22,4,0,4,crizotinib|pralatrexate|azacitidine|tirbanibulin
+Original,Example mean • with • 251,4,0,4,crizotinib|colchicine|alpelisib|tirbanibulin
+Original,Example mean • without • 22,4,0,4,crizotinib|azacitidine|pralatrexate|decitabine
+Original,Example mean • without • 251,4,0,4,crizotinib|azacitidine|alpelisib|decitabine
+Original,Fingerprint,1,0,1,alpelisib
+Original,Full generated,2,0,2,crizotinib|alpelisib
+Original,Full measured,2,0,2,crizotinib|alpelisib
+Original,Gaussian search • with • 22,3,0,3,colchicine|idelalisib|tirbanibulin
+Original,Gaussian search • with • 251,4,0,4,tirbanibulin|crizotinib|colchicine|idelalisib
+Original,Gaussian search • without • 22,2,0,2,crizotinib|azacitidine
+Original,Gaussian search • without • 251,2,0,2,crizotinib|alpelisib
+Original,Joint transfer,5,0,5,crizotinib|midostaurin|sunitinib|pralatrexate|thioguanine
+Original,Linked generated,1,0,1,alpelisib
+Original,Linked measured,1,0,1,alpelisib
+Original,Measured swap • with • 22,1,0,1,crizotinib
+Original,Measured swap • with • 251,5,0,5,crizotinib|alpelisib|azacitidine|colchicine|tirbanibulin
+Original,Measured swap • without • 22,2,0,2,crizotinib|decitabine
+Original,Measured swap • without • 251,4,0,4,crizotinib|azacitidine|alpelisib|decitabine
+Original,Other cells,2,0,2,azacitidine|crizotinib
+Original,ParticleGAN 300 • with • 22,0,0,0,
+Original,ParticleGAN 300 • with • 251,4,0,4,colchicine|idelalisib|duvelisib|tirbanibulin
+Original,ParticleGAN 300 • without • 22,0,0,0,
+Original,ParticleGAN 300 • without • 251,1,0,1,riociguat
+Original,ParticleGAN 750 • with • 22,1,0,1,crizotinib
+Original,ParticleGAN 750 • with • 251,5,0,5,crizotinib|alpelisib|colchicine|tirbanibulin|azacitidine
+Original,ParticleGAN 750 • without • 22,2,0,2,crizotinib|decitabine
+Original,ParticleGAN 750 • without • 251,4,0,4,crizotinib|azacitidine|alpelisib|decitabine
+Original,ParticleGAN • with • 22,1,0,1,crizotinib
+Original,ParticleGAN • with • 251,5,0,5,crizotinib|alpelisib|azacitidine|colchicine|tirbanibulin
+Original,ParticleGAN • without • 22,2,0,2,crizotinib|decitabine
+Original,ParticleGAN • without • 251,4,0,4,crizotinib|azacitidine|alpelisib|decitabine
+Original,Random search • with • 22,4,0,4,idelalisib|tirbanibulin|colchicine|duvelisib
+Original,Random search • with • 251,2,0,2,decitabine|azacitidine
+Original,Random search • without • 22,1,0,1,decitabine
+Original,Random search • without • 251,2,0,2,decitabine|azacitidine
+Original,Scrambled THP-1,3,0,3,crizotinib|pralatrexate|azacitidine
+Original,THP-1 measured,4,0,4,idelalisib|duvelisib|colchicine|tirbanibulin
+Original,THP-1 reconstruction,4,0,4,idelalisib|duvelisib|colchicine|tirbanibulin
+Original,THP-1 transfer,4,0,4,duvelisib|idelalisib|colchicine|tirbanibulin
+Original,Three neighbors,1,0,1,decitabine
+Original,Unchanged • with • 22,2,0,2,alpelisib|colchicine
+Original,Unchanged • with • 251,3,0,3,crizotinib|azacitidine|decitabine
+Original,Unchanged • without • 22,2,0,2,colchicine|alpelisib
+Original,Unchanged • without • 251,3,0,3,crizotinib|azacitidine|decitabine
+Original,With THP-1,6,0,6,tirbanibulin|idelalisib|crizotinib|duvelisib|colchicine|pralatrexate
+Original,With THP-1 • 25%,4,0,4,colchicine|duvelisib|idelalisib|tirbanibulin
+Original,With THP-1 • 50%,6,0,6,duvelisib|idelalisib|azacitidine|thioguanine|crizotinib|tirbanibulin
+Original,With THP-1 • 75%,5,0,5,duvelisib|tirbanibulin|idelalisib|colchicine|crizotinib
+Original,Without THP-1,3,0,3,crizotinib|pralatrexate|azacitidine
+Original,Without THP-1 • 25%,0,0,0,
+Original,Without THP-1 • 50%,4,0,4,azacitidine|thioguanine|crizotinib|decitabine
+Original,Without THP-1 • 75%,4,0,4,crizotinib|azacitidine|midostaurin|pralatrexate
+10 µM,Assay networks,1,3,4,bosutinib
+10 µM,Availability only,2,0,2,pralatrexate|azacitidine
+10 µM,CellGemma drug,3,0,3,colchicine|azacitidine|valrubicin
+10 µM,CellGemma generated,2,0,2,colchicine|alpelisib
+10 µM,CellGemma measured,0,1,1,
+10 µM,Centered • with • 22,2,0,2,alpelisib|colchicine
+10 µM,Centered • with • 251,1,2,3,azacitidine
+10 µM,Centered • without • 22,2,0,2,colchicine|alpelisib
+10 µM,Centered • without • 251,1,1,2,azacitidine
+10 µM,ChemBERTa,1,1,2,colchicine
+10 µM,Earlier • Assay networks,0,4,4,
+10 µM,Earlier • CellGemma drug,3,0,3,azacitidine|valrubicin|colchicine
+10 µM,Earlier • CellGemma generated,0,0,0,
+10 µM,Earlier • CellGemma measured,0,0,0,
+10 µM,Earlier • ChemBERTa,1,2,3,colchicine
+10 µM,Earlier • Example mean,1,0,1,azacitidine
+10 µM,Earlier • Example mean repeat,1,0,1,azacitidine
+10 µM,Earlier • Fingerprint,1,1,2,alpelisib
+10 µM,Earlier • Full generated,1,0,1,alpelisib
+10 µM,Earlier • Full measured,2,0,2,alpelisib|sunitinib
+10 µM,Earlier • Gaussian search,2,0,2,azacitidine|pralatrexate
+10 µM,Earlier • Gaussian search repeat,2,0,2,alpelisib|sunitinib
+10 µM,Earlier • Joint transfer,3,1,4,midostaurin|sunitinib|pralatrexate
+10 µM,Earlier • Linked generated,1,0,1,alpelisib
+10 µM,Earlier • Linked measured,1,0,1,alpelisib
+10 µM,Earlier • MCF7,1,0,1,azacitidine
+10 µM,Earlier • MCF7 transfer,0,1,1,
+10 µM,Earlier • Measured substitute,1,0,1,azacitidine
+10 µM,Earlier • Measured substitute repeat,1,0,1,azacitidine
+10 µM,Earlier • Other cells,1,0,1,azacitidine
+10 µM,Earlier • PC3,1,1,2,pralatrexate
+10 µM,Earlier • PC3 transfer,5,0,5,midostaurin|pralatrexate|alpelisib|sunitinib|bosutinib
+10 µM,Earlier • ParticleGAN,1,0,1,azacitidine
+10 µM,Earlier • ParticleGAN 300,0,0,0,
+10 µM,Earlier • ParticleGAN 300 repeat,1,0,1,azacitidine
+10 µM,Earlier • ParticleGAN 750,1,0,1,azacitidine
+10 µM,Earlier • ParticleGAN 750 repeat,1,0,1,azacitidine
+10 µM,Earlier • ParticleGAN repeat,1,0,1,azacitidine
+10 µM,Earlier • Random search,1,0,1,azacitidine
+10 µM,Earlier • Random search repeat,2,1,3,pralatrexate|midostaurin
+10 µM,Earlier • Regression,3,0,3,alpelisib|azacitidine|pralatrexate
+10 µM,Earlier • Regression without ParticleGAN,3,0,3,alpelisib|azacitidine|pralatrexate
+10 µM,Earlier • Three neighbors,0,2,2,
+10 µM,Example mean • with • 22,4,0,4,pralatrexate|azacitidine|tirbanibulin|bosutinib
+10 µM,Example mean • with • 251,3,0,3,colchicine|alpelisib|tirbanibulin
+10 µM,Example mean • without • 22,2,0,2,azacitidine|pralatrexate
+10 µM,Example mean • without • 251,2,0,2,azacitidine|alpelisib
+10 µM,Fingerprint,1,1,2,alpelisib
+10 µM,Full generated,1,0,1,alpelisib
+10 µM,Full measured,1,0,1,alpelisib
+10 µM,Gaussian search • with • 22,2,0,2,colchicine|tirbanibulin
+10 µM,Gaussian search • with • 251,3,0,3,tirbanibulin|colchicine|bosutinib
+10 µM,Gaussian search • without • 22,1,3,4,azacitidine
+10 µM,Gaussian search • without • 251,1,0,1,alpelisib
+10 µM,Joint transfer,3,1,4,midostaurin|sunitinib|pralatrexate
+10 µM,Linked generated,1,0,1,alpelisib
+10 µM,Linked measured,1,0,1,alpelisib
+10 µM,Measured swap • with • 22,1,1,2,bosutinib
+10 µM,Measured swap • with • 251,4,0,4,alpelisib|azacitidine|colchicine|tirbanibulin
+10 µM,Measured swap • without • 22,0,2,2,
+10 µM,Measured swap • without • 251,2,0,2,azacitidine|alpelisib
+10 µM,Other cells,1,0,1,azacitidine
+10 µM,ParticleGAN 300 • with • 22,0,1,1,
+10 µM,ParticleGAN 300 • with • 251,3,0,3,colchicine|duvelisib|tirbanibulin
+10 µM,ParticleGAN 300 • without • 22,1,4,5,bosutinib
+10 µM,ParticleGAN 300 • without • 251,0,0,0,
+10 µM,ParticleGAN 750 • with • 22,1,0,1,bosutinib
+10 µM,ParticleGAN 750 • with • 251,4,0,4,alpelisib|colchicine|tirbanibulin|azacitidine
+10 µM,ParticleGAN 750 • without • 22,1,0,1,bosutinib
+10 µM,ParticleGAN 750 • without • 251,2,0,2,azacitidine|alpelisib
+10 µM,ParticleGAN • with • 22,1,1,2,bosutinib
+10 µM,ParticleGAN • with • 251,4,0,4,alpelisib|azacitidine|colchicine|tirbanibulin
+10 µM,ParticleGAN • without • 22,0,2,2,
+10 µM,ParticleGAN • without • 251,2,0,2,azacitidine|alpelisib
+10 µM,Random search • with • 22,4,2,6,tirbanibulin|colchicine|duvelisib|bosutinib
+10 µM,Random search • with • 251,1,3,4,azacitidine
+10 µM,Random search • without • 22,0,1,1,
+10 µM,Random search • without • 251,1,2,3,azacitidine
+10 µM,Scrambled THP-1,2,0,2,pralatrexate|azacitidine
+10 µM,THP-1 measured,3,0,3,duvelisib|colchicine|tirbanibulin
+10 µM,THP-1 reconstruction,3,0,3,duvelisib|colchicine|tirbanibulin
+10 µM,THP-1 transfer,3,0,3,duvelisib|colchicine|tirbanibulin
+10 µM,Three neighbors,0,2,2,
+10 µM,Unchanged • with • 22,2,0,2,alpelisib|colchicine
+10 µM,Unchanged • with • 251,1,2,3,azacitidine
+10 µM,Unchanged • without • 22,2,0,2,colchicine|alpelisib
+10 µM,Unchanged • without • 251,1,1,2,azacitidine
+10 µM,With THP-1,4,0,4,tirbanibulin|duvelisib|colchicine|pralatrexate
+10 µM,With THP-1 • 25%,3,0,3,colchicine|duvelisib|tirbanibulin
+10 µM,With THP-1 • 50%,3,0,3,duvelisib|azacitidine|tirbanibulin
+10 µM,With THP-1 • 75%,3,0,3,duvelisib|tirbanibulin|colchicine
+10 µM,Without THP-1,2,0,2,pralatrexate|azacitidine
+10 µM,Without THP-1 • 25%,0,1,1,
+10 µM,Without THP-1 • 50%,1,1,2,azacitidine
+10 µM,Without THP-1 • 75%,3,0,3,azacitidine|midostaurin|pralatrexate
+10 and near 1 µM,Assay networks,0,5,5,
+10 and near 1 µM,Availability only,1,1,2,pralatrexate
+10 and near 1 µM,CellGemma drug,1,3,4,colchicine
+10 and near 1 µM,CellGemma generated,1,5,6,colchicine
+10 and near 1 µM,CellGemma measured,0,5,5,
+10 and near 1 µM,Centered • with • 22,1,5,6,colchicine
+10 and near 1 µM,Centered • with • 251,0,4,4,
+10 and near 1 µM,Centered • without • 22,1,5,6,colchicine
+10 and near 1 µM,Centered • without • 251,0,3,3,
+10 and near 1 µM,ChemBERTa,1,4,5,colchicine
+10 and near 1 µM,Earlier • Assay networks,0,5,5,
+10 and near 1 µM,Earlier • CellGemma drug,1,4,5,colchicine
+10 and near 1 µM,Earlier • CellGemma generated,0,5,5,
+10 and near 1 µM,Earlier • CellGemma measured,0,5,5,
+10 and near 1 µM,Earlier • ChemBERTa,1,3,4,colchicine
+10 and near 1 µM,Earlier • Example mean,0,1,1,
+10 and near 1 µM,Earlier • Example mean repeat,0,2,2,
+10 and near 1 µM,Earlier • Fingerprint,0,6,6,
+10 and near 1 µM,Earlier • Full generated,0,3,3,
+10 and near 1 µM,Earlier • Full measured,0,2,2,
+10 and near 1 µM,Earlier • Gaussian search,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • Gaussian search repeat,0,3,3,
+10 and near 1 µM,Earlier • Joint transfer,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • Linked generated,0,3,3,
+10 and near 1 µM,Earlier • Linked measured,0,3,3,
+10 and near 1 µM,Earlier • MCF7,0,1,1,
+10 and near 1 µM,Earlier • MCF7 transfer,0,4,4,
+10 and near 1 µM,Earlier • Measured substitute,0,1,1,
+10 and near 1 µM,Earlier • Measured substitute repeat,0,2,2,
+10 and near 1 µM,Earlier • Other cells,0,1,1,
+10 and near 1 µM,Earlier • PC3,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • PC3 transfer,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • ParticleGAN,0,1,1,
+10 and near 1 µM,Earlier • ParticleGAN 300,0,1,1,
+10 and near 1 µM,Earlier • ParticleGAN 300 repeat,0,1,1,
+10 and near 1 µM,Earlier • ParticleGAN 750,0,1,1,
+10 and near 1 µM,Earlier • ParticleGAN 750 repeat,0,2,2,
+10 and near 1 µM,Earlier • ParticleGAN repeat,0,2,2,
+10 and near 1 µM,Earlier • Random search,0,2,2,
+10 and near 1 µM,Earlier • Random search repeat,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • Regression,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • Regression without ParticleGAN,1,2,3,pralatrexate
+10 and near 1 µM,Earlier • Three neighbors,0,6,6,
+10 and near 1 µM,Example mean • with • 22,1,1,2,pralatrexate
+10 and near 1 µM,Example mean • with • 251,1,4,5,colchicine
+10 and near 1 µM,Example mean • without • 22,1,1,2,pralatrexate
+10 and near 1 µM,Example mean • without • 251,0,2,2,
+10 and near 1 µM,Fingerprint,0,8,8,
+10 and near 1 µM,Full generated,0,2,2,
+10 and near 1 µM,Full measured,0,2,2,
+10 and near 1 µM,Gaussian search • with • 22,1,3,4,colchicine
+10 and near 1 µM,Gaussian search • with • 251,1,2,3,colchicine
+10 and near 1 µM,Gaussian search • without • 22,0,5,5,
+10 and near 1 µM,Gaussian search • without • 251,0,4,4,
+10 and near 1 µM,Joint transfer,1,3,4,pralatrexate
+10 and near 1 µM,Linked generated,0,4,4,
+10 and near 1 µM,Linked measured,0,3,3,
+10 and near 1 µM,Measured swap • with • 22,0,4,4,
+10 and near 1 µM,Measured swap • with • 251,1,4,5,colchicine
+10 and near 1 µM,Measured swap • without • 22,0,4,4,
+10 and near 1 µM,Measured swap • without • 251,0,2,2,
+10 and near 1 µM,Other cells,0,1,1,
+10 and near 1 µM,ParticleGAN 300 • with • 22,0,3,3,
+10 and near 1 µM,ParticleGAN 300 • with • 251,1,5,6,colchicine
+10 and near 1 µM,ParticleGAN 300 • without • 22,0,6,6,
+10 and near 1 µM,ParticleGAN 300 • without • 251,0,6,6,
+10 and near 1 µM,ParticleGAN 750 • with • 22,0,3,3,
+10 and near 1 µM,ParticleGAN 750 • with • 251,1,4,5,colchicine
+10 and near 1 µM,ParticleGAN 750 • without • 22,0,4,4,
+10 and near 1 µM,ParticleGAN 750 • without • 251,0,2,2,
+10 and near 1 µM,ParticleGAN • with • 22,0,4,4,
+10 and near 1 µM,ParticleGAN • with • 251,1,4,5,colchicine
+10 and near 1 µM,ParticleGAN • without • 22,0,4,4,
+10 and near 1 µM,ParticleGAN • without • 251,0,2,2,
+10 and near 1 µM,Random search • with • 22,1,4,5,colchicine
+10 and near 1 µM,Random search • with • 251,0,6,6,
+10 and near 1 µM,Random search • without • 22,0,7,7,
+10 and near 1 µM,Random search • without • 251,0,6,6,
+10 and near 1 µM,Scrambled THP-1,1,2,3,pralatrexate
+10 and near 1 µM,THP-1 measured,1,2,3,colchicine
+10 and near 1 µM,THP-1 reconstruction,1,2,3,colchicine
+10 and near 1 µM,THP-1 transfer,1,3,4,colchicine
+10 and near 1 µM,Three neighbors,0,6,6,
+10 and near 1 µM,Unchanged • with • 22,1,5,6,colchicine
+10 and near 1 µM,Unchanged • with • 251,0,4,4,
+10 and near 1 µM,Unchanged • without • 22,1,5,6,colchicine
+10 and near 1 µM,Unchanged • without • 251,0,3,3,
+10 and near 1 µM,With THP-1,2,2,4,colchicine|pralatrexate
+10 and near 1 µM,With THP-1 • 25%,1,1,2,colchicine
+10 and near 1 µM,With THP-1 • 50%,0,2,2,
+10 and near 1 µM,With THP-1 • 75%,1,1,2,colchicine
+10 and near 1 µM,Without THP-1,1,2,3,pralatrexate
+10 and near 1 µM,Without THP-1 • 25%,0,1,1,
+10 and near 1 µM,Without THP-1 • 50%,0,2,2,
+10 and near 1 µM,Without THP-1 • 75%,1,1,2,pralatrexate
+Near 1 µM,Assay networks,0,5,5,
+Near 1 µM,Availability only,1,1,2,pralatrexate
+Near 1 µM,CellGemma drug,1,3,4,colchicine
+Near 1 µM,CellGemma generated,1,5,6,colchicine
+Near 1 µM,CellGemma measured,0,5,5,
+Near 1 µM,Centered • with • 22,1,5,6,colchicine
+Near 1 µM,Centered • with • 251,0,4,4,
+Near 1 µM,Centered • without • 22,1,5,6,colchicine
+Near 1 µM,Centered • without • 251,0,3,3,
+Near 1 µM,ChemBERTa,1,4,5,colchicine
+Near 1 µM,Earlier • Assay networks,0,5,5,
+Near 1 µM,Earlier • CellGemma drug,1,4,5,colchicine
+Near 1 µM,Earlier • CellGemma generated,0,5,5,
+Near 1 µM,Earlier • CellGemma measured,0,5,5,
+Near 1 µM,Earlier • ChemBERTa,1,3,4,colchicine
+Near 1 µM,Earlier • Example mean,0,1,1,
+Near 1 µM,Earlier • Example mean repeat,0,2,2,
+Near 1 µM,Earlier • Fingerprint,0,6,6,
+Near 1 µM,Earlier • Full generated,0,3,3,
+Near 1 µM,Earlier • Full measured,0,2,2,
+Near 1 µM,Earlier • Gaussian search,1,2,3,pralatrexate
+Near 1 µM,Earlier • Gaussian search repeat,0,3,3,
+Near 1 µM,Earlier • Joint transfer,1,2,3,pralatrexate
+Near 1 µM,Earlier • Linked generated,0,3,3,
+Near 1 µM,Earlier • Linked measured,0,3,3,
+Near 1 µM,Earlier • MCF7,0,1,1,
+Near 1 µM,Earlier • MCF7 transfer,0,4,4,
+Near 1 µM,Earlier • Measured substitute,0,1,1,
+Near 1 µM,Earlier • Measured substitute repeat,0,2,2,
+Near 1 µM,Earlier • Other cells,0,1,1,
+Near 1 µM,Earlier • PC3,1,2,3,pralatrexate
+Near 1 µM,Earlier • PC3 transfer,1,2,3,pralatrexate
+Near 1 µM,Earlier • ParticleGAN,0,1,1,
+Near 1 µM,Earlier • ParticleGAN 300,0,1,1,
+Near 1 µM,Earlier • ParticleGAN 300 repeat,0,1,1,
+Near 1 µM,Earlier • ParticleGAN 750,0,1,1,
+Near 1 µM,Earlier • ParticleGAN 750 repeat,0,2,2,
+Near 1 µM,Earlier • ParticleGAN repeat,0,2,2,
+Near 1 µM,Earlier • Random search,0,2,2,
+Near 1 µM,Earlier • Random search repeat,1,2,3,pralatrexate
+Near 1 µM,Earlier • Regression,1,2,3,pralatrexate
+Near 1 µM,Earlier • Regression without ParticleGAN,1,2,3,pralatrexate
+Near 1 µM,Earlier • Three neighbors,0,6,6,
+Near 1 µM,Example mean • with • 22,1,1,2,pralatrexate
+Near 1 µM,Example mean • with • 251,1,4,5,colchicine
+Near 1 µM,Example mean • without • 22,1,1,2,pralatrexate
+Near 1 µM,Example mean • without • 251,0,2,2,
+Near 1 µM,Fingerprint,0,8,8,
+Near 1 µM,Full generated,0,2,2,
+Near 1 µM,Full measured,0,2,2,
+Near 1 µM,Gaussian search • with • 22,1,3,4,colchicine
+Near 1 µM,Gaussian search • with • 251,1,2,3,colchicine
+Near 1 µM,Gaussian search • without • 22,0,5,5,
+Near 1 µM,Gaussian search • without • 251,0,4,4,
+Near 1 µM,Joint transfer,1,3,4,pralatrexate
+Near 1 µM,Linked generated,0,4,4,
+Near 1 µM,Linked measured,0,3,3,
+Near 1 µM,Measured swap • with • 22,0,4,4,
+Near 1 µM,Measured swap • with • 251,1,4,5,colchicine
+Near 1 µM,Measured swap • without • 22,0,4,4,
+Near 1 µM,Measured swap • without • 251,0,2,2,
+Near 1 µM,Other cells,0,1,1,
+Near 1 µM,ParticleGAN 300 • with • 22,0,3,3,
+Near 1 µM,ParticleGAN 300 • with • 251,1,5,6,colchicine
+Near 1 µM,ParticleGAN 300 • without • 22,0,6,6,
+Near 1 µM,ParticleGAN 300 • without • 251,0,6,6,
+Near 1 µM,ParticleGAN 750 • with • 22,0,3,3,
+Near 1 µM,ParticleGAN 750 • with • 251,1,4,5,colchicine
+Near 1 µM,ParticleGAN 750 • without • 22,0,4,4,
+Near 1 µM,ParticleGAN 750 • without • 251,0,2,2,
+Near 1 µM,ParticleGAN • with • 22,0,4,4,
+Near 1 µM,ParticleGAN • with • 251,1,4,5,colchicine
+Near 1 µM,ParticleGAN • without • 22,0,4,4,
+Near 1 µM,ParticleGAN • without • 251,0,2,2,
+Near 1 µM,Random search • with • 22,1,4,5,colchicine
+Near 1 µM,Random search • with • 251,0,6,6,
+Near 1 µM,Random search • without • 22,0,7,7,
+Near 1 µM,Random search • without • 251,0,6,6,
+Near 1 µM,Scrambled THP-1,1,2,3,pralatrexate
+Near 1 µM,THP-1 measured,1,2,3,colchicine
+Near 1 µM,THP-1 reconstruction,1,2,3,colchicine
+Near 1 µM,THP-1 transfer,1,3,4,colchicine
+Near 1 µM,Three neighbors,0,6,6,
+Near 1 µM,Unchanged • with • 22,1,5,6,colchicine
+Near 1 µM,Unchanged • with • 251,0,4,4,
+Near 1 µM,Unchanged • without • 22,1,5,6,colchicine
+Near 1 µM,Unchanged • without • 251,0,3,3,
+Near 1 µM,With THP-1,2,2,4,colchicine|pralatrexate
+Near 1 µM,With THP-1 • 25%,1,1,2,colchicine
+Near 1 µM,With THP-1 • 50%,0,2,2,
+Near 1 µM,With THP-1 • 75%,1,1,2,colchicine
+Near 1 µM,Without THP-1,1,2,3,pralatrexate
+Near 1 µM,Without THP-1 • 25%,0,1,1,
+Near 1 µM,Without THP-1 • 50%,0,2,2,
+Near 1 µM,Without THP-1 • 75%,1,1,2,pralatrexate
+Two in range,Assay networks,0,8,8,
+Two in range,Availability only,1,6,7,pralatrexate
+Two in range,CellGemma drug,0,7,7,
+Two in range,CellGemma generated,0,6,6,
+Two in range,CellGemma measured,0,7,7,
+Two in range,Centered • with • 22,0,7,7,
+Two in range,Centered • with • 251,0,6,6,
+Two in range,Centered • without • 22,0,7,7,
+Two in range,Centered • without • 251,0,6,6,
+Two in range,ChemBERTa,0,7,7,
+Two in range,Earlier • Assay networks,0,8,8,
+Two in range,Earlier • CellGemma drug,0,8,8,
+Two in range,Earlier • CellGemma generated,0,7,7,
+Two in range,Earlier • CellGemma measured,0,7,7,
+Two in range,Earlier • ChemBERTa,0,8,8,
+Two in range,Earlier • Example mean,0,6,6,
+Two in range,Earlier • Example mean repeat,0,6,6,
+Two in range,Earlier • Fingerprint,0,5,5,
+Two in range,Earlier • Full generated,0,6,6,
+Two in range,Earlier • Full measured,0,7,7,
+Two in range,Earlier • Gaussian search,1,6,7,pralatrexate
+Two in range,Earlier • Gaussian search repeat,0,7,7,
+Two in range,Earlier • Joint transfer,1,7,8,pralatrexate
+Two in range,Earlier • Linked generated,0,5,5,
+Two in range,Earlier • Linked measured,0,5,5,
+Two in range,Earlier • MCF7,0,6,6,
+Two in range,Earlier • MCF7 transfer,0,8,8,
+Two in range,Earlier • Measured substitute,0,5,5,
+Two in range,Earlier • Measured substitute repeat,0,6,6,
+Two in range,Earlier • Other cells,0,6,6,
+Two in range,Earlier • PC3,1,7,8,pralatrexate
+Two in range,Earlier • PC3 transfer,1,7,8,pralatrexate
+Two in range,Earlier • ParticleGAN,0,5,5,
+Two in range,Earlier • ParticleGAN 300,0,4,4,
+Two in range,Earlier • ParticleGAN 300 repeat,0,6,6,
+Two in range,Earlier • ParticleGAN 750,0,5,5,
+Two in range,Earlier • ParticleGAN 750 repeat,0,6,6,
+Two in range,Earlier • ParticleGAN repeat,0,6,6,
+Two in range,Earlier • Random search,0,6,6,
+Two in range,Earlier • Random search repeat,1,4,5,pralatrexate
+Two in range,Earlier • Regression,1,5,6,pralatrexate
+Two in range,Earlier • Regression without ParticleGAN,1,5,6,pralatrexate
+Two in range,Earlier • Three neighbors,0,6,6,
+Two in range,Example mean • with • 22,1,6,7,pralatrexate
+Two in range,Example mean • with • 251,0,8,8,
+Two in range,Example mean • without • 22,1,5,6,pralatrexate
+Two in range,Example mean • without • 251,0,5,5,
+Two in range,Fingerprint,0,7,7,
+Two in range,Full generated,0,7,7,
+Two in range,Full measured,0,7,7,
+Two in range,Gaussian search • with • 22,0,8,8,
+Two in range,Gaussian search • with • 251,0,9,9,
+Two in range,Gaussian search • without • 22,0,6,6,
+Two in range,Gaussian search • without • 251,0,5,5,
+Two in range,Joint transfer,1,8,9,pralatrexate
+Two in range,Linked generated,0,6,6,
+Two in range,Linked measured,0,6,6,
+Two in range,Measured swap • with • 22,0,8,8,
+Two in range,Measured swap • with • 251,0,7,7,
+Two in range,Measured swap • without • 22,0,6,6,
+Two in range,Measured swap • without • 251,0,5,5,
+Two in range,Other cells,0,6,6,
+Two in range,ParticleGAN 300 • with • 22,0,7,7,
+Two in range,ParticleGAN 300 • with • 251,0,8,8,
+Two in range,ParticleGAN 300 • without • 22,0,8,8,
+Two in range,ParticleGAN 300 • without • 251,0,8,8,
+Two in range,ParticleGAN 750 • with • 22,0,8,8,
+Two in range,ParticleGAN 750 • with • 251,0,7,7,
+Two in range,ParticleGAN 750 • without • 22,0,7,7,
+Two in range,ParticleGAN 750 • without • 251,0,5,5,
+Two in range,ParticleGAN • with • 22,0,8,8,
+Two in range,ParticleGAN • with • 251,0,7,7,
+Two in range,ParticleGAN • without • 22,0,6,6,
+Two in range,ParticleGAN • without • 251,0,5,5,
+Two in range,Random search • with • 22,0,9,9,
+Two in range,Random search • with • 251,0,8,8,
+Two in range,Random search • without • 22,0,6,6,
+Two in range,Random search • without • 251,0,7,7,
+Two in range,Scrambled THP-1,1,7,8,pralatrexate
+Two in range,THP-1 measured,0,9,9,
+Two in range,THP-1 reconstruction,0,9,9,
+Two in range,THP-1 transfer,0,8,8,
+Two in range,Three neighbors,0,6,6,
+Two in range,Unchanged • with • 22,0,7,7,
+Two in range,Unchanged • with • 251,0,6,6,
+Two in range,Unchanged • without • 22,0,7,7,
+Two in range,Unchanged • without • 251,0,6,6,
+Two in range,With THP-1,1,7,8,pralatrexate
+Two in range,With THP-1 • 25%,0,6,6,
+Two in range,With THP-1 • 50%,0,6,6,
+Two in range,With THP-1 • 75%,0,7,7,
+Two in range,Without THP-1,1,7,8,pralatrexate
+Two in range,Without THP-1 • 25%,0,7,7,
+Two in range,Without THP-1 • 50%,0,5,5,
+Two in range,Without THP-1 • 75%,1,7,8,pralatrexate
