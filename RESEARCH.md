@@ -10,7 +10,7 @@
 
 **Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
 
-**Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials)
+**Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
 **115 of 168 incomplete comparisons need a new drug level.** For 13 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
@@ -81,7 +81,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### Could one reading save a second test?
 
-**We found comparisons in people for 7 of 168 medicines missing lab data, up from 6.** The one medicine with a first comparison was raloxifene. We also found another trial for melatonin. In the raloxifene trial, women with a prior spinal fracture had fewer new ones. Blood clots were more common. This is a known treatment. [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Methods and sources](research/treatment/paired_trials/README.md)
+**We still have trial comparisons for 7 of 168 medicines missing lab data.** Four women had fractures in a small pioglitazone trial. That result is too uncertain to suggest protection. A larger trial in another population found more fractures with the drug. [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html#find) · [What the trials tell us](#recovered-trials)
 
 **Did the lab test the same drug?** We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](#drug-form)
 
