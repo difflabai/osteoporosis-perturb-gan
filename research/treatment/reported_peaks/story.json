@@ -1,0 +1,29 @@
+{
+  "disease": "Osteoporosis",
+  "title": "Can we check any of the 168 medicines that lacked data?",
+  "short": "Three more drugs fell short in a limited check.",
+  "intro": "We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib.",
+  "main": "Three new comparisons and one repeat all missed the gene target.",
+  "detail": "Acalabrutinib looked promising at one level. It missed at the lower level and none of six separate plate readings cleared the cutoff. A higher lab level was beyond even the largest estimate here.",
+  "change": "Only acalabrutinib still had a comparison when we required at least ten people, repeat lab tests and half the estimated free amount. Tizanidine had just one plate at each level. Palbociclib already had a comparison in a different study.",
+  "next": "None of the three new medicines appeared on the models’ top-ten lists. These findings help us judge the drugs, but they cannot separate the models.",
+  "counts": [
+    168,
+    94,
+    9,
+    169,
+    19,
+    45,
+    4,
+    3,
+    1,
+    9,
+    0
+  ],
+  "chart": [
+    "acalabrutinib",
+    "cobimetinib",
+    "tizanidine",
+    "palbociclib"
+  ]
+}
