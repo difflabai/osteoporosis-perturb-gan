@@ -6,6 +6,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**We can put 52 readings on hold.** For 30 medicines, a repeated miss at one level means that measuring the other level can’t make that pair pass. [Which missing tests could wait?](split_studies/README.md)
+
 **We found two lab levels for two more medicines in other cells.** Carbamazepine and indomethacin both missed. Azacitidine still has a growth warning. [What did four more studies add?](new_screens/README.md)
 
 **We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. [What the second lab found](reframe/README.md)
