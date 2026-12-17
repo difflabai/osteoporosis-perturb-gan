@@ -1,8 +1,10 @@
 # Osteoporosis research status
 
-**Existing medicines · 15 December 2026**
+**Existing medicines · 17 December 2026**
 
-**No clear treatment lead.** Of **329 medicines**, 157 fell short and 171 still lack data. [Azacitidine](research/treatment/coverage/README.md) met both lab checks only at a brief blood peak in one study. We found no evidence here that it prevents broken bones. [Two medicines have one promising lab reading](research/treatment/first_result/README.md).
+**No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.
+
+**We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. A second level for secnidazole missed. [See the independent gene comparison](research/treatment/reframe/README.md).
 
 **Earlier work · 12 December 2026**
 

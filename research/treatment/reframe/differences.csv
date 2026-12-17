@@ -1,0 +1,413 @@
+scope,leader,method,overlap,observed,least,most,bootstrap_low,bootstrap_high
+added,ParticleGAN,PC3,0,-1,-2,1,-3,0
+added,ParticleGAN,MCF7,0,0,-2,2,0,0
+added,ParticleGAN,Other cells,0,-1,-3,1,-3,0
+added,ParticleGAN,Other cells generated,0,-1,-3,1,-3,0
+added,ParticleGAN,RNA model,0,-3,-7,-1,-7,0
+added,ParticleGAN,RNA strength,1,0,-4,2,0,0
+added,ParticleGAN,PRISM model,0,-3,-7,-1,-7,0
+added,ParticleGAN,Three neighbors,0,-3,-5,-1,-7,0
+added,ParticleGAN,Fingerprint,0,-1,-5,1,-3,0
+added,ParticleGAN,ChemBERTa,0,-1,-6,1,-3,0
+added,ParticleGAN,Assay networks,0,-2,-2,0,-5,0
+added,ParticleGAN,CellGemma drug,1,-1,-2,1,-3,0
+added,ParticleGAN,CellGemma measured,1,-1,-5,1,-3,0
+added,ParticleGAN,Combined measured,0,-3,-6,-1,-7,0
+added,ParticleGAN,CellGemma generated,2,-2,-6,0,-5,0
+added,ParticleGAN,Combined,0,-3,-7,-1,-7,0
+added,ParticleGAN,Average,0,-2,-5,0,-5,0
+added,ParticleGAN,Ridge,0,-2,-5,0,-5,0
+added,ParticleGAN,Ridge measured,0,-3,-6,-1,-7,0
+added,ParticleGAN,Constant,0,0,-2,2,0,0
+added,ParticleGAN,Example mean,4,-1,-2,1,-3,0
+added,ParticleGAN,Unchanged examples,1,-1,-3,1,-3,0
+added,ParticleGAN,Gaussian,0,-3,-6,-1,-7,0
+added,ParticleGAN,Uniform,1,-2,-4,0,-5,0
+added,ParticleGAN,ParticleGAN 300,4,0,-2,1,0,0
+added,ParticleGAN,ParticleGAN around examples 300,1,-1,-3,1,-3,0
+added,ParticleGAN,ParticleGAN 750,4,0,-3,1,0,0
+added,ParticleGAN,ParticleGAN around examples 750,1,-1,-3,1,-3,0
+added,ParticleGAN,ParticleGAN,10,0,0,0,0,0
+added,ParticleGAN,ParticleGAN Measured substitute,10,0,0,0,0,0
+added,ParticleGAN,ParticleGAN around examples,1,-1,-3,1,-3,0
+added,ParticleGAN,ParticleGAN around examples Measured substitute,1,-1,-3,1,-3,0
+added,ParticleGAN,Random around examples,1,-1,-3,1,-3,0
+added,ParticleGAN,Example mean repeat,0,-2,-6,0,-5,0
+added,ParticleGAN,Unchanged examples repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,Gaussian repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,Uniform repeat,0,-2,-5,0,-5,0
+added,ParticleGAN,ParticleGAN 300 repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,ParticleGAN around examples 300 repeat,0,-2,-5,0,-5,0
+added,ParticleGAN,ParticleGAN 750 repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,ParticleGAN around examples 750 repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,ParticleGAN repeat,0,-1,-4,1,-3,0
+added,ParticleGAN,ParticleGAN Measured substitute repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,ParticleGAN around examples repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,ParticleGAN around examples Measured substitute repeat,0,-1,-5,1,-3,0
+added,ParticleGAN,Random around examples repeat,0,-1,-5,1,-3,0
+added,ParticleGAN repeat,PC3,1,0,0,2,-3,3
+added,ParticleGAN repeat,MCF7,0,1,-1,4,0,3
+added,ParticleGAN repeat,Other cells,1,0,-1,2,-3,3
+added,ParticleGAN repeat,Other cells generated,1,0,-1,2,-3,3
+added,ParticleGAN repeat,RNA model,2,-2,-5,0,-5,0
+added,ParticleGAN repeat,RNA strength,3,1,-3,4,0,3
+added,ParticleGAN repeat,PRISM model,5,-2,-3,-2,-5,0
+added,ParticleGAN repeat,Three neighbors,3,-2,-3,0,-5,0
+added,ParticleGAN repeat,Fingerprint,3,0,-3,2,-3,3
+added,ParticleGAN repeat,ChemBERTa,1,0,-4,2,-3,3
+added,ParticleGAN repeat,Assay networks,1,-1,-1,2,-4,2
+added,ParticleGAN repeat,CellGemma drug,1,0,-1,3,-3,3
+added,ParticleGAN repeat,CellGemma measured,4,0,-2,1,0,0
+added,ParticleGAN repeat,Combined measured,5,-2,-3,-1,-5,0
+added,ParticleGAN repeat,CellGemma generated,3,-1,-4,1,-3,0
+added,ParticleGAN repeat,Combined,6,-2,-3,-2,-5,0
+added,ParticleGAN repeat,Average,3,-1,-2,0,-5,2
+added,ParticleGAN repeat,Ridge,5,-1,-2,0,-3,0
+added,ParticleGAN repeat,Ridge measured,5,-2,-3,-1,-5,0
+added,ParticleGAN repeat,Constant,2,1,0,3,0,3
+added,ParticleGAN repeat,Example mean,4,0,-1,3,0,0
+added,ParticleGAN repeat,Unchanged examples,4,0,-1,2,0,0
+added,ParticleGAN repeat,Gaussian,4,-2,-3,-1,-6,2
+added,ParticleGAN repeat,Uniform,4,-1,-2,1,-5,2
+added,ParticleGAN repeat,ParticleGAN 300,1,1,-2,4,0,3
+added,ParticleGAN repeat,ParticleGAN around examples 300,4,0,-1,2,0,0
+added,ParticleGAN repeat,ParticleGAN 750,0,1,-3,4,0,3
+added,ParticleGAN repeat,ParticleGAN around examples 750,4,0,-1,2,0,0
+added,ParticleGAN repeat,ParticleGAN,0,1,-1,4,0,3
+added,ParticleGAN repeat,ParticleGAN Measured substitute,0,1,-1,4,0,3
+added,ParticleGAN repeat,ParticleGAN around examples,4,0,-1,2,0,0
+added,ParticleGAN repeat,ParticleGAN around examples Measured substitute,4,0,-1,2,0,0
+added,ParticleGAN repeat,Random around examples,4,0,-1,2,0,0
+added,ParticleGAN repeat,Example mean repeat,8,-1,-2,-1,-3,0
+added,ParticleGAN repeat,Unchanged examples repeat,3,0,-3,2,-3,3
+added,ParticleGAN repeat,Gaussian repeat,3,0,-2,1,0,0
+added,ParticleGAN repeat,Uniform repeat,3,-1,-3,1,-3,0
+added,ParticleGAN repeat,ParticleGAN 300 repeat,9,0,-1,0,0,0
+added,ParticleGAN repeat,ParticleGAN around examples 300 repeat,6,-1,-2,0,-3,0
+added,ParticleGAN repeat,ParticleGAN 750 repeat,9,0,-1,0,0,0
+added,ParticleGAN repeat,ParticleGAN around examples 750 repeat,3,0,-3,2,-3,3
+added,ParticleGAN repeat,ParticleGAN repeat,10,0,0,0,0,0
+added,ParticleGAN repeat,ParticleGAN Measured substitute repeat,9,0,-1,0,0,0
+added,ParticleGAN repeat,ParticleGAN around examples repeat,3,0,-3,2,-3,3
+added,ParticleGAN repeat,ParticleGAN around examples Measured substitute repeat,3,0,-3,2,-3,3
+added,ParticleGAN repeat,Random around examples repeat,3,0,-3,2,-3,3
+original,ParticleGAN,PC3,0,0,-5,0,0,0
+original,ParticleGAN,MCF7,0,-1,-4,-1,-3,0
+original,ParticleGAN,Other cells,0,-1,-4,-1,-3,0
+original,ParticleGAN,Other cells generated,0,-1,-4,-1,-3,0
+original,ParticleGAN,RNA model,0,-1,-9,-1,-3,0
+original,ParticleGAN,RNA strength,0,-2,-6,-2,-5,0
+original,ParticleGAN,PRISM model,0,-2,-8,-2,-5,0
+original,ParticleGAN,Three neighbors,0,0,-8,0,0,0
+original,ParticleGAN,Fingerprint,0,0,-4,0,0,0
+original,ParticleGAN,ChemBERTa,0,-1,-3,-1,-3,0
+original,ParticleGAN,Assay networks,0,-2,-5,-2,-5,0
+original,ParticleGAN,CellGemma drug,0,-1,-6,-1,-3,0
+original,ParticleGAN,CellGemma measured,1,-1,-5,-1,-3,0
+original,ParticleGAN,Combined measured,0,-2,-8,-2,-5,0
+original,ParticleGAN,CellGemma generated,1,-1,-5,-1,-3,0
+original,ParticleGAN,Combined,0,-2,-8,-2,-5,0
+original,ParticleGAN,Average,0,-1,-7,-1,-3,0
+original,ParticleGAN,Ridge,0,-2,-9,-2,-5,0
+original,ParticleGAN,Ridge measured,0,-3,-9,-3,-7,0
+original,ParticleGAN,Constant,0,-1,-3,-1,-3,0
+original,ParticleGAN,Example mean,2,-1,-3,-1,-3,0
+original,ParticleGAN,Unchanged examples,0,-3,-7,-3,-7,0
+original,ParticleGAN,Gaussian,0,-2,-10,-2,-5,0
+original,ParticleGAN,Uniform,0,-2,-6,-2,-5,0
+original,ParticleGAN,ParticleGAN 300,4,0,-1,0,0,0
+original,ParticleGAN,ParticleGAN around examples 300,0,-3,-7,-3,-7,0
+original,ParticleGAN,ParticleGAN 750,4,0,-2,0,0,0
+original,ParticleGAN,ParticleGAN around examples 750,0,-3,-7,-3,-7,0
+original,ParticleGAN,ParticleGAN,10,0,0,0,0,0
+original,ParticleGAN,ParticleGAN Measured substitute,10,0,0,0,0,0
+original,ParticleGAN,ParticleGAN around examples,0,-3,-7,-3,-7,0
+original,ParticleGAN,ParticleGAN around examples Measured substitute,0,-3,-7,-3,-7,0
+original,ParticleGAN,Random around examples,0,-3,-7,-3,-7,0
+original,ParticleGAN,Example mean repeat,0,-2,-8,-2,-5,0
+original,ParticleGAN,Unchanged examples repeat,0,-3,-8,-3,-7,0
+original,ParticleGAN,Gaussian repeat,0,-2,-8,-2,-5,0
+original,ParticleGAN,Uniform repeat,0,-1,-8,-1,-3,0
+original,ParticleGAN,ParticleGAN 300 repeat,0,-2,-8,-2,-5,0
+original,ParticleGAN,ParticleGAN around examples 300 repeat,0,-2,-10,-2,-5,0
+original,ParticleGAN,ParticleGAN 750 repeat,0,-2,-8,-2,-5,0
+original,ParticleGAN,ParticleGAN around examples 750 repeat,0,-3,-8,-3,-7,0
+original,ParticleGAN,ParticleGAN repeat,0,-2,-7,-2,-5,0
+original,ParticleGAN,ParticleGAN Measured substitute repeat,0,-2,-7,-2,-5,0
+original,ParticleGAN,ParticleGAN around examples repeat,0,-3,-8,-3,-7,0
+original,ParticleGAN,ParticleGAN around examples Measured substitute repeat,0,-3,-8,-3,-7,0
+original,ParticleGAN,Random around examples repeat,0,-3,-8,-3,-7,0
+original,ParticleGAN,Original / Fingerprint,0,0,-4,0,0,0
+original,ParticleGAN,Original / Three neighbors,0,0,-4,0,0,0
+original,ParticleGAN,Original / ChemBERTa,0,-2,-2,-2,-5,0
+original,ParticleGAN,Original / Assay networks,1,-2,-3,-2,-5,0
+original,ParticleGAN,Original / CellGemma drug,1,-1,-3,-1,-3,0
+original,ParticleGAN,Original / CellGemma measured,1,-1,-7,-1,-3,0
+original,ParticleGAN,Original / CellGemma generated,1,-1,-7,-1,-3,0
+original,ParticleGAN,Original / Linked measured,0,-1,-6,-1,-3,0
+original,ParticleGAN,Original / Linked generated,0,-1,-6,-1,-3,0
+original,ParticleGAN,Original / PC3,0,0,-5,0,0,0
+original,ParticleGAN,Original / MCF7,0,-1,-4,-1,-3,0
+original,ParticleGAN,Original / PC3 transfer,0,0,-7,0,0,0
+original,ParticleGAN,Original / MCF7 transfer,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / Joint transfer,0,-1,-7,-1,-3,0
+original,ParticleGAN,Original / Full measured,0,-1,-8,-1,-3,0
+original,ParticleGAN,Original / Full generated,0,-1,-8,-1,-3,0
+original,ParticleGAN,Original / Other cells,0,-1,-4,-1,-3,0
+original,ParticleGAN,Original / Regression,0,-1,-7,-1,-3,0
+original,ParticleGAN,Original / Regression without ParticleGAN,0,-1,-7,-1,-3,0
+original,ParticleGAN,Original / Example mean,0,-1,-4,-1,-3,0
+original,ParticleGAN,Original / Gaussian search,0,-1,-6,-1,-3,0
+original,ParticleGAN,Original / Random search,0,-2,-6,-2,-5,0
+original,ParticleGAN,Original / ParticleGAN 300,1,-1,-4,-1,-3,0
+original,ParticleGAN,Original / ParticleGAN 750,0,-1,-3,-1,-3,0
+original,ParticleGAN,Original / ParticleGAN,0,-1,-3,-1,-3,0
+original,ParticleGAN,Original / Example mean repeat,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / Gaussian search repeat,0,-1,-6,-1,-3,0
+original,ParticleGAN,Original / Random search repeat,0,-1,-7,-1,-3,0
+original,ParticleGAN,Original / ParticleGAN 300 repeat,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / ParticleGAN 750 repeat,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / ParticleGAN repeat,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / Measured substitute,0,-1,-3,-1,-3,0
+original,ParticleGAN,Original / Measured substitute repeat,0,-1,-5,-1,-3,0
+original,ParticleGAN,Original / Earlier observation,0,-3,-10,-3,-7,0
+original,ParticleGAN repeat,PC3,1,2,-2,6,0,5
+original,ParticleGAN repeat,MCF7,1,1,-1,5,-2,5
+original,ParticleGAN repeat,Other cells,1,1,-1,5,-2,5
+original,ParticleGAN repeat,Other cells generated,1,1,-1,5,-2,5
+original,ParticleGAN repeat,RNA model,3,1,-5,4,0,3
+original,ParticleGAN repeat,RNA strength,4,0,-1,2,-4,4
+original,ParticleGAN repeat,PRISM model,3,0,-6,5,-3,3
+original,ParticleGAN repeat,Three neighbors,2,2,-5,6,0,5
+original,ParticleGAN repeat,Fingerprint,3,2,0,5,0,5
+original,ParticleGAN repeat,ChemBERTa,4,1,0,5,0,3
+original,ParticleGAN repeat,Assay networks,0,0,-3,5,-4,4
+original,ParticleGAN repeat,CellGemma drug,1,1,-3,5,-2,4
+original,ParticleGAN repeat,CellGemma measured,2,1,-3,6,0,3
+original,ParticleGAN repeat,Combined measured,5,0,-4,3,-3,3
+original,ParticleGAN repeat,CellGemma generated,2,1,-3,6,0,3
+original,ParticleGAN repeat,Combined,5,0,-4,3,-3,3
+original,ParticleGAN repeat,Average,3,1,-3,4,-2,5
+original,ParticleGAN repeat,Ridge,4,0,-4,2,-3,3
+original,ParticleGAN repeat,Ridge measured,5,-1,-4,1,-3,0
+original,ParticleGAN repeat,Constant,2,1,-1,6,0,3
+original,ParticleGAN repeat,Example mean,1,1,0,5,-2,4
+original,ParticleGAN repeat,Unchanged examples,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,Gaussian,1,0,-8,5,-3,3
+original,ParticleGAN repeat,Uniform,3,0,-3,4,-3,3
+original,ParticleGAN repeat,ParticleGAN 300,1,2,1,7,0,5
+original,ParticleGAN repeat,ParticleGAN around examples 300,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,ParticleGAN 750,0,2,0,7,0,5
+original,ParticleGAN repeat,ParticleGAN around examples 750,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,ParticleGAN,0,2,2,7,0,5
+original,ParticleGAN repeat,ParticleGAN Measured substitute,0,2,2,7,0,5
+original,ParticleGAN repeat,ParticleGAN around examples,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,ParticleGAN around examples Measured substitute,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,Random around examples,3,-1,-4,3,-5,2
+original,ParticleGAN repeat,Example mean repeat,8,0,-2,1,0,0
+original,ParticleGAN repeat,Unchanged examples repeat,3,-1,-4,2,-5,3
+original,ParticleGAN repeat,Gaussian repeat,4,0,-4,3,-3,3
+original,ParticleGAN repeat,Uniform repeat,2,1,-4,4,-2,5
+original,ParticleGAN repeat,ParticleGAN 300 repeat,8,0,-2,1,0,0
+original,ParticleGAN repeat,ParticleGAN around examples 300 repeat,5,0,-5,2,0,0
+original,ParticleGAN repeat,ParticleGAN 750 repeat,8,0,-2,1,0,0
+original,ParticleGAN repeat,ParticleGAN around examples 750 repeat,3,-1,-4,2,-5,3
+original,ParticleGAN repeat,ParticleGAN repeat,10,0,0,0,0,0
+original,ParticleGAN repeat,ParticleGAN Measured substitute repeat,10,0,0,0,0,0
+original,ParticleGAN repeat,ParticleGAN around examples repeat,3,-1,-4,2,-5,3
+original,ParticleGAN repeat,ParticleGAN around examples Measured substitute repeat,3,-1,-4,2,-5,3
+original,ParticleGAN repeat,Random around examples repeat,3,-1,-4,2,-5,3
+original,ParticleGAN repeat,Original / Fingerprint,0,2,-2,7,0,5
+original,ParticleGAN repeat,Original / Three neighbors,2,2,0,5,0,5
+original,ParticleGAN repeat,Original / ChemBERTa,3,0,0,5,0,0
+original,ParticleGAN repeat,Original / Assay networks,0,0,-1,5,-4,4
+original,ParticleGAN repeat,Original / CellGemma drug,3,1,0,5,0,3
+original,ParticleGAN repeat,Original / CellGemma measured,2,1,-4,5,0,3
+original,ParticleGAN repeat,Original / CellGemma generated,2,1,-4,5,0,3
+original,ParticleGAN repeat,Original / Linked measured,1,1,-4,6,0,3
+original,ParticleGAN repeat,Original / Linked generated,1,1,-4,6,0,3
+original,ParticleGAN repeat,Original / PC3,1,2,-2,6,0,5
+original,ParticleGAN repeat,Original / MCF7,1,1,-1,5,-2,5
+original,ParticleGAN repeat,Original / PC3 transfer,1,2,-4,6,0,5
+original,ParticleGAN repeat,Original / MCF7 transfer,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Joint transfer,1,1,-4,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Full measured,1,1,-6,6,0,3
+original,ParticleGAN repeat,Original / Full generated,1,1,-6,6,0,3
+original,ParticleGAN repeat,Original / Other cells,1,1,-1,5,-2,5
+original,ParticleGAN repeat,Original / Regression,2,1,-3,4,-2,5
+original,ParticleGAN repeat,Original / Regression without ParticleGAN,2,1,-3,4,-2,5
+original,ParticleGAN repeat,Original / Example mean,1,1,-1,5,-2,5
+original,ParticleGAN repeat,Original / Gaussian search,3,1,-2,4,0,3
+original,ParticleGAN repeat,Original / Random search,3,0,-2,3,-4,4
+original,ParticleGAN repeat,Original / ParticleGAN 300,1,1,-2,6,0,3
+original,ParticleGAN repeat,Original / ParticleGAN 750,1,1,0,5,-2,5
+original,ParticleGAN repeat,Original / ParticleGAN,1,1,0,5,-2,5
+original,ParticleGAN repeat,Original / Example mean repeat,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Gaussian search repeat,0,1,-4,6,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Random search repeat,1,1,-4,5,-2,4
+original,ParticleGAN repeat,Original / ParticleGAN 300 repeat,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / ParticleGAN 750 repeat,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / ParticleGAN repeat,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Measured substitute,1,1,0,5,-2,5
+original,ParticleGAN repeat,Original / Measured substitute repeat,1,1,-2,5,-2,4.0249999999996362
+original,ParticleGAN repeat,Original / Earlier observation,3,-1,-6,2,-5,2
+all,ParticleGAN,PC3,0,-1,-4,-1,-3,0
+all,ParticleGAN,MCF7,0,-1,-3,-1,-3,0
+all,ParticleGAN,Other cells,0,-1,-3,-1,-3,0
+all,ParticleGAN,Other cells generated,0,-1,-3,-1,-3,0
+all,ParticleGAN,RNA model,0,0,-9,0,0,0
+all,ParticleGAN,RNA strength,0,-1,-5,-1,-3,0
+all,ParticleGAN,PRISM model,0,-1,-5,-1,-3,0
+all,ParticleGAN,Three neighbors,0,0,-9,0,0,0
+all,ParticleGAN,Fingerprint,0,0,-4,0,0,0
+all,ParticleGAN,ChemBERTa,0,0,0,0,0,0
+all,ParticleGAN,Assay networks,0,-3,-3,-3,-7,0
+all,ParticleGAN,CellGemma drug,0,-3,-7,-3,-7,0
+all,ParticleGAN,CellGemma measured,1,-1,-5,-1,-3,0
+all,ParticleGAN,Combined measured,0,-1,-10,-1,-3,0
+all,ParticleGAN,CellGemma generated,0,-1,-5,-1,-3,0
+all,ParticleGAN,Combined,0,-1,-10,-1,-3,0
+all,ParticleGAN,Average,0,-1,-8,-1,-3,0
+all,ParticleGAN,Ridge,0,0,-9,0,0,0
+all,ParticleGAN,Ridge measured,0,0,-9,0,0,0
+all,ParticleGAN,Constant,0,0,-1,0,0,0
+all,ParticleGAN,Example mean,3,0,-3,0,0,0
+all,ParticleGAN,Unchanged examples,0,-1,-6,-1,-3,0
+all,ParticleGAN,Gaussian,0,-1,-8,-1,-3,0
+all,ParticleGAN,Uniform,0,-1,-3,-1,-3,0
+all,ParticleGAN,ParticleGAN 300,3,0,0,0,0,0
+all,ParticleGAN,ParticleGAN around examples 300,0,-1,-6,-1,-3,0
+all,ParticleGAN,ParticleGAN 750,7,0,0,0,0,0
+all,ParticleGAN,ParticleGAN around examples 750,0,-1,-6,-1,-3,0
+all,ParticleGAN,ParticleGAN,10,0,0,0,0,0
+all,ParticleGAN,ParticleGAN Measured substitute,10,0,0,0,0,0
+all,ParticleGAN,ParticleGAN around examples,0,-1,-6,-1,-3,0
+all,ParticleGAN,ParticleGAN around examples Measured substitute,0,-1,-6,-1,-3,0
+all,ParticleGAN,Random around examples,0,-1,-6,-1,-3,0
+all,ParticleGAN,Example mean repeat,0,-1,-8,-1,-3,0
+all,ParticleGAN,Unchanged examples repeat,0,-1,-7,-1,-3,0
+all,ParticleGAN,Gaussian repeat,0,-1,-9,-1,-3,0
+all,ParticleGAN,Uniform repeat,0,0,-9,0,0,0
+all,ParticleGAN,ParticleGAN 300 repeat,0,0,-9,0,0,0
+all,ParticleGAN,ParticleGAN around examples 300 repeat,0,-2,-10,-2,-5,0
+all,ParticleGAN,ParticleGAN 750 repeat,0,-1,-5,-1,-3,0
+all,ParticleGAN,ParticleGAN around examples 750 repeat,0,-1,-7,-1,-3,0
+all,ParticleGAN,ParticleGAN repeat,0,0,-8,0,0,0
+all,ParticleGAN,ParticleGAN Measured substitute repeat,0,0,-8,0,0,0
+all,ParticleGAN,ParticleGAN around examples repeat,0,-1,-7,-1,-3,0
+all,ParticleGAN,ParticleGAN around examples Measured substitute repeat,0,-1,-8,-1,-3,0
+all,ParticleGAN,Random around examples repeat,0,-1,-7,-1,-3,0
+all,ParticleGAN repeat,PC3,0,-1,-4,7,-3,0
+all,ParticleGAN repeat,MCF7,1,-1,-2,6,-3,0
+all,ParticleGAN repeat,Other cells,1,-1,-2,6,-3,0
+all,ParticleGAN repeat,Other cells generated,1,-1,-2,6,-3,0
+all,ParticleGAN repeat,RNA model,3,0,-6,5,0,0
+all,ParticleGAN repeat,RNA strength,3,-1,-3,5,-3,0
+all,ParticleGAN repeat,PRISM model,3,-1,-4,6,-3,0
+all,ParticleGAN repeat,Three neighbors,0,0,-9,8,0,0
+all,ParticleGAN repeat,Fingerprint,0,0,-4,8,0,0
+all,ParticleGAN repeat,ChemBERTa,0,0,0,8,0,0
+all,ParticleGAN repeat,Assay networks,0,-3,-3,5,-7,0
+all,ParticleGAN repeat,CellGemma drug,0,-3,-7,5,-7,0
+all,ParticleGAN repeat,CellGemma measured,1,-1,-4,6,-3,0
+all,ParticleGAN repeat,Combined measured,4,-1,-6,3,-3,0
+all,ParticleGAN repeat,CellGemma generated,1,-1,-4,6,-3,0
+all,ParticleGAN repeat,Combined,4,-1,-6,3,-3,0
+all,ParticleGAN repeat,Average,3,-1,-5,4,-3,0
+all,ParticleGAN repeat,Ridge,5,0,-4,3,0,0
+all,ParticleGAN repeat,Ridge measured,5,0,-4,3,0,0
+all,ParticleGAN repeat,Constant,0,0,-1,8,0,0
+all,ParticleGAN repeat,Example mean,2,0,-1,6,0,0
+all,ParticleGAN repeat,Unchanged examples,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,Gaussian,0,-1,-8,7,-3,0
+all,ParticleGAN repeat,Uniform,1,-1,-2,6,-3,0
+all,ParticleGAN repeat,ParticleGAN 300,0,0,0,8,0,0
+all,ParticleGAN repeat,ParticleGAN around examples 300,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,ParticleGAN 750,0,0,0,8,0,0
+all,ParticleGAN repeat,ParticleGAN around examples 750,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,ParticleGAN,0,0,0,8,0,0
+all,ParticleGAN repeat,ParticleGAN Measured substitute,0,0,0,8,0,0
+all,ParticleGAN repeat,ParticleGAN around examples,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,ParticleGAN around examples Measured substitute,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,Random around examples,0,-1,-6,7,-3,0
+all,ParticleGAN repeat,Example mean repeat,8,-1,-1,0,-3,0
+all,ParticleGAN repeat,Unchanged examples repeat,3,-1,-5,5,-3,0
+all,ParticleGAN repeat,Gaussian repeat,3,-1,-6,4,-3,0
+all,ParticleGAN repeat,Uniform repeat,1,0,-8,7,0,0
+all,ParticleGAN repeat,ParticleGAN 300 repeat,9,0,-1,0,0,0
+all,ParticleGAN repeat,ParticleGAN around examples 300 repeat,4,-2,-6,2,-5,0
+all,ParticleGAN repeat,ParticleGAN 750 repeat,6,-1,-1,3,-3,0
+all,ParticleGAN repeat,ParticleGAN around examples 750 repeat,3,-1,-5,5,-3,0
+all,ParticleGAN repeat,ParticleGAN repeat,10,0,0,0,0,0
+all,ParticleGAN repeat,ParticleGAN Measured substitute repeat,10,0,0,0,0,0
+all,ParticleGAN repeat,ParticleGAN around examples repeat,3,-1,-5,5,-3,0
+all,ParticleGAN repeat,ParticleGAN around examples Measured substitute repeat,3,-1,-6,5,-3,0
+all,ParticleGAN repeat,Random around examples repeat,3,-1,-5,5,-3,0
+earlier,Original / ParticleGAN,Original / Fingerprint,0,1,-3,5,0,3
+earlier,Original / ParticleGAN,Original / Three neighbors,0,1,-4,5,0,3
+earlier,Original / ParticleGAN,Original / ChemBERTa,1,-1,-2,3,-5,2
+earlier,Original / ParticleGAN,Original / Assay networks,0,-1,-2,3,-4,2
+earlier,Original / ParticleGAN,Original / CellGemma drug,2,0,-1,3,-3,3
+earlier,Original / ParticleGAN,Original / CellGemma measured,1,0,-6,4,-3,3
+earlier,Original / ParticleGAN,Original / CellGemma generated,1,0,-6,4,-3,3
+earlier,Original / ParticleGAN,Original / Linked measured,1,0,-5,4,-3,3
+earlier,Original / ParticleGAN,Original / Linked generated,1,0,-5,4,-3,3
+earlier,Original / ParticleGAN,Original / PC3,2,1,-4,4,0,3
+earlier,Original / ParticleGAN,Original / MCF7,5,0,-1,2,0,0
+earlier,Original / ParticleGAN,Original / PC3 transfer,1,1,-5,4,0,3
+earlier,Original / ParticleGAN,Original / MCF7 transfer,2,0,-4,3,-3,3
+earlier,Original / ParticleGAN,Original / Joint transfer,1,0,-5,3,-3,3
+earlier,Original / ParticleGAN,Original / Full measured,1,0,-6,3,-3,3
+earlier,Original / ParticleGAN,Original / Full generated,1,0,-6,3,-3,3
+earlier,Original / ParticleGAN,Original / Other cells,6,0,0,1,0,0
+earlier,Original / ParticleGAN,Original / Regression,3,1,-3,2,0,3
+earlier,Original / ParticleGAN,Original / Regression without ParticleGAN,3,1,-3,2,0,3
+earlier,Original / ParticleGAN,Original / Example mean,9,0,-1,0,0,0
+earlier,Original / ParticleGAN,Original / Gaussian search,3,1,-2,2,0,3
+earlier,Original / ParticleGAN,Original / Random search,4,-1,-3,1,-5,2
+earlier,Original / ParticleGAN,Original / ParticleGAN 300,0,0,-3,4,-3,3
+earlier,Original / ParticleGAN,Original / ParticleGAN 750,9,0,0,0,0,0
+earlier,Original / ParticleGAN,Original / ParticleGAN,10,0,0,0,0,0
+earlier,Original / ParticleGAN,Original / Example mean repeat,4,1,-2,3,0,3
+earlier,Original / ParticleGAN,Original / Gaussian search repeat,2,0,-4,3,-3,3
+earlier,Original / ParticleGAN,Original / Random search repeat,1,0,-6,3,-3,3
+earlier,Original / ParticleGAN,Original / ParticleGAN 300 repeat,4,0,-3,2,-3,3
+earlier,Original / ParticleGAN,Original / ParticleGAN 750 repeat,4,0,-3,2,-3,3
+earlier,Original / ParticleGAN,Original / ParticleGAN repeat,4,0,-3,2,-3,3
+earlier,Original / ParticleGAN,Original / Measured substitute,10,0,0,0,0,0
+earlier,Original / ParticleGAN,Original / Measured substitute repeat,4,0,-3,2,-3,3
+earlier,Original / ParticleGAN,Original / Earlier observation,1,-2,-8,1,-6,2
+earlier,Original / ParticleGAN repeat,Original / Fingerprint,0,1,-3,6,0,3
+earlier,Original / ParticleGAN repeat,Original / Three neighbors,0,1,-4,6,0,3
+earlier,Original / ParticleGAN repeat,Original / ChemBERTa,1,-1,-2,4,-5,2
+earlier,Original / ParticleGAN repeat,Original / Assay networks,1,-1,-2,4,-4,2
+earlier,Original / ParticleGAN repeat,Original / CellGemma drug,1,0,-1,4,-3,3
+earlier,Original / ParticleGAN repeat,Original / CellGemma measured,3,0,-4,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / CellGemma generated,3,0,-4,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / Linked measured,4,0,-3,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / Linked generated,4,0,-3,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / PC3,2,1,-4,5,0,3
+earlier,Original / ParticleGAN repeat,Original / MCF7,3,0,-1,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / PC3 transfer,2,1,-5,5,0,3
+earlier,Original / ParticleGAN repeat,Original / MCF7 transfer,5,0,-2,2,0,0
+earlier,Original / ParticleGAN repeat,Original / Joint transfer,4,0,-4,3,0,0
+earlier,Original / ParticleGAN repeat,Original / Full measured,4,0,-4,2,-3,3
+earlier,Original / ParticleGAN repeat,Original / Full generated,4,0,-4,2,-3,3
+earlier,Original / ParticleGAN repeat,Original / Other cells,3,0,-1,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / Regression,6,1,-2,2,0,3
+earlier,Original / ParticleGAN repeat,Original / Regression without ParticleGAN,6,1,-2,2,0,3
+earlier,Original / ParticleGAN repeat,Original / Example mean,4,0,-2,2,-3,3
+earlier,Original / ParticleGAN repeat,Original / Gaussian search,3,1,-3,4,0,3
+earlier,Original / ParticleGAN repeat,Original / Random search,2,-1,-3,2,-4.0249999999999915,2
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN 300,1,0,-2,4,-3,3
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN 750,3,0,-2,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN,4,0,-2,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / Example mean repeat,9,1,1,1,0,3
+earlier,Original / ParticleGAN repeat,Original / Gaussian search repeat,5,0,-3,3,0,0
+earlier,Original / ParticleGAN repeat,Original / Random search repeat,1,0,-6,4,-3,3
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN 300 repeat,9,0,0,0,0,0
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN 750 repeat,10,0,0,0,0,0
+earlier,Original / ParticleGAN repeat,Original / ParticleGAN repeat,10,0,0,0,0,0
+earlier,Original / ParticleGAN repeat,Original / Measured substitute,4,0,-2,3,-3,3
+earlier,Original / ParticleGAN repeat,Original / Measured substitute repeat,10,0,0,0,0,0
+earlier,Original / ParticleGAN repeat,Original / Earlier observation,1,-2,-8,2,-6,2

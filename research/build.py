@@ -33,6 +33,7 @@ from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
 from treatment.image_counts import display as image_counts
+from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
@@ -413,6 +414,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/second-lab.svg": second_lab.svg(),
+        ROOT / "docs/second-lab.csv": (HERE / "treatment/reframe/medicines.csv").read_text(),
         ROOT / "docs/image-counts.svg": image_counts.svg(),
         ROOT / "docs/image-counts.csv": (HERE / "treatment/image_counts/drugs.csv").read_text(),
         ROOT / "docs/three-patterns.svg": three_patterns.svg(),
