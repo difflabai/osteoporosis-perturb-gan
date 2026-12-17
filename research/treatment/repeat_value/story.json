@@ -1,0 +1,21 @@
+{
+  "code": "osteo",
+  "name": "osteoporosis",
+  "count": 158,
+  "flags": [
+    13,
+    9
+  ],
+  "study": "cells used to study bone loss",
+  "intro": "Of 158 medicines, 13 looked promising on a first plate. Nine did again on a second plate. Only azacitidine also cleared the growth check here.",
+  "conclusion": "Seven of the nine had growth warnings and one lacked a growth result. Other tests of azacitidine disagreed. Among all 155 with repeated readings within the blood estimate, only pralatrexate reached the target twice at the same level. The highest of those levels had a growth warning. The lower readings failed a second bone comparison.",
+  "take": "Cutting repeats in half lost about a third of the signals. A limit of ten worked better, but it still lost at least one in 29% of replays.",
+  "result": "Combining all the inputs increased error by 21% compared with the simple forecast. For the two ParticleGAN runs the increases were 27% and 46%.",
+  "limit": "The lab checks don’t show that a medicine prevents fractures.",
+  "issue": "Only azacitidine cleared the growth check here. Other tests of it disagreed.",
+  "second": "Nine signals repeated. One cleared this growth check.",
+  "labels": [
+    "azacitidine",
+    "pralatrexate"
+  ]
+}
