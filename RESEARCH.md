@@ -8,7 +8,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Two drugs repeated a gene signal.** Colchicine was above the blood estimate. Pralatrexate relied on one growth reading twice. Other tests raised growth warnings for both. [Check the two results](#matched-cells)
+**We could compare 121 medicines at levels within our blood estimates, up from 36.** Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. [How we gained 85 comparisons](#paired-levels)
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](#tissue-check)
 
@@ -47,7 +47,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[What the bone screen could tell us](#formation-library) · [Check the second study](#wider-tests) · [Check missed warnings](#drug-readouts) · [Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[How we gained 85 comparisons](#paired-levels) · [What the bone screen could tell us](#formation-library) · [Check the second study](#wider-tests) · [Check missed warnings](#drug-readouts) · [Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1367,6 +1367,57 @@ At two exact concentrations no higher than 1.25 µM in THP1 at 24 hours, the fir
 | Linked measured | 0 / 10 | 0 |
 | Linked generated | 0 / 10 | 0 |
 | Other cells | 0 / 10 | 0 |
+
+### Osteoporosis · two levels within the blood estimate
+
+First plate and remaining plates each clear the direct gene cutoff at two levels in THP1 at 24 hours. This is a lab signal only. Historical replay. Ten choices among 121 medicines. Levels chosen using coverage and a lower blood estimate. Held out all listed chemical families. Growth and treatment outcomes are separate. [Source](research/treatment/paired_levels/PLAN.md) · [Registered lists](research/rounds/2026-12-17-paired-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Best | 1 / 10 | 0 |
+| Direct ridge | 1 / 10 | 0 |
+| Direct ridge 75% | 1 / 10 | 0 |
+| Direct swap 22 | 1 / 10 | 0 |
+| Direct swap 251 | 1 / 10 | 0 |
+| Example mean 22 | 1 / 10 | 0 |
+| Example mean 251 | 1 / 10 | 0 |
+| First | 1 / 10 | 0 |
+| Full ridge | 1 / 10 | 0 |
+| Full ridge 75% | 1 / 10 | 0 |
+| Gaussian 251 | 1 / 10 | 0 |
+| Generated best | 1 / 10 | 0 |
+| Generated first | 1 / 10 | 0 |
+| Generated mean | 1 / 10 | 0 |
+| Generated median | 1 / 10 | 0 |
+| Generated rest | 1 / 10 | 0 |
+| Generated share positive | 1 / 10 | 0 |
+| High level | 1 / 10 | 0 |
+| Mean | 1 / 10 | 0 |
+| Median | 1 / 10 | 0 |
+| ParticleGAN 22 | 1 / 10 | 0 |
+| ParticleGAN 251 | 1 / 10 | 0 |
+| Rest | 1 / 10 | 0 |
+| Share positive | 1 / 10 | 0 |
+| Six ridge | 1 / 10 | 0 |
+| Six ridge 25% | 1 / 10 | 0 |
+| Six ridge 50% | 1 / 10 | 0 |
+| Six ridge 75% | 1 / 10 | 0 |
+| Starting examples 251 | 1 / 10 | 0 |
+| Step 300 22 | 1 / 10 | 0 |
+| Step 300 251 | 1 / 10 | 0 |
+| Step 750 22 | 1 / 10 | 0 |
+| Step 750 251 | 1 / 10 | 0 |
+| Uniform 251 | 1 / 10 | 0 |
+| Available lines | 0 / 10 | 0 |
+| Direct ridge 25% | 0 / 10 | 0 |
+| Direct ridge 50% | 0 / 10 | 0 |
+| Full ridge 25% | 0 / 10 | 0 |
+| Full ridge 50% | 0 / 10 | 0 |
+| Gaussian 22 | 0 / 10 | 0 |
+| Generated worst | 0 / 10 | 0 |
+| Starting examples 22 | 0 / 10 | 0 |
+| Uniform 22 | 0 / 10 | 0 |
+| Worst | 0 / 10 | 0 |
 
 ### Low formation in a separate study
 

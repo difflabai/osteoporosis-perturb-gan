@@ -6,7 +6,7 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Two drugs repeated a gene signal.** Colchicine was above the blood estimate. Pralatrexate relied on one growth reading twice. Other tests raised growth warnings for both. [Check the two results](research/treatment/matched_cells/README.md)
+**We could compare 121 medicines at levels within our blood estimates, up from 36.** Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. [How we gained 85 comparisons](research/treatment/paired_levels/README.md)
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](research/treatment/tissue_check/README.md)
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier comparison across cells · [Check the two results](research/treatment/matched_cells/README.md)
 
 Earlier comparison of bone formation warnings · [Check the second study](research/treatment/wider_tests/README.md)
 
