@@ -101,7 +101,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 We set aside the ranitidine readings because we couldn’t verify the drug form. [Check drug identities](available_peaks/README.md)
 
-**We found comparisons in people for 7 of 168 medicines missing lab data, up from 6.** The one medicine with a first comparison was raloxifene. We also found another trial for melatonin. In the raloxifene trial, women with a prior spinal fracture had fewer new ones. Blood clots were more common. This is a known treatment. [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html) · [Methods and sources](paired_trials/README.md)
+**We still have trial comparisons for 7 of 168 medicines missing lab data.** Four women had fractures in a small pioglitazone trial. That result is too uncertain to suggest protection. A larger trial in another population found more fractures with the drug. [Find a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/trials.html#find) · [What the trials tell us](hidden_measures/README.md)
 
 **Can a lower reading fill the gap?** For 41 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
