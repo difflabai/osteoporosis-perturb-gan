@@ -8,7 +8,7 @@
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](trial_events/README.md)
 
-**Separate tests gave us a clue at high drug levels.** They got the order right 77% of the time. That dropped to 57% among 30 medicines that fit our blood estimates and growth checks. [Where the shortcut breaks down](plate_references/README.md)
+**We can compare some drugs across labs.** Keeping the quarter of pairs with the biggest differences raised agreement from 59% to 74%. None of those 1,188 pairs also met both our blood and growth checks. [Where the shortcut worked](close_calls/README.md) · [Before filtering](plate_references/README.md)
 
 **Tirbanibulin missed at both lower levels.** It had looked promising in two labs at a high level. Three readings from lower levels all missed. We have just one reading at the lowest level. [See how close it came](other_routes/README.md)
 
