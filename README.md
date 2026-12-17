@@ -6,9 +6,9 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**ParticleGAN and simple regression were close.** When we matched drug amounts, Two runs of ParticleGAN got 420 and 430 of 659 comparisons right. Regression got 417. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) could check both versions of our search.
+**All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**We could compare 121 medicines at levels within our blood estimates, up from 36.** Only pralatrexate repeated the gene signal. Another growth test gave just 21% of the untreated signal. We’d set it aside. [How we gained 85 comparisons](research/treatment/paired_levels/README.md)
+**We could check predictions for 122 medicines, up from 36.** Only pralatrexate repeated the gene signal. A separate growth test gave just 21% of the untreated signal. We’d set it aside too. [How we compared more drugs](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](research/treatment/tissue_check/README.md)
 
