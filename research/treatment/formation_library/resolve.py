@@ -234,7 +234,7 @@ def prepare(db=None, check=False):
     t = resolve(data, source)
     emit("mapping.csv", t, check)
     x = unique(t)
-    emit("compounds.csv", x, check)
+    emit("first.csv", x, check)
     print(
         t.status.value_counts().to_dict(),
         len(x),
