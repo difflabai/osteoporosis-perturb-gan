@@ -12,6 +12,8 @@
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](#tissue-check)
 
+**Every ranking missed both warnings in its first five picks.** We can’t use the models to rule out a problem with bone formation. [Check missed warnings](#drug-readouts)
+
 **What did the models add?** A simple model found both gene signals in ten picks. ParticleGAN found one and then none. [What happened in people?](#trial-events)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
@@ -45,7 +47,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[Check missed warnings](#drug-readouts) · [Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1252,6 +1254,35 @@ First and remaining plates both exceed the gene cutoff at 10 µM after 24 hours 
 | ParticleGAN repeat | 0 / 10 | 1 |
 | Measured substitute | 0 / 10 | 0 |
 | Measured substitute repeat | 0 / 10 | 1 |
+
+### Can bone tissue scores flag low formation?
+
+ALP per DNA at most 70% of control. A hit is a warning. Retrospective. Same 48 compounds for every method, with five slots each. Historical outcomes. Cell tests only. [Source](research/treatment/drug_readouts/PLAN.md) · [Registered lists](research/rounds/2026-12-17-drug-readouts/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma case | 0 / 5 | 0 |
+| CellGemma control | 0 / 5 | 0 |
+| CellGemma drug text | 0 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Denosumab | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| Enriched | 0 / 5 | 0 |
+| Estradiol | 0 / 5 | 2 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| RNA + conditional model | 0 / 5 | 0 |
+| RNA + measured cells | 0 / 5 | 0 |
+| RNA + separate models | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Tissue + CellGemma | 0 / 5 | 0 |
+| Tissue + CellGemma + ParticleGAN | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 1 |
+| Without SPP1 | 0 / 5 | 0 |
 
 ### Osteoporosis · repeated changes at two lower levels
 

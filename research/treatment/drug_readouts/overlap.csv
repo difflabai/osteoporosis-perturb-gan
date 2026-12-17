@@ -1,0 +1,463 @@
+panel,left,right,same_drug,same_level
+all,CellGemma case,CellGemma control,3,3
+all,CellGemma case,CellGemma drug text,2,2
+all,CellGemma case,CellGemma generated,3,3
+all,CellGemma case,CellGemma measured,3,3
+all,CellGemma case,Chemistry,2,2
+all,CellGemma case,Chemistry + RNA,1,1
+all,CellGemma case,Coverage,1,1
+all,CellGemma case,Denosumab,1,1
+all,CellGemma case,Disease reversal,0,0
+all,CellGemma case,Enriched,1,1
+all,CellGemma case,Estradiol,0,0
+all,CellGemma case,ParticleGAN reversal,0,0
+all,CellGemma case,RNA,0,0
+all,CellGemma case,RNA + conditional model,1,1
+all,CellGemma case,RNA + measured cells,0,0
+all,CellGemma case,RNA + separate models,0,0
+all,CellGemma case,Three neighbors,0,0
+all,CellGemma case,Tissue + CellGemma,3,3
+all,CellGemma case,Tissue + CellGemma + ParticleGAN,3,3
+all,CellGemma case,Training mean,0,0
+all,CellGemma case,Without SPP1,0,0
+all,CellGemma control,CellGemma drug text,4,4
+all,CellGemma control,CellGemma generated,5,5
+all,CellGemma control,CellGemma measured,5,5
+all,CellGemma control,Chemistry,3,3
+all,CellGemma control,Chemistry + RNA,1,1
+all,CellGemma control,Coverage,1,1
+all,CellGemma control,Denosumab,1,1
+all,CellGemma control,Disease reversal,0,0
+all,CellGemma control,Enriched,1,1
+all,CellGemma control,Estradiol,1,1
+all,CellGemma control,ParticleGAN reversal,0,0
+all,CellGemma control,RNA,0,0
+all,CellGemma control,RNA + conditional model,1,1
+all,CellGemma control,RNA + measured cells,0,0
+all,CellGemma control,RNA + separate models,0,0
+all,CellGemma control,Three neighbors,1,1
+all,CellGemma control,Tissue + CellGemma,3,3
+all,CellGemma control,Tissue + CellGemma + ParticleGAN,3,3
+all,CellGemma control,Training mean,1,1
+all,CellGemma control,Without SPP1,0,0
+all,CellGemma drug text,CellGemma generated,4,4
+all,CellGemma drug text,CellGemma measured,4,4
+all,CellGemma drug text,Chemistry,4,4
+all,CellGemma drug text,Chemistry + RNA,1,1
+all,CellGemma drug text,Coverage,1,1
+all,CellGemma drug text,Denosumab,0,0
+all,CellGemma drug text,Disease reversal,0,0
+all,CellGemma drug text,Enriched,0,0
+all,CellGemma drug text,Estradiol,1,1
+all,CellGemma drug text,ParticleGAN reversal,0,0
+all,CellGemma drug text,RNA,0,0
+all,CellGemma drug text,RNA + conditional model,0,0
+all,CellGemma drug text,RNA + measured cells,0,0
+all,CellGemma drug text,RNA + separate models,0,0
+all,CellGemma drug text,Three neighbors,1,1
+all,CellGemma drug text,Tissue + CellGemma,2,2
+all,CellGemma drug text,Tissue + CellGemma + ParticleGAN,2,2
+all,CellGemma drug text,Training mean,1,1
+all,CellGemma drug text,Without SPP1,0,0
+all,CellGemma generated,CellGemma measured,5,5
+all,CellGemma generated,Chemistry,3,3
+all,CellGemma generated,Chemistry + RNA,1,1
+all,CellGemma generated,Coverage,1,1
+all,CellGemma generated,Denosumab,1,1
+all,CellGemma generated,Disease reversal,0,0
+all,CellGemma generated,Enriched,1,1
+all,CellGemma generated,Estradiol,1,1
+all,CellGemma generated,ParticleGAN reversal,0,0
+all,CellGemma generated,RNA,0,0
+all,CellGemma generated,RNA + conditional model,1,1
+all,CellGemma generated,RNA + measured cells,0,0
+all,CellGemma generated,RNA + separate models,0,0
+all,CellGemma generated,Three neighbors,1,1
+all,CellGemma generated,Tissue + CellGemma,3,3
+all,CellGemma generated,Tissue + CellGemma + ParticleGAN,3,3
+all,CellGemma generated,Training mean,1,1
+all,CellGemma generated,Without SPP1,0,0
+all,CellGemma measured,Chemistry,3,3
+all,CellGemma measured,Chemistry + RNA,1,1
+all,CellGemma measured,Coverage,1,1
+all,CellGemma measured,Denosumab,1,1
+all,CellGemma measured,Disease reversal,0,0
+all,CellGemma measured,Enriched,1,1
+all,CellGemma measured,Estradiol,1,1
+all,CellGemma measured,ParticleGAN reversal,0,0
+all,CellGemma measured,RNA,0,0
+all,CellGemma measured,RNA + conditional model,1,1
+all,CellGemma measured,RNA + measured cells,0,0
+all,CellGemma measured,RNA + separate models,0,0
+all,CellGemma measured,Three neighbors,1,1
+all,CellGemma measured,Tissue + CellGemma,3,3
+all,CellGemma measured,Tissue + CellGemma + ParticleGAN,3,3
+all,CellGemma measured,Training mean,1,1
+all,CellGemma measured,Without SPP1,0,0
+all,Chemistry,Chemistry + RNA,2,2
+all,Chemistry,Coverage,0,0
+all,Chemistry,Denosumab,0,0
+all,Chemistry,Disease reversal,0,0
+all,Chemistry,Enriched,0,0
+all,Chemistry,Estradiol,0,0
+all,Chemistry,ParticleGAN reversal,0,0
+all,Chemistry,RNA,1,1
+all,Chemistry,RNA + conditional model,0,0
+all,Chemistry,RNA + measured cells,0,0
+all,Chemistry,RNA + separate models,0,0
+all,Chemistry,Three neighbors,1,1
+all,Chemistry,Tissue + CellGemma,2,2
+all,Chemistry,Tissue + CellGemma + ParticleGAN,2,2
+all,Chemistry,Training mean,1,1
+all,Chemistry,Without SPP1,0,0
+all,Chemistry + RNA,Coverage,1,1
+all,Chemistry + RNA,Denosumab,0,0
+all,Chemistry + RNA,Disease reversal,0,0
+all,Chemistry + RNA,Enriched,0,0
+all,Chemistry + RNA,Estradiol,0,0
+all,Chemistry + RNA,ParticleGAN reversal,0,0
+all,Chemistry + RNA,RNA,3,3
+all,Chemistry + RNA,RNA + conditional model,2,2
+all,Chemistry + RNA,RNA + measured cells,0,0
+all,Chemistry + RNA,RNA + separate models,0,0
+all,Chemistry + RNA,Three neighbors,1,1
+all,Chemistry + RNA,Tissue + CellGemma,1,1
+all,Chemistry + RNA,Tissue + CellGemma + ParticleGAN,1,1
+all,Chemistry + RNA,Training mean,0,0
+all,Chemistry + RNA,Without SPP1,0,0
+all,Coverage,Denosumab,0,0
+all,Coverage,Disease reversal,0,0
+all,Coverage,Enriched,1,1
+all,Coverage,Estradiol,1,1
+all,Coverage,ParticleGAN reversal,0,0
+all,Coverage,RNA,1,1
+all,Coverage,RNA + conditional model,0,0
+all,Coverage,RNA + measured cells,0,0
+all,Coverage,RNA + separate models,0,0
+all,Coverage,Three neighbors,1,1
+all,Coverage,Tissue + CellGemma,1,1
+all,Coverage,Tissue + CellGemma + ParticleGAN,1,1
+all,Coverage,Training mean,0,0
+all,Coverage,Without SPP1,0,0
+all,Denosumab,Disease reversal,1,1
+all,Denosumab,Enriched,3,3
+all,Denosumab,Estradiol,0,0
+all,Denosumab,ParticleGAN reversal,1,1
+all,Denosumab,RNA,0,0
+all,Denosumab,RNA + conditional model,1,1
+all,Denosumab,RNA + measured cells,1,1
+all,Denosumab,RNA + separate models,0,0
+all,Denosumab,Three neighbors,1,1
+all,Denosumab,Tissue + CellGemma,1,1
+all,Denosumab,Tissue + CellGemma + ParticleGAN,1,1
+all,Denosumab,Training mean,1,1
+all,Denosumab,Without SPP1,3,3
+all,Disease reversal,Enriched,1,1
+all,Disease reversal,Estradiol,0,0
+all,Disease reversal,ParticleGAN reversal,5,5
+all,Disease reversal,RNA,0,0
+all,Disease reversal,RNA + conditional model,0,0
+all,Disease reversal,RNA + measured cells,3,3
+all,Disease reversal,RNA + separate models,2,2
+all,Disease reversal,Three neighbors,1,1
+all,Disease reversal,Tissue + CellGemma,0,0
+all,Disease reversal,Tissue + CellGemma + ParticleGAN,0,0
+all,Disease reversal,Training mean,0,0
+all,Disease reversal,Without SPP1,0,0
+all,Enriched,Estradiol,1,1
+all,Enriched,ParticleGAN reversal,1,1
+all,Enriched,RNA,0,0
+all,Enriched,RNA + conditional model,1,1
+all,Enriched,RNA + measured cells,1,1
+all,Enriched,RNA + separate models,0,0
+all,Enriched,Three neighbors,1,1
+all,Enriched,Tissue + CellGemma,1,1
+all,Enriched,Tissue + CellGemma + ParticleGAN,1,1
+all,Enriched,Training mean,0,0
+all,Enriched,Without SPP1,1,1
+all,Estradiol,ParticleGAN reversal,0,0
+all,Estradiol,RNA,0,0
+all,Estradiol,RNA + conditional model,0,0
+all,Estradiol,RNA + measured cells,0,0
+all,Estradiol,RNA + separate models,0,0
+all,Estradiol,Three neighbors,1,1
+all,Estradiol,Tissue + CellGemma,0,0
+all,Estradiol,Tissue + CellGemma + ParticleGAN,0,0
+all,Estradiol,Training mean,1,1
+all,Estradiol,Without SPP1,0,0
+all,ParticleGAN reversal,RNA,0,0
+all,ParticleGAN reversal,RNA + conditional model,0,0
+all,ParticleGAN reversal,RNA + measured cells,3,3
+all,ParticleGAN reversal,RNA + separate models,2,2
+all,ParticleGAN reversal,Three neighbors,1,1
+all,ParticleGAN reversal,Tissue + CellGemma,0,0
+all,ParticleGAN reversal,Tissue + CellGemma + ParticleGAN,0,0
+all,ParticleGAN reversal,Training mean,0,0
+all,ParticleGAN reversal,Without SPP1,0,0
+all,RNA,RNA + conditional model,3,3
+all,RNA,RNA + measured cells,0,0
+all,RNA,RNA + separate models,1,1
+all,RNA,Three neighbors,1,1
+all,RNA,Tissue + CellGemma,0,0
+all,RNA,Tissue + CellGemma + ParticleGAN,0,0
+all,RNA,Training mean,0,0
+all,RNA,Without SPP1,0,0
+all,RNA + conditional model,RNA + measured cells,0,0
+all,RNA + conditional model,RNA + separate models,1,1
+all,RNA + conditional model,Three neighbors,0,0
+all,RNA + conditional model,Tissue + CellGemma,1,1
+all,RNA + conditional model,Tissue + CellGemma + ParticleGAN,1,1
+all,RNA + conditional model,Training mean,0,0
+all,RNA + conditional model,Without SPP1,0,0
+all,RNA + measured cells,RNA + separate models,4,4
+all,RNA + measured cells,Three neighbors,1,1
+all,RNA + measured cells,Tissue + CellGemma,0,0
+all,RNA + measured cells,Tissue + CellGemma + ParticleGAN,0,0
+all,RNA + measured cells,Training mean,0,0
+all,RNA + measured cells,Without SPP1,1,1
+all,RNA + separate models,Three neighbors,0,0
+all,RNA + separate models,Tissue + CellGemma,0,0
+all,RNA + separate models,Tissue + CellGemma + ParticleGAN,0,0
+all,RNA + separate models,Training mean,0,0
+all,RNA + separate models,Without SPP1,1,1
+all,Three neighbors,Tissue + CellGemma,0,0
+all,Three neighbors,Tissue + CellGemma + ParticleGAN,0,0
+all,Three neighbors,Training mean,1,1
+all,Three neighbors,Without SPP1,0,0
+all,Tissue + CellGemma,Tissue + CellGemma + ParticleGAN,5,5
+all,Tissue + CellGemma,Training mean,1,1
+all,Tissue + CellGemma,Without SPP1,1,1
+all,Tissue + CellGemma + ParticleGAN,Training mean,1,1
+all,Tissue + CellGemma + ParticleGAN,Without SPP1,1,1
+all,Training mean,Without SPP1,1,1
+near,CellGemma case,CellGemma control,5,5
+near,CellGemma case,CellGemma drug text,3,3
+near,CellGemma case,CellGemma generated,5,5
+near,CellGemma case,CellGemma measured,5,5
+near,CellGemma case,Chemistry,3,3
+near,CellGemma case,Chemistry + RNA,2,2
+near,CellGemma case,Coverage,0,0
+near,CellGemma case,Denosumab,1,1
+near,CellGemma case,Disease reversal,0,0
+near,CellGemma case,Enriched,1,1
+near,CellGemma case,Estradiol,0,0
+near,CellGemma case,ParticleGAN reversal,0,0
+near,CellGemma case,RNA,1,1
+near,CellGemma case,RNA + conditional model,2,2
+near,CellGemma case,RNA + measured cells,0,0
+near,CellGemma case,RNA + separate models,0,0
+near,CellGemma case,Three neighbors,1,1
+near,CellGemma case,Tissue + CellGemma,3,3
+near,CellGemma case,Tissue + CellGemma + ParticleGAN,3,3
+near,CellGemma case,Training mean,1,1
+near,CellGemma case,Without SPP1,0,0
+near,CellGemma control,CellGemma drug text,3,3
+near,CellGemma control,CellGemma generated,5,5
+near,CellGemma control,CellGemma measured,5,5
+near,CellGemma control,Chemistry,3,3
+near,CellGemma control,Chemistry + RNA,2,2
+near,CellGemma control,Coverage,0,0
+near,CellGemma control,Denosumab,1,1
+near,CellGemma control,Disease reversal,0,0
+near,CellGemma control,Enriched,1,1
+near,CellGemma control,Estradiol,0,0
+near,CellGemma control,ParticleGAN reversal,0,0
+near,CellGemma control,RNA,1,1
+near,CellGemma control,RNA + conditional model,2,2
+near,CellGemma control,RNA + measured cells,0,0
+near,CellGemma control,RNA + separate models,0,0
+near,CellGemma control,Three neighbors,1,1
+near,CellGemma control,Tissue + CellGemma,3,3
+near,CellGemma control,Tissue + CellGemma + ParticleGAN,3,3
+near,CellGemma control,Training mean,1,1
+near,CellGemma control,Without SPP1,0,0
+near,CellGemma drug text,CellGemma generated,3,3
+near,CellGemma drug text,CellGemma measured,3,3
+near,CellGemma drug text,Chemistry,5,5
+near,CellGemma drug text,Chemistry + RNA,2,2
+near,CellGemma drug text,Coverage,0,0
+near,CellGemma drug text,Denosumab,0,0
+near,CellGemma drug text,Disease reversal,0,0
+near,CellGemma drug text,Enriched,0,0
+near,CellGemma drug text,Estradiol,0,0
+near,CellGemma drug text,ParticleGAN reversal,0,0
+near,CellGemma drug text,RNA,1,1
+near,CellGemma drug text,RNA + conditional model,1,1
+near,CellGemma drug text,RNA + measured cells,0,0
+near,CellGemma drug text,RNA + separate models,0,0
+near,CellGemma drug text,Three neighbors,2,2
+near,CellGemma drug text,Tissue + CellGemma,2,2
+near,CellGemma drug text,Tissue + CellGemma + ParticleGAN,2,2
+near,CellGemma drug text,Training mean,1,1
+near,CellGemma drug text,Without SPP1,0,0
+near,CellGemma generated,CellGemma measured,5,5
+near,CellGemma generated,Chemistry,3,3
+near,CellGemma generated,Chemistry + RNA,2,2
+near,CellGemma generated,Coverage,0,0
+near,CellGemma generated,Denosumab,1,1
+near,CellGemma generated,Disease reversal,0,0
+near,CellGemma generated,Enriched,1,1
+near,CellGemma generated,Estradiol,0,0
+near,CellGemma generated,ParticleGAN reversal,0,0
+near,CellGemma generated,RNA,1,1
+near,CellGemma generated,RNA + conditional model,2,2
+near,CellGemma generated,RNA + measured cells,0,0
+near,CellGemma generated,RNA + separate models,0,0
+near,CellGemma generated,Three neighbors,1,1
+near,CellGemma generated,Tissue + CellGemma,3,3
+near,CellGemma generated,Tissue + CellGemma + ParticleGAN,3,3
+near,CellGemma generated,Training mean,1,1
+near,CellGemma generated,Without SPP1,0,0
+near,CellGemma measured,Chemistry,3,3
+near,CellGemma measured,Chemistry + RNA,2,2
+near,CellGemma measured,Coverage,0,0
+near,CellGemma measured,Denosumab,1,1
+near,CellGemma measured,Disease reversal,0,0
+near,CellGemma measured,Enriched,1,1
+near,CellGemma measured,Estradiol,0,0
+near,CellGemma measured,ParticleGAN reversal,0,0
+near,CellGemma measured,RNA,1,1
+near,CellGemma measured,RNA + conditional model,2,2
+near,CellGemma measured,RNA + measured cells,0,0
+near,CellGemma measured,RNA + separate models,0,0
+near,CellGemma measured,Three neighbors,1,1
+near,CellGemma measured,Tissue + CellGemma,3,3
+near,CellGemma measured,Tissue + CellGemma + ParticleGAN,3,3
+near,CellGemma measured,Training mean,1,1
+near,CellGemma measured,Without SPP1,0,0
+near,Chemistry,Chemistry + RNA,2,2
+near,Chemistry,Coverage,0,0
+near,Chemistry,Denosumab,0,0
+near,Chemistry,Disease reversal,0,0
+near,Chemistry,Enriched,0,0
+near,Chemistry,Estradiol,0,0
+near,Chemistry,ParticleGAN reversal,0,0
+near,Chemistry,RNA,1,1
+near,Chemistry,RNA + conditional model,1,1
+near,Chemistry,RNA + measured cells,0,0
+near,Chemistry,RNA + separate models,0,0
+near,Chemistry,Three neighbors,2,2
+near,Chemistry,Tissue + CellGemma,2,2
+near,Chemistry,Tissue + CellGemma + ParticleGAN,2,2
+near,Chemistry,Training mean,1,1
+near,Chemistry,Without SPP1,0,0
+near,Chemistry + RNA,Coverage,1,1
+near,Chemistry + RNA,Denosumab,0,0
+near,Chemistry + RNA,Disease reversal,0,0
+near,Chemistry + RNA,Enriched,0,0
+near,Chemistry + RNA,Estradiol,0,0
+near,Chemistry + RNA,ParticleGAN reversal,0,0
+near,Chemistry + RNA,RNA,4,4
+near,Chemistry + RNA,RNA + conditional model,3,3
+near,Chemistry + RNA,RNA + measured cells,1,1
+near,Chemistry + RNA,RNA + separate models,2,2
+near,Chemistry + RNA,Three neighbors,1,1
+near,Chemistry + RNA,Tissue + CellGemma,1,1
+near,Chemistry + RNA,Tissue + CellGemma + ParticleGAN,1,1
+near,Chemistry + RNA,Training mean,0,0
+near,Chemistry + RNA,Without SPP1,0,0
+near,Coverage,Denosumab,0,0
+near,Coverage,Disease reversal,1,1
+near,Coverage,Enriched,1,1
+near,Coverage,Estradiol,1,1
+near,Coverage,ParticleGAN reversal,1,1
+near,Coverage,RNA,1,1
+near,Coverage,RNA + conditional model,0,0
+near,Coverage,RNA + measured cells,1,1
+near,Coverage,RNA + separate models,1,1
+near,Coverage,Three neighbors,0,0
+near,Coverage,Tissue + CellGemma,1,1
+near,Coverage,Tissue + CellGemma + ParticleGAN,1,1
+near,Coverage,Training mean,0,0
+near,Coverage,Without SPP1,0,0
+near,Denosumab,Disease reversal,0,0
+near,Denosumab,Enriched,2,2
+near,Denosumab,Estradiol,0,0
+near,Denosumab,ParticleGAN reversal,0,0
+near,Denosumab,RNA,0,0
+near,Denosumab,RNA + conditional model,1,1
+near,Denosumab,RNA + measured cells,0,0
+near,Denosumab,RNA + separate models,0,0
+near,Denosumab,Three neighbors,1,1
+near,Denosumab,Tissue + CellGemma,2,2
+near,Denosumab,Tissue + CellGemma + ParticleGAN,2,2
+near,Denosumab,Training mean,1,1
+near,Denosumab,Without SPP1,4,4
+near,Disease reversal,Enriched,0,0
+near,Disease reversal,Estradiol,0,0
+near,Disease reversal,ParticleGAN reversal,5,5
+near,Disease reversal,RNA,1,1
+near,Disease reversal,RNA + conditional model,1,1
+near,Disease reversal,RNA + measured cells,3,3
+near,Disease reversal,RNA + separate models,2,2
+near,Disease reversal,Three neighbors,1,1
+near,Disease reversal,Tissue + CellGemma,1,1
+near,Disease reversal,Tissue + CellGemma + ParticleGAN,1,1
+near,Disease reversal,Training mean,1,1
+near,Disease reversal,Without SPP1,0,0
+near,Enriched,Estradiol,3,3
+near,Enriched,ParticleGAN reversal,0,0
+near,Enriched,RNA,0,0
+near,Enriched,RNA + conditional model,1,1
+near,Enriched,RNA + measured cells,0,0
+near,Enriched,RNA + separate models,0,0
+near,Enriched,Three neighbors,0,0
+near,Enriched,Tissue + CellGemma,1,1
+near,Enriched,Tissue + CellGemma + ParticleGAN,1,1
+near,Enriched,Training mean,0,0
+near,Enriched,Without SPP1,1,1
+near,Estradiol,ParticleGAN reversal,0,0
+near,Estradiol,RNA,0,0
+near,Estradiol,RNA + conditional model,0,0
+near,Estradiol,RNA + measured cells,0,0
+near,Estradiol,RNA + separate models,0,0
+near,Estradiol,Three neighbors,0,0
+near,Estradiol,Tissue + CellGemma,0,0
+near,Estradiol,Tissue + CellGemma + ParticleGAN,0,0
+near,Estradiol,Training mean,1,1
+near,Estradiol,Without SPP1,0,0
+near,ParticleGAN reversal,RNA,1,1
+near,ParticleGAN reversal,RNA + conditional model,1,1
+near,ParticleGAN reversal,RNA + measured cells,3,3
+near,ParticleGAN reversal,RNA + separate models,2,2
+near,ParticleGAN reversal,Three neighbors,1,1
+near,ParticleGAN reversal,Tissue + CellGemma,1,1
+near,ParticleGAN reversal,Tissue + CellGemma + ParticleGAN,1,1
+near,ParticleGAN reversal,Training mean,1,1
+near,ParticleGAN reversal,Without SPP1,0,0
+near,RNA,RNA + conditional model,4,4
+near,RNA,RNA + measured cells,1,1
+near,RNA,RNA + separate models,2,2
+near,RNA,Three neighbors,1,1
+near,RNA,Tissue + CellGemma,0,0
+near,RNA,Tissue + CellGemma + ParticleGAN,0,0
+near,RNA,Training mean,0,0
+near,RNA,Without SPP1,0,0
+near,RNA + conditional model,RNA + measured cells,1,1
+near,RNA + conditional model,RNA + separate models,1,1
+near,RNA + conditional model,Three neighbors,1,1
+near,RNA + conditional model,Tissue + CellGemma,1,1
+near,RNA + conditional model,Tissue + CellGemma + ParticleGAN,1,1
+near,RNA + conditional model,Training mean,0,0
+near,RNA + conditional model,Without SPP1,0,0
+near,RNA + measured cells,RNA + separate models,4,4
+near,RNA + measured cells,Three neighbors,0,0
+near,RNA + measured cells,Tissue + CellGemma,1,1
+near,RNA + measured cells,Tissue + CellGemma + ParticleGAN,1,1
+near,RNA + measured cells,Training mean,0,0
+near,RNA + measured cells,Without SPP1,0,0
+near,RNA + separate models,Three neighbors,0,0
+near,RNA + separate models,Tissue + CellGemma,0,0
+near,RNA + separate models,Tissue + CellGemma + ParticleGAN,0,0
+near,RNA + separate models,Training mean,0,0
+near,RNA + separate models,Without SPP1,0,0
+near,Three neighbors,Tissue + CellGemma,1,1
+near,Three neighbors,Tissue + CellGemma + ParticleGAN,1,1
+near,Three neighbors,Training mean,2,2
+near,Three neighbors,Without SPP1,1,1
+near,Tissue + CellGemma,Tissue + CellGemma + ParticleGAN,5,5
+near,Tissue + CellGemma,Training mean,1,1
+near,Tissue + CellGemma,Without SPP1,1,1
+near,Tissue + CellGemma + ParticleGAN,Training mean,1,1
+near,Tissue + CellGemma + ParticleGAN,Without SPP1,1,1
+near,Training mean,Without SPP1,1,1
