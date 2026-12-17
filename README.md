@@ -99,11 +99,11 @@ In the first search, 70 of 71 medicines fell short on gene activity. One passed 
 
 At two levels within the blood estimates, only pralatrexate repeated the change at both. Near the higher level, growth was just 21% of the control signal.
 
-We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain.
+We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain. In a separate check, we compared the same samples with all three patterns. The two bone matches without growth warnings both faded at a lower level.
 
 ![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
+[Compare all three patterns](research/treatment/specificity/README.md) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 **Google’s CellGemma picked all four repeat signals in ten choices at the lower test levels.** Three had low growth and one lacked a growth result. Two ParticleGAN runs found two and three. None gave us a treatment lead. [Did the order repeat?](research/treatment/plate_order/README.md)
 
