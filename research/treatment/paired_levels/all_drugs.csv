@@ -1,0 +1,330 @@
+key,name,family,previous,lab,planned,changes_list,free_peak,high,low,lines,uncapped_low,uncapped_high,uncapped_within,uncapped_pass_direct,uncapped_growth,pass_direct,growth,both,previously_in_range,changed,added_without_predictor,recovered_by_cap,gap
+CHEMBL1017,telmisartan,CHEMBL1017,True,Too little data,0,0,0.0058500000000000002,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1021,nepafenac,CHEMBL1021,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1023,bexarotene,CHEMBL1023,False,Too little data,0,0,0.0024300000000000922,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1024,ifosfamide,CHEMBL1024,False,Fell short,0,0,203,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1027,tiagabine,CHEMBL1027,False,Too little data,0,0,0.025559999999999999,,,0,0.041152300000000003,0.37036999999999998,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1029,miglustat,CHEMBL1029,False,Fell short,0,0,5.3978400000000004,0.769231,0.25641000000000003,6,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL1043,dapsone,CHEMBL1043,False,Fell short,0,0,2.052,0.769231,0.25641000000000003,11,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL1046,aminocaproic acid,CHEMBL1046,False,Fell short,0,0,1150,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL106,fluconazole,CHEMBL106,False,Fell short,0,0,6.9501599999999994,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1069,valsartan,CHEMBL1069,False,Fell short,0,0,0.5813633107400672,0.25641000000000003,0.123457,5,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL107,colchicine,CHEMBL107,True,Too little data,1,1,0.0095999999999999992,,,0,0.37036999999999998,1.11111,False,True,warning,,,,False,False,False,False,no pair under peak
+CHEMBL1072,bumetanide,CHEMBL1072,False,Too little data,0,0,0.00082299999999999995,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1073,glipizide,CHEMBL1073,False,Too little data,0,0,0.033599999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1079,tizanidine,CHEMBL1079,False,Too little data,0,0,0.013299999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL108,carbamazepine,CHEMBL108,False,Too little data,0,0,1.9199999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1082407,enzalutamide,CHEMBL1082407,False,Fell short,0,0,0.57300000000000006,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1083659,suvorexant,CHEMBL1083659,False,Too little data,0,0,0.0068000000000000005,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1086440,triclabendazole,CHEMBL1086440,False,Too little data,0,0,0.03827999999999996,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1087,mepivacaine,CHEMBL1087,True,Fell short,0,0,2.5920000000000001,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL109,valproic acid,CHEMBL109,True,Fell short,0,0,48.510000000000005,1.11111,0.37036999999999998,5,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1094,felbamate,CHEMBL1094,False,Fell short,0,0,0.29925000000000002,0.25641000000000003,0.085470099999999993,4,0.25641000000000003,0.769231,False,False,clear,False,unknown,False,False,True,True,False,covered
+CHEMBL1096885,valrubicin,CHEMBL1096885,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1098,bupivacaine,CHEMBL1087,True,Fell short,0,0,0.32799999999999996,0.123457,0.041152300000000003,8,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL11,imipramine,CHEMBL11,True,Fell short,0,0,0.13500000000000001,0.123457,0.041152300000000003,4,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL1108,droperidol,CHEMBL1108,False,Too little data,0,0,0.016,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1111,ambrisentan,CHEMBL1111,True,Too little data,0,0,0.019680000000000045,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1112,aripiprazole,CHEMBL1112,False,Too little data,0,0,0.01,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1113,amoxapine,CHEMBL1113,True,Fell short,0,0,0.45700000000000007,0.37036999999999998,0.123457,4,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL112,acetaminophen,CHEMBL112,True,Fell short,0,0,98.670000000000002,1.11111,0.37036999999999998,6,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL113,caffeine,CHEMBL1079905,True,Fell short,0,0,28.560000000000002,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1140,niacinamide,CHEMBL1140,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1164729,febuxostat,CHEMBL1164729,False,Fell short,0,0,0.16694999999999954,0.085470099999999993,0.028490000000000001,8,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL1168,ramipril,CHEMBL1165,False,Too little data,0,0,0.02862,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1171837,ponatinib,CHEMBL1171837,True,Too little data,0,0,0.00023999999999999486,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1173655,afatinib,CHEMBL1173655,False,Too little data,0,0,0.0034000000000000002,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL118,celecoxib,CHEMBL118,True,Too little data,0,0,0.053999999999999999,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1187833,umeclidinium,CHEMBL1187833,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1200438,tioconazole,CHEMBL1200438,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1200622,paricalcitol,CHEMBL1200622,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1200688,erythromycin ethylsuccinate,CHEMBL1200688,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1200692,olmesartan medoxomil,CHEMBL1200692,True,Too little data,0,0,0.01776000000000004,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1201112,nelarabine,CHEMBL1090,True,Fell short,0,0,12.6,1.11111,0.37036999999999998,11,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1201129,decitabine,CHEMBL1201129,True,Fell short,0,0,0.64400000000000002,0.37,0.12,12,0.37,1.1100000000000001,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL1201192,armodafinil,CHEMBL107400,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1201212,midodrine,CHEMBL1201212,True,Too little data,0,0,0.065099999999999991,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1201256,trimethobenzamide,CHEMBL1201256,False,Too little data,0,0,,,,0,0.085470099999999993,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1201266,lodoxamide,CHEMBL1201266,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1201335,glycopyrronium,CHEMBL1201335,False,Too little data,0,0,0.00044240000000000002,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1201746,pralatrexate,CHEMBL1201746,True,Fell short,0,0,4.1467618606813677,1.11111,0.37036999999999998,7,0.37036999999999998,1.11111,True,True,unknown,True,unknown,False,True,False,False,False,covered
+CHEMBL1201758,bepotastine,CHEMBL1201758,True,Too little data,0,0,0.11700000000000001,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1201780,carglumic acid,CHEMBL1201780,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL121,rosiglitazone,CHEMBL121,False,Too little data,0,0,0.0018400000000000261,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1215,phenylephrine,CHEMBL1215,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1219,rabeprazole,CHEMBL1219,False,Too little data,1,0,0.057599999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1229517,vemurafenib,CHEMBL1229517,True,Too little data,0,0,0.17500000000000071,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1231,oxybutynin,CHEMBL1118,False,Too little data,0,0,0.00018700000000000002,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1237021,lurasidone,CHEMBL1237021,False,Too little data,0,0,0.0044000000000000003,,,0,0.028490000000000001,0.085470099999999993,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1241951,letermovir,CHEMBL1241951,False,Fell short,0,0,0.22700000000000001,0.085470099999999993,0.028490000000000001,8,0.085470099999999993,0.25641000000000003,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL1256391,pirfenidone,CHEMBL1256391,False,Fell short,0,0,27.921200000000002,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL126,linezolid,CHEMBL126,False,Fell short,0,0,29.531999999999996,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1265,adapalene,CHEMBL1265,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1272,repaglinide,CHEMBL1272,False,Too little data,0,0,0.0017263999999999962,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL128,sumatriptan,CHEMBL128,False,Fell short,0,0,0.15737999999999999,0.085470099999999993,0.028490000000000001,8,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL1286,levetiracetam,CHEMBL1286,True,Fell short,0,0,258.39999999999998,1.11111,0.37036999999999998,6,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1287853,fedratinib,CHEMBL1287853,True,Fell short,0,0,0.23600000000000002,0.0390625,0.0097656300000000008,4,0.0390625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL1289494,tivozanib,CHEMBL1289494,True,Too little data,0,0,0.00191,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1289601,lenvatinib,CHEMBL1289601,True,Too little data,0,0,0.010349999999999998,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1294,quinidine,CHEMBL1294,True,Fell short,0,0,3.1499999999999999,1.11111,0.37036999999999998,11,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL13,metoprolol,CHEMBL13,False,Fell short,0,0,0.74385000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1303,rotigotine,CHEMBL1303,False,Too little data,0,0,0.00035628023151875534,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1308,fomepizole,CHEMBL1308,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1311,isosorbide mononitrate,CHEMBL1311,False,Too little data,0,0,4.6834999999999996,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1323,darunavir,CHEMBL1323,True,Fell short,0,0,0.55000000000000004,0.123457,0.028490000000000001,3,0.123457,0.769231,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL134,clonidine,CHEMBL134,True,Too little data,0,0,0.0080000000000000002,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1346,darifenacin,CHEMBL1346,False,Too little data,0,0,0.00029999999999999997,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1404,ranolazine,CHEMBL1404,False,Fell short,0,0,2.7360000000000002,0.769231,0.25641000000000003,5,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL141,lamivudine,CHEMBL141,True,Fell short,0,0,10.880000000000001,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1423,pimozide,CHEMBL1423,True,Too little data,0,0,0.0055000000000000005,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1428,nimodipine,CHEMBL1428,True,Too little data,0,0,0.020000000000000004,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1431,metformin,CHEMBL1431,False,Fell short,0,0,7.9000000000000004,1.11111,0.37036999999999998,12,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL1444,letrozole,CHEMBL1444,False,Fell short,0,0,0.16240000000000002,0.085470099999999993,0.028490000000000001,6,0.25641000000000003,0.769231,False,False,clear,False,clear,False,False,True,True,False,covered
+CHEMBL1456,mycophenolate mofetil,CHEMBL1456,True,Fell short,0,0,1.6850000000000003,0.625,0.15625,11,0.15625,0.625,True,False,clear,False,clear,False,True,False,False,False,covered
+CHEMBL1473,fluticasone propionate,CHEMBL1200865,False,Too little data,0,0,0.00021959999999999997,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1480,felodipine,CHEMBL1428,True,Too little data,0,0,0.0007000000000000001,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1483,albendazole,CHEMBL1454946,True,Fell short,0,0,1.2833999999999999,1.11111,0.37036999999999998,8,0.37036999999999998,1.11111,True,False,warning,False,warning,False,True,False,False,False,covered
+CHEMBL1489,azacitidine,CHEMBL1201129,True,Depends on the study,0,1,2.7026252318729611,1.1100000000000001,0.37,11,0.37,1.1100000000000001,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL1493,flavoxate,CHEMBL1493,True,Fell short,0,0,0.18100000000000002,0.085470099999999993,0.041152300000000003,3,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL1503,omeprazole,CHEMBL1219,False,Too little data,1,0,0.1085,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1513,irbesartan,CHEMBL1513,False,Fell short,0,0,0.35099999999999998,0.25641000000000003,0.085470099999999993,6,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL1515,methimazole,CHEMBL1515,False,Fell short,0,0,13.139999999999999,0.769231,0.25641000000000003,6,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL1520,vardenafil,CHEMBL1520,True,Too little data,0,1,0.0022899999999999999,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1521,zaleplon,CHEMBL1521,False,Fell short,0,0,0.1404,0.085470099999999993,0.028490000000000001,6,0.25641000000000003,0.769231,False,False,clear,False,clear,False,False,True,True,False,covered
+CHEMBL1535,hydroxychloroquine,CHEMBL1200596,True,Fell short,0,0,0.17949999999999999,0.15625,0.0390625,10,0.15625,0.625,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL154,naproxen,CHEMBL1070,False,Fell short,0,0,5,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1540,penciclovir,CHEMBL1540,False,Fell short,0,0,11.373999999999999,0.769231,0.25641000000000003,6,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL1574,phentermine,CHEMBL1574,False,Fell short,0,0,0.23162821552296012,0.085470099999999993,0.028490000000000001,9,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL1592,quinapril,CHEMBL1165,False,Fell short,0,0,0.045899999999999996,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1614701,selumetinib,CHEMBL1614701,True,Too little data,0,0,0.020800000000000003,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1619,cladribine,CHEMBL1090,False,Fell short,0,0,0.085600000000000009,0.085470099999999993,0.028490000000000001,8,0.37036999999999998,0.769231,False,False,warning,False,clear,False,False,True,True,False,covered
+CHEMBL1623,meclizine,CHEMBL1623,False,Too little data,0,0,0.00038399999999997822,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1624,levothyroxine,CHEMBL1072,True,Too little data,0,0,7.2800000000011378e-05,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1648,isradipine,CHEMBL1648,True,Too little data,0,0,0.00016200000000000001,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1657,tazarotene,CHEMBL1657,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1682,sorbitol,CHEMBL1682,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL1738797,alectinib,CHEMBL1738797,True,Too little data,0,1,0.0048299999999999212,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL175247,orlistat,CHEMBL175247,False,Fell short,0,0,0.20000000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1754,doxapram,CHEMBL1754,True,Fell short,0,0,2.582717771507677,0.769231,0.25641000000000003,8,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL175691,rilpivirine,CHEMBL175691,False,Too little data,0,0,0.00073684325433645906,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1770916,nirogacestat,CHEMBL1770916,False,Too little data,0,0,0.0041200000000000585,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL17860,lofexidine,CHEMBL17860,True,Too little data,0,0,0.0080999999999999996,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1789941,ruxolitinib,CHEMBL1789941,True,Too little data,0,1,0.032790000000000027,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1790041,ranitidine,CHEMBL1790041,False,Too little data,0,0,1.2749999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL184,acyclovir,CHEMBL184,False,Fell short,0,0,18.869999999999997,0.25641000000000003,0.028490000000000001,6,0.028490000000000001,0.25641000000000003,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL184412,dronedarone,CHEMBL1493396,False,Too little data,0,0,0.0010394999999999753,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL1873475,ibrutinib,CHEMBL1873475,True,Too little data,0,0,0.0086400000000000088,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL189,milrinone,CHEMBL189,False,Fell short,0,0,0.28499999999999998,0.25641000000000003,0.085470099999999993,10,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL189963,palbociclib,CHEMBL189963,False,Too little data,0,0,0.019698000000000004,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL190044,trimebutine,CHEMBL190044,False,Too little data,0,0,0.011990420051822565,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1908360,everolimus,CHEMBL1908360,False,Too little data,0,0,0.016551522614848362,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL191,losartan,CHEMBL1200692,True,Too little data,0,0,0.0103,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL192,sildenafil,CHEMBL192,True,Fell short,0,0,0.062695999999999988,0.041152300000000003,0.0094966800000000004,5,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL193240,roflumilast,CHEMBL193240,True,Too little data,0,0,0.00065999999999999664,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL1946170,regorafenib,CHEMBL1336,True,Too little data,0,0,0.037000000000000005,,,0,0.12,0.37,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL1963681,avanafil,CHEMBL1963681,False,Fell short,0,0,0.047545251673692043,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2,prazosin,CHEMBL2,False,Too little data,0,0,0.0025500000000000002,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL20,acetazolamide,CHEMBL20,True,Fell short,0,0,2.9119999999999999,1.11111,0.37036999999999998,7,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL2010601,ivacaftor,CHEMBL2010601,False,Fell short,0,0,0.052300000000000006,0.028490000000000001,0.0094966800000000004,5,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL2028019,cariprazine,CHEMBL2028019,False,Too little data,0,1,0.0013439999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2028663,dabrafenib,CHEMBL2028663,True,Too little data,1,1,0.014580000000000013,,,0,0.12,0.37,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL205596,cholic acid,CHEMBL1568698,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL2103873,macitentan,CHEMBL2103873,True,Too little data,0,0,,,,0,0.37036999999999998,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL2103875,trametinib,CHEMBL2103875,True,Too little data,0,0,0.00054600000000000048,,,0,0.15625,0.625,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL2104993,vortioxetine,CHEMBL2104993,False,Too little data,0,0,0.0022000000000000001,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL2105689,luliconazole,CHEMBL2105689,False,Too little data,0,0,0.00020800000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2105717,cabozantinib,CHEMBL2105717,True,Too little data,0,0,0.0047699999999999548,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL2105759,baricitinib,CHEMBL2105759,True,Fell short,0,0,0.13261600000000001,0.0390625,0.0097656199999999992,6,0.15625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,True,Too little data,0,1,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL2107834,riociguat,CHEMBL2107834,False,Too little data,0,0,0.0141,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2111101,pimavanserin,CHEMBL2111101,True,Too little data,0,1,0.011664099999999995,,,0,0.37036999999999998,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL2141296,ixazomib,CHEMBL2141296,False,Too little data,0,0,0.00181,,,0,0.041152300000000003,0.37036999999999998,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL2146883,cobimetinib,CHEMBL2146883,True,Too little data,0,0,0.025500000000000002,,,0,0.37036999999999998,1.11111,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL2178422,rimegepant,CHEMBL2178422,False,Too little data,0,0,0.070112820282583851,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL22,trimethoprim,CHEMBL22,False,Fell short,0,0,5.5872999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2216870,idelalisib,CHEMBL2216870,True,Fell short,0,0,0.49350000000000005,0.37,0.12,13,0.37,1.1100000000000001,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL223228,efavirenz,CHEMBL223228,True,Fell short,0,0,0.066000000000000003,0.041152300000000003,0.0094966800000000004,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL227875,pretomanid,CHEMBL227875,False,Fell short,0,0,0.85407999999999973,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL231779,apixaban,CHEMBL231779,False,Fell short,0,0,0.09529,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2325741,capivasertib,CHEMBL2325741,False,Too little data,0,0,2.4960000000000004,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL2396661,alpelisib,CHEMBL2396661,True,Fell short,0,0,0.61599999999999999,0.15625,0.0390625,9,0.15625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL24,atenolol,CHEMBL13,True,Fell short,0,0,3.5719999999999996,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL24828,vandetanib,CHEMBL24828,True,Too little data,0,0,0.056999999999999995,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL254316,raltegravir,CHEMBL254316,True,Fell short,0,0,1.5640000000000001,1.11111,0.37036999999999998,7,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL255863,nilotinib,CHEMBL255863,True,Too little data,0,1,0.027199999999999905,,,0,0.15625,0.625,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL259209,milnacipran,CHEMBL257990,True,Fell short,0,0,0.76995000000000002,0.37036999999999998,0.123457,4,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL264374,bezafibrate,CHEMBL149930,True,Fell short,0,0,0.83000000000000007,0.769231,0.041152300000000003,4,0.041152300000000003,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL270190,alvimopan,CHEMBL270190,False,Too little data,0,0,0.0048000000000000004,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL288441,bosutinib,CHEMBL288441,True,Too little data,0,1,0.0144,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL29,penicillin g,CHEMBL174,False,Fell short,0,0,392,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL290916,edaravone,CHEMBL290916,True,Fell short,0,0,5.3399999999999999,0.625,0.15625,10,0.15625,0.625,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL294199,capsaicin,CHEMBL294199,True,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,need verified peak
+CHEMBL298734,lonafarnib,CHEMBL298734,False,Too little data,0,0,0.027999999999999997,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL3,nicotine,CHEMBL3,False,Fell short,0,0,0.052249999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL30,cimetidine,CHEMBL30,True,Fell short,0,0,3.6450000000000005,1.11111,0.37036999999999998,12,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL301265,pramipexole,CHEMBL301265,False,Too little data,0,1,0.020400000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL3039502,duvelisib,CHEMBL3039502,True,Fell short,0,0,0.10946999999999986,0.0390625,0.0097656300000000008,7,0.15625,0.625,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL308954,etravirine,CHEMBL308954,True,Too little data,0,0,0.0016999999999999034,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL31,gatifloxacin,CHEMBL15511,False,Fell short,0,0,9.6000000000000014,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL3137309,venetoclax,CHEMBL3137309,True,Too little data,0,0,0.0024199999999998624,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,no pair under peak
+CHEMBL3137320,talazoparib,CHEMBL3137320,False,Too little data,0,0,0.011180000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL314854,fingolimod,CHEMBL314854,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL32,moxifloxacin,CHEMBL15511,False,Fell short,0,0,6.7871999999999995,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL325041,bortezomib,CHEMBL325041,False,Too little data,0,0,0.054688999999999995,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL3348923,tovorafenib,CHEMBL3348923,True,Fell short,0,0,0.34000000000000002,0.25641000000000003,0.123457,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL3353410,osimertinib,CHEMBL3353410,True,Too little data,0,0,0.0012600000000000011,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL33986,butorphanol,CHEMBL33986,True,Too little data,0,0,0.0010400000000000008,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL3402762,tepotinib,CHEMBL3402762,False,Fell short,0,0,0.052400000000000002,0.028490000000000001,0.0094966800000000004,8,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL344159,tolvaptan,CHEMBL344159,False,Too little data,0,0,0.014159999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL35,furosemide,CHEMBL35,True,Fell short,0,0,0.51584999999999903,0.37036999999999998,0.123457,8,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL354541,lomitapide,CHEMBL354541,True,Too little data,0,1,5.2400000000000745e-05,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL3707348,acalabrutinib,CHEMBL3707348,True,Too little data,0,0,0.03125,,,0,0.15625,0.625,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL396778,safinamide,CHEMBL295467,False,Fell short,0,0,0.16845499737058831,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL406,indapamide,CHEMBL406,False,Fell short,0,0,0.12887999999999999,0.028490000000000001,0.0094966800000000004,9,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL406393,deoxycholic acid,CHEMBL1568698,False,Too little data,0,0,0.052000000000000005,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL408513,belinostat,CHEMBL408513,True,Fell short,0,0,8.0396419035652649,1.1100000000000001,0.37,12,0.37,1.1100000000000001,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL409,bicalutamide,CHEMBL409,True,Too little data,0,0,0.078799999999999995,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL416,methoxsalen,CHEMBL1475,False,Fell short,0,0,0.6160500000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL416956,mefloquine,CHEMBL416956,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL42,clozapine,CHEMBL42,True,Fell short,0,0,0.052499999999999998,0.041152300000000003,0.0094966800000000004,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL42710,eugenol,CHEMBL42710,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL427216,gliclazide,CHEMBL427216,True,Fell short,0,0,0.70999999999999996,0.37036999999999998,0.123457,11,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL429,labetalol,CHEMBL429,False,Fell short,0,0,0.34799999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL43452,pomalidomide,CHEMBL43452,True,Fell short,0,0,90.640000000000001,1.11111,0.37036999999999998,4,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL439849,vilazodone,CHEMBL439849,False,Too little data,0,0,0.0069999999999999993,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL45,melatonin,CHEMBL128,False,Too little data,0,0,0.0029352999999999996,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL452,clonazepam,CHEMBL12,True,Too little data,0,0,0.0044999999999999997,,,0,0.37036999999999998,1.11111,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL456,ethacrynic acid,CHEMBL456,False,Fell short,0,0,3.3000000000000003,0.769231,0.25641000000000003,9,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL459,methyldopa,CHEMBL459,False,Fell short,0,0,19.907999999999998,1.11111,0.123457,7,0.123457,1.11111,True,False,clear,False,clear,False,False,False,True,False,covered
+CHEMBL460,molindone,CHEMBL460,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL467,hydroxyurea,CHEMBL467,False,Fell short,0,0,337.56,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,clear,False,clear,False,False,False,True,False,covered
+CHEMBL468,thalidomide,CHEMBL43452,False,Fell short,0,0,4.9050000000000002,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL472,glyburide,CHEMBL472,False,Too little data,0,0,0.0040500000000000006,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL473417,vismodegib,CHEMBL473417,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,clear,,,,False,False,False,False,need verified peak
+CHEMBL477,adenosine,CHEMBL1090,True,Too little data,0,1,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL477772,pazopanib,CHEMBL477772,True,Fell short,0,0,1.329,1.11111,0.37036999999999998,12,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL479,thioridazine,CHEMBL1088,True,Fell short,0,0,0.29999999999999999,0.123457,0.041152300000000003,6,0.123457,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL49,buspirone,CHEMBL49,False,Too little data,0,0,0.007980000000000001,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL490,paroxetine,CHEMBL490,True,Too little data,0,0,0.014999999999999999,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL498847,secnidazole,CHEMBL1449676,False,Too little data,0,0,232.90474827602961,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL500,pindolol,CHEMBL128,True,Too little data,0,0,0.074479999999999991,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL502,donepezil,CHEMBL502,False,Too little data,0,0,0.0052000000000000006,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL502835,nintedanib,CHEMBL502835,True,Too little data,0,0,0.00048400000000000065,,,0,0.37036999999999998,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL505,chlorpheniramine,CHEMBL1004,False,Too little data,0,0,0.012767999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL507361,mirdametinib,CHEMBL121626,True,Too little data,0,0,,,,0,0.37036999999999998,1.1100000000000001,False,False,warning,,,,False,False,False,False,need verified peak
+CHEMBL511,pyrilamine,CHEMBL1241,False,Too little data,0,0,,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL514800,apremilast,CHEMBL514800,False,Fell short,0,0,0.37119999999999997,0.25641000000000003,0.085470099999999993,9,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL515,chlorambucil,CHEMBL515,True,Too little data,0,0,0.0229,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL515408,maribavir,CHEMBL515408,False,Too little data,0,1,0.91400000000000003,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL518924,mavorixafor,CHEMBL518924,True,Fell short,0,0,0.66149999999999987,0.37036999999999998,0.123457,4,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL521686,olaparib,CHEMBL521686,True,Fell short,0,0,2.3140000000000001,1.11111,0.37036999999999998,12,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL53,apomorphine,CHEMBL53,False,Too little data,0,0,0.0016384366770409388,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL532,erythromycin,CHEMBL1200688,False,Fell short,0,0,8.5,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL533,ibutilide,CHEMBL533,True,Fell short,0,0,0.14399999999999999,0.123457,0.041152300000000003,8,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL534,ketotifen,CHEMBL534,False,Too little data,0,0,0.00016101999999999997,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL535,sunitinib,CHEMBL13485,True,Too little data,0,0,0.0062500000000000003,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL539697,dabigatran etexilate,CHEMBL539697,False,Too little data,0,0,0.26400000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL54,haloperidol,CHEMBL54,False,Too little data,0,0,0.0035999999999999999,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL549,citalopram,CHEMBL1508,False,Fell short,0,0,0.32000000000000006,0.25641000000000003,0.085470099999999993,10,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL550,pilocarpine,CHEMBL550,True,Fell short,0,0,0.19699999999999998,0.123457,0.041152300000000003,7,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL550348,deferasirox,CHEMBL550348,False,Fell short,0,0,0.69700000000000006,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL553,erlotinib,CHEMBL285063,True,Fell short,0,0,0.14499999999999999,0.0390625,0.0097656199999999992,11,0.15625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL554,lapatinib,CHEMBL554,True,Fell short,0,0,0.041799999999999997,0.0390625,0.0097656199999999992,11,0.15625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL571,ketoprofen,CHEMBL1021,True,Fell short,0,0,0.84000000000000008,0.769231,0.25641000000000003,6,0.25641000000000003,0.769231,True,False,clear,False,clear,False,True,False,False,False,covered
+CHEMBL571546,tirbanibulin,CHEMBL571546,True,Too little data,0,1,9.3599999999999998e-05,,,0,0.37036999999999998,1.11111,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL573,niacin,CHEMBL1140,False,Fell short,0,0,98.280000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL576982,quizartinib,CHEMBL576982,True,Too little data,0,1,0.00249,,,0,0.37,1.1100000000000001,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL578,enalapril,CHEMBL1165,True,Fell short,0,0,0.18000000000000002,0.123457,0.041152300000000003,11,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL58,mitoxantrone,CHEMBL41286,False,Fell short,0,0,0.15739740820734338,0.15618599999999999,0.040000000000000001,7,0.16,0.63,False,False,warning,False,warning,False,False,True,True,False,covered
+CHEMBL580,lorazepam,CHEMBL12,False,Too little data,1,0,0.0089999999999999993,,,0,0.041152300000000003,1.11111,False,False,warning,,,,False,False,False,False,no pair under peak
+CHEMBL58323,lacosamide,CHEMBL58323,False,Too little data,0,0,7.6748515769203101,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL59,dopamine,CHEMBL59,True,Fell short,0,0,0.076950000000000005,0.041152300000000003,0.0094966800000000004,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL592445,gedatolisib,CHEMBL592445,False,Fell short,0,0,0.44499373923042063,0.15625,0.0390625,8,0.15625,0.625,False,False,warning,False,warning,False,False,True,True,False,covered
+CHEMBL595,pioglitazone,CHEMBL146624,False,Fell short,0,0,0.029500000000000002,0.028490000000000001,0.0094966800000000004,8,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL597,phentolamine,CHEMBL597,True,Too little data,0,0,0.039559999999999998,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL6,indomethacin,CHEMBL6,False,Too little data,0,0,0.22769999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL601,aminolevulinic acid,CHEMBL601,True,Fell short,0,0,31.239999999999998,0.37036999999999998,0.123457,14,0.123457,0.37036999999999998,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL601719,crizotinib,CHEMBL601719,True,Fell short,0,0,0.079920000000000005,0.041152300000000003,0.0094966800000000004,4,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL603,zafirlukast,CHEMBL603,False,Too little data,0,0,0.0092900000000000014,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL608533,midostaurin,CHEMBL608533,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,warning,,,,False,False,False,False,need verified peak
+CHEMBL61,podofilox,CHEMBL61,True,Too little data,0,1,,,,0,0.37036999999999998,1.11111,False,False,warning,,,,False,False,False,False,need verified peak
+CHEMBL615,penicillin v,CHEMBL174,True,Fell short,0,0,3.2534617975091038,1.11111,0.37036999999999998,6,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL621,trazodone,CHEMBL621,False,Fell short,0,0,0.35420000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL622,etodolac,CHEMBL1716091,True,Fell short,0,0,1.28,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL623,nefazodone,CHEMBL623,False,Fell short,0,0,0.57935999999999976,0.25641000000000003,0.085470099999999993,5,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL626,naftifine,CHEMBL626,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL628,pentoxifylline,CHEMBL1079905,True,Fell short,0,0,2.02,1.11111,0.37036999999999998,10,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL637,venlafaxine,CHEMBL1118,False,Fell short,0,0,0.40515000000000001,0.25641000000000003,0.085470099999999993,8,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL638,voriconazole,CHEMBL638,False,Fell short,0,0,4.032,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL64,isoniazid,CHEMBL64,False,Fell short,0,0,30.263999999999999,0.769231,0.25641000000000003,6,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL640,procainamide,CHEMBL1097,True,Fell short,0,0,30.239999999999998,1.11111,0.37036999999999998,9,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL645,bisoprolol,CHEMBL645,True,Fell short,0,0,0.1421,0.123457,0.041152300000000003,8,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL654,mirtazapine,CHEMBL654,False,Fell short,0,0,0.059249999999999997,0.028490000000000001,0.0094966800000000004,9,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL660,amantadine,CHEMBL660,False,Fell short,0,0,1.0923,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL668,protriptyline,CHEMBL668,True,Fell short,0,0,0.088000000000000009,0.085470099999999993,0.041152300000000003,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL669,cyclobenzaprine,CHEMBL669,True,Too little data,0,0,0.010500000000000001,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL679,epinephrine,CHEMBL679,False,Too little data,0,0,0.0019524999999999998,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL685,mebendazole,CHEMBL1454946,True,Too little data,0,0,0.0065000000000000006,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL698,tetracaine,CHEMBL1374379,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL707,doxazosin,CHEMBL611,True,Too little data,0,0,0.002068000000000003,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL70927,deferiprone,CHEMBL70927,False,Fell short,0,0,129.42000000000002,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL726,fluphenazine,CHEMBL1206,False,Too little data,0,0,1.8625000000000002e-05,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL727,thioguanine,CHEMBL727,True,Too little data,0,0,,,,0,0.37036999999999998,0.769231,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL741,lamotrigine,CHEMBL741,False,Fell short,0,0,7.6500000000000004,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL750,zonisamide,CHEMBL750,True,Fell short,0,0,55.440000000000005,0.769231,0.25641000000000003,8,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL760,anagrelide,CHEMBL760,False,Too little data,0,0,0.0065279999999999982,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL761,naphazoline,CHEMBL761,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL768,esmolol,CHEMBL13,False,Fell short,0,0,3.0465,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL779,tadalafil,CHEMBL779,False,Fell short,0,0,0.080000000000000071,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL783,nateglinide,CHEMBL783,True,Fell short,0,0,0.31087266758865767,0.25641000000000003,0.123457,3,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL79,lidocaine,CHEMBL79,False,Fell short,0,0,4.5,0.769231,0.25641000000000003,7,0.25641000000000003,0.769231,True,False,clear,False,clear,False,False,False,True,False,covered
+CHEMBL799,cilostazol,CHEMBL799,False,Fell short,0,0,0.11340000000000001,0.085470099999999993,0.028490000000000001,9,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL8,ciprofloxacin,CHEMBL15511,False,Fell short,0,0,3.948,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL802,minoxidil,CHEMBL802,False,Fell short,0,0,0.14937999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL803,cytarabine,CHEMBL1201129,True,Fell short,0,0,1.7716000000000001,1.11111,0.37036999999999998,12,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL806,flutamide,CHEMBL806,True,Fell short,0,0,0.54300000000000004,0.37036999999999998,0.123457,5,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL81,raloxifene,CHEMBL81,False,Too little data,0,0,6.2000000000000003e-05,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL810,temozolomide,CHEMBL810,True,Fell short,0,0,5.4000000000000004,1.11111,0.37036999999999998,5,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL814,fluvoxamine,CHEMBL814,False,Fell short,0,0,0.049000000000000002,0.028490000000000001,0.0094966800000000004,6,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL822,terbinafine,CHEMBL1070,False,Too little data,0,0,0.00023499999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL83,tamoxifen,CHEMBL489,False,Too little data,0,0,0.0017000000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL830,eflornithine,CHEMBL830,False,Fell short,0,0,88,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL836,tamsulosin,CHEMBL1197051,False,Too little data,0,0,0.0017000000000000001,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL83668,tolnaftate,CHEMBL83668,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL838,benazepril,CHEMBL838,False,Too little data,0,0,0.015179999999999989,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL841,loperamide,CHEMBL1201294,True,Too little data,0,0,0.00024000000000000001,,,0,0.041152300000000003,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL848,lenalidomide,CHEMBL848,True,Fell short,0,0,2.0815199999999998,0.625,0.15625,6,0.15625,0.625,True,False,clear,False,clear,False,True,False,False,False,covered
+CHEMBL849,triclosan,CHEMBL1072,False,Too little data,0,0,,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL85,risperidone,CHEMBL85,False,Fell short,0,0,0.19800000000000001,0.085470099999999993,0.028490000000000001,7,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL86,metoclopramide,CHEMBL86,True,Too little data,0,0,0.091700000000000004,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL86304,moclobemide,CHEMBL86304,False,Fell short,0,0,2.9950000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL866,mycophenolic acid,CHEMBL1456,False,Fell short,0,0,1.6299999999999999,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL878,metolazone,CHEMBL878,False,Too little data,0,0,0.0106,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL88,cyclophosphamide anhydrous,CHEMBL88,True,Fell short,0,0,124.41,0.625,0.15625,11,0.15625,0.625,True,False,clear,False,clear,False,True,False,False,False,covered
+CHEMBL880,famciclovir,CHEMBL1540,True,Fell short,0,0,11.904,0.769231,0.37036999999999998,6,0.37036999999999998,0.769231,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL885,emtricitabine,CHEMBL141,False,Fell short,0,0,6.9888000000000003,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL887,rasagiline,CHEMBL513389,False,Too little data,0,0,0.0076440000000000006,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL888,gemcitabine,CHEMBL1201129,True,Fell short,0,0,20,1.11111,0.37036999999999998,11,0.37036999999999998,1.11111,True,False,warning,False,warning,False,True,False,False,False,covered
+CHEMBL893,dicloxacillin,CHEMBL893,False,Fell short,0,0,1.6086000000000011,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL894,bupropion,CHEMBL894,False,Fell short,0,0,0.10900000000000001,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL895,nalbuphine,CHEMBL895,False,Fell short,0,0,0.040565114001958315,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL897,probenecid,CHEMBL897,False,Fell short,0,0,35.050000000000004,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL90,histamine,CHEMBL90,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL900,orphenadrine,CHEMBL107400,False,Too little data,0,0,0.0098500000000000011,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL902,famotidine,CHEMBL902,True,Fell short,0,0,0.49218999999999996,0.37036999999999998,0.123457,6,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL905,rizatriptan,CHEMBL905,True,Fell short,0,0,0.079635999999999998,0.041152300000000003,0.0094966800000000004,4,0.37036999999999998,1.11111,False,False,unknown,False,unknown,False,False,True,False,True,covered
+CHEMBL911,zolpidem,CHEMBL911,False,Fell short,0,0,0.062249999999999993,0.028490000000000001,0.0094966800000000004,6,0.25641000000000003,1.11111,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL91397,rupatadine,CHEMBL91397,False,Too little data,0,0,0.00011106623586429726,,,0,0.25641000000000003,0.769231,False,False,unknown,,,,False,False,False,False,no pair under peak
+CHEMBL914,fexofenadine,CHEMBL914,False,Fell short,0,0,0.20356000000000002,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL916,tirofiban,CHEMBL916,True,Too little data,0,0,,,,0,0.37036999999999998,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,True,Fell short,0,0,0.1784,0.15625,0.0390625,11,0.15625,0.625,False,False,warning,False,warning,False,False,True,False,True,covered
+CHEMBL932,dipyridamole,CHEMBL932,False,Fell short,0,0,0.029999999999999999,0.028490000000000001,0.0094966800000000004,7,0.25641000000000003,0.769231,False,False,unknown,False,unknown,False,False,True,True,False,covered
+CHEMBL939,gefitinib,CHEMBL31965,True,Fell short,0,0,0.18809999999999999,0.15625,0.0390625,10,0.15625,0.625,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL940,gabapentin,CHEMBL940,False,Fell short,0,0,31.039999999999999,0.769231,0.25641000000000003,8,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL941,imatinib,CHEMBL1908391,True,Fell short,0,0,0.37478981382062798,0.25641000000000003,0.028490000000000001,8,0.25641000000000003,0.769231,False,False,clear,False,clear,False,False,True,False,True,covered
+CHEMBL945,amiloride,CHEMBL945,False,Fell short,0,0,77.748000000000005,0.769231,0.25641000000000003,8,0.25641000000000003,0.769231,True,False,unknown,False,unknown,False,False,False,True,False,covered
+CHEMBL957,bosentan,CHEMBL957,True,Fell short,0,0,0.14999999999999999,0.123457,0.041152300000000003,9,0.37036999999999998,1.11111,False,False,unknown,False,clear,False,False,True,False,True,covered
+CHEMBL959,rimantadine,CHEMBL660,True,Fell short,0,0,1.2779999999999998,1.11111,0.37036999999999998,11,0.37036999999999998,1.11111,True,False,unknown,False,unknown,False,True,False,False,False,covered
+CHEMBL960,leflunomide,CHEMBL960,True,Too little data,0,0,,,,0,0.25641000000000003,1.11111,False,False,unknown,,,,False,False,False,False,need verified peak
+CHEMBL967,temazepam,CHEMBL12,False,Fell short,0,0,0.1152,,,0,,,,,,,,,False,False,False,False,no repeated common pair
+CHEMBL98,vorinostat,CHEMBL98,True,Fell short,0,0,0.9192999999999999,0.63,0.16,11,0.37,1.1100000000000001,False,False,unknown,False,clear,False,False,True,False,True,covered
