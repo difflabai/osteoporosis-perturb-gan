@@ -6,6 +6,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**Did rosiglitazone prevent fractures?** We found no clear protection. We recovered fracture counts for 2,947 people in two Alzheimer’s trials. The share with fractures was higher on the larger dose in both studies, though the differences were uncertain. [Compare both trials](matched_trials/README.md)
+
 **Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](reported_peaks/README.md)
 
 **Two of the 160 misses need a second look.** We checked the chemicals that reached blood instead. Both fell short too. [Check the drug forms](active_forms/README.md)
