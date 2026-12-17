@@ -8,9 +8,9 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
-**Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](#study-peaks)
+**Did rosiglitazone prevent fractures?** We found no clear protection. We recovered fracture counts for 2,947 people in two Alzheimer’s trials. The share with fractures was higher on the larger dose in both studies, though the differences were uncertain. [Compare both trials](#matched-trials)
 
-**Two of the 160 misses need a second look.** We checked the chemicals that reached blood instead. Both fell short too. [Check the drug forms](#active-forms)
+**Three more drugs fell short in a limited check.** We matched old lab tests to blood levels in individual studies. The strongest new comparison was for acalabrutinib. [See the study check](#study-peaks) · [Check the drug forms](#active-forms)
 
 **Mitoxantrone looked promising until we checked cell health.** As the bone signal fell, so did a measure of cell energy. We can’t tell if the drug helped bone cells. [See the other lab tests](#other-screens) · [Why we’d set bortezomib aside](#growth-records)
 
