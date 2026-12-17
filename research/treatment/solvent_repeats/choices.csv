@@ -1,0 +1,481 @@
+method,rank,key,shared,matched,difference
+Mean,1,CHEMBL1017,False,True,0
+Mean,2,CHEMBL107,True,True,1
+Mean,3,CHEMBL1087,False,True,0
+Mean,4,CHEMBL1098,False,True,0
+Mean,5,CHEMBL1113,False,True,0
+Mean,6,CHEMBL113,False,True,0
+Mean,7,CHEMBL1140,False,True,0
+Mean,8,CHEMBL118,False,True,0
+Mean,9,CHEMBL1200438,False,True,0
+Mean,10,CHEMBL1201112,False,True,0
+First,1,CHEMBL608533,True,True,0.66666666666666663
+First,2,CHEMBL107,True,True,1
+First,3,CHEMBL1265,True,True,1
+First,4,CHEMBL571546,True,True,1
+First,5,CHEMBL535,True,True,1
+First,6,CHEMBL2396661,True,True,0.33333333333333331
+First,7,CHEMBL3039502,True,True,0.33333333333333331
+First,8,CHEMBL601719,True,True,0.16666666666666666
+First,9,CHEMBL3353410,True,True,0
+First,10,CHEMBL2216870,True,True,0.1111111111111111
+First and level,1,CHEMBL608533,True,True,0.66666666666666663
+First and level,2,CHEMBL107,True,True,1
+First and level,3,CHEMBL1265,True,True,1
+First and level,4,CHEMBL571546,True,True,1
+First and level,5,CHEMBL535,True,True,1
+First and level,6,CHEMBL2396661,True,True,0.33333333333333331
+First and level,7,CHEMBL3039502,True,True,0.33333333333333331
+First and level,8,CHEMBL3353410,True,True,0
+First and level,9,CHEMBL601719,True,True,0.16666666666666666
+First and level,10,CHEMBL2216870,True,True,0.1111111111111111
+Reference,1,CHEMBL535,True,True,1
+Reference,2,CHEMBL507361,False,True,0
+Reference,3,CHEMBL3353410,True,True,0
+Reference,4,CHEMBL2396661,True,True,0.33333333333333331
+Reference,5,CHEMBL3039502,True,True,0.33333333333333331
+Reference,6,CHEMBL601719,True,True,0.16666666666666666
+Reference,7,CHEMBL608533,True,True,0.66666666666666663
+Reference,8,CHEMBL107,True,True,1
+Reference,9,CHEMBL2103875,False,True,0
+Reference,10,CHEMBL2146883,False,True,0
+Measured only,1,CHEMBL608533,True,True,0.66666666666666663
+Measured only,2,CHEMBL107,True,True,1
+Measured only,3,CHEMBL1265,True,True,1
+Measured only,4,CHEMBL535,True,True,1
+Measured only,5,CHEMBL571546,True,True,1
+Measured only,6,CHEMBL2396661,True,True,0.33333333333333331
+Measured only,7,CHEMBL3039502,True,True,0.33333333333333331
+Measured only,8,CHEMBL3353410,True,True,0
+Measured only,9,CHEMBL601719,True,True,0.16666666666666666
+Measured only,10,CHEMBL507361,False,True,0
+Level bin,1,CHEMBL1017,False,True,0
+Level bin,2,CHEMBL107,True,True,1
+Level bin,3,CHEMBL1087,False,True,0
+Level bin,4,CHEMBL1098,False,True,0
+Level bin,5,CHEMBL1113,False,True,0
+Level bin,6,CHEMBL113,False,True,0
+Level bin,7,CHEMBL1140,False,True,0
+Level bin,8,CHEMBL118,False,True,0
+Level bin,9,CHEMBL1200438,False,True,0
+Level bin,10,CHEMBL1201112,False,True,0
+Controls and level,1,CHEMBL608533,True,True,0.66666666666666663
+Controls and level,2,CHEMBL107,True,True,1
+Controls and level,3,CHEMBL1265,True,True,1
+Controls and level,4,CHEMBL535,True,True,1
+Controls and level,5,CHEMBL571546,True,True,1
+Controls and level,6,CHEMBL2396661,True,True,0.33333333333333331
+Controls and level,7,CHEMBL3039502,True,True,0.33333333333333331
+Controls and level,8,CHEMBL601719,True,True,0.16666666666666666
+Controls and level,9,CHEMBL3353410,True,True,0
+Controls and level,10,CHEMBL2216870,True,True,0.1111111111111111
+Generated and level,1,CHEMBL608533,True,True,0.66666666666666663
+Generated and level,2,CHEMBL107,True,True,1
+Generated and level,3,CHEMBL1265,True,True,1
+Generated and level,4,CHEMBL571546,True,True,1
+Generated and level,5,CHEMBL535,True,True,1
+Generated and level,6,CHEMBL2396661,True,True,0.33333333333333331
+Generated and level,7,CHEMBL3039502,True,True,0.33333333333333331
+Generated and level,8,CHEMBL3353410,True,True,0
+Generated and level,9,CHEMBL601719,True,True,0.16666666666666666
+Generated and level,10,CHEMBL2216870,True,True,0.1111111111111111
+Profile 0.1,1,CHEMBL107,True,True,1
+Profile 0.1,2,CHEMBL601719,True,True,0.16666666666666666
+Profile 0.1,3,CHEMBL535,True,True,1
+Profile 0.1,4,CHEMBL571546,True,True,1
+Profile 0.1,5,CHEMBL608533,True,True,0.66666666666666663
+Profile 0.1,6,CHEMBL3039502,True,True,0.33333333333333331
+Profile 0.1,7,CHEMBL507361,False,True,0
+Profile 0.1,8,CHEMBL2146883,False,True,0
+Profile 0.1,9,CHEMBL2216870,True,True,0.1111111111111111
+Profile 0.1,10,CHEMBL3353410,True,True,0
+Profile 1,1,CHEMBL535,True,True,1
+Profile 1,2,CHEMBL507361,False,True,0
+Profile 1,3,CHEMBL107,True,True,1
+Profile 1,4,CHEMBL3353410,True,True,0
+Profile 1,5,CHEMBL601719,True,True,0.16666666666666666
+Profile 1,6,CHEMBL608533,True,True,0.66666666666666663
+Profile 1,7,CHEMBL3039502,True,True,0.33333333333333331
+Profile 1,8,CHEMBL2396661,True,True,0.33333333333333331
+Profile 1,9,CHEMBL2146883,False,True,0
+Profile 1,10,CHEMBL571546,True,True,1
+Profile 10,1,CHEMBL535,True,True,1
+Profile 10,2,CHEMBL507361,False,True,0
+Profile 10,3,CHEMBL3353410,True,True,0
+Profile 10,4,CHEMBL3039502,True,True,0.33333333333333331
+Profile 10,5,CHEMBL2396661,True,True,0.33333333333333331
+Profile 10,6,CHEMBL601719,True,True,0.16666666666666666
+Profile 10,7,CHEMBL608533,True,True,0.66666666666666663
+Profile 10,8,CHEMBL107,True,True,1
+Profile 10,9,CHEMBL2146883,False,True,0
+Profile 10,10,CHEMBL2103875,False,True,0
+Profile 100,1,CHEMBL535,True,True,1
+Profile 100,2,CHEMBL507361,False,True,0
+Profile 100,3,CHEMBL3353410,True,True,0
+Profile 100,4,CHEMBL2396661,True,True,0.33333333333333331
+Profile 100,5,CHEMBL3039502,True,True,0.33333333333333331
+Profile 100,6,CHEMBL601719,True,True,0.16666666666666666
+Profile 100,7,CHEMBL608533,True,True,0.66666666666666663
+Profile 100,8,CHEMBL107,True,True,1
+Profile 100,9,CHEMBL2103875,False,True,0
+Profile 100,10,CHEMBL2146883,False,True,0
+Profile 1000,1,CHEMBL535,True,True,1
+Profile 1000,2,CHEMBL507361,False,True,0
+Profile 1000,3,CHEMBL3353410,True,True,0
+Profile 1000,4,CHEMBL2396661,True,True,0.33333333333333331
+Profile 1000,5,CHEMBL3039502,True,True,0.33333333333333331
+Profile 1000,6,CHEMBL601719,True,True,0.16666666666666666
+Profile 1000,7,CHEMBL608533,True,True,0.66666666666666663
+Profile 1000,8,CHEMBL107,True,True,1
+Profile 1000,9,CHEMBL2103875,False,True,0
+Profile 1000,10,CHEMBL2146883,False,True,0
+Clipped,1,CHEMBL535,True,True,1
+Clipped,2,CHEMBL507361,False,True,0
+Clipped,3,CHEMBL3353410,True,True,0
+Clipped,4,CHEMBL3039502,True,True,0.33333333333333331
+Clipped,5,CHEMBL2396661,True,True,0.33333333333333331
+Clipped,6,CHEMBL601719,True,True,0.16666666666666666
+Clipped,7,CHEMBL608533,True,True,0.66666666666666663
+Clipped,8,CHEMBL107,True,True,1
+Clipped,9,CHEMBL2103875,False,True,0
+Clipped,10,CHEMBL2146883,False,True,0
+Signed,1,CHEMBL535,True,True,1
+Signed,2,CHEMBL507361,False,True,0
+Signed,3,CHEMBL3353410,True,True,0
+Signed,4,CHEMBL2396661,True,True,0.33333333333333331
+Signed,5,CHEMBL3039502,True,True,0.33333333333333331
+Signed,6,CHEMBL601719,True,True,0.16666666666666666
+Signed,7,CHEMBL107,True,True,1
+Signed,8,CHEMBL608533,True,True,0.66666666666666663
+Signed,9,CHEMBL2103875,False,True,0
+Signed,10,CHEMBL2146883,False,True,0
+Magnitude,1,CHEMBL535,True,True,1
+Magnitude,2,CHEMBL507361,False,True,0
+Magnitude,3,CHEMBL3353410,True,True,0
+Magnitude,4,CHEMBL107,True,True,1
+Magnitude,5,CHEMBL3039502,True,True,0.33333333333333331
+Magnitude,6,CHEMBL2146883,False,True,0
+Magnitude,7,CHEMBL571546,True,True,1
+Magnitude,8,CHEMBL601719,True,True,0.16666666666666666
+Magnitude,9,CHEMBL2103875,False,True,0
+Magnitude,10,CHEMBL1614701,False,True,0
+Equal,1,CHEMBL535,True,True,1
+Equal,2,CHEMBL608533,True,True,0.66666666666666663
+Equal,3,CHEMBL107,True,True,1
+Equal,4,CHEMBL3353410,True,True,0
+Equal,5,CHEMBL507361,False,True,0
+Equal,6,CHEMBL571546,True,True,1
+Equal,7,CHEMBL3039502,True,True,0.33333333333333331
+Equal,8,CHEMBL2396661,True,True,0.33333333333333331
+Equal,9,CHEMBL601719,True,True,0.16666666666666666
+Equal,10,CHEMBL1265,True,True,1
+Bridge regression,1,CHEMBL571546,True,True,1
+Bridge regression,2,CHEMBL107,True,True,1
+Bridge regression,3,CHEMBL535,True,True,1
+Bridge regression,4,CHEMBL608533,True,True,0.66666666666666663
+Bridge regression,5,CHEMBL3353410,True,True,0
+Bridge regression,6,CHEMBL507361,False,True,0
+Bridge regression,7,CHEMBL288441,False,True,0.5
+Bridge regression,8,CHEMBL601719,True,True,0.16666666666666666
+Bridge regression,9,CHEMBL3039502,True,True,0.33333333333333331
+Bridge regression,10,CHEMBL2216870,True,True,0.1111111111111111
+Bridge regression measured,1,CHEMBL107,True,True,1
+Bridge regression measured,2,CHEMBL535,True,True,1
+Bridge regression measured,3,CHEMBL571546,True,True,1
+Bridge regression measured,4,CHEMBL507361,False,True,0
+Bridge regression measured,5,CHEMBL3353410,True,True,0
+Bridge regression measured,6,CHEMBL608533,True,True,0.66666666666666663
+Bridge regression measured,7,CHEMBL288441,False,True,0.5
+Bridge regression measured,8,CHEMBL2146883,False,True,0
+Bridge regression measured,9,CHEMBL601719,True,True,0.16666666666666666
+Bridge regression measured,10,CHEMBL3039502,True,True,0.33333333333333331
+Initial / 22,1,CHEMBL3039502,True,True,0.33333333333333331
+Initial / 22,2,CHEMBL601719,True,True,0.16666666666666666
+Initial / 22,3,CHEMBL2396661,True,True,0.33333333333333331
+Initial / 22,4,CHEMBL2216870,True,True,0.1111111111111111
+Initial / 22,5,CHEMBL1614701,False,True,0
+Initial / 22,6,CHEMBL2146883,False,True,0
+Initial / 22,7,CHEMBL2103875,False,True,0
+Initial / 22,8,CHEMBL571546,True,True,1
+Initial / 22,9,CHEMBL107,True,True,1
+Initial / 22,10,CHEMBL727,False,True,0
+Example average / 22,1,CHEMBL608533,True,True,0.66666666666666663
+Example average / 22,2,CHEMBL535,True,True,1
+Example average / 22,3,CHEMBL107,True,True,1
+Example average / 22,4,CHEMBL571546,True,True,1
+Example average / 22,5,CHEMBL3353410,True,True,0
+Example average / 22,6,CHEMBL507361,False,True,0
+Example average / 22,7,CHEMBL1265,True,True,1
+Example average / 22,8,CHEMBL288441,False,True,0.5
+Example average / 22,9,CHEMBL1201129,False,True,0
+Example average / 22,10,CHEMBL1113,False,True,0
+Gaussian / 22,1,CHEMBL571546,True,True,1
+Gaussian / 22,2,CHEMBL107,True,True,1
+Gaussian / 22,3,CHEMBL608533,True,True,0.66666666666666663
+Gaussian / 22,4,CHEMBL535,True,True,1
+Gaussian / 22,5,CHEMBL3353410,True,True,0
+Gaussian / 22,6,CHEMBL507361,False,True,0
+Gaussian / 22,7,CHEMBL288441,False,True,0.5
+Gaussian / 22,8,CHEMBL1265,True,True,1
+Gaussian / 22,9,CHEMBL92,False,True,0
+Gaussian / 22,10,CHEMBL1201129,False,True,0
+Uniform / 22,1,CHEMBL507361,False,True,0
+Uniform / 22,2,CHEMBL535,True,True,1
+Uniform / 22,3,CHEMBL3353410,True,True,0
+Uniform / 22,4,CHEMBL107,True,True,1
+Uniform / 22,5,CHEMBL608533,True,True,0.66666666666666663
+Uniform / 22,6,CHEMBL571546,True,True,1
+Uniform / 22,7,CHEMBL288441,False,True,0.5
+Uniform / 22,8,CHEMBL1265,True,True,1
+Uniform / 22,9,CHEMBL1201129,False,True,0
+Uniform / 22,10,CHEMBL1113,False,True,0
+ParticleGAN 300 / 22,1,CHEMBL107,True,True,1
+ParticleGAN 300 / 22,2,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 300 / 22,3,CHEMBL535,True,True,1
+ParticleGAN 300 / 22,4,CHEMBL571546,True,True,1
+ParticleGAN 300 / 22,5,CHEMBL3353410,True,True,0
+ParticleGAN 300 / 22,6,CHEMBL507361,False,True,0
+ParticleGAN 300 / 22,7,CHEMBL288441,False,True,0.5
+ParticleGAN 300 / 22,8,CHEMBL1265,True,True,1
+ParticleGAN 300 / 22,9,CHEMBL1201129,False,True,0
+ParticleGAN 300 / 22,10,CHEMBL1113,False,True,0
+ParticleGAN 750 / 22,1,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 750 / 22,2,CHEMBL535,True,True,1
+ParticleGAN 750 / 22,3,CHEMBL107,True,True,1
+ParticleGAN 750 / 22,4,CHEMBL571546,True,True,1
+ParticleGAN 750 / 22,5,CHEMBL3353410,True,True,0
+ParticleGAN 750 / 22,6,CHEMBL507361,False,True,0
+ParticleGAN 750 / 22,7,CHEMBL1265,True,True,1
+ParticleGAN 750 / 22,8,CHEMBL288441,False,True,0.5
+ParticleGAN 750 / 22,9,CHEMBL1201129,False,True,0
+ParticleGAN 750 / 22,10,CHEMBL1113,False,True,0
+ParticleGAN 1200 / 22,1,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 1200 / 22,2,CHEMBL535,True,True,1
+ParticleGAN 1200 / 22,3,CHEMBL107,True,True,1
+ParticleGAN 1200 / 22,4,CHEMBL571546,True,True,1
+ParticleGAN 1200 / 22,5,CHEMBL3353410,True,True,0
+ParticleGAN 1200 / 22,6,CHEMBL507361,False,True,0
+ParticleGAN 1200 / 22,7,CHEMBL1265,True,True,1
+ParticleGAN 1200 / 22,8,CHEMBL288441,False,True,0.5
+ParticleGAN 1200 / 22,9,CHEMBL1201129,False,True,0
+ParticleGAN 1200 / 22,10,CHEMBL1113,False,True,0
+ParticleGAN measured / 22,1,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN measured / 22,2,CHEMBL107,True,True,1
+ParticleGAN measured / 22,3,CHEMBL535,True,True,1
+ParticleGAN measured / 22,4,CHEMBL571546,True,True,1
+ParticleGAN measured / 22,5,CHEMBL3353410,True,True,0
+ParticleGAN measured / 22,6,CHEMBL1265,True,True,1
+ParticleGAN measured / 22,7,CHEMBL507361,False,True,0
+ParticleGAN measured / 22,8,CHEMBL288441,False,True,0.5
+ParticleGAN measured / 22,9,CHEMBL1201129,False,True,0
+ParticleGAN measured / 22,10,CHEMBL1113,False,True,0
+Initial / 251,1,CHEMBL535,True,True,1
+Initial / 251,2,CHEMBL107,True,True,1
+Initial / 251,3,CHEMBL608533,True,True,0.66666666666666663
+Initial / 251,4,CHEMBL571546,True,True,1
+Initial / 251,5,CHEMBL3353410,True,True,0
+Initial / 251,6,CHEMBL507361,False,True,0
+Initial / 251,7,CHEMBL288441,False,True,0.5
+Initial / 251,8,CHEMBL1265,True,True,1
+Initial / 251,9,CHEMBL1201129,False,True,0
+Initial / 251,10,CHEMBL1113,False,True,0
+Example average / 251,1,CHEMBL535,True,True,1
+Example average / 251,2,CHEMBL608533,True,True,0.66666666666666663
+Example average / 251,3,CHEMBL3353410,True,True,0
+Example average / 251,4,CHEMBL107,True,True,1
+Example average / 251,5,CHEMBL507361,False,True,0
+Example average / 251,6,CHEMBL571546,True,True,1
+Example average / 251,7,CHEMBL1265,True,True,1
+Example average / 251,8,CHEMBL2396661,True,True,0.33333333333333331
+Example average / 251,9,CHEMBL3039502,True,True,0.33333333333333331
+Example average / 251,10,CHEMBL601719,True,True,0.16666666666666666
+Gaussian / 251,1,CHEMBL535,True,True,1
+Gaussian / 251,2,CHEMBL507361,False,True,0
+Gaussian / 251,3,CHEMBL3353410,True,True,0
+Gaussian / 251,4,CHEMBL107,True,True,1
+Gaussian / 251,5,CHEMBL608533,True,True,0.66666666666666663
+Gaussian / 251,6,CHEMBL571546,True,True,1
+Gaussian / 251,7,CHEMBL1265,True,True,1
+Gaussian / 251,8,CHEMBL288441,False,True,0.5
+Gaussian / 251,9,CHEMBL601719,True,True,0.16666666666666666
+Gaussian / 251,10,CHEMBL3039502,True,True,0.33333333333333331
+Uniform / 251,1,CHEMBL535,True,True,1
+Uniform / 251,2,CHEMBL608533,True,True,0.66666666666666663
+Uniform / 251,3,CHEMBL107,True,True,1
+Uniform / 251,4,CHEMBL3353410,True,True,0
+Uniform / 251,5,CHEMBL571546,True,True,1
+Uniform / 251,6,CHEMBL507361,False,True,0
+Uniform / 251,7,CHEMBL288441,False,True,0.5
+Uniform / 251,8,CHEMBL1265,True,True,1
+Uniform / 251,9,CHEMBL1201129,False,True,0
+Uniform / 251,10,CHEMBL3039502,True,True,0.33333333333333331
+ParticleGAN 300 / 251,1,CHEMBL535,True,True,1
+ParticleGAN 300 / 251,2,CHEMBL507361,False,True,0
+ParticleGAN 300 / 251,3,CHEMBL3353410,True,True,0
+ParticleGAN 300 / 251,4,CHEMBL107,True,True,1
+ParticleGAN 300 / 251,5,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 300 / 251,6,CHEMBL571546,True,True,1
+ParticleGAN 300 / 251,7,CHEMBL288441,False,True,0.5
+ParticleGAN 300 / 251,8,CHEMBL1265,True,True,1
+ParticleGAN 300 / 251,9,CHEMBL1201129,False,True,0
+ParticleGAN 300 / 251,10,CHEMBL3039502,True,True,0.33333333333333331
+ParticleGAN 750 / 251,1,CHEMBL535,True,True,1
+ParticleGAN 750 / 251,2,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 750 / 251,3,CHEMBL3353410,True,True,0
+ParticleGAN 750 / 251,4,CHEMBL107,True,True,1
+ParticleGAN 750 / 251,5,CHEMBL507361,False,True,0
+ParticleGAN 750 / 251,6,CHEMBL571546,True,True,1
+ParticleGAN 750 / 251,7,CHEMBL1265,True,True,1
+ParticleGAN 750 / 251,8,CHEMBL2396661,True,True,0.33333333333333331
+ParticleGAN 750 / 251,9,CHEMBL3039502,True,True,0.33333333333333331
+ParticleGAN 750 / 251,10,CHEMBL601719,True,True,0.16666666666666666
+ParticleGAN 1200 / 251,1,CHEMBL535,True,True,1
+ParticleGAN 1200 / 251,2,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN 1200 / 251,3,CHEMBL3353410,True,True,0
+ParticleGAN 1200 / 251,4,CHEMBL107,True,True,1
+ParticleGAN 1200 / 251,5,CHEMBL507361,False,True,0
+ParticleGAN 1200 / 251,6,CHEMBL571546,True,True,1
+ParticleGAN 1200 / 251,7,CHEMBL1265,True,True,1
+ParticleGAN 1200 / 251,8,CHEMBL2396661,True,True,0.33333333333333331
+ParticleGAN 1200 / 251,9,CHEMBL3039502,True,True,0.33333333333333331
+ParticleGAN 1200 / 251,10,CHEMBL601719,True,True,0.16666666666666666
+ParticleGAN measured / 251,1,CHEMBL608533,True,True,0.66666666666666663
+ParticleGAN measured / 251,2,CHEMBL107,True,True,1
+ParticleGAN measured / 251,3,CHEMBL535,True,True,1
+ParticleGAN measured / 251,4,CHEMBL571546,True,True,1
+ParticleGAN measured / 251,5,CHEMBL1265,True,True,1
+ParticleGAN measured / 251,6,CHEMBL3353410,True,True,0
+ParticleGAN measured / 251,7,CHEMBL507361,False,True,0
+ParticleGAN measured / 251,8,CHEMBL288441,False,True,0.5
+ParticleGAN measured / 251,9,CHEMBL2396661,True,True,0.33333333333333331
+ParticleGAN measured / 251,10,CHEMBL3039502,True,True,0.33333333333333331
+Reference 25%,1,CHEMBL535,True,True,1
+Reference 25%,2,CHEMBL507361,False,True,0
+Reference 25%,3,CHEMBL3353410,True,True,0
+Reference 25%,4,CHEMBL2146883,False,True,0
+Reference 25%,5,CHEMBL2103875,False,True,0
+Reference 25%,6,CHEMBL3039502,True,True,0.33333333333333331
+Reference 25%,7,CHEMBL601719,True,True,0.16666666666666666
+Reference 25%,8,CHEMBL2396661,True,True,0.33333333333333331
+Reference 25%,9,CHEMBL1614701,False,True,0
+Reference 25%,10,CHEMBL107,True,True,1
+Profile 25%,1,CHEMBL2146883,False,True,0
+Profile 25%,2,CHEMBL535,True,True,1
+Profile 25%,3,CHEMBL107,True,True,1
+Profile 25%,4,CHEMBL601719,True,True,0.16666666666666666
+Profile 25%,5,CHEMBL571546,True,True,1
+Profile 25%,6,CHEMBL608533,True,True,0.66666666666666663
+Profile 25%,7,CHEMBL507361,False,True,0
+Profile 25%,8,CHEMBL2216870,True,True,0.1111111111111111
+Profile 25%,9,CHEMBL1614701,False,True,0
+Profile 25%,10,CHEMBL3039502,True,True,0.33333333333333331
+Reference 50%,1,CHEMBL2396661,True,True,0.33333333333333331
+Reference 50%,2,CHEMBL3039502,True,True,0.33333333333333331
+Reference 50%,3,CHEMBL601719,True,True,0.16666666666666666
+Reference 50%,4,CHEMBL535,True,True,1
+Reference 50%,5,CHEMBL2103875,False,True,0
+Reference 50%,6,CHEMBL2146883,False,True,0
+Reference 50%,7,CHEMBL507361,False,True,0
+Reference 50%,8,CHEMBL1614701,False,True,0
+Reference 50%,9,CHEMBL3353410,True,True,0
+Reference 50%,10,CHEMBL2216870,True,True,0.1111111111111111
+Profile 50%,1,CHEMBL601719,True,True,0.16666666666666666
+Profile 50%,2,CHEMBL535,True,True,1
+Profile 50%,3,CHEMBL107,True,True,1
+Profile 50%,4,CHEMBL3039502,True,True,0.33333333333333331
+Profile 50%,5,CHEMBL507361,False,True,0
+Profile 50%,6,CHEMBL571546,True,True,1
+Profile 50%,7,CHEMBL608533,True,True,0.66666666666666663
+Profile 50%,8,CHEMBL2216870,True,True,0.1111111111111111
+Profile 50%,9,CHEMBL2146883,False,True,0
+Profile 50%,10,CHEMBL2396661,True,True,0.33333333333333331
+Reference 75%,1,CHEMBL535,True,True,1
+Reference 75%,2,CHEMBL507361,False,True,0
+Reference 75%,3,CHEMBL3353410,True,True,0
+Reference 75%,4,CHEMBL3039502,True,True,0.33333333333333331
+Reference 75%,5,CHEMBL2396661,True,True,0.33333333333333331
+Reference 75%,6,CHEMBL601719,True,True,0.16666666666666666
+Reference 75%,7,CHEMBL2103875,False,True,0
+Reference 75%,8,CHEMBL2146883,False,True,0
+Reference 75%,9,CHEMBL608533,True,True,0.66666666666666663
+Reference 75%,10,CHEMBL107,True,True,1
+Profile 75%,1,CHEMBL107,True,True,1
+Profile 75%,2,CHEMBL601719,True,True,0.16666666666666666
+Profile 75%,3,CHEMBL571546,True,True,1
+Profile 75%,4,CHEMBL608533,True,True,0.66666666666666663
+Profile 75%,5,CHEMBL535,True,True,1
+Profile 75%,6,CHEMBL3039502,True,True,0.33333333333333331
+Profile 75%,7,CHEMBL2146883,False,True,0
+Profile 75%,8,CHEMBL2216870,True,True,0.1111111111111111
+Profile 75%,9,CHEMBL507361,False,True,0
+Profile 75%,10,CHEMBL2396661,True,True,0.33333333333333331
+Profile,1,CHEMBL107,True,True,1
+Profile,2,CHEMBL601719,True,True,0.16666666666666666
+Profile,3,CHEMBL535,True,True,1
+Profile,4,CHEMBL571546,True,True,1
+Profile,5,CHEMBL608533,True,True,0.66666666666666663
+Profile,6,CHEMBL3039502,True,True,0.33333333333333331
+Profile,7,CHEMBL507361,False,True,0
+Profile,8,CHEMBL2146883,False,True,0
+Profile,9,CHEMBL2216870,True,True,0.1111111111111111
+Profile,10,CHEMBL3353410,True,True,0
+Shuffled pattern,1,CHEMBL1614701,False,True,0
+Shuffled pattern,2,CHEMBL1113,False,True,0
+Shuffled pattern,3,CHEMBL107,True,True,1
+Shuffled pattern,4,CHEMBL601719,True,True,0.16666666666666666
+Shuffled pattern,5,CHEMBL1289494,False,True,0
+Shuffled pattern,6,CHEMBL521686,False,True,0
+Shuffled pattern,7,CHEMBL2216870,True,True,0.1111111111111111
+Shuffled pattern,8,CHEMBL888,False,True,0
+Shuffled pattern,9,CHEMBL1287853,False,True,0
+Shuffled pattern,10,CHEMBL42710,False,True,0
+Profile measured,1,CHEMBL107,True,True,1
+Profile measured,2,CHEMBL601719,True,True,0.16666666666666666
+Profile measured,3,CHEMBL535,True,True,1
+Profile measured,4,CHEMBL571546,True,True,1
+Profile measured,5,CHEMBL608533,True,True,0.66666666666666663
+Profile measured,6,CHEMBL3039502,True,True,0.33333333333333331
+Profile measured,7,CHEMBL507361,False,True,0
+Profile measured,8,CHEMBL2146883,False,True,0
+Profile measured,9,CHEMBL2216870,True,True,0.1111111111111111
+Profile measured,10,CHEMBL3353410,True,True,0
+Earlier simple,1,CHEMBL608533,True,True,0.66666666666666663
+Earlier simple,2,CHEMBL107,True,True,1
+Earlier simple,3,CHEMBL1265,True,True,1
+Earlier simple,4,CHEMBL571546,True,True,1
+Earlier simple,5,CHEMBL535,True,True,1
+Earlier simple,6,CHEMBL2396661,True,True,0.33333333333333331
+Earlier simple,7,CHEMBL3039502,True,True,0.33333333333333331
+Earlier simple,8,CHEMBL601719,True,True,0.16666666666666666
+Earlier simple,9,CHEMBL3353410,True,True,0
+Earlier simple,10,CHEMBL2216870,True,True,0.1111111111111111
+Earlier combined,1,CHEMBL2396661,True,True,0.33333333333333331
+Earlier combined,2,CHEMBL601719,True,True,0.16666666666666666
+Earlier combined,3,CHEMBL3353410,True,True,0
+Earlier combined,4,CHEMBL535,True,True,1
+Earlier combined,5,CHEMBL92,False,True,0
+Earlier combined,6,CHEMBL107,True,True,1
+Earlier combined,7,CHEMBL1287853,False,True,0
+Earlier combined,8,CHEMBL288441,False,True,0.5
+Earlier combined,9,CHEMBL571546,True,True,1
+Earlier combined,10,CHEMBL2103875,False,True,0
+Earlier ParticleGAN 22,1,CHEMBL601719,True,True,0.16666666666666666
+Earlier ParticleGAN 22,2,CHEMBL2396661,True,True,0.33333333333333331
+Earlier ParticleGAN 22,3,CHEMBL3353410,True,True,0
+Earlier ParticleGAN 22,4,CHEMBL571546,True,True,1
+Earlier ParticleGAN 22,5,CHEMBL535,True,True,1
+Earlier ParticleGAN 22,6,CHEMBL608533,True,True,0.66666666666666663
+Earlier ParticleGAN 22,7,CHEMBL554,False,True,0
+Earlier ParticleGAN 22,8,CHEMBL507361,False,True,0
+Earlier ParticleGAN 22,9,CHEMBL107,True,True,1
+Earlier ParticleGAN 22,10,CHEMBL354541,False,True,0
+Earlier ParticleGAN 251,1,CHEMBL2396661,True,True,0.33333333333333331
+Earlier ParticleGAN 251,2,CHEMBL92,False,True,0
+Earlier ParticleGAN 251,3,CHEMBL255863,False,True,0
+Earlier ParticleGAN 251,4,CHEMBL354541,False,True,0
+Earlier ParticleGAN 251,5,CHEMBL288441,False,True,0.5
+Earlier ParticleGAN 251,6,CHEMBL535,True,True,1
+Earlier ParticleGAN 251,7,CHEMBL601719,True,True,0.16666666666666666
+Earlier ParticleGAN 251,8,CHEMBL1287853,False,True,0
+Earlier ParticleGAN 251,9,CHEMBL20,False,True,0
+Earlier ParticleGAN 251,10,CHEMBL2103875,False,True,0

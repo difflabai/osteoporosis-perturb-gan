@@ -1,0 +1,175 @@
+key,name,lower,higher,same_label,matched,repeated,agreed,growth_clear,agreed_and_clear,matched_labels,positive_labels,result
+CHEMBL1024,ifosfamide,0.085470099999999993,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL1029,miglustat,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1043,dapsone,0.25641000000000003,0.769231,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1046,aminocaproic acid,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL106,fluconazole,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL1069,valsartan,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL108,carbamazepine,0.37036999999999998,1.11111,True,False,False,False,False,False,,,Too little data
+CHEMBL1082407,enzalutamide,0.123457,0.37036999999999998,True,False,False,False,False,False,,,Fell short
+CHEMBL1087,mepivacaine,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL109,valproic acid,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1094,felbamate,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1098,bupivacaine,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL11,imipramine,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1113,amoxapine,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL112,acetaminophen,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL113,caffeine,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1164729,febuxostat,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL1201112,nelarabine,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1201129,decitabine,0.12,0.37,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1201212,midodrine,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Too little data
+CHEMBL1201746,pralatrexate,1.11111,3.3333300000000001,True,True,True,True,False,False,THP1,THP1,Fell short
+CHEMBL1201758,bepotastine,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Too little data
+CHEMBL1229517,vemurafenib,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Too little data
+CHEMBL1241951,letermovir,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL1256391,pirfenidone,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL126,linezolid,1.11111,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL128,sumatriptan,0.028490000000000001,0.085470099999999993,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1286,levetiracetam,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1287853,fedratinib,0.0390625,0.15625,True,False,False,False,False,False,,,Fell short
+CHEMBL1294,quinidine,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL13,metoprolol,0.123457,0.37036999999999998,True,False,False,False,False,False,,,Fell short
+CHEMBL1311,isosorbide mononitrate,0.37036999999999998,1.11111,True,False,False,False,False,False,,,Too little data
+CHEMBL1323,darunavir,0.123457,0.37036999999999998,True,False,False,False,False,False,,,Fell short
+CHEMBL1404,ranolazine,1.11111,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL141,lamivudine,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1431,metformin,1.11111,3.3333300000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1444,letrozole,0.028490000000000001,0.085470099999999993,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1456,mycophenolate mofetil,0.37036999999999998,1.11111,True,False,False,False,False,False,,,Fell short
+CHEMBL1483,albendazole,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1489,azacitidine,0.37,1.1100000000000001,True,True,False,False,False,False,THP1,,Depends on the study
+CHEMBL1493,flavoxate,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL1513,irbesartan,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1515,methimazole,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1521,zaleplon,0.028490000000000001,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL1535,hydroxychloroquine,0.0390625,0.15625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL154,naproxen,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL1540,penciclovir,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL1574,phentermine,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL1592,quinapril,0.0094966800000000004,0.028490000000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL1619,cladribine,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL175247,orlistat,0.0094966800000000004,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL1754,doxapram,1.11111,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL184,acyclovir,0.769231,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL189,milrinone,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL192,sildenafil,0.0094966800000000004,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL1963681,avanafil,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL20,acetazolamide,1.11111,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL2010601,ivacaftor,0.0094966800000000004,0.028490000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL2105759,baricitinib,0.0097656199999999992,0.0390625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL22,trimethoprim,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL2216870,idelalisib,0.15625,0.37036999999999998,True,False,False,False,False,False,,,Fell short
+CHEMBL223228,efavirenz,0.0094966800000000004,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL227875,pretomanid,0.25641000000000003,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL231779,apixaban,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL2396661,alpelisib,0.0390625,0.15625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL24,atenolol,1.11111,3.3333300000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL24828,vandetanib,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Too little data
+CHEMBL254316,raltegravir,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL259209,milnacipran,0.37036999999999998,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL264374,bezafibrate,0.37036999999999998,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL29,penicillin g,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL290916,edaravone,0.625,2.5,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL3,nicotine,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL30,cimetidine,1.11111,3.3333300000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL3039502,duvelisib,0.0097656300000000008,0.0390625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL31,gatifloxacin,0.085470099999999993,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL32,moxifloxacin,0.769231,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL3348923,tovorafenib,0.123457,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL3402762,tepotinib,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL35,furosemide,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL396778,safinamide,0.028490000000000001,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL406,indapamide,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL408513,belinostat,1.1100000000000001,3.3300000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL409,bicalutamide,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Too little data
+CHEMBL416,methoxsalen,0.028490000000000001,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL42,clozapine,0.0094966800000000004,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL427216,gliclazide,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL429,labetalol,0.123457,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL43452,pomalidomide,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL456,ethacrynic acid,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL459,methyldopa,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL467,hydroxyurea,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL468,thalidomide,0.769231,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL477772,pazopanib,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL479,thioridazine,0.123457,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL498847,secnidazole,3.3333300000000001,10,True,False,False,False,False,False,,,Too little data
+CHEMBL500,pindolol,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Too little data
+CHEMBL514800,apremilast,0.085470099999999993,0.37036999999999998,True,False,False,False,False,False,,,Fell short
+CHEMBL518924,mavorixafor,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL521686,olaparib,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL532,erythromycin,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL533,ibutilide,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL539697,dabigatran etexilate,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Too little data
+CHEMBL549,citalopram,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL550,pilocarpine,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL550348,deferasirox,0.085470099999999993,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL553,erlotinib,0.0390625,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL554,lapatinib,0.0097656199999999992,0.0390625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL571,ketoprofen,0.37036999999999998,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL573,niacin,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL578,enalapril,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL58,mitoxantrone,0.040000000000000001,0.15618599999999999,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL58323,lacosamide,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Too little data
+CHEMBL59,dopamine,0.0094966800000000004,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL592445,gedatolisib,0.0390625,0.15625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL595,pioglitazone,0.0094966800000000004,0.028490000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL597,phentolamine,0.0094966800000000004,0.028490000000000001,True,False,False,False,False,False,,,Too little data
+CHEMBL601,aminolevulinic acid,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL601719,crizotinib,0.0097656199999999992,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL615,penicillin v,1.11111,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL621,trazodone,0.085470099999999993,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL622,etodolac,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL623,nefazodone,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL628,pentoxifylline,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL637,venlafaxine,0.085470099999999993,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL638,voriconazole,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL64,isoniazid,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL640,procainamide,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL645,bisoprolol,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL654,mirtazapine,0.0094966800000000004,0.028490000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL660,amantadine,0.25641000000000003,0.769231,True,False,False,False,False,False,,,Fell short
+CHEMBL668,protriptyline,0.041152300000000003,0.085470099999999993,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL70927,deferiprone,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL741,lamotrigine,0.769231,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL750,zonisamide,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL768,esmolol,0.769231,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL779,tadalafil,0.0094966800000000004,0.028490000000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL783,nateglinide,0.123457,0.25641000000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL79,lidocaine,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL799,cilostazol,0.028490000000000001,0.085470099999999993,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL8,ciprofloxacin,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL802,minoxidil,0.041152300000000003,0.123457,True,False,False,False,False,False,,,Fell short
+CHEMBL803,cytarabine,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL806,flutamide,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL810,temozolomide,1.11111,3.3333300000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL814,fluvoxamine,0.0094966800000000004,0.028490000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL830,eflornithine,0.769231,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL848,lenalidomide,0.15625,0.625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL85,risperidone,0.028490000000000001,0.085470099999999993,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL86,metoclopramide,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Too little data
+CHEMBL86304,moclobemide,0.769231,2.30769,True,False,False,False,False,False,,,Fell short
+CHEMBL866,mycophenolic acid,0.37036999999999998,1.11111,True,False,False,False,False,False,,,Fell short
+CHEMBL88,cyclophosphamide anhydrous,2.5,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL880,famciclovir,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL885,emtricitabine,1.11111,3.3333300000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL888,gemcitabine,3.3333300000000001,10,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL893,dicloxacillin,0.37036999999999998,1.11111,True,False,False,False,False,False,,,Fell short
+CHEMBL894,bupropion,0.041152300000000003,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL895,nalbuphine,0.0094966800000000004,0.028490000000000001,True,False,False,False,False,False,,,Fell short
+CHEMBL897,probenecid,3.3333300000000001,10,True,False,False,False,False,False,,,Fell short
+CHEMBL902,famotidine,0.123457,0.37036999999999998,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL905,rizatriptan,0.0094966800000000004,0.041152300000000003,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL911,zolpidem,0.0094966800000000004,0.041152300000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL914,fexofenadine,0.028490000000000001,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL92,docetaxel anhydrous,0.0390625,0.15625,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL932,dipyridamole,0.0094966800000000004,0.028490000000000001,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL939,gefitinib,0.041152300000000003,0.15625,True,False,False,False,False,False,,,Fell short
+CHEMBL940,gabapentin,0.769231,2.30769,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL941,imatinib,0.123457,0.25641000000000003,True,False,False,False,False,False,,,Fell short
+CHEMBL945,amiloride,2.30769,10,True,False,False,False,False,False,,,Fell short
+CHEMBL957,bosentan,0.041152300000000003,0.123457,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL959,rimantadine,0.37036999999999998,1.11111,True,True,False,False,False,False,THP1,,Fell short
+CHEMBL967,temazepam,0.028490000000000001,0.085470099999999993,True,False,False,False,False,False,,,Fell short
+CHEMBL98,vorinostat,0.16,0.63,True,True,False,False,False,False,THP1,,Fell short
