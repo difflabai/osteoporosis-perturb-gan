@@ -26,6 +26,7 @@ from treatment.active_forms import display as forms
 from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
+from treatment.borrow_cells import display as borrow_cells
 from treatment.image_counts import display as image_counts
 from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
@@ -509,7 +510,7 @@ def row(r):
     if key in RECOVERED:
         why = "The original study lacked two reliable levels within the blood estimate."
     text = screens.note(key) + cell_growth.note(key) + dose.note(key) + exposure.note(key) + protein.note(key) + fit_chart.note(key) + text
-    text = second_lab.note(key) + matched_trials.note(key) + three_patterns.note(key) + image_counts.note(key) + text
+    text = second_lab.note(key) + matched_trials.note(key) + three_patterns.note(key) + image_counts.note(key) + borrow_cells.note(key) + text
     reviewed = r.get("audit", {}).get("source") in {
         "clinical study",
         "adult study",
@@ -680,6 +681,7 @@ def panel(rows, url):
   <p>See why a medicine fell short or what evidence is missing. Each result below is from the lab screen. A linked trial may test a combination or a different outcome.</p>
 {second_lab.section(url).lstrip(chr(10))}
 {matched_trials.section(url).lstrip(chr(10))}
+{borrow_cells.section(url).lstrip(chr(10))}
 {image_counts.section(url).lstrip(chr(10))}
 {three_patterns.section(url).lstrip(chr(10))}
 {screens.section(url).lstrip(chr(10))}

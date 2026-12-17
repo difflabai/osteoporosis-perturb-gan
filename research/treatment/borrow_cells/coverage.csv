@@ -1,0 +1,16 @@
+question,state,drugs,families,signals,ranked
+Original,all,186,170,22,True
+Original,usable,121,112,8,True
+Original,no usable measurement,65,61,14,True
+10 µM,all,158,147,11,True
+10 µM,usable,101,96,5,True
+10 µM,no usable measurement,57,53,6,True
+10 and near 1 µM,all,120,110,2,True
+10 and near 1 µM,usable,77,73,1,True
+10 and near 1 µM,no usable measurement,43,39,1,True
+Near 1 µM,all,120,110,2,True
+Near 1 µM,usable,77,73,1,True
+Near 1 µM,no usable measurement,43,39,1,True
+Two in range,all,62,57,1,True
+Two in range,usable,41,39,0,True
+Two in range,no usable measurement,21,18,1,True

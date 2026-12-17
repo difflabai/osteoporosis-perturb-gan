@@ -1,0 +1,441 @@
+pool,first,second,shared,difference,minimum,maximum,only_first_unknown,only_second_unknown,nonzero_families,low95,high95,p
+10 and near 1 µM,With THP-1,Without THP-1,6,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,With THP-1,Availability only,6,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,With THP-1,Scrambled THP-1,6,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,With THP-1,Other cells,3,2,2,2,0,0,2,0,5,0.5
+10 and near 1 µM,With THP-1,Three neighbors,1,2,2,2,0,0,2,0,5,0.5
+10 and near 1 µM,With THP-1,Fingerprint,2,2,2,2,0,0,2,0,5,0.5
+10 and near 1 µM,ParticleGAN • with • 22,ParticleGAN • without • 22,5,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 22,With THP-1,5,-1,-1,-1,0,0,1,-3,0,1
+10 and near 1 µM,ParticleGAN • with • 22,Without THP-1,7,0,0,0,0,0,0,0,0,1
+10 and near 1 µM,ParticleGAN • with • 22,Other cells,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Three neighbors,1,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Fingerprint,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Example mean • with • 22,7,0,0,0,0,0,0,0,0,1
+10 and near 1 µM,ParticleGAN • with • 22,Unchanged • with • 22,4,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Random search • with • 22,1,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Gaussian search • with • 22,1,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Centered • with • 22,4,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+10 and near 1 µM,ParticleGAN • with • 251,ParticleGAN • without • 251,7,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 251,With THP-1,5,-1,-1,-1,0,0,1,-3,0,1
+10 and near 1 µM,ParticleGAN • with • 251,Without THP-1,6,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Other cells,2,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Three neighbors,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Fingerprint,4,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Example mean • with • 251,10,0,0,0,0,0,0,0,0,1
+10 and near 1 µM,ParticleGAN • with • 251,Unchanged • with • 251,4,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Random search • with • 251,4,1,1,1,0,0,1,0,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Gaussian search • with • 251,6,0,0,0,0,0,0,0,0,1
+10 and near 1 µM,ParticleGAN • with • 251,Centered • with • 251,4,0,0,0,0,0,2,-3,3,1
+10 and near 1 µM,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,With THP-1,Without THP-1,5,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,Availability only,5,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,Scrambled THP-1,5,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,Other cells,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,Three neighbors,1,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,Fingerprint,1,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,With THP-1,THP-1 direct,7,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,With THP-1,THP-1 generated,7,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,ParticleGAN • without • 22,5,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,With THP-1,5,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Without THP-1,7,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Other cells,2,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Three neighbors,4,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Fingerprint,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,THP-1 direct,3,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Example mean • with • 22,8,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Unchanged • with • 22,6,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Random search • with • 22,5,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Gaussian search • with • 22,3,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Centered • with • 22,6,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,ParticleGAN • without • 251,8,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,With THP-1,6,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Without THP-1,7,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Other cells,2,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Three neighbors,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Fingerprint,2,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,THP-1 direct,4,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Unchanged • with • 251,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Random search • with • 251,2,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Gaussian search • with • 251,7,0,0,0,0,0,0,0,0,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Centered • with • 251,3,1,1,1,0,0,1,0,3,1
+10 and near 1 µM • profiles,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+10 µM,With THP-1,Without THP-1,4,2,2,2,0,0,4,-2,6,0.625
+10 µM,With THP-1,Availability only,4,2,2,2,0,0,4,-2,6,0.625
+10 µM,With THP-1,Scrambled THP-1,4,2,2,2,0,0,4,-2,6,0.625
+10 µM,With THP-1,Other cells,1,3,3,3,0,0,5,-1,8,0.375
+10 µM,With THP-1,Three neighbors,1,4,4,4,0,0,4,1,8,0.125
+10 µM,With THP-1,Fingerprint,0,3,3,3,0,0,5,-1,8,0.375
+10 µM,ParticleGAN • with • 22,ParticleGAN • without • 22,2,2,2,2,0,0,2,0,5,0.5
+10 µM,ParticleGAN • with • 22,With THP-1,2,-2,-2,-2,0,0,6,-7,3,0.6875
+10 µM,ParticleGAN • with • 22,Without THP-1,3,0,0,0,0,0,4,-4,4,1
+10 µM,ParticleGAN • with • 22,Other cells,1,1,1,1,0,0,3,-2,5,1
+10 µM,ParticleGAN • with • 22,Three neighbors,3,2,2,2,0,0,2,0,5,0.5
+10 µM,ParticleGAN • with • 22,Fingerprint,5,1,1,1,0,0,1,0,3,1
+10 µM,ParticleGAN • with • 22,Example mean • with • 22,5,-2,-2,-2,0,0,4,-6,2,0.625
+10 µM,ParticleGAN • with • 22,Unchanged • with • 22,3,0,0,0,0,0,2,-3,3,1
+10 µM,ParticleGAN • with • 22,Random search • with • 22,3,-2,-2,-2,0,0,4,-6,2,0.625
+10 µM,ParticleGAN • with • 22,Gaussian search • with • 22,4,0,0,0,0,0,4,-4,4,1
+10 µM,ParticleGAN • with • 22,Centered • with • 22,3,0,0,0,0,0,2,-3,3,1
+10 µM,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+10 µM,ParticleGAN • with • 251,ParticleGAN • without • 251,6,2,2,2,0,0,2,0,5,0.5
+10 µM,ParticleGAN • with • 251,With THP-1,4,0,0,0,0,0,4,-4,4,1
+10 µM,ParticleGAN • with • 251,Without THP-1,5,2,2,2,0,0,4,-2,6,0.625
+10 µM,ParticleGAN • with • 251,Other cells,3,3,3,3,0,0,3,0,7,0.25
+10 µM,ParticleGAN • with • 251,Three neighbors,3,4,4,4,0,0,4,1,8,0.125
+10 µM,ParticleGAN • with • 251,Fingerprint,4,3,3,3,0,0,3,0,7,0.25
+10 µM,ParticleGAN • with • 251,Example mean • with • 251,9,1,1,1,0,0,1,0,3,1
+10 µM,ParticleGAN • with • 251,Unchanged • with • 251,3,2,2,2,0,0,4,-2,6,0.625
+10 µM,ParticleGAN • with • 251,Random search • with • 251,3,3,3,3,0,0,3,0,7,0.25
+10 µM,ParticleGAN • with • 251,Gaussian search • with • 251,6,1,1,1,0,0,3,-2,5,1
+10 µM,ParticleGAN • with • 251,Centered • with • 251,3,2,2,2,0,0,4,-2,6,0.625
+10 µM,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+10 µM • profiles,With THP-1,Without THP-1,5,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,Availability only,5,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,Scrambled THP-1,4,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,Other cells,1,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,Three neighbors,0,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,Fingerprint,0,3,3,3,0,0,3,0,7,0.25
+10 µM • profiles,With THP-1,THP-1 direct,6,0,0,0,0,0,0,0,0,1
+10 µM • profiles,With THP-1,THP-1 generated,6,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,ParticleGAN • without • 22,6,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,With THP-1,2,-3,-3,-3,0,0,3,-7,0,0.25
+10 µM • profiles,ParticleGAN • with • 22,Without THP-1,5,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,Other cells,3,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,Three neighbors,5,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,Fingerprint,4,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 22,THP-1 direct,0,-3,-3,-3,0,0,3,-7,0,0.25
+10 µM • profiles,ParticleGAN • with • 22,Example mean • with • 22,6,-2,-2,-2,0,0,2,-5,0,0.5
+10 µM • profiles,ParticleGAN • with • 22,Unchanged • with • 22,5,-1,-1,-1,0,0,1,-3,0,1
+10 µM • profiles,ParticleGAN • with • 22,Random search • with • 22,1,-3,-3,-3,0,0,3,-7,0,0.25
+10 µM • profiles,ParticleGAN • with • 22,Gaussian search • with • 22,2,-2,-2,-2,0,0,2,-5,0,0.5
+10 µM • profiles,ParticleGAN • with • 22,Centered • with • 22,5,-1,-1,-1,0,0,1,-3,0,1
+10 µM • profiles,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 251,ParticleGAN • without • 251,7,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,With THP-1,6,-1,-1,-1,0,0,1,-3,0,1
+10 µM • profiles,ParticleGAN • with • 251,Without THP-1,6,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Other cells,2,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Three neighbors,2,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Fingerprint,2,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,THP-1 direct,4,-1,-1,-1,0,0,1,-3,0,1
+10 µM • profiles,ParticleGAN • with • 251,Example mean • with • 251,10,0,0,0,0,0,0,0,0,1
+10 µM • profiles,ParticleGAN • with • 251,Unchanged • with • 251,2,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Random search • with • 251,2,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Gaussian search • with • 251,6,-1,-1,-1,0,0,1,-3,0,1
+10 µM • profiles,ParticleGAN • with • 251,Centered • with • 251,3,2,2,2,0,0,2,0,5,0.5
+10 µM • profiles,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Near 1 µM,With THP-1,Without THP-1,6,1,1,1,0,0,1,0,3,1
+Near 1 µM,With THP-1,Availability only,6,1,1,1,0,0,1,0,3,1
+Near 1 µM,With THP-1,Scrambled THP-1,6,1,1,1,0,0,1,0,3,1
+Near 1 µM,With THP-1,Other cells,3,2,2,2,0,0,2,0,5,0.5
+Near 1 µM,With THP-1,Three neighbors,1,2,2,2,0,0,2,0,5,0.5
+Near 1 µM,With THP-1,Fingerprint,2,2,2,2,0,0,2,0,5,0.5
+Near 1 µM,ParticleGAN • with • 22,ParticleGAN • without • 22,5,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 22,With THP-1,5,-1,-1,-1,0,0,1,-3,0,1
+Near 1 µM,ParticleGAN • with • 22,Without THP-1,7,0,0,0,0,0,0,0,0,1
+Near 1 µM,ParticleGAN • with • 22,Other cells,3,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 22,Three neighbors,1,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 22,Fingerprint,3,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 22,Example mean • with • 22,7,0,0,0,0,0,0,0,0,1
+Near 1 µM,ParticleGAN • with • 22,Unchanged • with • 22,4,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 22,Random search • with • 22,1,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 22,Gaussian search • with • 22,1,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 22,Centered • with • 22,4,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Near 1 µM,ParticleGAN • with • 251,ParticleGAN • without • 251,7,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 251,With THP-1,5,-1,-1,-1,0,0,1,-3,0,1
+Near 1 µM,ParticleGAN • with • 251,Without THP-1,6,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 251,Other cells,2,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 251,Three neighbors,3,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 251,Fingerprint,4,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 251,Example mean • with • 251,10,0,0,0,0,0,0,0,0,1
+Near 1 µM,ParticleGAN • with • 251,Unchanged • with • 251,4,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 251,Random search • with • 251,4,1,1,1,0,0,1,0,3,1
+Near 1 µM,ParticleGAN • with • 251,Gaussian search • with • 251,6,0,0,0,0,0,0,0,0,1
+Near 1 µM,ParticleGAN • with • 251,Centered • with • 251,4,0,0,0,0,0,2,-3,3,1
+Near 1 µM,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,With THP-1,Without THP-1,5,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,Availability only,5,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,Scrambled THP-1,5,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,Other cells,3,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,Three neighbors,1,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,Fingerprint,1,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,With THP-1,THP-1 direct,7,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,With THP-1,THP-1 generated,7,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,ParticleGAN • without • 22,5,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 22,With THP-1,5,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Without THP-1,7,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Other cells,2,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Three neighbors,4,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Fingerprint,3,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 22,THP-1 direct,3,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Example mean • with • 22,8,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Unchanged • with • 22,6,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Random search • with • 22,5,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Gaussian search • with • 22,3,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Centered • with • 22,6,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 251,ParticleGAN • without • 251,8,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,With THP-1,6,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Without THP-1,7,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Other cells,2,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Three neighbors,3,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Fingerprint,2,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,THP-1 direct,4,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Unchanged • with • 251,3,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Random search • with • 251,2,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Gaussian search • with • 251,7,0,0,0,0,0,0,0,0,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Centered • with • 251,3,1,1,1,0,0,1,0,3,1
+Near 1 µM • profiles,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Original,With THP-1,Without THP-1,4,3,3,3,0,0,5,-1,8,0.375
+Original,With THP-1,Availability only,4,2,2,2,0,0,5,-4,7,0.75
+Original,With THP-1,Scrambled THP-1,4,3,3,3,0,0,5,-1,8,0.375
+Original,With THP-1,Other cells,1,4,4,4,0,0,6,0,9,0.21875
+Original,With THP-1,Three neighbors,0,5,5,5,0,0,7,0,10,0.125
+Original,With THP-1,Fingerprint,0,5,5,5,0,0,7,0,10,0.125
+Original,ParticleGAN • with • 22,ParticleGAN • without • 22,2,-1,-1,-1,0,0,1,-3,0,1
+Original,ParticleGAN • with • 22,With THP-1,2,-5,-5,-5,0,0,5,-10,-1,0.0625
+Original,ParticleGAN • with • 22,Without THP-1,3,-2,-2,-2,0,0,2,-5,0,0.5
+Original,ParticleGAN • with • 22,Other cells,1,-1,-1,-1,0,0,1,-3,0,1
+Original,ParticleGAN • with • 22,Three neighbors,1,0,0,0,0,0,2,-3,3,1
+Original,ParticleGAN • with • 22,Fingerprint,4,0,0,0,0,0,2,-3,3,1
+Original,ParticleGAN • with • 22,Example mean • with • 22,5,-3,-3,-3,0,0,3,-7,0,0.25
+Original,ParticleGAN • with • 22,Unchanged • with • 22,2,-1,-1,-1,0,0,3,-5,2,1
+Original,ParticleGAN • with • 22,Random search • with • 22,2,-3,-3,-3,0,0,5,-8,1,0.375
+Original,ParticleGAN • with • 22,Gaussian search • with • 22,4,-2,-2,-2,0,0,4,-6,2,0.625
+Original,ParticleGAN • with • 22,Centered • with • 22,2,-1,-1,-1,0,0,3,-5,2,1
+Original,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Original,ParticleGAN • with • 251,ParticleGAN • without • 251,6,1,1,1,0,0,3,-2,5,1
+Original,ParticleGAN • with • 251,With THP-1,4,-1,-1,-1,0,0,5,-6,3,1
+Original,ParticleGAN • with • 251,Without THP-1,5,2,2,2,0,0,4,-2,6,0.625
+Original,ParticleGAN • with • 251,Other cells,3,3,3,3,0,0,3,0,7,0.25
+Original,ParticleGAN • with • 251,Three neighbors,1,4,4,4,0,0,4,1,8,0.125
+Original,ParticleGAN • with • 251,Fingerprint,3,4,4,4,0,0,4,1,8,0.125
+Original,ParticleGAN • with • 251,Example mean • with • 251,9,1,1,1,0,0,1,0,3,1
+Original,ParticleGAN • with • 251,Unchanged • with • 251,3,2,2,2,0,0,4,-2,6,0.625
+Original,ParticleGAN • with • 251,Random search • with • 251,2,3,3,3,0,0,5,-1,8,0.375
+Original,ParticleGAN • with • 251,Gaussian search • with • 251,6,1,1,1,0,0,3,-2,5,1
+Original,ParticleGAN • with • 251,Centered • with • 251,3,2,2,2,0,0,4,-2,6,0.625
+Original,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Original • profiles,With THP-1,Without THP-1,5,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,Availability only,5,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,Scrambled THP-1,4,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,Other cells,1,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,Three neighbors,0,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,Fingerprint,0,4,4,4,0,0,4,1,8,0.125
+Original • profiles,With THP-1,THP-1 direct,6,0,0,0,0,0,0,0,0,1
+Original • profiles,With THP-1,THP-1 generated,6,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,ParticleGAN • without • 22,6,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,With THP-1,2,-4,-4,-4,0,0,4,-8,-1,0.125
+Original • profiles,ParticleGAN • with • 22,Without THP-1,4,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,Other cells,2,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,Three neighbors,2,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,Fingerprint,3,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 22,THP-1 direct,0,-4,-4,-4,0,0,4,-8,-1,0.125
+Original • profiles,ParticleGAN • with • 22,Example mean • with • 22,6,-2,-2,-2,0,0,2,-5,0,0.5
+Original • profiles,ParticleGAN • with • 22,Unchanged • with • 22,4,-1,-1,-1,0,0,1,-3,0,1
+Original • profiles,ParticleGAN • with • 22,Random search • with • 22,1,-5,-5,-5,0,0,5,-10,-1,0.0625
+Original • profiles,ParticleGAN • with • 22,Gaussian search • with • 22,2,-3,-3,-3,0,0,3,-7,0,0.25
+Original • profiles,ParticleGAN • with • 22,Centered • with • 22,4,-1,-1,-1,0,0,1,-3,0,1
+Original • profiles,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 251,ParticleGAN • without • 251,7,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,With THP-1,6,-2,-2,-2,0,0,2,-5,0,0.5
+Original • profiles,ParticleGAN • with • 251,Without THP-1,6,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Other cells,2,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Three neighbors,1,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Fingerprint,2,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,THP-1 direct,4,-2,-2,-2,0,0,2,-5,0,0.5
+Original • profiles,ParticleGAN • with • 251,Example mean • with • 251,10,0,0,0,0,0,0,0,0,1
+Original • profiles,ParticleGAN • with • 251,Unchanged • with • 251,2,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Random search • with • 251,2,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Gaussian search • with • 251,6,-2,-2,-2,0,0,2,-5,0,0.5
+Original • profiles,ParticleGAN • with • 251,Centered • with • 251,3,2,2,2,0,0,2,0,5,0.5
+Original • profiles,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Two in range,With THP-1,Without THP-1,8,0,0,0,0,0,0,0,0,1
+Two in range,With THP-1,Availability only,8,0,0,0,0,0,0,0,0,1
+Two in range,With THP-1,Scrambled THP-1,8,0,0,0,0,0,0,0,0,1
+Two in range,With THP-1,Other cells,6,0,0,0,0,0,0,0,0,1
+Two in range,With THP-1,Three neighbors,3,1,1,1,0,0,1,0,3,1
+Two in range,With THP-1,Fingerprint,5,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,ParticleGAN • without • 22,9,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 22,With THP-1,6,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 22,Without THP-1,7,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 22,Other cells,4,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 22,Three neighbors,6,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Fingerprint,6,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Example mean • with • 22,9,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 22,Unchanged • with • 22,5,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Random search • with • 22,5,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Gaussian search • with • 22,3,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Centered • with • 22,5,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,ParticleGAN • without • 251,10,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,With THP-1,6,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Without THP-1,8,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Other cells,5,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Three neighbors,4,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 251,Fingerprint,7,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Unchanged • with • 251,6,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Random search • with • 251,6,1,1,1,0,0,1,0,3,1
+Two in range,ParticleGAN • with • 251,Gaussian search • with • 251,8,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Centered • with • 251,6,0,0,0,0,0,0,0,0,1
+Two in range,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Without THP-1,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Availability only,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Scrambled THP-1,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Other cells,4,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Three neighbors,4,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,Fingerprint,3,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,THP-1 direct,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,With THP-1,THP-1 generated,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,ParticleGAN • without • 22,8,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,With THP-1,3,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Without THP-1,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Other cells,2,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Three neighbors,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Fingerprint,4,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,THP-1 direct,3,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Example mean • with • 22,8,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Unchanged • with • 22,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Random search • with • 22,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Gaussian search • with • 22,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Centered • with • 22,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,ParticleGAN • without • 251,9,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,With THP-1,4,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Without THP-1,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Other cells,3,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Three neighbors,6,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Fingerprint,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,THP-1 direct,2,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Unchanged • with • 251,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Random search • with • 251,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Gaussian search • with • 251,7,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Centered • with • 251,5,0,0,0,0,0,0,0,0,1
+Two in range • profiles,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,0,0,0,1
+10 µM • original picks,With THP-1,Without THP-1,4,2,2,2,0,0,,,,
+10 µM • original picks,With THP-1,Availability only,4,2,2,2,0,0,,,,
+10 µM • original picks,With THP-1,Scrambled THP-1,4,2,2,2,0,0,,,,
+10 µM • original picks,With THP-1,Other cells,1,3,3,3,0,0,,,,
+10 µM • original picks,With THP-1,Three neighbors,0,4,2,4,0,2,,,,
+10 µM • original picks,With THP-1,Fingerprint,0,3,2,3,0,1,,,,
+10 µM • original picks,ParticleGAN • with • 22,ParticleGAN • without • 22,2,1,-1,2,1,2,,,,
+10 µM • original picks,ParticleGAN • with • 22,With THP-1,2,-3,-3,-2,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Without THP-1,3,-1,-1,0,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Other cells,1,0,0,1,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Three neighbors,1,1,-1,2,1,2,,,,
+10 µM • original picks,ParticleGAN • with • 22,Fingerprint,4,0,-1,1,1,1,,,,
+10 µM • original picks,ParticleGAN • with • 22,Example mean • with • 22,5,-3,-3,-2,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Unchanged • with • 22,2,-1,-1,0,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Random search • with • 22,2,-3,-5,-2,1,2,,,,
+10 µM • original picks,ParticleGAN • with • 22,Gaussian search • with • 22,4,-1,-1,0,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Centered • with • 22,2,-1,-1,0,1,0,,,,
+10 µM • original picks,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,ParticleGAN • without • 251,6,2,2,2,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,With THP-1,4,0,0,0,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,Without THP-1,5,2,2,2,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,Other cells,3,3,3,3,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,Three neighbors,1,4,2,4,0,2,,,,
+10 µM • original picks,ParticleGAN • with • 251,Fingerprint,3,3,2,3,0,1,,,,
+10 µM • original picks,ParticleGAN • with • 251,Example mean • with • 251,9,1,1,1,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,Unchanged • with • 251,3,3,1,3,0,2,,,,
+10 µM • original picks,ParticleGAN • with • 251,Random search • with • 251,2,3,0,3,0,3,,,,
+10 µM • original picks,ParticleGAN • with • 251,Gaussian search • with • 251,6,1,1,1,0,0,,,,
+10 µM • original picks,ParticleGAN • with • 251,Centered • with • 251,3,3,1,3,0,2,,,,
+10 µM • original picks,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,,,,
+10 and near 1 µM • original picks,With THP-1,Without THP-1,4,1,-1,3,2,2,,,,
+10 and near 1 µM • original picks,With THP-1,Availability only,4,1,0,3,2,1,,,,
+10 and near 1 µM • original picks,With THP-1,Scrambled THP-1,4,1,-1,3,2,2,,,,
+10 and near 1 µM • original picks,With THP-1,Other cells,1,2,1,4,2,1,,,,
+10 and near 1 µM • original picks,With THP-1,Three neighbors,0,2,-4,4,2,6,,,,
+10 and near 1 µM • original picks,With THP-1,Fingerprint,0,2,-6,4,2,8,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,ParticleGAN • without • 22,2,0,-3,3,3,3,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,With THP-1,2,-2,-4,2,4,2,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Without THP-1,3,-1,-3,3,4,2,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Other cells,1,0,-1,4,4,1,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Three neighbors,1,0,-5,3,3,5,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Fingerprint,4,0,-5,1,1,5,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Example mean • with • 22,5,-1,-1,2,3,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Unchanged • with • 22,2,-1,-5,2,3,4,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Random search • with • 22,2,-1,-4,2,3,3,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Gaussian search • with • 22,4,-1,-1,0,1,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Centered • with • 22,2,-1,-5,2,3,4,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,ParticleGAN • without • 251,6,1,1,3,2,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,With THP-1,4,-1,-3,3,4,2,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Without THP-1,5,0,-1,3,3,1,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Other cells,3,1,1,4,3,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Three neighbors,1,1,-4,4,3,5,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Fingerprint,3,1,-4,2,1,5,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Unchanged • with • 251,3,1,-2,4,3,3,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Random search • with • 251,2,1,-4,4,3,5,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Gaussian search • with • 251,6,0,0,2,2,0,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Centered • with • 251,3,1,-2,4,3,3,,,,
+10 and near 1 µM • original picks,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,,,,
+Near 1 µM • original picks,With THP-1,Without THP-1,4,1,-1,3,2,2,,,,
+Near 1 µM • original picks,With THP-1,Availability only,4,1,0,3,2,1,,,,
+Near 1 µM • original picks,With THP-1,Scrambled THP-1,4,1,-1,3,2,2,,,,
+Near 1 µM • original picks,With THP-1,Other cells,1,2,1,4,2,1,,,,
+Near 1 µM • original picks,With THP-1,Three neighbors,0,2,-4,4,2,6,,,,
+Near 1 µM • original picks,With THP-1,Fingerprint,0,2,-6,4,2,8,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,ParticleGAN • without • 22,2,0,-3,3,3,3,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,With THP-1,2,-2,-4,2,4,2,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Without THP-1,3,-1,-3,3,4,2,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Other cells,1,0,-1,4,4,1,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Three neighbors,1,0,-5,3,3,5,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Fingerprint,4,0,-5,1,1,5,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Example mean • with • 22,5,-1,-1,2,3,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Unchanged • with • 22,2,-1,-5,2,3,4,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Random search • with • 22,2,-1,-4,2,3,3,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Gaussian search • with • 22,4,-1,-1,0,1,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Centered • with • 22,2,-1,-5,2,3,4,,,,
+Near 1 µM • original picks,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,ParticleGAN • without • 251,6,1,1,3,2,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,With THP-1,4,-1,-3,3,4,2,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Without THP-1,5,0,-1,3,3,1,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Other cells,3,1,1,4,3,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Three neighbors,1,1,-4,4,3,5,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Fingerprint,3,1,-4,2,1,5,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Example mean • with • 251,9,0,0,0,0,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Unchanged • with • 251,3,1,-2,4,3,3,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Random search • with • 251,2,1,-4,4,3,5,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Gaussian search • with • 251,6,0,0,2,2,0,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Centered • with • 251,3,1,-2,4,3,3,,,,
+Near 1 µM • original picks,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,,,,
+Two in range • original picks,With THP-1,Without THP-1,4,0,-5,5,5,5,,,,
+Two in range • original picks,With THP-1,Availability only,4,0,-4,5,5,4,,,,
+Two in range • original picks,With THP-1,Scrambled THP-1,4,0,-5,5,5,5,,,,
+Two in range • original picks,With THP-1,Other cells,1,1,-5,8,7,6,,,,
+Two in range • original picks,With THP-1,Three neighbors,0,1,-5,8,7,6,,,,
+Two in range • original picks,With THP-1,Fingerprint,0,1,-6,8,7,7,,,,
+Two in range • original picks,ParticleGAN • with • 22,ParticleGAN • without • 22,2,0,-5,7,7,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,With THP-1,2,-1,-7,6,7,6,,,,
+Two in range • original picks,ParticleGAN • with • 22,Without THP-1,3,-1,-6,5,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,Other cells,1,0,-6,8,8,6,,,,
+Two in range • original picks,ParticleGAN • with • 22,Three neighbors,1,0,-5,7,7,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,Fingerprint,4,0,-3,4,4,3,,,,
+Two in range • original picks,ParticleGAN • with • 22,Example mean • with • 22,5,-1,-4,4,5,3,,,,
+Two in range • original picks,ParticleGAN • with • 22,Unchanged • with • 22,2,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,Random search • with • 22,2,0,-7,6,6,7,,,,
+Two in range • original picks,ParticleGAN • with • 22,Gaussian search • with • 22,4,0,-5,5,5,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,Centered • with • 22,2,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 22,Measured swap • with • 22,10,0,0,0,0,0,,,,
+Two in range • original picks,ParticleGAN • with • 251,ParticleGAN • without • 251,6,0,-2,4,4,2,,,,
+Two in range • original picks,ParticleGAN • with • 251,With THP-1,4,-1,-5,3,4,4,,,,
+Two in range • original picks,ParticleGAN • with • 251,Without THP-1,5,-1,-5,3,4,4,,,,
+Two in range • original picks,ParticleGAN • with • 251,Other cells,3,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 251,Three neighbors,1,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 251,Fingerprint,3,0,-5,5,5,5,,,,
+Two in range • original picks,ParticleGAN • with • 251,Example mean • with • 251,9,0,-1,0,0,1,,,,
+Two in range • original picks,ParticleGAN • with • 251,Unchanged • with • 251,3,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 251,Random search • with • 251,2,0,-7,6,6,7,,,,
+Two in range • original picks,ParticleGAN • with • 251,Gaussian search • with • 251,6,0,-4,2,2,4,,,,
+Two in range • original picks,ParticleGAN • with • 251,Centered • with • 251,3,0,-5,6,6,5,,,,
+Two in range • original picks,ParticleGAN • with • 251,Measured swap • with • 251,10,0,0,0,0,0,,,,
