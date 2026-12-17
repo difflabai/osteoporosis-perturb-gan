@@ -1,0 +1,7 @@
+key,study,drug,design,scale,treated,control,primary,reference,sample,breakdown_difference,breakdown_pairs_lower,breakdown_pairs,breakdown_leave_max,formation_difference,formation_pairs_lower,formation_pairs,formation_leave_max
+centrifuged,GSE141610,denosumab,independent,original,15,15,True,placebo,centrifuged,-0.2023426748593869,205,225,-0.18077142786352363,-0.64830568413586986,197,225,-0.58881382678710614
+centrifuged,GSE141610,denosumab,independent,million,15,15,False,placebo,centrifuged,-0.69117066306887964,202,225,-0.62745799047227169,-0.99575490898074737,191,225,-0.90995682012329837
+enriched,GSE141595,denosumab,independent,original,15,15,False,placebo,enriched,-0.14099551475818684,224,225,-0.13056586374927909,-0.46550825042575461,198,225,-0.42054571896170345
+enriched,GSE141595,denosumab,independent,million,15,15,False,placebo,enriched,-0.4264027522062741,215,225,-0.39529505802652665,-0.71881088835526441,187,225,-0.65115115891751252
+estradiol,GSE72815,estradiol,independent,original,20,19,False,older untreated,estradiol,,,,,,,,
+estradiol,GSE72815,estradiol,independent,million,20,19,False,older untreated,estradiol,,,,,,,,

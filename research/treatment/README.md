@@ -6,6 +6,21 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**Two drugs repeated a gene signal.** Colchicine was above the blood estimate. Pralatrexate relied on one growth reading twice. Other tests raised growth warnings for both. [Check the two results](matched_cells/README.md)
+
+**Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](tissue_check/README.md)
+
+**What did the models add?** A simple model combining the earlier predictions and new measurements found both signals among ten picks. ParticleGAN found one, then none.
+
+**What would change the answer?** Compare bone breakdown and formation in the same samples and check for cell injury before prioritizing a drug for fracture research.
+
+[Look up all 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/)
+
+[Full report](../../RESEARCH.md) · [Eight placebo comparisons](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Model comparison](transfer/README.md)
+
+<details>
+<summary>Lab results, clinical studies and earlier model comparisons</summary>
+
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](trial_events/README.md)
 
 **Colchicine and pralatrexate passed the gene test. Neither held up.** One was tested above our blood estimate. For the other, one growth reading had counted twice and other tests raised warnings. [Why we set both aside](matched_cells/README.md)
@@ -102,7 +117,7 @@
 
 </details>
 
-## Why we’d set azacitidine aside
+**Why we’d set azacitidine aside**
 
 Across 31 cancer cell lines matched by name, the original growth check gave **99%** of the untreated signal. The first run and a separate study each gave **31%** at the same drug level. Slowing growth can also change gene activity. [See the comparison](growth_panels/README.md)
 
@@ -169,4 +184,4 @@ We set aside the ranitidine readings because we couldn’t verify the drug form.
 
 </details>
 
-[Full report](../../RESEARCH.md) · [Eight placebo comparisons](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Model comparison](transfer/README.md)
+</details>
