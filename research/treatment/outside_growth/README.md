@@ -1,5 +1,7 @@
 # Which osteoporosis experiments have the clearest data?
 
+**Timing correction, 17 December.** The second lab used several cell health tests with different reading times. [Checking the source records](../cell_readouts/TIMES.md) shows which conclusions still hold. The original archive labels overstated how closely these tests matched.
+
 **2 of the 12 proposed experiments have well documented checks from two labs.** Mebendazole and triclabendazole have the clearest data for planning the next gene tests. Neither has shown it can prevent fractures here. No medicine earned a treatment recommendation.
 
 ![2 medicines still need two gene readings each. We changed the levels for one proposal.](../../../docs/paired-checks.svg)
@@ -8,7 +10,7 @@
 
 ## What changed?
 
-We started with a lab that measured growth. We found another that measured an energy signal called ATP. A fall can be a warning about the cells. A steady signal cannot tell us that a drug works or is safe. We looked for two levels that the second lab had tested in the same cells with the same method.
+We started with a lab that measured growth. We found another that checked cell health in several ways. A fall can be a warning about the cells. A steady signal cannot tell us that a drug works or is safe. We looked for two levels that the second lab had tested in the same cells with the same method.
 
 | What we can check | Experiments |
 |---|---:|
@@ -32,7 +34,7 @@ Sanger did not add a pair under the same growth and cell rules. None of the 33 p
 
 The immune panel covered a pair within the earlier estimate for 10 medicines. Only isoniazid had both measurements near its original gene tests. Its gene result still fell short. These tests did not measure bone loss.
 
-We could check 46 of 161 earlier comparisons with the same tests at both levels. Of these, 27 lacked the original growth data but already missed the gene target. A new cell check cannot change that. We also checked the 9 comparisons where the old analysis used one growth reading for both levels. None of the nine has a second pair with enough of the same cell lines. Gemcitabine illustrates another limit. Its short ATP test raised no warning near either level, but an earlier growth test did. We kept the warning.
+We could check 46 of 161 earlier comparisons with the same tests at both levels. Of these, 27 lacked the original growth data but already missed the gene target. A new cell check cannot change that. We also checked the 9 comparisons where the old analysis used one growth reading for both levels. None of the nine has a second pair with enough of the same cell lines. Gemcitabine illustrates another limit. Its short cell test raised no warning near either level, but an earlier growth test did. We kept the warning.
 
 [All 329 medicines](coverage.csv) · [Same tests](same_tests.csv.gz) · [Each cell line](next_lines.csv) · [Every alternative](menu.csv.gz) · [Model comparison and common results](RESULTS.md)
 
