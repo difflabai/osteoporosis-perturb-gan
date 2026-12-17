@@ -8,6 +8,8 @@
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](research/treatment/trial_events/README.md)
 
+**We could compare 591 more drug pairs.** Among the clearest new pairs, only pralatrexate reached the gene target on a repeat test. Other tests found poor cell growth. We’d set it aside. [Why the lead fell short](research/treatment/blood_bands/README.md)
+
 **We can compare some drugs across labs.** Keeping the quarter of pairs with the biggest differences raised agreement from 59% to 74%. None of those 1,188 pairs also met both our blood and growth checks. [Where the shortcut worked](research/treatment/close_calls/README.md) · [Before filtering](research/treatment/plate_references/README.md)
 
 **Tirbanibulin missed at both lower levels.** It had looked promising in two labs at a high level. Three readings from lower levels all missed. We have just one reading at the lowest level. [See how close it came](research/treatment/other_routes/README.md)
