@@ -1,0 +1,28 @@
+id,key,name,site,stock,dose,within,pass_direct,pass_separate,measured,screen,readout,scale,warning,fold,nearby,near_warning
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity ERR-HEK293T,2.1464857731,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity HCT116,5.785129171,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,6.8538482069,activity HEK293,0.7358333587,native,False,1.45903435532,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity HEK293T,-1.6714819378,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,6.8538482069,activity HeLa,-1.3293463946,native,False,1.45903435532,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity HepG2,-1.5198517824,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity MCF7,-2.9664582055,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity MDA-kb2,1.0432085143,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,6.8538482069,activity ME-180,-2.4932566398,native,False,1.45903435532,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity PGC/ERR HEK293T,4.1911336829,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,8.24356858065,activity PR-UAS-bla-HEK293T,0.34013352005,native,False,1.21306687779,True,False
+310,CHEMBL42710,eugenol,HEP,EPAPLT0208B15,10,False,True,True,10,image counts,78.9394395902,percent,True,1,True,True
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,8.3,CTRP,102.8,percent,False,1.20481927711,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,10,PRISM,108.427469478,percent,False,1,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity ERR-HEK293T,-35.5593390709,native,True,1.085,True,True
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity HCT116,-15.0446740247,native,False,1.085,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,7.66283524904,activity HEK293,-13.587914256,native,False,1.305,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity HEK293T,-18.456988488,native,False,1.085,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,7.66283524904,activity HeLa,-4.4604720589,native,False,1.305,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity HepG2,-33.6788419912,native,True,1.085,True,True
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity MCF7,-0.7935277121,native,False,1.085,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity MDA-kb2,-13.7943252444,native,False,1.085,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,7.66283524904,activity ME-180,-0.5586631024,native,False,1.305,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity PGC/ERR HEK293T,-32.2795245449,native,True,1.085,True,True
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,9.21658986175,activity PR-UAS-bla-HEK293T,-11.8610984732,native,False,1.085,True,False
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,10,earlier PRISM,33.8554429062,percent,True,1,True,True
+2538,CHEMBL1489,azacitidine,U2,TP0001971C09,10,False,True,True,10,legacy,32.06025,percent,True,1,True,True
