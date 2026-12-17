@@ -1,0 +1,5 @@
+# Independent name check
+
+Two pairs of library labels describe a racemate and a specific stereoisomer, yet point to the same parent in the initial dictionary. A name match may hide different materials. The first pass provisionally linked 726 positions to 719 structures. It found five of the 11 nominated positions. These counts and the eleven names were known before this step.
+
+Use [PubChem](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) complete name matching for **every primary label** before freezing any predictions. This updates identification uniformly. Do not look up secondary names selectively. Store the returned codes, full supplied structure and any disagreement for replay. Treat transient lookup failures as missing. Use unique full parent keys after removing simple counterions. Reject competing large organic components, inconsistent stereochemistry and invalid identifiers. Keep a one-source comparison, a stricter two-source subset and the result on the initial dictionary. Report how many of the eleven can actually be compared. Require exact strong agreement before inheriting a verified medication’s product or exposure information.
