@@ -6,6 +6,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**We found two lab levels for two more medicines in other cells.** Carbamazepine and indomethacin both missed. Azacitidine still has a growth warning. [What did four more studies add?](new_screens/README.md)
+
 **We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. [What the second lab found](reframe/README.md)
 
 **Of 39 drugs with uncertain blood levels, 29 had two lab levels we could compare in at least one scenario.** None passed both checks. Ten still need another level. [What would close the gaps?](free_drug/README.md)

@@ -1,0 +1,15 @@
+match,scope,planned,complete,drugs,missing,both,only_left,only_right,neither,spearman
+paired,all,171,171,37,13,0,1,1,169,-0.0386804905561
+paired,within,72,72,22,1,0,0,0,72,-0.0235384912213
+paired,exact 10,31,31,31,10,0,1,1,29,-0.127822580645
+liver,all,21,21,7,2,0,0,0,21,-0.148051948052
+liver,within,8,8,4,0,0,0,0,8,-0.166666666667
+liver,exact 10,7,7,7,2,0,0,0,7,0.142857142857
+HEP vs original,all,22,16,16,5,0,1,1,14,-0.358823529412
+HEP vs original,within,4,3,3,0,0,0,0,3,-0.5
+HEP vs original,exact 10,22,16,16,5,0,1,1,14,-0.358823529412
+T vs original,all,25,18,18,13,0,0,2,16,-0.323013415893
+T vs original,exact 10,25,18,18,13,0,0,2,16,-0.323013415893
+U2 vs original,all,22,16,16,5,1,0,0,15,0.314705882353
+U2 vs original,within,4,3,3,0,0,0,0,3,-0.5
+U2 vs original,exact 10,22,16,16,5,1,0,0,15,0.314705882353
