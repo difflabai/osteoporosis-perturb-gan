@@ -17,6 +17,8 @@
 <details>
 <summary>Which measurements could we reuse?</summary>
 
+**Can we skip some repeat tests?** Cutting repeats in half lost about a third of the signals. A limit of ten worked better, but it still lost at least one in 29% of replays. [See what we’d miss](research/treatment/repeat_value/README.md)
+
 **Neither of the two best documented plans held up.** Mebendazole fits only some groups. A recorded test changes which levels to use for triclabendazole. Lower levels let us reuse one lab’s data for omeprazole. [Which tests still fit?](research/treatment/active_parent/README.md)
 
 </details>
