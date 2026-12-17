@@ -1,0 +1,59 @@
+kind,scope,pairs_at_level,pairs,drugs,families,levels,sources,direct,median_direct,median_component,targets,one_shared
+unpaired,10,11759,11759,161,148,1,22,1217,0,40,,
+unpaired,lower,409,110,32,32,9,10,409,1,6,,
+unpaired,blood,182,153,34,34,6,12,87,0,40,,
+unpaired,growth in blood,58,37,17,17,5,6,55,1,6,,
+unpaired,blood below 10,83,54,20,20,5,5,83,1,6,,
+unpaired,growth in blood below 10,55,34,14,14,4,3,55,1,6,,
+unpaired,10 / with direct,1217,1217,161,148,1,22,1217,1,40,,
+unpaired,10 / no direct,10542,10542,161,148,1,22,0,0,40,,
+unpaired,10 / growth,504,504,34,34,1,16,66,0,40,,
+unpaired,lower / with direct,409,110,32,32,9,10,409,1,6,,
+unpaired,lower / no direct,0,0,0,0,0,0,0,,,,
+unpaired,lower / growth,194,64,18,18,5,3,194,1,6,,
+unpaired,blood / with direct,87,58,24,24,6,7,87,1,6,,
+unpaired,blood / no direct,95,95,15,15,1,9,0,0,40,,
+unpaired,blood / growth,58,37,17,17,5,6,55,1,6,,
+unpaired,growth in blood / with direct,55,34,14,14,4,3,55,1,6,,
+unpaired,growth in blood / no direct,3,3,3,3,1,3,0,0,40,,
+checked,10,782,782,131,124,1,36,604,9,39,17,23
+checked,lower,3568,743,92,90,16,23,3568,12,2,18,28
+checked,blood,479,265,58,56,16,17,479,12,2,9,4
+checked,growth in blood,148,86,30,29,13,15,148,11,2,8,2
+checked,blood below 10,477,265,58,56,15,17,477,12,2,9,4
+checked,growth in blood below 10,148,86,30,29,13,15,148,11,2,8,2
+checked,10 / with direct,604,604,101,98,1,30,604,10,39,14,1
+checked,10 / no direct,178,178,82,77,1,25,0,0,39,12,22
+checked,10 / growth,39,39,22,22,1,20,13,0,39,9,2
+checked,10 / one shared,23,23,24,24,1,7,1,0,39,5,23
+checked,10 / positions changed,35,35,15,15,1,15,10,0,39,6,0
+checked,10 / projects changed,35,35,15,15,1,15,10,0,39,6,0
+checked,10 / exclusive sources,65,65,39,39,1,17,12,0,39,10,23
+checked,10 / one shared and moved,0,0,0,0,0,0,0,,,0,0
+checked,10 / projects and positions changed,35,35,15,15,1,15,10,0,39,6,0
+checked,lower / with direct,3568,743,92,90,16,23,3568,12,2,18,28
+checked,lower / no direct,0,0,0,0,0,0,0,,,0,0
+checked,lower / growth,776,193,44,43,16,22,776,11,5,14,11
+checked,lower / one shared,28,27,26,25,9,14,28,14,2,10,28
+checked,lower / positions changed,0,0,0,0,0,0,0,,,0,0
+checked,lower / projects changed,0,0,0,0,0,0,0,,,0,0
+checked,lower / exclusive sources,29,28,26,25,9,14,29,15,2,11,28
+checked,lower / one shared and moved,0,0,0,0,0,0,0,,,0,0
+checked,lower / projects and positions changed,0,0,0,0,0,0,0,,,0,0
+checked,blood / with direct,479,265,58,56,16,17,479,12,2,9,4
+checked,blood / no direct,0,0,0,0,0,0,0,,,0,0
+checked,blood / growth,148,86,30,29,13,15,148,11,2,8,2
+checked,blood / one shared,4,4,6,6,3,6,4,13.5,3.5,3,4
+checked,blood / positions changed,0,0,0,0,0,0,0,,,0,0
+checked,blood / projects changed,0,0,0,0,0,0,0,,,0,0
+checked,blood / exclusive sources,4,4,6,6,3,6,4,13.5,3.5,3,4
+checked,blood / one shared and moved,0,0,0,0,0,0,0,,,0,0
+checked,blood / projects and positions changed,0,0,0,0,0,0,0,,,0,0
+checked,growth in blood / with direct,148,86,30,29,13,15,148,11,2,8,2
+checked,growth in blood / no direct,0,0,0,0,0,0,0,,,0,0
+checked,growth in blood / one shared,2,2,4,4,2,4,2,18.5,2,2,2
+checked,growth in blood / positions changed,0,0,0,0,0,0,0,,,0,0
+checked,growth in blood / projects changed,0,0,0,0,0,0,0,,,0,0
+checked,growth in blood / exclusive sources,2,2,4,4,2,4,2,18.5,2,2,2
+checked,growth in blood / one shared and moved,0,0,0,0,0,0,0,,,0,0
+checked,growth in blood / projects and positions changed,0,0,0,0,0,0,0,,,0,0
