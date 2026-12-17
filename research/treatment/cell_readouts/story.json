@@ -1,0 +1,27 @@
+{
+  "label": "Osteoporosis",
+  "panel": "VDR",
+  "counts": [
+    168,
+    2,
+    0,
+    186,
+    19,
+    147
+  ],
+  "follow": "Vitamin D response",
+  "first": "Showed a receptor signal",
+  "second": "Also kept enough cell energy",
+  "title": "Did the signal hold up?",
+  "take": "2 of 168 medicines appeared to switch on the vitamin D receptor. Both lost nearly all the cell energy signal.",
+  "intro": "The two were tamoxifen and dronedarone. Each time the receptor test looked promising, the energy reading fell by at least 95 points. We allowed a drop of 20.",
+  "detail": "The two readings were taken at the same drug level in kidney cells. We can’t tell whether either drug helps build bone or prevents fractures from this test.",
+  "why": "We’d need a receptor response in cells that still have energy. A separate test would have to measure what happens to bone.",
+  "knob": "showed a receptor signal",
+  "miss": "The receptor signal didn’t reach our cutoff.",
+  "hit": "The receptor signal rose, but cell energy fell too far.",
+  "word": "Receptor signal rose",
+  "limit": "cell energy check",
+  "raw": "Vitamin D receptor and ATP",
+  "check": "Cell energy was too low"
+}
