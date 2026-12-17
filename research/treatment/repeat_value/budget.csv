@@ -1,0 +1,409 @@
+roster,panel,cross,policy,method,pool,positive_first,possible,tests,first,second,both,missed,clear,warning,unknown
+Common list,10 µM,0,All positives,Repeat all positives,158,13,9,13,13,9,9,0,1,7,1
+Common list,10 µM,0,Choose ten,First unchanged,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First unchanged,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,First adjusted,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First adjusted,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Training mean,158,13,9,10,2,2,2,7,0,2,0
+Common list,10 µM,0,Half of positives,Training mean,158,13,9,7,7,5,5,4,1,4,0
+Common list,10 µM,0,Choose ten,Level,158,13,9,10,2,2,2,7,0,2,0
+Common list,10 µM,0,Half of positives,Level,158,13,9,7,7,5,5,4,1,4,0
+Common list,10 µM,0,Choose ten,First linear,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First linear,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,First and level,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First and level,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Prior and level,158,13,9,10,5,2,2,7,1,1,0
+Common list,10 µM,0,Half of positives,Prior and level,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Combined ridge,158,13,9,10,8,4,4,5,1,3,0
+Common list,10 µM,0,Half of positives,Combined ridge,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Measured ridge,158,13,9,10,8,4,4,5,1,3,0
+Common list,10 µM,0,Half of positives,Measured ridge,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,First ridge,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First ridge,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Shuffled first,158,13,9,10,1,0,0,9,0,0,0
+Common list,10 µM,0,Half of positives,Shuffled first,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,First and level 25%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First and level 25%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Prior and level 25%,158,13,9,10,0,0,0,9,0,0,0
+Common list,10 µM,0,Half of positives,Prior and level 25%,158,13,9,7,7,6,6,3,1,4,1
+Common list,10 µM,0,Choose ten,Combined ridge 25%,158,13,9,10,7,6,6,3,1,4,1
+Common list,10 µM,0,Half of positives,Combined ridge 25%,158,13,9,7,7,6,6,3,1,4,1
+Common list,10 µM,0,Choose ten,Measured ridge 25%,158,13,9,10,7,6,6,3,1,4,1
+Common list,10 µM,0,Half of positives,Measured ridge 25%,158,13,9,7,7,6,6,3,1,4,1
+Common list,10 µM,0,Choose ten,First ridge 25%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First ridge 25%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,First and level 50%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First and level 50%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Prior and level 50%,158,13,9,10,4,2,2,7,1,1,0
+Common list,10 µM,0,Half of positives,Prior and level 50%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Combined ridge 50%,158,13,9,10,6,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Combined ridge 50%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Measured ridge 50%,158,13,9,10,6,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Measured ridge 50%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,First ridge 50%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First ridge 50%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,First and level 75%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First and level 75%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Prior and level 75%,158,13,9,10,4,1,1,8,1,0,0
+Common list,10 µM,0,Half of positives,Prior and level 75%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Combined ridge 75%,158,13,9,10,7,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Combined ridge 75%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Measured ridge 75%,158,13,9,10,7,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Measured ridge 75%,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,First ridge 75%,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First ridge 75%,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Combined ridge fit folds,158,13,9,10,6,2,2,7,1,1,0
+Common list,10 µM,0,Half of positives,Combined ridge fit folds,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,First and level fit folds,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First and level fit folds,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,First ridge fit folds,158,13,9,10,10,9,9,0,1,7,1
+Common list,10 µM,0,Half of positives,First ridge fit folds,158,13,9,7,7,7,7,2,1,6,0
+Common list,10 µM,0,Choose ten,Initial / 22,158,13,9,10,2,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,Initial / 22,158,13,9,7,7,4,4,5,0,4,0
+Common list,10 µM,0,Choose ten,Mean / 22,158,13,9,10,7,4,4,5,1,3,0
+Common list,10 µM,0,Half of positives,Mean / 22,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,Random / 22,158,13,9,10,5,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Random / 22,158,13,9,7,7,5,5,4,1,4,0
+Common list,10 µM,0,Choose ten,Gaussian / 22,158,13,9,10,3,2,2,7,1,1,0
+Common list,10 µM,0,Half of positives,Gaussian / 22,158,13,9,7,7,5,5,4,1,3,1
+Common list,10 µM,0,Choose ten,ParticleGAN 300 / 22,158,13,9,10,0,0,0,9,0,0,0
+Common list,10 µM,0,Half of positives,ParticleGAN 300 / 22,158,13,9,7,7,6,6,3,0,5,1
+Common list,10 µM,0,Choose ten,ParticleGAN 300 measured / 22,158,13,9,10,0,0,0,9,0,0,0
+Common list,10 µM,0,Half of positives,ParticleGAN 300 measured / 22,158,13,9,7,7,6,6,3,0,5,1
+Common list,10 µM,0,Choose ten,ParticleGAN 750 / 22,158,13,9,10,7,4,4,5,1,3,0
+Common list,10 µM,0,Half of positives,ParticleGAN 750 / 22,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,ParticleGAN 750 measured / 22,158,13,9,10,8,5,5,4,1,4,0
+Common list,10 µM,0,Half of positives,ParticleGAN 750 measured / 22,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,ParticleGAN 1200 / 22,158,13,9,10,8,5,5,4,1,4,0
+Common list,10 µM,0,Half of positives,ParticleGAN 1200 / 22,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,ParticleGAN 1200 measured / 22,158,13,9,10,8,5,5,4,1,4,0
+Common list,10 µM,0,Half of positives,ParticleGAN 1200 measured / 22,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,Initial / 251,158,13,9,10,5,1,1,8,1,0,0
+Common list,10 µM,0,Half of positives,Initial / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Mean / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,Mean / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,Random / 251,158,13,9,10,3,2,2,7,0,2,0
+Common list,10 µM,0,Half of positives,Random / 251,158,13,9,7,7,5,5,4,0,4,1
+Common list,10 µM,0,Choose ten,Gaussian / 251,158,13,9,10,5,3,3,6,1,2,0
+Common list,10 µM,0,Half of positives,Gaussian / 251,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,ParticleGAN 300 / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 300 / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,ParticleGAN 300 measured / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 300 measured / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,ParticleGAN 750 / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 750 / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,ParticleGAN 750 measured / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 750 measured / 251,158,13,9,7,7,4,4,5,1,3,0
+Common list,10 µM,0,Choose ten,ParticleGAN 1200 / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 1200 / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,0,Choose ten,ParticleGAN 1200 measured / 251,158,13,9,10,4,1,1,8,0,1,0
+Common list,10 µM,0,Half of positives,ParticleGAN 1200 measured / 251,158,13,9,7,7,3,3,6,1,2,0
+Common list,10 µM,1,All positives,Repeat all positives,16,3,0,3,3,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First unchanged,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First unchanged,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First adjusted,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First adjusted,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Training mean,16,3,0,10,1,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Training mean,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Level,16,3,0,10,1,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Level,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First linear,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First linear,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First and level,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First and level,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Prior and level,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Prior and level,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Combined ridge,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Combined ridge,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Measured ridge,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Measured ridge,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First ridge,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First ridge,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Shuffled first,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Shuffled first,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First and level 25%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First and level 25%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Prior and level 25%,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Prior and level 25%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Combined ridge 25%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Combined ridge 25%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Measured ridge 25%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Measured ridge 25%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First ridge 25%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First ridge 25%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First and level 50%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First and level 50%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Prior and level 50%,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Prior and level 50%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Combined ridge 50%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Combined ridge 50%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Measured ridge 50%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Measured ridge 50%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First ridge 50%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First ridge 50%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First and level 75%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First and level 75%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Prior and level 75%,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Prior and level 75%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Combined ridge 75%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Combined ridge 75%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Measured ridge 75%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Measured ridge 75%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First ridge 75%,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First ridge 75%,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Combined ridge fit folds,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Combined ridge fit folds,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First and level fit folds,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First and level fit folds,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,First ridge fit folds,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,First ridge fit folds,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Initial / 22,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Initial / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Mean / 22,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Mean / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Random / 22,16,3,0,10,2,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Random / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Gaussian / 22,16,3,0,10,2,0,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Gaussian / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 300 / 22,16,3,0,10,1,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 300 / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 300 measured / 22,16,3,0,10,1,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 300 measured / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 750 / 22,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 750 / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 750 measured / 22,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 750 measured / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 1200 / 22,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 1200 / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 1200 measured / 22,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 1200 measured / 22,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Initial / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Initial / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Mean / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Mean / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Random / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Random / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,Gaussian / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,Gaussian / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 300 / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 300 / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 300 measured / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 300 measured / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 750 / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 750 / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 750 measured / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 750 measured / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 1200 / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 1200 / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,10 µM,1,Choose ten,ParticleGAN 1200 measured / 251,16,3,0,10,3,1,0,0,0,0,0
+Common list,10 µM,1,Half of positives,ParticleGAN 1200 measured / 251,16,3,0,2,2,0,0,0,0,0,0
+Common list,Within blood estimate,0,All positives,Repeat all positives,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First unchanged,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First unchanged,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First adjusted,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First adjusted,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Training mean,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Training mean,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Level,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Level,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First linear,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First linear,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First and level,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First and level,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Prior and level,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Prior and level,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Combined ridge,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Combined ridge,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Measured ridge,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Measured ridge,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First ridge,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First ridge,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Shuffled first,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Shuffled first,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First and level 25%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First and level 25%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Prior and level 25%,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Prior and level 25%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Combined ridge 25%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Combined ridge 25%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Measured ridge 25%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Measured ridge 25%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First ridge 25%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First ridge 25%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First and level 50%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First and level 50%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Prior and level 50%,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Prior and level 50%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Combined ridge 50%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Combined ridge 50%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Measured ridge 50%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Measured ridge 50%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First ridge 50%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First ridge 50%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First and level 75%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First and level 75%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Prior and level 75%,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Prior and level 75%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Combined ridge 75%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Combined ridge 75%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Measured ridge 75%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Measured ridge 75%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First ridge 75%,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First ridge 75%,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Combined ridge fit folds,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Combined ridge fit folds,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First and level fit folds,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First and level fit folds,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,First ridge fit folds,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,First ridge fit folds,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Initial / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Initial / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Mean / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Mean / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Random / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Random / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Gaussian / 22,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Gaussian / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 300 / 22,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 300 / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 300 measured / 22,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 300 measured / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 750 / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 750 / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 750 measured / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 750 measured / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 1200 / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 1200 / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 1200 measured / 22,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 1200 measured / 22,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Initial / 251,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Initial / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Mean / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Mean / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Random / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,Random / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,Gaussian / 251,99,1,1,10,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Half of positives,Gaussian / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 300 / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 300 / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 300 measured / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 300 measured / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 750 / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 750 / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 750 measured / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 750 measured / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 1200 / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 1200 / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,0,Choose ten,ParticleGAN 1200 measured / 251,99,1,1,10,0,0,0,1,0,0,0
+Common list,Within blood estimate,0,Half of positives,ParticleGAN 1200 measured / 251,99,1,1,1,1,1,1,0,0,1,0
+Common list,Within blood estimate,1,All positives,Repeat all positives,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First unchanged,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First unchanged,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First adjusted,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First adjusted,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Training mean,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Training mean,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Level,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Level,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First linear,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First linear,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First and level,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First and level,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Prior and level,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Prior and level,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Combined ridge,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Combined ridge,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Measured ridge,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Measured ridge,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First ridge,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First ridge,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Shuffled first,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Shuffled first,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First and level 25%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First and level 25%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Prior and level 25%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Prior and level 25%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Combined ridge 25%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Combined ridge 25%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Measured ridge 25%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Measured ridge 25%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First ridge 25%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First ridge 25%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First and level 50%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First and level 50%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Prior and level 50%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Prior and level 50%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Combined ridge 50%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Combined ridge 50%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Measured ridge 50%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Measured ridge 50%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First ridge 50%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First ridge 50%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First and level 75%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First and level 75%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Prior and level 75%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Prior and level 75%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Combined ridge 75%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Combined ridge 75%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Measured ridge 75%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Measured ridge 75%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First ridge 75%,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First ridge 75%,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Combined ridge fit folds,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Combined ridge fit folds,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First and level fit folds,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First and level fit folds,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,First ridge fit folds,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,First ridge fit folds,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Initial / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Initial / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Mean / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Mean / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Random / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Random / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Gaussian / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Gaussian / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 300 / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 300 / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 300 measured / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 300 measured / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 750 / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 750 / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 750 measured / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 750 measured / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 1200 / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 1200 / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 1200 measured / 22,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 1200 measured / 22,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Initial / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Initial / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Mean / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Mean / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Random / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Random / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,Gaussian / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,Gaussian / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 300 / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 300 / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 300 measured / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 300 measured / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 750 / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 750 / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 750 measured / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 750 measured / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 1200 / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 1200 / 251,2,0,0,0,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Choose ten,ParticleGAN 1200 measured / 251,2,0,0,2,0,0,0,0,0,0,0
+Common list,Within blood estimate,1,Half of positives,ParticleGAN 1200 measured / 251,2,0,0,0,0,0,0,0,0,0,0
+All lab readings,10 µM,0,All positives,Repeat all positives,158,13,9,13,13,9,9,0,1,7,1
+All lab readings,10 µM,0,Choose ten,First unchanged,158,13,9,10,10,9,9,0,1,7,1
+All lab readings,10 µM,0,Half of positives,First unchanged,158,13,9,7,7,7,7,2,1,6,0
+All lab readings,10 µM,1,All positives,Repeat all positives,16,3,0,3,3,0,0,0,0,0,0
+All lab readings,10 µM,1,Choose ten,First unchanged,16,3,0,10,3,1,0,0,0,0,0
+All lab readings,10 µM,1,Half of positives,First unchanged,16,3,0,2,2,0,0,0,0,0,0
+All lab readings,Within blood estimate,0,All positives,Repeat all positives,155,1,1,1,1,1,1,0,0,1,0
+All lab readings,Within blood estimate,0,Choose ten,First unchanged,155,1,1,10,1,1,1,0,0,1,0
+All lab readings,Within blood estimate,0,Half of positives,First unchanged,155,1,1,1,1,1,1,0,0,1,0
+All lab readings,Within blood estimate,1,All positives,Repeat all positives,4,0,0,0,0,0,0,0,0,0,0
+All lab readings,Within blood estimate,1,Choose ten,First unchanged,4,0,0,4,0,0,0,0,0,0,0
+All lab readings,Within blood estimate,1,Half of positives,First unchanged,4,0,0,0,0,0,0,0,0,0,0
