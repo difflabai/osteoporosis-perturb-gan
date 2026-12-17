@@ -6,6 +6,8 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](trial_events/README.md)
+
 **We can put 52 readings on hold.** For 30 medicines, a repeated miss at one level means that measuring the other level can’t make that pair pass. [Which missing tests could wait?](split_studies/README.md)
 
 **We found two lab levels for two more medicines in other cells.** Carbamazepine and indomethacin both missed. Azacitidine still has a growth warning. [What did four more studies add?](new_screens/README.md)
