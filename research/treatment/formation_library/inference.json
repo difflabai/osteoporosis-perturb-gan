@@ -1,0 +1,20 @@
+{
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "precision": "bfloat16",
+  "batch": 1,
+  "inputs": "9afea3eb33fa85959f03b9ce8f0f2a67ebb4b6e61854befedd526a918110093f",
+  "compounds": "d72babb86513b29174a4fc1624883ed14ce66944d61cdbd1759b61af2e21cc39",
+  "particlegan": "0.18.1",
+  "recipe": "unified_v17",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.25.1",
+  "cuda": "13.0",
+  "attention": "sdpa",
+  "gpu": "NVIDIA RTX A6000",
+  "exact_prefixes": 1058,
+  "min_prefix_cosine": 0.9999999999999997,
+  "values": "10c93a971a27028bc8552593d0e28ea9ae38998b623db61d22a01b655bf6676b",
+  "index": "144989a042c5cfb2d5d3fc1fe023aa648bb2a8272f8c6fba77da2d884ff49d68",
+  "new": 3171,
+  "reused": 3
+}
