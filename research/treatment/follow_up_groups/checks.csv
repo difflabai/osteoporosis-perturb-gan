@@ -1,0 +1,34 @@
+first,second,kind,medicines,check,first_start,first_n,second_start,second_n,df,first_clusters,second_clusters,first_effective,second_effective,before,after,worst,first_events,second_events,unadjusted,first_pct,second_pct,difference,low,high,se,p,decision
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,early,599,557,1276,1170,174,246,309,353.19699,631.56945,0.46667519,0.0019849725,years_on,14,32,0.19038353,2.6785757,2.4334932,0.24508258,-1.6903755,2.1805407,0.98062851,0.80294096,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,late,330,311,1463,1335,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,sustained,799,749,2283,2095,376,393,612,473.48853,1085.0623,0.39280337,0.0013876412,years_on,16,51,-0.18142191,2.4153291,2.3602444,0.055084725,-1.3934246,1.503594,0.73667004,0.94043326,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,again,784,737,2262,2099,357,378,597,490.3124,1119.4096,0.37350495,0.0013761377,years_on,16,47,-0.13386542,2.3458571,2.0743576,0.27149953,-1.2338118,1.7768109,0.76542636,0.72302105,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,limb,929,868,2739,2505,382,421,628,556.395,1317.6967,0.38108572,0.0011447565,years_on,13,46,-0.21795502,1.72271,1.6871386,0.035571431,-1.2218792,1.293022,0.63953553,0.95567303,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,women,568,535,1530,1400,324,333,540,346.42938,704.97855,0.43010697,0.0022115255,years_on,14,44,-1.1509352,2.6014434,2.7843963,-0.18295289,-2.029355,1.6634492,0.93854019,0.84556721,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,women_bone,35,34,74,74,,,,,,,,,,,,,,,,,,,few people
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,no_coronary,687,649,1562,1456,345,369,566,410.99238,813.43717,0.42195389,0.0016624524,years_on,11,29,-0.30031163,1.7379932,1.8786059,-0.14061273,-1.566411,1.2851856,0.72490949,0.84631133,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,stairs,678,662,1846,1801,335,369,570,433.1812,954.56812,0.40542252,0.0015395933,years_on,81,274,-2.3193563,11.652325,12.828004,-1.175679,-4.3131115,1.9617536,1.5949771,0.46156932,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,without_use,929,868,2739,2505,382,421,628,556.2562,1318.5503,0.38108572,0.0011438972,years_on,18,58,-0.25718676,2.1964565,2.2842832,-0.08782674,-1.4491226,1.2734692,0.69235093,0.89912355,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,omit metoprolol,929,868,145,135,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,omit bisoprolol,929,868,2696,2467,380,421,626,555.61994,1298.0026,0.38391606,0.0011561707,years_on,18,58,-0.30288572,2.1932436,2.3353322,-0.14208857,-1.508411,1.2242338,0.69489577,0.83809207,comparable
+atenolol,group,group,metoprolol|bisoprolol|nebivolol,omit nebivolol,929,868,2637,2408,378,421,620,556.24385,1268.1469,0.36826761,0.0011243713,years_on,18,56,-0.29689451,2.1859045,2.34018,-0.15427554,-1.512529,1.2039779,0.69078032,0.8233953,comparable
+atenolol,metoprolol,largest,metoprolol,early,599,557,1206,1105,171,246,301,352.95128,602.42217,0.44451756,0.00193581,years_on,14,30,0.17019187,2.6891398,2.5421523,0.14698745,-1.8094957,2.1034706,0.99115937,0.88228193,comparable
+atenolol,metoprolol,largest,metoprolol,late,330,311,1388,1265,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,metoprolol,largest,metoprolol,sustained,799,749,2167,1986,371,393,602,472.7394,1031.7509,0.38609399,0.0013912676,years_on,16,49,-0.26469079,2.4045079,2.477419,-0.072911108,-1.52803,1.3822078,0.73999927,0.92156576,comparable
+atenolol,metoprolol,largest,metoprolol,again,784,737,2146,1988,352,378,589,489.26373,1063.2202,0.36967596,0.0013608436,years_on,16,46,-0.23524045,2.3234695,2.1955929,0.12787662,-1.374174,1.6299273,0.76373145,0.86712265,comparable
+atenolol,metoprolol,largest,metoprolol,limb,929,868,2594,2370,376,421,617,555.40256,1248.6083,0.37097719,0.0011357245,years_on,13,44,-0.27103874,1.7097132,1.7416063,-0.031893123,-1.2831432,1.2193569,0.63634967,0.96005428,comparable
+atenolol,metoprolol,largest,metoprolol,women,568,535,1438,1315,318,333,526,344.76191,664.50516,0.41604056,0.0022620392,years_on,14,42,-1.2639504,2.5408688,2.9347191,-0.39385034,-2.2266105,1.4389098,0.93154,0.67273068,comparable
+atenolol,metoprolol,largest,metoprolol,women_bone,35,34,68,68,,,,,,,,,,,,,,,,,,,few people
+atenolol,metoprolol,largest,metoprolol,no_coronary,687,649,1467,1366,335,369,550,409.92244,767.06996,0.4085716,0.0016530195,years_on,11,29,-0.44485417,1.6863732,2.0343252,-0.34795197,-1.7738008,1.0778968,0.72485899,0.63152139,comparable
+atenolol,metoprolol,largest,metoprolol,stairs,678,662,1741,1702,330,369,561,431.56102,906.03737,0.41070705,0.0015294407,years_on,81,258,-2.2055482,11.763848,12.715828,-0.95197924,-4.0952487,2.1912902,1.5978566,0.55172716,comparable
+atenolol,metoprolol,largest,metoprolol,without_use,929,868,2594,2370,376,421,617,555.34804,1249.3378,0.37097719,0.0011352977,years_on,18,56,-0.34514445,2.1795533,2.3947529,-0.21519963,-1.5791549,1.1487557,0.69366831,0.75655475,comparable
+atenolol,nebivolol,single,nebivolol,early,599,557,57,54,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,late,330,311,45,43,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,sustained,799,749,80,77,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,again,784,737,84,81,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,limb,929,868,102,97,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,women,568,535,68,63,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,women_bone,35,34,<10,<10,,,,,,,,,,,,,,,,,,,few people
+atenolol,nebivolol,single,nebivolol,no_coronary,687,649,69,65,,,,,,,,,,,,,,,,,,,few outcomes
+atenolol,nebivolol,single,nebivolol,stairs,678,662,78,74,146,369,68,145.47991,50.978956,0.69028482,0.029595529,year_2008,81,11,-3.0563929,12.340654,15.388206,-3.0475525,-10.426662,4.3315573,3.7337142,0.41570094,comparable
+atenolol,nebivolol,single,nebivolol,without_use,929,868,102,97,,,,,,,,,,,,,,,,,,,few outcomes
