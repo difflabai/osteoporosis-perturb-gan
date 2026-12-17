@@ -1,0 +1,49 @@
+{
+  "attempts": [
+    {
+      "failure": "Numerical failure at step 103",
+      "order": "original",
+      "steps": []
+    },
+    {
+      "failure": "",
+      "order": "reversed",
+      "steps": [
+        300,
+        750,
+        1200
+      ]
+    }
+  ],
+  "example_ids": [
+    3,
+    2,
+    36,
+    33,
+    4,
+    38,
+    35,
+    62,
+    21,
+    16,
+    42,
+    27,
+    46,
+    5,
+    47,
+    48,
+    45,
+    19,
+    30,
+    50,
+    60,
+    51,
+    17,
+    24
+  ],
+  "held_side": 1,
+  "recipe": "unified_v17",
+  "release": "0.18.1",
+  "seed": 22,
+  "study": "osteo"
+}

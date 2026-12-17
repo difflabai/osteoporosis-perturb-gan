@@ -2,6 +2,8 @@
 
 **Cutting repeats in half lost about a third of the signals. A limit of ten worked better, but it still lost at least one in 29% of replays.** Of 158 medicines, 13 looked promising on a first plate. Nine did again on a second plate. Only azacitidine also cleared the growth check here.
 
+For a [stricter comparison](../repeat_pattern/README.md), we held out entire lab plates as well as drug families. This left 126 medicines at 10 µM. Adapalene, colchicine, midostaurin, sunitinib and tirbanibulin repeated at 10 µM. All five had growth warnings. None was covered by the earlier blood estimate.
+
 ![Keep every positive, up to ten or half. Retained 100%, 96%, 66% of double positives respectively.](../../../docs/repeat-value.svg)
 
 [Look up the medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#repeat-value) · [First and second readings](medicines.csv) · [Change the budget](expected.csv)
