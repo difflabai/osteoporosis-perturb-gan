@@ -12,7 +12,7 @@
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](#tissue-check)
 
-**One gene score spotted two bone formation warnings, then missed most warnings in another study.** We still need to measure formation directly. [Check the second study](#wider-tests)
+**We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](#formation-library)
 
 **What did the models add?** A simple model found both gene signals in ten picks. ParticleGAN found one and then none. [What happened in people?](#trial-events)
 
@@ -47,7 +47,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[Check the second study](#wider-tests) · [Check missed warnings](#drug-readouts) · [Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[What the bone screen could tell us](#formation-library) · [Check the second study](#wider-tests) · [Check missed warnings](#drug-readouts) · [Check the bone test](#tissue-check) · [What the second lab found](#second-lab) · [Compare both trials](#matched-trials) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1283,6 +1283,31 @@ ALP per DNA at most 70% of control. A hit is a warning. Retrospective. Same 48 c
 | Tissue + CellGemma + ParticleGAN | 0 / 5 | 0 |
 | Training mean | 0 / 5 | 1 |
 | Without SPP1 | 0 / 5 | 0 |
+
+### Recovering a published bone cell shortlist
+
+On the eleven-entry shortlist in Table 1 after a mouse cell ALP screen at 10 µM. Unlisted entries have no individual effect label. Retrospective. Five selections from the same 550 compounds. Training relatives withheld. Drug response profiles at 5–20 µM. Prior study and published names already known. [Source](research/treatment/formation_library/PLAN.md) · [Registered lists](research/rounds/2026-12-17-formation-library/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Denosumab | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| Four inferred genes | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Two measured genes | 0 / 5 | 0 |
+| Without ACP5 | 0 / 5 | 0 |
+| Without CTSK | 0 / 5 | 0 |
+| Without MMP9 | 0 / 5 | 0 |
+| Without TNFRSF11A | 0 / 5 | 0 |
 
 ### Osteoporosis · repeated changes at two lower levels
 

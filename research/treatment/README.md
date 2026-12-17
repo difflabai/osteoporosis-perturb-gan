@@ -10,7 +10,7 @@
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](tissue_check/README.md)
 
-**One gene score spotted two bone formation warnings, then missed most warnings in another study.** We still need to measure formation directly. [Check the second study](wider_tests/README.md)
+**We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](formation_library/README.md)
 
 **What did the models add?** A simple model combining the earlier predictions and new measurements found both signals among ten picks. ParticleGAN found one, then none.
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier comparison of bone formation warnings · [Check the second study](wider_tests/README.md)
 
 Earlier five-pick comparison · [Check missed warnings](drug_readouts/README.md)
 

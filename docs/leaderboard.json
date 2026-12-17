@@ -40370,6 +40370,598 @@
       }
     },
     {
+      "id": "2026-12-17-formation-library",
+      "status": "Scored",
+      "title": "Recovering a published bone cell shortlist",
+      "endpoint": "On the eleven-entry shortlist in Table 1 after a mouse cell ALP screen at 10 µM. Unlisted entries have no individual effect label.",
+      "design": "Retrospective. Five selections from the same 550 compounds. Training relatives withheld. Drug response profiles at 5–20 µM. Prior study and published names already known.",
+      "source": "research/treatment/formation_library/PLAN.md",
+      "results": [
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "1-(2-Chlorophenyl)-1-(4-chlorophenyl)-2,2-dichloroethane (JWBOIMRXGHLCPP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PQ401 (YBLWOZUPHDKFOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenoxybenzamine hydrochloride (QZVCTJOXCFMACW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "1-(2-Chlorophenyl)-1-(4-chlorophenyl)-2,2-dichloroethane (JWBOIMRXGHLCPP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PQ401 (YBLWOZUPHDKFOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenoxybenzamine hydrochloride (QZVCTJOXCFMACW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma prefix",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PQ401 (YBLWOZUPHDKFOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "2-Hydroxysaclofen (WBSMZVIMANOCNX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "1-(m-Chlorophenyl)-biguanide hydrochloride (DIHXJZHAIHGSAW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "1-(2-Chlorophenyl)-1-(4-chlorophenyl)-2,2-dichloroethane (JWBOIMRXGHLCPP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "YS-035 hydrochloride (OXZMQFKVNVQMLI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "1-(2-Chlorophenyl)-1-(4-chlorophenyl)-2,2-dichloroethane (JWBOIMRXGHLCPP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PQ401 (YBLWOZUPHDKFOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clorgyline hydrochloride (BTFHLQRNAMSNLC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "YS-035 hydrochloride (OXZMQFKVNVQMLI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fenofibrate (YMTINGFKWWXKFG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fenofibrate (YMTINGFKWWXKFG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Coverage",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Roscovitine (BTIHMVBBUGXLCJ-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene hydrochloride (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trifluoperazine dihydrochloride (ZEWQUBUPAILYHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Thioridazine hydrochloride (KLBQZWRITKRQQV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY-294,002 hydrochloride (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Denosumab",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tyrphostin 1 (UOHFCPXBKJPCAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nocodazole (KYRVNWMVYQXFEU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Milrinone (PZRHRDRVRGEVNW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riluzole (FTALBRSUTCGOEG-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tetraethylthiuram disulfide (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Calmidazolium chloride (CTKNMSVWMRRCPW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "beta-Chloro-L-alanine hydrochloride (ASBJGPTTYPEMLP-REOHCLBHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Emetine dihydrochloride hydrate (AUVVAXYIELKVAI-CKBKHPSWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Four inferred genes",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tetradecylthioacetic acid (IPBCWPPBAWQYOO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Venlafaxine hydrochloride (PNVNVHUZROJLTJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bepridil hydrochloride (UIEATEWHFDRYRU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fluoxetine hydrochloride (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tetraethylthiuram disulfide (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Calmidazolium chloride (CTKNMSVWMRRCPW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "beta-Chloro-L-alanine hydrochloride (ASBJGPTTYPEMLP-REOHCLBHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Emetine dihydrochloride hydrate (AUVVAXYIELKVAI-CKBKHPSWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SC 19220 (KNURFLJTOUGOOQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlormezanone (WEQAYVWKMWHEJO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "1-(m-Chlorophenyl)-biguanide hydrochloride (DIHXJZHAIHGSAW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clorgyline hydrochloride (BTFHLQRNAMSNLC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "1-(5-Isoquinolinylsulfonyl)-2-methylpiperazine dihydrochloride (BDVFVCGFMNCYPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ML-7 (GEHJIACZUFWBTK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ML-9 (OZSMSRIUUDGTEP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-100 (UPTYCYWTFGTCCG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "DAPH (AAALVYBICLMAMA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Two measured genes",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "N^G,N^G-Dimethylarginine hydrochloride (YDGMGEXADBMOMJ-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Labetalol hydrochloride (SGUAFYQXFOLMHL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tetradecylthioacetic acid (IPBCWPPBAWQYOO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefiracetam (NGHTXZCKLWZPGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SR 2640 (LMPZHLXYBWGGNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without ACP5",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tetradecylthioacetic acid (IPBCWPPBAWQYOO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fluoxetine hydrochloride (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chloroquine diphosphate (WHTVZRBIWZFKQO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SR 57227A (WPVVMKYQOMJPIN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without CTSK",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Ibandronate sodium (MPBVHIBUJCELCL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tetradecylthioacetic acid (IPBCWPPBAWQYOO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Metoclopramide hydrochloride (TTWJBBZEZQICBI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bepridil hydrochloride (UIEATEWHFDRYRU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chloroquine diphosphate (WHTVZRBIWZFKQO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without MMP9",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Ganciclovir (IRSCQMHQWWYFCW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SCH-28080 (PYKJFEPAUKAXNN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LE 300 (YEWGIGCYIAMFMA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Loperamide hydrochloride (RDOIQAHITMMDAJ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without TNFRSF11A",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tetradecylthioacetic acid (IPBCWPPBAWQYOO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Picotamide (KYWCWBXGRWWINE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Venlafaxine hydrochloride (PNVNVHUZROJLTJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fluoxetine hydrochloride (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Labetalol hydrochloride (SGUAFYQXFOLMHL-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-formation-library/round.json": "3b5e50fbdc8cce5b70bdaf8de3e1d43c5a1cb38cb3296b18a8b6c77ace2c1642",
+        "research/rounds/2026-12-17-formation-library/picks.json": "488468d5a1553f503d6b9e5bc62b98c6222c49f9a82b1e62fd33f024553d4167",
+        "research/treatment/formation_library/PLAN.md": "7659217067c040cbaab0970e26a663c844d266414b8a00b7f99d84affb7ef87f",
+        "research/rounds/2026-12-17-formation-library/outcomes.csv": "fd51f3b869234ddb9d1ffe7ef9f2a82a1bcaf58b837d8ccebe7269012d0bd441"
+      }
+    },
+    {
       "id": "2026-12-17-matched-cells",
       "status": "Scored",
       "title": "Osteoporosis · repeated changes at two lower levels",
