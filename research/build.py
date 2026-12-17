@@ -32,6 +32,7 @@ from treatment.active_forms import display as forms
 from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
+from treatment.free_drug import display as free_drug
 from treatment.borrow_cells import display as borrow_cells
 from treatment.image_counts import display as image_counts
 from treatment.reframe import display as second_lab
@@ -417,6 +418,8 @@ def build():
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
         ROOT / "docs/second-lab.svg": second_lab.svg(),
         ROOT / "docs/second-lab.csv": (HERE / "treatment/reframe/medicines.csv").read_text(),
+        ROOT / "docs/free-drug.svg": free_drug.svg(),
+        ROOT / "docs/free-drug.csv": (HERE / "treatment/free_drug/medicines.csv").read_text(),
         ROOT / "docs/borrow-cells.svg": borrow_cells.svg(),
         ROOT / "docs/borrow-cells.csv": (HERE / "treatment/borrow_cells/outcomes.csv").read_text(),
         ROOT / "docs/image-counts.svg": image_counts.svg(),

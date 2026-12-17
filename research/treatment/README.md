@@ -8,6 +8,8 @@
 
 **We recovered 100 of 143 missing gene tests.** Nine drugs met our target. Only linezolid and probenecid also fit the blood estimates. Both missed at every lower level tested. [What the second lab found](reframe/README.md)
 
+**Of 39 drugs with uncertain blood levels, 29 had two lab levels we could compare in at least one scenario.** None passed both checks. Ten still need another level. [What would close the gaps?](free_drug/README.md)
+
 **Another lab helped us predict six gene changes instead of three in ten picks.** All six needed more drug than our blood estimates support. [Did the extra lab help?](borrow_cells/README.md)
 
 **Images filled a gap for four medicines.** We could compare cell counts with gene changes at two levels. None of the 13 first gene readings reached our target. [What did the images add?](image_counts/README.md)
