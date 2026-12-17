@@ -1,0 +1,681 @@
+key,name,family,rank,method,score,scope
+CHEMBL22,trimethoprim,CHEMBL22,1,Original / Fingerprint,0.030386839225784845,earlier
+CHEMBL880,famciclovir,CHEMBL1540,2,Original / Fingerprint,0.029534673630357448,earlier
+CHEMBL1201112,nelarabine,CHEMBL1090,3,Original / Fingerprint,0.027794577835307938,earlier
+CHEMBL1201129,decitabine,CHEMBL1076257,4,Original / Fingerprint,0.027610999821924588,earlier
+CHEMBL576982,quizartinib,CHEMBL576982,5,Original / Fingerprint,0.027094613653660962,earlier
+CHEMBL1287853,fedratinib,CHEMBL1287853,6,Original / Fingerprint,0.024869853542555064,earlier
+CHEMBL939,gefitinib,CHEMBL31965,7,Original / Fingerprint,0.023372318206372592,earlier
+CHEMBL2105759,baricitinib,CHEMBL2105759,8,Original / Fingerprint,0.023314633713430358,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,9,Original / Fingerprint,0.020648074122731216,earlier
+CHEMBL803,cytarabine,CHEMBL1076257,10,Original / Fingerprint,0.020270263668420462,earlier
+CHEMBL22,trimethoprim,CHEMBL22,1,Original / Fingerprint,0.030386839225784845,original
+CHEMBL880,famciclovir,CHEMBL1540,2,Original / Fingerprint,0.029534673630357448,original
+CHEMBL1201112,nelarabine,CHEMBL1090,3,Original / Fingerprint,0.027794577835307938,original
+CHEMBL576982,quizartinib,CHEMBL576982,4,Original / Fingerprint,0.027094613653660962,original
+CHEMBL1287853,fedratinib,CHEMBL1287853,5,Original / Fingerprint,0.024869853542555064,original
+CHEMBL939,gefitinib,CHEMBL31965,6,Original / Fingerprint,0.023372318206372592,original
+CHEMBL2105759,baricitinib,CHEMBL2105759,7,Original / Fingerprint,0.023314633713430358,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,8,Original / Fingerprint,0.020648074122731216,original
+CHEMBL803,cytarabine,CHEMBL1076257,9,Original / Fingerprint,0.020270263668420462,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,10,Original / Fingerprint,0.020190156240307889,original
+CHEMBL301265,pramipexole,CHEMBL301265,1,Original / Three neighbors,0.097233087274833485,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,2,Original / Three neighbors,0.087092680197418407,earlier
+CHEMBL880,famciclovir,CHEMBL1540,3,Original / Three neighbors,0.081782663246520115,earlier
+CHEMBL3348923,tovorafenib,CHEMBL3348923,4,Original / Three neighbors,0.07691828329477253,earlier
+CHEMBL1520,vardenafil,CHEMBL1520,5,Original / Three neighbors,0.074662245609591185,earlier
+CHEMBL2105759,baricitinib,CHEMBL2105759,6,Original / Three neighbors,0.072830030728940745,earlier
+CHEMBL1873475,ibrutinib,CHEMBL1873475,7,Original / Three neighbors,0.066070972546115797,earlier
+CHEMBL2028019,cariprazine,CHEMBL2028019,8,Original / Three neighbors,0.06240102086593443,earlier
+CHEMBL1201112,nelarabine,CHEMBL1090,9,Original / Three neighbors,0.059084863582545666,earlier
+CHEMBL1201129,decitabine,CHEMBL1076257,10,Original / Three neighbors,0.059084863582545666,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,1,Original / Three neighbors,0.087092680197418407,original
+CHEMBL880,famciclovir,CHEMBL1540,2,Original / Three neighbors,0.081782663246520115,original
+CHEMBL3348923,tovorafenib,CHEMBL3348923,3,Original / Three neighbors,0.07691828329477253,original
+CHEMBL1520,vardenafil,CHEMBL1520,4,Original / Three neighbors,0.074662245609591185,original
+CHEMBL2105759,baricitinib,CHEMBL2105759,5,Original / Three neighbors,0.072830030728940745,original
+CHEMBL1873475,ibrutinib,CHEMBL1873475,6,Original / Three neighbors,0.066070972546115797,original
+CHEMBL1201112,nelarabine,CHEMBL1090,7,Original / Three neighbors,0.059084863582545666,original
+CHEMBL1489,azacitidine,CHEMBL1076257,8,Original / Three neighbors,0.059084863582545666,original
+CHEMBL803,cytarabine,CHEMBL1076257,9,Original / Three neighbors,0.059084863582545666,original
+CHEMBL22,trimethoprim,CHEMBL22,10,Original / Three neighbors,0.058252348593315052,original
+CHEMBL515408,maribavir,CHEMBL515408,1,Original / ChemBERTa,0.056775242211900404,earlier
+CHEMBL61,podofilox,CHEMBL61,2,Original / ChemBERTa,0.042432844483098718,earlier
+CHEMBL118,celecoxib,CHEMBL118,3,Original / ChemBERTa,0.04089806413311714,earlier
+CHEMBL2103873,macitentan,CHEMBL2103873,4,Original / ChemBERTa,0.039764918996640287,earlier
+CHEMBL192,sildenafil,CHEMBL192,5,Original / ChemBERTa,0.038923653934234331,earlier
+CHEMBL107,colchicine,CHEMBL107,6,Original / ChemBERTa,0.037967581088728462,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / ChemBERTa,0.035877582107095483,earlier
+CHEMBL1520,vardenafil,CHEMBL1520,8,Original / ChemBERTa,0.035098974328309024,earlier
+CHEMBL1201212,midodrine,CHEMBL1201212,9,Original / ChemBERTa,0.034671854356008593,earlier
+CHEMBL1200622,paricalcitol,CHEMBL1200622,10,Original / ChemBERTa,0.033829529406352157,earlier
+CHEMBL515408,maribavir,CHEMBL515408,1,Original / ChemBERTa,0.056775242211900404,original
+CHEMBL61,podofilox,CHEMBL61,2,Original / ChemBERTa,0.042432844483098718,original
+CHEMBL118,celecoxib,CHEMBL118,3,Original / ChemBERTa,0.04089806413311714,original
+CHEMBL2103873,macitentan,CHEMBL2103873,4,Original / ChemBERTa,0.039764918996640287,original
+CHEMBL192,sildenafil,CHEMBL192,5,Original / ChemBERTa,0.038923653934234331,original
+CHEMBL107,colchicine,CHEMBL107,6,Original / ChemBERTa,0.037967581088728462,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / ChemBERTa,0.035877582107095483,original
+CHEMBL1520,vardenafil,CHEMBL1520,8,Original / ChemBERTa,0.035098974328309024,original
+CHEMBL1201212,midodrine,CHEMBL1201212,9,Original / ChemBERTa,0.034671854356008593,original
+CHEMBL1789941,ruxolitinib,CHEMBL1789941,10,Original / ChemBERTa,0.033707949141933466,original
+CHEMBL354541,lomitapide,CHEMBL354541,1,Original / Assay networks,0.045817295359115509,earlier
+CHEMBL626,naftifine,CHEMBL626,2,Original / Assay networks,0.031288196668686152,earlier
+CHEMBL615,penicillin v,CHEMBL1082,3,Original / Assay networks,0.031260692682111332,earlier
+CHEMBL184412,dronedarone,CHEMBL1493396,4,Original / Assay networks,0.031004488912659396,earlier
+CHEMBL429,labetalol,CHEMBL114655,5,Original / Assay networks,0.030759068688766555,earlier
+CHEMBL175691,rilpivirine,CHEMBL175691,6,Original / Assay networks,0.030552112509526493,earlier
+CHEMBL1323,darunavir,CHEMBL116,7,Original / Assay networks,0.029958168782158873,earlier
+CHEMBL1200438,tioconazole,CHEMBL1200438,8,Original / Assay networks,0.028876383600020979,earlier
+CHEMBL20,acetazolamide,CHEMBL20,9,Original / Assay networks,0.028345222988830372,earlier
+CHEMBL42710,eugenol,CHEMBL42710,10,Original / Assay networks,0.028021235907362666,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,1,Original / Assay networks,0.045817295359115509,original
+CHEMBL626,naftifine,CHEMBL626,2,Original / Assay networks,0.031288196668686152,original
+CHEMBL615,penicillin v,CHEMBL1082,3,Original / Assay networks,0.031260692682111332,original
+CHEMBL184412,dronedarone,CHEMBL1493396,4,Original / Assay networks,0.031004488912659396,original
+CHEMBL429,labetalol,CHEMBL114655,5,Original / Assay networks,0.030759068688766555,original
+CHEMBL175691,rilpivirine,CHEMBL175691,6,Original / Assay networks,0.030552112509526493,original
+CHEMBL1323,darunavir,CHEMBL116,7,Original / Assay networks,0.029958168782158873,original
+CHEMBL1200438,tioconazole,CHEMBL1200438,8,Original / Assay networks,0.028876383600020979,original
+CHEMBL20,acetazolamide,CHEMBL20,9,Original / Assay networks,0.028345222988830372,original
+CHEMBL42710,eugenol,CHEMBL42710,10,Original / Assay networks,0.028021235907362666,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,1,Original / CellGemma drug,0.03475243763714117,earlier
+CHEMBL750,zonisamide,CHEMBL750,2,Original / CellGemma drug,0.032781969232614401,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / CellGemma drug,0.031676537254465807,earlier
+CHEMBL1096885,valrubicin,CHEMBL1096885,4,Original / CellGemma drug,0.029346613122645523,earlier
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,5,Original / CellGemma drug,0.028521758373320442,earlier
+CHEMBL35,furosemide,CHEMBL35,6,Original / CellGemma drug,0.028128529246836714,earlier
+CHEMBL880,famciclovir,CHEMBL1540,7,Original / CellGemma drug,0.027908521723036997,earlier
+CHEMBL107,colchicine,CHEMBL107,8,Original / CellGemma drug,0.027460326554242832,earlier
+CHEMBL1140,niacinamide,CHEMBL1140,9,Original / CellGemma drug,0.026088841325601797,earlier
+CHEMBL1215,phenylephrine,CHEMBL1215,10,Original / CellGemma drug,0.025711168465964405,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,1,Original / CellGemma drug,0.03475243763714117,original
+CHEMBL750,zonisamide,CHEMBL750,2,Original / CellGemma drug,0.032781969232614401,original
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / CellGemma drug,0.031676537254465807,original
+CHEMBL1096885,valrubicin,CHEMBL1096885,4,Original / CellGemma drug,0.029346613122645523,original
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,5,Original / CellGemma drug,0.028521758373320442,original
+CHEMBL35,furosemide,CHEMBL35,6,Original / CellGemma drug,0.028128529246836714,original
+CHEMBL880,famciclovir,CHEMBL1540,7,Original / CellGemma drug,0.027908521723036997,original
+CHEMBL107,colchicine,CHEMBL107,8,Original / CellGemma drug,0.027460326554242832,original
+CHEMBL1140,niacinamide,CHEMBL1140,9,Original / CellGemma drug,0.026088841325601797,original
+CHEMBL1215,phenylephrine,CHEMBL1215,10,Original / CellGemma drug,0.025711168465964405,original
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / CellGemma measured,0.051364924319939997,earlier
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,2,Original / CellGemma measured,0.051028074218803857,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,3,Original / CellGemma measured,0.047568178875809872,earlier
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,4,Original / CellGemma measured,0.040308356913589749,earlier
+CHEMBL61,podofilox,CHEMBL61,5,Original / CellGemma measured,0.037098746852905679,earlier
+CHEMBL2107834,riociguat,CHEMBL2107834,6,Original / CellGemma measured,0.034732717449415744,earlier
+CHEMBL1308,fomepizole,CHEMBL1308,7,Original / CellGemma measured,0.034573102759600932,earlier
+CHEMBL957,bosentan,CHEMBL957,8,Original / CellGemma measured,0.032744030241241277,earlier
+CHEMBL880,famciclovir,CHEMBL1540,9,Original / CellGemma measured,0.031625745670256042,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,10,Original / CellGemma measured,0.029653619240216231,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / CellGemma measured,0.051364924319939997,original
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,2,Original / CellGemma measured,0.051028074218803857,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,3,Original / CellGemma measured,0.047568178875809872,original
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,4,Original / CellGemma measured,0.040308356913589749,original
+CHEMBL61,podofilox,CHEMBL61,5,Original / CellGemma measured,0.037098746852905679,original
+CHEMBL2107834,riociguat,CHEMBL2107834,6,Original / CellGemma measured,0.034732717449415744,original
+CHEMBL1308,fomepizole,CHEMBL1308,7,Original / CellGemma measured,0.034573102759600932,original
+CHEMBL957,bosentan,CHEMBL957,8,Original / CellGemma measured,0.032744030241241277,original
+CHEMBL880,famciclovir,CHEMBL1540,9,Original / CellGemma measured,0.031625745670256042,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,10,Original / CellGemma measured,0.029653619240216231,original
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / CellGemma generated,0.050574416186229175,earlier
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,2,Original / CellGemma generated,0.050275899176651692,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,3,Original / CellGemma generated,0.043481990559736283,earlier
+CHEMBL61,podofilox,CHEMBL61,4,Original / CellGemma generated,0.03918543777978177,earlier
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,5,Original / CellGemma generated,0.038028181241032875,earlier
+CHEMBL2107834,riociguat,CHEMBL2107834,6,Original / CellGemma generated,0.035008281815636498,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / CellGemma generated,0.033197880819647148,earlier
+CHEMBL880,famciclovir,CHEMBL1540,8,Original / CellGemma generated,0.030597770753041983,earlier
+CHEMBL1308,fomepizole,CHEMBL1308,9,Original / CellGemma generated,0.028732588652487609,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,10,Original / CellGemma generated,0.028476556722770902,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / CellGemma generated,0.050574416186229175,original
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,2,Original / CellGemma generated,0.050275899176651692,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,3,Original / CellGemma generated,0.043481990559736283,original
+CHEMBL61,podofilox,CHEMBL61,4,Original / CellGemma generated,0.03918543777978177,original
+CHEMBL539697,dabigatran etexilate,CHEMBL48361,5,Original / CellGemma generated,0.038028181241032875,original
+CHEMBL2107834,riociguat,CHEMBL2107834,6,Original / CellGemma generated,0.035008281815636498,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / CellGemma generated,0.033197880819647148,original
+CHEMBL880,famciclovir,CHEMBL1540,8,Original / CellGemma generated,0.030597770753041983,original
+CHEMBL1308,fomepizole,CHEMBL1308,9,Original / CellGemma generated,0.028732588652487609,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,10,Original / CellGemma generated,0.028476556722770902,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,1,Original / Linked measured,0.042820775760604946,earlier
+CHEMBL1289601,lenvatinib,CHEMBL1289601,2,Original / Linked measured,0.039909114296259568,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,3,Original / Linked measured,0.039622669332244675,earlier
+CHEMBL61,podofilox,CHEMBL61,4,Original / Linked measured,0.039213662453138357,earlier
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,5,Original / Linked measured,0.037233338580200524,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Linked measured,0.03603857739733253,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,7,Original / Linked measured,0.034156139166666398,earlier
+CHEMBL957,bosentan,CHEMBL957,8,Original / Linked measured,0.034129607595831467,earlier
+CHEMBL20,acetazolamide,CHEMBL20,9,Original / Linked measured,0.032317522758374698,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,10,Original / Linked measured,0.031416230011352325,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,1,Original / Linked measured,0.042820775760604946,original
+CHEMBL1289601,lenvatinib,CHEMBL1289601,2,Original / Linked measured,0.039909114296259568,original
+CHEMBL477772,pazopanib,CHEMBL477772,3,Original / Linked measured,0.039622669332244675,original
+CHEMBL61,podofilox,CHEMBL61,4,Original / Linked measured,0.039213662453138357,original
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,5,Original / Linked measured,0.037233338580200524,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Linked measured,0.03603857739733253,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,7,Original / Linked measured,0.034156139166666398,original
+CHEMBL957,bosentan,CHEMBL957,8,Original / Linked measured,0.034129607595831467,original
+CHEMBL20,acetazolamide,CHEMBL20,9,Original / Linked measured,0.032317522758374698,original
+CHEMBL354541,lomitapide,CHEMBL354541,10,Original / Linked measured,0.031416230011352325,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,1,Original / Linked generated,0.0414777493770438,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Linked generated,0.040143532881275784,earlier
+CHEMBL61,podofilox,CHEMBL61,3,Original / Linked generated,0.040030492751974858,earlier
+CHEMBL1289601,lenvatinib,CHEMBL1289601,4,Original / Linked generated,0.038890745768506936,earlier
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,5,Original / Linked generated,0.037358057357903471,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Linked generated,0.035829673239466821,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / Linked generated,0.034434806435671782,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,8,Original / Linked generated,0.034414412994951432,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,9,Original / Linked generated,0.031507750825859188,earlier
+CHEMBL20,acetazolamide,CHEMBL20,10,Original / Linked generated,0.031037355488008841,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,1,Original / Linked generated,0.0414777493770438,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Linked generated,0.040143532881275784,original
+CHEMBL61,podofilox,CHEMBL61,3,Original / Linked generated,0.040030492751974858,original
+CHEMBL1289601,lenvatinib,CHEMBL1289601,4,Original / Linked generated,0.038890745768506936,original
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,5,Original / Linked generated,0.037358057357903471,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Linked generated,0.035829673239466821,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / Linked generated,0.034434806435671782,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,8,Original / Linked generated,0.034414412994951432,original
+CHEMBL354541,lomitapide,CHEMBL354541,9,Original / Linked generated,0.031507750825859188,original
+CHEMBL20,acetazolamide,CHEMBL20,10,Original / Linked generated,0.031037355488008841,original
+CHEMBL2028019,cariprazine,CHEMBL2028019,1,Original / PC3,0.15054621751483283,earlier
+CHEMBL905,rizatriptan,CHEMBL905,2,Original / PC3,0.13144057292351805,earlier
+CHEMBL960,leflunomide,CHEMBL960,3,Original / PC3,0.12842164582944918,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / PC3,0.11472127012898393,earlier
+CHEMBL24828,vandetanib,CHEMBL24828,5,Original / PC3,0.11018938651296065,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,6,Original / PC3,0.10998959200293168,earlier
+CHEMBL1215,phenylephrine,CHEMBL1215,7,Original / PC3,0.10907807360030941,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,8,Original / PC3,0.10578469716234873,earlier
+CHEMBL761,naphazoline,CHEMBL761,9,Original / PC3,0.10296592318139967,earlier
+CHEMBL597,phentolamine,CHEMBL597,10,Original / PC3,0.099534287173622088,earlier
+CHEMBL905,rizatriptan,CHEMBL905,1,Original / PC3,0.13144057292351805,original
+CHEMBL960,leflunomide,CHEMBL960,2,Original / PC3,0.12842164582944918,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / PC3,0.11472127012898393,original
+CHEMBL24828,vandetanib,CHEMBL24828,4,Original / PC3,0.11018938651296065,original
+CHEMBL255863,nilotinib,CHEMBL255863,5,Original / PC3,0.10998959200293168,original
+CHEMBL1215,phenylephrine,CHEMBL1215,6,Original / PC3,0.10907807360030941,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,7,Original / PC3,0.10578469716234873,original
+CHEMBL761,naphazoline,CHEMBL761,8,Original / PC3,0.10296592318139967,original
+CHEMBL597,phentolamine,CHEMBL597,9,Original / PC3,0.099534287173622088,original
+CHEMBL750,zonisamide,CHEMBL750,10,Original / PC3,0.09785688903027509,original
+CHEMBL597,phentolamine,CHEMBL597,1,Original / MCF7,0.22133979688998859,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,2,Original / MCF7,0.20635200361310627,earlier
+CHEMBL573,niacin,CHEMBL1140,3,Original / MCF7,0.15715392934920513,earlier
+CHEMBL533,ibutilide,CHEMBL533,4,Original / MCF7,0.15636352543951992,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,5,Original / MCF7,0.14594385707319649,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,6,Original / MCF7,0.1391021993141176,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,7,Original / MCF7,0.13621534708070759,earlier
+CHEMBL1017,telmisartan,CHEMBL1017,8,Original / MCF7,0.1329865576185511,earlier
+CHEMBL33986,butorphanol,CHEMBL33986,9,Original / MCF7,0.13134596205290403,earlier
+CHEMBL1308,fomepizole,CHEMBL1308,10,Original / MCF7,0.12580620546363605,earlier
+CHEMBL597,phentolamine,CHEMBL597,1,Original / MCF7,0.22133979688998859,original
+CHEMBL1657,tazarotene,CHEMBL1657,2,Original / MCF7,0.20635200361310627,original
+CHEMBL573,niacin,CHEMBL1140,3,Original / MCF7,0.15715392934920513,original
+CHEMBL533,ibutilide,CHEMBL533,4,Original / MCF7,0.15636352543951992,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,5,Original / MCF7,0.14594385707319649,original
+CHEMBL1489,azacitidine,CHEMBL1076257,6,Original / MCF7,0.1391021993141176,original
+CHEMBL601719,crizotinib,CHEMBL601719,7,Original / MCF7,0.13621534708070759,original
+CHEMBL1017,telmisartan,CHEMBL1017,8,Original / MCF7,0.1329865576185511,original
+CHEMBL33986,butorphanol,CHEMBL33986,9,Original / MCF7,0.13134596205290403,original
+CHEMBL1308,fomepizole,CHEMBL1308,10,Original / MCF7,0.12580620546363605,original
+CHEMBL608533,midostaurin,CHEMBL388978,1,Original / PC3 transfer,0.058822194974905109,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,2,Original / PC3 transfer,0.058702282312685226,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / PC3 transfer,0.051564722561485477,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,4,Original / PC3 transfer,0.048665916554039054,earlier
+CHEMBL535,sunitinib,CHEMBL13485,5,Original / PC3 transfer,0.047045306133371413,earlier
+CHEMBL288441,bosutinib,CHEMBL288441,6,Original / PC3 transfer,0.036922680941133317,earlier
+CHEMBL1648,isradipine,CHEMBL1648,7,Original / PC3 transfer,0.036528666988804928,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,8,Original / PC3 transfer,0.033443539216229598,earlier
+CHEMBL885,emtricitabine,CHEMBL141,9,Original / PC3 transfer,0.033386006318109375,earlier
+CHEMBL2105717,cabozantinib,CHEMBL2105717,10,Original / PC3 transfer,0.03272896741373682,earlier
+CHEMBL608533,midostaurin,CHEMBL388978,1,Original / PC3 transfer,0.058822194974905109,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,2,Original / PC3 transfer,0.058702282312685226,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / PC3 transfer,0.051564722561485477,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,4,Original / PC3 transfer,0.048665916554039054,original
+CHEMBL535,sunitinib,CHEMBL13485,5,Original / PC3 transfer,0.047045306133371413,original
+CHEMBL288441,bosutinib,CHEMBL288441,6,Original / PC3 transfer,0.036922680941133317,original
+CHEMBL1648,isradipine,CHEMBL1648,7,Original / PC3 transfer,0.036528666988804928,original
+CHEMBL354541,lomitapide,CHEMBL354541,8,Original / PC3 transfer,0.033443539216229598,original
+CHEMBL885,emtricitabine,CHEMBL141,9,Original / PC3 transfer,0.033386006318109375,original
+CHEMBL2105717,cabozantinib,CHEMBL2105717,10,Original / PC3 transfer,0.03272896741373682,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,1,Original / MCF7 transfer,0.058087569251797762,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,2,Original / MCF7 transfer,0.055851309401370855,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / MCF7 transfer,0.052032312005526896,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,4,Original / MCF7 transfer,0.050491002586415999,earlier
+CHEMBL576982,quizartinib,CHEMBL576982,5,Original / MCF7 transfer,0.049887992209910373,earlier
+CHEMBL727,thioguanine,CHEMBL727,6,Original / MCF7 transfer,0.048349547173622692,earlier
+CHEMBL1946170,regorafenib,CHEMBL1336,7,Original / MCF7 transfer,0.044545948737109035,earlier
+CHEMBL3137309,venetoclax,CHEMBL3137309,8,Original / MCF7 transfer,0.039199567961529749,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,9,Original / MCF7 transfer,0.036981797316506214,earlier
+CHEMBL490,paroxetine,CHEMBL490,10,Original / MCF7 transfer,0.034819409535099106,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,1,Original / MCF7 transfer,0.058087569251797762,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,2,Original / MCF7 transfer,0.055851309401370855,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / MCF7 transfer,0.052032312005526896,original
+CHEMBL477772,pazopanib,CHEMBL477772,4,Original / MCF7 transfer,0.050491002586415999,original
+CHEMBL576982,quizartinib,CHEMBL576982,5,Original / MCF7 transfer,0.049887992209910373,original
+CHEMBL727,thioguanine,CHEMBL727,6,Original / MCF7 transfer,0.048349547173622692,original
+CHEMBL1946170,regorafenib,CHEMBL1336,7,Original / MCF7 transfer,0.044545948737109035,original
+CHEMBL3137309,venetoclax,CHEMBL3137309,8,Original / MCF7 transfer,0.039199567961529749,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,9,Original / MCF7 transfer,0.036981797316506214,original
+CHEMBL479,thioridazine,CHEMBL1088,10,Original / MCF7 transfer,0.03166210534393997,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Joint transfer,0.060273013863338998,earlier
+CHEMBL608533,midostaurin,CHEMBL388978,2,Original / Joint transfer,0.052523260761954446,earlier
+CHEMBL535,sunitinib,CHEMBL13485,3,Original / Joint transfer,0.044805110214573604,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,4,Original / Joint transfer,0.044013392256491583,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,5,Original / Joint transfer,0.042098452566022793,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,6,Original / Joint transfer,0.037278535944886448,earlier
+CHEMBL3137309,venetoclax,CHEMBL3137309,7,Original / Joint transfer,0.034639621144379615,earlier
+CHEMBL2105717,cabozantinib,CHEMBL2105717,8,Original / Joint transfer,0.034207884077512817,earlier
+CHEMBL479,thioridazine,CHEMBL1088,9,Original / Joint transfer,0.032921011658969733,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,10,Original / Joint transfer,0.032244524412134906,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Joint transfer,0.060273013863338998,original
+CHEMBL608533,midostaurin,CHEMBL388978,2,Original / Joint transfer,0.052523260761954446,original
+CHEMBL535,sunitinib,CHEMBL13485,3,Original / Joint transfer,0.044805110214573604,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,4,Original / Joint transfer,0.044013392256491583,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,5,Original / Joint transfer,0.042098452566022793,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,6,Original / Joint transfer,0.037278535944886448,original
+CHEMBL3137309,venetoclax,CHEMBL3137309,7,Original / Joint transfer,0.034639621144379615,original
+CHEMBL2105717,cabozantinib,CHEMBL2105717,8,Original / Joint transfer,0.034207884077512817,original
+CHEMBL479,thioridazine,CHEMBL1088,9,Original / Joint transfer,0.032921011658969733,original
+CHEMBL477772,pazopanib,CHEMBL477772,10,Original / Joint transfer,0.032244524412134906,original
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Full measured,0.046399580731591103,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,2,Original / Full measured,0.042515737659111236,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Full measured,0.042218211385175876,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Full measured,0.036142938546733561,earlier
+CHEMBL61,podofilox,CHEMBL61,5,Original / Full measured,0.03338983970939597,earlier
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / Full measured,0.033138868595105168,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,7,Original / Full measured,0.032768833984965912,earlier
+CHEMBL1289601,lenvatinib,CHEMBL1289601,8,Original / Full measured,0.032046785335290574,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,9,Original / Full measured,0.031787084038551454,earlier
+CHEMBL535,sunitinib,CHEMBL13485,10,Original / Full measured,0.030885333463121452,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Full measured,0.046399580731591103,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,2,Original / Full measured,0.042515737659111236,original
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Full measured,0.042218211385175876,original
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Full measured,0.036142938546733561,original
+CHEMBL61,podofilox,CHEMBL61,5,Original / Full measured,0.03338983970939597,original
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / Full measured,0.033138868595105168,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,7,Original / Full measured,0.032768833984965912,original
+CHEMBL1289601,lenvatinib,CHEMBL1289601,8,Original / Full measured,0.032046785335290574,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,9,Original / Full measured,0.031787084038551454,original
+CHEMBL535,sunitinib,CHEMBL13485,10,Original / Full measured,0.030885333463121452,original
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Full generated,0.046874271251317934,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Full generated,0.042374477663087065,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,3,Original / Full generated,0.042357441134013546,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Full generated,0.036275748952480723,earlier
+CHEMBL61,podofilox,CHEMBL61,5,Original / Full generated,0.034052877692662499,earlier
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / Full generated,0.033185237457805397,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,7,Original / Full generated,0.031839366438721567,earlier
+CHEMBL2028663,dabrafenib,CHEMBL2028663,8,Original / Full generated,0.031568764880388046,earlier
+CHEMBL1289601,lenvatinib,CHEMBL1289601,9,Original / Full generated,0.031227249502743009,earlier
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,10,Original / Full generated,0.030604667619540386,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Full generated,0.046874271251317934,original
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Full generated,0.042374477663087065,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,3,Original / Full generated,0.042357441134013546,original
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Full generated,0.036275748952480723,original
+CHEMBL61,podofilox,CHEMBL61,5,Original / Full generated,0.034052877692662499,original
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / Full generated,0.033185237457805397,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,7,Original / Full generated,0.031839366438721567,original
+CHEMBL2028663,dabrafenib,CHEMBL2028663,8,Original / Full generated,0.031568764880388046,original
+CHEMBL1289601,lenvatinib,CHEMBL1289601,9,Original / Full generated,0.031227249502743009,original
+CHEMBL92,docetaxel anhydrous,CHEMBL428647,10,Original / Full generated,0.030604667619540386,original
+CHEMBL597,phentolamine,CHEMBL597,1,Original / Other cells,0.16043704203180534,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Other cells,0.1391021993141176,earlier
+CHEMBL33986,butorphanol,CHEMBL33986,3,Original / Other cells,0.13134596205290403,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Other cells,0.12546830860484576,earlier
+CHEMBL905,rizatriptan,CHEMBL905,5,Original / Other cells,0.11312063109102762,earlier
+CHEMBL573,niacin,CHEMBL1140,6,Original / Other cells,0.11047120945701522,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / Other cells,0.10013935288028997,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,8,Original / Other cells,0.098461923401141585,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,9,Original / Other cells,0.097019985797104052,earlier
+CHEMBL477,adenosine,CHEMBL1090,10,Original / Other cells,0.091249774774586651,earlier
+CHEMBL597,phentolamine,CHEMBL597,1,Original / Other cells,0.16043704203180534,original
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Other cells,0.1391021993141176,original
+CHEMBL33986,butorphanol,CHEMBL33986,3,Original / Other cells,0.13134596205290403,original
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Other cells,0.12546830860484576,original
+CHEMBL905,rizatriptan,CHEMBL905,5,Original / Other cells,0.11312063109102762,original
+CHEMBL573,niacin,CHEMBL1140,6,Original / Other cells,0.11047120945701522,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / Other cells,0.10013935288028997,original
+CHEMBL1657,tazarotene,CHEMBL1657,8,Original / Other cells,0.098461923401141585,original
+CHEMBL255863,nilotinib,CHEMBL255863,9,Original / Other cells,0.097019985797104052,original
+CHEMBL1308,fomepizole,CHEMBL1308,10,Original / Other cells,0.077141762271374398,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Regression,0.071288403540080078,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Regression,0.050442310731144142,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,3,Original / Regression,0.040004792200845157,earlier
+CHEMBL490,paroxetine,CHEMBL490,4,Original / Regression,0.039667688292386594,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / Regression,0.039345676213397372,earlier
+CHEMBL1738797,alectinib,CHEMBL1738797,6,Original / Regression,0.036987701192083833,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,7,Original / Regression,0.033737588476663284,earlier
+CHEMBL477,adenosine,CHEMBL1090,8,Original / Regression,0.033457157777905672,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,9,Original / Regression,0.032514081108198443,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,10,Original / Regression,0.032273888432754028,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Regression,0.071288403540080078,original
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Regression,0.050442310731144142,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,3,Original / Regression,0.040004792200845157,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Regression,0.039345676213397372,original
+CHEMBL1738797,alectinib,CHEMBL1738797,5,Original / Regression,0.036987701192083833,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,6,Original / Regression,0.033737588476663284,original
+CHEMBL477772,pazopanib,CHEMBL477772,7,Original / Regression,0.032514081108198443,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / Regression,0.032273888432754028,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,9,Original / Regression,0.032227690740421006,original
+CHEMBL1456,mycophenolate mofetil,CHEMBL1456,10,Original / Regression,0.031889236933607602,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Regression without ParticleGAN,0.0709634948755654,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Regression without ParticleGAN,0.050222398992613042,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,3,Original / Regression without ParticleGAN,0.039931204189008085,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Regression without ParticleGAN,0.039666092481953998,earlier
+CHEMBL490,paroxetine,CHEMBL490,5,Original / Regression without ParticleGAN,0.03924300090762229,earlier
+CHEMBL1738797,alectinib,CHEMBL1738797,6,Original / Regression without ParticleGAN,0.036987032156892349,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,7,Original / Regression without ParticleGAN,0.033570029925543803,earlier
+CHEMBL477,adenosine,CHEMBL1090,8,Original / Regression without ParticleGAN,0.03333039439907573,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,9,Original / Regression without ParticleGAN,0.032502684752341596,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,10,Original / Regression without ParticleGAN,0.032480361489946291,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Regression without ParticleGAN,0.0709634948755654,original
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Regression without ParticleGAN,0.050222398992613042,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,3,Original / Regression without ParticleGAN,0.039931204189008085,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Regression without ParticleGAN,0.039666092481953998,original
+CHEMBL1738797,alectinib,CHEMBL1738797,5,Original / Regression without ParticleGAN,0.036987032156892349,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,6,Original / Regression without ParticleGAN,0.033570029925543803,original
+CHEMBL477772,pazopanib,CHEMBL477772,7,Original / Regression without ParticleGAN,0.032502684752341596,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / Regression without ParticleGAN,0.032480361489946291,original
+CHEMBL1456,mycophenolate mofetil,CHEMBL1456,9,Original / Regression without ParticleGAN,0.031731395493230945,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,10,Original / Regression without ParticleGAN,0.031680822632903179,original
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / Example mean,0.5178241730328681,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,2,Original / Example mean,0.47324677889069977,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / Example mean,0.46897346929090628,earlier
+CHEMBL533,ibutilide,CHEMBL533,4,Original / Example mean,0.42699390076422516,earlier
+CHEMBL477,adenosine,CHEMBL1090,5,Original / Example mean,0.42548622666549862,earlier
+CHEMBL1017,telmisartan,CHEMBL1017,6,Original / Example mean,0.41592301550638178,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,7,Original / Example mean,0.39932947699336896,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,8,Original / Example mean,0.35641454462554767,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,9,Original / Example mean,0.3514087259316237,earlier
+CHEMBL783,nateglinide,CHEMBL783,10,Original / Example mean,0.350875793740623,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / Example mean,0.5178241730328681,original
+CHEMBL601719,crizotinib,CHEMBL601719,2,Original / Example mean,0.47324677889069977,original
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / Example mean,0.46897346929090628,original
+CHEMBL533,ibutilide,CHEMBL533,4,Original / Example mean,0.42699390076422516,original
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / Example mean,0.41592301550638178,original
+CHEMBL255863,nilotinib,CHEMBL255863,6,Original / Example mean,0.39932947699336896,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / Example mean,0.35641454462554767,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,8,Original / Example mean,0.3514087259316237,original
+CHEMBL957,bosentan,CHEMBL957,9,Original / Example mean,0.34741278828377692,original
+CHEMBL615,penicillin v,CHEMBL1082,10,Original / Example mean,0.34451411519303871,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Gaussian search,1.4755653188532289,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Gaussian search,1.1218966268949679,earlier
+CHEMBL576982,quizartinib,CHEMBL576982,3,Original / Gaussian search,0.88318436792214805,earlier
+CHEMBL477,adenosine,CHEMBL1090,4,Original / Gaussian search,0.86263613822466489,earlier
+CHEMBL1201129,decitabine,CHEMBL1076257,5,Original / Gaussian search,0.84366715801600145,earlier
+CHEMBL1287853,fedratinib,CHEMBL1287853,6,Original / Gaussian search,0.77515487371422009,earlier
+CHEMBL1738797,alectinib,CHEMBL1738797,7,Original / Gaussian search,0.74021262108287722,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,8,Original / Gaussian search,0.69962111232923097,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,9,Original / Gaussian search,0.69895564674203337,earlier
+CHEMBL1873475,ibrutinib,CHEMBL1873475,10,Original / Gaussian search,0.6873821088976374,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Gaussian search,1.4755653188532289,original
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Gaussian search,1.1218966268949679,original
+CHEMBL576982,quizartinib,CHEMBL576982,3,Original / Gaussian search,0.88318436792214805,original
+CHEMBL1287853,fedratinib,CHEMBL1287853,4,Original / Gaussian search,0.77515487371422009,original
+CHEMBL1738797,alectinib,CHEMBL1738797,5,Original / Gaussian search,0.74021262108287722,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,6,Original / Gaussian search,0.69962111232923097,original
+CHEMBL354541,lomitapide,CHEMBL354541,7,Original / Gaussian search,0.69895564674203337,original
+CHEMBL1873475,ibrutinib,CHEMBL1873475,8,Original / Gaussian search,0.6873821088976374,original
+CHEMBL107,colchicine,CHEMBL107,9,Original / Gaussian search,0.67272690329767937,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,10,Original / Gaussian search,0.64414585255408252,original
+CHEMBL1789941,ruxolitinib,CHEMBL1789941,1,Original / Random search,1.2240790873782339,earlier
+CHEMBL533,ibutilide,CHEMBL533,2,Original / Random search,1.2043258926646472,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,3,Original / Random search,1.1556585828933041,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Random search,1.096130522288955,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / Random search,1.0799518121395717,earlier
+CHEMBL1456,mycophenolate mofetil,CHEMBL1456,6,Original / Random search,0.94364157680773719,earlier
+CHEMBL2216870,idelalisib,CHEMBL2216870,7,Original / Random search,0.88318962596230099,earlier
+CHEMBL2105717,cabozantinib,CHEMBL2105717,8,Original / Random search,0.88278958872300473,earlier
+CHEMBL3348923,tovorafenib,CHEMBL3348923,9,Original / Random search,0.88238026560554239,earlier
+CHEMBL1200692,olmesartan medoxomil,CHEMBL1200692,10,Original / Random search,0.86944121366705951,earlier
+CHEMBL1789941,ruxolitinib,CHEMBL1789941,1,Original / Random search,1.2240790873782339,original
+CHEMBL533,ibutilide,CHEMBL533,2,Original / Random search,1.2043258926646472,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,3,Original / Random search,1.1556585828933041,original
+CHEMBL601719,crizotinib,CHEMBL601719,4,Original / Random search,1.096130522288955,original
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / Random search,1.0799518121395717,original
+CHEMBL1456,mycophenolate mofetil,CHEMBL1456,6,Original / Random search,0.94364157680773719,original
+CHEMBL2216870,idelalisib,CHEMBL2216870,7,Original / Random search,0.88318962596230099,original
+CHEMBL2105717,cabozantinib,CHEMBL2105717,8,Original / Random search,0.88278958872300473,original
+CHEMBL3348923,tovorafenib,CHEMBL3348923,9,Original / Random search,0.88238026560554239,original
+CHEMBL1200692,olmesartan medoxomil,CHEMBL1200692,10,Original / Random search,0.86944121366705951,original
+CHEMBL916,tirofiban,CHEMBL916,1,Original / ParticleGAN 300,1.4929767269273073,earlier
+CHEMBL640,procainamide,CHEMBL1097,2,Original / ParticleGAN 300,1.1848777506865091,earlier
+CHEMBL1201212,midodrine,CHEMBL1201212,3,Original / ParticleGAN 300,1.1054038557133872,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,4,Original / ParticleGAN 300,1.0184906392993986,earlier
+CHEMBL254316,raltegravir,CHEMBL254316,5,Original / ParticleGAN 300,0.8507048146346311,earlier
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / ParticleGAN 300,0.84393539719930466,earlier
+CHEMBL959,rimantadine,CHEMBL660,7,Original / ParticleGAN 300,0.81827320768013934,earlier
+CHEMBL1098,bupivacaine,CHEMBL1077896,8,Original / ParticleGAN 300,0.79620085828473119,earlier
+CHEMBL554,lapatinib,CHEMBL554,9,Original / ParticleGAN 300,0.76831752454693569,earlier
+CHEMBL61,podofilox,CHEMBL61,10,Original / ParticleGAN 300,0.7527237755076347,earlier
+CHEMBL916,tirofiban,CHEMBL916,1,Original / ParticleGAN 300,1.4929767269273073,original
+CHEMBL640,procainamide,CHEMBL1097,2,Original / ParticleGAN 300,1.1848777506865091,original
+CHEMBL1201212,midodrine,CHEMBL1201212,3,Original / ParticleGAN 300,1.1054038557133872,original
+CHEMBL477772,pazopanib,CHEMBL477772,4,Original / ParticleGAN 300,1.0184906392993986,original
+CHEMBL254316,raltegravir,CHEMBL254316,5,Original / ParticleGAN 300,0.8507048146346311,original
+CHEMBL1289494,tivozanib,CHEMBL1289494,6,Original / ParticleGAN 300,0.84393539719930466,original
+CHEMBL959,rimantadine,CHEMBL660,7,Original / ParticleGAN 300,0.81827320768013934,original
+CHEMBL1098,bupivacaine,CHEMBL1077896,8,Original / ParticleGAN 300,0.79620085828473119,original
+CHEMBL554,lapatinib,CHEMBL554,9,Original / ParticleGAN 300,0.76831752454693569,original
+CHEMBL61,podofilox,CHEMBL61,10,Original / ParticleGAN 300,0.7527237755076347,original
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / ParticleGAN 750,0.60162094723211756,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,2,Original / ParticleGAN 750,0.48327055207508102,earlier
+CHEMBL533,ibutilide,CHEMBL533,3,Original / ParticleGAN 750,0.4778360816976302,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / ParticleGAN 750,0.47213724195337814,earlier
+CHEMBL477,adenosine,CHEMBL1090,5,Original / ParticleGAN 750,0.45303009570687697,earlier
+CHEMBL1017,telmisartan,CHEMBL1017,6,Original / ParticleGAN 750,0.44994909491014762,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,7,Original / ParticleGAN 750,0.4062614410383022,earlier
+CHEMBL783,nateglinide,CHEMBL783,8,Original / ParticleGAN 750,0.39499898120715066,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,9,Original / ParticleGAN 750,0.39442536748411366,earlier
+CHEMBL615,penicillin v,CHEMBL1082,10,Original / ParticleGAN 750,0.36072466537563974,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / ParticleGAN 750,0.60162094723211756,original
+CHEMBL601719,crizotinib,CHEMBL601719,2,Original / ParticleGAN 750,0.48327055207508102,original
+CHEMBL533,ibutilide,CHEMBL533,3,Original / ParticleGAN 750,0.4778360816976302,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / ParticleGAN 750,0.47213724195337814,original
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / ParticleGAN 750,0.44994909491014762,original
+CHEMBL255863,nilotinib,CHEMBL255863,6,Original / ParticleGAN 750,0.4062614410383022,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / ParticleGAN 750,0.39442536748411366,original
+CHEMBL615,penicillin v,CHEMBL1082,8,Original / ParticleGAN 750,0.36072466537563974,original
+CHEMBL1200438,tioconazole,CHEMBL1200438,9,Original / ParticleGAN 750,0.35932323631669166,original
+CHEMBL957,bosentan,CHEMBL957,10,Original / ParticleGAN 750,0.35769567896268945,original
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / ParticleGAN,0.61063699630496127,earlier
+CHEMBL533,ibutilide,CHEMBL533,2,Original / ParticleGAN,0.48014064130426776,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / ParticleGAN,0.47250553749087593,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / ParticleGAN,0.46638566651157398,earlier
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / ParticleGAN,0.44942353713986727,earlier
+CHEMBL477,adenosine,CHEMBL1090,6,Original / ParticleGAN,0.44332932755519355,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,7,Original / ParticleGAN,0.40606574935154727,earlier
+CHEMBL783,nateglinide,CHEMBL783,8,Original / ParticleGAN,0.39655936769703182,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,9,Original / ParticleGAN,0.38409924935026613,earlier
+CHEMBL957,bosentan,CHEMBL957,10,Original / ParticleGAN,0.36569112528675629,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / ParticleGAN,0.61063699630496127,original
+CHEMBL533,ibutilide,CHEMBL533,2,Original / ParticleGAN,0.48014064130426776,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / ParticleGAN,0.47250553749087593,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / ParticleGAN,0.46638566651157398,original
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / ParticleGAN,0.44942353713986727,original
+CHEMBL255863,nilotinib,CHEMBL255863,6,Original / ParticleGAN,0.40606574935154727,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / ParticleGAN,0.38409924935026613,original
+CHEMBL957,bosentan,CHEMBL957,8,Original / ParticleGAN,0.36569112528675629,original
+CHEMBL33986,butorphanol,CHEMBL33986,9,Original / ParticleGAN,0.35966033058644831,original
+CHEMBL615,penicillin v,CHEMBL1082,10,Original / ParticleGAN,0.35850811856084619,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Example mean repeat,0.72555792468165203,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Example mean repeat,0.68257624179901466,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Example mean repeat,0.60117160324462471,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Example mean repeat,0.59816581840905836,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,5,Original / Example mean repeat,0.57034113196021419,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Example mean repeat,0.52337938169351728,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / Example mean repeat,0.48868012964599261,earlier
+CHEMBL490,paroxetine,CHEMBL490,8,Original / Example mean repeat,0.47952674779467191,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,9,Original / Example mean repeat,0.45301995662851141,earlier
+CHEMBL597,phentolamine,CHEMBL597,10,Original / Example mean repeat,0.44317324351871895,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Example mean repeat,0.72555792468165203,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Example mean repeat,0.68257624179901466,original
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Example mean repeat,0.60117160324462471,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Example mean repeat,0.59816581840905836,original
+CHEMBL255863,nilotinib,CHEMBL255863,5,Original / Example mean repeat,0.57034113196021419,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Example mean repeat,0.52337938169351728,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / Example mean repeat,0.48868012964599261,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / Example mean repeat,0.45301995662851141,original
+CHEMBL597,phentolamine,CHEMBL597,9,Original / Example mean repeat,0.44317324351871895,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,10,Original / Example mean repeat,0.42294800794852011,original
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Gaussian search repeat,1.9772276565578697,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Gaussian search repeat,1.9116103636365851,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / Gaussian search repeat,1.7548737654011477,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / Gaussian search repeat,1.519233563283892,earlier
+CHEMBL576982,quizartinib,CHEMBL576982,5,Original / Gaussian search repeat,1.3190134716178863,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,6,Original / Gaussian search repeat,1.2461339723668463,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,7,Original / Gaussian search repeat,1.0616382705858354,earlier
+CHEMBL1289494,tivozanib,CHEMBL1289494,8,Original / Gaussian search repeat,1.0268701982929791,earlier
+CHEMBL553,erlotinib,CHEMBL285063,9,Original / Gaussian search repeat,0.96257416371568161,earlier
+CHEMBL535,sunitinib,CHEMBL13485,10,Original / Gaussian search repeat,0.91282515503952477,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,1,Original / Gaussian search repeat,1.9772276565578697,original
+CHEMBL354541,lomitapide,CHEMBL354541,2,Original / Gaussian search repeat,1.9116103636365851,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / Gaussian search repeat,1.7548737654011477,original
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / Gaussian search repeat,1.519233563283892,original
+CHEMBL576982,quizartinib,CHEMBL576982,5,Original / Gaussian search repeat,1.3190134716178863,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,6,Original / Gaussian search repeat,1.2461339723668463,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,7,Original / Gaussian search repeat,1.0616382705858354,original
+CHEMBL1289494,tivozanib,CHEMBL1289494,8,Original / Gaussian search repeat,1.0268701982929791,original
+CHEMBL553,erlotinib,CHEMBL285063,9,Original / Gaussian search repeat,0.96257416371568161,original
+CHEMBL535,sunitinib,CHEMBL13485,10,Original / Gaussian search repeat,0.91282515503952477,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Random search repeat,1.1839229870051893,earlier
+CHEMBL2028019,cariprazine,CHEMBL2028019,2,Original / Random search repeat,1.1673236451819629,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,3,Original / Random search repeat,1.1452194845739962,earlier
+CHEMBL1946170,regorafenib,CHEMBL1336,4,Original / Random search repeat,1.0518087178324314,earlier
+CHEMBL24828,vandetanib,CHEMBL24828,5,Original / Random search repeat,1.0345762006948365,earlier
+CHEMBL905,rizatriptan,CHEMBL905,6,Original / Random search repeat,0.88986370221210787,earlier
+CHEMBL518924,mavorixafor,CHEMBL518924,7,Original / Random search repeat,0.86817269599906677,earlier
+CHEMBL608533,midostaurin,CHEMBL388978,8,Original / Random search repeat,0.82718610101965373,earlier
+CHEMBL573,niacin,CHEMBL1140,9,Original / Random search repeat,0.79051326376178022,earlier
+CHEMBL1201129,decitabine,CHEMBL1076257,10,Original / Random search repeat,0.78290600926113052,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Random search repeat,1.1839229870051893,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,2,Original / Random search repeat,1.1452194845739962,original
+CHEMBL1946170,regorafenib,CHEMBL1336,3,Original / Random search repeat,1.0518087178324314,original
+CHEMBL24828,vandetanib,CHEMBL24828,4,Original / Random search repeat,1.0345762006948365,original
+CHEMBL905,rizatriptan,CHEMBL905,5,Original / Random search repeat,0.88986370221210787,original
+CHEMBL518924,mavorixafor,CHEMBL518924,6,Original / Random search repeat,0.86817269599906677,original
+CHEMBL608533,midostaurin,CHEMBL388978,7,Original / Random search repeat,0.82718610101965373,original
+CHEMBL573,niacin,CHEMBL1140,8,Original / Random search repeat,0.79051326376178022,original
+CHEMBL83668,tolnaftate,CHEMBL83668,9,Original / Random search repeat,0.76885773421454895,original
+CHEMBL90,histamine,CHEMBL90,10,Original / Random search repeat,0.76872166205543269,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN 300 repeat,0.9915718694365222,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN 300 repeat,0.95363356576344427,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / ParticleGAN 300 repeat,0.85448494255866625,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / ParticleGAN 300 repeat,0.81783047568220624,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / ParticleGAN 300 repeat,0.77245467060547035,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN 300 repeat,0.64830041806702809,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,7,Original / ParticleGAN 300 repeat,0.61282169172103218,earlier
+CHEMBL576982,quizartinib,CHEMBL576982,8,Original / ParticleGAN 300 repeat,0.60350627241822208,earlier
+CHEMBL957,bosentan,CHEMBL957,9,Original / ParticleGAN 300 repeat,0.59851233113063673,earlier
+CHEMBL490,paroxetine,CHEMBL490,10,Original / ParticleGAN 300 repeat,0.57397084995301539,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN 300 repeat,0.9915718694365222,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN 300 repeat,0.95363356576344427,original
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / ParticleGAN 300 repeat,0.85448494255866625,original
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / ParticleGAN 300 repeat,0.81783047568220624,original
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / ParticleGAN 300 repeat,0.77245467060547035,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN 300 repeat,0.64830041806702809,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,7,Original / ParticleGAN 300 repeat,0.61282169172103218,original
+CHEMBL576982,quizartinib,CHEMBL576982,8,Original / ParticleGAN 300 repeat,0.60350627241822208,original
+CHEMBL957,bosentan,CHEMBL957,9,Original / ParticleGAN 300 repeat,0.59851233113063673,original
+CHEMBL1738797,alectinib,CHEMBL1738797,10,Original / ParticleGAN 300 repeat,0.54321951450011696,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN 750 repeat,0.75011913922819395,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN 750 repeat,0.73049096085619991,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / ParticleGAN 750 repeat,0.6310111364270109,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,4,Original / ParticleGAN 750 repeat,0.62901227806826454,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,5,Original / ParticleGAN 750 repeat,0.61654033738752523,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN 750 repeat,0.51833164689183187,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,7,Original / ParticleGAN 750 repeat,0.48892978638848278,earlier
+CHEMBL957,bosentan,CHEMBL957,8,Original / ParticleGAN 750 repeat,0.48789007725083483,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,9,Original / ParticleGAN 750 repeat,0.48167426490010218,earlier
+CHEMBL490,paroxetine,CHEMBL490,10,Original / ParticleGAN 750 repeat,0.46862633475513854,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN 750 repeat,0.75011913922819395,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN 750 repeat,0.73049096085619991,original
+CHEMBL1489,azacitidine,CHEMBL1076257,3,Original / ParticleGAN 750 repeat,0.6310111364270109,original
+CHEMBL354541,lomitapide,CHEMBL354541,4,Original / ParticleGAN 750 repeat,0.62901227806826454,original
+CHEMBL255863,nilotinib,CHEMBL255863,5,Original / ParticleGAN 750 repeat,0.61654033738752523,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN 750 repeat,0.51833164689183187,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,7,Original / ParticleGAN 750 repeat,0.48892978638848278,original
+CHEMBL957,bosentan,CHEMBL957,8,Original / ParticleGAN 750 repeat,0.48789007725083483,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,9,Original / ParticleGAN 750 repeat,0.48167426490010218,original
+CHEMBL597,phentolamine,CHEMBL597,10,Original / ParticleGAN 750 repeat,0.45913314269895894,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN repeat,0.74630629624212419,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN repeat,0.73383454443087948,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / ParticleGAN repeat,0.63349243796819532,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / ParticleGAN repeat,0.61722346016695584,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / ParticleGAN repeat,0.61599484140066796,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN repeat,0.52638982150005853,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / ParticleGAN repeat,0.49494112757533226,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / ParticleGAN repeat,0.47529504047235721,earlier
+CHEMBL490,paroxetine,CHEMBL490,9,Original / ParticleGAN repeat,0.47368100022015175,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,10,Original / ParticleGAN repeat,0.47349945519198933,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / ParticleGAN repeat,0.74630629624212419,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / ParticleGAN repeat,0.73383454443087948,original
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / ParticleGAN repeat,0.63349243796819532,original
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / ParticleGAN repeat,0.61722346016695584,original
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / ParticleGAN repeat,0.61599484140066796,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / ParticleGAN repeat,0.52638982150005853,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / ParticleGAN repeat,0.49494112757533226,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / ParticleGAN repeat,0.47529504047235721,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,9,Original / ParticleGAN repeat,0.47349945519198933,original
+CHEMBL597,phentolamine,CHEMBL597,10,Original / ParticleGAN repeat,0.45009597629940068,original
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / Measured substitute,0.6083268351300033,earlier
+CHEMBL533,ibutilide,CHEMBL533,2,Original / Measured substitute,0.48136595663449933,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / Measured substitute,0.47361781888521426,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Measured substitute,0.46889252660495095,earlier
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / Measured substitute,0.45362832756045002,earlier
+CHEMBL477,adenosine,CHEMBL1090,6,Original / Measured substitute,0.44538591262719407,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,7,Original / Measured substitute,0.41471869072444723,earlier
+CHEMBL783,nateglinide,CHEMBL783,8,Original / Measured substitute,0.39528350270394558,earlier
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,9,Original / Measured substitute,0.38275276741505948,earlier
+CHEMBL957,bosentan,CHEMBL957,10,Original / Measured substitute,0.36613660640067236,earlier
+CHEMBL1657,tazarotene,CHEMBL1657,1,Original / Measured substitute,0.6083268351300033,original
+CHEMBL533,ibutilide,CHEMBL533,2,Original / Measured substitute,0.48136595663449933,original
+CHEMBL601719,crizotinib,CHEMBL601719,3,Original / Measured substitute,0.47361781888521426,original
+CHEMBL1489,azacitidine,CHEMBL1076257,4,Original / Measured substitute,0.46889252660495095,original
+CHEMBL1017,telmisartan,CHEMBL1017,5,Original / Measured substitute,0.45362832756045002,original
+CHEMBL255863,nilotinib,CHEMBL255863,6,Original / Measured substitute,0.41471869072444723,original
+CHEMBL2105760,brexpiprazole,CHEMBL2105760,7,Original / Measured substitute,0.38275276741505948,original
+CHEMBL957,bosentan,CHEMBL957,8,Original / Measured substitute,0.36613660640067236,original
+CHEMBL615,penicillin v,CHEMBL1082,9,Original / Measured substitute,0.36508708147088914,original
+CHEMBL33986,butorphanol,CHEMBL33986,10,Original / Measured substitute,0.35787159995218465,original
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Measured substitute repeat,0.74488227399699392,earlier
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Measured substitute repeat,0.73386137286189701,earlier
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Measured substitute repeat,0.63025622764774147,earlier
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / Measured substitute repeat,0.60888280436100761,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / Measured substitute repeat,0.6062981614872287,earlier
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Measured substitute repeat,0.5288658494356564,earlier
+CHEMBL957,bosentan,CHEMBL957,7,Original / Measured substitute repeat,0.49334753150954636,earlier
+CHEMBL490,paroxetine,CHEMBL490,8,Original / Measured substitute repeat,0.4738261462155664,earlier
+CHEMBL2111101,pimavanserin,CHEMBL2111101,9,Original / Measured substitute repeat,0.46986619006809915,earlier
+CHEMBL3353410,osimertinib,CHEMBL3353410,10,Original / Measured substitute repeat,0.46142232876861622,earlier
+CHEMBL601719,crizotinib,CHEMBL601719,1,Original / Measured substitute repeat,0.74488227399699392,original
+CHEMBL477772,pazopanib,CHEMBL477772,2,Original / Measured substitute repeat,0.73386137286189701,original
+CHEMBL354541,lomitapide,CHEMBL354541,3,Original / Measured substitute repeat,0.63025622764774147,original
+CHEMBL255863,nilotinib,CHEMBL255863,4,Original / Measured substitute repeat,0.60888280436100761,original
+CHEMBL1489,azacitidine,CHEMBL1076257,5,Original / Measured substitute repeat,0.6062981614872287,original
+CHEMBL1229517,vemurafenib,CHEMBL1229517,6,Original / Measured substitute repeat,0.5288658494356564,original
+CHEMBL957,bosentan,CHEMBL957,7,Original / Measured substitute repeat,0.49334753150954636,original
+CHEMBL2111101,pimavanserin,CHEMBL2111101,8,Original / Measured substitute repeat,0.46986619006809915,original
+CHEMBL3353410,osimertinib,CHEMBL3353410,9,Original / Measured substitute repeat,0.46142232876861622,original
+CHEMBL597,phentolamine,CHEMBL597,10,Original / Measured substitute repeat,0.44356242349877945,original
+CHEMBL3039502,duvelisib,CHEMBL3039502,1,Original / Earlier observation,0.19020196206418838,earlier
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Earlier observation,0.14291133087190122,earlier
+CHEMBL1201746,pralatrexate,CHEMBL1201746,3,Original / Earlier observation,0.13529804785688848,earlier
+CHEMBL2396661,alpelisib,CHEMBL2396661,4,Original / Earlier observation,0.12502123238914395,earlier
+CHEMBL107,colchicine,CHEMBL107,5,Original / Earlier observation,0.11129887850770073,earlier
+CHEMBL535,sunitinib,CHEMBL13485,6,Original / Earlier observation,0.1106560979395483,earlier
+CHEMBL554,lapatinib,CHEMBL554,7,Original / Earlier observation,0.10309506497634435,earlier
+CHEMBL2216870,idelalisib,CHEMBL2216870,8,Original / Earlier observation,0.10113935906720632,earlier
+CHEMBL608533,midostaurin,CHEMBL388978,9,Original / Earlier observation,0.099078223409665461,earlier
+CHEMBL941,imatinib,CHEMBL1908391,10,Original / Earlier observation,0.098820788530052703,earlier
+CHEMBL3039502,duvelisib,CHEMBL3039502,1,Original / Earlier observation,0.19020196206418838,original
+CHEMBL1489,azacitidine,CHEMBL1076257,2,Original / Earlier observation,0.14291133087190122,original
+CHEMBL1201746,pralatrexate,CHEMBL1201746,3,Original / Earlier observation,0.13529804785688848,original
+CHEMBL2396661,alpelisib,CHEMBL2396661,4,Original / Earlier observation,0.12502123238914395,original
+CHEMBL107,colchicine,CHEMBL107,5,Original / Earlier observation,0.11129887850770073,original
+CHEMBL535,sunitinib,CHEMBL13485,6,Original / Earlier observation,0.1106560979395483,original
+CHEMBL554,lapatinib,CHEMBL554,7,Original / Earlier observation,0.10309506497634435,original
+CHEMBL2216870,idelalisib,CHEMBL2216870,8,Original / Earlier observation,0.10113935906720632,original
+CHEMBL608533,midostaurin,CHEMBL388978,9,Original / Earlier observation,0.099078223409665461,original
+CHEMBL941,imatinib,CHEMBL1908391,10,Original / Earlier observation,0.098820788530052703,original
