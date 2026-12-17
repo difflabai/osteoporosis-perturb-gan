@@ -1,0 +1,12 @@
+location,category,publication,mass,name,source_status,dictionary,pubchem,cids,key,verified_smiles,status,two_sources,exact,code,rna_near,rna_exact
+09-C03,strong,1-(5-Isoquinolinylsulfonyl)-3-methylpiperazine dihydrochloride (1-5),364.3,1-(5-Isoquinolinylsulfonyl)-3-methylpiperazine dihydrochloride,unresolved,,QGSCXAWTTISKLF-UHFFFAOYSA-N,11957580,QGSCXAWTTISKLF-UHFFFAOYSA-N,CC1CN(S(=O)(=O)c2cccc3cnccc23)CCN1,PubChem only,False,False,200,False,False
+13-B03,strong,Putrescine dihydrochloride,161.08,Putrescine dihydrochloride,exact,KIDHWZJUCRJVML-UHFFFAOYSA-N,KIDHWZJUCRJVML-UHFFFAOYSA-N,9532,KIDHWZJUCRJVML-UHFFFAOYSA-N,NCCCCN,agreement,True,True,200,False,False
+09-A10,strong,Leflunomide (Lef),270.21,Leflunomide,exact,VHOGYURTWQBHIL-UHFFFAOYSA-N,VHOGYURTWQBHIL-UHFFFAOYSA-N,3899,VHOGYURTWQBHIL-UHFFFAOYSA-N,Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1,agreement,True,True,200,True,True
+09-A11,strong,LFM-A13 (LFM),360.01,LFM-A13,ambiguous,,UVSVTDVJQAJIFG-VURMDHGXSA-N,54676905,,,dictionary dispute,False,False,200,,
+11-C03,strong,H-8 dihydrochloride (H-8),338.26,H-8 dihydrochloride,normalized,PJWUXKNZVMEPPH-UHFFFAOYSA-N,PJWUXKNZVMEPPH-UHFFFAOYSA-N,150584,PJWUXKNZVMEPPH-UHFFFAOYSA-N,CNCCNS(=O)(=O)c1cccc2cnccc12,agreement,True,False,200,True,True
+14-A08,strong,Spermidine trihydrochloride,254.63,Spermidine trihydrochloride,exact,ATHGHQPFGPMSJY-UHFFFAOYSA-N,ATHGHQPFGPMSJY-UHFFFAOYSA-N,9539,ATHGHQPFGPMSJY-UHFFFAOYSA-N,NCCCCNCCCN,agreement,True,True,200,True,True
+14-A05,moderate,Ro 41-0960,277.21,Ro 41-0960,unresolved,,RQPAUNZYTYHKHA-UHFFFAOYSA-N,3495594,RQPAUNZYTYHKHA-UHFFFAOYSA-N,O=C(c1cc(O)c(O)c([N+](=O)[O-])c1)c1ccccc1F,PubChem only,False,False,200,False,False
+10-D07,moderate,MRS 2179,459.3,MRS 2179,unresolved,,CCPLITQNIFLYQB-XLPZGREQSA-N,24867852,CCPLITQNIFLYQB-XLPZGREQSA-N,CNc1ncnc2c1ncn2[C@H]1C[C@H](OP(=O)(O)O)[C@@H](COP(=O)(O)O)O1,PubChem only,False,False,200,False,False
+11-B02,moderate,L-alpha-Methyl-p-tyrosine,195.22,L-alpha-Methyl-p-tyrosine,unresolved,,NHTGHBARYWONDQ-JTQLQIEISA-N,441350,NHTGHBARYWONDQ-JTQLQIEISA-N,C[C@](N)(Cc1ccc(O)cc1)C(=O)O,PubChem only,False,False,200,False,False
+14-C08,moderate,SKF 83959 hydrobromide,398.73,SKF 83959 hydrobromide,normalized,JXMYTVOBSFOHAF-UHFFFAOYSA-N,JXMYTVOBSFOHAF-UHFFFAOYSA-N,11957685,JXMYTVOBSFOHAF-UHFFFAOYSA-N,Cc1cccc(C2CN(C)CCc3c2cc(O)c(O)c3Cl)c1,agreement,True,False,200,True,True
+08-F08,moderate,"L-165, 041",402.45,"L-165,041",unresolved,,HBBVCKCCQCQCTJ-UHFFFAOYSA-N,6603901,HBBVCKCCQCQCTJ-UHFFFAOYSA-N,CCCc1c(OCCCOc2ccc(OCC(=O)O)cc2)ccc(C(C)=O)c1O,PubChem only,False,False,200,True,True

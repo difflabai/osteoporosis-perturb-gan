@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "PLAN.md": "7659217067c040cbaab0970e26a663c844d266414b8a00b7f99d84affb7ef87f",
+    "IDENTITY.md": "e7e534c40f2ab1f6334e18d8ee4ccedd58cd785502d04d2f9235916332b3d85c",
+    "library.csv": "bb0d221b2d0eaf1a189a0b22dd8ef0d96d31038f1b92451de742b91703760c60",
+    "mapping.csv": "f7c465bdf619925628f6e2c85964369b5a4cc0960a48f8d512ae9b209d294704",
+    "verified.csv": "34b010d1834b8d6fdda48185e59560f01fada8da0212f7b2fa1a32aa759dff46",
+    "compounds.csv": "d72babb86513b29174a4fc1624883ed14ce66944d61cdbd1759b61af2e21cc39",
+    "selected.csv.gz": "a0df16c70d329b83fa84beb935ed116b53c8bac5f88f87368efcabc72da2739a",
+    "axes.csv": "f084e24c1e61fc828be36861f967f77626322629f60cb55fc743d28360efe68e",
+    "training.csv": "76ea7f92d0a5e11feba1cf3069988755b1f0f75744002eeffe31d316f548c30a",
+    "inference.json": "ef76cec2b0325063f2e0c5e3711f89b47a84d8e0d5dec5ad7b05b56efda9ce31",
+    "predictions.csv.gz": "273f310fa088693a8348ba4769170517ee2806dd637b0a8c1169804c0d5e463b",
+    "../wider_tests/compounds.csv": "d06e172a0709fbedca001d587c72d8ffd5690198b91a1cc3b7fcacc74b429fdd",
+    "../morphology/training.csv": "b00a7937f7e5c26d78ab2f03d3a8bd24d695d9e0edd22a41de671bc0d356fe01"
+  },
+  "genes": {
+    "Disease reversal": 975,
+    "ParticleGAN reversal": 975,
+    "Denosumab": 952
+  },
+  "picks": "488468d5a1553f503d6b9e5bc62b98c6222c49f9a82b1e62fd33f024553d4167"
+}
