@@ -16,7 +16,7 @@
 
 **Melatonin’s benefit at the hip is still uncertain.** The first trial found less bone loss at one hip site. We found a second trial with usable hip scans from only 18 of 27 people. The results went in opposite directions in the two exercise groups. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
-**Fracture records were similar with atenolol and related drugs.** We could compare 3,373 older adults. Only 108 women had a prior record of osteoporosis, too few to answer the question for them. [Compare the fracture counts](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare lab levels](#blood-bands) · [High-level results](#close-calls) · [Separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare doses](#shared-placebo) · [Which tests could wait?](#split-studies)
+**Colchicine and pralatrexate passed the gene test. Neither held up.** One was tested above our blood estimate. For the other, one growth reading had counted twice and other tests raised warnings. [Why we set both aside](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare lab levels](#blood-bands) · [High-level results](#close-calls) · [Separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare doses](#shared-placebo) · [Which tests could wait?](#split-studies)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -49,7 +49,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.](docs/methods.svg)
 
-[Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Check lower levels](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [Check the study peaks](#study-peaks) · [Check the drug forms](#active-forms) · [Results from cell images](#image-counts) · [Mitoxantrone in bone cells](#other-screens) · [Why we’d set bortezomib aside](#growth-records) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1256,6 +1256,65 @@ First and remaining plates both exceed the gene cutoff at 10 µM after 24 hours 
 | ParticleGAN repeat | 0 / 10 | 1 |
 | Measured substitute | 0 / 10 | 0 |
 | Measured substitute repeat | 0 / 10 | 1 |
+
+### Osteoporosis · repeated changes at two lower levels
+
+At two exact concentrations no higher than 1.25 µM in THP1 at 24 hours, the first plate and the remaining plates together must each clear the direct gene threshold at both levels. Retrospective. Ten picks among 153 listed drugs with two repeated levels in at least three other cell lines. Listed families withheld. Blood estimates, growth and patient benefit are separate questions. [Source](research/treatment/matched_cells/PLAN.md) · [Registered lists](research/rounds/2026-12-17-matched-cells/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| New ridge 50% | 2 / 10 | 0 |
+| Combined ridge 50% | 2 / 10 | 0 |
+| Combined ridge | 2 / 10 | 0 |
+| Example mean 22 | 1 / 10 | 0 |
+| Starting examples 22 | 1 / 10 | 0 |
+| Uniform 22 | 1 / 10 | 0 |
+| Step 750 22 | 1 / 10 | 0 |
+| ParticleGAN 22 | 1 / 10 | 0 |
+| Remove new 22 | 1 / 10 | 0 |
+| Measured 22 | 1 / 10 | 0 |
+| Gaussian 251 | 1 / 10 | 0 |
+| Uniform 251 | 1 / 10 | 0 |
+| Remove new 251 | 1 / 10 | 0 |
+| New ridge 25% | 1 / 10 | 0 |
+| Combined ridge 25% | 1 / 10 | 0 |
+| New ridge 75% | 1 / 10 | 0 |
+| Combined ridge 75% | 1 / 10 | 0 |
+| New ridge | 1 / 10 | 0 |
+| Average new | 1 / 10 | 0 |
+| Average all | 1 / 10 | 0 |
+| High level | 1 / 10 | 0 |
+| Best line | 1 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| CellGemma drug | 1 / 10 | 0 |
+| CellGemma measured | 1 / 10 | 0 |
+| CellGemma generated | 1 / 10 | 0 |
+| Median | 1 / 10 | 0 |
+| Mean | 1 / 10 | 0 |
+| First | 1 / 10 | 0 |
+| Rest | 1 / 10 | 0 |
+| Generated | 1 / 10 | 0 |
+| Share positive | 1 / 10 | 0 |
+| Gaussian 22 | 0 / 10 | 0 |
+| Step 300 22 | 0 / 10 | 0 |
+| Example mean 251 | 0 / 10 | 0 |
+| Starting examples 251 | 0 / 10 | 0 |
+| Step 300 251 | 0 / 10 | 0 |
+| Step 750 251 | 0 / 10 | 0 |
+| ParticleGAN 251 | 0 / 10 | 0 |
+| Measured 251 | 0 / 10 | 0 |
+| Old ridge 25% | 0 / 10 | 0 |
+| Old ridge 50% | 0 / 10 | 0 |
+| Old ridge 75% | 0 / 10 | 0 |
+| Old ridge | 0 / 10 | 0 |
+| Average old | 0 / 10 | 0 |
+| Available lines | 0 / 10 | 0 |
+| Fingerprint | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
+| Linked measured | 0 / 10 | 0 |
+| Linked generated | 0 / 10 | 0 |
+| Other cells | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 

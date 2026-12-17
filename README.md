@@ -8,6 +8,8 @@
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](research/treatment/trial_events/README.md)
 
+**Colchicine and pralatrexate passed the gene test. Neither held up.** One was tested above our blood estimate. For the other, one growth reading had counted twice and other tests raised warnings. [Why we set both aside](research/treatment/matched_cells/README.md)
+
 **Fracture records were similar with atenolol and related drugs.** We could compare 3,373 older adults. Only 108 women had a prior record of osteoporosis, too few to answer the question for them. [Compare the fracture counts](research/treatment/follow_up_groups/README.md)
 
 **Atenolol improved bone density at one wrist site.** We found a two-year hip study in 420 women, but couldn’t verify its results. Whether atenolol prevents fractures remains unknown. [What the wrist result tells us](research/treatment/missing_reports/README.md)
