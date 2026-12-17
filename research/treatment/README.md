@@ -10,7 +10,7 @@
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](tissue_check/README.md)
 
-**Every ranking missed both warnings in its first five picks.** We can’t use the models to rule out a problem with bone formation. [Check missed warnings](drug_readouts/README.md)
+**One gene score spotted two bone formation warnings, then missed most warnings in another study.** We still need to measure formation directly. [Check the second study](wider_tests/README.md)
 
 **What did the models add?** A simple model combining the earlier predictions and new measurements found both signals among ten picks. ParticleGAN found one, then none.
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier five-pick comparison · [Check missed warnings](drug_readouts/README.md)
 
 **We found fracture reports for 18 more medicines.** None came from a trial that listed osteoporosis or low bone mass. Two knee pain trials recorded one hip fracture each, on opposite sides. That’s too little to tell whether capsaicin protects bones. [See the hip fracture counts](trial_events/README.md)
 
