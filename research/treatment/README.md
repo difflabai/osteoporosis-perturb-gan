@@ -14,7 +14,7 @@
 
 **We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](formation_library/README.md)
 
-**We could compare 2,633 pairs of medicines, up from 601.** Both ParticleGAN runs picked the stronger gene response 54% of the time. Simple regression got 56%. The repeat readings agreed on the order only 60% of the time. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#head)
+**We compared 2,633 pairs of medicines, up from 601.** Both ParticleGAN runs picked the stronger gene response 54% of the time. Simple regression got 56%. Lab repeats agreed only 60% of the time. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#head) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
 **What would change the answer?** Compare bone breakdown and formation in the same samples and check for cell injury before prioritizing a drug for fracture research.
 
@@ -24,6 +24,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**Would more gene results justify switching to the latest ParticleGAN rankings?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
 Earlier comparison across cells · [Check the two results](matched_cells/README.md)
 
