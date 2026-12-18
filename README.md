@@ -8,13 +8,13 @@
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**We checked 122 medicines at two amounts, up from 36.** Only pralatrexate repeated the gene signal. Cell growth was just 21% of the untreated reading. We’d set it aside. [Another 33 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). [More training data didn’t reliably improve the ranking of 56 drugs at low amounts](https://difflabai.github.io/copd-perturb-gan/comparisons/#training).
+**Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](research/treatment/tissue_check/README.md)
 
 **We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](research/treatment/formation_library/README.md)
 
-**What did the models add?** A simple model combining the earlier predictions and new measurements found both signals among ten picks. ParticleGAN found one, then none.
+**We could compare 2,633 pairs of medicines, up from 601.** Both ParticleGAN runs picked the stronger gene response 54% of the time. Simple regression got 56%. The repeat readings agreed on the order only 60% of the time. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#head)
 
 **What would change the answer?** Compare bone breakdown and formation in the same samples and check for cell injury before prioritizing a drug for fracture research.
 
