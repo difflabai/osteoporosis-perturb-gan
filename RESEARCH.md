@@ -10,7 +10,7 @@
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**We checked 122 medicines at two amounts, up from 36.** Only pralatrexate repeated the gene signal. Cell growth was just 21% of the untreated reading. We’d set it aside. [Another 33 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma).
+**We checked 122 medicines at two amounts, up from 36.** Only pralatrexate repeated the gene signal. Cell growth was just 21% of the untreated reading. We’d set it aside. [Another 33 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). [More training data didn’t reliably improve the ranking of 56 drugs at low amounts](https://difflabai.github.io/copd-perturb-gan/comparisons/#training).
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](#tissue-check)
 
@@ -1529,6 +1529,47 @@ ALP per DNA at day 14 at most 70% of control including reading error. A hit is a
 | formation_all | 0 / 5 | 1 |
 | formation_best | 0 / 5 | 1 |
 | formation_measured | 0 / 5 | 0 |
+
+### Osteoporosis · can training at lower amounts help?
+
+At the lowest earlier test amount below the original training range for each drug in THP1, the first plate and the combined remaining plates must both clear the direct gene threshold after 24 hours. Historical replay using 56 drugs. Each method gets 10 choices with the previous and expanded training data. This is a single-amount check. [Source](research/rounds/2026-12-18-lower-amounts/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-18-lower-amounts/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma drug · lower | 0 / 10 | 0 |
+| CellGemma drug · previous | 0 / 10 | 0 |
+| CellGemma generated · lower | 0 / 10 | 0 |
+| CellGemma generated · previous | 0 / 10 | 0 |
+| CellGemma measured · lower | 0 / 10 | 0 |
+| CellGemma measured · previous | 0 / 10 | 0 |
+| CellGemma only · lower | 0 / 10 | 0 |
+| CellGemma only · previous | 0 / 10 | 0 |
+| Direct ridge · lower | 0 / 10 | 0 |
+| Direct ridge · previous | 0 / 10 | 0 |
+| Full ridge · lower | 0 / 10 | 0 |
+| Full ridge · previous | 0 / 10 | 0 |
+| Gaussian 22 · lower | 0 / 10 | 0 |
+| Gaussian 22 · previous | 0 / 10 | 0 |
+| Gaussian 251 · lower | 0 / 10 | 0 |
+| Gaussian 251 · previous | 0 / 10 | 0 |
+| Mean · lower | 0 / 10 | 0 |
+| Mean · previous | 0 / 10 | 0 |
+| Median · lower | 0 / 10 | 0 |
+| Median · previous | 0 / 10 | 0 |
+| ParticleGAN 22 · lower | 0 / 10 | 0 |
+| ParticleGAN 22 · previous | 0 / 10 | 0 |
+| ParticleGAN 251 · lower | 0 / 10 | 0 |
+| ParticleGAN 251 · previous | 0 / 10 | 0 |
+| Reference ridge · lower | 0 / 10 | 0 |
+| Reference ridge · previous | 0 / 10 | 0 |
+| Uniform 22 · lower | 0 / 10 | 0 |
+| Uniform 22 · previous | 0 / 10 | 0 |
+| Uniform 251 · lower | 0 / 10 | 0 |
+| Uniform 251 · previous | 0 / 10 | 0 |
+| Without CellGemma 22 · lower | 0 / 10 | 0 |
+| Without CellGemma 22 · previous | 0 / 10 | 0 |
+| Without CellGemma 251 · lower | 0 / 10 | 0 |
+| Without CellGemma 251 · previous | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 
