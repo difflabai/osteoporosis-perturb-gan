@@ -8,7 +8,7 @@
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**We could check predictions for 122 medicines, up from 36.** Only pralatrexate repeated the gene signal. A separate growth test gave just 21% of the untreated signal. We’d set it aside too. [How we compared more drugs](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
+**We checked 122 medicines at two amounts, up from 36.** Only pralatrexate repeated the gene signal. Cell growth was just 21% of the untreated reading. We’d set it aside. [Another 33 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma).
 
 **Our broad gene score missed a known change in bone.** A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. [See what the broad score missed](tissue_check/README.md)
 
