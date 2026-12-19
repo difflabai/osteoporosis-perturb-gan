@@ -1,8 +1,10 @@
 # Osteoporosis research status
 
-**Existing medicines · 17 December 2026**
+**Existing medicines · 19 December 2026**
 
 **No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.
+
+**19 December 2026** · **We checked 183 more compounds. None repeated the gene change at both amounts.** The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
 **17 December 2026** · **Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 15 medicines. Eight pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=osteo)
 
