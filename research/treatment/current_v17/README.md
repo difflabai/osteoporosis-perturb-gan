@@ -1,6 +1,6 @@
 # Can a new osteoclast model recover the resorption controls?
 
-[What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+[Run the current model](RELEASE.md#run-the-current-training-comparison) · [What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 
 **The score still misses both controls.** Apply the [same two measured references and thresholds](../exposure/design.md) to the short CellGemma responses and swap only the third reference. Raloxifene and zoledronic acid fail whether that reference comes from the original networks, direct donor averages or the new conditional generator. The change in model cannot support using this score to select compounds for resorption testing. Keep losartan and EXP3174 deprioritized. [Measured density comparison](../bone_exposure/README.md)
 
