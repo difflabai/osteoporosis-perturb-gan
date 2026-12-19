@@ -16,7 +16,7 @@
 
 **We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](#formation-library)
 
-**We compared 2,633 pairs of medicines, up from 601.** Both ParticleGAN runs picked the stronger gene response 54% of the time. Simple regression got 56%. Lab repeats agreed only 60% of the time. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#head) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
+**We found better matches for 2,633 pairs of medicines.** Restoring missing tests gave a typical pair 18 comparable drug families, up from six. ParticleGAN picked the stronger gene response 54% and 53% of the time. Simple regression got 55%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -55,11 +55,13 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 **Google’s CellGemma picked all four repeat signals in ten choices at the lower test levels.** Three had low growth and one lacked a growth result. Two ParticleGAN runs found two and three. None gave us a treatment lead. [Did the order repeat?](research/treatment/plate_order/README.md)
 
-**How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
+**How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
-**Did ParticleGAN 0.19.0 help?** The new model learned how bone cells changed as they matured. A simple average predicted the difference in new donors slightly better. We still need a test of bone breakdown and formation. [See the donor test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+**We found too few good examples to learn from.** Only two compounds passed the repeat gene test in the first stage of training. Both had growth warnings. [What we could learn](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md) · [Earlier search](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
+
+**Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned how bone cells changed as they matured. A simple average predicted the difference in new donors slightly better. We still need a test of bone breakdown and formation. [See the donor test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
 
 **Could more gene results settle the earlier ParticleGAN comparison?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
