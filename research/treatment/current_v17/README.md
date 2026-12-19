@@ -1,6 +1,6 @@
 # Can a new osteoclast model recover the resorption controls?
 
-[ParticleGAN 0.18.1 refit](RELEASE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+[ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 
 **The score still misses both controls.** Apply the [same two measured references and thresholds](../exposure/design.md) to the short CellGemma responses and swap only the third reference. Raloxifene and zoledronic acid fail whether that reference comes from the original networks, direct donor averages or the new conditional generator. The change in model cannot support using this score to select compounds for resorption testing. Keep losartan and EXP3174 deprioritized. [Measured density comparison](../bone_exposure/README.md)
 
@@ -35,7 +35,7 @@ The energy score is mean distance to an observation minus half the mean distance
 
 ## Replay
 
-Use [the pinned environment](../requirements.txt) and the two GEO expression sets in the project data directory. The reference file records the historical release. All six new fits and checks use ParticleGAN 0.18.1 with the same primary [ALZ Unified v17 settings](../formulation.json), one stage per batch and explicit labels passed to the critic and its penalty. The tests verify label delivery, donor weighting and predictions at identical latent inputs.
+Use [the pinned environment](../requirements.txt) and the two GEO expression sets in the project data directory. The reference file records the historical release. All six new fits and checks use ParticleGAN 0.19.0 with the same primary [ALZ Unified v17 settings](../formulation.json), one stage per batch and explicit labels passed to the critic and its penalty. The tests verify label delivery, donor weighting and predictions at identical latent inputs.
 
 ```sh
 python -B -m unittest test_condition

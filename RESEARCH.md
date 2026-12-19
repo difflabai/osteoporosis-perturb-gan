@@ -59,7 +59,9 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
-**Would more gene results justify switching to the latest ParticleGAN rankings?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
+**Did ParticleGAN 0.19.0 help?** The new model learned how bone cells changed as they matured. A simple average predicted the difference in new donors slightly better. We still need a test of bone breakdown and formation. [See the donor test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+
+**Could more gene results settle the earlier ParticleGAN comparison?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
 **For 148 of the 168 incomplete results, a better blood estimate alone can’t help.** Every pair we could select missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
@@ -69,7 +71,7 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 **Only one of three donors met the gene target on azacitidine.** A wider test flagged pitavastatin in all three. The lab level was about 1,000 times one blood estimate. We checked fracture reports and still can’t tell if it helps. [Check the fracture reports](#donor-check)
 
-ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
+In the earlier search we used ParticleGAN 0.18.1 to combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
 The earlier test counted a single gene result. A model using one other cell type found five in ten. Each ParticleGAN run found two. [Original scores](research/treatment/repurpose/performance.csv)
 
