@@ -1,0 +1,73 @@
+{
+  "fits": {
+    "v17-alternating": {
+      "v17-alternating-fold0-22.npz": "completed",
+      "v17-alternating-fold0-251.npz": "completed",
+      "v17-alternating-fold1-22.npz": "completed",
+      "v17-alternating-fold1-251.npz": "completed",
+      "v17-alternating-fold2-22.npz": "completed",
+      "v17-alternating-fold2-251.npz": "completed"
+    },
+    "v17-mixed": {
+      "v17-mixed-fold0-22.npz": "completed",
+      "v17-mixed-fold0-251.npz": "completed",
+      "v17-mixed-fold1-22.npz": "completed",
+      "v17-mixed-fold1-251.npz": "completed",
+      "v17-mixed-fold2-22.npz": "completed",
+      "v17-mixed-fold2-251.npz": "completed"
+    },
+    "v21-alternating": {
+      "v21-alternating-fold0-22.npz": "completed",
+      "v21-alternating-fold0-251.npz": "completed",
+      "v21-alternating-fold1-22.npz": "completed",
+      "v21-alternating-fold1-251.npz": "completed",
+      "v21-alternating-fold2-22.npz": "completed",
+      "v21-alternating-fold2-251.npz": "completed"
+    },
+    "v21-mixed": {
+      "v21-mixed-fold0-22.npz": "completed",
+      "v21-mixed-fold0-251.npz": "completed",
+      "v21-mixed-fold1-22.npz": "completed",
+      "v21-mixed-fold1-251.npz": "completed",
+      "v21-mixed-fold2-22.npz": "completed",
+      "v21-mixed-fold2-251.npz": "completed"
+    }
+  },
+  "hashes": {
+    "LABEL_PLAN.md": "717be5ca83692eb25b2a33db89cfafec1e2055d7369ffee7ef5c86a119475ecd",
+    "balance.py": "4086807cadc6a1b68d7dad5b41253315e75e5f7f5f0d742b262ada8ada7a5423",
+    "label_control.py": "379999b394f9a5c5dc991127fc8591fbb06d50dfb04f8b10ef0edcf2377cc37f",
+    "label_fit.py": "23c59d7e4bdde7550e47cc3d30edfb8ccdafa31e79af01a57173b67eb7a407e1",
+    "label_lock.py": "ef014fe7a15dbc477112c61ebddb67a4210d4d619afe7889405213b4cd620228",
+    "labels/change.csv": "825996d081c80caa87eef152b8515a69fc08c16edaca2b82f6ca14619ecf58e2",
+    "labels/controls.csv": "49467030def49e3839e543a905c2049fd267e6307bf7664be5db9e4b83abaf7c",
+    "labels/v17-alternating-fold0-22.npz": "719913f654b81218940bf110d97af6ec89335333dd1593900a2aa64f1a9984f8",
+    "labels/v17-alternating-fold0-251.npz": "37f12d9f5b181d48c46eabc7e2563e268deaf9279dce91602b99204334c77138",
+    "labels/v17-alternating-fold1-22.npz": "9b26615be0a6423ee008591136e42b0a35b65a8c19a6447e225617438a586594",
+    "labels/v17-alternating-fold1-251.npz": "b6c0774e617787d61f40536858f3f99acab671b5300706a0d9e987a146ce345e",
+    "labels/v17-alternating-fold2-22.npz": "6d780d5fb405c02ab8764b1af85df07f3d29c619a31dfb03089461efdd15b386",
+    "labels/v17-alternating-fold2-251.npz": "698954918868a9970b69648efdd887dcde3871a8e236bace562cb9823d7997aa",
+    "labels/v17-mixed-fold0-22.npz": "7a608c787f1075c2f90a37f4e30fd150debfdde25dde4a09c1c906257efaa2e2",
+    "labels/v17-mixed-fold0-251.npz": "f1938447743f5d60dbc5a253ce4239035acd97dd242de3e52e6cdc3479172aaa",
+    "labels/v17-mixed-fold1-22.npz": "0e08c5a66085983c351dbd295087801b90db67fae3c729bcdf26e47ae88de1e6",
+    "labels/v17-mixed-fold1-251.npz": "07a172980795ff2e4a664b7187a4f262bc93cd81d9f8607f5951c93647015494",
+    "labels/v17-mixed-fold2-22.npz": "d509f37f671aa94bb1d0e9cb2bfe795e08c9df2ff8c9af68d2899f43f151545b",
+    "labels/v17-mixed-fold2-251.npz": "429fa93b6052cbdd37de080679d9a0f8cc4fa5c40b1777a403d2852b066004f0",
+    "labels/v21-alternating-fold0-22.npz": "e4aba7d960380ab62958c6f68544143088adebe07018c438a98c06feac4a9471",
+    "labels/v21-alternating-fold0-251.npz": "276b221eb29b0f309aae35cd2dec446fac99887e862b38aa85dba751dd5d7b79",
+    "labels/v21-alternating-fold1-22.npz": "572b3a6111ebffdbaad2c2477fa3c3eeeba5cff79b6ea5e579f89a77e02561a7",
+    "labels/v21-alternating-fold1-251.npz": "adc5a0c9605c913f9bb61f3d4603e4d2a6337b1edbb6d15064ed223558b91c9e",
+    "labels/v21-alternating-fold2-22.npz": "d1d37fb152230eed7b31023e6ef269d6f582f845ecb4cbe68febbdaa6815861c",
+    "labels/v21-alternating-fold2-251.npz": "23b57b20d0170f4b794520bac33d3a9dccec65bb094c3407f4a966259869e167",
+    "labels/v21-mixed-fold0-22.npz": "f5724f8b291a143d32f8d811b481d06865da3350c4bfdad240420f6833bdc63f",
+    "labels/v21-mixed-fold0-251.npz": "37f900d168571729691707ffc4cdb9609e3026d3141e6a87d2d86c293f82f760",
+    "labels/v21-mixed-fold1-22.npz": "22c029bc53e54422b3bbb8dc4240e21f0295bcce338dd8713d8e86fced28055b",
+    "labels/v21-mixed-fold1-251.npz": "56171769cff6c4c70a8f386bcaf6ef628997831927d4f4134a7ddc50fec79a04",
+    "labels/v21-mixed-fold2-22.npz": "971187ce77d7946276bd776069cbb09cccebceff8236ac1f1a7bb0450c28899a",
+    "labels/v21-mixed-fold2-251.npz": "f0e25344e1284041b6c13247c12d7163fddc1b8d731ec28eea95f849d5b6ee22",
+    "v17.py": "c130786641cfc059fc6c84eb9dd3f19ed2bb4c9b18d09320eb1684e91a17194b",
+    "v21/lock.json": "7bc2b56dbad9bad6dc098ce86cb053d816e220effe7813162220e5a099dc64ec"
+  },
+  "release": "0.19.0",
+  "wheel": "c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4"
+}
