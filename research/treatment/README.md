@@ -25,7 +25,9 @@
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
 
-**Would more gene results justify switching to the latest ParticleGAN rankings?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
+**Did ParticleGAN 0.19.0 help?** The new model learned how bone cells changed as they matured. A simple average predicted the difference in new donors slightly better. We still need a test of bone breakdown and formation. [See the donor test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+
+**Could more gene results settle the earlier ParticleGAN comparison?** No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=osteo) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
 Earlier comparison across cells · [Check the two results](matched_cells/README.md)
 
