@@ -1,5 +1,11 @@
 # Can we spot a misleading growth test?
 
+**An average hid a growth warning for capivasertib.** The lab reported 84% of its control signal across its panel at the higher amount. The cell line we used gave 62%. We’d keep the warning. Six of 26 planned bone experiments have readings at both amounts in these labs. [Check the two amounts](https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=osteo&drug=CHEMBL2325741)
+
+**ParticleGAN 0.19.0** completed all 60 growth searches with the new settings. We kept 134 of 142 Sanger training measurements on separate cell lines and plates. The full curve caught seven warnings in ten on the Sanger 2 panel. Both ParticleGAN runs caught six. [Compare all three panels](https://difflabai.github.io/copd-perturb-gan/growth-check/#compare) · [How we separated the samples](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/COMPARABLE.md)
+
+## Earlier results with the original settings
+
 **Use the full set of growth readings when choosing what to recheck.** In tests on medicines left out of training, we caught more warnings by looking across drug levels. A simple model matched ParticleGAN on this task. We found no reason to use a prediction to fill a missing test.
 
 Sanger also saw a sharp drop in growth near the higher level for bortezomib. Ruxolitinib had readings near both planned levels without this warning.
