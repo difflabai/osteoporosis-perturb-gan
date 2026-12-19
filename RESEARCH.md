@@ -85,7 +85,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 **Can we predict what’s missing?** We hid 1,271 lower readings for 183 medicines. In ten picks, ParticleGAN found three positive readings. A simpler method found four. A second study had no bone cells. [See the comparison](research/treatment/levels/README.md)
 
-**Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](research/treatment/growth_transfer/README.md)
+**An average hid a growth warning for capivasertib.** The lab reported 84% of its control signal across its panel at the higher amount. The cell line we used gave 62%. We’d keep the warning. Six of 26 planned bone experiments have readings at both amounts in these labs. [Check the two amounts](https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=osteo&drug=CHEMBL2325741)
 
 **Can other cells fill the gap?** We checked 138 medicines. Other cells missed both drugs that cleared the gene target twice. None supplied the missing lower reading for bortezomib. [Check the evidence](research/treatment/paired_cells/README.md)
 
