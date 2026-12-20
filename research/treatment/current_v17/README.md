@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
 
+## Can lab timing explain an encouraging result?
+
+**The scan date predicted low bone density about as well as the blood model.** Both got about 86% of pairs right in the original study. ParticleGAN fell to 53% in another group. We need samples processed together before this score can guide a drug search. [Check which samples can be fairly compared](BLOOD.md)
+
 ## Which bone signals also cleared the controls?
 
 **We doubled the number of bone results that passed all three follow-ups, from three to six in 20.** The starting rule picked the same six. A simpler rule that focused on the weakest test got nine. Just three of the model’s six passed the first screen too. [Compare the three checks](COMPONENT.md)
