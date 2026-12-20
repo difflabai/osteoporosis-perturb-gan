@@ -4,6 +4,8 @@
 
 **No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.
 
+**20 December 2026** · **A dose choice changed the answer in one bone trial.** ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. [Compare density with fracture results](research/treatment/current_v17/TRIALS.md)
+
 **20 December 2026** · **ParticleGAN caught seven of 13 low bone cell readings.** Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. [Compare the two searches](research/treatment/current_v17/CONTROLLERS.md)
 
 **20 December 2026** · **ParticleGAN caught about five of 13 warnings in 20 checks.** We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. [See which inputs helped](research/treatment/current_v17/REPEATS.md)

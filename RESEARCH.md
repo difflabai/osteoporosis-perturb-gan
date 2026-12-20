@@ -14,7 +14,7 @@
 
 **Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [See what the broad score missed](#tissue-check)
 
-**ParticleGAN caught seven of 13 low bone cell readings.** Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. [Compare the two searches](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+**A dose choice changed the answer in one bone trial.** ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. [Compare density with fracture results](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
 **Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
@@ -58,6 +58,12 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**Could the models pick a treatment from clinical results?** Only two small molecules qualified. Neither first comparison passed. Denosumab reduced vertebral fractures in two trials. It’s an antibody, outside the scan for small molecules. [See all tests](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
+
+![Neither small molecule had a positive result on the selected comparison. Each CellGemma rule scored 0 in 1 and the three target rules scored 0 in 2.](docs/more-trials.svg)
+
+**ParticleGAN caught seven of 13 low bone cell readings.** Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. [Compare the two searches](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
 **How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 89.3% of the artificial pairs right. The starting rule got 90.9%. [See the model checks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
@@ -1727,6 +1733,44 @@ A hit identifies a low MTS metabolic reading at either time. It is a laboratory 
 | Reading / Random search 22 | 2 / 20 | 0 |
 | Reading / Input mean | 0 / 20 | 0 |
 | Warning / Input mean | 0 / 20 | 0 |
+
+### Additional placebo comparisons · CellGemma and molecule
+
+Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-molecule/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma change with Compressed change | 0 / 1 | 0 |
+| CellGemma change with Measured change | 0 / 1 | 0 |
+| CellGemma change with ParticleGAN v21 | 0 / 1 | 0 |
+| CellGemma reversal with Compressed change | 0 / 1 | 0 |
+| CellGemma reversal with Measured change | 0 / 1 | 0 |
+| CellGemma reversal with ParticleGAN v21 | 0 / 1 | 0 |
+| Compressed change | 0 / 1 | 0 |
+| Enrollment | 0 / 1 | 0 |
+| Joint v17 | 0 / 1 | 0 |
+| Measured change | 0 / 1 | 0 |
+| Number of drugs | 0 / 1 | 0 |
+| Other indications | 0 / 1 | 0 |
+| ParticleGAN v21 | 0 / 1 | 0 |
+| Reference abundance | 0 / 1 | 0 |
+| Separate v17 | 0 / 1 | 0 |
+
+### Additional placebo comparisons · mapped targets
+
+Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Enrollment | 1 / 2 | 0 |
+| Compressed change | 0 / 2 | 0 |
+| Joint v17 | 0 / 2 | 0 |
+| Measured change | 0 / 2 | 0 |
+| Number of drugs | 0 / 2 | 1 |
+| Other indications | 0 / 2 | 0 |
+| ParticleGAN v21 | 0 / 2 | 0 |
+| Reference abundance | 0 / 2 | 0 |
+| Separate v17 | 0 / 2 | 0 |
 
 <!-- end follow-ups -->
 
