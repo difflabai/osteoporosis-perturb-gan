@@ -1,0 +1,70 @@
+{
+  "hashes": {
+    "../formulation.json": "f2e1824e94606c0b5513b7237195122d3c7f5ef6a2b79433ff33d31cf2f1b5c7",
+    "DEFAULT_PLAN.md": "4466d41d4a6a495aefa91fe43fbdd856c39dc58a527e4c08d0bfc8c76eb8804f",
+    "defaults/controls.csv": "fd1e3b010a34b97572cb1e976f3eeb40ca4460430f7b865f8c87780174d67310",
+    "defaults/default-fold0-22.npz": "f960174a18f6dc05c76b48ab2569eef896f179df84354a9ef17cfd809407f37a",
+    "defaults/default-fold0-251.npz": "3e2537de0cdcb623899139a385c0e684d294fb288c6789204abb43f236e06d3d",
+    "defaults/default-fold1-22.npz": "d33832c1aae03f6ad24e7ef7bb534c9bd6fad7348937b62b3158714af6a9d778",
+    "defaults/default-fold1-251.npz": "ebb0f030df385c7462ebd3708fd7b3116ac46611932307daf32c3c00fa69a0cf",
+    "defaults/default-fold2-22.npz": "f7e3b435d807b4a7408abcfd2e3f266c76e30b1d93a221de7aacd5ece6cc3132",
+    "defaults/default-fold2-251.npz": "938e59ef501f958860242f5cde91fb37f7ed1c75994cade5106802ac41882f5d",
+    "defaults/example-fold0-22.npz": "cc06fad98dcf2211fd994508c79cb86ae5b68ac56a08d6c69d57ed3b90961393",
+    "defaults/example-fold0-251.npz": "89a5dcd8159fbe56d8b2bbbbff9aa874d96d37a020a191183c28485bb09c63ca",
+    "defaults/example-fold1-22.npz": "15899e308a7c9b284918c9825dffadcf795dd77bb3537d276039952ad1d8b7ea",
+    "defaults/example-fold1-251.npz": "74500f532165cd6b70b75012985dbd0176cb8690d69d3b885bd5e2ec5398871c",
+    "defaults/example-fold2-22.npz": "8707a970066b9b9d5f78cb2270682dc593ee4907b5494267bedee1c5a874c2fb",
+    "defaults/example-fold2-251.npz": "e0afce79097e39fd1e6a8993e68ffc8df888e047dffbea9489c3584b771f8fdc",
+    "defaults/geometry-fold0-22.npz": "abac8018c720e44ab2b03759ba3389008fa3260c05ccf88a4229022e38d4bd39",
+    "defaults/geometry-fold0-251.npz": "cb407fd35c633c27a902496a0d26085d2761c0c57aa1a0a606b91de875581993",
+    "defaults/geometry-fold1-22.npz": "e5852447ffaac490a69fa10fb29862e659b1c40eb74481a4360ad347d53b723d",
+    "defaults/geometry-fold1-251.npz": "6b59309d217fb998d3cd7d72165a2262397fb21b4ad04d666bcd7dbc8ee14cdb",
+    "defaults/geometry-fold2-22.npz": "e8de677f46468c1e1b6c7094c81e01f043e711e3ed0ad528708083020e12ecd2",
+    "defaults/geometry-fold2-251.npz": "90ef5757321a7c39bd76a60ad082c3543346ce1d3c3fd990d6609c65844b50ba",
+    "defaults/plain-fold0-22.npz": "8abb58a12c82fde01ed564603e23813c7ec64e44e9d37834a561cbf8c1c41ef4",
+    "defaults/plain-fold0-251.npz": "e3782383a051cdd28d4743b8deea36623d3b92f1472c2e8d671936b5e39ae2d6",
+    "defaults/plain-fold1-22.npz": "d7921f8314e0e6ec17aa53d647a3c9f099151e29ff1845ac48ebb285b5606ec9",
+    "defaults/plain-fold1-251.npz": "c2725ae84fd8cc0cc745285cee950fa27b38e58f327a396eee94557a481d7d95",
+    "defaults/plain-fold2-22.npz": "071a70ca8f645e8067fdaecbb0925cc6d76f3605c14f4401e3ce444cf5e53b35",
+    "defaults/plain-fold2-251.npz": "f63c286f2e52a14a0f803ba2a98dbc093183a4313ac84e6d52694ec2810ea5b4",
+    "labels/lock.json": "d3d138984a21c61acfb8eb2e3ef5d1ebc147a40c79c7abe74b781b0743fca7cc",
+    "recipe_fit.py": "a90ee20bdd87af2b0fe453e3d784b4edc9152d6d29998d2a01ddc81fd825fd7c",
+    "recipe_lock.py": "434efb0a45e6f858aaec38a7c2165cbb4646a6ef179ce7206852a91ee55927db"
+  },
+  "release": "0.19.0",
+  "status": {
+    "default": {
+      "default-fold0-22.npz": "completed",
+      "default-fold0-251.npz": "completed",
+      "default-fold1-22.npz": "completed",
+      "default-fold1-251.npz": "completed",
+      "default-fold2-22.npz": "completed",
+      "default-fold2-251.npz": "completed"
+    },
+    "example": {
+      "example-fold0-22.npz": "completed",
+      "example-fold0-251.npz": "completed",
+      "example-fold1-22.npz": "completed",
+      "example-fold1-251.npz": "completed",
+      "example-fold2-22.npz": "completed",
+      "example-fold2-251.npz": "completed"
+    },
+    "geometry": {
+      "geometry-fold0-22.npz": "completed",
+      "geometry-fold0-251.npz": "completed",
+      "geometry-fold1-22.npz": "completed",
+      "geometry-fold1-251.npz": "completed",
+      "geometry-fold2-22.npz": "completed",
+      "geometry-fold2-251.npz": "completed"
+    },
+    "plain": {
+      "plain-fold0-22.npz": "completed",
+      "plain-fold0-251.npz": "completed",
+      "plain-fold1-22.npz": "completed",
+      "plain-fold1-251.npz": "completed",
+      "plain-fold2-22.npz": "completed",
+      "plain-fold2-251.npz": "completed"
+    }
+  },
+  "wheel": "c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4"
+}
