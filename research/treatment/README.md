@@ -37,6 +37,10 @@
 
 ![Of 20 ParticleGAN picks, 19 changed the target reading and three cleared the controls. The starting rule also got three.](../../docs/matched-retests.svg)
 
+**Low bone cell activity often came with a second warning.** Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. [See which results overlap](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
+
+![In 20 picks ParticleGAN caught five bone warnings, all seen in another tissue. Cell counts at 3.33 µM found seven, including two seen only in bone cells.](../../docs/three-checks.svg)
+
 **The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare 20 picks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](../../docs/paired-models.svg)

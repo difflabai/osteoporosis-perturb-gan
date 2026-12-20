@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "archived": 848,
+    "prefix": {
+      "2.5": {
+        "aligned": 775,
+        "min": 0.9999999999999996
+      },
+      "5": {
+        "aligned": 775,
+        "min": 0.9999999999999998
+      }
+    },
+    "sha": "7c4067cdd8cd9203b95d03edb12087d7664f95394a69132af2610095d1ec5ad4",
+    "unique": 6196
+  },
+  "setup": {
+    "amounts": [
+      5.0,
+      2.5
+    ],
+    "files": {
+      "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+      "encode.py": "adb287ac56a950d46ffbe50feca494d676f0bfaf69c89af85fe4de7e380a96af",
+      "generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+      "inference.json": "2cac319072c2f6b3a374996337e08b395d3c60584fdf64928835118bc49e36b9",
+      "inputs.json": "1a752958fad383f3db2b6be04e47167cfa5629791c6af31131b01b3e2c689961",
+      "profiles.json": "eada704d77dffc4bc6fc3394c869f865740b48936c5afff37177bffd97b9bf75",
+      "prompts.csv.gz": "6d57d0094397e106a97ef92d93afc917691fcc652c5432f585f002cba4fe5b46",
+      "study.py": "1b8eaf5d02cf50eb47e931ff8a46e492ed8cd4fe34bfe67f28122cfcc3a0d86c",
+      "three_net.py": "1b5597f68b090fedbedf09f8184d61175d968ba5a9fea9144c9f39329b8aa272"
+    },
+    "model": {
+      "attention": "sdpa",
+      "batch": 1,
+      "hardware": "NVIDIA RTX A6000",
+      "positions": [
+        "pre_source",
+        "last"
+      ],
+      "precision": "bfloat16",
+      "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.25.1"
+    },
+    "study": "osteo",
+    "width": 2560
+  },
+  "verified": [
+    "0474d00a298aae9619e6d1052bab86006f3a45f051f2ea9fbdb1f71218cedf19",
+    "2920008e0625d98aa2ede3293a80a2324ebc9d07212c1b6514d292e7e6f514a5",
+    "2fe69023c0e51979b9c1b85cc574ece8bf00c33a9469a6c5a45589fb89784685",
+    "326ac5a47b7ed27de558c1dfce3880fec25f0c090d61a8c64df8435db2408a36",
+    "99692ff4095074cf94096632c4020014faeaf6a6f5bb50d14130abf9cef256bf",
+    "b62131c287c1c67848fba797c6e34f3837e713dabee0f20d3897408a3077ee58",
+    "bdfa4fa6fd646089423ace9e49dceb6df1115fa85cc344b34c4a89c9b9760de6",
+    "f9790f60aa88998cdb023b668599c3b7fa5e87e4ec94d8b85cd43348eedf844c"
+  ]
+}
