@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
 
+## Can we recognize a drug in a second lab?
+
+**The bone panel helped tell drugs apart in blood.** In a test on 128 drugs, ParticleGAN’s search matched the right drug over a rival 55.8% of the time. A simpler rule got 57%. The two labs disagreed on which drugs moved the blood pattern away from low bone density. [Compare the labs](SPIN.md)
+
 ## Did the picks prevent fractures?
 
 **We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](EVERYDAY.md)
