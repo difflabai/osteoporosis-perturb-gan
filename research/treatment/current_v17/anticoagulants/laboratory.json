@@ -1,0 +1,84 @@
+{
+  "RNA": [
+    {
+      "direct": "0.0087437635889862555",
+      "level": "0.041152300000000003",
+      "particle": "0.0089250818354879649",
+      "plates": "1",
+      "state": "single"
+    },
+    {
+      "direct": "-0.030537143913417112",
+      "level": "0.123457",
+      "particle": "-0.0310576492799669",
+      "plates": "1",
+      "state": "single"
+    }
+  ],
+  "archive": "BRD-K57041787",
+  "converted": "YBSJFWOBGCMAKL-UHFFFAOYSA-N",
+  "image": [
+    {
+      "level": "10",
+      "n": "5",
+      "ratio": "0.5910238974159705",
+      "warning": "1"
+    },
+    {
+      "level": "3.3333333333333335",
+      "n": "5",
+      "ratio": "1.1290889905029897",
+      "warning": "0"
+    },
+    {
+      "level": "1.1111111111111112",
+      "n": "5",
+      "ratio": "1.0289489022731688",
+      "warning": "0"
+    },
+    {
+      "level": "0.37037037037037035",
+      "n": "5",
+      "ratio": "1.1642674028791165",
+      "warning": "0"
+    },
+    {
+      "level": "0.12345679012345678",
+      "n": "5",
+      "ratio": "1.0312803574898",
+      "warning": "0"
+    },
+    {
+      "level": "0.041152263374485597",
+      "n": "5",
+      "ratio": "1.041857193105874",
+      "warning": "0"
+    }
+  ],
+  "inputs": {
+    "active_forms/links": "8e81c77133aa43c2bbf17d1a6a2f9594c5c664084488b8d58e422701f1b83fe8",
+    "available_peaks/material": "ea7d3ee58a38b166547b09fb47c070a7492d3dd48761ac59080a498107a4845f",
+    "image_counts/linked_levels": "78ed5ffab689c25c88c3634985fc0609c0076a57866515da0a24ca7c7f92528f",
+    "image_counts/picks": "8eeefdc343ff84d5394e8abba0d5524ac90776fc7c52c9deaf0528676a23ae52",
+    "individual_wells/open_levels": "67ef1a37d7ddea9f7a90a8a756d9c2cb960aa37b8a3c0ebe9c05276ada2bdd37"
+  },
+  "label": "dabigatran etexilate",
+  "old_image_choices": [
+    {
+      "method": "CellGemma measured",
+      "rank": "8",
+      "scope": "no prior"
+    },
+    {
+      "method": "CellGemma generated",
+      "rank": "10",
+      "scope": "no prior"
+    },
+    {
+      "method": "Uniform",
+      "rank": "4",
+      "scope": "no prior"
+    }
+  ],
+  "structure": "KSGXQBZTULBEEQ-UHFFFAOYSA-N"
+}
