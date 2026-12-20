@@ -10,7 +10,7 @@
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
+**We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
 **We spotted a warning in 16 of our first 20 picks.** Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. [Compare the results on 1,139 compounds](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
 
@@ -58,6 +58,16 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**We found repeat signals, then checked cell growth.** In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. [Check each drug](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+
+![Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too.](docs/repeat-levels.svg)
+
+**The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare 20 picks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
+
+![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](docs/paired-models.svg)
+
+**Earlier medicine list. Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
 **Can we recognize a drop in bone cell activity?** ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. [See the evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
 
@@ -1854,6 +1864,57 @@ More than 30% inhibition of a bone cell ATP signal at 2.5 µM in 48 hours. Resea
 | Ridge · No CellGemma | 0 / 20 | 0 |
 | Ridge · No generated profile | 0 / 20 | 0 |
 | Ridge · Reference profile | 0 / 20 | 0 |
+
+### Low cell activity · paired ParticleGAN
+
+Low cell activity in the earlier screen. No patient outcomes. Predict two lab measurements. Hold out chemical families and select five per group. [Source](research/treatment/current_v17/PAIRED_PLAN.md) · [Registered lists](research/rounds/2026-12-20-paired/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN v21 search | 7 / 20 | 0 |
+| Ridge | 5 / 20 | 0 |
+| Ridge with guard | 5 / 20 | 0 |
+| Single ridge | 5 / 20 | 0 |
+| Squared error 251 | 5 / 20 | 0 |
+| Standalone E22 251 | 5 / 20 | 0 |
+| Full single ridge | 4 / 20 | 0 |
+| Input Image change | 4 / 20 | 0 |
+| No generated state 251 | 4 / 20 | 0 |
+| No generated state at 100 | 4 / 20 | 0 |
+| ParticleGAN E22 | 4 / 20 | 0 |
+| Squared error | 4 / 20 | 0 |
+| Squared error 22 | 4 / 20 | 0 |
+| Squared error at 100 | 4 / 20 | 0 |
+| Standalone E22 22 | 4 / 20 | 0 |
+| Standalone E22 at 100 | 4 / 20 | 0 |
+| Input Chemistry neighbors | 3 / 20 | 0 |
+| Input Chemistry ridge | 3 / 20 | 0 |
+| Input Count at 10 | 3 / 20 | 0 |
+| Input Count at 3.33 | 3 / 20 | 0 |
+| Input Image agreement | 3 / 20 | 0 |
+| Mean | 3 / 20 | 0 |
+| No CellGemma at 100 | 3 / 20 | 0 |
+| No generated state | 3 / 20 | 0 |
+| No generated state 22 | 3 / 20 | 0 |
+| ParticleGAN E22 22 | 3 / 20 | 0 |
+| ParticleGAN E22 251 | 3 / 20 | 0 |
+| ParticleGAN E22 at 100 | 3 / 20 | 0 |
+| Standalone E22 | 3 / 20 | 0 |
+| Input CellGemma generated length | 2 / 20 | 0 |
+| Input CellGemma measured length | 2 / 20 | 0 |
+| Input CellGemma reference length | 2 / 20 | 0 |
+| Input Image ridge | 2 / 20 | 0 |
+| Input RNA ridge | 2 / 20 | 0 |
+| Lab average | 2 / 20 | 0 |
+| No CellGemma 251 | 2 / 20 | 0 |
+| Full lab average | 1 / 20 | 0 |
+| Input CellGemma projected length | 1 / 20 | 0 |
+| No CellGemma | 1 / 20 | 0 |
+| No CellGemma 22 | 1 / 20 | 0 |
+| Input CellGemma generated ridge | 0 / 20 | 0 |
+| Input CellGemma measured ridge | 0 / 20 | 0 |
+| Input CellGemma projected ridge | 0 / 20 | 0 |
+| Input CellGemma reference ridge | 0 / 20 | 0 |
 
 ### Can a low reading be predicted in the same bone test?
 

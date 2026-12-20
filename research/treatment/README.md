@@ -8,7 +8,7 @@
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
-**Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
+**We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](current_v17/PLATES.md)
 
 **We spotted a warning in 16 of our first 20 picks.** Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. [Compare the results on 1,139 compounds](current_v17/OSTEOBLASTS.md)
 
@@ -24,6 +24,16 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**We found repeat signals, then checked cell growth.** In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. [Check each drug](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+
+![Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too.](../../docs/repeat-levels.svg)
+
+**The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare 20 picks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
+
+![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](../../docs/paired-models.svg)
+
+**Earlier medicine list. Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
 **Can we recognize a drop in bone cell activity?** ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. [See the evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
 

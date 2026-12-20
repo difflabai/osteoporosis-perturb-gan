@@ -47,7 +47,7 @@
     </figure>
     <div class="context">
       <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
-<p><strong>Only pralatrexate repeated the gene signal among 122 medicines.</strong> We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&amp;first=CHEMBL1201746&amp;second=CHEMBL112">Compare two medicines</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">33 more at one amount</a></p>
+<p><strong>We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.</strong> Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See why we’d set it aside</a></p>
 <p><strong>We spotted a warning in 16 of our first 20 picks.</strong> Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md">Compare the results on 1,139 compounds</a></p>
 <p><strong>A dose choice changed the answer in one bone trial.</strong> ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">Compare density with fracture results</a></p>
 <p><strong>Predicting bone formation was harder.</strong> In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
@@ -123,7 +123,12 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>67.9%</td><td>59.4%</td></tr><tr><th scope="row">Other cells</th><td>51.7%</td><td>52.2%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>55.1%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>53.4%</td><td>55.3%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>55.3%</td><td>54.2%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>Can we recognize a drop in bone cell activity?</strong> ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md">See the evidence</a></p>
+    </figure><p><strong>We found repeat signals, then checked cell growth.</strong> In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
+<p><img src="repeat-levels.svg" alt="Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too." /></p>
+<p><strong>The new model caught four of 13 low readings in its first 20 picks.</strong> A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md">Compare 20 picks</a></p>
+<p><img src="paired-models.svg" alt="In 20 checks the paired model caught four low readings, the starting model five and direct training four." /></p>
+<p><strong>Earlier medicine list. Only pralatrexate repeated the gene signal among 122 medicines.</strong> We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&amp;first=CHEMBL1201746&amp;second=CHEMBL112">Compare two medicines</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">33 more at one amount</a></p>
+<p><strong>Can we recognize a drop in bone cell activity?</strong> ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md">See the evidence</a></p>
 <p><img src="osteoblasts.svg" alt="With chemical families held out, all inputs regression found 11 warnings, the lab average eight, ParticleGAN and the best starting rule seven, RNA regression 16." /></p>
 <p><strong>Removing one gene reversed the small-panel bone score.</strong> Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md">See what changed</a> · <a href="#tissue-check">See what the broad score missed</a></p>
 <p><strong>Could the models pick a treatment from clinical results?</strong> Only two small molecules qualified. Neither first comparison passed. Denosumab reduced vertebral fractures in two trials. It’s an antibody, outside the scan for small molecules. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See all tests</a></p>
@@ -8150,6 +8155,241 @@
 </tr>
 <tr>
 <td>Ridge · Reference profile</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="low-cell-activity--paired-particlegan" class="level3">
+<h3>Low cell activity · paired ParticleGAN</h3>
+<p>Low cell activity in the earlier screen. No patient outcomes. Predict two lab measurements. Hold out chemical families and select five per group. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-20-paired/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ParticleGAN v21 search</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge with guard</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single ridge</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Squared error 251</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Standalone E22 251</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full single ridge</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Image change</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generated state 251</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generated state at 100</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN E22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Squared error</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Squared error 22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Squared error at 100</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Standalone E22 22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Standalone E22 at 100</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Chemistry neighbors</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Chemistry ridge</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Count at 10</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Count at 3.33</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Image agreement</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Mean</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma at 100</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generated state</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generated state 22</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN E22 22</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN E22 251</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN E22 at 100</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Standalone E22</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma generated length</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma measured length</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma reference length</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input Image ridge</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input RNA ridge</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Lab average</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma 251</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full lab average</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma projected length</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma generated ridge</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma measured ridge</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma projected ridge</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Input CellGemma reference ridge</td>
 <td style="text-align: right;">0 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>

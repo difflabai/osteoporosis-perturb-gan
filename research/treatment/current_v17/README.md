@@ -1,4 +1,12 @@
-# Which bone cell results need a second look?
+# Did more measurements give us a bone treatment lead?
+
+**No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
+
+## Would predicting two readings have caught more bone cell warnings?
+
+**The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare the model with simpler options](PAIRED.md)
+
+## Which bone cell results need a second look?
 
 In a larger bone cell test, RNA regression caught 16 low readings in 20 picks. ParticleGAN got seven. These are warnings to check cell health. [See what held up](OSTEOBLASTS.md)
 
