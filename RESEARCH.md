@@ -75,6 +75,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In 20 checks, the first reading found six later warnings, ParticleGAN three and the model without the first reading one.](docs/first-reading.svg)
 
+**We found no clear hip fracture advantage for dabigatran.** We checked four blood thinners against warfarin in 71,442 people. None showed a clear difference in serious hip fracture reports. Our lab screen used the precursor of dabigatran. [Check the drug forms and trial counts](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ANTICOAGULANTS.md)
+
+![All four intervals for serious hip fracture reports include no difference from warfarin.](docs/hip-reports.svg)
+
 **Earlier medicine list. Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
 **Can we recognize a drop in bone cell activity?** ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. [See the evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
