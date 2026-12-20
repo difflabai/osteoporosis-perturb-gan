@@ -1,0 +1,331 @@
+check,n,warnings,pairs,rule,correct,known,found
+original,79,13,180,ParticleGAN,0.76111111111111107,20,7
+original,79,13,180,ParticleGAN 22,0.68333333333333335,20,5
+original,79,13,180,ParticleGAN 251,0.68888888888888888,20,5
+original,79,13,180,Average of 16,0.22222222222222221,20,0
+original,79,13,180,Average of 6 lab scores,0.43888888888888888,20,1
+original,79,13,180,All inputs ridge,0.55555555555555558,20,3
+original,79,13,180,Chemistry only,0.50277777777777777,20,3
+original,79,13,180,Lab and chemistry,0.5805555555555556,20,4
+original,79,13,180,No generated profile,0.57777777777777772,20,3
+original,79,13,180,Simulated and chemistry,0.56111111111111112,20,3
+original,79,13,180,Availability only,0.42777777777777776,20,3
+original,79,13,180,Original best,0.75555555555555554,20,6
+original,79,13,180,Example mean,0.72777777777777775,20,6
+original,79,13,180,Random search,0.57222222222222219,20,3
+original,79,13,180,Local search,0.75555555555555554,20,6
+original,79,13,180,Random order,0.34999999999999998,20,1
+original,79,13,180,Shuffled training,0.53333333333333333,20,3
+original,79,13,180,Chemistry neighbors,0.45833333333333331,20,2
+original,79,13,180,Chemistry ridge,0.30555555555555558,20,1
+original,79,13,180,Image change,0.56388888888888888,20,4
+original,79,13,180,Image agreement,0.50555555555555554,20,3
+original,79,13,180,Image ridge,0.41388888888888886,20,1
+original,79,13,180,RNA ridge,0.39444444444444443,20,2
+original,79,13,180,Count at 3.33,0.44166666666666665,20,3
+original,79,13,180,Count at 10,0.44166666666666665,20,3
+original,79,13,180,CellGemma reference length,0.29999999999999999,20,2
+original,79,13,180,CellGemma reference ridge,0.31388888888888888,20,1
+original,79,13,180,CellGemma measured length,0.34444444444444444,20,2
+original,79,13,180,CellGemma measured ridge,0.33611111111111114,20,2
+original,79,13,180,CellGemma projected length,0.34999999999999998,20,1
+original,79,13,180,CellGemma projected ridge,0.33888888888888891,20,2
+original,79,13,180,CellGemma generated length,0.33333333333333331,20,2
+original,79,13,180,CellGemma generated ridge,0.34722222222222221,20,2
+verified record,78,13,174,ParticleGAN,0.76436781609195403,20,7
+verified record,78,13,174,ParticleGAN 22,0.70114942528735635,20,5
+verified record,78,13,174,ParticleGAN 251,0.68390804597701149,20,5
+verified record,78,13,174,Average of 16,0.22988505747126436,20,0
+verified record,78,13,174,Average of 6 lab scores,0.45402298850574713,20,1
+verified record,78,13,174,All inputs ridge,0.54022988505747127,20,3
+verified record,78,13,174,Chemistry only,0.48563218390804597,20,3
+verified record,78,13,174,Lab and chemistry,0.56609195402298851,20,4
+verified record,78,13,174,No generated profile,0.56321839080459768,20,3
+verified record,78,13,174,Simulated and chemistry,0.54597701149425293,20,3
+verified record,78,13,174,Availability only,0.43678160919540232,19,3
+verified record,78,13,174,Original best,0.75287356321839083,20,6
+verified record,78,13,174,Example mean,0.72413793103448276,20,6
+verified record,78,13,174,Random search,0.56321839080459768,20,3
+verified record,78,13,174,Local search,0.74712643678160917,20,6
+verified record,78,13,174,Random order,0.34482758620689657,20,1
+verified record,78,13,174,Shuffled training,0.53448275862068961,20,3
+verified record,78,13,174,Chemistry neighbors,0.45402298850574713,20,2
+verified record,78,13,174,Chemistry ridge,0.31609195402298851,20,1
+verified record,78,13,174,Image change,0.56609195402298851,20,4
+verified record,78,13,174,Image agreement,0.50574712643678166,20,3
+verified record,78,13,174,Image ridge,0.41091954022988508,20,1
+verified record,78,13,174,RNA ridge,0.40804597701149425,20,2
+verified record,78,13,174,Count at 3.33,0.43965517241379309,20,3
+verified record,78,13,174,Count at 10,0.43965517241379309,20,3
+verified record,78,13,174,CellGemma reference length,0.2988505747126437,20,2
+verified record,78,13,174,CellGemma reference ridge,0.32471264367816094,19,1
+verified record,78,13,174,CellGemma measured length,0.34482758620689657,20,2
+verified record,78,13,174,CellGemma measured ridge,0.34770114942528735,19,2
+verified record,78,13,174,CellGemma projected length,0.35057471264367818,20,1
+verified record,78,13,174,CellGemma projected ridge,0.35057471264367818,19,2
+verified record,78,13,174,CellGemma generated length,0.33333333333333331,20,2
+verified record,78,13,174,CellGemma generated ridge,0.35919540229885055,19,2
+any measured,51,6,62,ParticleGAN,0.77419354838709675,13,4
+any measured,51,6,62,ParticleGAN 22,0.74193548387096775,15,3
+any measured,51,6,62,ParticleGAN 251,0.64516129032258063,11,2
+any measured,51,6,62,Average of 16,0.20967741935483872,13,0
+any measured,51,6,62,Average of 6 lab scores,0.42741935483870969,20,1
+any measured,51,6,62,All inputs ridge,0.67741935483870963,17,3
+any measured,51,6,62,Chemistry only,0.62096774193548387,14,2
+any measured,51,6,62,Lab and chemistry,0.72580645161290325,14,3
+any measured,51,6,62,No generated profile,0.67741935483870963,17,3
+any measured,51,6,62,Simulated and chemistry,0.66129032258064513,17,3
+any measured,51,6,62,Availability only,0.49193548387096775,10,2
+any measured,51,6,62,Original best,0.72580645161290325,14,3
+any measured,51,6,62,Example mean,0.74193548387096775,13,3
+any measured,51,6,62,Random search,0.59677419354838712,15,2
+any measured,51,6,62,Local search,0.79032258064516125,13,4
+any measured,51,6,62,Random order,0.29032258064516131,15,0
+any measured,51,6,62,Shuffled training,0.46774193548387094,17,2
+any measured,51,6,62,Chemistry neighbors,0.47580645161290325,15,1
+any measured,51,6,62,Chemistry ridge,0.32258064516129031,15,0
+any measured,51,6,62,Image change,0.57258064516129037,16,4
+any measured,51,6,62,Image agreement,0.4838709677419355,17,3
+any measured,51,6,62,Image ridge,0.42741935483870969,16,1
+any measured,51,6,62,RNA ridge,0.42741935483870969,19,2
+any measured,51,6,62,Count at 3.33,0.38709677419354838,13,3
+any measured,51,6,62,Count at 10,0.38709677419354838,13,3
+any measured,51,6,62,CellGemma reference length,0.27419354838709675,14,1
+any measured,51,6,62,CellGemma reference ridge,0.30645161290322581,12,1
+any measured,51,6,62,CellGemma measured length,0.37903225806451613,13,1
+any measured,51,6,62,CellGemma measured ridge,0.20967741935483872,14,1
+any measured,51,6,62,CellGemma projected length,0.38709677419354838,16,1
+any measured,51,6,62,CellGemma projected ridge,0.23387096774193547,14,1
+any measured,51,6,62,CellGemma generated length,0.35483870967741937,14,1
+any measured,51,6,62,CellGemma generated ridge,0.27419354838709675,14,1
+initial,79,5,82,ParticleGAN,0.74390243902439024,20,3
+initial,79,5,82,ParticleGAN 22,0.6097560975609756,20,1
+initial,79,5,82,ParticleGAN 251,0.76829268292682928,20,2
+initial,79,5,82,Average of 16,0.1951219512195122,20,0
+initial,79,5,82,Average of 6 lab scores,0.25,20,0
+initial,79,5,82,All inputs ridge,0.5,20,1
+initial,79,5,82,Chemistry only,0.51219512195121952,20,1
+initial,79,5,82,Lab and chemistry,0.59146341463414631,20,2
+initial,79,5,82,No generated profile,0.51219512195121952,20,1
+initial,79,5,82,Simulated and chemistry,0.52439024390243905,20,1
+initial,79,5,82,Availability only,0.33536585365853661,20,1
+initial,79,5,82,Original best,0.71951219512195119,20,2
+initial,79,5,82,Example mean,0.75609756097560976,20,3
+initial,79,5,82,Random search,0.59756097560975607,20,1
+initial,79,5,82,Local search,0.67073170731707321,20,2
+initial,79,5,82,Random order,0.47560975609756095,20,1
+initial,79,5,82,Shuffled training,0.58536585365853655,20,1
+initial,79,5,82,Chemistry neighbors,0.27439024390243905,20,0
+initial,79,5,82,Chemistry ridge,0.13414634146341464,20,0
+initial,79,5,82,Image change,0.37804878048780488,20,0
+initial,79,5,82,Image agreement,0.3597560975609756,20,0
+initial,79,5,82,Image ridge,0.42682926829268292,20,0
+initial,79,5,82,RNA ridge,0.42073170731707316,20,1
+initial,79,5,82,Count at 3.33,0.37195121951219512,20,0
+initial,79,5,82,Count at 10,0.37195121951219512,20,0
+initial,79,5,82,CellGemma reference length,0.32317073170731708,20,1
+initial,79,5,82,CellGemma reference ridge,0.45731707317073172,20,0
+initial,79,5,82,CellGemma measured length,0.29268292682926828,20,1
+initial,79,5,82,CellGemma measured ridge,0.41463414634146339,20,0
+initial,79,5,82,CellGemma projected length,0.29878048780487804,20,0
+initial,79,5,82,CellGemma projected ridge,0.42682926829268292,20,0
+initial,79,5,82,CellGemma generated length,0.29878048780487804,20,1
+initial,79,5,82,CellGemma generated ridge,0.40853658536585363,20,0
+day 14,79,10,144,ParticleGAN,0.76388888888888884,20,6
+day 14,79,10,144,ParticleGAN 22,0.67361111111111116,20,4
+day 14,79,10,144,ParticleGAN 251,0.68055555555555558,20,5
+day 14,79,10,144,Average of 16,0.24305555555555555,20,0
+day 14,79,10,144,Average of 6 lab scores,0.51041666666666663,20,1
+day 14,79,10,144,All inputs ridge,0.5625,20,2
+day 14,79,10,144,Chemistry only,0.4826388888888889,20,2
+day 14,79,10,144,Lab and chemistry,0.54513888888888884,20,2
+day 14,79,10,144,No generated profile,0.58333333333333337,20,2
+day 14,79,10,144,Simulated and chemistry,0.55555555555555558,20,2
+day 14,79,10,144,Availability only,0.4548611111111111,20,2
+day 14,79,10,144,Original best,0.78472222222222221,20,6
+day 14,79,10,144,Example mean,0.72222222222222221,20,5
+day 14,79,10,144,Random search,0.5625,20,2
+day 14,79,10,144,Local search,0.79166666666666663,20,5
+day 14,79,10,144,Random order,0.28472222222222221,20,0
+day 14,79,10,144,Shuffled training,0.45833333333333331,20,2
+day 14,79,10,144,Chemistry neighbors,0.52777777777777779,20,2
+day 14,79,10,144,Chemistry ridge,0.38194444444444442,20,1
+day 14,79,10,144,Image change,0.65625,20,4
+day 14,79,10,144,Image agreement,0.57291666666666663,20,3
+day 14,79,10,144,Image ridge,0.40625,20,1
+day 14,79,10,144,RNA ridge,0.34722222222222221,20,1
+day 14,79,10,144,Count at 3.33,0.49305555555555558,20,3
+day 14,79,10,144,Count at 10,0.49305555555555558,20,3
+day 14,79,10,144,CellGemma reference length,0.30555555555555558,20,1
+day 14,79,10,144,CellGemma reference ridge,0.3125,20,1
+day 14,79,10,144,CellGemma measured length,0.33333333333333331,20,1
+day 14,79,10,144,CellGemma measured ridge,0.36458333333333331,20,2
+day 14,79,10,144,CellGemma projected length,0.33680555555555558,20,1
+day 14,79,10,144,CellGemma projected ridge,0.3576388888888889,20,2
+day 14,79,10,144,CellGemma generated length,0.3125,20,1
+day 14,79,10,144,CellGemma generated ridge,0.37847222222222221,20,2
+low bars,79,13,180,ParticleGAN,0.76111111111111107,20,7
+low bars,79,13,180,ParticleGAN 22,0.68333333333333335,20,5
+low bars,79,13,180,ParticleGAN 251,0.68888888888888888,20,5
+low bars,79,13,180,Average of 16,0.22222222222222221,20,0
+low bars,79,13,180,Average of 6 lab scores,0.43888888888888888,20,1
+low bars,79,13,180,All inputs ridge,0.55555555555555558,20,3
+low bars,79,13,180,Chemistry only,0.50277777777777777,20,3
+low bars,79,13,180,Lab and chemistry,0.5805555555555556,20,4
+low bars,79,13,180,No generated profile,0.57777777777777772,20,3
+low bars,79,13,180,Simulated and chemistry,0.56111111111111112,20,3
+low bars,79,13,180,Availability only,0.42777777777777776,20,3
+low bars,79,13,180,Original best,0.75555555555555554,20,6
+low bars,79,13,180,Example mean,0.72777777777777775,20,6
+low bars,79,13,180,Random search,0.57222222222222219,20,3
+low bars,79,13,180,Local search,0.75555555555555554,20,6
+low bars,79,13,180,Random order,0.34999999999999998,20,1
+low bars,79,13,180,Shuffled training,0.53333333333333333,20,3
+low bars,79,13,180,Chemistry neighbors,0.45833333333333331,20,2
+low bars,79,13,180,Chemistry ridge,0.30555555555555558,20,1
+low bars,79,13,180,Image change,0.56388888888888888,20,4
+low bars,79,13,180,Image agreement,0.50555555555555554,20,3
+low bars,79,13,180,Image ridge,0.41388888888888886,20,1
+low bars,79,13,180,RNA ridge,0.39444444444444443,20,2
+low bars,79,13,180,Count at 3.33,0.44166666666666665,20,3
+low bars,79,13,180,Count at 10,0.44166666666666665,20,3
+low bars,79,13,180,CellGemma reference length,0.29999999999999999,20,2
+low bars,79,13,180,CellGemma reference ridge,0.31388888888888888,20,1
+low bars,79,13,180,CellGemma measured length,0.34444444444444444,20,2
+low bars,79,13,180,CellGemma measured ridge,0.33611111111111114,20,2
+low bars,79,13,180,CellGemma projected length,0.34999999999999998,20,1
+low bars,79,13,180,CellGemma projected ridge,0.33888888888888891,20,2
+low bars,79,13,180,CellGemma generated length,0.33333333333333331,20,2
+low bars,79,13,180,CellGemma generated ridge,0.34722222222222221,20,2
+high bars,79,12,172,ParticleGAN,0.77906976744186052,20,7
+high bars,79,12,172,ParticleGAN 22,0.70930232558139539,20,5
+high bars,79,12,172,ParticleGAN 251,0.69186046511627908,20,5
+high bars,79,12,172,Average of 16,0.21511627906976744,20,0
+high bars,79,12,172,Average of 6 lab scores,0.45639534883720928,20,1
+high bars,79,12,172,All inputs ridge,0.57558139534883723,20,3
+high bars,79,12,172,Chemistry only,0.54360465116279066,20,3
+high bars,79,12,172,Lab and chemistry,0.61337209302325579,20,4
+high bars,79,12,172,No generated profile,0.59883720930232553,20,3
+high bars,79,12,172,Simulated and chemistry,0.57558139534883723,20,3
+high bars,79,12,172,Availability only,0.44476744186046513,20,3
+high bars,79,12,172,Original best,0.76162790697674421,20,6
+high bars,79,12,172,Example mean,0.75,20,6
+high bars,79,12,172,Random search,0.58720930232558144,20,3
+high bars,79,12,172,Local search,0.77906976744186052,20,6
+high bars,79,12,172,Random order,0.30232558139534882,20,0
+high bars,79,12,172,Shuffled training,0.51162790697674421,20,3
+high bars,79,12,172,Chemistry neighbors,0.47674418604651164,20,2
+high bars,79,12,172,Chemistry ridge,0.29651162790697677,20,1
+high bars,79,12,172,Image change,0.56104651162790697,20,4
+high bars,79,12,172,Image agreement,0.51162790697674421,20,3
+high bars,79,12,172,Image ridge,0.42151162790697677,20,1
+high bars,79,12,172,RNA ridge,0.41860465116279072,20,2
+high bars,79,12,172,Count at 3.33,0.44186046511627908,20,3
+high bars,79,12,172,Count at 10,0.44186046511627908,20,3
+high bars,79,12,172,CellGemma reference length,0.26162790697674421,20,1
+high bars,79,12,172,CellGemma reference ridge,0.34593023255813954,20,1
+high bars,79,12,172,CellGemma measured length,0.30813953488372092,20,1
+high bars,79,12,172,CellGemma measured ridge,0.3691860465116279,20,2
+high bars,79,12,172,CellGemma projected length,0.31686046511627908,20,1
+high bars,79,12,172,CellGemma projected ridge,0.37209302325581395,20,2
+high bars,79,12,172,CellGemma generated length,0.29651162790697677,20,1
+high bars,79,12,172,CellGemma generated ridge,0.3808139534883721,20,2
+60 percent,79,7,115,ParticleGAN,0.66956521739130437,20,4
+60 percent,79,7,115,ParticleGAN 22,0.57391304347826089,20,1
+60 percent,79,7,115,ParticleGAN 251,0.69565217391304346,20,3
+60 percent,79,7,115,Average of 16,0.24347826086956523,20,0
+60 percent,79,7,115,Average of 6 lab scores,0.43913043478260871,20,1
+60 percent,79,7,115,All inputs ridge,0.4956521739130435,20,1
+60 percent,79,7,115,Chemistry only,0.62173913043478257,20,2
+60 percent,79,7,115,Lab and chemistry,0.62173913043478257,20,2
+60 percent,79,7,115,No generated profile,0.5304347826086957,20,1
+60 percent,79,7,115,Simulated and chemistry,0.5304347826086957,20,1
+60 percent,79,7,115,Availability only,0.44782608695652176,20,2
+60 percent,79,7,115,Original best,0.65217391304347827,20,3
+60 percent,79,7,115,Example mean,0.68695652173913047,20,3
+60 percent,79,7,115,Random search,0.55652173913043479,20,1
+60 percent,79,7,115,Local search,0.65217391304347827,20,2
+60 percent,79,7,115,Random order,0.39130434782608697,20,0
+60 percent,79,7,115,Shuffled training,0.55652173913043479,20,2
+60 percent,79,7,115,Chemistry neighbors,0.40434782608695652,20,0
+60 percent,79,7,115,Chemistry ridge,0.11739130434782609,20,0
+60 percent,79,7,115,Image change,0.48695652173913045,20,2
+60 percent,79,7,115,Image agreement,0.46086956521739131,20,2
+60 percent,79,7,115,Image ridge,0.42608695652173911,20,1
+60 percent,79,7,115,RNA ridge,0.55217391304347829,20,2
+60 percent,79,7,115,Count at 3.33,0.42173913043478262,20,2
+60 percent,79,7,115,Count at 10,0.42173913043478262,20,2
+60 percent,79,7,115,CellGemma reference length,0.31739130434782609,20,1
+60 percent,79,7,115,CellGemma reference ridge,0.42608695652173911,20,1
+60 percent,79,7,115,CellGemma measured length,0.33043478260869563,20,1
+60 percent,79,7,115,CellGemma measured ridge,0.43478260869565216,20,1
+60 percent,79,7,115,CellGemma projected length,0.33913043478260868,20,1
+60 percent,79,7,115,CellGemma projected ridge,0.44347826086956521,20,1
+60 percent,79,7,115,CellGemma generated length,0.30869565217391304,20,1
+60 percent,79,7,115,CellGemma generated ridge,0.43478260869565216,20,1
+80 percent,79,23,266,ParticleGAN,0.66165413533834583,20,10
+80 percent,79,23,266,ParticleGAN 22,0.57518796992481203,20,7
+80 percent,79,23,266,ParticleGAN 251,0.64661654135338342,20,8
+80 percent,79,23,266,Average of 16,0.28195488721804512,20,3
+80 percent,79,23,266,Average of 6 lab scores,0.44548872180451127,20,5
+80 percent,79,23,266,All inputs ridge,0.5714285714285714,20,6
+80 percent,79,23,266,Chemistry only,0.45112781954887216,20,4
+80 percent,79,23,266,Lab and chemistry,0.48120300751879697,20,4
+80 percent,79,23,266,No generated profile,0.59022556390977443,20,6
+80 percent,79,23,266,Simulated and chemistry,0.59398496240601506,20,7
+80 percent,79,23,266,Availability only,0.42669172932330829,20,5
+80 percent,79,23,266,Original best,0.65037593984962405,20,9
+80 percent,79,23,266,Example mean,0.67293233082706772,20,9
+80 percent,79,23,266,Random search,0.55263157894736847,20,6
+80 percent,79,23,266,Local search,0.66541353383458646,20,9
+80 percent,79,23,266,Random order,0.35338345864661652,20,4
+80 percent,79,23,266,Shuffled training,0.52255639097744366,20,5
+80 percent,79,23,266,Chemistry neighbors,0.46240601503759399,20,3
+80 percent,79,23,266,Chemistry ridge,0.37030075187969924,20,3
+80 percent,79,23,266,Image change,0.52631578947368418,20,5
+80 percent,79,23,266,Image agreement,0.51315789473684215,20,6
+80 percent,79,23,266,Image ridge,0.41729323308270677,20,1
+80 percent,79,23,266,RNA ridge,0.41541353383458646,20,5
+80 percent,79,23,266,Count at 3.33,0.50187969924812026,20,4
+80 percent,79,23,266,Count at 10,0.50187969924812026,20,4
+80 percent,79,23,266,CellGemma reference length,0.36842105263157893,20,6
+80 percent,79,23,266,CellGemma reference ridge,0.35338345864661652,20,3
+80 percent,79,23,266,CellGemma measured length,0.40413533834586468,20,5
+80 percent,79,23,266,CellGemma measured ridge,0.33646616541353386,20,4
+80 percent,79,23,266,CellGemma projected length,0.40225563909774437,20,4
+80 percent,79,23,266,CellGemma projected ridge,0.34210526315789475,20,4
+80 percent,79,23,266,CellGemma generated length,0.40037593984962405,20,5
+80 percent,79,23,266,CellGemma generated ridge,0.34398496240601506,20,4
+ALP observed,74,8,111,ParticleGAN,0.77477477477477474,17,4
+ALP observed,74,8,111,ParticleGAN 22,0.72072072072072069,19,4
+ALP observed,74,8,111,ParticleGAN 251,0.63063063063063063,18,3
+ALP observed,74,8,111,Average of 16,0.25225225225225223,20,0
+ALP observed,74,8,111,Average of 6 lab scores,0.52252252252252251,20,1
+ALP observed,74,8,111,All inputs ridge,0.55855855855855852,19,2
+ALP observed,74,8,111,Chemistry only,0.47747747747747749,19,2
+ALP observed,74,8,111,Lab and chemistry,0.55855855855855852,18,2
+ALP observed,74,8,111,No generated profile,0.5855855855855856,19,2
+ALP observed,74,8,111,Simulated and chemistry,0.55855855855855852,19,2
+ALP observed,74,8,111,Availability only,0.41891891891891891,18,1
+ALP observed,74,8,111,Original best,0.76576576576576572,18,4
+ALP observed,74,8,111,Example mean,0.70270270270270274,17,3
+ALP observed,74,8,111,Random search,0.55855855855855852,19,2
+ALP observed,74,8,111,Local search,0.78378378378378377,18,4
+ALP observed,74,8,111,Random order,0.34234234234234234,20,1
+ALP observed,74,8,111,Shuffled training,0.48648648648648651,18,1
+ALP observed,74,8,111,Chemistry neighbors,0.56756756756756754,20,2
+ALP observed,74,8,111,Chemistry ridge,0.42792792792792794,20,1
+ALP observed,74,8,111,Image change,0.67567567567567566,19,3
+ALP observed,74,8,111,Image agreement,0.59459459459459463,19,2
+ALP observed,74,8,111,Image ridge,0.4144144144144144,20,1
+ALP observed,74,8,111,RNA ridge,0.33333333333333331,19,1
+ALP observed,74,8,111,Count at 3.33,0.49099099099099097,19,2
+ALP observed,74,8,111,Count at 10,0.49099099099099097,19,2
+ALP observed,74,8,111,CellGemma reference length,0.2927927927927928,19,1
+ALP observed,74,8,111,CellGemma reference ridge,0.26576576576576577,20,1
+ALP observed,74,8,111,CellGemma measured length,0.37387387387387389,19,1
+ALP observed,74,8,111,CellGemma measured ridge,0.3108108108108108,20,2
+ALP observed,74,8,111,CellGemma projected length,0.3783783783783784,19,0
+ALP observed,74,8,111,CellGemma projected ridge,0.3108108108108108,20,2
+ALP observed,74,8,111,CellGemma generated length,0.35135135135135137,19,1
+ALP observed,74,8,111,CellGemma generated ridge,0.32882882882882886,20,2
