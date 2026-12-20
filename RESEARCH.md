@@ -16,7 +16,7 @@
 
 **We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](#formation-library)
 
-**We checked 183 more compounds. None repeated the gene change at both amounts.** The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
+**The model missed two warnings for cells that build bone.** The first ten choices missed both. ParticleGAN and a simple average gave CellGemma different inputs but led to the same first five choices. The two warnings ranked 30th and 32nd of 37. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,8 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**We checked 183 more compounds. None repeated the gene change at both amounts.** The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
 **In the earlier test, we found better matches for 2,633 pairs of medicines.** Restoring missing tests gave a typical pair 18 comparable drug families, up from six. ParticleGAN picked the stronger gene response 54% and 53% of the time. Simple regression got 55%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo)
 
@@ -1578,6 +1580,44 @@ At the lowest earlier test amount below the original training range for each dru
 | Without CellGemma 22 · previous | 0 / 10 | 0 |
 | Without CellGemma 251 · lower | 0 / 10 | 0 |
 | Without CellGemma 251 · previous | 0 / 10 | 0 |
+
+### Osteoporosis · changing what CellGemma sees
+
+Warning for low formation marker on day 14. A replay on the original compounds, holding out related drugs. This compares laboratory rankings only. [Source](research/treatment/current_v17/CONTEXT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-cell-context/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| breakdown_all | 2 / 5 | 0 |
+| breakdown_best | 2 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Denosumab | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| New CellGemma · measured | 0 / 5 | 0 |
+| New CellGemma · projected average | 0 / 5 | 0 |
+| New tissue · ParticleGAN | 0 / 5 | 0 |
+| New tissue · measured | 0 / 5 | 0 |
+| New tissue · projected average | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| Reversal + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + New CellGemma · measured | 0 / 5 | 0 |
+| Reversal + New CellGemma · projected average | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Tissue + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + New CellGemma · measured | 0 / 5 | 0 |
+| Tissue + New CellGemma · projected average | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 1 |
+| formation_all | 0 / 5 | 1 |
+| formation_best | 0 / 5 | 1 |
+| formation_measured | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 

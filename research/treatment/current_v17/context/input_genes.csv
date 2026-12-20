@@ -1,0 +1,17 @@
+state,reference,overlap,same_position
+reference,reference,1000,1000
+reference,direct,540,1
+reference,projected,541,0
+reference,generated,526,2
+direct,reference,540,1
+direct,direct,1000,1000
+direct,projected,996,155
+direct,generated,971,28
+projected,reference,541,0
+projected,direct,996,155
+projected,projected,1000,1000
+projected,generated,972,31
+generated,reference,526,2
+generated,direct,971,28
+generated,projected,972,31
+generated,generated,1000,1000
