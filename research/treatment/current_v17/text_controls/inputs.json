@@ -1,0 +1,56 @@
+{
+  "arms": [
+    "prefix",
+    "reference",
+    "lengths",
+    "kernel",
+    "cheap"
+  ],
+  "descriptors": [
+    "tokens",
+    "characters",
+    "smiles",
+    "weight",
+    "atoms",
+    "logp",
+    "tpsa",
+    "hbd",
+    "hba",
+    "rotatable",
+    "rings",
+    "charge",
+    "image",
+    "rna",
+    "low",
+    "high",
+    "listed"
+  ],
+  "files": {
+    "TEXT_PLAN.md": "9b6f9fcecc94ad6aa6825ddab6ad7e3ee4e010135d253c7135bbe7463932997c",
+    "compounds": "d06e172a0709fbedca001d587c72d8ffd5690198b91a1cc3b7fcacc74b429fdd",
+    "context/embeddings.npz": "ec1443f120ea326750a831686c0a73ae6972ac4e3909a18a448a6ab64d96f58b",
+    "context/prompts.csv.gz": "0211d7d7b83823dc71203e8f77aa57afe50563ea2228f71fd0a6fb11a9ccc3b4",
+    "repeats/lock.json": "b6337af21e707b569be96e0aa380e56e0fc3e86007c4baa412302d92a2279ca3",
+    "text_controls/controls.csv": "1611e5626c7cfbaceab875c877245b9b748fc354d392521a032d06dc69a0e2ce",
+    "text_fit.py": "974c08360921127cc78d4e9cfab3203d7d531599d5c8c1d38d795ec7534c2061",
+    "warning_fit.py": "09bc0424e6e2d06d544eb79d0f589dc640ff83dc2638b56304d883b2ba036538",
+    "warning_model.py": "33787ef63b7f07b272192a24a45609b1ce9adfd9aae5deabd59bd1d97651f398"
+  },
+  "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "plan": "09cd2cd28932a5bffa43c9f7f23e2239c0603fe7",
+  "rdkit": "2025.09.6",
+  "release": "0.19.0"
+}
