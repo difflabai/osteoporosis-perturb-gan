@@ -11,6 +11,9 @@ from unittest.mock import patch
 import numpy as np
 import pandas as pd
 
+# Import Transformers before legacy image modules add a different kernels.py.
+from transformers.integrations import hub_kernels as _hf_kernels  # noqa: F401
+
 import osteoblast_data as data
 from osteoblast_data import ROOT, cr, s
 
