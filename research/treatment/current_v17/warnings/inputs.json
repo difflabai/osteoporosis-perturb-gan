@@ -1,0 +1,30 @@
+{
+  "archive": "4425c6b90f978247229ad65fd4d086359efc897cc6dc5b6ae675bb7d357bc851",
+  "extract": "4518e09a475087882467bf0512448f514b505894b231d345a4f19cb5f2f13707",
+  "files": {
+    "current_v17/WARNING_PLAN.md": "5176284838e34b4cb181fd82ed3415d9e2017cd03b0995e1ae504a179db32454",
+    "current_v17/context/inference.json": "2cac319072c2f6b3a374996337e08b395d3c60584fdf64928835118bc49e36b9",
+    "current_v17/warning_sources.py": "58bbd4640280fc87ff504464f7e32c1cf5d50f49a10e247ac2e88a1aaf61d616",
+    "current_v17/warnings/inputs/counts.csv.gz": "d7112d6f0be7cfbe071a50eed3d79b5ef5b2da2dc30b3ca2cbc4f122a16df96c",
+    "current_v17/warnings/inputs/coverage.csv": "5862a4fcfe04b2ecfbaac7ef0cd5521f92fc96da61140cd21307d91ca45b82c9",
+    "current_v17/warnings/inputs/jump.csv.gz": "9642cb09c01d445192d37908f125ddcdd7779f135b76fbe74e8047a2f8d2b3b0",
+    "current_v17/warnings/inputs/jump_wells.csv.gz": "34d554d954c1b6520e987dad814718cc8ca75ade3f8ee367c8a2b7cb8dc16c93",
+    "current_v17/warnings/inputs/stocks.csv": "83e89d427f6a06b0d5aed03dcdc6cbd514c1f87b41ceb88aea460321b6618c7d",
+    "current_v17/warnings/inputs/wells.csv.gz": "ed35ed462f788adf1f6293a80b7268c0f5853502ec02f6085b2faf20c55db9a7",
+    "image_counts/controls.csv.gz": "19ba120bee71a5925da940d977aa6ff8f3e7163cf222dc9ea8cbacbc41bd03ba",
+    "image_counts/extract_counts.py": "3e11830fd7634fabd753f094818e960e24dfb0600c2b91af61f3908c2697a1d4",
+    "image_counts/image_common.py": "3f38278597594d25e4c741a24fb5972312c2ecfc0e55884ecc05436ec006eb0d",
+    "image_counts/plates.csv": "4ee6b78d258e4b3dda094562a8efd4d5be62adf0401772b7b356d065b65cc379",
+    "wider_tests/amounts.csv": "e4757f26735186f6409ffd9d2fa8cfd50b352ba872e7f40a1260982259c9ad81",
+    "wider_tests/compounds.csv": "d06e172a0709fbedca001d587c72d8ffd5690198b91a1cc3b7fcacc74b429fdd",
+    "wider_tests/groups.csv": "b4be51fb8f2be862ea1b96f4ffa12959bab4b7e6d12ac0af744e2b3f0319b607",
+    "wider_tests/identity.csv": "9075b5e47963d2162dc5b8dec3cbb0aaca28ba19b70c1723a226351a9e7cc278",
+    "wider_tests/vectors.csv.gz": "ecff66a0ac37400b627353243ae3ac5989463d8b54f2053b8832a78c8a3dc594"
+  },
+  "jump": {
+    "compound.csv.gz": "8885960e92ebd99eb33699a79129f517e668d78dd94f0d7478d39c9825bd3c0a",
+    "compound.parquet": "1dd9b76ce9635cc98ea2c6a58f4c1d6ed6aafc1a3990ddcb997162d16582c00f",
+    "perturbation_control.csv": "f513c4017555efa486d07c3e9924944d5b0c44d2f2e76ca6e1fc934f5f718ef6"
+  },
+  "study": "osteo"
+}

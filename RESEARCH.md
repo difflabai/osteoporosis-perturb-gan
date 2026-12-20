@@ -14,9 +14,9 @@
 
 **Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [See what the broad score missed](#tissue-check)
 
-**We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](#formation-library)
+**ParticleGAN caught seven of 13 warnings for low cell activity in 20 checks.** The best starting rule caught six and regression caught three. Four of the seven also showed a high marker of bone formation. We’d check both readings together. [See the seven warnings](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
-**The model missed two warnings for cells that build bone.** The first ten choices missed both. ParticleGAN and a simple average gave CellGemma different inputs but led to the same first five choices. The two warnings ranked 30th and 32nd of 37. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
+**Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,8 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**We checked 550 compounds against a separate bone study.** Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. [What the bone screen could tell us](#formation-library)
 
 **We checked 183 more compounds. None repeated the gene change at both amounts.** The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
@@ -1618,6 +1620,46 @@ Warning for low formation marker on day 14. A replay on the original compounds, 
 | formation_all | 0 / 5 | 1 |
 | formation_best | 0 / 5 | 1 |
 | formation_measured | 0 / 5 | 0 |
+
+### Osteoporosis · which tests need a closer look?
+
+A pass here means we correctly flagged a low MTS metabolic reading at either time. It is a laboratory warning. Historical check. Five choices per held group of drug families. Finding a warning does not count as a treatment success. [Source](research/treatment/current_v17/WARNING_PLAN.md) · [Registered lists](research/rounds/2026-12-20-cell-warnings/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN | 7 / 20 | 0 |
+| Example mean | 6 / 20 | 0 |
+| Local search | 6 / 20 | 0 |
+| Original best | 6 / 20 | 0 |
+| ParticleGAN 22 | 5 / 20 | 0 |
+| ParticleGAN 251 | 5 / 20 | 0 |
+| Image change | 4 / 20 | 0 |
+| Lab and chemistry | 4 / 20 | 0 |
+| All inputs ridge | 3 / 20 | 0 |
+| Availability only | 3 / 20 | 0 |
+| Chemistry only | 3 / 20 | 0 |
+| Count at 10 | 3 / 20 | 0 |
+| Count at 3.33 | 3 / 20 | 0 |
+| Image agreement | 3 / 20 | 0 |
+| No generated profile | 3 / 20 | 0 |
+| Random search | 3 / 20 | 0 |
+| Shuffled training | 3 / 20 | 0 |
+| Simulated and chemistry | 3 / 20 | 0 |
+| CellGemma generated length | 2 / 20 | 0 |
+| CellGemma generated ridge | 2 / 20 | 0 |
+| CellGemma measured length | 2 / 20 | 0 |
+| CellGemma measured ridge | 2 / 20 | 0 |
+| CellGemma projected ridge | 2 / 20 | 0 |
+| CellGemma reference length | 2 / 20 | 0 |
+| Chemistry neighbors | 2 / 20 | 0 |
+| RNA ridge | 2 / 20 | 0 |
+| Average of 6 lab scores | 1 / 20 | 0 |
+| CellGemma projected length | 1 / 20 | 0 |
+| CellGemma reference ridge | 1 / 20 | 0 |
+| Chemistry ridge | 1 / 20 | 0 |
+| Image ridge | 1 / 20 | 0 |
+| Random order | 1 / 20 | 0 |
+| Average of 16 | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
