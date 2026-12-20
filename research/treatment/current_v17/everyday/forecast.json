@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "source": {
+    "../generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "blood/forecast.json": "5ca7dd67dfd4f670c608d814c8dc7cdf3630db7778986dcb0266d202302f429c",
+    "blood/inputs.csv.gz": "4856f1981702c9eef83eb1c7b3515884dc94ebe2dd726f46451048efc97ab4ee",
+    "blood_axes.py": "1e45593aa7f0354ad8851feee5ebd1c1a82694b7ac83bd1be8c0bef26f7c5bc0",
+    "blood_data.py": "d1dc74daf2f2cec02a5f2d6e93c5bd2813f52a0c9107530ba49eb827584f52b2",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "context/prompts.csv.gz": "0211d7d7b83823dc71203e8f77aa57afe50563ea2228f71fd0a6fb11a9ccc3b4",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "everyday/source.json": "3d5749ec96c66bb036c7534ddfd2d4a97b90f6eed40559bfa2b1723c16316a57",
+    "everyday_infer.py": "cb18f82c380033179fdfed8e4ff8fdf0d620732b05455dd9c3ea77de6d04f6d4",
+    "multi/vocabulary.csv.gz": "a9fb5ea4fea87b1410696c2306b54001bc2c29a9f8ffe0aeed64be664382eca3",
+    "multi_inputs.py": "402aa7ab843fd41fa885f4beadd4cc51cea9021d1cf04d6473d0b82e522d3b76"
+  },
+  "stats": "d6479408971b364aa119ac5bbbe84c42cb85b1b5784496e2314c275823ab6f0c",
+  "vectors": {
+    "56815_complete": "300d40ba82220deaab3cbe08f312e0a296a6bc7726ce1fe56a02c4bd7264110c",
+    "56815_direct": "fb5008c5e66377b91872f6e1633c207bcfbfd5e1a92db6ba6bfa52a42641d234",
+    "56815_generated": "1264b7d2247f50e0111fe739c18296c7d7e8a276e214bab6832047296f7a5a75",
+    "56815_projected": "242516adb738f1bc1d018403412d6a6d2f3411485dd8eb5427c5d36a7787f6dd",
+    "direct": "d2fcc93fa97befff9a3a6e1220cbbf9e86e0b6df2ceb3accfc3205bdd030ce1a",
+    "generated": "1dc50ed4e06fad8de18ff6a7a733d8fe52234ddcfda7833f92a7833d19e1160c",
+    "projected": "9ab83b750e2de706e4d0d30a0f27196230f0feb1d886fe8c512ee253dc008d01",
+    "reference": "92ed530a9831ebc5e7b8f37dc18f362cbb92b737ab62cea1c874db64d0f58642",
+    "vehicle": "ecb123bac760d48cfd8b807b0affc531ea16a3f0db3a55d9fe9712d86a7db820"
+  }
+}
