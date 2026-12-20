@@ -1,4 +1,8 @@
-# What did the extra bone trials change?
+# Which bone cell results need a second look?
+
+In a larger bone cell test, RNA regression caught 16 low readings in 20 picks. ParticleGAN got seven. These are warnings to check cell health. [See what held up](OSTEOBLASTS.md)
+
+## What did the extra bone trials change?
 
 The same drug missed at the first dose and passed at three others on bone density. Its later stroke signal keeps it off our shortlist. Only one drug here repeated a benefit on vertebral fractures. [Read the trial comparison](TRIALS.md)
 
