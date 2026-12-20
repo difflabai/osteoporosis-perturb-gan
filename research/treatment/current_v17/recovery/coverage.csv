@@ -1,0 +1,7 @@
+status,interval,reading,range_vs_threshold,trials,largest
+fail,,unknown,unknown,2,1
+pass,,unknown,unknown,4,2
+pass,Newcombe,favorable,above,2,2
+pass,Newcombe from paper,favorable,above,1,1
+unknown,,unknown,unknown,2,2
+unknown,Newcombe,spans zero,overlaps,2,1

@@ -14,6 +14,10 @@
 
 **We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](EVERYDAY.md)
 
+## Did we pick the drug that prevented fractures twice?
+
+**We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
+
 ## Did a drug pass the blood test in all three people?
 
 **Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](BLOOD_DRUGS.md)

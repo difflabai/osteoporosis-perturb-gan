@@ -2,6 +2,8 @@
 
 **The two lists were identical. Both missed a drug with a clear fracture result.** We asked which drugs prevented fractures. Bone density alone couldn’t settle that question.
 
+**We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
+
 ![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](../../../docs/everyday.svg)
 
 ### First check the miss
