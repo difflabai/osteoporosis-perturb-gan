@@ -49,7 +49,7 @@
       <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
 <p><strong>Only pralatrexate repeated the gene signal among 122 medicines.</strong> We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&amp;first=CHEMBL1201746&amp;second=CHEMBL112">Compare two medicines</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">33 more at one amount</a></p>
 <p><strong>Removing one gene reversed the small-panel bone score.</strong> Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md">See what changed</a> · <a href="#tissue-check">See what the broad score missed</a></p>
-<p><strong>ParticleGAN caught about five of 13 warnings in 20 checks.</strong> We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/REPEATS.md">See which inputs helped</a></p>
+<p><strong>ParticleGAN caught seven of 13 low bone cell readings.</strong> Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">Compare the two searches</a></p>
 <p><strong>Predicting bone formation was harder.</strong> In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
 
       <details id="checks">
@@ -123,7 +123,10 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>67.9%</td><td>59.4%</td></tr><tr><th scope="row">Other cells</th><td>51.7%</td><td>52.2%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>55.1%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>53.4%</td><td>55.3%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>55.3%</td><td>54.2%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>Which of two drugs showed low cell activity?</strong> With CellGemma we got the order right 67% of the time, up from 46% without it. Generating a new bone cell profile did not clearly help. A simple average of the best starting rules got 69%.</p>
+    </figure><p><strong>How well can the search learn a known answer?</strong> We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 89.3% of the artificial pairs right. The starting rule got 90.9%. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">See the model checks</a></p>
+<p><img src="controller-check.svg" alt="In 20 checks, the first ParticleGAN search caught 7 warnings, the full reading with retention 7, the best starting rule 6 and reverse average 4." /></p>
+<p><strong>ParticleGAN caught about five of 13 warnings in 20 checks.</strong> We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/REPEATS.md">See which inputs helped</a></p>
+<p><strong>Which of two drugs showed low cell activity?</strong> With CellGemma we got the order right 67% of the time, up from 46% without it. Generating a new bone cell profile did not clearly help. A simple average of the best starting rules got 69%.</p>
 <p><img src="warning-repeats.svg" alt="Correct order with the initial cell profile 70%, all profiles 67%, without a generated profile 63%, replacing the profiles with drug text 49%, without CellGemma 46%." /></p>
 <p><strong>On the first split, ParticleGAN caught seven of 13 warnings for low cell activity in 20 checks.</strong> The best starting rule caught six and regression caught three. Four of the seven also showed a high marker of bone formation. We’d check both readings together. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md">See the seven warnings</a></p>
 <p><strong>We checked 550 compounds against a separate bone study.</strong> Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. <a href="#formation-library">What the bone screen could tell us</a></p>
@@ -7371,6 +7374,261 @@
 </tr>
 <tr>
 <td>Average of 16</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--should-we-keep-the-first-rule" class="level3">
+<h3>Osteoporosis · should we keep the first rule?</h3>
+<p>A hit identifies a low MTS metabolic reading at either time. It is a laboratory warning. Retrospective check of training choices. Five places per held group of chemical families, 20 in total. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLER_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-20-controllers/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading / Negative mean</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search 22</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention 22</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Proposal mean</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search 22</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention 22</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Example mean</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Original best</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN 22</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention 22</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Example mean</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Original best</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention 22</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Proposal mean</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search 251</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search 22</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention 22</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention 22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Ridge</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Negative mean</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search 251</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search 251</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Ridge</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search 22</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Input mean</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Input mean</td>
 <td style="text-align: right;">0 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>
