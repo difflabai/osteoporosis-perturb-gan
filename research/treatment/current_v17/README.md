@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
 
+## Which bone signals also cleared the controls?
+
+**We doubled the number of bone results that passed all three follow-ups, from three to six in 20.** The starting rule picked the same six. A simpler rule that focused on the weakest test got nine. Just three of the model’s six passed the first screen too. [Compare the three checks](COMPONENT.md)
+
 ## Could a bone signal reflect a wider problem?
 
 **Low bone cell activity often came with a second warning.** Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. [See which results overlap](THREE.md)

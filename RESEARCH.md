@@ -71,6 +71,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Of 20 ParticleGAN picks, 19 changed the target reading and three cleared the controls. The starting rule also got three.](docs/matched-retests.svg)
 
+**We doubled the number of bone results that passed all three follow-ups, from three to six in 20.** The starting rule picked the same six. A simpler rule that focused on the weakest test got nine. Just three of the model’s six passed the first screen too. [Compare the three checks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT.md)
+
+![In 20 picks the old model got three complete passes, the new model six and the weakest test rule nine.](docs/test-components.svg)
+
 **Low bone cell activity often came with a second warning.** Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. [See which results overlap](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![In 20 picks ParticleGAN caught five bone warnings, all seen in another tissue. Cell counts at 3.33 µM found seven, including two seen only in bone cells.](docs/three-checks.svg)
@@ -1714,6 +1718,101 @@ A pass here means we correctly flagged a low MTS metabolic reading at either tim
 | Image ridge | 1 / 20 | 0 |
 | Random order | 1 / 20 | 0 |
 | Average of 16 | 0 / 20 | 0 |
+
+### Predicting separate control results
+
+Active Shn3 response with both checks clear. An unresolved result is never counted as a pass. Known outcomes, four held groups of families. Five choices each. [Source](research/treatment/current_v17/COMPONENT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-components/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| Centered / Fresh | 6 / 20 | 0 |
+| Centered / ParticleGAN | 6 / 20 | 0 |
+| Centered / ParticleGAN 22 | 6 / 20 | 0 |
+| Centered / ParticleGAN 251 | 6 / 20 | 0 |
+| Centered / Starting winner | 6 / 20 | 0 |
+| Equal vote | 6 / 20 | 0 |
+| Forced ParticleGAN | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Minimum First boosting | 6 / 20 | 0 |
+| Minimum First forest | 6 / 20 | 0 |
+| ParticleGAN | 6 / 20 | 0 |
+| ParticleGAN 22 | 6 / 20 | 0 |
+| ParticleGAN 251 | 6 / 20 | 0 |
+| Separate only / Example mean | 6 / 20 | 0 |
+| Separate only / Forced ParticleGAN | 6 / 20 | 0 |
+| Separate only / ParticleGAN | 6 / 20 | 0 |
+| Separate only / ParticleGAN 251 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Average Full logistic | 5 / 20 | 0 |
+| Centered / Example mean | 5 / 20 | 0 |
+| Centered / Forced ParticleGAN | 5 / 20 | 0 |
+| Centered / Local | 5 / 20 | 0 |
+| Example mean | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Original inputs / Forced ParticleGAN | 5 / 20 | 0 |
+| Product First forest | 5 / 20 | 0 |
+| Product First logistic | 5 / 20 | 0 |
+| Separate only / Fresh | 5 / 20 | 0 |
+| Separate only / ParticleGAN 22 | 5 / 20 | 0 |
+| Separate only / Starting winner | 5 / 20 | 0 |
+| Average First boosting | 4 / 20 | 0 |
+| Average First logistic | 4 / 20 | 0 |
+| Combined only / Forced ParticleGAN | 4 / 20 | 0 |
+| Combined only / ParticleGAN | 4 / 20 | 0 |
+| Combined only / ParticleGAN 22 | 4 / 20 | 0 |
+| Combined only / ParticleGAN 251 | 4 / 20 | 0 |
+| Combined only / Starting winner | 4 / 20 | 0 |
+| Joint First logistic | 4 / 20 | 0 |
+| Minimum First logistic | 4 / 20 | 0 |
+| Original inputs / Example mean | 4 / 20 | 0 |
+| Original inputs / ParticleGAN 22 | 4 / 20 | 0 |
+| Product Full logistic | 4 / 20 | 0 |
+| Product consensus | 4 / 20 | 0 |
+| Separate only / Local | 4 / 20 | 0 |
+| Average First forest | 3 / 20 | 0 |
+| Average Full forest | 3 / 20 | 0 |
+| Combined only / Fresh | 3 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Full models only / Forced ParticleGAN | 3 / 20 | 0 |
+| Full models only / ParticleGAN 251 | 3 / 20 | 0 |
+| Original inputs / ParticleGAN | 3 / 20 | 0 |
+| Original inputs / ParticleGAN 251 | 3 / 20 | 0 |
+| Original inputs / Starting winner | 3 / 20 | 0 |
+| Product First boosting | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Shuffled / Starting winner | 3 / 20 | 0 |
+| Stack forest | 3 / 20 | 0 |
+| Combined only / Example mean | 2 / 20 | 0 |
+| Combined only / Local | 2 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Full models only / Fresh | 2 / 20 | 0 |
+| Full models only / Local | 2 / 20 | 0 |
+| Full models only / ParticleGAN 22 | 2 / 20 | 0 |
+| Full models only / Starting winner | 2 / 20 | 0 |
+| Joint First boosting | 2 / 20 | 0 |
+| Joint First forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Minimum Full logistic | 2 / 20 | 0 |
+| Original inputs / Fresh | 2 / 20 | 0 |
+| Original inputs / Local | 2 / 20 | 0 |
+| Readable | 2 / 20 | 0 |
+| Shuffled / Fresh | 2 / 20 | 0 |
+| Shuffled / Local | 2 / 20 | 0 |
+| Shuffled / ParticleGAN | 2 / 20 | 0 |
+| Shuffled / ParticleGAN 22 | 2 / 20 | 0 |
+| Shuffled / ParticleGAN 251 | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Full models only / Example mean | 1 / 20 | 0 |
+| Full models only / ParticleGAN | 1 / 20 | 0 |
+| Shuffled / Forced ParticleGAN | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Joint Full logistic | 0 / 20 | 0 |
+| Shuffled / Example mean | 0 / 20 | 0 |
+| Stack ridge | 0 / 20 | 0 |
 
 ### Osteoporosis · should we keep the first rule?
 
