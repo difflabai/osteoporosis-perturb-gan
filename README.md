@@ -2,7 +2,7 @@
 
 **No. We missed a drug that prevented fractures.** Both rankings put **zoledronic acid** last of four. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists put **odanacatib** first. It reduced fractures but raised stroke risk. Development stopped.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md)
+We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md) · [Compare the four pairs](research/treatment/current_v17/RECOVERY.md)
 
 ![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](docs/everyday.svg)
 
