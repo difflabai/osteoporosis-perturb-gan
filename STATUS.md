@@ -6,6 +6,8 @@
 
 **20 December 2026** · **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](research/treatment/current_v17/PLATES.md)
 
+**20 December 2026** · **Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
+
 **20 December 2026** · **The scan date predicted low bone density about as well as the blood model.** Both got about 86% of pairs right in the original study. ParticleGAN fell to 53% in another group. We need samples processed together before this score can guide a drug search. [Check which samples can be fairly compared](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md)
 
 **20 December 2026** · **We doubled the number of bone results that passed all three follow-ups, from three to six in 20.** The starting rule picked the same six. A simpler rule that focused on the weakest test got nine. Just three of the model’s six passed the first screen too. [Compare the three checks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT.md)

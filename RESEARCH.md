@@ -79,6 +79,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![The blood model ordered 86% of pairs correctly in the first study and 53% in another. Half would be expected by chance.](docs/blood-test.svg)
 
+**Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
+
+![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 48.8%, another lab 63.3%, the other two donors 70.0%.](docs/blood-drugs.svg)
+
 **Low bone cell activity often came with a second warning.** Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. [See which results overlap](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![In 20 picks ParticleGAN caught five bone warnings, all seen in another tissue. Cell counts at 3.33 µM found seven, including two seen only in bone cells.](docs/three-checks.svg)
@@ -1682,6 +1686,104 @@ Warning for low formation marker on day 14. A replay on the original compounds, 
 | formation_all | 0 / 5 | 1 |
 | formation_best | 0 / 5 | 1 |
 | formation_measured | 0 / 5 | 0 |
+
+### Osteoporosis · all blood tests
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 121 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-all/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+
+### Osteoporosis · two screens at similar amounts
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 107 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_SECOND_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-compare/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Average of starting finalists | 0 / 10 | 0 |
+| Best single score in training | 0 / 10 | 0 |
+| Best starting weights | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| Equal weights | 0 / 10 | 0 |
+| LINCS with inferred genes, ParticleGAN | 0 / 10 | 0 |
+| LINCS with inferred genes, all | 0 / 10 | 0 |
+| LINCS with inferred genes, compressed | 0 / 10 | 0 |
+| LINCS with inferred genes, selected | 0 / 10 | 0 |
+| LINCS, ParticleGAN | 0 / 10 | 0 |
+| LINCS, all | 0 / 10 | 0 |
+| LINCS, compressed | 0 / 10 | 0 |
+| LINCS, selected | 0 / 10 | 0 |
+| Measured and CellGemma plus LINCS | 0 / 10 | 0 |
+| Measured pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN and CellGemma plus LINCS | 0 / 10 | 0 |
+| ParticleGAN pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN search, run 1 | 0 / 10 | 0 |
+| ParticleGAN search, run 2 | 0 / 10 | 0 |
+| ParticleGAN weight search | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Proposals only, run 1 | 0 / 10 | 0 |
+| Proposals only, run 2 | 0 / 10 | 0 |
+| Proposed weights only | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+| Six inputs without generation | 0 / 10 | 0 |
+| Small changes to finalists | 0 / 10 | 0 |
+
+### Osteoporosis · two screens at the same amount
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 32 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_SECOND_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-exact/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Average of starting finalists | 0 / 10 | 0 |
+| Best single score in training | 0 / 10 | 0 |
+| Best starting weights | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| Equal weights | 0 / 10 | 0 |
+| LINCS with inferred genes, ParticleGAN | 0 / 10 | 0 |
+| LINCS with inferred genes, all | 0 / 10 | 0 |
+| LINCS with inferred genes, compressed | 0 / 10 | 0 |
+| LINCS with inferred genes, selected | 0 / 10 | 0 |
+| LINCS, ParticleGAN | 0 / 10 | 0 |
+| LINCS, all | 0 / 10 | 0 |
+| LINCS, compressed | 0 / 10 | 0 |
+| LINCS, selected | 0 / 10 | 0 |
+| Measured and CellGemma plus LINCS | 0 / 10 | 0 |
+| Measured pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN and CellGemma plus LINCS | 0 / 10 | 0 |
+| ParticleGAN pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN search, run 1 | 0 / 10 | 0 |
+| ParticleGAN search, run 2 | 0 / 10 | 0 |
+| ParticleGAN weight search | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Proposals only, run 1 | 0 / 10 | 0 |
+| Proposals only, run 2 | 0 / 10 | 0 |
+| Proposed weights only | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+| Six inputs without generation | 0 / 10 | 0 |
+| Small changes to finalists | 0 / 10 | 0 |
 
 ### Osteoporosis · which tests need a closer look?
 

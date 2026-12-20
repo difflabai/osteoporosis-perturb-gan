@@ -52674,6 +52674,4058 @@
       }
     },
     {
+      "id": "2026-12-20-blood-all",
+      "status": "Scored",
+      "design": "Ten choices from 121 drugs. Retrospective test.",
+      "endpoint": "A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit.",
+      "source": "research/treatment/current_v17/BLOOD_PLAN.md",
+      "title": "Osteoporosis · all blood tests",
+      "results": [
+        {
+          "method": "All genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Earlier tissue with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TL_HRAS26 (VIBHJPDPEVVDTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cabozantinib (ONIQOQHATWINJY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BMS-265246 (SCFMWQIQBVZOQR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "I-BET151 (VUVUVNZRUGEAHB-CYBMUJFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Selected genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-blood-all/round.json": "06be997135da3ad39b536c1d595bb1a1848b6958a687cf629955d0b31bb3b1b7",
+        "research/rounds/2026-12-20-blood-all/picks.json": "cc112880fbe4cf9d954add97962e2fcb363133b4abaadd0aed54e4f21dff161a",
+        "research/treatment/current_v17/BLOOD_PLAN.md": "40dfd62ca6d13f2e4d83eef32bb0a0468394f412256e9f21019d0edaf2f53287",
+        "research/rounds/2026-12-20-blood-all/outcomes.csv": "c86b10a7fc75aeb2f16c0bd2c74b28d1aca8fb24ea94fc4f22dd99238e4205c4"
+      }
+    },
+    {
+      "id": "2026-12-20-blood-compare",
+      "status": "Scored",
+      "design": "Ten choices from 107 drugs. Retrospective test.",
+      "endpoint": "A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit.",
+      "source": "research/treatment/current_v17/BLOOD_SECOND_PLAN.md",
+      "title": "Osteoporosis · two screens at similar amounts",
+      "results": [
+        {
+          "method": "All genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average of starting finalists",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Best single score in training",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Best starting weights",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorpheniramine (SOYKEARSMXGVTM-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Earlier tissue with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TL_HRAS26 (VIBHJPDPEVVDTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cabozantinib (ONIQOQHATWINJY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BMS-265246 (SCFMWQIQBVZOQR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Equal weights",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, all",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Saracatinib (OUKYUETWWIPKQR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, selected",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, all",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Saracatinib (OUKYUETWWIPKQR-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, selected",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured and CellGemma plus LINCS",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured pair with inferred genes",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN and CellGemma plus LINCS",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "K-02288 (CJLMANFTWLNAKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN pair with inferred genes",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN search, run 1",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN search, run 2",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN weight search",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "I-BET151 (VUVUVNZRUGEAHB-CYBMUJFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposals only, run 1",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposals only, run 2",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposed weights only",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Random search",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Selected genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six inputs without generation",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Small changes to finalists",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CC-401 (XDJCLCLBSGGNKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "R428 (KXMZDGSRSGHMMK-VWLOTQADSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-blood-compare/round.json": "9c14d87bc78e1c9589217634a7737238018e8d40561075bd579ef74660175522",
+        "research/rounds/2026-12-20-blood-compare/picks.json": "f693be9b2973c32f04f91b35b3ed2d976e948c07c75c7df7c459fb09c2bf517b",
+        "research/treatment/current_v17/BLOOD_SECOND_PLAN.md": "71320a4ecd9f5ec2506e99e64360cc07313d37262012cddc034e9682218c00ac",
+        "research/rounds/2026-12-20-blood-compare/outcomes.csv": "9c3f1e67d49da0bf9cb5e7d02f2ed1a3d74e4fb44feb0f3d43820722481b3910"
+      }
+    },
+    {
+      "id": "2026-12-20-blood-exact",
+      "status": "Scored",
+      "design": "Ten choices from 32 drugs. Retrospective test.",
+      "endpoint": "A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit.",
+      "source": "research/treatment/current_v17/BLOOD_SECOND_PLAN.md",
+      "title": "Osteoporosis · two screens at the same amount",
+      "results": [
+        {
+          "method": "All genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cabozantinib (ONIQOQHATWINJY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Crizotinib (KTEIFNKAUNYNJU-GFCCVEGCSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average of starting finalists",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Best single score in training",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Best starting weights",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Control cells without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cabozantinib (ONIQOQHATWINJY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Earlier tissue with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cabozantinib (ONIQOQHATWINJY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sunitinib (WINHZLLDWRZWRT-ATVHPVEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nilotinib (HHZIURLSWUIHRB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Equal weights",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, all",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS with inferred genes, selected",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, all",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "LINCS, selected",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured and CellGemma plus LINCS",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured pair with inferred genes",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CEP-37440 (BCSHRERPHLTPEE-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN and CellGemma plus LINCS",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN pair with inferred genes",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN search, run 1",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Palbociclib (AHJRHEGDXFFMBM-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN search, run 2",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN weight search",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN without blank correction",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposals only, run 1",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nilotinib (HHZIURLSWUIHRB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposals only, run 2",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Proposed weights only",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Random search",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Selected genes with CellGemma",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Canertinib (OMZCMEYTWSXEPZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six inputs without generation",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ceritinib (VERWOWGGCGHDQE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Small changes to finalists",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tacalcitol (BJYLYJCXYAMOFT-RSFVBTMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-blood-exact/round.json": "2cca67b7b5738e89b434289ca27af578c43b9b21970e067e9d0cf7193313cf9e",
+        "research/rounds/2026-12-20-blood-exact/picks.json": "4df88ad7b8283ac0b8b7fc066b66606c1b9c30bd4f3062849c3535aee5f158e3",
+        "research/treatment/current_v17/BLOOD_SECOND_PLAN.md": "71320a4ecd9f5ec2506e99e64360cc07313d37262012cddc034e9682218c00ac",
+        "research/rounds/2026-12-20-blood-exact/outcomes.csv": "58bec09bba4e755c9fb9238e833315bf4a736ea1eb6fa06c092b5ae16c07849d"
+      }
+    },
+    {
       "id": "2026-12-20-cell-warnings",
       "status": "Scored",
       "design": "Historical check. Five choices per held group of drug families. Finding a warning does not count as a treatment success.",
