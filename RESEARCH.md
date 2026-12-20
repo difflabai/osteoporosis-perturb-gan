@@ -94,6 +94,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![In 20 picks the old model got three complete passes, the new model six and the weakest test rule nine.](docs/test-components.svg)
 
+**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+
+![Six of 20 passed after either one or four rounds. Ranking by the weakest predicted test gave nine passes.](docs/iteration.svg)
+
 **The scan date predicted low bone density about as well as the blood model.** Both got about 86% of pairs right in the original study. ParticleGAN fell to 53% in another group. We need samples processed together before this score can guide a drug search. [Check which samples can be fairly compared](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md)
 
 ![The blood model ordered 86% of pairs correctly in the first study and 53% in another. Half would be expected by chance.](docs/blood-test.svg)
@@ -2107,6 +2111,71 @@ Osteoporosis · low activity at day 14 in a historical screen. Laboratory measur
 | Without first / Starting winner | 1 / 20 | 0 |
 | Without first / Forced ParticleGAN | 0 / 20 | 0 |
 
+### Learning from the strongest proposals
+
+Active Shn3 response with both checks clear. A missing result does not count as a pass. Known results. Five picks in each of four groups of held chemical families. [Source](research/treatment/current_v17/ITERATION_PLAN.md) · [Registered lists](research/rounds/2026-12-20-iteration/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| Covariance round 1 | 6 / 20 | 0 |
+| Covariance round 2 | 6 / 20 | 0 |
+| Covariance round 3 | 6 / 20 | 0 |
+| Equal vote | 6 / 20 | 0 |
+| Fixed examples | 6 / 20 | 0 |
+| Fixed examples round 1 | 6 / 20 | 0 |
+| Fixed examples round 2 | 6 / 20 | 0 |
+| Fixed examples round 3 | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Fresh round 1 | 6 / 20 | 0 |
+| Fresh round 2 | 6 / 20 | 0 |
+| Fresh round 3 | 6 / 20 | 0 |
+| Minimum First boosting | 6 / 20 | 0 |
+| Minimum First forest | 6 / 20 | 0 |
+| ParticleGAN | 6 / 20 | 0 |
+| ParticleGAN 22 | 6 / 20 | 0 |
+| ParticleGAN 251 | 6 / 20 | 0 |
+| Previous component search | 6 / 20 | 0 |
+| Round 1 | 6 / 20 | 0 |
+| Round 2 | 6 / 20 | 0 |
+| Round 3 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Average Full logistic | 5 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Example mean | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Local round 1 | 5 / 20 | 0 |
+| Local round 2 | 5 / 20 | 0 |
+| Local round 3 | 5 / 20 | 0 |
+| Product First forest | 5 / 20 | 0 |
+| Product First logistic | 5 / 20 | 0 |
+| Average First boosting | 4 / 20 | 0 |
+| Average First logistic | 4 / 20 | 0 |
+| Joint First logistic | 4 / 20 | 0 |
+| Minimum First logistic | 4 / 20 | 0 |
+| Product Full logistic | 4 / 20 | 0 |
+| Product consensus | 4 / 20 | 0 |
+| Average First forest | 3 / 20 | 0 |
+| Average Full forest | 3 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Product First boosting | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Stack forest | 3 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint First boosting | 2 / 20 | 0 |
+| Joint First forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Minimum Full logistic | 2 / 20 | 0 |
+| Readable | 2 / 20 | 0 |
+| Shuffled | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Joint Full logistic | 0 / 20 | 0 |
+| Stack ridge | 0 / 20 | 0 |
+
 ### Additional placebo comparisons · CellGemma and molecule
 
 Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-molecule/picks.json)
@@ -2272,6 +2341,79 @@ Low cell activity in the earlier screen. No patient outcomes. Predict two lab me
 | Input CellGemma measured ridge | 0 / 20 | 0 |
 | Input CellGemma projected ridge | 0 / 20 | 0 |
 | Input CellGemma reference ridge | 0 / 20 | 0 |
+
+### Checking a local numerical repair
+
+Active Shn3 response with both checks clear. The incomplete primary fits remain in the first comparison. The previous reference rows are repeated for comparison. This diagnostic adds no measurements. [Source](research/treatment/current_v17/PRECISION_PLAN.md) · [Registered lists](research/rounds/2026-12-20-precision/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| Covariance round 1 | 6 / 20 | 0 |
+| Covariance round 2 | 6 / 20 | 0 |
+| Covariance round 3 | 6 / 20 | 0 |
+| Equal vote | 6 / 20 | 0 |
+| Fixed examples | 6 / 20 | 0 |
+| Fixed examples round 1 | 6 / 20 | 0 |
+| Fixed examples round 2 | 6 / 20 | 0 |
+| Fixed examples round 3 | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Fresh round 1 | 6 / 20 | 0 |
+| Fresh round 2 | 6 / 20 | 0 |
+| Fresh round 3 | 6 / 20 | 0 |
+| Minimum First boosting | 6 / 20 | 0 |
+| Minimum First forest | 6 / 20 | 0 |
+| ParticleGAN | 6 / 20 | 0 |
+| ParticleGAN 22 | 6 / 20 | 0 |
+| ParticleGAN 251 | 6 / 20 | 0 |
+| Precision fixed examples | 6 / 20 | 0 |
+| Precision repair | 6 / 20 | 0 |
+| Precision repair 22 | 6 / 20 | 0 |
+| Precision repair 251 | 6 / 20 | 0 |
+| Precision round 1 | 6 / 20 | 0 |
+| Precision round 2 | 6 / 20 | 0 |
+| Precision round 3 | 6 / 20 | 0 |
+| Previous component search | 6 / 20 | 0 |
+| Round 1 | 6 / 20 | 0 |
+| Round 2 | 6 / 20 | 0 |
+| Round 3 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Average Full logistic | 5 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Example mean | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Local round 1 | 5 / 20 | 0 |
+| Local round 2 | 5 / 20 | 0 |
+| Local round 3 | 5 / 20 | 0 |
+| Product First forest | 5 / 20 | 0 |
+| Product First logistic | 5 / 20 | 0 |
+| Average First boosting | 4 / 20 | 0 |
+| Average First logistic | 4 / 20 | 0 |
+| Joint First logistic | 4 / 20 | 0 |
+| Minimum First logistic | 4 / 20 | 0 |
+| Product Full logistic | 4 / 20 | 0 |
+| Product consensus | 4 / 20 | 0 |
+| Average First forest | 3 / 20 | 0 |
+| Average Full forest | 3 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Product First boosting | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Stack forest | 3 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint First boosting | 2 / 20 | 0 |
+| Joint First forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Minimum Full logistic | 2 / 20 | 0 |
+| Precision shuffled | 2 / 20 | 0 |
+| Readable | 2 / 20 | 0 |
+| Shuffled | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Joint Full logistic | 0 / 20 | 0 |
+| Stack ridge | 0 / 20 | 0 |
 
 ### Matched laboratory retests · Active Shn3 response with both checks clear
 

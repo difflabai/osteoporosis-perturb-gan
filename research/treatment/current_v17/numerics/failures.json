@@ -1,0 +1,134 @@
+{
+  "failures": [
+    {
+      "distinct": 16,
+      "draws": "0-25-fit.json.gz",
+      "example_hash": "b8e77816f9586d094e012fac924548a43f1d2a54982d16587359e7e2a521ea3b",
+      "rank": 14,
+      "slot": "20251-ParticleGAN",
+      "source": "5a94238b95f7b80062b9076e48367efe125e617436c3a49fc2c54a35072e26ff",
+      "step": 402,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          63
+        ],
+        "lost": 603,
+        "max_diagonal": 5759024.0,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 5759024.574812535,
+        "min_addition": 0.0009999999310821295
+      }
+    },
+    {
+      "distinct": 16,
+      "draws": "0-25-fit.json.gz",
+      "example_hash": "b8e77816f9586d094e012fac924548a43f1d2a54982d16587359e7e2a521ea3b",
+      "rank": 14,
+      "slot": "30251-ParticleGAN",
+      "source": "5a94238b95f7b80062b9076e48367efe125e617436c3a49fc2c54a35072e26ff",
+      "step": 523,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          59
+        ],
+        "lost": 383,
+        "max_diagonal": 3873073.5,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 3873073.242351126,
+        "min_addition": 0.0009999999310821295
+      }
+    },
+    {
+      "distinct": 19,
+      "draws": "0-50-fit.json.gz",
+      "example_hash": "49b586d0cbd8d35c2b5fd7fecd36b9aa981480c36eb489b143778393915cd44f",
+      "rank": 15,
+      "slot": "30022-ParticleGAN",
+      "source": "daa9b2326e1e24cbe0032b9565588877801e3d59a51a2f6f10303a2eeb4df5f4",
+      "step": 580,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          49
+        ],
+        "lost": 391,
+        "max_diagonal": 11433449.0,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 11433448.90374098,
+        "min_addition": 0.0009999999310821295
+      }
+    },
+    {
+      "distinct": 17,
+      "draws": "0-100-shuffled.json.gz",
+      "example_hash": "f9c19c1ace14dfe4072fcdf9652a98c9431308be2b2173973fce2329a16715a2",
+      "rank": 15,
+      "slot": "30022-ParticleGAN",
+      "source": "de5c534a6821d21940c8219757910f2f35521d952c78443725ff5a32203634f7",
+      "step": 56,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          6,
+          52,
+          62
+        ],
+        "lost": 776,
+        "max_diagonal": 3047263.25,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 3047263.4186782483,
+        "min_addition": 0.0009999999310821295
+      }
+    },
+    {
+      "distinct": 18,
+      "draws": "3-25-fit.json.gz",
+      "example_hash": "20a1c470169f9607aebffcb78eca16de1534ee99e0cfb1a17a34d81a285fc15e",
+      "rank": 15,
+      "slot": "30022-ParticleGAN",
+      "source": "ed303f22dcd4be306099d4c8b92606f8f02269d74486b8dac0bf9ea160f8b4e3",
+      "step": 295,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          28,
+          52,
+          60
+        ],
+        "lost": 1002,
+        "max_diagonal": 51335152.0,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 51335148.94303301,
+        "min_addition": 0.000999998301267624
+      }
+    }
+  ],
+  "prior": "eaaa2e690272de690603a57d73e03d9041ccefdaa71f9a7ed38ad9b3d6654a83"
+}
