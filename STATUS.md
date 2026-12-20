@@ -4,6 +4,8 @@
 
 **No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.
 
+**20 December 2026** · **ParticleGAN caught seven of 13 warnings for low cell activity in 20 checks.** The best starting rule caught six and regression caught three. Four of the seven also showed a high marker of bone formation. We’d check both readings together. [See the seven warnings](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
+
 **20 December 2026** · **Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md)
 
 **20 December 2026** · **The model missed two warnings for cells that build bone.** The first ten choices missed both. ParticleGAN and a simple average gave CellGemma different inputs but led to the same first five choices. The two warnings ranked 30th and 32nd of 37. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
