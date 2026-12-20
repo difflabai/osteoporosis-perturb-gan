@@ -6,6 +6,8 @@
 
 **20 December 2026** · **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](research/treatment/current_v17/PLATES.md)
 
+**20 December 2026** · **Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+
 **20 December 2026** · **The bone panel helped tell drugs apart in blood.** In a test on 128 drugs, ParticleGAN’s search matched the right drug over a rival 55.8% of the time. A simpler rule got 57%. The two labs disagreed on which drugs moved the blood pattern away from low bone density. [Compare the labs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SPIN.md)
 
 **20 December 2026** · **We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
