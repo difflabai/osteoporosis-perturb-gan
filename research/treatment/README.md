@@ -6,6 +6,10 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
+**We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
+
+![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](../../docs/everyday.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](current_v17/PLATES.md)

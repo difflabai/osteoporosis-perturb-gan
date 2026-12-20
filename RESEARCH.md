@@ -8,15 +8,13 @@
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
+**We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
+
+![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](docs/everyday.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
-
-**We spotted a warning in 16 of our first 20 picks.** Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. [Compare the results on 1,139 compounds](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
-
-**A dose choice changed the answer in one bone trial.** ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. [Compare density with fracture results](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
-
-**Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 1. **Gene activity.** Did the drug counter the changes in gene activity seen as cells that break down bone mature? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -60,6 +58,12 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
 **We found repeat signals, then checked cell growth.** In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. [Check each drug](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+
+**We spotted a warning in 16 of our first 20 picks.** Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. [Compare the results on 1,139 compounds](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
+
+**A dose choice changed the answer in one bone trial.** ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. [Compare density with fracture results](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
+
+**Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 ![Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too.](docs/repeat-levels.svg)
 
@@ -1974,6 +1978,49 @@ A hit identifies a low MTS metabolic reading at either time. It is a laboratory 
 | Reading / Random search 22 | 2 / 20 | 0 |
 | Reading / Input mean | 0 / 20 | 0 |
 | Warning / Input mean | 0 / 20 | 0 |
+
+### New fractures · molecule ranking
+
+Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. [Source](research/treatment/current_v17/EVERYDAY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-everyday-structure/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Study size | 2 / 2 | 0 |
+| Alphabetical | 1 / 2 | 1 |
+| CellGemma blood 56815 · ParticleGAN | 1 / 2 | 1 |
+| CellGemma blood 56815 · complete | 1 / 2 | 1 |
+| CellGemma blood 56815 · compressed | 1 / 2 | 1 |
+| CellGemma blood 56815 · measured | 1 / 2 | 1 |
+| CellGemma tissue and blood · ParticleGAN | 1 / 2 | 1 |
+| CellGemma tissue and blood · compressed | 1 / 2 | 1 |
+| CellGemma tissue and blood · measured | 1 / 2 | 1 |
+| CellGemma tissue difference · ParticleGAN | 1 / 2 | 0 |
+| CellGemma tissue difference · compressed | 1 / 2 | 0 |
+| CellGemma tissue difference · measured | 1 / 2 | 0 |
+| CellGemma tissue · ParticleGAN | 1 / 2 | 1 |
+| CellGemma tissue · compressed | 1 / 2 | 1 |
+| CellGemma tissue · measured | 1 / 2 | 1 |
+| Compressed target | 1 / 2 | 0 |
+| Measured target | 1 / 2 | 0 |
+| Number of drugs | 1 / 2 | 0 |
+| Other indications | 1 / 2 | 0 |
+| ParticleGAN target | 1 / 2 | 0 |
+| Reference target activity | 1 / 2 | 0 |
+
+### New fractures · target ranking
+
+Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. [Source](research/treatment/current_v17/EVERYDAY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-everyday-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 2 / 2 | 0 |
+| Study size | 2 / 2 | 0 |
+| Compressed target | 1 / 2 | 0 |
+| Measured target | 1 / 2 | 0 |
+| Number of drugs | 1 / 2 | 0 |
+| Other indications | 1 / 2 | 1 |
+| ParticleGAN target | 1 / 2 | 0 |
+| Reference target activity | 1 / 2 | 0 |
 
 ### Osteoporosis · low activity at day 14
 
