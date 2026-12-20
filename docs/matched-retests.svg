@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="654" height="633" viewBox="0 0 436 422" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Bone signal and controls</title><desc id="desc">20 picks from 1,476 compounds. Lab score got 0 passes, 0 unclear and 20 misses. First test model got 1 passes, 0 unclear and 19 misses. Random forest got 2 passes, 0 unclear and 18 misses. Starting rule got 3 passes, 0 unclear and 17 misses. ParticleGAN got 3 passes, 0 unclear and 17 misses. No first test got 5 passes, 0 unclear and 15 misses. No first test means ParticleGAN without the first reading.</desc>
+<rect x="0" y="0" width="436" height="422" rx="12" fill="#f1f7f6"/>
+<text x="17" y="34" font-size="23" font-weight="700" fill="#153f47" text-anchor="start">Bone signal and controls</text>
+<text x="17" y="61" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">20 picks from 1,476 compounds per rule</text>
+<text x="197" y="101" font-size="17" font-weight="700" fill="#07695d" text-anchor="middle">Pass</text>
+<text x="294" y="101" font-size="17" font-weight="700" fill="#90530a" text-anchor="middle">Unclear</text>
+<text x="384" y="101" font-size="17" font-weight="700" fill="#526573" text-anchor="middle">Miss</text>
+<text x="17" y="101" font-size="16" font-weight="700" fill="#153f47" text-anchor="start">How we chose</text>
+<text x="17" y="133" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">Lab score</text>
+<text x="197" y="133" font-size="18" font-weight="400" fill="#07695d" text-anchor="middle">0</text>
+<path d="M162,138h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="294" y="133" font-size="18" font-weight="400" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,138h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="133" font-size="18" font-weight="400" fill="#526573" text-anchor="middle">20</text>
+<path d="M349,138h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,138h70.0" stroke="#526573" stroke-width="3.8"/>
+<text x="17" y="167" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">First test model</text>
+<text x="197" y="167" font-size="18" font-weight="400" fill="#07695d" text-anchor="middle">1</text>
+<path d="M162,172h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M162,172h3.5" stroke="#07695d" stroke-width="3.8"/>
+<text x="294" y="167" font-size="18" font-weight="400" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,172h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="167" font-size="18" font-weight="400" fill="#526573" text-anchor="middle">19</text>
+<path d="M349,172h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,172h66.5" stroke="#526573" stroke-width="3.8"/>
+<text x="17" y="201" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">Random forest</text>
+<text x="197" y="201" font-size="18" font-weight="400" fill="#07695d" text-anchor="middle">2</text>
+<path d="M162,206h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M162,206h7.0" stroke="#07695d" stroke-width="3.8"/>
+<text x="294" y="201" font-size="18" font-weight="400" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,206h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="201" font-size="18" font-weight="400" fill="#526573" text-anchor="middle">18</text>
+<path d="M349,206h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,206h63.0" stroke="#526573" stroke-width="3.8"/>
+<text x="17" y="235" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">Starting rule</text>
+<text x="197" y="235" font-size="18" font-weight="400" fill="#07695d" text-anchor="middle">3</text>
+<path d="M162,240h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M162,240h10.5" stroke="#07695d" stroke-width="3.8"/>
+<text x="294" y="235" font-size="18" font-weight="400" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,240h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="235" font-size="18" font-weight="400" fill="#526573" text-anchor="middle">17</text>
+<path d="M349,240h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,240h59.5" stroke="#526573" stroke-width="3.8"/>
+<rect x="8" y="246" width="420" height="32" rx="6" fill="#d0e9e2"/>
+<text x="17" y="269" font-size="17" font-weight="700" fill="#153f47" text-anchor="start">ParticleGAN</text>
+<text x="197" y="269" font-size="18" font-weight="700" fill="#07695d" text-anchor="middle">3</text>
+<path d="M162,274h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M162,274h10.5" stroke="#07695d" stroke-width="3.8"/>
+<text x="294" y="269" font-size="18" font-weight="700" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,274h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="269" font-size="18" font-weight="700" fill="#526573" text-anchor="middle">17</text>
+<path d="M349,274h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,274h59.5" stroke="#526573" stroke-width="3.8"/>
+<text x="17" y="303" font-size="17" font-weight="400" fill="#153f47" text-anchor="start">No first test</text>
+<text x="197" y="303" font-size="18" font-weight="400" fill="#07695d" text-anchor="middle">5</text>
+<path d="M162,308h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M162,308h17.5" stroke="#07695d" stroke-width="3.8"/>
+<text x="294" y="303" font-size="18" font-weight="400" fill="#90530a" text-anchor="middle">0</text>
+<path d="M259,308h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<text x="384" y="303" font-size="18" font-weight="400" fill="#526573" text-anchor="middle">15</text>
+<path d="M349,308h70" stroke="#d5e2e3" stroke-width="3.8"/>
+<path d="M349,308h52.5" stroke="#526573" stroke-width="3.8"/>
+<text x="17" y="339" font-size="16" font-weight="700" fill="#07695d" text-anchor="start">For ParticleGAN with the first test</text>
+<text x="17" y="364" font-size="18" font-weight="700" fill="#153f47" text-anchor="start">19 changed the target reading.</text>
+<text x="17" y="387" font-size="18" font-weight="700" fill="#153f47" text-anchor="start">Only three cleared both controls.</text>
+<text x="17" y="411" font-size="15" font-weight="400" fill="#526573" text-anchor="start">These lab results cannot show clinical benefit.</text>
+</svg>
