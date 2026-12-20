@@ -63,6 +63,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too.](docs/repeat-levels.svg)
 
+**The first reading found 16 repeat signals in 20 picks. ParticleGAN found 15.** Thirteen of those 15 came with low growth in another test. Faster screening would still leave us with that problem. [See where the 733 compounds fell short](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md)
+
+![Bone repeat RNA hits in 20 choices. First reading 16, ParticleGAN 15 and fresh mixtures 14.](docs/retest-picks.svg)
+
 **The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare 20 picks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](docs/paired-models.svg)
@@ -1915,6 +1919,71 @@ Low cell activity in the earlier screen. No patient outcomes. Predict two lab me
 | Input CellGemma measured ridge | 0 / 20 | 0 |
 | Input CellGemma projected ridge | 0 / 20 | 0 |
 | Input CellGemma reference ridge | 0 / 20 | 0 |
+
+### Osteoporosis · which first readings justify a retest?
+
+Above the fixed gene activity threshold on another plate. This does not establish a treatment effect. Retrospective development study. Hold out entire series and chemical families. Five choices per group, 20 in total. [Source](research/treatment/current_v17/RETEST_PLAN.md) · [Registered lists](research/rounds/2026-12-20-retest/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Compressed | 16 / 20 | 0 |
+| Direct | 16 / 20 | 0 |
+| Solvent | 16 / 20 | 0 |
+| Without profiles / Example mean | 16 / 20 | 0 |
+| Without profiles / Fresh | 16 / 20 | 0 |
+| Average precision / Fresh | 15 / 20 | 0 |
+| Average precision / Local | 15 / 20 | 0 |
+| Average precision / ParticleGAN | 15 / 20 | 0 |
+| Average precision / ParticleGAN 251 | 15 / 20 | 0 |
+| Average precision / Starting winner | 15 / 20 | 0 |
+| First and level | 15 / 20 | 0 |
+| Forced ParticleGAN | 15 / 20 | 0 |
+| Generated | 15 / 20 | 0 |
+| Local | 15 / 20 | 0 |
+| Ordering / Forced ParticleGAN | 15 / 20 | 0 |
+| Ordering / Fresh | 15 / 20 | 0 |
+| Ordering / Local | 15 / 20 | 0 |
+| Ordering / ParticleGAN | 15 / 20 | 0 |
+| Ordering / ParticleGAN 22 | 15 / 20 | 0 |
+| Ordering / ParticleGAN 251 | 15 / 20 | 0 |
+| Ordering / Starting winner | 15 / 20 | 0 |
+| ParticleGAN | 15 / 20 | 0 |
+| ParticleGAN 22 | 15 / 20 | 0 |
+| ParticleGAN 251 | 15 / 20 | 0 |
+| Without profiles / Forced ParticleGAN | 15 / 20 | 0 |
+| Without profiles / Local | 15 / 20 | 0 |
+| Without profiles / ParticleGAN | 15 / 20 | 0 |
+| Without profiles / ParticleGAN 22 | 15 / 20 | 0 |
+| Without profiles / ParticleGAN 251 | 15 / 20 | 0 |
+| Without profiles / Starting winner | 15 / 20 | 0 |
+| Average precision / Forced ParticleGAN | 14 / 20 | 0 |
+| Average precision / ParticleGAN 22 | 14 / 20 | 0 |
+| Equal vote | 14 / 20 | 0 |
+| Fresh | 14 / 20 | 0 |
+| Ordering / Example mean | 14 / 20 | 0 |
+| RNA 1 | 14 / 20 | 0 |
+| RNA event | 14 / 20 | 0 |
+| Starting winner | 14 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 14 / 20 | 0 |
+| Without generated / Fresh | 14 / 20 | 0 |
+| Without generated / Local | 14 / 20 | 0 |
+| Without generated / ParticleGAN | 14 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 14 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 14 / 20 | 0 |
+| Without generated / Starting winner | 14 / 20 | 0 |
+| Average precision / Example mean | 13 / 20 | 0 |
+| RNA signs | 13 / 20 | 0 |
+| Without generated / Example mean | 13 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| RNA size | 12 / 20 | 0 |
+| Fitted mixture | 11 / 20 | 0 |
+| RNA 0.1 | 11 / 20 | 0 |
+| RNA 10 | 11 / 20 | 0 |
+| RNA ranks | 10 / 20 | 0 |
+| RNA quadratic | 9 / 20 | 0 |
+| RNA cubic | 8 / 20 | 0 |
+| RNA neighbors | 6 / 20 | 0 |
+| Chemical ridge | 2 / 20 | 0 |
 
 ### Can a low reading be predicted in the same bone test?
 
