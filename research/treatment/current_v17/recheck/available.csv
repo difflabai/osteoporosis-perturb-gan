@@ -1,0 +1,15 @@
+readings,called,old,revised,match,n
+1,fail,fail,fail,False,3457
+1,fail,fail,fail,True,9
+1,pass,unknown,unknown,False,9
+1,pass,unknown,unknown,True,14
+2,fail,fail,fail,False,351109
+2,fail,fail,fail,True,389
+2,pass,unknown,pass,False,768
+2,pass,unknown,pass,True,1051
+2,unknown,fail,fail,False,13
+2,unknown,unknown,unknown,False,142
+2,unknown,unknown,unknown,True,143
+4,fail,fail,fail,False,179
+4,pass,pass,pass,False,3
+4,pass,pass,pass,True,1
