@@ -129,6 +129,8 @@
 <p><img src="retest-picks.svg" alt="Bone repeat RNA hits in 20 choices. First reading 16, ParticleGAN 15 and fresh mixtures 14." /></p>
 <p><strong>We recovered 73 results that passed the first bone screen and all three follow-ups.</strong> Only three of ParticleGAN’s 20 picks passed the follow-ups. Two registered drug forms passed the full sequence, but exposure or harm makes both poor leads. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RECHECK.md">Check the two medicines</a></p>
 <p><img src="matched-retests.svg" alt="Of 20 ParticleGAN picks, 19 changed the target reading and three cleared the controls. The starting rule also got three." /></p>
+<p><strong>We doubled the number of bone results that passed all three follow-ups, from three to six in 20.</strong> The starting rule picked the same six. A simpler rule that focused on the weakest test got nine. Just three of the model’s six passed the first screen too. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT.md">Compare the three checks</a></p>
+<p><img src="test-components.svg" alt="In 20 picks the old model got three complete passes, the new model six and the weakest test rule nine." /></p>
 <p><strong>Low bone cell activity often came with a second warning.</strong> Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/THREE.md">See which results overlap</a></p>
 <p><img src="three-checks.svg" alt="In 20 picks ParticleGAN caught five bone warnings, all seen in another tissue. Cell counts at 3.33 µM found seven, including two seen only in bone cells." /></p>
 <p><strong>The new model caught four of 13 low readings in its first 20 picks.</strong> A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md">Compare 20 picks</a></p>
@@ -7395,6 +7397,461 @@
 </tr>
 <tr>
 <td>Average of 16</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="predicting-separate-control-results" class="level3">
+<h3>Predicting separate control results</h3>
+<p>Active Shn3 response with both checks clear. An unresolved result is never counted as a pass. Known outcomes, four held groups of families. Five choices each. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-20-components/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum Full forest</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / Fresh</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / ParticleGAN 22</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / ParticleGAN 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / Starting winner</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equal vote</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forced ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Minimum First boosting</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Minimum First forest</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 22</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / Example mean</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / Forced ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / ParticleGAN 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Starting winner</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average Full logistic</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / Example mean</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / Forced ParticleGAN</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Centered / Local</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Example mean</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Local</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / Forced ParticleGAN</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product First forest</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product First logistic</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / Fresh</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / Starting winner</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average First boosting</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average First logistic</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / Forced ParticleGAN</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / ParticleGAN</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / ParticleGAN 22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / ParticleGAN 251</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / Starting winner</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint First logistic</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Minimum First logistic</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / Example mean</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / ParticleGAN 22</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product Full logistic</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product consensus</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate only / Local</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average First forest</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average Full forest</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / Fresh</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier ParticleGAN</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / Forced ParticleGAN</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / ParticleGAN 251</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / ParticleGAN</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / ParticleGAN 251</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / Starting winner</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product First boosting</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product Full forest</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / Starting winner</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Stack forest</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / Example mean</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined only / Local</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forest</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / Fresh</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / Local</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / ParticleGAN 22</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / Starting winner</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint First boosting</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint First forest</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint Full forest</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Minimum Full logistic</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / Fresh</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original inputs / Local</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Readable</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / Fresh</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / Local</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / ParticleGAN</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / ParticleGAN 22</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / ParticleGAN 251</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First logistic</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / Example mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full models only / ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / Forced ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Stack logistic</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Deposited score</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full logistic</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Full ridge</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint Full logistic</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled / Example mean</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Stack ridge</td>
 <td style="text-align: right;">0 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>
