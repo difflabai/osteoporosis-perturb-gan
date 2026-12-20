@@ -1,0 +1,89 @@
+{
+  "attempts": {
+    "GSE56815-0-pooled-22.npz": {
+      "sha256": "c6aeb9eede6c8f14682bff9ed42948cc2f52d8c269ccd634bb764d35b0bdf460",
+      "status": "completed",
+      "training_sha256": "4658d63c03eef33f40a2200960ebce81e143979077a62330a7a7f241f07561d7"
+    },
+    "GSE56815-0-pooled-251.npz": {
+      "sha256": "19c103aea6b01fee1864c2a7021c034557d40600ca97a71e5bf8ec236395bee0",
+      "status": "completed",
+      "training_sha256": "4658d63c03eef33f40a2200960ebce81e143979077a62330a7a7f241f07561d7"
+    },
+    "GSE56815-0-pre-22.npz": {
+      "sha256": "fb192afcc7d58b66a7b29730e3f01b9721a171cf4172f45125de16d5386bc161",
+      "status": "completed",
+      "training_sha256": "1be87f536ee330d6fbf440b88db93e2375165d42956ddc9a11bbf80ced065e8e"
+    },
+    "GSE56815-0-pre-251.npz": {
+      "sha256": "f0c300d62f03af7a1845feafea788a867ac45492bbacae9649eaf6ab16ac238f",
+      "status": "completed",
+      "training_sha256": "1be87f536ee330d6fbf440b88db93e2375165d42956ddc9a11bbf80ced065e8e"
+    },
+    "GSE56815-1-pooled-22.npz": {
+      "sha256": "e33d9b1ef4207838c963c8799b1850a8d40d4659d5297ba5a3fcafd57e32083d",
+      "status": "completed",
+      "training_sha256": "637ffeb285ebe890e2b297d5aaaea9684f7a175c1a1e10bbb2f220143db0c902"
+    },
+    "GSE56815-1-pooled-251.npz": {
+      "sha256": "66d239fa8c1ad52d5a70668934683a3a2059545164256f2f945379d668ebe137",
+      "status": "completed",
+      "training_sha256": "637ffeb285ebe890e2b297d5aaaea9684f7a175c1a1e10bbb2f220143db0c902"
+    },
+    "GSE56815-1-pre-22.npz": {
+      "sha256": "6fd7d4deba61d9b93056bac6af864f9a709e1f25d19c750e730dc78514544a46",
+      "status": "completed",
+      "training_sha256": "4dea61c84de6992f42811504cf352096b99e999371a5b1e1449467a7c731c85c"
+    },
+    "GSE56815-1-pre-251.npz": {
+      "sha256": "48eadfe1b95de41532d0ce066315c7d7df7f2830b7442b1ae009cf73f0529311",
+      "status": "completed",
+      "training_sha256": "4dea61c84de6992f42811504cf352096b99e999371a5b1e1449467a7c731c85c"
+    },
+    "GSE56815-2-pooled-22.npz": {
+      "sha256": "ea6ef48cf544c82a8e29d3ff668c2ca2902153c0453de690741e1f1986d540b2",
+      "status": "completed",
+      "training_sha256": "ea18b2ce1972b57314692c6e6f4a014247f0a3bcfb6202107bed9a9e12d30907"
+    },
+    "GSE56815-2-pooled-251.npz": {
+      "sha256": "7605ba7f1556f06b28a6f71789607ca186004aa3bbc971d15111b913aaa09053",
+      "status": "completed",
+      "training_sha256": "ea18b2ce1972b57314692c6e6f4a014247f0a3bcfb6202107bed9a9e12d30907"
+    },
+    "GSE56815-2-pre-22.npz": {
+      "sha256": "e5effda82167ef09433494e60b58e895ff66677f9b082310710a56fda50a44be",
+      "status": "completed",
+      "training_sha256": "5e2afc26ac7b7de23ad82c3bcefa13395f681ca4b1b013df7e7d8bcf101af173"
+    },
+    "GSE56815-2-pre-251.npz": {
+      "sha256": "1c84e1c87b6ab4a454fd73e62641ae5dc0c602d0aeb058a8651b375fb6718d45",
+      "status": "completed",
+      "training_sha256": "5e2afc26ac7b7de23ad82c3bcefa13395f681ca4b1b013df7e7d8bcf101af173"
+    }
+  },
+  "plan": "1da627a179f874584128e9fec7f1db911cdc091d",
+  "samples": {
+    "56815_pooled": {
+      "groups": [
+        40,
+        40
+      ]
+    },
+    "56815_pre": {
+      "groups": [
+        20,
+        20
+      ]
+    }
+  },
+  "sha256": {
+    "BLOOD_SUBSETS.md": "4f05ec59359ed030f5a32ae1db7637f06bdfb4919bec4d6bd813928f4ca10a5e",
+    "blood/data.json": "24e9edf9095b13f60227de0456358fa50cfccb52e7cae9d25ae7ea269f98d7a7",
+    "blood/genes.csv.gz": "df9f0d38af23ab7b438aa38886d85dce50ec7b0f9ef4849b80e64abb5c673a3f",
+    "blood/subsets/axes.csv.gz": "2779bf732cd2b724295a9100d4549434a0cde4ddafb0f8142e7c385368443eae",
+    "blood/subsets/tracking.csv": "1779bd4351c306b0225a2bfbd1296f8fcad1b94f536fe8ee8f8a667abf3c8e7e",
+    "blood_axes.py": "1e45593aa7f0354ad8851feee5ebd1c1a82694b7ac83bd1be8c0bef26f7c5bc0",
+    "blood_fit.py": "4cf9d46677365678f4edb02a5d8fc8b60cdc4885b5ddf80706b333002c09fdde",
+    "blood_subsets.py": "c4b05c1ae3e4dcfd067b791d637c26fa6ef0abc031d9f44a2ee5a735ac481018"
+  }
+}
