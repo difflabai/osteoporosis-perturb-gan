@@ -12,7 +12,7 @@
 
 **Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
-**Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [See what the broad score missed](#tissue-check)
+**We spotted a warning in 16 of our first 20 picks.** Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. [Compare the results on 1,139 compounds](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
 
 **A dose choice changed the answer in one bone trial.** ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. [Compare density with fracture results](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
@@ -58,6 +58,12 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**Can we recognize a drop in bone cell activity?** ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. [See the evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
+
+![With chemical families held out, all inputs regression found 11 warnings, the lab average eight, ParticleGAN and the best starting rule seven, RNA regression 16.](docs/osteoblasts.svg)
+
+**Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [See what the broad score missed](#tissue-check)
 
 **Could the models pick a treatment from clinical results?** Only two small molecules qualified. Neither first comparison passed. Denosumab reduced vertebral fractures in two trials. It’s an antibody, outside the scan for small molecules. [See all tests](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
@@ -1771,6 +1777,316 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | ParticleGAN v21 | 0 / 2 | 0 |
 | Reference abundance | 0 / 2 | 0 |
 | Separate v17 | 0 / 2 | 0 |
+
+### Osteoporosis · can the warning travel to another lab?
+
+More than 30% inhibition of a bone cell ATP signal at 2.5 µM in 48 hours. Research only. A hit identifies a warning in the assay. Train on 79 compounds. Use 20 places among 1,139 members of unrelated chemical families. [Source](research/treatment/current_v17/OSTEOBLAST_PLAN.md) · [Registered lists](research/rounds/2026-12-20-osteoblast/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Average of 6 lab scores | 13 / 20 | 0 |
+| Count at 3.33 | 11 / 20 | 0 |
+| Count at 10 | 10 / 20 | 0 |
+| Average · No CellGemma | 6 / 20 | 0 |
+| Image change | 5 / 20 | 0 |
+| Average · Drug text | 4 / 20 | 0 |
+| Average · All inputs | 3 / 20 | 0 |
+| Average · No generated profile | 3 / 20 | 0 |
+| CellGemma reference length | 3 / 20 | 0 |
+| Image agreement | 3 / 20 | 0 |
+| RNA ridge | 3 / 20 | 0 |
+| Random search · Reference profile | 3 / 20 | 0 |
+| Average · Reference profile | 2 / 20 | 0 |
+| CellGemma generated length | 2 / 20 | 0 |
+| CellGemma measured length | 2 / 20 | 0 |
+| Original best · Drug text | 2 / 20 | 0 |
+| ParticleGAN 22 · Drug text | 2 / 20 | 0 |
+| Availability only | 1 / 20 | 0 |
+| CellGemma generated ridge | 1 / 20 | 0 |
+| CellGemma projected length | 1 / 20 | 0 |
+| Example mean · All inputs | 1 / 20 | 0 |
+| Example mean · Reference profile | 1 / 20 | 0 |
+| Local search · No CellGemma | 1 / 20 | 0 |
+| Original best · All inputs | 1 / 20 | 0 |
+| Original best · No CellGemma | 1 / 20 | 0 |
+| ParticleGAN 22 · All inputs | 1 / 20 | 0 |
+| ParticleGAN 251 · All inputs | 1 / 20 | 0 |
+| ParticleGAN 251 · No CellGemma | 1 / 20 | 0 |
+| ParticleGAN · All inputs | 1 / 20 | 0 |
+| ParticleGAN · Drug text | 1 / 20 | 0 |
+| ParticleGAN · No CellGemma | 1 / 20 | 0 |
+| CellGemma measured ridge | 0 / 20 | 0 |
+| CellGemma projected ridge | 0 / 20 | 0 |
+| CellGemma reference ridge | 0 / 20 | 0 |
+| Chemistry neighbors | 0 / 20 | 0 |
+| Chemistry only | 0 / 20 | 0 |
+| Chemistry ridge | 0 / 20 | 0 |
+| Example mean · Drug text | 0 / 20 | 0 |
+| Example mean · No CellGemma | 0 / 20 | 0 |
+| Example mean · No generated profile | 0 / 20 | 0 |
+| Image ridge | 0 / 20 | 0 |
+| Local search · All inputs | 0 / 20 | 0 |
+| Local search · Drug text | 0 / 20 | 0 |
+| Local search · No generated profile | 0 / 20 | 0 |
+| Local search · Reference profile | 0 / 20 | 0 |
+| Negative average · All inputs | 0 / 20 | 0 |
+| Negative average · Drug text | 0 / 20 | 0 |
+| Negative average · No CellGemma | 0 / 20 | 0 |
+| Negative average · No generated profile | 0 / 20 | 0 |
+| Negative average · Reference profile | 0 / 20 | 0 |
+| Original best · No generated profile | 0 / 20 | 0 |
+| Original best · Reference profile | 0 / 20 | 0 |
+| ParticleGAN 22 · No CellGemma | 0 / 20 | 0 |
+| ParticleGAN 22 · No generated profile | 0 / 20 | 0 |
+| ParticleGAN 22 · Reference profile | 0 / 20 | 0 |
+| ParticleGAN 251 · Drug text | 0 / 20 | 0 |
+| ParticleGAN 251 · No generated profile | 0 / 20 | 0 |
+| ParticleGAN 251 · Reference profile | 0 / 20 | 0 |
+| ParticleGAN · No generated profile | 0 / 20 | 0 |
+| ParticleGAN · Reference profile | 0 / 20 | 0 |
+| Random order | 0 / 20 | 0 |
+| Random search · All inputs | 0 / 20 | 0 |
+| Random search · Drug text | 0 / 20 | 0 |
+| Random search · No CellGemma | 0 / 20 | 0 |
+| Random search · No generated profile | 0 / 20 | 0 |
+| Ridge · All inputs | 0 / 20 | 0 |
+| Ridge · Drug text | 0 / 20 | 0 |
+| Ridge · No CellGemma | 0 / 20 | 0 |
+| Ridge · No generated profile | 0 / 20 | 0 |
+| Ridge · Reference profile | 0 / 20 | 0 |
+
+### Can a low reading be predicted in the same bone test?
+
+Flag more than 30% inhibition of an osteoblast cell line ATP signal. A warning needs independent follow-up. Internal check after the external comparison. Train with separate chemical families. Five slots per group. [Source](research/treatment/current_v17/WITHIN_PLAN.md) · [Registered lists](research/rounds/2026-12-20-same-assay/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| RNA ridge | 16 / 20 | 0 |
+| Count at 3.33 | 12 / 20 | 0 |
+| All inputs ridge | 11 / 20 | 0 |
+| Count at 10 | 11 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 11 / 20 | 0 |
+| Without generated / Example mean | 10 / 20 | 0 |
+| Without generated / Fresh | 10 / 20 | 0 |
+| Without generated / ParticleGAN | 10 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 10 / 20 | 0 |
+| Average of 16 | 9 / 20 | 0 |
+| Mixture / Example mean | 9 / 20 | 0 |
+| Mixture / Local | 9 / 20 | 0 |
+| Signed / ParticleGAN 251 | 9 / 20 | 0 |
+| Signed / Random search | 9 / 20 | 0 |
+| Without CellGemma / Example mean | 9 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 9 / 20 | 0 |
+| Without generated / Starting winner | 9 / 20 | 0 |
+| Average of 6 lab scores | 8 / 20 | 0 |
+| CellGemma reference ridge | 8 / 20 | 0 |
+| Signed / ParticleGAN | 8 / 20 | 0 |
+| Without CellGemma / Forced ParticleGAN | 8 / 20 | 0 |
+| Without CellGemma / Fresh | 8 / 20 | 0 |
+| Without generated / Local | 8 / 20 | 0 |
+| Mixture / Forced ParticleGAN | 7 / 20 | 0 |
+| Mixture / Fresh | 7 / 20 | 0 |
+| Mixture / ParticleGAN | 7 / 20 | 0 |
+| Mixture / ParticleGAN 22 | 7 / 20 | 0 |
+| Mixture / ParticleGAN 251 | 7 / 20 | 0 |
+| Mixture / Starting winner | 7 / 20 | 0 |
+| Signed / Local search | 7 / 20 | 0 |
+| Without CellGemma / Local | 7 / 20 | 0 |
+| Without CellGemma / ParticleGAN 251 | 7 / 20 | 0 |
+| Without CellGemma / Starting winner | 7 / 20 | 0 |
+| CellGemma generated ridge | 6 / 20 | 0 |
+| CellGemma measured ridge | 6 / 20 | 0 |
+| CellGemma projected ridge | 6 / 20 | 0 |
+| Chemistry ridge | 6 / 20 | 0 |
+| Signed / Original best | 6 / 20 | 0 |
+| Without CellGemma / ParticleGAN | 6 / 20 | 0 |
+| Without CellGemma / ParticleGAN 22 | 6 / 20 | 0 |
+| CellGemma reference length | 3 / 20 | 0 |
+| Chemistry neighbors | 3 / 20 | 0 |
+| Random order | 3 / 20 | 0 |
+| Signed / Example mean | 3 / 20 | 0 |
+| Signed / ParticleGAN 22 | 3 / 20 | 0 |
+| Image agreement | 2 / 20 | 0 |
+| Image change | 2 / 20 | 0 |
+| Availability | 1 / 20 | 0 |
+| CellGemma generated length | 1 / 20 | 0 |
+| CellGemma measured length | 0 / 20 | 0 |
+| CellGemma projected length | 0 / 20 | 0 |
+| Image ridge | 0 / 20 | 0 |
+
+### Three labs · do low readings travel across tissues?
+
+A correct warning means over 30% inhibition of an osteoblast ATP signal at 2.5 µM after 48 hours. No patient outcome. Retrospective. Five per held chemical group among the same 587 compounds, no bone outcomes for training. [Source](research/treatment/current_v17/TRANSFER_PLAN.md) · [Registered lists](research/rounds/2026-12-20-tissue-transfer/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Count at 10 | 6 / 20 | 0 |
+| Count at 3.33 | 6 / 20 | 0 |
+| Counts | 6 / 20 | 0 |
+| Average · without CellGemma | 5 / 20 | 0 |
+| Neuron ATP | 5 / 20 | 0 |
+| Neuron survival | 5 / 20 | 0 |
+| Airway / Average · without CellGemma | 4 / 20 | 0 |
+| Average | 4 / 20 | 0 |
+| Average · without generated | 4 / 20 | 0 |
+| Average · without other cells | 4 / 20 | 0 |
+| Neuron / Average · without either | 4 / 20 | 0 |
+| Neuron / Average · without generated | 4 / 20 | 0 |
+| One third on model | 4 / 20 | 0 |
+| Airway / Average · without generated | 3 / 20 | 0 |
+| Airway / Random search · without either | 3 / 20 | 0 |
+| Average · without either | 3 / 20 | 0 |
+| Neuron / Average | 3 / 20 | 0 |
+| Neuron / Average · without CellGemma | 3 / 20 | 0 |
+| Neuron / Average · without other cells | 3 / 20 | 0 |
+| Neuron / ParticleGAN 22 · without either | 3 / 20 | 0 |
+| Neuron / ParticleGAN 251 · without either | 3 / 20 | 0 |
+| Neuron / ParticleGAN · without either | 3 / 20 | 0 |
+| Neuron / Random search · without either | 3 / 20 | 0 |
+| Neuron network | 3 / 20 | 0 |
+| Ridge · without either | 3 / 20 | 0 |
+| Two measurements | 3 / 20 | 0 |
+| Airway / Average | 2 / 20 | 0 |
+| Airway / Average · without either | 2 / 20 | 0 |
+| Airway / Average · without other cells | 2 / 20 | 0 |
+| Airway / ParticleGAN 22 · without other cells | 2 / 20 | 0 |
+| Airway / ParticleGAN 251 · without generated | 2 / 20 | 0 |
+| Airway / ParticleGAN · without other cells | 2 / 20 | 0 |
+| Half on measurements | 2 / 20 | 0 |
+| Neuron / Example mean · without CellGemma | 2 / 20 | 0 |
+| Neuron / Example mean · without either | 2 / 20 | 0 |
+| Neuron / Local search · without generated | 2 / 20 | 0 |
+| Neuron / ParticleGAN | 2 / 20 | 0 |
+| Neuron / ParticleGAN 22 | 2 / 20 | 0 |
+| Neuron / ParticleGAN 251 | 2 / 20 | 0 |
+| Neuron / Random search · without other cells | 2 / 20 | 0 |
+| ParticleGAN 22 · without other cells | 2 / 20 | 0 |
+| ParticleGAN 251 · without either | 2 / 20 | 0 |
+| ParticleGAN 251 · without generated | 2 / 20 | 0 |
+| ParticleGAN · without other cells | 2 / 20 | 0 |
+| Random search · without either | 2 / 20 | 0 |
+| Random search · without generated | 2 / 20 | 0 |
+| Airway / Original best · without CellGemma | 1 / 20 | 0 |
+| Airway / Random search | 1 / 20 | 0 |
+| Airway / Reversed average | 1 / 20 | 0 |
+| Airway / Reversed average · without generated | 1 / 20 | 0 |
+| Airway donor 1 | 1 / 20 | 0 |
+| Airway donor 2 | 1 / 20 | 0 |
+| Airway growth | 1 / 20 | 0 |
+| Local search · without CellGemma | 1 / 20 | 0 |
+| Local search · without other cells | 1 / 20 | 0 |
+| Neuron / Example mean · without generated | 1 / 20 | 0 |
+| Neuron / Local search · without either | 1 / 20 | 0 |
+| Neuron / Local search · without other cells | 1 / 20 | 0 |
+| Neuron / Original best · without CellGemma | 1 / 20 | 0 |
+| Neuron / Original best · without other cells | 1 / 20 | 0 |
+| Neuron / ParticleGAN 22 · without other cells | 1 / 20 | 0 |
+| Neuron / ParticleGAN 251 · without generated | 1 / 20 | 0 |
+| Neuron / ParticleGAN 251 · without other cells | 1 / 20 | 0 |
+| Neuron / ParticleGAN · without CellGemma | 1 / 20 | 0 |
+| Neuron / ParticleGAN · without generated | 1 / 20 | 0 |
+| Neuron / ParticleGAN · without other cells | 1 / 20 | 0 |
+| Neuron / Random search | 1 / 20 | 0 |
+| Neuron / Random search · without CellGemma | 1 / 20 | 0 |
+| Neuron / Random search · without generated | 1 / 20 | 0 |
+| Neuron / Ridge | 1 / 20 | 0 |
+| Neuron / Ridge · without CellGemma | 1 / 20 | 0 |
+| Neuron / Ridge · without either | 1 / 20 | 0 |
+| Neuron / Ridge · without generated | 1 / 20 | 0 |
+| Neuron / Ridge · without other cells | 1 / 20 | 0 |
+| Original best · without CellGemma | 1 / 20 | 0 |
+| ParticleGAN | 1 / 20 | 0 |
+| ParticleGAN 22 | 1 / 20 | 0 |
+| ParticleGAN 22 · without CellGemma | 1 / 20 | 0 |
+| ParticleGAN 251 · without other cells | 1 / 20 | 0 |
+| ParticleGAN · without CellGemma | 1 / 20 | 0 |
+| ParticleGAN · without generated | 1 / 20 | 0 |
+| Random search | 1 / 20 | 0 |
+| Random search · without other cells | 1 / 20 | 0 |
+| Reversed average | 1 / 20 | 0 |
+| Reversed average · without generated | 1 / 20 | 0 |
+| Reversed average · without other cells | 1 / 20 | 0 |
+| Ridge | 1 / 20 | 0 |
+| Ridge · without generated | 1 / 20 | 0 |
+| Ridge · without other cells | 1 / 20 | 0 |
+| 79 examples / Negative average · All inputs | 0 / 20 | 0 |
+| 79 examples / Negative average · Reference profile | 0 / 20 | 0 |
+| 79 examples / ParticleGAN · All inputs | 0 / 20 | 0 |
+| 79 examples / ParticleGAN · Reference profile | 0 / 20 | 0 |
+| Airway / Example mean | 0 / 20 | 0 |
+| Airway / Example mean · without CellGemma | 0 / 20 | 0 |
+| Airway / Example mean · without either | 0 / 20 | 0 |
+| Airway / Example mean · without generated | 0 / 20 | 0 |
+| Airway / Example mean · without other cells | 0 / 20 | 0 |
+| Airway / Local search | 0 / 20 | 0 |
+| Airway / Local search · without CellGemma | 0 / 20 | 0 |
+| Airway / Local search · without either | 0 / 20 | 0 |
+| Airway / Local search · without generated | 0 / 20 | 0 |
+| Airway / Local search · without other cells | 0 / 20 | 0 |
+| Airway / Original best | 0 / 20 | 0 |
+| Airway / Original best · without either | 0 / 20 | 0 |
+| Airway / Original best · without generated | 0 / 20 | 0 |
+| Airway / Original best · without other cells | 0 / 20 | 0 |
+| Airway / ParticleGAN | 0 / 20 | 0 |
+| Airway / ParticleGAN 22 | 0 / 20 | 0 |
+| Airway / ParticleGAN 22 · without CellGemma | 0 / 20 | 0 |
+| Airway / ParticleGAN 22 · without either | 0 / 20 | 0 |
+| Airway / ParticleGAN 22 · without generated | 0 / 20 | 0 |
+| Airway / ParticleGAN 251 | 0 / 20 | 0 |
+| Airway / ParticleGAN 251 · without CellGemma | 0 / 20 | 0 |
+| Airway / ParticleGAN 251 · without either | 0 / 20 | 0 |
+| Airway / ParticleGAN 251 · without other cells | 0 / 20 | 0 |
+| Airway / ParticleGAN · without CellGemma | 0 / 20 | 0 |
+| Airway / ParticleGAN · without either | 0 / 20 | 0 |
+| Airway / ParticleGAN · without generated | 0 / 20 | 0 |
+| Airway / Random search · without CellGemma | 0 / 20 | 0 |
+| Airway / Random search · without generated | 0 / 20 | 0 |
+| Airway / Random search · without other cells | 0 / 20 | 0 |
+| Airway / Reversed average · without CellGemma | 0 / 20 | 0 |
+| Airway / Reversed average · without either | 0 / 20 | 0 |
+| Airway / Reversed average · without other cells | 0 / 20 | 0 |
+| Airway / Ridge | 0 / 20 | 0 |
+| Airway / Ridge · without CellGemma | 0 / 20 | 0 |
+| Airway / Ridge · without either | 0 / 20 | 0 |
+| Airway / Ridge · without generated | 0 / 20 | 0 |
+| Airway / Ridge · without other cells | 0 / 20 | 0 |
+| Example mean | 0 / 20 | 0 |
+| Example mean · without CellGemma | 0 / 20 | 0 |
+| Example mean · without either | 0 / 20 | 0 |
+| Example mean · without generated | 0 / 20 | 0 |
+| Example mean · without other cells | 0 / 20 | 0 |
+| Local search | 0 / 20 | 0 |
+| Local search · without either | 0 / 20 | 0 |
+| Local search · without generated | 0 / 20 | 0 |
+| Neuron / Example mean | 0 / 20 | 0 |
+| Neuron / Example mean · without other cells | 0 / 20 | 0 |
+| Neuron / Local search | 0 / 20 | 0 |
+| Neuron / Local search · without CellGemma | 0 / 20 | 0 |
+| Neuron / Original best | 0 / 20 | 0 |
+| Neuron / Original best · without either | 0 / 20 | 0 |
+| Neuron / Original best · without generated | 0 / 20 | 0 |
+| Neuron / ParticleGAN 22 · without CellGemma | 0 / 20 | 0 |
+| Neuron / ParticleGAN 22 · without generated | 0 / 20 | 0 |
+| Neuron / ParticleGAN 251 · without CellGemma | 0 / 20 | 0 |
+| Neuron / Reversed average | 0 / 20 | 0 |
+| Neuron / Reversed average · without CellGemma | 0 / 20 | 0 |
+| Neuron / Reversed average · without either | 0 / 20 | 0 |
+| Neuron / Reversed average · without generated | 0 / 20 | 0 |
+| Neuron / Reversed average · without other cells | 0 / 20 | 0 |
+| Original best | 0 / 20 | 0 |
+| Original best · without either | 0 / 20 | 0 |
+| Original best · without generated | 0 / 20 | 0 |
+| Original best · without other cells | 0 / 20 | 0 |
+| ParticleGAN 22 · without either | 0 / 20 | 0 |
+| ParticleGAN 22 · without generated | 0 / 20 | 0 |
+| ParticleGAN 251 | 0 / 20 | 0 |
+| ParticleGAN 251 · without CellGemma | 0 / 20 | 0 |
+| ParticleGAN · without either | 0 / 20 | 0 |
+| Random | 0 / 20 | 0 |
+| Random search · without CellGemma | 0 / 20 | 0 |
+| Reversed average · without CellGemma | 0 / 20 | 0 |
+| Reversed average · without either | 0 / 20 | 0 |
+| Ridge · without CellGemma | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 

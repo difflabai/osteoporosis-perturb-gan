@@ -1,0 +1,669 @@
+panel,rule,compounds,families,warnings,warning_families,pairs,correct,hits
+0,Airway growth,147,88,1,1,146,1,1
+0,Neuron ATP,147,88,1,1,146,0.96575342465753422,0
+0,Airway donor 1,147,88,1,1,146,1,1
+0,Airway donor 2,147,88,1,1,146,0.99315068493150682,1
+0,Neuron network,147,88,1,1,146,1,1
+0,Neuron survival,147,88,1,1,146,0.56164383561643838,0
+0,Count at 3.33,147,88,1,1,146,0.51027397260273977,0
+0,Count at 10,147,88,1,1,146,0.48287671232876711,0
+0,Two measurements,147,88,1,1,146,0.99315068493150682,1
+0,Counts,147,88,1,1,146,0.48972602739726029,0
+0,79 examples / ParticleGAN · All inputs,147,88,1,1,146,0.83561643835616439,0
+0,79 examples / Negative average · All inputs,147,88,1,1,146,0.86986301369863017,0
+0,79 examples / ParticleGAN · Reference profile,147,88,1,1,146,0.91095890410958902,0
+0,79 examples / Negative average · Reference profile,147,88,1,1,146,0.96575342465753422,0
+0,Random,147,88,1,1,146,0.67123287671232879,0
+0,ParticleGAN,147,88,1,1,146,0.44863013698630139,0
+0,ParticleGAN 22,147,88,1,1,146,0.54109589041095896,0
+0,ParticleGAN 251,147,88,1,1,146,0.28082191780821919,0
+0,Original best,147,88,1,1,146,0.65753424657534243,0
+0,Example mean,147,88,1,1,146,0.78767123287671237,0
+0,Local search,147,88,1,1,146,0.9178082191780822,0
+0,Random search,147,88,1,1,146,0.48287671232876711,0
+0,Ridge,147,88,1,1,146,0.63013698630136983,0
+0,Average,147,88,1,1,146,0.84246575342465757,0
+0,Reversed average,147,88,1,1,146,0.15753424657534246,0
+0,ParticleGAN · without other cells,147,88,1,1,146,0.80821917808219179,0
+0,ParticleGAN 22 · without other cells,147,88,1,1,146,0.80136986301369861,0
+0,ParticleGAN 251 · without other cells,147,88,1,1,146,0.80821917808219179,0
+0,Original best · without other cells,147,88,1,1,146,0.76712328767123283,0
+0,Example mean · without other cells,147,88,1,1,146,0.82876712328767121,0
+0,Local search · without other cells,147,88,1,1,146,0.70547945205479456,0
+0,Random search · without other cells,147,88,1,1,146,0.82876712328767121,0
+0,Ridge · without other cells,147,88,1,1,146,0.62328767123287676,0
+0,Average · without other cells,147,88,1,1,146,0.69863013698630139,0
+0,Reversed average · without other cells,147,88,1,1,146,0.30136986301369861,0
+0,ParticleGAN · without CellGemma,147,88,1,1,146,0.92465753424657537,0
+0,ParticleGAN 22 · without CellGemma,147,88,1,1,146,0.92465753424657537,0
+0,ParticleGAN 251 · without CellGemma,147,88,1,1,146,0.90410958904109584,0
+0,Original best · without CellGemma,147,88,1,1,146,0.49315068493150682,0
+0,Example mean · without CellGemma,147,88,1,1,146,0.3904109589041096,0
+0,Local search · without CellGemma,147,88,1,1,146,0.66438356164383561,0
+0,Random search · without CellGemma,147,88,1,1,146,0.31164383561643838,0
+0,Ridge · without CellGemma,147,88,1,1,146,0.54794520547945202,0
+0,Average · without CellGemma,147,88,1,1,146,0.95205479452054798,0
+0,Reversed average · without CellGemma,147,88,1,1,146,0.047945205479452052,0
+0,ParticleGAN · without generated,147,88,1,1,146,0.63698630136986301,0
+0,ParticleGAN 22 · without generated,147,88,1,1,146,0.73972602739726023,0
+0,ParticleGAN 251 · without generated,147,88,1,1,146,0.45205479452054792,0
+0,Original best · without generated,147,88,1,1,146,0.3904109589041096,0
+0,Example mean · without generated,147,88,1,1,146,0.84589041095890416,0
+0,Local search · without generated,147,88,1,1,146,0.86986301369863017,0
+0,Random search · without generated,147,88,1,1,146,0.57534246575342463,0
+0,Ridge · without generated,147,88,1,1,146,0.65068493150684936,0
+0,Average · without generated,147,88,1,1,146,0.90753424657534243,0
+0,Reversed average · without generated,147,88,1,1,146,0.089041095890410954,0
+0,ParticleGAN · without either,147,88,1,1,146,0.87671232876712324,0
+0,ParticleGAN 22 · without either,147,88,1,1,146,0.87671232876712324,0
+0,ParticleGAN 251 · without either,147,88,1,1,146,0.67465753424657537,0
+0,Original best · without either,147,88,1,1,146,0.84246575342465757,0
+0,Example mean · without either,147,88,1,1,146,0.63698630136986301,0
+0,Local search · without either,147,88,1,1,146,0.79794520547945202,0
+0,Random search · without either,147,88,1,1,146,0.82191780821917804,0
+0,Ridge · without either,147,88,1,1,146,0.62328767123287676,0
+0,Average · without either,147,88,1,1,146,0.81164383561643838,0
+0,Reversed average · without either,147,88,1,1,146,0.18493150684931506,0
+0,Half on measurements,147,88,1,1,146,0.93835616438356162,0
+0,One third on model,147,88,1,1,146,0.9726027397260274,1
+0,Airway / ParticleGAN,147,88,1,1,146,0.29452054794520549,0
+0,Airway / ParticleGAN 22,147,88,1,1,146,0.54109589041095896,0
+0,Airway / ParticleGAN 251,147,88,1,1,146,0.17123287671232876,0
+0,Airway / Original best,147,88,1,1,146,0.80136986301369861,0
+0,Airway / Example mean,147,88,1,1,146,0.51369863013698636,0
+0,Airway / Local search,147,88,1,1,146,0.74315068493150682,0
+0,Airway / Random search,147,88,1,1,146,0.28082191780821919,0
+0,Airway / Ridge,147,88,1,1,146,0.30821917808219179,0
+0,Airway / Average,147,88,1,1,146,0.67123287671232879,0
+0,Airway / Reversed average,147,88,1,1,146,0.32876712328767121,0
+0,Airway / ParticleGAN · without other cells,147,88,1,1,146,0.48972602739726029,0
+0,Airway / ParticleGAN 22 · without other cells,147,88,1,1,146,0.5273972602739726,0
+0,Airway / ParticleGAN 251 · without other cells,147,88,1,1,146,0.48287671232876711,0
+0,Airway / Original best · without other cells,147,88,1,1,146,0.64383561643835618,0
+0,Airway / Example mean · without other cells,147,88,1,1,146,0.56849315068493156,0
+0,Airway / Local search · without other cells,147,88,1,1,146,0.50684931506849318,0
+0,Airway / Random search · without other cells,147,88,1,1,146,0.44178082191780821,0
+0,Airway / Ridge · without other cells,147,88,1,1,146,0.33561643835616439,0
+0,Airway / Average · without other cells,147,88,1,1,146,0.56164383561643838,0
+0,Airway / Reversed average · without other cells,147,88,1,1,146,0.43835616438356162,0
+0,Airway / ParticleGAN · without CellGemma,147,88,1,1,146,0.84246575342465757,0
+0,Airway / ParticleGAN 22 · without CellGemma,147,88,1,1,146,0.85616438356164382,0
+0,Airway / ParticleGAN 251 · without CellGemma,147,88,1,1,146,0.76712328767123283,0
+0,Airway / Original best · without CellGemma,147,88,1,1,146,0.1404109589041096,0
+0,Airway / Example mean · without CellGemma,147,88,1,1,146,0.3595890410958904,0
+0,Airway / Local search · without CellGemma,147,88,1,1,146,0.3458904109589041,0
+0,Airway / Random search · without CellGemma,147,88,1,1,146,0.21917808219178081,0
+0,Airway / Ridge · without CellGemma,147,88,1,1,146,0.34931506849315069,0
+0,Airway / Average · without CellGemma,147,88,1,1,146,0.84246575342465757,0
+0,Airway / Reversed average · without CellGemma,147,88,1,1,146,0.15753424657534246,0
+0,Airway / ParticleGAN · without generated,147,88,1,1,146,0.41438356164383561,0
+0,Airway / ParticleGAN 22 · without generated,147,88,1,1,146,0.43835616438356162,0
+0,Airway / ParticleGAN 251 · without generated,147,88,1,1,146,0.4041095890410959,0
+0,Airway / Original best · without generated,147,88,1,1,146,0.32191780821917809,0
+0,Airway / Example mean · without generated,147,88,1,1,146,0.53424657534246578,0
+0,Airway / Local search · without generated,147,88,1,1,146,0.62328767123287676,0
+0,Airway / Random search · without generated,147,88,1,1,146,0.29794520547945208,0
+0,Airway / Ridge · without generated,147,88,1,1,146,0.34246575342465752,0
+0,Airway / Average · without generated,147,88,1,1,146,0.70205479452054798,0
+0,Airway / Reversed average · without generated,147,88,1,1,146,0.29794520547945208,0
+0,Airway / ParticleGAN · without either,147,88,1,1,146,0.75342465753424659,0
+0,Airway / ParticleGAN 22 · without either,147,88,1,1,146,0.70205479452054798,0
+0,Airway / ParticleGAN 251 · without either,147,88,1,1,146,0.40068493150684931,0
+0,Airway / Original best · without either,147,88,1,1,146,0.71917808219178081,0
+0,Airway / Example mean · without either,147,88,1,1,146,0.4726027397260274,0
+0,Airway / Local search · without either,147,88,1,1,146,0.75342465753424659,0
+0,Airway / Random search · without either,147,88,1,1,146,0.61643835616438358,0
+0,Airway / Ridge · without either,147,88,1,1,146,0.36986301369863012,0
+0,Airway / Average · without either,147,88,1,1,146,0.65753424657534243,0
+0,Airway / Reversed average · without either,147,88,1,1,146,0.34246575342465752,0
+0,Neuron / ParticleGAN,147,88,1,1,146,0.57534246575342463,0
+0,Neuron / ParticleGAN 22,147,88,1,1,146,0.47945205479452052,0
+0,Neuron / ParticleGAN 251,147,88,1,1,146,0.56506849315068497,0
+0,Neuron / Original best,147,88,1,1,146,0.56506849315068497,0
+0,Neuron / Example mean,147,88,1,1,146,0.8321917808219178,0
+0,Neuron / Local search,147,88,1,1,146,0.92808219178082196,0
+0,Neuron / Random search,147,88,1,1,146,0.69863013698630139,0
+0,Neuron / Ridge,147,88,1,1,146,0.73972602739726023,0
+0,Neuron / Average,147,88,1,1,146,0.91095890410958902,0
+0,Neuron / Reversed average,147,88,1,1,146,0.089041095890410954,0
+0,Neuron / ParticleGAN · without other cells,147,88,1,1,146,0.91095890410958902,0
+0,Neuron / ParticleGAN 22 · without other cells,147,88,1,1,146,0.86643835616438358,0
+0,Neuron / ParticleGAN 251 · without other cells,147,88,1,1,146,0.89726027397260277,0
+0,Neuron / Original best · without other cells,147,88,1,1,146,0.8047945205479452,0
+0,Neuron / Example mean · without other cells,147,88,1,1,146,0.86301369863013699,0
+0,Neuron / Local search · without other cells,147,88,1,1,146,0.67123287671232879,0
+0,Neuron / Random search · without other cells,147,88,1,1,146,0.87328767123287676,0
+0,Neuron / Ridge · without other cells,147,88,1,1,146,0.71917808219178081,0
+0,Neuron / Average · without other cells,147,88,1,1,146,0.74657534246575341,0
+0,Neuron / Reversed average · without other cells,147,88,1,1,146,0.25342465753424659,0
+0,Neuron / ParticleGAN · without CellGemma,147,88,1,1,146,0.82876712328767121,0
+0,Neuron / ParticleGAN 22 · without CellGemma,147,88,1,1,146,0.82876712328767121,0
+0,Neuron / ParticleGAN 251 · without CellGemma,147,88,1,1,146,0.8321917808219178,0
+0,Neuron / Original best · without CellGemma,147,88,1,1,146,0.85273972602739723,0
+0,Neuron / Example mean · without CellGemma,147,88,1,1,146,0.57534246575342463,0
+0,Neuron / Local search · without CellGemma,147,88,1,1,146,0.81506849315068497,0
+0,Neuron / Random search · without CellGemma,147,88,1,1,146,0.59589041095890416,0
+0,Neuron / Ridge · without CellGemma,147,88,1,1,146,0.65753424657534243,0
+0,Neuron / Average · without CellGemma,147,88,1,1,146,0.95890410958904104,0
+0,Neuron / Reversed average · without CellGemma,147,88,1,1,146,0.041095890410958902,0
+0,Neuron / ParticleGAN · without generated,147,88,1,1,146,0.74657534246575341,0
+0,Neuron / ParticleGAN 22 · without generated,147,88,1,1,146,0.83561643835616439,0
+0,Neuron / ParticleGAN 251 · without generated,147,88,1,1,146,0.5,0
+0,Neuron / Original best · without generated,147,88,1,1,146,0.56849315068493156,0
+0,Neuron / Example mean · without generated,147,88,1,1,146,0.83561643835616439,0
+0,Neuron / Local search · without generated,147,88,1,1,146,0.93493150684931503,0
+0,Neuron / Random search · without generated,147,88,1,1,146,0.72945205479452058,0
+0,Neuron / Ridge · without generated,147,88,1,1,146,0.73972602739726023,0
+0,Neuron / Average · without generated,147,88,1,1,146,0.93150684931506844,0
+0,Neuron / Reversed average · without generated,147,88,1,1,146,0.068493150684931503,0
+0,Neuron / ParticleGAN · without either,147,88,1,1,146,0.73630136986301364,0
+0,Neuron / ParticleGAN 22 · without either,147,88,1,1,146,0.77397260273972601,0
+0,Neuron / ParticleGAN 251 · without either,147,88,1,1,146,0.70205479452054798,0
+0,Neuron / Original best · without either,147,88,1,1,146,0.70547945205479456,0
+0,Neuron / Example mean · without either,147,88,1,1,146,0.64383561643835618,0
+0,Neuron / Local search · without either,147,88,1,1,146,0.62328767123287676,0
+0,Neuron / Random search · without either,147,88,1,1,146,0.80821917808219179,0
+0,Neuron / Ridge · without either,147,88,1,1,146,0.66438356164383561,0
+0,Neuron / Average · without either,147,88,1,1,146,0.80136986301369861,0
+0,Neuron / Reversed average · without either,147,88,1,1,146,0.19863013698630136,0
+1,Airway growth,147,89,10,4,1362,0.5469897209985316,0
+1,Neuron ATP,147,89,10,4,1362,0.90895741556534504,4
+1,Airway donor 1,147,89,10,4,1362,0.46475770925110133,0
+1,Airway donor 2,147,89,10,4,1362,0.49853157121879588,0
+1,Neuron network,147,89,10,4,1362,0.66226138032305437,1
+1,Neuron survival,147,89,10,4,1362,0.89794419970631423,5
+1,Count at 3.33,147,89,10,4,1362,0.71328928046989726,4
+1,Count at 10,147,89,10,4,1362,0.70888399412628489,4
+1,Two measurements,147,89,10,4,1362,0.78450807635829667,2
+1,Counts,147,89,10,4,1362,0.71328928046989726,4
+1,79 examples / ParticleGAN · All inputs,147,89,10,4,1362,0.39720998531571217,0
+1,79 examples / Negative average · All inputs,147,89,10,4,1362,0.17474302496328928,0
+1,79 examples / ParticleGAN · Reference profile,147,89,10,4,1362,0.21585903083700442,0
+1,79 examples / Negative average · Reference profile,147,89,10,4,1362,0.1593245227606461,0
+1,Random,147,89,10,4,1362,0.41116005873715122,0
+1,ParticleGAN,147,89,10,4,1362,0.34251101321585903,0
+1,ParticleGAN 22,147,89,10,4,1362,0.35022026431718062,0
+1,ParticleGAN 251,147,89,10,4,1362,0.38289280469897208,0
+1,Original best,147,89,10,4,1362,0.46182085168869308,0
+1,Example mean,147,89,10,4,1362,0.39390602055800295,0
+1,Local search,147,89,10,4,1362,0.328928046989721,0
+1,Random search,147,89,10,4,1362,0.53377386196769461,0
+1,Ridge,147,89,10,4,1362,0.37041116005873714,0
+1,Average,147,89,10,4,1362,0.77092511013215859,3
+1,Reversed average,147,89,10,4,1362,0.22870778267254038,1
+1,ParticleGAN · without other cells,147,89,10,4,1362,0.41226138032305432,0
+1,ParticleGAN 22 · without other cells,147,89,10,4,1362,0.52422907488986781,0
+1,ParticleGAN 251 · without other cells,147,89,10,4,1362,0.26651982378854627,1
+1,Original best · without other cells,147,89,10,4,1362,0.45704845814977973,0
+1,Example mean · without other cells,147,89,10,4,1362,0.40528634361233479,0
+1,Local search · without other cells,147,89,10,4,1362,0.28340675477239352,1
+1,Random search · without other cells,147,89,10,4,1362,0.38289280469897208,0
+1,Ridge · without other cells,147,89,10,4,1362,0.42731277533039647,0
+1,Average · without other cells,147,89,10,4,1362,0.7198972099853157,3
+1,Reversed average · without other cells,147,89,10,4,1362,0.27973568281938327,1
+1,ParticleGAN · without CellGemma,147,89,10,4,1362,0.41960352422907488,0
+1,ParticleGAN 22 · without CellGemma,147,89,10,4,1362,0.48274596182085167,0
+1,ParticleGAN 251 · without CellGemma,147,89,10,4,1362,0.32635829662261379,0
+1,Original best · without CellGemma,147,89,10,4,1362,0.60389133627019087,0
+1,Example mean · without CellGemma,147,89,10,4,1362,0.30469897209985314,0
+1,Local search · without CellGemma,147,89,10,4,1362,0.4397944199706314,0
+1,Random search · without CellGemma,147,89,10,4,1362,0.49265785609397944,0
+1,Ridge · without CellGemma,147,89,10,4,1362,0.4746696035242291,0
+1,Average · without CellGemma,147,89,10,4,1362,0.84067547723935387,3
+1,Reversed average · without CellGemma,147,89,10,4,1362,0.1593245227606461,0
+1,ParticleGAN · without generated,147,89,10,4,1362,0.34544787077826727,1
+1,ParticleGAN 22 · without generated,147,89,10,4,1362,0.44640234948604995,0
+1,ParticleGAN 251 · without generated,147,89,10,4,1362,0.24008810572687225,1
+1,Original best · without generated,147,89,10,4,1362,0.54845814977973573,0
+1,Example mean · without generated,147,89,10,4,1362,0.34801762114537443,0
+1,Local search · without generated,147,89,10,4,1362,0.49265785609397944,0
+1,Random search · without generated,147,89,10,4,1362,0.73054331864904554,2
+1,Ridge · without generated,147,89,10,4,1362,0.36637298091042586,0
+1,Average · without generated,147,89,10,4,1362,0.78928046989721001,3
+1,Reversed average · without generated,147,89,10,4,1362,0.21108663729809105,1
+1,ParticleGAN · without either,147,89,10,4,1362,0.33370044052863435,0
+1,ParticleGAN 22 · without either,147,89,10,4,1362,0.30580029368575623,0
+1,ParticleGAN 251 · without either,147,89,10,4,1362,0.39464023494860501,1
+1,Original best · without either,147,89,10,4,1362,0.40528634361233479,0
+1,Example mean · without either,147,89,10,4,1362,0.37922173274596183,0
+1,Local search · without either,147,89,10,4,1362,0.42290748898678415,0
+1,Random search · without either,147,89,10,4,1362,0.6765785609397944,2
+1,Ridge · without either,147,89,10,4,1362,0.72687224669603523,3
+1,Average · without either,147,89,10,4,1362,0.81791483113069019,2
+1,Reversed average · without either,147,89,10,4,1362,0.18208516886930984,0
+1,Half on measurements,147,89,10,4,1362,0.56975036710719529,0
+1,One third on model,147,89,10,4,1362,0.66446402349486045,1
+1,Airway / ParticleGAN,147,89,10,4,1362,0.26762114537444937,0
+1,Airway / ParticleGAN 22,147,89,10,4,1362,0.29001468428781202,0
+1,Airway / ParticleGAN 251,147,89,10,4,1362,0.35058737151248165,0
+1,Airway / Original best,147,89,10,4,1362,0.48935389133627016,0
+1,Airway / Example mean,147,89,10,4,1362,0.44933920704845814,0
+1,Airway / Local search,147,89,10,4,1362,0.34287812041116006,0
+1,Airway / Random search,147,89,10,4,1362,0.67070484581497802,1
+1,Airway / Ridge,147,89,10,4,1362,0.39464023494860501,0
+1,Airway / Average,147,89,10,4,1362,0.70998531571218793,2
+1,Airway / Reversed average,147,89,10,4,1362,0.29001468428781202,1
+1,Airway / ParticleGAN · without other cells,147,89,10,4,1362,0.40014684287812041,0
+1,Airway / ParticleGAN 22 · without other cells,147,89,10,4,1362,0.40675477239353891,0
+1,Airway / ParticleGAN 251 · without other cells,147,89,10,4,1362,0.3975770925110132,0
+1,Airway / Original best · without other cells,147,89,10,4,1362,0.48348017621145373,0
+1,Airway / Example mean · without other cells,147,89,10,4,1362,0.48384728340675476,0
+1,Airway / Local search · without other cells,147,89,10,4,1362,0.41409691629955947,0
+1,Airway / Random search · without other cells,147,89,10,4,1362,0.61857562408223199,0
+1,Airway / Ridge · without other cells,147,89,10,4,1362,0.49596182085168872,0
+1,Airway / Average · without other cells,147,89,10,4,1362,0.6090308370044053,2
+1,Airway / Reversed average · without other cells,147,89,10,4,1362,0.3909691629955947,0
+1,Airway / ParticleGAN · without CellGemma,147,89,10,4,1362,0.22209985315712188,0
+1,Airway / ParticleGAN 22 · without CellGemma,147,89,10,4,1362,0.36674008810572689,0
+1,Airway / ParticleGAN 251 · without CellGemma,147,89,10,4,1362,0.10976505139500735,0
+1,Airway / Original best · without CellGemma,147,89,10,4,1362,0.41776798825256978,1
+1,Airway / Example mean · without CellGemma,147,89,10,4,1362,0.13582966226138032,0
+1,Airway / Local search · without CellGemma,147,89,10,4,1362,0.26431718061674009,0
+1,Airway / Random search · without CellGemma,147,89,10,4,1362,0.3542584434654919,0
+1,Airway / Ridge · without CellGemma,147,89,10,4,1362,0.35829662261380324,0
+1,Airway / Average · without CellGemma,147,89,10,4,1362,0.8891336270190896,4
+1,Airway / Reversed average · without CellGemma,147,89,10,4,1362,0.11086637298091043,0
+1,Airway / ParticleGAN · without generated,147,89,10,4,1362,0.31571218795888401,0
+1,Airway / ParticleGAN 22 · without generated,147,89,10,4,1362,0.407856093979442,0
+1,Airway / ParticleGAN 251 · without generated,147,89,10,4,1362,0.24412628487518356,1
+1,Airway / Original best · without generated,147,89,10,4,1362,0.45888399412628489,0
+1,Airway / Example mean · without generated,147,89,10,4,1362,0.40455212922173273,0
+1,Airway / Local search · without generated,147,89,10,4,1362,0.41226138032305432,0
+1,Airway / Random search · without generated,147,89,10,4,1362,0.71512481644640236,0
+1,Airway / Ridge · without generated,147,89,10,4,1362,0.38766519823788548,0
+1,Airway / Average · without generated,147,89,10,4,1362,0.75036710719530098,3
+1,Airway / Reversed average · without generated,147,89,10,4,1362,0.24963289280469897,1
+1,Airway / ParticleGAN · without either,147,89,10,4,1362,0.18428781204111599,0
+1,Airway / ParticleGAN 22 · without either,147,89,10,4,1362,0.1960352422907489,0
+1,Airway / ParticleGAN 251 · without either,147,89,10,4,1362,0.20484581497797358,0
+1,Airway / Original best · without either,147,89,10,4,1362,0.23458149779735682,0
+1,Airway / Example mean · without either,147,89,10,4,1362,0.26431718061674009,0
+1,Airway / Local search · without either,147,89,10,4,1362,0.33957415565345078,0
+1,Airway / Random search · without either,147,89,10,4,1362,0.74632892804698969,3
+1,Airway / Ridge · without either,147,89,10,4,1362,0.73054331864904554,0
+1,Airway / Average · without either,147,89,10,4,1362,0.80102790014684289,2
+1,Airway / Reversed average · without either,147,89,10,4,1362,0.19897209985315711,0
+1,Neuron / ParticleGAN,147,89,10,4,1362,0.45741556534508077,0
+1,Neuron / ParticleGAN 22,147,89,10,4,1362,0.44640234948604995,0
+1,Neuron / ParticleGAN 251,147,89,10,4,1362,0.4765051395007342,0
+1,Neuron / Original best,147,89,10,4,1362,0.43281938325991187,0
+1,Neuron / Example mean,147,89,10,4,1362,0.33039647577092512,0
+1,Neuron / Local search,147,89,10,4,1362,0.34434654919236418,0
+1,Neuron / Random search,147,89,10,4,1362,0.35792951541850221,0
+1,Neuron / Ridge,147,89,10,4,1362,0.39464023494860501,0
+1,Neuron / Average,147,89,10,4,1362,0.77276064610866368,2
+1,Neuron / Reversed average,147,89,10,4,1362,0.22723935389133626,0
+1,Neuron / ParticleGAN · without other cells,147,89,10,4,1362,0.46842878120411158,0
+1,Neuron / ParticleGAN 22 · without other cells,147,89,10,4,1362,0.657856093979442,0
+1,Neuron / ParticleGAN 251 · without other cells,147,89,10,4,1362,0.31975036710719529,0
+1,Neuron / Original best · without other cells,147,89,10,4,1362,0.4276798825256975,0
+1,Neuron / Example mean · without other cells,147,89,10,4,1362,0.3168135095447871,0
+1,Neuron / Local search · without other cells,147,89,10,4,1362,0.25881057268722468,1
+1,Neuron / Random search · without other cells,147,89,10,4,1362,0.20961820851688692,0
+1,Neuron / Ridge · without other cells,147,89,10,4,1362,0.41116005873715122,0
+1,Neuron / Average · without other cells,147,89,10,4,1362,0.79185022026431717,3
+1,Neuron / Reversed average · without other cells,147,89,10,4,1362,0.20814977973568283,0
+1,Neuron / ParticleGAN · without CellGemma,147,89,10,4,1362,0.64317180616740088,0
+1,Neuron / ParticleGAN 22 · without CellGemma,147,89,10,4,1362,0.5958149779735683,0
+1,Neuron / ParticleGAN 251 · without CellGemma,147,89,10,4,1362,0.63399412628487517,0
+1,Neuron / Original best · without CellGemma,147,89,10,4,1362,0.6596916299559471,1
+1,Neuron / Example mean · without CellGemma,147,89,10,4,1362,0.59544787077826722,1
+1,Neuron / Local search · without CellGemma,147,89,10,4,1362,0.68392070484581502,0
+1,Neuron / Random search · without CellGemma,147,89,10,4,1362,0.61930983847283405,1
+1,Neuron / Ridge · without CellGemma,147,89,10,4,1362,0.57819383259911894,0
+1,Neuron / Average · without CellGemma,147,89,10,4,1362,0.73274596182085172,2
+1,Neuron / Reversed average · without CellGemma,147,89,10,4,1362,0.26725403817914833,0
+1,Neuron / ParticleGAN · without generated,147,89,10,4,1362,0.41850220264317178,1
+1,Neuron / ParticleGAN 22 · without generated,147,89,10,4,1362,0.50403817914831128,0
+1,Neuron / ParticleGAN 251 · without generated,147,89,10,4,1362,0.32195301027900147,1
+1,Neuron / Original best · without generated,147,89,10,4,1362,0.60462555066079293,0
+1,Neuron / Example mean · without generated,147,89,10,4,1362,0.32158590308370044,0
+1,Neuron / Local search · without generated,147,89,10,4,1362,0.578928046989721,1
+1,Neuron / Random search · without generated,147,89,10,4,1362,0.62665198237885467,1
+1,Neuron / Ridge · without generated,147,89,10,4,1362,0.39243759177679882,0
+1,Neuron / Average · without generated,147,89,10,4,1362,0.77386196769456683,3
+1,Neuron / Reversed average · without generated,147,89,10,4,1362,0.2261380323054332,0
+1,Neuron / ParticleGAN · without either,147,89,10,4,1362,0.62628487518355358,2
+1,Neuron / ParticleGAN 22 · without either,147,89,10,4,1362,0.6277533039647577,2
+1,Neuron / ParticleGAN 251 · without either,147,89,10,4,1362,0.62298091042584436,2
+1,Neuron / Original best · without either,147,89,10,4,1362,0.67988252569750363,0
+1,Neuron / Example mean · without either,147,89,10,4,1362,0.61747430249632895,1
+1,Neuron / Local search · without either,147,89,10,4,1362,0.56350954478707782,0
+1,Neuron / Random search · without either,147,89,10,4,1362,0.55910425844346545,2
+1,Neuron / Ridge · without either,147,89,10,4,1362,0.59251101321585908,0
+1,Neuron / Average · without either,147,89,10,4,1362,0.77459618208516889,3
+1,Neuron / Reversed average · without either,147,89,10,4,1362,0.22540381791483113,0
+2,Airway growth,147,89,1,1,146,0.13698630136986301,0
+2,Neuron ATP,147,89,1,1,146,0.98630136986301364,1
+2,Airway donor 1,147,89,1,1,146,0.27397260273972601,0
+2,Airway donor 2,147,89,1,1,146,0.19863013698630136,0
+2,Neuron network,147,89,1,1,146,0.4315068493150685,0
+2,Neuron survival,147,89,1,1,146,0.48972602739726029,0
+2,Count at 3.33,147,89,1,1,146,0.50342465753424659,0
+2,Count at 10,147,89,1,1,146,0.53767123287671237,0
+2,Two measurements,147,89,1,1,146,0.61643835616438358,0
+2,Counts,147,89,1,1,146,0.52397260273972601,0
+2,79 examples / ParticleGAN · All inputs,147,89,1,1,146,0.54794520547945202,0
+2,79 examples / Negative average · All inputs,147,89,1,1,146,0.66438356164383561,0
+2,79 examples / ParticleGAN · Reference profile,147,89,1,1,146,0.49315068493150682,0
+2,79 examples / Negative average · Reference profile,147,89,1,1,146,0.67123287671232879,0
+2,Random,147,89,1,1,146,0.36301369863013699,0
+2,ParticleGAN,147,89,1,1,146,0.041095890410958902,0
+2,ParticleGAN 22,147,89,1,1,146,0.22945205479452055,0
+2,ParticleGAN 251,147,89,1,1,146,0,0
+2,Original best,147,89,1,1,146,0.36301369863013699,0
+2,Example mean,147,89,1,1,146,0.10273972602739725,0
+2,Local search,147,89,1,1,146,0.75342465753424659,0
+2,Random search,147,89,1,1,146,0.4452054794520548,0
+2,Ridge,147,89,1,1,146,0.69178082191780821,0
+2,Average,147,89,1,1,146,0.47602739726027399,0
+2,Reversed average,147,89,1,1,146,0.52397260273972601,0
+2,ParticleGAN · without other cells,147,89,1,1,146,0.32534246575342468,0
+2,ParticleGAN 22 · without other cells,147,89,1,1,146,0.13698630136986301,0
+2,ParticleGAN 251 · without other cells,147,89,1,1,146,0.56849315068493156,0
+2,Original best · without other cells,147,89,1,1,146,0.73287671232876717,0
+2,Example mean · without other cells,147,89,1,1,146,0.089041095890410954,0
+2,Local search · without other cells,147,89,1,1,146,0.86986301369863017,0
+2,Random search · without other cells,147,89,1,1,146,0.71917808219178081,0
+2,Ridge · without other cells,147,89,1,1,146,0.76712328767123283,0
+2,Average · without other cells,147,89,1,1,146,0.49315068493150682,0
+2,Reversed average · without other cells,147,89,1,1,146,0.50684931506849318,0
+2,ParticleGAN · without CellGemma,147,89,1,1,146,0.77397260273972601,0
+2,ParticleGAN 22 · without CellGemma,147,89,1,1,146,0.84931506849315064,0
+2,ParticleGAN 251 · without CellGemma,147,89,1,1,146,0.72945205479452058,0
+2,Original best · without CellGemma,147,89,1,1,146,0.80821917808219179,0
+2,Example mean · without CellGemma,147,89,1,1,146,0.3047945205479452,0
+2,Local search · without CellGemma,147,89,1,1,146,0.54794520547945202,0
+2,Random search · without CellGemma,147,89,1,1,146,0.59931506849315064,0
+2,Ridge · without CellGemma,147,89,1,1,146,0.60273972602739723,0
+2,Average · without CellGemma,147,89,1,1,146,0.88356164383561642,0
+2,Reversed average · without CellGemma,147,89,1,1,146,0.11643835616438356,0
+2,ParticleGAN · without generated,147,89,1,1,146,0.35616438356164382,0
+2,ParticleGAN 22 · without generated,147,89,1,1,146,0.68493150684931503,0
+2,ParticleGAN 251 · without generated,147,89,1,1,146,0.30821917808219179,0
+2,Original best · without generated,147,89,1,1,146,0.82876712328767121,0
+2,Example mean · without generated,147,89,1,1,146,0.13698630136986301,0
+2,Local search · without generated,147,89,1,1,146,0.32191780821917809,0
+2,Random search · without generated,147,89,1,1,146,0.41095890410958902,0
+2,Ridge · without generated,147,89,1,1,146,0.80821917808219179,0
+2,Average · without generated,147,89,1,1,146,0.50684931506849318,0
+2,Reversed average · without generated,147,89,1,1,146,0.49315068493150682,0
+2,ParticleGAN · without either,147,89,1,1,146,0.85616438356164382,0
+2,ParticleGAN 22 · without either,147,89,1,1,146,0.90753424657534243,0
+2,ParticleGAN 251 · without either,147,89,1,1,146,0.72602739726027399,0
+2,Original best · without either,147,89,1,1,146,0.93150684931506844,0
+2,Example mean · without either,147,89,1,1,146,0.75684931506849318,0
+2,Local search · without either,147,89,1,1,146,0.76027397260273977,0
+2,Random search · without either,147,89,1,1,146,0.84931506849315064,0
+2,Ridge · without either,147,89,1,1,146,0.8047945205479452,0
+2,Average · without either,147,89,1,1,146,0.95890410958904104,0
+2,Reversed average · without either,147,89,1,1,146,0.041095890410958902,0
+2,Half on measurements,147,89,1,1,146,0.21232876712328766,0
+2,One third on model,147,89,1,1,146,0.33561643835616439,0
+2,Airway / ParticleGAN,147,89,1,1,146,0.26027397260273971,0
+2,Airway / ParticleGAN 22,147,89,1,1,146,0.6404109589041096,0
+2,Airway / ParticleGAN 251,147,89,1,1,146,0.034246575342465752,0
+2,Airway / Original best,147,89,1,1,146,0.67123287671232879,0
+2,Airway / Example mean,147,89,1,1,146,0.4589041095890411,0
+2,Airway / Local search,147,89,1,1,146,0.76712328767123283,0
+2,Airway / Random search,147,89,1,1,146,0.61643835616438358,0
+2,Airway / Ridge,147,89,1,1,146,0.86301369863013699,0
+2,Airway / Average,147,89,1,1,146,0.61986301369863017,0
+2,Airway / Reversed average,147,89,1,1,146,0.38013698630136988,0
+2,Airway / ParticleGAN · without other cells,147,89,1,1,146,0.2773972602739726,0
+2,Airway / ParticleGAN 22 · without other cells,147,89,1,1,146,0.1095890410958904,0
+2,Airway / ParticleGAN 251 · without other cells,147,89,1,1,146,0.54794520547945202,0
+2,Airway / Original best · without other cells,147,89,1,1,146,0.59246575342465757,0
+2,Airway / Example mean · without other cells,147,89,1,1,146,0.41095890410958902,0
+2,Airway / Local search · without other cells,147,89,1,1,146,0.80821917808219179,0
+2,Airway / Random search · without other cells,147,89,1,1,146,0.52054794520547942,0
+2,Airway / Ridge · without other cells,147,89,1,1,146,0.83561643835616439,0
+2,Airway / Average · without other cells,147,89,1,1,146,0.54794520547945202,0
+2,Airway / Reversed average · without other cells,147,89,1,1,146,0.45205479452054792,0
+2,Airway / ParticleGAN · without CellGemma,147,89,1,1,146,0.66438356164383561,0
+2,Airway / ParticleGAN 22 · without CellGemma,147,89,1,1,146,0.71917808219178081,0
+2,Airway / ParticleGAN 251 · without CellGemma,147,89,1,1,146,0.51369863013698636,0
+2,Airway / Original best · without CellGemma,147,89,1,1,146,0.68150684931506844,0
+2,Airway / Example mean · without CellGemma,147,89,1,1,146,0.5,0
+2,Airway / Local search · without CellGemma,147,89,1,1,146,0.45205479452054792,0
+2,Airway / Random search · without CellGemma,147,89,1,1,146,0.82191780821917804,0
+2,Airway / Ridge · without CellGemma,147,89,1,1,146,0.82191780821917804,0
+2,Airway / Average · without CellGemma,147,89,1,1,146,0.94863013698630139,0
+2,Airway / Reversed average · without CellGemma,147,89,1,1,146,0.051369863013698627,0
+2,Airway / ParticleGAN · without generated,147,89,1,1,146,0.73972602739726023,0
+2,Airway / ParticleGAN 22 · without generated,147,89,1,1,146,0.67808219178082196,0
+2,Airway / ParticleGAN 251 · without generated,147,89,1,1,146,0.66095890410958902,0
+2,Airway / Original best · without generated,147,89,1,1,146,0.65753424657534243,0
+2,Airway / Example mean · without generated,147,89,1,1,146,0.46575342465753422,0
+2,Airway / Local search · without generated,147,89,1,1,146,0.54109589041095896,0
+2,Airway / Random search · without generated,147,89,1,1,146,0.65410958904109584,0
+2,Airway / Ridge · without generated,147,89,1,1,146,0.9178082191780822,0
+2,Airway / Average · without generated,147,89,1,1,146,0.71232876712328763,0
+2,Airway / Reversed average · without generated,147,89,1,1,146,0.28767123287671231,0
+2,Airway / ParticleGAN · without either,147,89,1,1,146,0.74315068493150682,0
+2,Airway / ParticleGAN 22 · without either,147,89,1,1,146,0.80821917808219179,0
+2,Airway / ParticleGAN 251 · without either,147,89,1,1,146,0.65068493150684936,0
+2,Airway / Original best · without either,147,89,1,1,146,0.73287671232876717,0
+2,Airway / Example mean · without either,147,89,1,1,146,0.57534246575342463,0
+2,Airway / Local search · without either,147,89,1,1,146,0.42465753424657532,0
+2,Airway / Random search · without either,147,89,1,1,146,0.82876712328767121,0
+2,Airway / Ridge · without either,147,89,1,1,146,0.73972602739726023,0
+2,Airway / Average · without either,147,89,1,1,146,0.84931506849315064,0
+2,Airway / Reversed average · without either,147,89,1,1,146,0.15068493150684931,0
+2,Neuron / ParticleGAN,147,89,1,1,146,0.068493150684931503,0
+2,Neuron / ParticleGAN 22,147,89,1,1,146,0.068493150684931503,0
+2,Neuron / ParticleGAN 251,147,89,1,1,146,0.085616438356164379,0
+2,Neuron / Original best,147,89,1,1,146,0.13356164383561644,0
+2,Neuron / Example mean,147,89,1,1,146,0.078767123287671229,0
+2,Neuron / Local search,147,89,1,1,146,0.63698630136986301,0
+2,Neuron / Random search,147,89,1,1,146,0.35273972602739728,0
+2,Neuron / Ridge,147,89,1,1,146,0.35616438356164382,0
+2,Neuron / Average,147,89,1,1,146,0.3184931506849315,0
+2,Neuron / Reversed average,147,89,1,1,146,0.68150684931506844,0
+2,Neuron / ParticleGAN · without other cells,147,89,1,1,146,0.46917808219178081,0
+2,Neuron / ParticleGAN 22 · without other cells,147,89,1,1,146,0.4589041095890411,0
+2,Neuron / ParticleGAN 251 · without other cells,147,89,1,1,146,0.45547945205479451,0
+2,Neuron / Original best · without other cells,147,89,1,1,146,0.68835616438356162,0
+2,Neuron / Example mean · without other cells,147,89,1,1,146,0.1952054794520548,0
+2,Neuron / Local search · without other cells,147,89,1,1,146,0.75342465753424659,0
+2,Neuron / Random search · without other cells,147,89,1,1,146,0.69863013698630139,0
+2,Neuron / Ridge · without other cells,147,89,1,1,146,0.4589041095890411,0
+2,Neuron / Average · without other cells,147,89,1,1,146,0.39726027397260272,0
+2,Neuron / Reversed average · without other cells,147,89,1,1,146,0.60273972602739723,0
+2,Neuron / ParticleGAN · without CellGemma,147,89,1,1,146,0.81164383561643838,0
+2,Neuron / ParticleGAN 22 · without CellGemma,147,89,1,1,146,0.82191780821917804,0
+2,Neuron / ParticleGAN 251 · without CellGemma,147,89,1,1,146,0.78424657534246578,0
+2,Neuron / Original best · without CellGemma,147,89,1,1,146,0.81506849315068497,0
+2,Neuron / Example mean · without CellGemma,147,89,1,1,146,0.16438356164383561,0
+2,Neuron / Local search · without CellGemma,147,89,1,1,146,0.63013698630136983,0
+2,Neuron / Random search · without CellGemma,147,89,1,1,146,0.3184931506849315,0
+2,Neuron / Ridge · without CellGemma,147,89,1,1,146,0.32191780821917809,0
+2,Neuron / Average · without CellGemma,147,89,1,1,146,0.63698630136986301,0
+2,Neuron / Reversed average · without CellGemma,147,89,1,1,146,0.36301369863013699,0
+2,Neuron / ParticleGAN · without generated,147,89,1,1,146,0.18493150684931506,0
+2,Neuron / ParticleGAN 22 · without generated,147,89,1,1,146,0.48972602739726029,0
+2,Neuron / ParticleGAN 251 · without generated,147,89,1,1,146,0.089041095890410954,0
+2,Neuron / Original best · without generated,147,89,1,1,146,0.86301369863013699,0
+2,Neuron / Example mean · without generated,147,89,1,1,146,0.047945205479452052,0
+2,Neuron / Local search · without generated,147,89,1,1,146,0.12328767123287671,0
+2,Neuron / Random search · without generated,147,89,1,1,146,0.25342465753424659,0
+2,Neuron / Ridge · without generated,147,89,1,1,146,0.47602739726027399,0
+2,Neuron / Average · without generated,147,89,1,1,146,0.32534246575342468,0
+2,Neuron / Reversed average · without generated,147,89,1,1,146,0.67465753424657537,0
+2,Neuron / ParticleGAN · without either,147,89,1,1,146,0.70547945205479456,0
+2,Neuron / ParticleGAN 22 · without either,147,89,1,1,146,0.76369863013698636,0
+2,Neuron / ParticleGAN 251 · without either,147,89,1,1,146,0.60273972602739723,0
+2,Neuron / Original best · without either,147,89,1,1,146,0.90068493150684936,0
+2,Neuron / Example mean · without either,147,89,1,1,146,0.7773972602739726,0
+2,Neuron / Local search · without either,147,89,1,1,146,0.87671232876712324,0
+2,Neuron / Random search · without either,147,89,1,1,146,0.61986301369863017,0
+2,Neuron / Ridge · without either,147,89,1,1,146,0.59931506849315064,0
+2,Neuron / Average · without either,147,89,1,1,146,0.86986301369863017,0
+2,Neuron / Reversed average · without either,147,89,1,1,146,0.13013698630136986,0
+3,Airway growth,146,89,2,1,288,0.75347222222222221,0
+3,Neuron ATP,146,89,2,1,288,0.82986111111111116,0
+3,Airway donor 1,146,89,2,1,288,0.73611111111111116,0
+3,Airway donor 2,146,89,2,1,288,0.64236111111111116,0
+3,Neuron network,146,89,2,1,288,0.79166666666666663,1
+3,Neuron survival,146,89,2,1,288,0.48958333333333331,0
+3,Count at 3.33,146,89,2,1,288,0.99652777777777779,2
+3,Count at 10,146,89,2,1,288,0.98958333333333337,2
+3,Two measurements,146,89,2,1,288,0.89236111111111116,0
+3,Counts,146,89,2,1,288,0.99652777777777779,2
+3,79 examples / ParticleGAN · All inputs,146,89,2,1,288,0.53125,0
+3,79 examples / Negative average · All inputs,146,89,2,1,288,0.125,0
+3,79 examples / ParticleGAN · Reference profile,146,89,2,1,288,0.36805555555555558,0
+3,79 examples / Negative average · Reference profile,146,89,2,1,288,0.10069444444444445,0
+3,Random,146,89,2,1,288,0.30208333333333331,0
+3,ParticleGAN,146,89,2,1,288,0.98611111111111116,1
+3,ParticleGAN 22,146,89,2,1,288,0.97395833333333337,1
+3,ParticleGAN 251,146,89,2,1,288,0.94097222222222221,0
+3,Original best,146,89,2,1,288,0.72048611111111116,0
+3,Example mean,146,89,2,1,288,0.72916666666666663,0
+3,Local search,146,89,2,1,288,0.515625,0
+3,Random search,146,89,2,1,288,0.81770833333333337,1
+3,Ridge,146,89,2,1,288,0.95833333333333337,1
+3,Average,146,89,2,1,288,0.88541666666666663,1
+3,Reversed average,146,89,2,1,288,0.11458333333333333,0
+3,ParticleGAN · without other cells,146,89,2,1,288,0.98958333333333337,2
+3,ParticleGAN 22 · without other cells,146,89,2,1,288,0.99305555555555558,2
+3,ParticleGAN 251 · without other cells,146,89,2,1,288,0.95138888888888884,0
+3,Original best · without other cells,146,89,2,1,288,0.95833333333333337,0
+3,Example mean · without other cells,146,89,2,1,288,0.74131944444444442,0
+3,Local search · without other cells,146,89,2,1,288,0.78125,0
+3,Random search · without other cells,146,89,2,1,288,0.94097222222222221,1
+3,Ridge · without other cells,146,89,2,1,288,0.97222222222222221,1
+3,Average · without other cells,146,89,2,1,288,0.86111111111111116,1
+3,Reversed average · without other cells,146,89,2,1,288,0.1388888888888889,0
+3,ParticleGAN · without CellGemma,146,89,2,1,288,0.94791666666666663,1
+3,ParticleGAN 22 · without CellGemma,146,89,2,1,288,0.92708333333333337,1
+3,ParticleGAN 251 · without CellGemma,146,89,2,1,288,0.86458333333333337,0
+3,Original best · without CellGemma,146,89,2,1,288,0.85069444444444442,1
+3,Example mean · without CellGemma,146,89,2,1,288,0.859375,0
+3,Local search · without CellGemma,146,89,2,1,288,0.97569444444444442,1
+3,Random search · without CellGemma,146,89,2,1,288,0.74305555555555558,0
+3,Ridge · without CellGemma,146,89,2,1,288,0.95833333333333337,0
+3,Average · without CellGemma,146,89,2,1,288,0.98263888888888884,2
+3,Reversed average · without CellGemma,146,89,2,1,288,0.017361111111111112,0
+3,ParticleGAN · without generated,146,89,2,1,288,0.83159722222222221,0
+3,ParticleGAN 22 · without generated,146,89,2,1,288,0.75,0
+3,ParticleGAN 251 · without generated,146,89,2,1,288,0.84375,1
+3,Original best · without generated,146,89,2,1,288,0.72569444444444442,0
+3,Example mean · without generated,146,89,2,1,288,0.84722222222222221,0
+3,Local search · without generated,146,89,2,1,288,0.83333333333333337,0
+3,Random search · without generated,146,89,2,1,288,0.63888888888888884,0
+3,Ridge · without generated,146,89,2,1,288,0.96701388888888884,1
+3,Average · without generated,146,89,2,1,288,0.91319444444444442,1
+3,Reversed average · without generated,146,89,2,1,288,0.086805555555555552,0
+3,ParticleGAN · without either,146,89,2,1,288,0.95486111111111116,0
+3,ParticleGAN 22 · without either,146,89,2,1,288,0.86805555555555558,0
+3,ParticleGAN 251 · without either,146,89,2,1,288,0.94097222222222221,1
+3,Original best · without either,146,89,2,1,288,0.84722222222222221,0
+3,Example mean · without either,146,89,2,1,288,0.95659722222222221,0
+3,Local search · without either,146,89,2,1,288,0.91666666666666663,0
+3,Random search · without either,146,89,2,1,288,0.63888888888888884,0
+3,Ridge · without either,146,89,2,1,288,0.95138888888888884,0
+3,Average · without either,146,89,2,1,288,0.95833333333333337,1
+3,Reversed average · without either,146,89,2,1,288,0.041666666666666664,0
+3,Half on measurements,146,89,2,1,288,1,2
+3,One third on model,146,89,2,1,288,0.99305555555555558,2
+3,Airway / ParticleGAN,146,89,2,1,288,0.875,0
+3,Airway / ParticleGAN 22,146,89,2,1,288,0.859375,0
+3,Airway / ParticleGAN 251,146,89,2,1,288,0.75347222222222221,0
+3,Airway / Original best,146,89,2,1,288,0.63715277777777779,0
+3,Airway / Example mean,146,89,2,1,288,0.58680555555555558,0
+3,Airway / Local search,146,89,2,1,288,0.3732638888888889,0
+3,Airway / Random search,146,89,2,1,288,0.52777777777777779,0
+3,Airway / Ridge,146,89,2,1,288,0.84548611111111116,0
+3,Airway / Average,146,89,2,1,288,0.80034722222222221,0
+3,Airway / Reversed average,146,89,2,1,288,0.19965277777777779,0
+3,Airway / ParticleGAN · without other cells,146,89,2,1,288,0.98958333333333337,2
+3,Airway / ParticleGAN 22 · without other cells,146,89,2,1,288,0.99479166666666663,2
+3,Airway / ParticleGAN 251 · without other cells,146,89,2,1,288,0.82118055555555558,0
+3,Airway / Original best · without other cells,146,89,2,1,288,0.84201388888888884,0
+3,Airway / Example mean · without other cells,146,89,2,1,288,0.63368055555555558,0
+3,Airway / Local search · without other cells,146,89,2,1,288,0.73263888888888884,0
+3,Airway / Random search · without other cells,146,89,2,1,288,0.74652777777777779,0
+3,Airway / Ridge · without other cells,146,89,2,1,288,0.859375,0
+3,Airway / Average · without other cells,146,89,2,1,288,0.76215277777777779,0
+3,Airway / Reversed average · without other cells,146,89,2,1,288,0.23784722222222221,0
+3,Airway / ParticleGAN · without CellGemma,146,89,2,1,288,0.89236111111111116,0
+3,Airway / ParticleGAN 22 · without CellGemma,146,89,2,1,288,0.94097222222222221,0
+3,Airway / ParticleGAN 251 · without CellGemma,146,89,2,1,288,0.66493055555555558,0
+3,Airway / Original best · without CellGemma,146,89,2,1,288,0.89930555555555558,0
+3,Airway / Example mean · without CellGemma,146,89,2,1,288,0.62673611111111116,0
+3,Airway / Local search · without CellGemma,146,89,2,1,288,0.92534722222222221,0
+3,Airway / Random search · without CellGemma,146,89,2,1,288,0.58333333333333337,0
+3,Airway / Ridge · without CellGemma,146,89,2,1,288,0.81423611111111116,0
+3,Airway / Average · without CellGemma,146,89,2,1,288,0.92534722222222221,0
+3,Airway / Reversed average · without CellGemma,146,89,2,1,288,0.074652777777777776,0
+3,Airway / ParticleGAN · without generated,146,89,2,1,288,0.93229166666666663,0
+3,Airway / ParticleGAN 22 · without generated,146,89,2,1,288,0.77083333333333337,0
+3,Airway / ParticleGAN 251 · without generated,146,89,2,1,288,0.97222222222222221,1
+3,Airway / Original best · without generated,146,89,2,1,288,0.81597222222222221,0
+3,Airway / Example mean · without generated,146,89,2,1,288,0.64409722222222221,0
+3,Airway / Local search · without generated,146,89,2,1,288,0.64930555555555558,0
+3,Airway / Random search · without generated,146,89,2,1,288,0.47916666666666669,0
+3,Airway / Ridge · without generated,146,89,2,1,288,0.83854166666666663,0
+3,Airway / Average · without generated,146,89,2,1,288,0.82465277777777779,0
+3,Airway / Reversed average · without generated,146,89,2,1,288,0.17534722222222221,0
+3,Airway / ParticleGAN · without either,146,89,2,1,288,0.77951388888888884,0
+3,Airway / ParticleGAN 22 · without either,146,89,2,1,288,0.67534722222222221,0
+3,Airway / ParticleGAN 251 · without either,146,89,2,1,288,0.77430555555555558,0
+3,Airway / Original best · without either,146,89,2,1,288,0.69097222222222221,0
+3,Airway / Example mean · without either,146,89,2,1,288,0.78298611111111116,0
+3,Airway / Local search · without either,146,89,2,1,288,0.73958333333333337,0
+3,Airway / Random search · without either,146,89,2,1,288,0.25,0
+3,Airway / Ridge · without either,146,89,2,1,288,0.80902777777777779,0
+3,Airway / Average · without either,146,89,2,1,288,0.86458333333333337,0
+3,Airway / Reversed average · without either,146,89,2,1,288,0.13541666666666666,0
+3,Neuron / ParticleGAN,146,89,2,1,288,0.99305555555555558,2
+3,Neuron / ParticleGAN 22,146,89,2,1,288,0.98263888888888884,2
+3,Neuron / ParticleGAN 251,146,89,2,1,288,0.98263888888888884,2
+3,Neuron / Original best,146,89,2,1,288,0.73784722222222221,0
+3,Neuron / Example mean,146,89,2,1,288,0.80208333333333337,0
+3,Neuron / Local search,146,89,2,1,288,0.62326388888888884,0
+3,Neuron / Random search,146,89,2,1,288,0.97222222222222221,1
+3,Neuron / Ridge,146,89,2,1,288,0.93576388888888884,1
+3,Neuron / Average,146,89,2,1,288,0.9375,1
+3,Neuron / Reversed average,146,89,2,1,288,0.0625,0
+3,Neuron / ParticleGAN · without other cells,146,89,2,1,288,0.94097222222222221,1
+3,Neuron / ParticleGAN 22 · without other cells,146,89,2,1,288,0.94444444444444442,1
+3,Neuron / ParticleGAN 251 · without other cells,146,89,2,1,288,0.92708333333333337,1
+3,Neuron / Original best · without other cells,146,89,2,1,288,0.90972222222222221,1
+3,Neuron / Example mean · without other cells,146,89,2,1,288,0.8125,0
+3,Neuron / Local search · without other cells,146,89,2,1,288,0.65277777777777779,0
+3,Neuron / Random search · without other cells,146,89,2,1,288,0.97916666666666663,2
+3,Neuron / Ridge · without other cells,146,89,2,1,288,0.89583333333333337,1
+3,Neuron / Average · without other cells,146,89,2,1,288,0.89583333333333337,0
+3,Neuron / Reversed average · without other cells,146,89,2,1,288,0.10416666666666667,0
+3,Neuron / ParticleGAN · without CellGemma,146,89,2,1,288,0.73958333333333337,1
+3,Neuron / ParticleGAN 22 · without CellGemma,146,89,2,1,288,0.71527777777777779,0
+3,Neuron / ParticleGAN 251 · without CellGemma,146,89,2,1,288,0.79513888888888884,0
+3,Neuron / Original best · without CellGemma,146,89,2,1,288,0.64583333333333337,0
+3,Neuron / Example mean · without CellGemma,146,89,2,1,288,0.96354166666666663,1
+3,Neuron / Local search · without CellGemma,146,89,2,1,288,0.87673611111111116,0
+3,Neuron / Random search · without CellGemma,146,89,2,1,288,0.72395833333333337,0
+3,Neuron / Ridge · without CellGemma,146,89,2,1,288,0.91493055555555558,1
+3,Neuron / Average · without CellGemma,146,89,2,1,288,0.97916666666666663,1
+3,Neuron / Reversed average · without CellGemma,146,89,2,1,288,0.020833333333333332,0
+3,Neuron / ParticleGAN · without generated,146,89,2,1,288,0.60763888888888884,0
+3,Neuron / ParticleGAN 22 · without generated,146,89,2,1,288,0.60069444444444442,0
+3,Neuron / ParticleGAN 251 · without generated,146,89,2,1,288,0.57638888888888884,0
+3,Neuron / Original best · without generated,146,89,2,1,288,0.52256944444444442,0
+3,Neuron / Example mean · without generated,146,89,2,1,288,0.97222222222222221,1
+3,Neuron / Local search · without generated,146,89,2,1,288,0.93576388888888884,1
+3,Neuron / Random search · without generated,146,89,2,1,288,0.72916666666666663,0
+3,Neuron / Ridge · without generated,146,89,2,1,288,0.95486111111111116,1
+3,Neuron / Average · without generated,146,89,2,1,288,0.95833333333333337,1
+3,Neuron / Reversed average · without generated,146,89,2,1,288,0.041666666666666664,0
+3,Neuron / ParticleGAN · without either,146,89,2,1,288,0.9375,1
+3,Neuron / ParticleGAN 22 · without either,146,89,2,1,288,0.76388888888888884,1
+3,Neuron / ParticleGAN 251 · without either,146,89,2,1,288,0.97743055555555558,1
+3,Neuron / Original best · without either,146,89,2,1,288,0.72222222222222221,0
+3,Neuron / Example mean · without either,146,89,2,1,288,0.96527777777777779,1
+3,Neuron / Local search · without either,146,89,2,1,288,0.84201388888888884,1
+3,Neuron / Random search · without either,146,89,2,1,288,0.97222222222222221,1
+3,Neuron / Ridge · without either,146,89,2,1,288,0.89409722222222221,1
+3,Neuron / Average · without either,146,89,2,1,288,0.96354166666666663,1
+3,Neuron / Reversed average · without either,146,89,2,1,288,0.036458333333333336,0
