@@ -1,0 +1,29 @@
+{
+  "arrays": {
+    "direct": "919b730bde018420f677e5764fb82406bbcaa5d05e2b352653bf805ccd85ce2e",
+    "generated": "ff1e24235048dd0776a22a2ea273b84ba2a7897a707d92336a49821e951d1dd3",
+    "projected": "ae94353ba29df354408990291160ac504fadcf81b82d8462236dd6e91717bd71",
+    "reference": "67109530994f60d711c825322c117b1a0773a5049c3897029cda655c991f1266"
+  },
+  "code": "9f202cb917fd6f0bf35fb5e138f9dbcac1650ebb2c845d8f80c92d1cc9085421",
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "input": "9a598b6fb28d2b2751214bb2835603137ef9718c4c309f8ce5fb2a7696cce9f6",
+  "sign_ids": [
+    236862,
+    236772,
+    900,
+    753
+  ],
+  "stats": "a71a9e568f005a61002604411437d27f360b1fb6a54ca8a3534a5a9c6e409e92",
+  "stop_ids": [
+    1,
+    106
+  ]
+}
