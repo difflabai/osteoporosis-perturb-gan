@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "more_cell.py": "b5664060fc1161b243ba615eeffbba5018909db0bce6e8b56f90fb0c353397e6",
+    "more_levels/selection.json": "f1e992f567da0a23ab9068e7c01c20a1fef64457552c1678f33da21bd1c5e500",
+    "repeat_cell.py": "e6110438f54305cc27ee1982683fbb4cb04f0b1822ea758f265ca3b7709ef184",
+    "repeated/cell.json": "0b76a288a77abfc2447db617e4dce17abcec701a1146211b4ada77c61fc33bc0"
+  },
+  "outputs": {
+    "calls.csv": "08964604516a18757f506f6f06ad5ae983a69b5c9d33dd461cb89a3fc4dfaf96",
+    "prompts.csv.gz": "2c3cb565ffaf59307aa6da966d461c78514f9e7883d1f36d0be4b63d04a2a2f6",
+    "signed.npz": "bfc2f2b427d0e5884dfbd3909f68608f0e64cbb161addf381050f4808bb6650f"
+  },
+  "system": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  }
+}

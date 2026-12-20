@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "bits": "bdaf22dabcb7c138ebb0db303e4f20d8786d4c062cdb64dc789e1185460c24ca",
+    "prefix_exact": 1140,
+    "prefix_min": 0.9999999999999997,
+    "profiles": 4,
+    "rows": 4560,
+    "unique": 4560
+  },
+  "inputs": {
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "encode.py": "adb287ac56a950d46ffbe50feca494d676f0bfaf69c89af85fe4de7e380a96af",
+    "generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "inference.json": "2cac319072c2f6b3a374996337e08b395d3c60584fdf64928835118bc49e36b9",
+    "inputs.json": "6e311812c61dcd447392f63baaa67cbce66a9b5cc8b4c7cae723ad3d3f86b2e2",
+    "osteoblast_forward.py": "5c542a7b0a9e2860ef91f9f59a587f3f178c738bbd6b5cee2307d1e906dae7eb",
+    "prompts.csv.gz": "54daaa6a6c2bfcb10a48a97fe7033c3bfbafb376200bd0e59ab7a4081cfa65df",
+    "study.py": "1b8eaf5d02cf50eb47e931ff8a46e492ed8cd4fe34bfe67f28122cfcc3a0d86c"
+  },
+  "model": {
+    "attention": "sdpa",
+    "batch": 1,
+    "hardware": "NVIDIA RTX A6000",
+    "positions": [
+      "pre_source",
+      "last"
+    ],
+    "precision": "bfloat16",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  }
+}

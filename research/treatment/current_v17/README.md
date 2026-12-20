@@ -1,4 +1,12 @@
-# What did the extra bone trials change?
+# Did more measurements give us a bone treatment lead?
+
+**No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
+
+## Which bone cell results need a second look?
+
+In a larger bone cell test, RNA regression caught 16 low readings in 20 picks. ParticleGAN got seven. These are warnings to check cell health. [See what held up](OSTEOBLASTS.md)
+
+## What did the extra bone trials change?
 
 The same drug missed at the first dose and passed at three others on bone density. Its later stroke signal keeps it off our shortlist. Only one drug here repeated a benefit on vertebral fractures. [Read the trial comparison](TRIALS.md)
 
