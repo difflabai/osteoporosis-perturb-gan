@@ -1,0 +1,17 @@
+cohort,metric,method,reference,reduction,wins,passes
+GSE225974,energy,v21-mixed,selected,-0.28686117818437501,0,False
+GSE225974,energy,v21-mixed,random,-0.25478531960777479,0,False
+GSE225974,energy,default,selected,-0.41790900094630201,0,False
+GSE225974,energy,default,random,-0.38583314236970184,0,False
+GSE225974,squared,v21-mixed,selected,-0.64067922927556842,1,False
+GSE225974,squared,v21-mixed,random,-0.26731846070565268,1,False
+GSE225974,squared,default,selected,-2.0021004724626437,0,False
+GSE225974,squared,default,random,-1.6287397038927278,0,False
+held_out,energy,v21-mixed,selected,-0.37016094292888752,1,False
+held_out,energy,v21-mixed,random,-0.34887230318104923,1,False
+held_out,energy,default,selected,-0.39315163283788263,1,False
+held_out,energy,default,random,-0.37186299309004434,1,False
+held_out,squared,v21-mixed,selected,-3.5927033614784372,1,False
+held_out,squared,v21-mixed,random,-3.4168915737219088,1,False
+held_out,squared,default,selected,-3.7415532592189833,1,False
+held_out,squared,default,random,-3.5657414714624545,1,False
