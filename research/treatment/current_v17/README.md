@@ -1,4 +1,8 @@
-# Which measurements help flag low cell activity?
+# Did we get better at spotting low bone cell activity?
+
+**Seven warnings in 20 checks, the same number as before.** The new ParticleGAN rule caught seven of 13. Making small random changes to the starting rules caught seven too. We can’t yet tell which method would work in another lab. [Compare all the rules](CONTROLLERS.md)
+
+## Which measurements help flag low cell activity?
 
 **[The original cell profile with CellGemma caught six warnings in 20 checks.](REPEATS.md)** Including all four profiles caught about five. These are averages over 12 ways of grouping the same 79 compounds. [See the first split](WARNINGS.md).
 

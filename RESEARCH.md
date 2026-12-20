@@ -14,7 +14,7 @@
 
 **Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [See what the broad score missed](#tissue-check)
 
-**ParticleGAN caught about five of 13 warnings in 20 checks.** We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. [See which inputs helped](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/REPEATS.md)
+**ParticleGAN caught seven of 13 low bone cell readings.** Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. [Compare the two searches](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
 **Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
@@ -58,6 +58,12 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 89.3% of the artificial pairs right. The starting rule got 90.9%. [See the model checks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+
+![In 20 checks, the first ParticleGAN search caught 7 warnings, the full reading with retention 7, the best starting rule 6 and reverse average 4.](docs/controller-check.svg)
+
+**ParticleGAN caught about five of 13 warnings in 20 checks.** We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. [See which inputs helped](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/REPEATS.md)
 
 **Which of two drugs showed low cell activity?** With CellGemma we got the order right 67% of the time, up from 46% without it. Generating a new bone cell profile did not clearly help. A simple average of the best starting rules got 69%.
 
@@ -1666,6 +1672,61 @@ A pass here means we correctly flagged a low MTS metabolic reading at either tim
 | Image ridge | 1 / 20 | 0 |
 | Random order | 1 / 20 | 0 |
 | Average of 16 | 0 / 20 | 0 |
+
+### Osteoporosis · should we keep the first rule?
+
+A hit identifies a low MTS metabolic reading at either time. It is a laboratory warning. Retrospective check of training choices. Five places per held group of chemical families, 20 in total. [Source](research/treatment/current_v17/CONTROLLER_PLAN.md) · [Registered lists](research/rounds/2026-12-20-controllers/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Reading / Negative mean | 8 / 20 | 0 |
+| Reading / Local search | 7 / 20 | 0 |
+| Reading / Local search 22 | 7 / 20 | 0 |
+| Reading / Local search with retention | 7 / 20 | 0 |
+| Reading / Local search with retention 22 | 7 / 20 | 0 |
+| Reading / ParticleGAN | 7 / 20 | 0 |
+| Reading / ParticleGAN with retention | 7 / 20 | 0 |
+| Reading / Proposal mean | 7 / 20 | 0 |
+| Warning / Local search 22 | 7 / 20 | 0 |
+| Warning / Local search with retention 22 | 7 / 20 | 0 |
+| Warning / ParticleGAN | 7 / 20 | 0 |
+| Warning / ParticleGAN with retention | 7 / 20 | 0 |
+| Reading / Example mean | 6 / 20 | 0 |
+| Reading / Local search with retention 251 | 6 / 20 | 0 |
+| Reading / Original best | 6 / 20 | 0 |
+| Reading / ParticleGAN 22 | 6 / 20 | 0 |
+| Reading / ParticleGAN with retention 22 | 6 / 20 | 0 |
+| Reading / ParticleGAN with retention 251 | 6 / 20 | 0 |
+| Reading / Random search with retention | 6 / 20 | 0 |
+| Reading / Random search with retention 251 | 6 / 20 | 0 |
+| Warning / Example mean | 6 / 20 | 0 |
+| Warning / Local search | 6 / 20 | 0 |
+| Warning / Local search 251 | 6 / 20 | 0 |
+| Warning / Local search with retention | 6 / 20 | 0 |
+| Warning / Local search with retention 251 | 6 / 20 | 0 |
+| Warning / Original best | 6 / 20 | 0 |
+| Warning / ParticleGAN with retention 22 | 6 / 20 | 0 |
+| Warning / ParticleGAN with retention 251 | 6 / 20 | 0 |
+| Warning / Proposal mean | 6 / 20 | 0 |
+| Warning / Random search with retention 251 | 6 / 20 | 0 |
+| Reading / Local search 251 | 5 / 20 | 0 |
+| Reading / ParticleGAN 251 | 5 / 20 | 0 |
+| Warning / ParticleGAN 22 | 5 / 20 | 0 |
+| Warning / ParticleGAN 251 | 5 / 20 | 0 |
+| Warning / Random search 22 | 5 / 20 | 0 |
+| Warning / Random search with retention | 5 / 20 | 0 |
+| Warning / Random search with retention 22 | 5 / 20 | 0 |
+| Reading / Random search with retention 22 | 4 / 20 | 0 |
+| Reading / Ridge | 4 / 20 | 0 |
+| Warning / Negative mean | 4 / 20 | 0 |
+| Warning / Random search 251 | 4 / 20 | 0 |
+| Reading / Random search | 3 / 20 | 0 |
+| Reading / Random search 251 | 3 / 20 | 0 |
+| Warning / Random search | 3 / 20 | 0 |
+| Warning / Ridge | 3 / 20 | 0 |
+| Reading / Random search 22 | 2 / 20 | 0 |
+| Reading / Input mean | 0 / 20 | 0 |
+| Warning / Input mean | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
