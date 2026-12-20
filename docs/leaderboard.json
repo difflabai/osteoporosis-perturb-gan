@@ -71130,6 +71130,5358 @@
       }
     },
     {
+      "id": "2026-12-20-retest",
+      "status": "Scored",
+      "design": "Retrospective development study. Hold out entire series and chemical families. Five choices per group, 20 in total.",
+      "endpoint": "Above the fixed gene activity threshold on another plate. This does not establish a treatment effect.",
+      "source": "research/treatment/current_v17/RETEST_PLAN.md",
+      "title": "Osteoporosis · which first readings justify a retest?",
+      "results": [
+        {
+          "method": "Compressed",
+          "hits": 16,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.8,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct",
+          "hits": 16,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.8,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Solvent",
+          "hits": 16,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.8,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Example mean",
+          "hits": 16,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.8,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Fresh",
+          "hits": 16,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.8,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Fresh",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Local",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN 251",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Starting winner",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First and level",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "mebendazole (CHEMBL685)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forced ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Local",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Forced ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Fresh",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Local",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN 22",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN 251",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Starting winner",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 22",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 251",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Forced ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "mebendazole (CHEMBL685)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Local",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "mebendazole (CHEMBL685)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN 22",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "mebendazole (CHEMBL685)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN 251",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "mebendazole (CHEMBL685)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Starting winner",
+          "hits": 15,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Forced ParticleGAN",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN 22",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Equal vote",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitoxantrone (CHEMBL58)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "mirdametinib (CHEMBL507361)",
+              "hit": true
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fresh",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Example mean",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA 1",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "KU-60019 (SCELLOWTHJGVIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA event",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "paclitaxel (RCINICONZNJXQF-VAZQATRQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "trifluridine (VSQQQLOSPVPRAZ-GFCOJPQKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "aphidicolin (CHEMBL29711)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Starting winner",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Forced ParticleGAN",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Fresh",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Local",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN 22",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN 251",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Starting winner",
+          "hits": 14,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "epirubicin (AOJJSUZBOXZQNB-SQGPBGNMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "resiquimod (CHEMBL383322)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "JWE-035 (PXGLIUGVLBRUBV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Example mean",
+          "hits": 13,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.65,
+            0.65
+          ],
+          "picks": [
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA signs",
+          "hits": 13,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.65,
+            0.65
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "dinaciclib (CHEMBL2103840)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "auranofin (AUJRCFUBUPVWSZ-XTZHGVARSA-M)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "wortmannin (QDLHCMPXEPAAMD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "rg-547 (CHEMBL384304)",
+              "hit": false
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Example mean",
+          "hits": 13,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.65,
+            0.65
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Example mean",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "adapalene (CHEMBL1265)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA size",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "pimasertib (CHEMBL2107832)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "menadione (CHEMBL590)",
+              "hit": false
+            },
+            {
+              "id": "entinostat (CHEMBL27759)",
+              "hit": false
+            },
+            {
+              "id": "bortezomib (CHEMBL325041)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Fitted mixture",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mitomycin-c (NWIBSHFKIJFRCO-CPKMXBGFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dabrafenib (CHEMBL2028663)",
+              "hit": false
+            },
+            {
+              "id": "HG-14-10-04 (HRYNCLKDKCPYBF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA 0.1",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "paclitaxel (RCINICONZNJXQF-VAZQATRQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "pralatrexate (CHEMBL1201746)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-60019 (SCELLOWTHJGVIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "mirdametinib (CHEMBL507361)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA 10",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "pimasertib (CHEMBL2107832)",
+              "hit": false
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "vorinostat (CHEMBL98)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitoxantrone (CHEMBL58)",
+              "hit": false
+            },
+            {
+              "id": "entinostat (CHEMBL27759)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "rg-547 (CHEMBL384304)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA ranks",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "rociletinib (CHEMBL3545308)",
+              "hit": false
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "vorinostat (CHEMBL98)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "CNX-774 (VVLHQJDAUIPZFH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-60019 (SCELLOWTHJGVIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "wortmannin (QDLHCMPXEPAAMD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "HG-9-91-01 (YVHQGJBMHCXEPW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "AZ-628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ponatinib (CHEMBL1171837)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA quadratic",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "7-ethyl-10-hydroxycamptothecin (CHEMBL837)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "auranofin (AUJRCFUBUPVWSZ-XTZHGVARSA-M)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mitoxantrone (CHEMBL58)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "entinostat (CHEMBL27759)",
+              "hit": false
+            },
+            {
+              "id": "AZ-20 (SCGCBAAYLFTIJU-CQSZACIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "dasatinib anhydrous (CHEMBL1421)",
+              "hit": true
+            },
+            {
+              "id": "rg-547 (CHEMBL384304)",
+              "hit": false
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA cubic",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "KW-2478 (VFUXSYAXEKYYMB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "7-ethyl-10-hydroxycamptothecin (CHEMBL837)",
+              "hit": true
+            },
+            {
+              "id": "camptothecin (CHEMBL65)",
+              "hit": false
+            },
+            {
+              "id": "daunorubicin (STQGQHZAVUOBTE-JYZNYWJRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bosutinib (CHEMBL288441)",
+              "hit": true
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "auranofin (AUJRCFUBUPVWSZ-XTZHGVARSA-M)",
+              "hit": false
+            },
+            {
+              "id": "mitoxantrone (CHEMBL58)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IKK-16 (BWZJBXAPRCVCKQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "wortmannin (QDLHCMPXEPAAMD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "entinostat (CHEMBL27759)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (CHEMBL107)",
+              "hit": true
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "rg-547 (CHEMBL384304)",
+              "hit": false
+            },
+            {
+              "id": "mirdametinib (CHEMBL507361)",
+              "hit": true
+            },
+            {
+              "id": "serdemetan (JCKLHFMOFAYQHE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA neighbors",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "tirbanibulin (CHEMBL571546)",
+              "hit": true
+            },
+            {
+              "id": "midostaurin (CHEMBL608533)",
+              "hit": true
+            },
+            {
+              "id": "sepantronium (CHEMBL2110734)",
+              "hit": true
+            },
+            {
+              "id": "paclitaxel (RCINICONZNJXQF-VAZQATRQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K95985487 (MWYFHEYFOMQIDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "digoxin (LTMHDMANZUZIPE-QVYPYPLASA-N)",
+              "hit": true
+            },
+            {
+              "id": "tamsulosin (CHEMBL836)",
+              "hit": false
+            },
+            {
+              "id": "tazarotene (CHEMBL1657)",
+              "hit": false
+            },
+            {
+              "id": "doxorubicin (AOJJSUZBOXZQNB-BLSUDJMZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "auranofin (AUJRCFUBUPVWSZ-XTZHGVARSA-M)",
+              "hit": false
+            },
+            {
+              "id": "omacetaxine mepesuccinate (CHEMBL46286)",
+              "hit": true
+            },
+            {
+              "id": "methylstat (MUJOCHRZXRZONW-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "bortezomib (CHEMBL325041)",
+              "hit": false
+            },
+            {
+              "id": "menadione (CHEMBL590)",
+              "hit": false
+            },
+            {
+              "id": "tioguanine (OTDJAMXESTUWLO-UUOKFMHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM-447439 (OGNYUTNQZVRGMN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bgt-226 free base (CHEMBL3218578)",
+              "hit": false
+            },
+            {
+              "id": "osimertinib (CHEMBL3353410)",
+              "hit": false
+            },
+            {
+              "id": "aphidicolin (CHEMBL29711)",
+              "hit": false
+            },
+            {
+              "id": "ALW-II-38-3 (IYUFHBXMTTXZBE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical ridge",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "rociletinib (CHEMBL3545308)",
+              "hit": false
+            },
+            {
+              "id": "pimasertib (CHEMBL2107832)",
+              "hit": false
+            },
+            {
+              "id": "valrubicin (CHEMBL1096885)",
+              "hit": true
+            },
+            {
+              "id": "daunorubicin (STQGQHZAVUOBTE-JYZNYWJRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "paclitaxel (RCINICONZNJXQF-VAZQATRQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imatinib (CHEMBL941)",
+              "hit": false
+            },
+            {
+              "id": "masitinib (CHEMBL1908391)",
+              "hit": false
+            },
+            {
+              "id": "spergualin (CHEMBL1765508)",
+              "hit": false
+            },
+            {
+              "id": "spebrutinib (CHEMBL3301625)",
+              "hit": false
+            },
+            {
+              "id": "nilotinib (CHEMBL255863)",
+              "hit": false
+            },
+            {
+              "id": "NPK76-II-72-1 (KZLQLABUFJNPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ro-4987655 (CHEMBL1614766)",
+              "hit": false
+            },
+            {
+              "id": "copanlisib (CHEMBL3218576)",
+              "hit": false
+            },
+            {
+              "id": "bms-707035 (CHEMBL486226)",
+              "hit": false
+            },
+            {
+              "id": "lomerizine (CHEMBL29188)",
+              "hit": false
+            },
+            {
+              "id": "chelerythrine (CHEMBL13045)",
+              "hit": false
+            },
+            {
+              "id": "mirdametinib (CHEMBL507361)",
+              "hit": true
+            },
+            {
+              "id": "vinpocetine (CHEMBL71752)",
+              "hit": false
+            },
+            {
+              "id": "cobimetinib (CHEMBL2146883)",
+              "hit": false
+            },
+            {
+              "id": "SB-239063 (ZQUSFAUAYSEREK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-retest/round.json": "17153561565ea8f104ed58971e3f0038a213849004f12da8d737e6ebbfcd152f",
+        "research/rounds/2026-12-20-retest/picks.json": "b2abc9c2b0a9b5e924ecea3da53034538177902a67c9329e20e46722966cf51c",
+        "research/treatment/current_v17/RETEST_PLAN.md": "6513e0e33882d43b2541dcf63502277f58f32054de86f614159d7b0eeade1d9c",
+        "research/rounds/2026-12-20-retest/outcomes.csv": "5f930b4664c59c1a2381b77f4643ab1ba434b0f968841fa43a6d0ffefd404248"
+      }
+    },
+    {
       "id": "2026-12-20-same-assay",
       "status": "Scored",
       "design": "Internal check after the external comparison. Train with separate chemical families. Five slots per group.",
