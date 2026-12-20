@@ -94,7 +94,7 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![In 20 picks the old model got three complete passes, the new model six and the weakest test rule nine.](docs/test-components.svg)
 
-**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md) [What limited the search?](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CHOICE.md)
 
 ![Six of 20 passed after either one or four rounds. Ranking by the weakest predicted test gave nine passes.](docs/iteration.svg)
 
