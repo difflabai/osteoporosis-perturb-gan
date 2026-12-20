@@ -6,7 +6,7 @@
 
 Both rankings put **zoledronic acid** last of four. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists put **odanacatib** first. It reduced fractures but raised stroke risk. Development stopped.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md)
+We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md) · [Compare the four pairs](research/treatment/current_v17/RECOVERY.md)
 
 ![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](docs/everyday.svg)
 
@@ -94,7 +94,7 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![In 20 picks the old model got three complete passes, the new model six and the weakest test rule nine.](docs/test-components.svg)
 
-**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md) [What limited the search?](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CHOICE.md)
 
 ![Six of 20 passed after either one or four rounds. Ranking by the weakest predicted test gave nine passes.](docs/iteration.svg)
 

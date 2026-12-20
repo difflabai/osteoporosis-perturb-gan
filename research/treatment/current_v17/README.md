@@ -4,7 +4,7 @@
 
 ## Did repeating the search help?
 
-**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](ITERATION.md)
+**Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](ITERATION.md) [What limited the search?](CHOICE.md)
 
 ## Can we recognize a drug in a second lab?
 
@@ -13,6 +13,10 @@
 ## Did the picks prevent fractures?
 
 **We missed a drug that prevented fractures.** ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. [See what the trial results changed](EVERYDAY.md)
+
+## Did we pick the drug that prevented fractures twice?
+
+**We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
 
 ## Did a drug pass the blood test in all three people?
 
