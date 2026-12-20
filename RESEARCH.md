@@ -67,6 +67,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![Bone repeat RNA hits in 20 choices. First reading 16, ParticleGAN 15 and fresh mixtures 14.](docs/retest-picks.svg)
 
+**We recovered 73 results that passed the first bone screen and all three follow-ups.** Only three of ParticleGAN’s 20 picks passed the follow-ups. Two registered drug forms passed the full sequence, but exposure or harm makes both poor leads. [Check the two medicines](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RECHECK.md)
+
+![Of 20 ParticleGAN picks, 19 changed the target reading and three cleared the controls. The starting rule also got three.](docs/matched-retests.svg)
+
 **The new model caught four of 13 low readings in its first 20 picks.** A simple model caught five. Our earlier ParticleGAN search caught seven. We’d keep the earlier rule for comparison. [Compare 20 picks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](docs/paired-models.svg)
@@ -1993,6 +1997,128 @@ Low cell activity in the earlier screen. No patient outcomes. Predict two lab me
 | Input CellGemma measured ridge | 0 / 20 | 0 |
 | Input CellGemma projected ridge | 0 / 20 | 0 |
 | Input CellGemma reference ridge | 0 / 20 | 0 |
+
+### Matched laboratory retests · Active Shn3 response with both checks clear
+
+Active Shn3 response with both checks clear. Inconclusive stays unknown. Five per held group. Families are held out together. [Source](research/treatment/current_v17/RECHECK_FIT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-recheck/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Scaled AID 1006 | 7 / 20 | 0 |
+| AID 1006 | 6 / 20 | 0 |
+| Published tokenizer / Forced ParticleGAN | 6 / 20 | 0 |
+| Without networks / Forced ParticleGAN | 6 / 20 | 0 |
+| Without structures / Fresh | 6 / 20 | 0 |
+| AID 588342 | 5 / 20 | 0 |
+| Forced ParticleGAN | 5 / 20 | 0 |
+| Scaled AID 588342 | 5 / 20 | 0 |
+| Without first / Example mean | 5 / 20 | 0 |
+| Without first / ParticleGAN | 5 / 20 | 0 |
+| Without first / ParticleGAN 251 | 5 / 20 | 0 |
+| Without structures / Forced ParticleGAN | 5 / 20 | 0 |
+| Without structures / Local | 5 / 20 | 0 |
+| Without structures / ParticleGAN | 5 / 20 | 0 |
+| Without structures / ParticleGAN 22 | 5 / 20 | 0 |
+| Without structures / Starting winner | 5 / 20 | 0 |
+| Equal vote | 4 / 20 | 0 |
+| Morgan ridge | 4 / 20 | 0 |
+| Pairs / Example mean | 4 / 20 | 0 |
+| Pairs / Forced ParticleGAN | 4 / 20 | 0 |
+| ParticleGAN 22 | 4 / 20 | 0 |
+| Scaled Morgan ridge | 4 / 20 | 0 |
+| Without first / Forced ParticleGAN | 4 / 20 | 0 |
+| Without first / Fresh | 4 / 20 | 0 |
+| Without first / Local | 4 / 20 | 0 |
+| Without first / ParticleGAN 22 | 4 / 20 | 0 |
+| Without first / Starting winner | 4 / 20 | 0 |
+| Without networks / Example mean | 4 / 20 | 0 |
+| Without networks / ParticleGAN | 4 / 20 | 0 |
+| Without networks / ParticleGAN 22 | 4 / 20 | 0 |
+| Without structures / ParticleGAN 251 | 4 / 20 | 0 |
+| Example mean | 3 / 20 | 0 |
+| Morgan neighbors | 3 / 20 | 0 |
+| Pairs / Fresh | 3 / 20 | 0 |
+| Pairs / Local | 3 / 20 | 0 |
+| Pairs / ParticleGAN | 3 / 20 | 0 |
+| Pairs / ParticleGAN 22 | 3 / 20 | 0 |
+| ParticleGAN | 3 / 20 | 0 |
+| ParticleGAN 251 | 3 / 20 | 0 |
+| Published tokenizer / Example mean | 3 / 20 | 0 |
+| Published tokenizer / Fresh | 3 / 20 | 0 |
+| Published tokenizer / Local | 3 / 20 | 0 |
+| Published tokenizer / ParticleGAN | 3 / 20 | 0 |
+| Published tokenizer / Starting winner | 3 / 20 | 0 |
+| Scaled Morgan neighbors | 3 / 20 | 0 |
+| Starting winner | 3 / 20 | 0 |
+| Without networks / Fresh | 3 / 20 | 0 |
+| Without networks / Local | 3 / 20 | 0 |
+| Without networks / ParticleGAN 251 | 3 / 20 | 0 |
+| Without networks / Starting winner | 3 / 20 | 0 |
+| Without structures / Example mean | 3 / 20 | 0 |
+| ChemBERTa | 2 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Fresh | 2 / 20 | 0 |
+| Local | 2 / 20 | 0 |
+| MACCS ridge | 2 / 20 | 0 |
+| Pairs / ParticleGAN 251 | 2 / 20 | 0 |
+| Pairs / Starting winner | 2 / 20 | 0 |
+| Published ChemBERTa | 2 / 20 | 0 |
+| Published tokenizer / ParticleGAN 22 | 2 / 20 | 0 |
+| Published tokenizer / ParticleGAN 251 | 2 / 20 | 0 |
+| Scaled ChemBERTa | 2 / 20 | 0 |
+| Scaled MACCS ridge | 2 / 20 | 0 |
+| Shuffled / Forced ParticleGAN | 2 / 20 | 0 |
+| Training winner | 2 / 20 | 0 |
+| Without other screens / Forced ParticleGAN | 2 / 20 | 0 |
+| Without other screens / Local | 2 / 20 | 0 |
+| AID 1276 | 1 / 20 | 0 |
+| AID 1285 | 1 / 20 | 0 |
+| AID 1468 | 1 / 20 | 0 |
+| AID 720511 | 1 / 20 | 0 |
+| Availability | 1 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| First only / Example mean | 1 / 20 | 0 |
+| First only / Forced ParticleGAN | 1 / 20 | 0 |
+| First ridge | 1 / 20 | 0 |
+| Negative range | 1 / 20 | 0 |
+| Scaled AID 1285 | 1 / 20 | 0 |
+| Scaled AID 1468 | 1 / 20 | 0 |
+| Scaled AID 720511 | 1 / 20 | 0 |
+| Scaled Negative range | 1 / 20 | 0 |
+| Shuffled / Example mean | 1 / 20 | 0 |
+| Shuffled / Fresh | 1 / 20 | 0 |
+| Shuffled / Local | 1 / 20 | 0 |
+| Shuffled / ParticleGAN | 1 / 20 | 0 |
+| Shuffled / ParticleGAN 251 | 1 / 20 | 0 |
+| Shuffled / Starting winner | 1 / 20 | 0 |
+| Without other screens / Example mean | 1 / 20 | 0 |
+| Without other screens / Fresh | 1 / 20 | 0 |
+| Without other screens / ParticleGAN | 1 / 20 | 0 |
+| Without other screens / ParticleGAN 251 | 1 / 20 | 0 |
+| Without other screens / Starting winner | 1 / 20 | 0 |
+| ALZ networks | 0 / 20 | 0 |
+| Active fraction | 0 / 20 | 0 |
+| Agreement count | 0 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| First only / Fresh | 0 / 20 | 0 |
+| First only / Local | 0 / 20 | 0 |
+| First only / ParticleGAN | 0 / 20 | 0 |
+| First only / ParticleGAN 22 | 0 / 20 | 0 |
+| First only / ParticleGAN 251 | 0 / 20 | 0 |
+| First only / Starting winner | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Mean | 0 / 20 | 0 |
+| Minimum | 0 / 20 | 0 |
+| Original call | 0 / 20 | 0 |
+| Scaled AID 1276 | 0 / 20 | 0 |
+| Scaled ALZ networks | 0 / 20 | 0 |
+| Scaled Active fraction | 0 / 20 | 0 |
+| Scaled Deposited score | 0 / 20 | 0 |
+| Scaled Mean | 0 / 20 | 0 |
+| Scaled Minimum | 0 / 20 | 0 |
+| Shuffled / ParticleGAN 22 | 0 / 20 | 0 |
+| Without other screens / ParticleGAN 22 | 0 / 20 | 0 |
 
 ### Osteoporosis · which first readings justify a retest?
 
