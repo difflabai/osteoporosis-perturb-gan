@@ -1,6 +1,6 @@
 # What our osteoporosis search found
 
-**No. The growth tests disagreed.** **Azacitidine** looked promising once. Two other tests found much less cell growth at the same drug level. We’d set it aside. We found no evidence here that it prevents fractures. [Growth comparison](../growth_panels/README.md) · [Original gene chart](../../../docs/gene-levels.svg)
+**No reliable lab lead. The growth tests disagreed.** Of **329 medicines**, 160 fell short and 168 lacked enough data. **Azacitidine** looked promising in one test, but cells grew poorly in two others. We’d set it aside. [Current lab evidence](../README.md#did-the-lab-screen-find-a-lead)
 
 [Search all 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [Original measurements and ranks](assays.csv)
 
