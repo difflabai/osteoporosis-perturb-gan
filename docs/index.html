@@ -50,7 +50,7 @@
 <p><strong>Only pralatrexate repeated the gene signal among 122 medicines.</strong> We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&amp;first=CHEMBL1201746&amp;second=CHEMBL112">Compare two medicines</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">33 more at one amount</a></p>
 <p><strong>Our broad gene score missed a known change in bone.</strong> A focused check picked it up in the same 30 samples. We need to measure both bone breakdown and bone formation. <a href="#tissue-check">See what the broad score missed</a></p>
 <p><strong>We checked 550 compounds against a separate bone study.</strong> Five were on the study’s shortlist. All 18 rankings missed them in their first ten choices. That leaves too few examples to tell which method works better. <a href="#formation-library">What the bone screen could tell us</a></p>
-<p><strong>We checked 183 more compounds. None repeated the gene change at both amounts.</strong> The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#batches">Compare the tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md">Which compounds counted?</a></p>
+<p><strong>The model missed two warnings for cells that build bone.</strong> The first ten choices missed both. ParticleGAN and a simple average gave CellGemma different inputs but led to the same first five choices. The two warnings ranked 30th and 32nd of 37. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -123,7 +123,8 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>67.9%</td><td>59.4%</td></tr><tr><th scope="row">Other cells</th><td>51.7%</td><td>52.2%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>55.1%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>53.4%</td><td>55.3%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>55.3%</td><td>54.2%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>In the earlier test, we found better matches for 2,633 pairs of medicines.</strong> Restoring missing tests gave a typical pair 18 comparable drug families, up from six. ParticleGAN picked the stronger gene response 54% and 53% of the time. Simple regression got 55%. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#matching">Compare the models</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo">Compare any pair</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo">Which missing results matter?</a></p>
+    </figure><p><strong>We checked 183 more compounds. None repeated the gene change at both amounts.</strong> The lab agreed on the order just 52% of the time. Two ParticleGAN runs picked the stronger response 51% and 48% of the time. Guessing averages 50%. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#batches">Compare the tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md">Which compounds counted?</a></p>
+<p><strong>In the earlier test, we found better matches for 2,633 pairs of medicines.</strong> Restoring missing tests gave a typical pair 18 comparable drug families, up from six. ParticleGAN picked the stronger gene response 54% and 53% of the time. Simple regression got 55%. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#matching">Compare the models</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo">Compare any pair</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo">Which missing results matter?</a></p>
 <p><strong>The earlier training set had too few positive examples.</strong> Only two compounds passed the repeat gene test in the first stage of training. Both had growth warnings. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md">What we could learn</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals">Earlier search</a></p>
 <p><strong>We fixed how the model learns from two groups.</strong> It now learns much of the change as bone cells mature. A simple average still predicted new donors better. We need to measure bone breakdown and formation directly. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">Check ParticleGAN 0.19.0</a></p>
 <p><strong>Could more gene results settle the earlier ParticleGAN comparison?</strong> No. Both runs picked nine of the same ten drugs as a simple average. A hit for any shared drug helps both lists equally. Each run could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with eight tests if we keep earlier misses, or 13 if we recheck single misses. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&amp;disease=osteo">Four shared tests from the two earlier searches</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#osteo">Check the possible outcomes</a></p>
@@ -7017,6 +7018,176 @@
 <tr>
 <td>Without CellGemma 251 · previous</td>
 <td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--changing-what-cellgemma-sees" class="level3">
+<h3>Osteoporosis · changing what CellGemma sees</h3>
+<p>Warning for low formation marker on day 14. A replay on the original compounds, holding out related drugs. This compares laboratory rankings only. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-19-cell-context/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>breakdown_all</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>breakdown_best</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma prefix</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + RNA</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with measured cells</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Coverage</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Denosumab</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Disease reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reversal + New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reversal + New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reversal + New CellGemma · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>formation_all</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>formation_best</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>formation_measured</td>
+<td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
