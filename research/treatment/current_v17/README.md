@@ -1,4 +1,8 @@
-# Can a new osteoclast model recover the resorption controls?
+# Which measurements help flag low cell activity?
+
+**[The original cell profile with CellGemma caught six warnings in 20 checks.](REPEATS.md)** Including all four profiles caught about five. These are averages over 12 ways of grouping the same 79 compounds. [See the first split](WARNINGS.md).
+
+## Can a new osteoclast model recover the resorption controls?
 
 [Run the current model](RELEASE.md#run-the-current-training-comparison) · [What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 

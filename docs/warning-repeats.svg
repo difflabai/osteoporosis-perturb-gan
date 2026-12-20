@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 586" role="img" aria-labelledby="title desc">
+<title id="title">Which cell information helps flag low activity?</title>
+<desc id="desc">Fraction of pairs with the warning ranked first. The same 79 compounds were regrouped twelve times. Whiskers are 95% family intervals. Warnings found are averages of twenty choices per split.</desc>
+<rect width="678" height="586" rx="18" fill="#f6f9f8"/>
+<g font-family="Arial, sans-serif">
+<text x="21" y="39" font-size="30" font-weight="700" text-anchor="start" fill="#122f40">Which drug raised a warning?</text>
+<text x="21" y="74" font-size="22" font-weight="400" text-anchor="start" fill="#435b67">We changed the inputs to the same ParticleGAN search.</text>
+<text x="21" y="121" font-size="20" font-weight="600" text-anchor="start" fill="#435b67">Input</text>
+<text x="393" y="121" font-size="20" font-weight="600" text-anchor="middle" fill="#435b67">Correct order</text>
+<text x="655" y="121" font-size="20" font-weight="600" text-anchor="end" fill="#435b67">Found</text>
+<path d="M22.0 136 L655.0 136" fill="none" stroke="#c9d7d9" stroke-width="2" stroke-linecap="round"/>
+<path d="M268.0 143 L268.0 423" fill="none" stroke="#c9d7d9" stroke-width="2" stroke-linecap="round"/>
+<text x="268.0" y="452" font-size="20" font-weight="500" text-anchor="middle" fill="#435b67">20%</text>
+<path d="M379.0 143 L379.0 423" fill="none" stroke="#758996" stroke-width="2" stroke-linecap="round"/>
+<text x="379.0" y="452" font-size="20" font-weight="500" text-anchor="middle" fill="#435b67">50%</text>
+<path d="M490.0 143 L490.0 423" fill="none" stroke="#c9d7d9" stroke-width="2" stroke-linecap="round"/>
+<text x="490.0" y="452" font-size="20" font-weight="500" text-anchor="middle" fill="#435b67">80%</text>
+<text x="21" y="175" font-size="21" font-weight="700" text-anchor="start" fill="#122f40">Original cell profile</text>
+<path d="M412.2 167 L487.2 167" fill="none" stroke="#006b66" stroke-width="5" stroke-linecap="round"/>
+<circle cx="453.2" cy="167" r="9" fill="#006b66" stroke="#fff" stroke-width="2"/>
+<text x="566" y="175" font-size="23" font-weight="700" text-anchor="end" fill="#006b66">70%</text>
+<text x="655" y="175" font-size="23" font-weight="500" text-anchor="end" fill="#122f40">6.1</text>
+<text x="21" y="231" font-size="21" font-weight="700" text-anchor="start" fill="#122f40">All four profiles</text>
+<path d="M390.5 223 L482.5 223" fill="none" stroke="#006b66" stroke-width="5" stroke-linecap="round"/>
+<circle cx="441.1" cy="223" r="9" fill="#006b66" stroke="#fff" stroke-width="2"/>
+<text x="566" y="231" font-size="23" font-weight="700" text-anchor="end" fill="#006b66">67%</text>
+<text x="655" y="231" font-size="23" font-weight="500" text-anchor="end" fill="#122f40">5.2</text>
+<text x="21" y="287" font-size="21" font-weight="400" text-anchor="start" fill="#122f40">No generated profile</text>
+<path d="M385.3 279 L464.0 279" fill="none" stroke="#1f506d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="426.7" cy="279" r="9" fill="#1f506d" stroke="#fff" stroke-width="2"/>
+<text x="566" y="287" font-size="23" font-weight="700" text-anchor="end" fill="#1f506d">63%</text>
+<text x="655" y="287" font-size="23" font-weight="500" text-anchor="end" fill="#122f40">4.8</text>
+<text x="21" y="343" font-size="21" font-weight="400" text-anchor="start" fill="#122f40">Drug text instead</text>
+<path d="M335.4 335 L413.8 335" fill="none" stroke="#1f506d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="375.9" cy="335" r="9" fill="#1f506d" stroke="#fff" stroke-width="2"/>
+<text x="566" y="343" font-size="23" font-weight="700" text-anchor="end" fill="#1f506d">49%</text>
+<text x="655" y="343" font-size="23" font-weight="500" text-anchor="end" fill="#122f40">2.8</text>
+<text x="21" y="399" font-size="21" font-weight="400" text-anchor="start" fill="#122f40">No CellGemma</text>
+<path d="M331.1 391 L396.1 391" fill="none" stroke="#1f506d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="365.1" cy="391" r="9" fill="#1f506d" stroke="#fff" stroke-width="2"/>
+<text x="566" y="399" font-size="23" font-weight="700" text-anchor="end" fill="#1f506d">46%</text>
+<text x="655" y="399" font-size="23" font-weight="500" text-anchor="end" fill="#122f40">3.3</text>
+<path d="M22.0 470 L655.0 470" fill="none" stroke="#c9d7d9" stroke-width="2" stroke-linecap="round"/>
+<text x="21" y="505" font-size="21" font-weight="500" text-anchor="start" fill="#122f40">Found = warnings caught in 20 checks, averaged over</text>
+<text x="21" y="534" font-size="21" font-weight="500" text-anchor="start" fill="#122f40">12 ways of grouping the same 79 compounds.</text>
+<text x="21" y="566" font-size="21" font-weight="400" text-anchor="start" fill="#435b67">Lines show 95% intervals. Chance ordering is 50%.</text>
+</g>
+</svg>
