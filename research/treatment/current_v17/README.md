@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
 
+## Can we catch later drops in bone cell activity?
+
+**The first reading caught six of ten warnings by day 14. ParticleGAN caught three.** Eight warnings appeared only later. Keep the later check, even when a marker of bone formation looks good. [See which compounds changed by day 14](FIRST.md)
+
 ## Which bone signals would we check again?
 
 **The first reading found 16 repeat signals in 20 picks. ParticleGAN found 15.** Thirteen of those 15 came with low growth in another test. Faster screening would still leave us with that problem. [See where the 733 compounds fell short](RETEST.md)

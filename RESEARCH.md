@@ -71,6 +71,10 @@ We gave 33 methods the same 158 medicines. Each picked ten. We compared the firs
 
 ![In 20 checks the paired model caught four low readings, the starting model five and direct training four.](docs/paired-models.svg)
 
+**The first reading caught six of ten warnings by day 14. ParticleGAN caught three.** Eight warnings appeared only later. Keep the later check, even when a marker of bone formation looks good. [See which compounds changed by day 14](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
+
+![In 20 checks, the first reading found six later warnings, ParticleGAN three and the model without the first reading one.](docs/first-reading.svg)
+
 **Earlier medicine list. Only pralatrexate repeated the gene signal among 122 medicines.** We checked 1,260 combinations of medicine and amounts. All three that passed were pralatrexate, and all three raised growth warnings. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=osteo&first=CHEMBL1201746&second=CHEMBL112) · [33 more at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma)
 
 **Can we recognize a drop in bone cell activity?** ParticleGAN found one warning in 20 when it trained on a different test and seven when we matched the test. A simpler RNA model got 16. All three need a check in a fresh lab. [See the evidence](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md)
@@ -1753,6 +1757,72 @@ A hit identifies a low MTS metabolic reading at either time. It is a laboratory 
 | Reading / Random search 22 | 2 / 20 | 0 |
 | Reading / Input mean | 0 / 20 | 0 |
 | Warning / Input mean | 0 / 20 | 0 |
+
+### Osteoporosis · low activity at day 14
+
+Osteoporosis · low activity at day 14 in a historical screen. Laboratory measurements only. Earlier measurement given to the method. Keep related drugs in the same held group. Five choices per group. [Source](research/treatment/current_v17/FIRST_PLAN.md) · [Registered lists](research/rounds/2026-12-20-first/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| First regression | 6 / 20 | 0 |
+| First score | 6 / 20 | 0 |
+| First only / Example mean | 5 / 20 | 0 |
+| First detail A | 4 / 20 | 0 |
+| First detail B | 4 / 20 | 0 |
+| First only / Forced ParticleGAN | 4 / 20 | 0 |
+| First only / Fresh | 4 / 20 | 0 |
+| First only / Local | 4 / 20 | 0 |
+| First only / ParticleGAN | 4 / 20 | 0 |
+| First only / ParticleGAN 22 | 4 / 20 | 0 |
+| First only / ParticleGAN 251 | 4 / 20 | 0 |
+| First only / Starting winner | 4 / 20 | 0 |
+| Similar first values | 4 / 20 | 0 |
+| Without CellGemma / Example mean | 4 / 20 | 0 |
+| Without CellGemma / ParticleGAN 22 | 4 / 20 | 0 |
+| Count at 10 | 3 / 20 | 0 |
+| Count at 3.33 | 3 / 20 | 0 |
+| Equal vote | 3 / 20 | 0 |
+| Example mean | 3 / 20 | 0 |
+| Local | 3 / 20 | 0 |
+| ParticleGAN | 3 / 20 | 0 |
+| RNA ridge | 3 / 20 | 0 |
+| Similar first hits | 3 / 20 | 0 |
+| Without CellGemma / Fresh | 3 / 20 | 0 |
+| Without CellGemma / Local | 3 / 20 | 0 |
+| Without CellGemma / ParticleGAN | 3 / 20 | 0 |
+| Without CellGemma / ParticleGAN 251 | 3 / 20 | 0 |
+| Without generated / Example mean | 3 / 20 | 0 |
+| Without generated / Fresh | 3 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 3 / 20 | 0 |
+| Without generated / Starting winner | 3 / 20 | 0 |
+| Chemistry neighbors | 2 / 20 | 0 |
+| Forced ParticleGAN | 2 / 20 | 0 |
+| Fresh | 2 / 20 | 0 |
+| Full regression | 2 / 20 | 0 |
+| Image ridge | 2 / 20 | 0 |
+| ParticleGAN 22 | 2 / 20 | 0 |
+| ParticleGAN 251 | 2 / 20 | 0 |
+| Ridge | 2 / 20 | 0 |
+| Starting winner | 2 / 20 | 0 |
+| Without CellGemma / Forced ParticleGAN | 2 / 20 | 0 |
+| Without CellGemma / Starting winner | 2 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 2 / 20 | 0 |
+| Without generated / Local | 2 / 20 | 0 |
+| Without generated / ParticleGAN | 2 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 2 / 20 | 0 |
+| CellGemma generated ridge | 1 / 20 | 0 |
+| CellGemma measured ridge | 1 / 20 | 0 |
+| CellGemma projected ridge | 1 / 20 | 0 |
+| CellGemma reference ridge | 1 / 20 | 0 |
+| Chemistry ridge | 1 / 20 | 0 |
+| Without first / Example mean | 1 / 20 | 0 |
+| Without first / Fresh | 1 / 20 | 0 |
+| Without first / Local | 1 / 20 | 0 |
+| Without first / ParticleGAN | 1 / 20 | 0 |
+| Without first / ParticleGAN 22 | 1 / 20 | 0 |
+| Without first / ParticleGAN 251 | 1 / 20 | 0 |
+| Without first / Starting winner | 1 / 20 | 0 |
+| Without first / Forced ParticleGAN | 0 / 20 | 0 |
 
 ### Additional placebo comparisons · CellGemma and molecule
 
