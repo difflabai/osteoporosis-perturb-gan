@@ -46,11 +46,10 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
+      <p><strong>We missed a drug that prevented fractures.</strong> ParticleGAN and the measured tissue model both put zoledronic acid last of four. It reduced new spine fractures in a trial in men. Both lists picked odanacatib, which raised stroke risk. Vitamin K1 still needs a clear repeat. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">See what the trial results changed</a></p>
+<p><img src="everyday.svg" alt="The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures." /></p>
+<p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
 <p><strong>We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.</strong> Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See why we’d set it aside</a></p>
-<p><strong>We spotted a warning in 16 of our first 20 picks.</strong> Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md">Compare the results on 1,139 compounds</a></p>
-<p><strong>A dose choice changed the answer in one bone trial.</strong> ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">Compare density with fracture results</a></p>
-<p><strong>Predicting bone formation was harder.</strong> In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -124,6 +123,9 @@
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
     </figure><p><strong>We found repeat signals, then checked cell growth.</strong> In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
+<p><strong>We spotted a warning in 16 of our first 20 picks.</strong> Using RNA, we picked compounds that lowered a bone cell activity reading. ParticleGAN caught seven. We’d check cell health before trusting an apparent improvement in a bone marker. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/OSTEOBLASTS.md">Compare the results on 1,139 compounds</a></p>
+<p><strong>A dose choice changed the answer in one bone trial.</strong> ParticleGAN and CellGemma picked odanacatib. The first dose missed the bone density test and three higher doses passed. A larger trial found more strokes. We would keep it off the shortlist. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">Compare density with fracture results</a></p>
+<p><strong>Predicting bone formation was harder.</strong> In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
 <p><img src="repeat-levels.svg" alt="Of 161 drugs, only pralatrexate passed the gene check at two levels. None passed growth too." /></p>
 <p><strong>The first reading found 16 repeat signals in 20 picks. ParticleGAN found 15.</strong> Thirteen of those 15 came with low growth in another test. Faster screening would still leave us with that problem. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md">See where the 733 compounds fell short</a></p>
 <p><img src="retest-picks.svg" alt="Bone repeat RNA hits in 20 choices. First reading 16, ParticleGAN 15 and fresh mixtures 14." /></p>
@@ -8542,6 +8544,181 @@
 <tr>
 <td>Warning / Input mean</td>
 <td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="new-fractures--molecule-ranking" class="level3">
+<h3>New fractures · molecule ranking</h3>
+<p>Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-20-everyday-structure/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">2 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 56815 · ParticleGAN</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 56815 · complete</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 56815 · compressed</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 56815 · measured</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · ParticleGAN</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · compressed</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · measured</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · ParticleGAN</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · compressed</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · measured</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma tissue · ParticleGAN</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue · compressed</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue · measured</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="new-fractures--target-ranking" class="level3">
+<h3>New fractures · target ranking</h3>
+<p>Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-20-everyday-target/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">2 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">2 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">1 / 2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">1 / 2</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
