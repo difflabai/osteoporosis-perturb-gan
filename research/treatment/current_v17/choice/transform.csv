@@ -1,0 +1,65 @@
+channel,fold,n,above,below,lost_distinct,raw_tied,rank_tied,substituted,raw_passes,rank_passes,raw_unknown,rank_unknown
+Joint First logistic,0,369,0,0,102,False,False,0,1,1,0,0
+Joint First forest,0,369,0,0,100,False,True,1,0,1,0,0
+Joint First boosting,0,369,0,0,98,False,False,0,1,1,0,0
+Joint Full logistic,0,369,0,0,88,False,False,0,0,0,0,0
+Joint Full forest,0,369,0,1,90,False,False,0,0,0,0,0
+Product First logistic,0,369,0,0,91,False,False,0,1,1,0,0
+Product First forest,0,369,0,2,86,False,False,0,2,2,0,0
+Product First boosting,0,369,0,0,97,False,False,0,1,1,0,0
+Product Full logistic,0,369,0,0,102,False,True,1,1,0,0,0
+Product Full forest,0,369,1,0,96,False,True,1,1,1,0,0
+Minimum First logistic,0,369,0,0,97,False,False,0,1,1,0,0
+Minimum First forest,0,369,0,0,108,False,False,0,2,2,0,0
+Minimum First boosting,0,369,0,0,78,False,False,0,2,2,0,0
+Minimum Full logistic,0,369,0,0,110,False,False,0,0,0,0,0
+Minimum Full forest,0,369,0,2,109,False,False,0,2,2,0,0
+Product consensus,0,369,0,0,84,False,False,0,1,1,0,0
+Joint First logistic,1,369,1,0,85,False,False,0,1,1,0,0
+Joint First forest,1,369,0,3,98,False,True,1,0,0,0,0
+Joint First boosting,1,369,0,0,108,False,False,0,0,0,0,0
+Joint Full logistic,1,369,1,0,112,False,False,0,0,0,0,0
+Joint Full forest,1,369,0,0,91,False,False,0,1,1,0,0
+Product First logistic,1,369,2,0,99,False,False,0,1,1,0,0
+Product First forest,1,369,1,1,104,False,False,0,1,1,0,0
+Product First boosting,1,369,0,0,96,False,False,0,1,1,0,0
+Product Full logistic,1,369,4,0,105,False,True,1,1,0,0,0
+Product Full forest,1,369,0,0,100,False,False,0,2,2,0,0
+Minimum First logistic,1,369,2,0,102,False,False,0,1,1,0,0
+Minimum First forest,1,369,1,5,91,False,True,1,2,1,0,0
+Minimum First boosting,1,369,0,0,106,False,False,0,1,1,0,0
+Minimum Full logistic,1,369,3,0,118,False,True,1,0,0,0,0
+Minimum Full forest,1,369,0,0,87,False,False,0,3,3,0,0
+Product consensus,1,369,1,0,96,False,False,0,1,1,0,0
+Joint First logistic,2,369,0,0,93,False,False,0,1,1,0,0
+Joint First forest,2,369,1,1,99,False,False,0,1,1,0,0
+Joint First boosting,2,369,1,0,100,False,False,0,1,1,0,0
+Joint Full logistic,2,369,0,0,88,False,True,1,0,0,0,0
+Joint Full forest,2,369,0,0,99,False,False,0,0,0,0,0
+Product First logistic,2,369,0,0,89,False,True,1,1,1,0,0
+Product First forest,2,369,0,3,99,False,False,0,2,2,0,0
+Product First boosting,2,369,0,0,100,False,True,0,1,1,0,0
+Product Full logistic,2,369,0,0,106,False,False,0,0,0,0,0
+Product Full forest,2,369,1,0,82,False,False,0,0,0,0,0
+Minimum First logistic,2,369,0,0,106,False,False,0,0,0,0,0
+Minimum First forest,2,369,0,0,94,False,False,0,2,2,0,0
+Minimum First boosting,2,369,0,0,107,False,True,1,2,2,0,0
+Minimum Full logistic,2,369,0,0,104,False,False,0,0,0,0,0
+Minimum Full forest,2,369,1,0,114,False,False,0,2,2,0,0
+Product consensus,2,369,0,0,104,False,False,0,1,1,0,0
+Joint First logistic,3,369,0,1,100,False,False,0,1,1,0,0
+Joint First forest,3,369,0,0,89,False,False,0,1,1,0,0
+Joint First boosting,3,369,1,0,100,False,False,0,0,0,0,0
+Joint Full logistic,3,369,0,1,114,False,False,0,0,0,0,0
+Joint Full forest,3,369,0,0,106,False,False,0,1,1,0,0
+Product First logistic,3,369,0,0,89,False,False,0,2,2,0,0
+Product First forest,3,369,0,0,88,False,False,0,0,0,0,0
+Product First boosting,3,369,0,1,83,False,True,0,0,0,0,0
+Product Full logistic,3,369,0,0,96,False,True,1,2,2,0,0
+Product Full forest,3,369,0,0,100,False,False,0,0,0,0,0
+Minimum First logistic,3,369,0,0,89,False,False,0,2,2,0,0
+Minimum First forest,3,369,0,0,95,False,False,0,0,0,0,0
+Minimum First boosting,3,369,0,0,91,False,False,0,1,1,0,0
+Minimum Full logistic,3,369,0,1,93,False,False,0,2,2,0,0
+Minimum Full forest,3,369,0,0,99,False,False,0,2,2,0,0
+Product consensus,3,369,0,0,100,False,False,0,1,1,0,0

@@ -4,6 +4,8 @@
 
 ![Six of 20 passed after either one or four rounds. Ranking by the weakest predicted test gave nine passes.](../../../docs/iteration.svg)
 
+**Why did so little change?** With only positive weights, 39 of the 100 passes could never enter a top five. Other compounds beat them on every input. [What limited the search?](CHOICE.md)
+
 ## What passed?
 
 Nineteen of 20 changed the [bone target signal](https://pubchem.ncbi.nlm.nih.gov/bioassay/624132). Among those 19, seven failed only the [cell health check](https://pubchem.ncbi.nlm.nih.gov/bioassay/624134), three failed only the [comparison test](https://pubchem.ncbi.nlm.nih.gov/bioassay/624133) and three failed both controls. The remaining six passed. Three also passed the revised first screen, none the original first screen.
