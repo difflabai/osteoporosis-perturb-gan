@@ -1,0 +1,50 @@
+{
+  "disease": "osteo",
+  "genes": 7818,
+  "plan": "8b21bf65ca14fc12a9f649fcf7abfb0be1093f7b",
+  "sources": {
+    "GPL5175.table": "b3fa52e27c6a8bc39a4aa71106602c59c1526ff552db95a544f55357f85c0135",
+    "GPL570.annot.gz": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+    "GPL96.annot.gz": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+    "GSE56814_series_matrix.txt.gz": "794c1c39bc484010f4c6baa9ea3790dfc5e4e069f9930840e7b1717e2eb50dff",
+    "GSE56815_series_matrix.txt.gz": "929ebfa44244fb51660bb99dd0afd1b81fb5b55b228ff28df38faf6adec2aede",
+    "GSE62402_series_matrix.txt.gz": "237457cdbd29ba6219947087e5154e384b9feb084c6ec7cc5d689370e5602bf0",
+    "GSE7158_series_matrix.txt.gz": "b52b44c21639726526ef8929ca9fb1fff2e73f238f24b76f2c043bab927ace1e",
+    "decoders/tahoe/mean_delta_global.json": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+    "hgnc_complete_set.txt": "806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed"
+  },
+  "studies": [
+    {
+      "arrays": 80,
+      "genes": 12405,
+      "mapped": 19813,
+      "probes": 22283,
+      "scale": "primary",
+      "series": 56815
+    },
+    {
+      "arrays": 73,
+      "genes": 14477,
+      "mapped": 14662,
+      "probes": 22011,
+      "scale": "primary",
+      "series": 56814
+    },
+    {
+      "arrays": 26,
+      "genes": 19780,
+      "mapped": 41624,
+      "probes": 54675,
+      "scale": "primary",
+      "series": 7158
+    },
+    {
+      "arrays": 10,
+      "genes": 14477,
+      "mapped": 14662,
+      "probes": 22011,
+      "scale": "primary",
+      "series": 62402
+    }
+  ]
+}
