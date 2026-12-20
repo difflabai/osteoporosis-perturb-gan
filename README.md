@@ -45,6 +45,10 @@
 
 ![The blood model ordered 86% of pairs correctly in the first study and 53% in another. Half would be expected by chance.](docs/blood-test.svg)
 
+**Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
+
+![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 48.8%, another lab 63.3%, the other two donors 70.0%.](docs/blood-drugs.svg)
+
 **Low bone cell activity often came with a second warning.** Of 17 compounds that triggered a warning in bone cells, 13 also lowered energy in neurons. In 20 picks, ParticleGAN caught five bone warnings. A simple cell count caught seven. [See which results overlap](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![In 20 picks ParticleGAN caught five bone warnings, all seen in another tissue. Cell counts at 3.33 µM found seven, including two seen only in bone cells.](docs/three-checks.svg)
