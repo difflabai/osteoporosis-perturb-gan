@@ -12,7 +12,7 @@
 
 **Removing one gene reversed the small-panel bone score.** Even 18,593 genes gave an uncertain result in 30 women. Separate checks of bone breakdown and formation picked up changes that the broad score missed. [See what changed](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md)
 
-**ParticleGAN caught about five of 13 warnings in 20 checks.** We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. [See which inputs helped](research/treatment/current_v17/REPEATS.md)
+**ParticleGAN caught seven of 13 low bone cell readings.** Small random changes to the starting rules caught seven too. These 20 checks used the original split of 79 compounds. [Compare the two searches](research/treatment/current_v17/CONTROLLERS.md)
 
 **Predicting bone formation was harder.** In a separate comparison of 37 compounds, none of the first ten showed a low formation marker. The two low readings ranked 30th and 32nd. [See where the signals ranked](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
@@ -24,6 +24,12 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 89.3% of the artificial pairs right. The starting rule got 90.9%. [See the model checks](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+
+![In 20 checks, the first ParticleGAN search caught 7 warnings, the full reading with retention 7, the best starting rule 6 and reverse average 4.](docs/controller-check.svg)
+
+**ParticleGAN caught about five of 13 warnings in 20 checks.** We regrouped the same 79 compounds 12 ways. Keeping the original cell profile in CellGemma caught six. We still need to measure how many cells survived. [See which inputs helped](research/treatment/current_v17/REPEATS.md)
 
 **Which of two drugs showed low cell activity?** With CellGemma we got the order right 67% of the time, up from 46% without it. Generating a new bone cell profile did not clearly help. A simple average of the best starting rules got 69%.
 

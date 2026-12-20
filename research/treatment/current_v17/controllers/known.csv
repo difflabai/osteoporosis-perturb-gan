@@ -1,0 +1,73 @@
+fraction,rule,pairs,correct
+0.25,Constructed / Original best,635,0.84724409448818894
+0.25,Constructed / Example mean,635,0.82519685039370083
+0.25,Constructed / ParticleGAN,635,0.80314960629921262
+0.25,Constructed / Random search,635,0.83779527559055122
+0.25,Constructed / Local search,635,0.85511811023622042
+0.25,Constructed / Ridge,635,0.92913385826771655
+0.25,Constructed / Input mean,635,0.70866141732283461
+0.25,Constructed / Negative mean,635,0.29133858267716534
+0.25,Constructed / ParticleGAN 22,635,0.77952755905511806
+0.25,Constructed / ParticleGAN with retention 22,635,0.85511811023622042
+0.25,Constructed / Random search 22,635,0.84251968503937003
+0.25,Constructed / Random search with retention 22,635,0.85984251968503933
+0.25,Constructed / Local search 22,635,0.79527559055118113
+0.25,Constructed / Local search with retention 22,635,0.85511811023622042
+0.25,Constructed / ParticleGAN 251,635,0.80787401574803153
+0.25,Constructed / ParticleGAN with retention 251,635,0.80787401574803153
+0.25,Constructed / Random search 251,635,0.79212598425196845
+0.25,Constructed / Random search with retention 251,635,0.84724409448818894
+0.25,Constructed / Local search 251,635,0.79055118110236222
+0.25,Constructed / Local search with retention 251,635,0.84724409448818894
+0.25,Constructed / ParticleGAN with retention,635,0.83779527559055122
+0.25,Constructed / Random search with retention,635,0.8582677165354331
+0.25,Constructed / Local search with retention,635,0.85354330708661419
+0.25,Constructed / Proposal mean,635,0.81574803149606301
+0.5,Constructed / Original best,635,0.91496062992125982
+0.5,Constructed / Example mean,635,0.8409448818897638
+0.5,Constructed / ParticleGAN,635,0.86771653543307081
+0.5,Constructed / Random search,635,0.86614173228346458
+0.5,Constructed / Local search,635,0.89921259842519685
+0.5,Constructed / Ridge,635,0.96377952755905516
+0.5,Constructed / Input mean,635,0.64094488188976373
+0.5,Constructed / Negative mean,635,0.35905511811023622
+0.5,Constructed / ParticleGAN 22,635,0.80787401574803153
+0.5,Constructed / ParticleGAN with retention 22,635,0.85984251968503933
+0.5,Constructed / Random search 22,635,0.85511811023622042
+0.5,Constructed / Random search with retention 22,635,0.8929133858267716
+0.5,Constructed / Local search 22,635,0.83779527559055122
+0.5,Constructed / Local search with retention 22,635,0.86299212598425201
+0.5,Constructed / ParticleGAN 251,635,0.83779527559055122
+0.5,Constructed / ParticleGAN with retention 251,635,0.91496062992125982
+0.5,Constructed / Random search 251,635,0.86456692913385824
+0.5,Constructed / Random search with retention 251,635,0.89921259842519685
+0.5,Constructed / Local search 251,635,0.82047244094488192
+0.5,Constructed / Local search with retention 251,635,0.91496062992125982
+0.5,Constructed / ParticleGAN with retention,635,0.91653543307086616
+0.5,Constructed / Random search with retention,635,0.89763779527559051
+0.5,Constructed / Local search with retention,635,0.92440944881889764
+0.5,Constructed / Proposal mean,635,0.84251968503937003
+1,Constructed / Original best,635,0.90866141732283467
+1,Constructed / Example mean,635,0.82362204724409449
+1,Constructed / ParticleGAN,635,0.8929133858267716
+1,Constructed / Random search,635,0.87716535433070864
+1,Constructed / Local search,635,0.87086614173228349
+1,Constructed / Ridge,635,0.97322834645669287
+1,Constructed / Input mean,635,0.55275590551181097
+1,Constructed / Negative mean,635,0.44724409448818897
+1,Constructed / ParticleGAN 22,635,0.85039370078740162
+1,Constructed / ParticleGAN with retention 22,635,0.90866141732283467
+1,Constructed / Random search 22,635,0.83149606299212597
+1,Constructed / Random search with retention 22,635,0.90866141732283467
+1,Constructed / Local search 22,635,0.88976377952755903
+1,Constructed / Local search with retention 22,635,0.90866141732283467
+1,Constructed / ParticleGAN 251,635,0.89921259842519685
+1,Constructed / ParticleGAN with retention 251,635,0.90866141732283467
+1,Constructed / Random search 251,635,0.86929133858267715
+1,Constructed / Random search with retention 251,635,0.90866141732283467
+1,Constructed / Local search 251,635,0.80000000000000004
+1,Constructed / Local search with retention 251,635,0.90866141732283467
+1,Constructed / ParticleGAN with retention,635,0.90866141732283467
+1,Constructed / Random search with retention,635,0.90866141732283467
+1,Constructed / Local search with retention,635,0.90866141732283467
+1,Constructed / Proposal mean,635,0.81889763779527558
