@@ -1,4 +1,8 @@
-# Did we get better at spotting low bone cell activity?
+# What did the extra bone trials change?
+
+The same drug missed at the first dose and passed at three others on bone density. Its later stroke signal keeps it off our shortlist. Only one drug here repeated a benefit on vertebral fractures. [Read the trial comparison](TRIALS.md)
+
+## Did we get better at spotting low bone cell activity?
 
 **Seven warnings in 20 checks, the same number as before.** The new ParticleGAN rule caught seven of 13. Making small random changes to the starting rules caught seven too. We can’t yet tell which method would work in another lab. [Compare all the rules](CONTROLLERS.md)
 

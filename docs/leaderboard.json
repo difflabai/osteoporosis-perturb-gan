@@ -60156,6 +60156,458 @@
         "research/treatment/current_v17/CONTROLLER_PLAN.md": "5875aa9a55ceea5df84c609de6be357ee283b4a293d12df419003efd0071d6fe",
         "research/rounds/2026-12-20-controllers/outcomes.csv": "de316ca0f1a71c1e33d5380dc2cbf575176cb66c898eddcb7748b9d7f3344cd3"
       }
+    },
+    {
+      "id": "2026-12-20-more-molecule",
+      "status": "Scored",
+      "design": "Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual.",
+      "endpoint": "Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "source": "research/treatment/current_v17/MULTI_PLAN.md",
+      "title": "Additional placebo comparisons · CellGemma and molecule",
+      "results": [
+        {
+          "method": "CellGemma change with Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma change with Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma change with ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Enrollment",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint v17",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate v17",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-more-molecule/round.json": "0a49e6973ccd4a72470123b5f824d0ca15b0f401dde3ea916dc473aacb8598e9",
+        "research/rounds/2026-12-20-more-molecule/picks.json": "1ee49087903e393dd50990884cd74ee2abce84bd5963f230102188ff6d81129f",
+        "research/treatment/current_v17/MULTI_PLAN.md": "4b3c912e5f66746cb81aa2586988500ed3a8a7e3b6363e7cb2a13247717f149a",
+        "research/rounds/2026-12-20-more-molecule/outcomes.csv": "2506b7555d97f8a9c8adb6ab16961e6199a1cfa09bd7b11f52af0938cbd3c10e"
+      }
+    },
+    {
+      "id": "2026-12-20-more-target",
+      "status": "Scored",
+      "design": "Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual.",
+      "endpoint": "Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "source": "research/treatment/current_v17/MULTI_PLAN.md",
+      "title": "Additional placebo comparisons · mapped targets",
+      "results": [
+        {
+          "method": "Enrollment",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1237023",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed change",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint v17",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107874",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN v21",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate v17",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-more-target/round.json": "198b5bbcfd9f9e6e603ea896efc3fb8ef567c68098d85099fd743e28cfa530be",
+        "research/rounds/2026-12-20-more-target/picks.json": "98ed860cddc6e4eebea28b313d5d01d94122b79e02bbc90159035b4424c38d97",
+        "research/treatment/current_v17/MULTI_PLAN.md": "4b3c912e5f66746cb81aa2586988500ed3a8a7e3b6363e7cb2a13247717f149a",
+        "research/rounds/2026-12-20-more-target/outcomes.csv": "3970fea4038a83c6ac37b8691d2c26e1284186df9cb02013f6782ad87eab8e2b"
+      }
     }
   ]
 }
