@@ -4,11 +4,11 @@
 
 ### No. We missed a drug that prevented fractures.
 
-Both rankings put **zoledronic acid** last of four. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists put **odanacatib** first. It reduced fractures but raised stroke risk. Development stopped.
+Both lists missed **zoledronic acid**. It rose from fourth to third of four drugs in our model, one place outside the top two. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists chose **odanacatib**. It reduced fractures but raised stroke risk. Development stopped.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md) · [Compare the four pairs](research/treatment/current_v17/RECOVERY.md)
+We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Vitamin K1 moved to first, but the picks stayed the same.** [Compare all 4 drugs](research/treatment/current_v17/SECOND_GENE.md) · [First test](research/treatment/current_v17/EVERYDAY.md) · [Repeat trials](research/treatment/current_v17/RECOVERY.md)
 
-![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](docs/everyday.svg)
+![Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.](docs/second-gene.svg)
 
 ### Does the vitamin K1 result hold up?
 
@@ -2660,6 +2660,98 @@ Flag more than 30% inhibition of an osteoblast cell line ATP signal. A warning n
 | CellGemma measured length | 0 / 20 | 0 |
 | CellGemma projected length | 0 / 20 | 0 |
 | Image ridge | 0 / 20 | 0 |
+
+### Second gene · New fractures · molecule ranking
+
+Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Development comparison on previously observed trials with the same labels and budget. Do not combine panels. [Source](research/treatment/current_v17/SECOND_GENE_PLAN.md) · [Registered lists](research/rounds/2026-12-20-second-daily/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Study size | 2 / 2 | 0 |
+| Alphabetical | 1 / 2 | 1 |
+| Both signs · Compressed | 1 / 2 | 1 |
+| Both signs · Measured | 1 / 2 | 1 |
+| Both signs · ParticleGAN | 1 / 2 | 1 |
+| CellGemma blood 56815 · ParticleGAN | 1 / 2 | 1 |
+| CellGemma blood 56815 · complete | 1 / 2 | 1 |
+| CellGemma blood 56815 · compressed | 1 / 2 | 1 |
+| CellGemma blood 56815 · measured | 1 / 2 | 1 |
+| CellGemma tissue and blood · ParticleGAN | 1 / 2 | 1 |
+| CellGemma tissue and blood · compressed | 1 / 2 | 1 |
+| CellGemma tissue and blood · measured | 1 / 2 | 1 |
+| CellGemma tissue difference · ParticleGAN | 1 / 2 | 0 |
+| CellGemma tissue difference · compressed | 1 / 2 | 0 |
+| CellGemma tissue difference · measured | 1 / 2 | 0 |
+| CellGemma tissue · ParticleGAN | 1 / 2 | 1 |
+| CellGemma tissue · compressed | 1 / 2 | 1 |
+| CellGemma tissue · measured | 1 / 2 | 1 |
+| Compressed target | 1 / 2 | 0 |
+| Even points · Compressed | 1 / 2 | 1 |
+| Even points · Measured | 1 / 2 | 1 |
+| Even points · ParticleGAN | 1 / 2 | 1 |
+| First gene replay · Compressed | 1 / 2 | 1 |
+| First gene replay · Measured | 1 / 2 | 1 |
+| First gene replay · ParticleGAN | 1 / 2 | 1 |
+| Measured target | 1 / 2 | 0 |
+| Negative only · Compressed | 1 / 2 | 1 |
+| Negative only · Measured | 1 / 2 | 1 |
+| Negative only · ParticleGAN | 1 / 2 | 1 |
+| Number of drugs | 1 / 2 | 0 |
+| Odd points · Measured | 1 / 2 | 1 |
+| Odd points · ParticleGAN | 1 / 2 | 1 |
+| Other indications | 1 / 2 | 0 |
+| ParticleGAN target | 1 / 2 | 0 |
+| Positive only · Compressed | 1 / 2 | 1 |
+| Positive only · Measured | 1 / 2 | 1 |
+| Positive only · ParticleGAN | 1 / 2 | 1 |
+| Reference target activity | 1 / 2 | 0 |
+| Subtract reference · Compressed | 1 / 2 | 0 |
+| Subtract reference · Measured | 1 / 2 | 0 |
+| Subtract reference · ParticleGAN | 1 / 2 | 0 |
+| Odd points · Compressed | 0 / 2 | 1 |
+
+### Second gene · Additional placebo comparisons · CellGemma and molecule
+
+Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Development comparison on previously observed trials with the same labels and budget. Do not combine panels. [Source](research/treatment/current_v17/SECOND_GENE_PLAN.md) · [Registered lists](research/rounds/2026-12-20-second-primary/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Both signs · Compressed | 0 / 1 | 0 |
+| Both signs · Measured | 0 / 1 | 0 |
+| Both signs · ParticleGAN | 0 / 1 | 0 |
+| CellGemma change with Compressed change | 0 / 1 | 0 |
+| CellGemma change with Measured change | 0 / 1 | 0 |
+| CellGemma change with ParticleGAN v21 | 0 / 1 | 0 |
+| CellGemma reversal with Compressed change | 0 / 1 | 0 |
+| CellGemma reversal with Measured change | 0 / 1 | 0 |
+| CellGemma reversal with ParticleGAN v21 | 0 / 1 | 0 |
+| Compressed change | 0 / 1 | 0 |
+| Enrollment | 0 / 1 | 0 |
+| Even points · Compressed | 0 / 1 | 0 |
+| Even points · Measured | 0 / 1 | 0 |
+| Even points · ParticleGAN | 0 / 1 | 0 |
+| First gene replay · Compressed | 0 / 1 | 0 |
+| First gene replay · Measured | 0 / 1 | 0 |
+| First gene replay · ParticleGAN | 0 / 1 | 0 |
+| Joint v17 | 0 / 1 | 0 |
+| Measured change | 0 / 1 | 0 |
+| Negative only · Compressed | 0 / 1 | 0 |
+| Negative only · Measured | 0 / 1 | 0 |
+| Negative only · ParticleGAN | 0 / 1 | 0 |
+| Number of drugs | 0 / 1 | 0 |
+| Odd points · Compressed | 0 / 1 | 0 |
+| Odd points · Measured | 0 / 1 | 0 |
+| Odd points · ParticleGAN | 0 / 1 | 0 |
+| Other indications | 0 / 1 | 0 |
+| ParticleGAN v21 | 0 / 1 | 0 |
+| Positive only · Compressed | 0 / 1 | 0 |
+| Positive only · Measured | 0 / 1 | 0 |
+| Positive only · ParticleGAN | 0 / 1 | 0 |
+| Reference abundance | 0 / 1 | 0 |
+| Separate v17 | 0 / 1 | 0 |
+| Subtract reference · Compressed | 0 / 1 | 0 |
+| Subtract reference · Measured | 0 / 1 | 0 |
+| Subtract reference · ParticleGAN | 0 / 1 | 0 |
 
 ### Osteoporosis · low activity in bone cells · three cell screens
 
