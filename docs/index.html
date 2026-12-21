@@ -127,7 +127,7 @@
 </section>
 <section id="model-test">
   <h2>Did training with ParticleGAN help?</h2>
-  <p>After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
+  <p><strong>ParticleGAN 0.19.1 reproduced all 22 current fits.</strong> For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">See the errors and repeat the training</a></p>
 
   <div class="question"><p><strong>The type of cell changed both picks.</strong> ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Which drugs could we compare?</a></p>
 </div>

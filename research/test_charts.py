@@ -507,6 +507,7 @@ class MedicineTests(unittest.TestCase):
             self.assertEqual((a[0], a[1], b[4]), (b[0], "Teriparatide", "Yes"))
             self.assertLess(float(a[3][:-1]), float(b[3][:-1]))
         self.assertIn('ParticleGAN 0.19.0', site)
+        self.assertIn('ParticleGAN 0.19.1 reproduced all 22 current fits.', site)
         self.assertIn('CellGemma', site)
         self.assertIn('odanacatib', site.lower())
         self.assertIn('No reliable lab lead. The growth tests disagreed.', site)
@@ -534,6 +535,7 @@ class MedicineTests(unittest.TestCase):
                 self.assertIn("comparators.svg", alt)
                 self.assertIn("No reliable lab lead. The growth tests disagreed.", doc)
                 self.assertIn("ParticleGAN 0.19.0", doc)
+                self.assertIn("ParticleGAN 0.19.1 reproduced all 22 current fits.", doc)
                 self.assertIn("CellGemma", doc)
                 alt = next(l for l in doc.splitlines() if l.startswith("![") and "decision.svg" in l)
                 for label, count in decision.results(
