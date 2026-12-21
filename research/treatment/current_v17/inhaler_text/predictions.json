@@ -1,0 +1,29 @@
+{
+  "digests": {
+    "breakdown": "833791b7977c18773d97781e5dd14802eaa702c4176eb23474d5e3c9653941d7",
+    "formation": "87ddc3d1df454db12d3aa1b0dfa119b01b8e294c290c3490713aaa61497e7285"
+  },
+  "env": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "sources": {
+    "INHALER_TEXT_PLAN.md": "492852807b58731b4ac288fda6ffbe350d144a57d47afe8c3a6b464d86c97b0f",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "everyday_rank.py": "7923214d82fd0e94e5bc2543eb655628202f7344c8f4338049294c27c206309c",
+    "inhaler_bone/lock.json": "f8d5862269bb2f6194a32cfbe307e6d1da9d89cac9d2ed180573030c924b4178",
+    "inhaler_bone/prediction.json": "3177057ed3174e446cb237873272959ed8630f13fe043e0cb44c1360156bf26e",
+    "inhaler_bone_infer.py": "90c72725f568ac34002ef5ca789760ba3c9a8d1ca6ea6988c709115bf3608171",
+    "inhaler_bone_rank.py": "ed0c4b1cc6d18ecd4f08544dee79a8ff7d27a44f8313c1573b1726bd480156a0",
+    "inhaler_text/panel.csv": "572eb5882c4dde6b1a8b525abcac848bffaed20a6f2eb0ddfcef44abd4e134fa",
+    "inhaler_text_infer.py": "533e6a96abfedd20ec75ef72c094ef838052bcfa35239c2210f8df44e242f4ae",
+    "notation_panel.py": "8e7f837b5714c06ad1cdd5e8a87847893c6e010541801ed092dedb6dd2a1f43f",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30",
+    "second_gene_rank.py": "795ae944ab8b4c02f3dab0f3a7b1a0ce8ff4ba25b9993b6c992a496738fcd80c"
+  },
+  "stats": "bbfebbdf6345705254a712e43364ea2f632f97609208858b65e97cb884e09336"
+}

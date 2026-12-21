@@ -1,0 +1,325 @@
+nm,label,form,method,rule,molecule,drug,key,score,rank,picked,tied,margin,matches_primary,outcome
+1000,named,main,generated_joint,ParticleGAN · Both,CHEMBL1370,budesonide,CHEMBL1370,0.00034988045773672884,1,True,False,0.0057978375974525832,True,pass
+1000,named,main,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0093761044284231248,1,True,False,0.007091725844091957,False,fail
+1000,named,main,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1370,budesonide,CHEMBL1370,0.0029841394998046254,1,True,False,0.018687401038997124,True,pass
+1000,named,main,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370,0.00047365423901334785,1,True,False,0.034114955049436173,True,pass
+1000,named,main,generated_odd,ParticleGAN · Odd samples,CHEMBL1370,budesonide,CHEMBL1370,0.00284555839354387,1,True,False,0.0076674220184445611,True,pass
+1000,named,main,generated_even,ParticleGAN · Even samples,CHEMBL1370,budesonide,CHEMBL1370,-0.002154738533382424,1,True,False,0.0037449542859299889,True,pass
+1000,named,main,generated_positive,ParticleGAN · Positive position,CHEMBL1370,budesonide,CHEMBL1370,-0.033094910331107584,1,True,False,0.0060179899416031093,True,pass
+1000,named,main,generated_negative,ParticleGAN · Negative position,CHEMBL1370,budesonide,CHEMBL1370,0.023828785947219867,1,True,False,0.003337872784683265,True,pass
+1000,named,main,generated_uncached,ParticleGAN · Original first position,CHEMBL1370,budesonide,CHEMBL1370,-0.033136522210252511,1,True,False,0.005733213722522508,True,pass
+1000,named,main,direct_joint,Measured · Both,CHEMBL1370,budesonide,CHEMBL1370,-0.010773673260777798,1,True,False,0.012622467619928929,True,pass
+1000,named,main,direct_formation,Measured · Formation,CHEMBL1370,budesonide,CHEMBL1370,0.0061015189109312534,1,True,False,8.8933464763859583e-05,True,pass
+1000,named,main,direct_breakdown,Measured · Breakdown,CHEMBL1370,budesonide,CHEMBL1370,-0.02764886543248685,1,True,False,0.025156001775094,True,pass
+1000,named,main,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370,-0.01015080748047913,1,True,False,0.036075421943065573,True,pass
+1000,named,main,direct_odd,Measured · Odd samples,CHEMBL1370,budesonide,CHEMBL1370,-0.0073189857090162225,1,True,False,0.0028752293413194536,True,pass
+1000,named,main,direct_even,Measured · Even samples,CHEMBL1370,budesonide,CHEMBL1370,-0.013884322185962996,1,True,False,0.02124411182339505,True,pass
+1000,named,main,direct_positive,Measured · Positive position,CHEMBL1370,budesonide,CHEMBL1370,-0.034361602414973678,1,True,False,0.0015084376148236586,True,pass
+1000,named,main,direct_negative,Measured · Negative position,CHEMBL1370,budesonide,CHEMBL1370,0.0046109057355776892,1,True,False,0.011667433697303527,True,pass
+1000,named,main,direct_uncached,Measured · Original first position,CHEMBL1370,budesonide,CHEMBL1370,-0.034745180167160473,1,True,False,0.0022853582945410664,True,pass
+1000,named,main,projected_joint,Compressed · Both,CHEMBL1370,budesonide,CHEMBL1370,-0.0078388446199625095,1,True,False,0.0026003949935943411,True,pass
+1000,named,main,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0055094606710125388,1,True,False,0.0014583119985190638,False,fail
+1000,named,main,projected_breakdown,Compressed · Breakdown,CHEMBL1370,budesonide,CHEMBL1370,-0.02264546190945662,1,True,False,0.0066591019857077452,True,pass
+1000,named,main,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370,-0.0076412209199523771,1,True,False,0.029210604031770761,True,pass
+1000,named,main,projected_odd,Compressed · Odd samples,CHEMBL1370,budesonide,CHEMBL1370,-0.0099676598303741464,1,True,False,0.0058497952824486154,True,pass
+1000,named,main,projected_even,Compressed · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0077176277546034929,1,True,False,0.0039802563682303912,False,fail
+1000,named,main,projected_positive,Compressed · Positive position,CHEMBL1370,budesonide,CHEMBL1370,-0.032691763229658791,1,True,False,0.0017045093279529702,True,pass
+1000,named,main,projected_negative,Compressed · Negative position,CHEMBL1370,budesonide,CHEMBL1370,0.013184322476350185,1,True,False,0.00052593501128723498,True,pass
+1000,named,main,projected_uncached,Compressed · Original first position,CHEMBL1370,budesonide,CHEMBL1370,-0.033218886789264344,1,True,False,0.0024762968033279487,True,pass
+1000,named,22R,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0061477180551893123,1,True,False,0.01145303908634963,False,fail
+1000,named,22R,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0093761044284231248,1,True,False,0.0084568216221764803,False,fail
+1000,named,22R,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.021671540538801749,1,True,False,0.012011640116209775,False,fail
+1000,named,22R,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_named,0.020081712126601328,1,True,False,0.014506897161848192,True,pass
+1000,named,22R,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.010512980411988431,1,True,False,0.0056605735225051627,False,fail
+1000,named,22R,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0015902157525475649,1,True,False,0.014770669717601211,False,fail
+1000,named,22R,generated_positive,ParticleGAN · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.027076920389504475,1,True,False,0.00068914161901430238,False,fail
+1000,named,22R,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.027166658731903132,1,True,False,0.0068439492844359559,False,fail
+1000,named,22R,generated_uncached,ParticleGAN · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.027403308487730003,1,True,False,9.875344266638969e-06,False,fail
+1000,named,22R,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0018487943591511311,1,True,False,0.0024455867403241544,False,fail
+1000,named,22R,direct_formation,Measured · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.006190452375695113,1,True,False,0.0026352473176465378,False,fail
+1000,named,22R,direct_breakdown,Measured · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0024928636573928508,1,True,False,0.0022559261630017706,False,fail
+1000,named,22R,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_named,0.0056836342615052453,1,True,False,0.020240980201081199,True,pass
+1000,named,22R,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.004443756367696769,1,True,False,0.0028751164555281192,False,fail
+1000,named,22R,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0073597896374320527,1,True,False,0.0022516345834954462,False,fail
+1000,named,22R,direct_positive,Measured · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.03285316480015002,1,True,False,0.0022848589592191978,False,fail
+1000,named,22R,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.016278339432881216,1,True,False,0.0021387002891567128,False,fail
+1000,named,22R,direct_uncached,Measured · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.032459821872619407,1,True,False,0.0032239020768536283,False,fail
+1000,named,22R,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0052384496263681683,1,True,False,0.012213117152452631,False,fail
+1000,named,22R,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0055094606710125388,1,True,False,0.0047313873954235941,False,fail
+1000,named,22R,projected_breakdown,Compressed · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.015986359923748875,1,True,False,0.016810753878711782,False,fail
+1000,named,22R,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_named,0.0078722561368034186,1,True,False,0.013697126975014963,True,pass
+1000,named,22R,projected_odd,Compressed · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0041178645479255311,1,True,False,0.0076578840446833779,False,fail
+1000,named,22R,projected_even,Compressed · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0077176277546034929,1,True,False,0.018969777139997233,False,fail
+1000,named,22R,projected_positive,Compressed · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.03098725390170582,1,True,False,0.0027503829896980206,False,fail
+1000,named,22R,projected_negative,Compressed · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.01371025748763742,1,True,False,0.012998151649011566,False,fail
+1000,named,22R,projected_uncached,Compressed · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.030742589985936396,1,True,False,0.0038432431078468422,False,fail
+1000,named,22S,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0061477180551893123,1,True,False,0.01145303908634963,False,fail
+1000,named,22S,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0093761044284231248,1,True,False,0.0061307748577940305,False,fail
+1000,named,22S,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.021671540538801749,1,True,False,0.012011640116209775,False,fail
+1000,named,22S,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_named,0.022592221858898531,1,True,False,0.011996387429550989,True,pass
+1000,named,22S,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.010512980411988431,1,True,False,0.0076149656196528789,False,fail
+1000,named,22S,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0015902157525475649,1,True,False,0.014770669717601211,False,fail
+1000,named,22S,generated_positive,ParticleGAN · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.027076920389504475,1,True,False,0.00068914161901430238,False,fail
+1000,named,22S,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.027166658731903132,1,True,False,0.0090730009384895616,False,fail
+1000,named,22S,generated_uncached,ParticleGAN · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.027403308487730003,1,True,False,9.875344266638969e-06,False,fail
+1000,named,22S,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0018487943591511311,1,True,False,0.0063497848185179503,False,fail
+1000,named,22S,direct_formation,Measured · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.006190452375695113,1,True,False,0.0034508407454568804,False,fail
+1000,named,22S,direct_breakdown,Measured · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0024928636573928508,1,True,False,0.0082120940220978024,False,fail
+1000,named,22S,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_named,0.010799761210591497,1,True,False,0.015124853251994946,True,pass
+1000,named,22S,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.004443756367696769,1,True,False,0.00982274769173919,False,fail
+1000,named,22S,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0073597896374320527,1,True,False,0.0029545422692385795,False,fail
+1000,named,22S,direct_positive,Measured · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.03285316480015002,1,True,False,0.0022848589592191978,False,fail
+1000,named,22S,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.016278339432881216,1,True,False,0.0056152982053359092,False,fail
+1000,named,22S,direct_uncached,Measured · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.032459821872619407,1,True,False,0.0032239020768536283,False,fail
+1000,named,22S,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0052384496263681683,1,True,False,0.0094636355878194457,False,fail
+1000,named,22S,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.0055094606710125388,1,True,False,0.0071663004755111353,False,fail
+1000,named,22S,projected_breakdown,Compressed · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.015986359923748875,1,True,False,0.011760970700127755,False,fail
+1000,named,22S,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_named,0.00721247301741537,1,True,False,0.014356910094403012,True,pass
+1000,named,22S,projected_odd,Compressed · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0041178645479255311,1,True,False,0.0061291198228769469,False,fail
+1000,named,22S,projected_even,Compressed · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676,-0.0077176277546034929,1,True,False,0.015199925554991865,False,fail
+1000,named,22S,projected_positive,Compressed · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.03098725390170582,1,True,False,0.0027503829896980206,False,fail
+1000,named,22S,projected_negative,Compressed · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676,0.01371025748763742,1,True,False,0.0076827802576407908,False,fail
+1000,named,22S,projected_uncached,Compressed · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473,-0.030742589985936396,1,True,False,0.0038432431078468422,False,fail
+1000,neutral,main,generated_joint,ParticleGAN · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0066658903062022466,1,True,False,0.0038051704239896794,True,pass
+1000,neutral,main,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.014856069241768185,1,True,False,0.011615107577977655,False,fail
+1000,neutral,main,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.010090818948613963,1,True,False,0.019225448425957012,True,pass
+1000,neutral,main,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0033138725017490709,1,True,False,0.03003371375537079,True,pass
+1000,neutral,main,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0067579129252743689,1,True,False,0.0027940869755058596,False,fail
+1000,neutral,main,generated_even,ParticleGAN · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0093439648667395549,1,True,False,0.01077677315008225,True,pass
+1000,neutral,main,generated_positive,ParticleGAN · Positive position,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.032678360862875136,1,True,False,0.00071194612425708875,True,pass
+1000,neutral,main,generated_negative,ParticleGAN · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,0.014547578347309097,1,True,False,0.0043967671818455692,True,pass
+1000,neutral,main,generated_uncached,ParticleGAN · Original first position,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.033045022785668482,1,True,False,0.0001437974728621047,True,pass
+1000,neutral,main,direct_joint,Measured · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0085716331580123848,1,True,False,0.0027606471054607909,True,pass
+1000,neutral,main,direct_formation,Measured · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0032583814661657313,1,True,False,0.0081970022864937559,False,fail
+1000,neutral,main,direct_breakdown,Measured · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.022081887136352795,1,True,False,0.0078497681404811268,True,pass
+1000,neutral,main,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0058595515527008236,1,True,False,0.024721948279020817,True,pass
+1000,neutral,main,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0076509150299532884,1,True,False,0.00010292078228211609,False,fail
+1000,neutral,main,direct_even,Measured · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.0092987291105751969,1,True,False,0.0036441252914258798,True,pass
+1000,neutral,main,direct_positive,Measured · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036885705578548443,1,True,False,0.0029312284871880409,False,fail
+1000,neutral,main,direct_negative,Measured · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,0.0081855140084966752,1,True,False,0.0018878887861541929,True,pass
+1000,neutral,main,direct_uncached,Measured · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036621076879773076,1,True,False,0.0020264599243291839,False,fail
+1000,neutral,main,projected_joint,Compressed · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.016581065339052681,1,True,False,0.016729189405431489,True,pass
+1000,neutral,main,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0046995796096745319,1,True,False,0.010137170831007302,False,fail
+1000,neutral,main,projected_breakdown,Compressed · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.038599721899438132,1,True,False,0.035913427557915684,True,pass
+1000,neutral,main,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.012836035922371257,1,True,False,0.037460300400044597,True,pass
+1000,neutral,main,projected_odd,Compressed · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.016026039191952633,1,True,False,0.0082816919013248506,True,pass
+1000,neutral,main,projected_even,Compressed · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,-0.016107391373667151,1,True,False,0.024139183211622221,True,pass
+1000,neutral,main,projected_positive,Compressed · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034434293219302699,1,True,False,0.0020195741079002197,False,fail
+1000,neutral,main,projected_negative,Compressed · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1000_neutral,0.003140494248730231,1,True,False,0.018883671787894008,True,pass
+1000,neutral,main,projected_uncached,Compressed · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034330146640789677,1,True,False,0.0010548877288194397,False,fail
+1000,neutral,22R,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0028607198822125672,1,True,False,0.0075021527909929732,False,fail
+1000,neutral,22R,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.014856069241768185,1,True,False,0.010936378713779624,False,fail
+1000,neutral,22R,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.0091346294773430505,1,True,False,0.0015118477767494202,False,fail
+1000,neutral,22R,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_neutral,0.010695246908473479,1,True,False,0.016024594345148239,True,pass
+1000,neutral,22R,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0067579129252743689,1,True,False,0.010150420536014945,False,fail
+1000,neutral,22R,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.0014328082833426955,1,True,False,0.0045104903635526713,False,fail
+1000,neutral,22R,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.031966414738618047,1,True,False,0.0032593786485359197,False,fail
+1000,neutral,22R,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.018944345529154666,1,True,False,0.0060239835246221028,False,fail
+1000,neutral,22R,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.032901225312806377,1,True,False,0.0039945331369212571,False,fail
+1000,neutral,22R,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0058109860525515939,1,True,False,0.0056533340180908087,False,fail
+1000,neutral,22R,direct_formation,Measured · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0032583814661657313,1,True,False,0.0094107570860373531,False,fail
+1000,neutral,22R,direct_breakdown,Measured · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.014232118995871668,1,True,False,0.0058685283569342109,False,fail
+1000,neutral,22R,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_neutral,0.0037687567360795053,1,True,False,0.015093639990240489,True,pass
+1000,neutral,22R,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0076509150299532884,1,True,False,0.00070467364873483349,False,fail
+1000,neutral,22R,direct_even,Measured · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.0056546038191493172,1,True,False,0.001468511272701852,False,fail
+1000,neutral,22R,direct_positive,Measured · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036885705578548443,1,True,False,0.0034572281185123663,False,fail
+1000,neutral,22R,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.010073402794650868,1,True,False,0.0044100817607893531,False,fail
+1000,neutral,22R,direct_uncached,Measured · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036621076879773076,1,True,False,0.0043884149523614746,False,fail
+1000,neutral,22R,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.00014812406637880818,1,True,False,0.0026023417451902248,False,fail
+1000,neutral,22R,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0046995796096745319,1,True,False,0.012880210350016737,False,fail
+1000,neutral,22R,projected_breakdown,Compressed · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.002686294341522448,1,True,False,6.5952243183090183e-06,False,fail
+1000,neutral,22R,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1000_neutral,0.0068621814303769877,1,True,False,0.017762083047296352,True,pass
+1000,neutral,22R,projected_odd,Compressed · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0077443472906277826,1,True,False,0.0028773534709317476,False,fail
+1000,neutral,22R,projected_even,Compressed · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,0.0080317918379550681,1,True,False,0.0024787039984148496,False,fail
+1000,neutral,22R,projected_positive,Compressed · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034434293219302699,1,True,False,0.0023306172678892456,False,fail
+1000,neutral,22R,projected_negative,Compressed · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.02202416603662424,1,True,False,0.0022982661294751391,False,fail
+1000,neutral,22R,projected_uncached,Compressed · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034330146640789677,1,True,False,0.0034120521614774968,False,fail
+1000,neutral,22S,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0028607198822125672,1,True,False,0.01339407948223912,False,fail
+1000,neutral,22S,generated_formation,ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.014856069241768185,1,True,False,0.010483928336969414,False,fail
+1000,neutral,22S,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.0091346294773430505,1,True,False,0.0015118477767494202,False,fail
+1000,neutral,22S,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_neutral,0.013551787613277747,1,True,False,0.013168053640343971,True,pass
+1000,neutral,22S,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0067579129252743689,1,True,False,0.013741989463666303,False,fail
+1000,neutral,22S,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.0014328082833426955,1,True,False,0.0039688370704373654,False,fail
+1000,neutral,22S,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.031966414738618047,1,True,False,0.0032593786485359197,False,fail
+1000,neutral,22S,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.018944345529154666,1,True,False,0.011387477730067534,False,fail
+1000,neutral,22S,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.032901225312806377,1,True,False,0.0039945331369212571,False,fail
+1000,neutral,22S,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0058109860525515939,1,True,False,0.0063525148384430763,False,fail
+1000,neutral,22S,direct_formation,Measured · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0032583814661657313,1,True,False,0.012582865746539516,False,fail
+1000,neutral,22S,direct_breakdown,Measured · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.014232118995871668,1,True,False,0.0058685283569342109,False,fail
+1000,neutral,22S,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_neutral,0.0071460554046007419,1,True,False,0.011716341321719252,True,pass
+1000,neutral,22S,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0076509150299532884,1,True,False,0.013765046574523061,False,fail
+1000,neutral,22S,direct_even,Measured · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.0056546038191493172,1,True,False,0.001468511272701852,False,fail
+1000,neutral,22S,direct_positive,Measured · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036885705578548443,1,True,False,0.0034572281185123663,False,fail
+1000,neutral,22S,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.010073402794650868,1,True,False,0.011943752798837925,False,fail
+1000,neutral,22S,direct_uncached,Measured · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.036621076879773076,1,True,False,0.0043884149523614746,False,fail
+1000,neutral,22S,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.00014812406637880818,1,True,False,0.0059413251244751913,False,fail
+1000,neutral,22S,projected_formation,Compressed · Formation,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0046995796096745319,1,True,False,0.013890022555737919,False,fail
+1000,neutral,22S,projected_breakdown,Compressed · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.002686294341522448,1,True,False,0.0076821220839545963,False,fail
+1000,neutral,22S,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1000_neutral,0.011742929333250465,1,True,False,0.012881335144422877,True,pass
+1000,neutral,22S,projected_odd,Compressed · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,-0.0077443472906277826,1,True,False,0.011484199098639094,False,fail
+1000,neutral,22S,projected_even,Compressed · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,0.0080317918379550681,1,True,False,0.0028680787851997434,False,fail
+1000,neutral,22S,projected_positive,Compressed · Positive position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034434293219302699,1,True,False,0.0023306172678892456,False,fail
+1000,neutral,22S,projected_negative,Compressed · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1000_neutral,0.02202416603662424,1,True,False,0.0080425062112936367,False,fail
+1000,neutral,22S,projected_uncached,Compressed · Original first position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1000_neutral,-0.034330146640789677,1,True,False,0.0034120521614774968,False,fail
+1,named,main,generated_joint,ParticleGAN · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0038786704133170835,1,True,False,0.0071354911174341638,True,pass
+1,named,main,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.013834287014604667,1,True,False,0.0092467559554714786,False,fail
+1,named,main,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0073091605269614409,1,True,False,0.018410332994328791,True,pass
+1,named,main,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.001352518000741328,1,True,False,0.033676390486795112,True,pass
+1,named,main,generated_odd,ParticleGAN · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0059109572334216948,1,True,False,0.0092493750202324657,True,pass
+1,named,main,generated_even,ParticleGAN · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0016081092800665432,1,True,False,0.0047091841185286781,True,pass
+1,named,main,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.019555880329422317,1,True,False,0.00036871206989957245,False,fail
+1,named,main,generated_negative,ParticleGAN · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,0.010561017906276711,1,True,False,0.0014539159415071085,True,pass
+1,named,main,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020919800681824204,1,True,False,0.00134265349813378,False,fail
+1,named,main,direct_joint,Measured · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.015445083471205458,1,True,False,0.015133539796593404,True,pass
+1,named,main,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0076346466236193065,1,True,False,0.01048167818617517,False,fail
+1,named,main,direct_breakdown,Measured · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.038117991627230001,1,True,False,0.035932834676301741,True,pass
+1,named,main,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.010289865733231724,1,True,False,0.038188721460121672,True,pass
+1,named,main,direct_odd,Measured · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.018508881183801972,1,True,False,0.014146758551277654,True,pass
+1,named,main,direct_even,Measured · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.012416004671224137,1,True,False,0.011632362704088883,True,pass
+1,named,main,direct_positive,Measured · Positive position,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.023150655435534021,1,True,False,0.0034472207478982685,True,pass
+1,named,main,direct_negative,Measured · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0035372838600391094,1,True,False,0.011846140336379925,True,pass
+1,named,main,direct_uncached,Measured · Original first position,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.023382436932521615,1,True,False,0.002719105598291225,True,pass
+1,named,main,projected_joint,Compressed · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.013762783540002309,1,True,False,0.0078747476042382251,True,pass
+1,named,main,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0081990274777415419,1,True,False,0.010665365903886344,False,fail
+1,named,main,projected_breakdown,Compressed · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.035318886585508656,1,True,False,0.031741842191722033,True,pass
+1,named,main,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.0090538573725070653,1,True,False,0.034601188677612978,True,pass
+1,named,main,projected_odd,Compressed · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.014018593676207227,1,True,False,0.00017645537011603228,True,pass
+1,named,main,projected_even,Compressed · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.010711898524439878,1,True,False,0.011900231256269395,True,pass
+1,named,main,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020758477078997709,1,True,False,0.0013520285326356699,False,fail
+1,named,main,projected_negative,Compressed · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_named,-0.00030416498851116268,1,True,False,0.0045952994226123008,True,pass
+1,named,main,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.021668552316909159,1,True,False,0.0013456695473259978,False,fail
+1,named,22R,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0032568207041170803,1,True,False,0.0069808194903626291,False,fail
+1,named,22R,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.013834287014604667,1,True,False,0.0092467559554714786,False,fail
+1,named,22R,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.011101172467367349,1,True,False,0.0071327356382641163,False,fail
+1,named,22R,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_named,0.015089734075377097,1,True,False,0.017234138410676687,True,pass
+1,named,22R,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0033384177868107704,1,True,False,0.0018053302614685998,False,fail
+1,named,22R,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0031010748384621349,1,True,False,0.0083064594988838548,False,fail
+1,named,22R,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.019555880329422317,1,True,False,0.0067938597129183018,False,fail
+1,named,22R,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.012014933847783819,1,True,False,0.0023569108892784081,False,fail
+1,named,22R,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020919800681824204,1,True,False,0.011482258946479596,False,fail
+1,named,22R,direct_joint,Measured · Both,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.00031154367461205508,1,True,False,0.00064248098042585526,False,fail
+1,named,22R,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0076346466236193065,1,True,False,0.01048167818617517,False,fail
+1,named,22R,direct_breakdown,Measured · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.0021851569509282625,1,True,False,0.00066691770662848896,False,fail
+1,named,22R,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_named,0.0041263036517022499,1,True,False,0.023772552075187702,True,pass
+1,named,22R,direct_odd,Measured · Odd samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0043621226325243172,1,True,False,0.0057910673096735771,False,fail
+1,named,22R,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.00078364196713525368,1,True,False,0.0041893360957506749,False,fail
+1,named,22R,direct_positive,Measured · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.019703434687635753,1,True,False,0.0043545786953647168,False,fail
+1,named,22R,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0083088564763408156,1,True,False,0.0084241745923822071,False,fail
+1,named,22R,direct_uncached,Measured · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.02066333133423039,1,True,False,0.0092738042225371225,False,fail
+1,named,22R,projected_joint,Compressed · Both,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0058880359357640841,1,True,False,0.0074686017560230203,False,fail
+1,named,22R,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0081990274777415419,1,True,False,0.010665365903886344,False,fail
+1,named,22R,projected_breakdown,Compressed · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0035770443937866254,1,True,False,0.00057159917436681472,False,fail
+1,named,22R,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_named,0.0040312502281831331,1,True,False,0.02151608107692278,True,pass
+1,named,22R,projected_odd,Compressed · Odd samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.013842138306091194,1,True,False,0.011257795841397919,False,fail
+1,named,22R,projected_even,Compressed · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,0.0011883327318295183,1,True,False,0.0057372070814293236,False,fail
+1,named,22R,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020758477078997709,1,True,False,0.0049397241069161837,False,fail
+1,named,22R,projected_negative,Compressed · Negative position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,0.0042911344341011381,1,True,False,0.0075099388418205818,False,fail
+1,named,22R,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.021668552316909159,1,True,False,0.0094387335797753436,False,fail
+1,named,22S,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0032568207041170803,1,True,False,0.0069808194903626291,False,fail
+1,named,22S,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.013834287014604667,1,True,False,0.0092467559554714786,False,fail
+1,named,22S,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.011101172467367349,1,True,False,0.0035369054068310098,False,fail
+1,named,22S,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_named,0.013030649826597306,1,True,False,0.019293222659456478,True,pass
+1,named,22S,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0033384177868107704,1,True,False,0.0018053302614685998,False,fail
+1,named,22S,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0031010748384621349,1,True,False,0.0035335954524346757,False,fail
+1,named,22S,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.019555880329422317,1,True,False,0.0057539068180261707,False,fail
+1,named,22S,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.012014933847783819,1,True,False,0.0023569108892784081,False,fail
+1,named,22S,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020919800681824204,1,True,False,0.010093840986390046,False,fail
+1,named,22S,direct_joint,Measured · Both,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.00031154367461205508,1,True,False,0.00064248098042585526,False,fail
+1,named,22S,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0076346466236193065,1,True,False,0.01048167818617517,False,fail
+1,named,22S,direct_breakdown,Measured · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_22S_1_named,-0.0061929727926003921,1,True,False,0.0040078158416721292,True,pass
+1,named,22S,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_named,0.0035511076142228865,1,True,False,0.024347748112667066,True,pass
+1,named,22S,direct_odd,Measured · Odd samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0043621226325243172,1,True,False,0.0057910673096735771,False,fail
+1,named,22S,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.00078364196713525368,1,True,False,0.0023036080859006516,False,fail
+1,named,22S,direct_positive,Measured · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.019703434687635753,1,True,False,0.002381448769417184,False,fail
+1,named,22S,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,0.0083088564763408156,1,True,False,0.0064100532899861312,False,fail
+1,named,22S,direct_uncached,Measured · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.02066333133423039,1,True,False,0.0068880137338689137,False,fail
+1,named,22S,projected_joint,Compressed · Both,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0058880359357640841,1,True,False,0.0074686017560230203,False,fail
+1,named,22S,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0081990274777415419,1,True,False,0.010665365903886344,False,fail
+1,named,22S,projected_breakdown,Compressed · Breakdown,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.0035770443937866254,1,True,False,0.00010756017418351487,False,fail
+1,named,22S,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_named,0.0043119874531504622,1,True,False,0.021235343851955451,True,pass
+1,named,22S,projected_odd,Compressed · Odd samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,-0.013842138306091194,1,True,False,0.011257795841397919,False,fail
+1,named,22S,projected_even,Compressed · Even samples,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,0.0011883327318295183,1,True,False,0.0057372070814293236,False,fail
+1,named,22S,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.020758477078997709,1,True,False,0.0053350677393948776,False,fail
+1,named,22S,projected_negative,Compressed · Negative position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_named,0.0042911344341011381,1,True,False,0.0075099388418205818,False,fail
+1,named,22S,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_named,-0.021668552316909159,1,True,False,0.0095630920267736584,False,fail
+1,neutral,main,generated_joint,ParticleGAN · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.012866080285416579,1,True,False,0.0076590367329145911,True,pass
+1,neutral,main,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.013833153726036183,1,True,False,0.0097190861986117712,False,fail
+1,neutral,main,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.023541185028020169,1,True,False,0.017241165450440604,True,pass
+1,neutral,main,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.0014256406997736849,1,True,False,0.029594404799023165,True,pass
+1,neutral,main,generated_odd,ParticleGAN · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.01369748387742311,1,True,False,0.0031789878953307534,True,pass
+1,neutral,main,generated_even,ParticleGAN · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.01154306250862723,1,True,False,0.010563742652058264,True,pass
+1,neutral,main,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030292618024798462,1,True,False,0.007510780206771598,False,fail
+1,neutral,main,generated_negative,ParticleGAN · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,0.0019542633406415964,1,True,False,0.005935702530626058,True,pass
+1,neutral,main,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033600343474644523,1,True,False,0.010108670159792291,False,fail
+1,neutral,main,direct_joint,Measured · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.016507304360982029,1,True,False,0.0037619127281090861,True,pass
+1,neutral,main,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0077762041141183945,1,True,False,0.0097656047888014588,False,fail
+1,neutral,main,direct_breakdown,Measured · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.038940403042478318,1,True,False,0.011460219102049366,True,pass
+1,neutral,main,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.0051901813867160666,1,True,False,0.028718496586781338,True,pass
+1,neutral,main,direct_odd,Measured · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.016054661653069156,1,True,False,0.0033468575139962951,True,pass
+1,neutral,main,direct_even,Measured · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.016696561735416358,1,True,False,0.0040400597484142146,True,pass
+1,neutral,main,direct_positive,Measured · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030330680244483252,1,True,False,0.0050464962098082274,False,fail
+1,neutral,main,direct_negative,Measured · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.0026232251000612274,1,True,False,0.0034619611838367674,True,pass
+1,neutral,main,direct_uncached,Measured · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.032902314349688121,1,True,False,0.0067072529047269916,False,fail
+1,neutral,main,projected_joint,Compressed · Both,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.023221328810679908,1,True,False,0.012826939560591541,True,pass
+1,neutral,main,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0084610243970498489,1,True,False,0.011314703803114381,False,fail
+1,neutral,main,projected_breakdown,Compressed · Breakdown,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.053252082455072937,1,True,False,0.029609624548831669,True,pass
+1,neutral,main,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.0087475015261064843,1,True,False,0.030927878628612848,True,pass
+1,neutral,main,projected_odd,Compressed · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.020518534674239756,1,True,False,0.010285797755713857,True,pass
+1,neutral,main,projected_even,Compressed · Even samples,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.020604840185272554,1,True,False,0.01077325103314746,True,pass
+1,neutral,main,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030659045544182369,1,True,False,0.0069437506271913911,False,fail
+1,neutral,main,projected_negative,Compressed · Negative position,CHEMBL1370,budesonide,CHEMBL1370_main_1_neutral,-0.00809445713200585,1,True,False,0.009864105318721797,True,pass
+1,neutral,main,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033452428216818438,1,True,False,0.0083733429305470862,False,fail
+1,neutral,22R,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0052070435525019883,1,True,False,0.010231242282389308,False,fail
+1,neutral,22R,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.013833153726036183,1,True,False,0.0097190861986117712,False,fail
+1,neutral,22R,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0063000195775795654,1,True,False,0.030181570763390387,False,fail
+1,neutral,22R,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_neutral,0.0181924431326385,1,True,False,0.0099763209666109791,True,pass
+1,neutral,22R,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.010518495982092356,1,True,False,0.011896272303006187,False,fail
+1,neutral,22R,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.00097931985656896569,1,True,False,0.010039982563944205,False,fail
+1,neutral,22R,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030292618024798462,1,True,False,0.0065891499536678867,False,fail
+1,neutral,22R,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,0.007889965871267654,1,True,False,0.0063285351084602787,False,fail
+1,neutral,22R,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033600343474644523,1,True,False,0.013326346135326964,False,fail
+1,neutral,22R,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.012745391632872943,1,True,False,0.0067169834814461236,False,fail
+1,neutral,22R,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0077762041141183945,1,True,False,0.0097656047888014588,False,fail
+1,neutral,22R,direct_breakdown,Measured · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.027480183940428952,1,True,False,0.023199571751693706,False,fail
+1,neutral,22R,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_neutral,0.0093708549665461119,1,True,False,0.014157460233519159,True,pass
+1,neutral,22R,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.01270780413907286,1,True,False,0.0017920059179020176,False,fail
+1,neutral,22R,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.012656501987002144,1,True,False,0.012579188007944744,False,fail
+1,neutral,22R,direct_positive,Measured · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030330680244483252,1,True,False,0.0054079760276868442,False,fail
+1,neutral,22R,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,0.00083873608377554019,1,True,False,0.007989660673120515,False,fail
+1,neutral,22R,direct_uncached,Measured · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.032902314349688121,1,True,False,0.011130871238958673,False,fail
+1,neutral,22R,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.010394389250088367,1,True,False,0.0027560720688499137,False,fail
+1,neutral,22R,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0084610243970498489,1,True,False,0.011314703803114381,False,fail
+1,neutral,22R,projected_breakdown,Compressed · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.023642457906241268,1,True,False,0.006485816700606984,False,fail
+1,neutral,22R,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22R_1_neutral,0.0049021578189612095,1,True,False,0.017278219283545157,True,pass
+1,neutral,22R,projected_odd,Compressed · Odd samples,CHEMBL1370,budesonide,CHEMBL1370_22R_1_neutral,-0.012084377324572373,1,True,False,0.0018516404060464741,True,pass
+1,neutral,22R,projected_even,Compressed · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0098315891521250937,1,True,False,0.0044793502279637763,False,fail
+1,neutral,22R,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030659045544182369,1,True,False,0.0066375600138897373,False,fail
+1,neutral,22R,projected_negative,Compressed · Negative position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,0.0017696481867159478,1,True,False,0.0030989079566713417,False,fail
+1,neutral,22R,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033452428216818438,1,True,False,0.012438673010767787,False,fail
+1,neutral,22S,generated_joint,ParticleGAN · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0052070435525019883,1,True,False,0.010231242282389308,False,fail
+1,neutral,22S,generated_formation,ParticleGAN · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.013833153726036183,1,True,False,0.0097190861986117712,False,fail
+1,neutral,22S,generated_breakdown,ParticleGAN · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0063000195775795654,1,True,False,0.029564411554600361,False,fail
+1,neutral,22S,generated_adjusted,ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_neutral,0.022132577226086015,1,True,False,0.0060361868731634641,True,pass
+1,neutral,22S,generated_odd,ParticleGAN · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.010518495982092356,1,True,False,0.011896272303006187,False,fail
+1,neutral,22S,generated_even,ParticleGAN · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.00097931985656896569,1,True,False,0.010039982563944205,False,fail
+1,neutral,22S,generated_positive,ParticleGAN · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030292618024798462,1,True,False,0.0050700893821517198,False,fail
+1,neutral,22S,generated_negative,ParticleGAN · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,0.007889965871267654,1,True,False,0.0063285351084602787,False,fail
+1,neutral,22S,generated_uncached,ParticleGAN · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033600343474644523,1,True,False,0.011137097218781217,False,fail
+1,neutral,22S,direct_joint,Measured · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.012745391632872943,1,True,False,0.0067169834814461236,False,fail
+1,neutral,22S,direct_formation,Measured · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0077762041141183945,1,True,False,0.0083137969083783309,False,fail
+1,neutral,22S,direct_breakdown,Measured · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.027480183940428952,1,True,False,0.023091369150556772,False,fail
+1,neutral,22S,direct_adjusted,Measured · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_neutral,0.013055531857831469,1,True,False,0.010472783342233801,True,pass
+1,neutral,22S,direct_odd,Measured · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.01270780413907286,1,True,False,0.0017920059179020176,False,fail
+1,neutral,22S,direct_even,Measured · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.012656501987002144,1,True,False,0.010208343318295903,False,fail
+1,neutral,22S,direct_positive,Measured · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030330680244483252,1,True,False,0.0032867228885516304,False,fail
+1,neutral,22S,direct_negative,Measured · Negative position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,0.00083873608377554019,1,True,False,0.007989660673120515,False,fail
+1,neutral,22S,direct_uncached,Measured · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.032902314349688121,1,True,False,0.0084261384671180661,False,fail
+1,neutral,22S,projected_joint,Compressed · Both,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.010394389250088367,1,True,False,0.0027560720688499137,False,fail
+1,neutral,22S,projected_formation,Compressed · Formation,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,-0.0084610243970498489,1,True,False,0.010875841961748522,False,fail
+1,neutral,22S,projected_breakdown,Compressed · Breakdown,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.023642457906241268,1,True,False,0.015941199870920721,False,fail
+1,neutral,22S,projected_adjusted,Compressed · Reference subtracted,CHEMBL1370,budesonide,CHEMBL1370_22S_1_neutral,0.012234246213496031,1,True,False,0.009946130889010335,True,pass
+1,neutral,22S,projected_odd,Compressed · Odd samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.010232736918525899,1,True,False,0.00039559343766495947,False,fail
+1,neutral,22S,projected_even,Compressed · Even samples,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.0098315891521250937,1,True,False,0.0044793502279637763,False,fail
+1,neutral,22S,projected_positive,Compressed · Positive position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.030659045544182369,1,True,False,0.0051339812957937533,False,fail
+1,neutral,22S,projected_negative,Compressed · Negative position,CHEMBL1473,fluticasone propionate,CHEMBL1473_main_1_neutral,0.0017696481867159478,1,True,False,0.0030989079566713417,False,fail
+1,neutral,22S,projected_uncached,Compressed · Original first position,CHEMBL1676,fluticasone furoate,CHEMBL1676_main_1_neutral,-0.033452428216818438,1,True,False,0.010283649645301516,False,fail

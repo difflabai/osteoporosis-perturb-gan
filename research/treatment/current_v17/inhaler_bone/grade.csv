@@ -1,0 +1,28 @@
+method,id,drug,same_as_primary,outcome,hits,expected_random
+ParticleGAN · Both,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Formation,CHEMBL1676,fluticasone furoate,False,fail,0,0.33333333333333331
+ParticleGAN · Breakdown,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Reference subtracted,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Odd samples,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Even samples,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Positive position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Negative position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+ParticleGAN · Original first position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Both,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Formation,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Breakdown,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Reference subtracted,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Odd samples,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Even samples,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Positive position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Negative position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Measured · Original first position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Both,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Formation,CHEMBL1676,fluticasone furoate,False,fail,0,0.33333333333333331
+Compressed · Breakdown,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Reference subtracted,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Odd samples,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Even samples,CHEMBL1676,fluticasone furoate,False,fail,0,0.33333333333333331
+Compressed · Positive position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Negative position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331
+Compressed · Original first position,CHEMBL1370,budesonide,True,pass,1,0.33333333333333331

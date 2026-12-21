@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
@@ -21,6 +21,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_inhaler_bone_chart(self):
+        self.assertIn("current_v17/INHALER_BONE.md", (ROOT / "docs/index.html").read_text())
+        image = inhaler_bone_chart.render()
+        self.assertEqual((ROOT / "docs/inhaler-bone.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("Fractures were about as common", image)
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual(site.count('src="inhaler-bone.svg"'), 1)
+        self.assertLess(site.index('id="inhaler-bone"'), site.index('id="diabetes-medicines"'))
+        for row in inhaler_bone_chart.table():
+            self.assertEqual(len(row), 3)
+            for field in row:
+                self.assertIn(str(field), site)
+
     def test_other_trials_chart(self):
         self.assertIn("current_v17/OTHER_TRIALS.md", (ROOT / "docs/index.html").read_text())
         image = other_trials_chart.render()

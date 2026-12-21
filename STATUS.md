@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **We couldn’t show an increase.** ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, **2.1%** of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. [See why we checked and what is still unknown](research/treatment/current_v17/INHALER_BONE.md)
+
 **21 December 2026** · **We then tested seven other drugs against placebo.** All seven estimates pointed to fewer new spine fractures, as ParticleGAN predicted. It underestimated the difference for abaloparatide. A simple comparison using real trials was slightly more accurate overall. [Compare forecasts with scans](research/treatment/current_v17/OTHER_TRIALS.md)
 
 **21 December 2026** · **We recovered both fracture choices using hip density.** A rounding error had left ParticleGAN predicting two near ties. After we fixed it, the model favored teriparatide over both alternatives, as did a simple calculation. About six fewer people per 100 with follow-up scans had a new spine fracture in each study. [See the results and missing scans](research/treatment/current_v17/LINKED.md)

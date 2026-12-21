@@ -8,6 +8,8 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
 
+**We couldn’t show an increase.** ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, **2.1%** of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. [See why we checked and what is still unknown](INHALER_BONE.md)
+
 **We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](METABOLIC.md)
 
 **ParticleGAN 0.19.1 reproduced all 22 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
