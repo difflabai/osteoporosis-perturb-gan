@@ -14,6 +14,8 @@
 
 **20 December 2026** · **We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](research/treatment/current_v17/RECOVERY.md)
 
+**21 December 2026** · **Zoledronic acid moved up one place. We still missed it.** The same two drugs made both shortlists. Splitting the calculation in half changed one of those choices. [Compare both directions](research/treatment/current_v17/SECOND_GENE.md)
+
 **20 December 2026** · **Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
 
 **20 December 2026** · **The scan date predicted low bone density about as well as the blood model.** Both got about 86% of pairs right in the original study. ParticleGAN fell to 53% in another group. We need samples processed together before this score can guide a drug search. [Check which samples can be fairly compared](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md)

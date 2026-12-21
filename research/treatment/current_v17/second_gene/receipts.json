@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "old": "734df971306e93a4b282bf6493a2de653a1fa676f6a0e34787aa02fc42f6cc20",
+  "shapes": [
+    "positive",
+    "negative",
+    "odd",
+    "even",
+    "first"
+  ],
+  "sources": {
+    "SECOND_GENE_PLAN.md": "58ae4ec38b45b4348954919b38eb7d6afde307381659f8ea7dcb384d69354425",
+    "context_data.py": "198ff8f73e12f35a6ae4b693afe5d8240e90e4306c6af311028c815ac9fe3258",
+    "everyday/forecast.json": "ea345a26cc1120eb08dc0654a501662d520ffaa7f9452b2554da2a15d8f28d4e",
+    "everyday/panel.csv": "f39b985ad0c0f1f7bd8b23b37ffc0746543a985f52ba0f41c7eee5c1ae694315",
+    "multi/first/run.json": "b17373905d2de1bb4f8c6637a9b1f54eec0cad0eb8b5388a0c6cb18f737c0182",
+    "multi/panel.json": "5834a8c3de556caa38e8a6f3d77c598db35c3531e64bea4e760774b679a42130",
+    "multi/prompts.json": "9a598b6fb28d2b2751214bb2835603137ef9718c4c309f8ce5fb2a7696cce9f6",
+    "multi/tokens.csv.gz": "01541940d2dbf9f14dd4d21021729762783932220079441d9f73bbd8d5631632",
+    "multi_first.py": "9f202cb917fd6f0bf35fb5e138f9dbcac1650ebb2c845d8f80c92d1cc9085421",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30",
+    "trial_effects/draws/conditional-127.json": "536a92748435ac134ff7054015dfa6969e2fac8e95f6b76f7c7b01f6f4e25494",
+    "trial_effects/draws/conditional-293.json": "5c9af667caa5f0efa0e2a81a26ff8412b7d5f94a321a8f1a8f5f93f7d5e98698",
+    "trial_effects/draws/conditional-61.json": "e8a702d611a01d4221e000f64d4bc14bfad61c16675f1c3cf5fee10adbdb9288",
+    "trial_effects/draws/direct-127.json": "aa15d387e49e15891c545d07e55e6c27e877d066ffbdfc3de04a35f3bfdba2e4",
+    "trial_effects/draws/direct-293.json": "d6713ef88e369aee276002d718f085cc43147ce4ae3f385113ff25285947ff7d",
+    "trial_effects/draws/direct-61.json": "31a41aa67002497670e1bb8041f2b748e4a04d5a63d781074ca4897ddcc5d60b",
+    "trial_effects/draws/separate-127.json": "f8567746cb8916a38cea9e3677bd4ac6a8b250c7c8f64097ae088743de76c83d",
+    "trial_effects/draws/separate-293.json": "62175956459c0d971638976316f38cfcc424fbcfe40014244c93d343c53c2715",
+    "trial_effects/draws/separate-61.json": "970bfe76017050bec8d03c40dde30164dadfb888195067993b5552a8e70204de"
+  },
+  "stats": "03bab89e382286f2bf8e5051469268199fb353b8147b7179cad09235af96e2ae",
+  "values": {
+    "direct": "ed0d002d81135ea8782b7fa3601b8dbe20761e4b493668d016dfdd236185a7b1",
+    "generated": "603f4f424f3694297f77958d58518ab6a61a7bec4835b44106928a8d87c9fe67",
+    "projected": "5bb72bd08e3081b5a8a0c1227e321ead7ce16728f27acca6907937329f64e7be",
+    "reference": "0a3c40b9deb7c28ea865a7e95e1d1c6d13406949a3308abfdbbdcb0b5f6cc4b0"
+  }
+}

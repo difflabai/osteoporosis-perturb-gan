@@ -1,0 +1,79 @@
+panel,method,name,k,source,primary
+daily,generated,ParticleGAN target,2,prior,False
+daily,direct,Measured target,2,prior,False
+daily,projected,Compressed target,2,prior,False
+daily,abundance,Reference target activity,2,prior,False
+daily,other,Other indications,2,prior,False
+daily,popularity,Number of drugs,2,prior,False
+daily,enrolled,Study size,2,prior,False
+daily,alphabetical,Alphabetical,2,prior,False
+daily,gene_generated,CellGemma tissue · ParticleGAN,2,prior,False
+daily,delta_generated,CellGemma tissue difference · ParticleGAN,2,prior,False
+daily,blood_56815_generated,CellGemma blood 56815 · ParticleGAN,2,prior,False
+daily,cross_generated,CellGemma tissue and blood · ParticleGAN,2,prior,False
+daily,gene_direct,CellGemma tissue · measured,2,prior,False
+daily,delta_direct,CellGemma tissue difference · measured,2,prior,False
+daily,blood_56815_direct,CellGemma blood 56815 · measured,2,prior,False
+daily,cross_direct,CellGemma tissue and blood · measured,2,prior,False
+daily,gene_projected,CellGemma tissue · compressed,2,prior,False
+daily,delta_projected,CellGemma tissue difference · compressed,2,prior,False
+daily,blood_56815_projected,CellGemma blood 56815 · compressed,2,prior,False
+daily,cross_projected,CellGemma tissue and blood · compressed,2,prior,False
+daily,blood_56815_complete,CellGemma blood 56815 · complete,2,prior,False
+daily,balanced_generated,Both signs · ParticleGAN,2,new,True
+daily,balanced_direct,Both signs · Measured,2,new,False
+daily,balanced_projected,Both signs · Compressed,2,new,False
+daily,positive_generated,Positive only · ParticleGAN,2,new,False
+daily,positive_direct,Positive only · Measured,2,new,False
+daily,positive_projected,Positive only · Compressed,2,new,False
+daily,negative_generated,Negative only · ParticleGAN,2,new,False
+daily,negative_direct,Negative only · Measured,2,new,False
+daily,negative_projected,Negative only · Compressed,2,new,False
+daily,odd_generated,Odd points · ParticleGAN,2,new,False
+daily,odd_direct,Odd points · Measured,2,new,False
+daily,odd_projected,Odd points · Compressed,2,new,False
+daily,even_generated,Even points · ParticleGAN,2,new,False
+daily,even_direct,Even points · Measured,2,new,False
+daily,even_projected,Even points · Compressed,2,new,False
+daily,adjusted_generated,Subtract reference · ParticleGAN,2,new,False
+daily,adjusted_direct,Subtract reference · Measured,2,new,False
+daily,adjusted_projected,Subtract reference · Compressed,2,new,False
+daily,uncached_generated,First gene replay · ParticleGAN,2,new,False
+daily,uncached_direct,First gene replay · Measured,2,new,False
+daily,uncached_projected,First gene replay · Compressed,2,new,False
+primary,generated,ParticleGAN v21,1,prior,False
+primary,direct,Measured change,1,prior,False
+primary,projected,Compressed change,1,prior,False
+primary,abundance,Reference abundance,1,prior,False
+primary,separate,Separate v17,1,prior,False
+primary,conditional,Joint v17,1,prior,False
+primary,popularity,Number of drugs,1,prior,False
+primary,other,Other indications,1,prior,False
+primary,enrolled,Enrollment,1,prior,False
+primary,gene_generated,CellGemma reversal with ParticleGAN v21,1,prior,False
+primary,gene_direct,CellGemma reversal with Measured change,1,prior,False
+primary,gene_projected,CellGemma reversal with Compressed change,1,prior,False
+primary,delta_generated,CellGemma change with ParticleGAN v21,1,prior,False
+primary,delta_direct,CellGemma change with Measured change,1,prior,False
+primary,delta_projected,CellGemma change with Compressed change,1,prior,False
+primary,balanced_generated,Both signs · ParticleGAN,1,new,True
+primary,balanced_direct,Both signs · Measured,1,new,False
+primary,balanced_projected,Both signs · Compressed,1,new,False
+primary,positive_generated,Positive only · ParticleGAN,1,new,False
+primary,positive_direct,Positive only · Measured,1,new,False
+primary,positive_projected,Positive only · Compressed,1,new,False
+primary,negative_generated,Negative only · ParticleGAN,1,new,False
+primary,negative_direct,Negative only · Measured,1,new,False
+primary,negative_projected,Negative only · Compressed,1,new,False
+primary,odd_generated,Odd points · ParticleGAN,1,new,False
+primary,odd_direct,Odd points · Measured,1,new,False
+primary,odd_projected,Odd points · Compressed,1,new,False
+primary,even_generated,Even points · ParticleGAN,1,new,False
+primary,even_direct,Even points · Measured,1,new,False
+primary,even_projected,Even points · Compressed,1,new,False
+primary,adjusted_generated,Subtract reference · ParticleGAN,1,new,False
+primary,adjusted_direct,Subtract reference · Measured,1,new,False
+primary,adjusted_projected,Subtract reference · Compressed,1,new,False
+primary,uncached_generated,First gene replay · ParticleGAN,1,new,False
+primary,uncached_direct,First gene replay · Measured,1,new,False
+primary,uncached_projected,First gene replay · Compressed,1,new,False

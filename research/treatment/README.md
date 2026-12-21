@@ -1,10 +1,10 @@
 # Did our search find a new use for a drug in osteoporosis?
 
-**No. We missed a drug that prevented fractures.** Both rankings put **zoledronic acid** last of four. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists put **odanacatib** first. It reduced fractures but raised stroke risk. Development stopped.
+**No. We missed a drug that prevented fractures.** Both lists missed **zoledronic acid**. It rose from fourth to third of four drugs in our model, one place outside the top two. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists chose **odanacatib**. It reduced fractures but raised stroke risk. Development stopped.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked two drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](current_v17/EVERYDAY.md) · [Compare the four pairs](current_v17/RECOVERY.md)
+We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Vitamin K1 moved to first, but the picks stayed the same.** [Compare all 4 drugs](current_v17/SECOND_GENE.md) · [First test](current_v17/EVERYDAY.md) · [Repeat trials](current_v17/RECOVERY.md)
 
-![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](../../docs/everyday.svg)
+![Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.](../../docs/second-gene.svg)
 
 ## Does the vitamin K1 result hold up?
 
