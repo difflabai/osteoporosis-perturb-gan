@@ -62,7 +62,7 @@ from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,7 +230,22 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 20 or any(not blocks[i].startswith("### ") for i in (0, 4, 7, 10, 13)):
+        if len(blocks) != 23:
+            raise ValueError("Missing additional study comparison")
+        outside_head, outside_text, outside_figure = blocks[4:7]
+        del blocks[4:7]
+        if not outside_head.startswith("### ") or not outside_figure.endswith("](docs/outside.svg)"):
+            raise ValueError("Check the out-of-panel trial chart")
+        outside = Chart(
+            title=outside_chart.TITLE,
+            subtitle='New spine fractures by year three among men with follow-up X-rays. Both forecasts use the observed placebo rate.',
+            columns=('Group', 'Source', 'Share with fractures'),
+            rows=outside_chart.table(),
+            marks=[],
+            height=outside_chart.HEIGHT,
+            source="current_v17/outside/translated.csv",
+        )
+        if any(not blocks[i].startswith("### ") for i in (0, 4, 7, 10, 13)):
             raise ValueError("Expected trials, follow-up and lab screen. See research/PROTOCOL.md")
         (
             verdict, finding, comparison, trial_figure, extra_head, extra_text, extra_figure,
@@ -263,6 +278,14 @@ def feature(name, body, path, chart, title, models):
       {render(comparison)}
     </div>
   </div>
+</section>
+<section class="wrap priority" id="extra-trials">
+  <div>
+    <p class="eyebrow">Another patient group</p>
+    <h2>{escape(outside_head[4:])}</h2>
+    {render(outside_text)}
+  </div>
+{chart_html(outside_figure, "outside.svg", outside)}
 </section>
 <section class="wrap priority" id="inhaler-bone">
   <div>
@@ -449,6 +472,7 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/outside.svg": outside_chart.render(),
         ROOT / "docs/gene-levels.svg": figures.bone_rna().svg(),
         ROOT / "docs/people.svg": previous_figures.people().svg(),
         ROOT / "docs/candidates.svg": previous_figures.candidates().svg(),
