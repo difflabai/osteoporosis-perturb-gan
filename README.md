@@ -57,6 +57,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
+**Our original scoring rule could never pick cortisone acetate.** It was the only one of seven familiar compounds to pass the later checks. At least five competitors would always rank higher. Its fracture warning still rules it out as a lead here. [What our search could reach](research/treatment/current_v17/ATTAINABLE.md)
+
 [Did feedback help?](research/treatment/current_v17/ITERATION.md) · [What happened in a second lab?](research/treatment/current_v17/SPIN.md) · [More model tests](research/treatment/current_v17/README.md) · [Earlier results](HISTORY.md)
 
 <details>
