@@ -1,0 +1,61 @@
+{
+  "choices": {
+    "added-molecule": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "added-target": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "both-molecule": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "both-target": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "new-molecule": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "new-target": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "placebo-molecule": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "placebo-target": {
+      "k": 0,
+      "n": 0,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    }
+  },
+  "files": {
+    "treatment/current_v17/comparators/direct.csv": "e995c148d68f5059e6ed673aa6b1a214a7d3fb5d7c47007d7ab0c7ae8052c7f2",
+    "treatment/current_v17/comparators/graded.csv.gz": "a1a977c2e40ebe959670e828f6aa2f9d7c9398624499d525ac8985b98d191392",
+    "treatment/current_v17/comparators/pair_grades.csv": "6b70e4f21b03d6e7a692ff3713a82e6c25363939a011f9d280a9cc632cfc9bfa",
+    "treatment/current_v17/comparators/paired.csv": "e0dca127c5f592f69a9b53b54d3fbf11d8c45865462424d38226dcf19708e2fc",
+    "treatment/current_v17/comparators/review.json": "e946fcdd2e0568712b3d8e70c495134cc707e32dfc10f0a12633fe436fb8c10a",
+    "treatment/current_v17/comparators/summary.csv": "ff0f1e58d291d498b275fb751a48e26659e1ed47fa4fda4d5240fbbbc8797bd3",
+    "treatment/current_v17/comparators_eval.py": "6787f0bd2c9149e34d97d8de29715c0de39f43117a65bbad9880d2b1160b15de"
+  }
+}
