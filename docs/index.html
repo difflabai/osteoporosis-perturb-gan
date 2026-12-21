@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osteoporosis · No. We missed a drug that prevented fractures. · DiffLab</title>
-<meta name="description" content="Both lists missed zoledronic acid. It rose from fourth to third of four drugs in our model, one place outside the top two. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists chose odanacatib. It reduced fractures but raised stroke risk. Development stopped.">
+<title>Osteoporosis · We missed the better drug in both fracture trials. · DiffLab</title>
+<meta name="description" content="Our model picked risedronate in one trial and alendronate in another. In both, fewer people on teriparatide had a new spine fracture on scans. We found no new use for a drug.">
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=patient-20">
+<link rel="stylesheet" href="research.css?v=patient-21">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -32,22 +32,22 @@
   <div class="wrap comparison">
     <div class="finding">
       <p class="eyebrow">Did our search find a new use for a drug in osteoporosis?</p>
-      <h1>No. We missed a drug that prevented fractures.</h1>
-      <p>Both lists missed <strong>zoledronic acid</strong>. It rose from fourth to third of four drugs in our model, one place outside the top two. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists chose <strong>odanacatib</strong>. It reduced fractures but raised stroke risk. Development stopped.</p>
+      <h1>We missed the better drug in both fracture trials.</h1>
+      <p>Our model picked <strong>risedronate</strong> in one trial and <strong>alendronate</strong> in another. In both, fewer people on <strong>teriparatide</strong> had a new spine fracture on scans. We found no new use for a drug.</p>
 
     </div>
 
     <figure>
-      <a class="enlarge" href="second-gene.svg" aria-label="Open full-size chart. Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.">
-        <img src="second-gene.svg" width="540" height="506" alt="Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.">
+      <a class="enlarge" href="comparators.svg" aria-label="Open full-size chart. ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.">
+        <img src="comparators.svg" width="540" height="524" alt="ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Fractures · 2 picks per list from 4 drugs</caption><thead><tr><th scope="col">Drug</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Measured</th><th scope="col">Trial</th></tr></thead><tbody><tr><th scope="row">Vitamin K1</th><td>2</td><td>1</td><td>2</td><td>Missing</td></tr><tr><th scope="row">Odanacatib</th><td>1</td><td>2</td><td>1</td><td>Signal</td></tr><tr><th scope="row">Zoledronic acid</th><td>4</td><td>3</td><td>3</td><td>Signal</td></tr><tr><th scope="row">Risedronate</th><td>3</td><td>4</td><td>4</td><td>Miss</td></tr></tbody></table></details>
-        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/second_gene/display.csv">Source data</a>
+        <details><summary>View as a table</summary><table><caption>People with a new spine fracture</caption><thead><tr><th scope="col">Study</th><th scope="col">Drug</th><th scope="col">People</th><th scope="col">Rate</th><th scope="col">Model pick</th></tr></thead><tbody><tr><th scope="row">VERO · 2 years</th><td data-label="Drug">Teriparatide</td><td data-label="People">28 of 516</td><td data-label="Rate">5.4%</td><td data-label="Model pick">No</td></tr><tr><th scope="row">VERO · 2 years</th><td data-label="Drug">Risedronate</td><td data-label="People">64 of 533</td><td data-label="Rate">12.0%</td><td data-label="Model pick">Yes</td></tr><tr><th scope="row">People taking steroids · 3 years</th><td data-label="Drug">Teriparatide</td><td data-label="People">3 of 173</td><td data-label="Rate">1.7%</td><td data-label="Model pick">No</td></tr><tr><th scope="row">People taking steroids · 3 years</th><td data-label="Drug">Alendronate</td><td data-label="People">13 of 169</td><td data-label="Rate">7.7%</td><td data-label="Model pick">Yes</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/comparators/results.csv">Source data</a>
       </figcaption>
     </figure>
     <div class="context">
-      <p>We asked Google’s <strong>CellGemma</strong> which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by <strong>ParticleGAN 0.19.0</strong>, the other uses measurements. <strong>Vitamin K1 moved to first, but the picks stayed the same.</strong> <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Compare all 4 drugs</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">First test</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RECOVERY.md">Repeat trials</a></p>
+      <p>The same two drug targets decided both picks. <strong>ParticleGAN 0.19.0</strong> learned from cells that break down bone. Teriparatide acts on cells that build bone. Using the original measurements gave the same wrong answers. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
 
     </div>
   </div>
@@ -55,12 +55,12 @@
 <section class="wrap priority" id="trial-question">
   <div>
     <p class="eyebrow">What we’d check next</p>
-    <h2>Does the vitamin K1 result hold up?</h2>
+    <h2>Could data from bone-forming cells fix the miss?</h2>
   </div>
   <div>
-    <p>Both lists also picked <strong>vitamin K1</strong>. A trial recorded 11 fractures on K1 and 21 on placebo. We checked how many women had a fracture. Over four years it was <strong>9 of 217 versus 20 of 223</strong>, a secondary finding.</p>
+    <p>We’d check whether the signal for teriparatide appears in other people’s bone-forming cells. Trial benefits have to be weighed against harms. In the two-year trial, <strong>138 of 683</strong> people on teriparatide had a serious event versus <strong>117 of 683</strong> on risedronate. Those counts alone can’t tell us the cause.</p>
 
-    <p>The main bone density tests found no clear benefit. We’d look for another trial of K1 in women with low bone mass after menopause, with fractures as a main outcome. This finding doesn’t justify starting a supplement. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Review the evidence and risks</a></p>
+    <p>Google’s <strong>CellGemma</strong> could score both drugs in only one other direct comparison. That trial had no clear winner. In our earlier four-drug search we missed <strong>zoledronic acid</strong> and picked <strong>odanacatib</strong>, which raised stroke risk. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Why vitamin K1 needs more evidence</a></p>
 
   </div>
 </section>
@@ -77,7 +77,7 @@
         <img src="decision.svg" width="540" height="336" alt="Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Osteoporosis · 329 medicines reviewed</caption><thead><tr><th scope="col">Result</th><th scope="col">Medicines</th></tr></thead><tbody><tr><th scope="row">Depends on the study</th><td>1</td></tr><tr><th scope="row">Fell short</th><td>160</td></tr><tr><th scope="row">Too little data</th><td>168</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Osteoporosis · 329 medicines reviewed</caption><thead><tr><th scope="col">Result</th><th scope="col">Medicines</th></tr></thead><tbody><tr><th scope="row">Depends on the study</th><td data-label="Medicines">1</td></tr><tr><th scope="row">Fell short</th><td data-label="Medicines">160</td></tr><tr><th scope="row">Too little data</th><td data-label="Medicines">168</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/available_peaks/current.csv">Source data</a>
       </figcaption>
     </figure>
@@ -116,7 +116,7 @@
         <img src="search.svg" width="540" height="359" alt="At the same azacitidine level, median signals were 99% of control in the PRISM repeat, 31% in the first run and 31% in the NCI screen.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Two tests raised a growth warning</caption><thead><tr><th scope="col">Test</th><th scope="col">Median vs control</th><th scope="col">Cell lines below 80%</th></tr></thead><tbody><tr><th scope="row">PRISM repeat</th><td>99.3%</td><td>8 of 31</td></tr><tr><th scope="row">First PRISM run</th><td>31.4%</td><td>29 of 31</td></tr><tr><th scope="row">NCI screen</th><td>31.2%</td><td>31 of 31</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Two tests raised a growth warning</caption><thead><tr><th scope="col">Test</th><th scope="col">Median vs control</th><th scope="col">Cell lines below 80%</th></tr></thead><tbody><tr><th scope="row">PRISM repeat</th><td data-label="Median vs control">99.3%</td><td data-label="Cell lines below 80%">8 of 31</td></tr><tr><th scope="row">First PRISM run</th><td data-label="Median vs control">31.4%</td><td data-label="Cell lines below 80%">29 of 31</td></tr><tr><th scope="row">NCI screen</th><td data-label="Median vs control">31.2%</td><td data-label="Cell lines below 80%">31 of 31</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/growth_panels/same_lines.csv">Source data</a>
       </figcaption>
     </figure>
@@ -129,7 +129,7 @@
   <h2>Did training with ParticleGAN help?</h2>
   <p>After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
 
-  <div class="question"><p><strong>Both lists missed zoledronic acid.</strong> Starting CellGemma with a learned tissue pattern changed the order of our picks. It didn’t change the two drugs we picked.</p>
+  <div class="question"><p><strong>Both lists missed teriparatide twice.</strong> Measuring RNA at the same targets kept the same choices. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Which drugs could we compare?</a></p>
 </div>
   <details class="evidence">
     <summary>Compare model results</summary>
@@ -141,7 +141,7 @@
         <img src="methods.svg" width="540" height="455" alt="In ten picks each, both ParticleGAN runs and chemical similarity found one repeat. CellGemma drug features found three, and one other cell type found five, four with growth warnings.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Which gene changes repeated?</caption><thead><tr><th scope="col">Ranking</th><th scope="col">Repeated gene changes</th><th scope="col">Of those, growth warnings</th></tr></thead><tbody><tr><th scope="row">ParticleGAN</th><td>1 of 10</td><td>0</td></tr><tr><th scope="row">ParticleGAN again</th><td>1 of 10</td><td>0</td></tr><tr><th scope="row">Chemical neighbors</th><td>1 of 10</td><td>0</td></tr><tr><th scope="row">CellGemma · drug</th><td>3 of 10</td><td>2</td></tr><tr><th scope="row">One other cell type</th><td>5 of 10</td><td>4</td></tr><tr><th scope="row">Two other cell types</th><td>3 of 10</td><td>3</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Which gene changes repeated?</caption><thead><tr><th scope="col">Ranking</th><th scope="col">Repeated gene changes</th><th scope="col">Of those, growth warnings</th></tr></thead><tbody><tr><th scope="row">ParticleGAN</th><td data-label="Repeated gene changes">1 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">ParticleGAN again</th><td data-label="Repeated gene changes">1 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">Chemical neighbors</th><td data-label="Repeated gene changes">1 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">CellGemma · drug</th><td data-label="Repeated gene changes">3 of 10</td><td data-label="Of those, growth warnings">2</td></tr><tr><th scope="row">One other cell type</th><td data-label="Repeated gene changes">5 of 10</td><td data-label="Of those, growth warnings">4</td></tr><tr><th scope="row">Two other cell types</th><td data-label="Repeated gene changes">3 of 10</td><td data-label="Of those, growth warnings">3</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/shared_tests/methods.csv">Source data</a>
       </figcaption>
     </figure>
@@ -153,7 +153,7 @@
         <img src="order.svg" width="540" height="414" alt="Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>67.9%</td><td>59.4%</td></tr><tr><th scope="row">Other cells</th><td>51.7%</td><td>52.2%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>55.1%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>53.4%</td><td>55.3%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>55.3%</td><td>54.2%</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td data-label="High level">67.9%</td><td data-label="Lower levels">59.4%</td></tr><tr><th scope="row">Other cells</th><td data-label="High level">51.7%</td><td data-label="Lower levels">52.2%</td></tr><tr><th scope="row">Regression</th><td data-label="High level">57.5%</td><td data-label="Lower levels">55.1%</td></tr><tr><th scope="row">ParticleGAN 1</th><td data-label="High level">53.4%</td><td data-label="Lower levels">55.3%</td></tr><tr><th scope="row">ParticleGAN 2</th><td data-label="High level">55.3%</td><td data-label="Lower levels">54.2%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
     </figure><p><strong>ParticleGAN went from six to eight complete lab passes in 20.</strong> A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
@@ -781,7 +781,7 @@
     </div>
     <p><strong>Can we trust one reading?</strong> We checked every drug level with usable samples on at least two lab plates, including levels above the estimated blood range. We chose one plate by its ID. When it met the gene target, we asked if the average on the remaining plates did too. Each bar counts drug levels, so one medicine can appear several times.</p>
     <p>None of 1,450 solvent wells crossed the threshold. The chart measures agreement in the lab. It cannot tell us whether a medicine helps people.</p>
-    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>How often did a promising result repeat?</caption><thead><tr><th scope="col">Search</th><th scope="col">First above target</th><th scope="col">Repeated</th></tr></thead><tbody><tr><th scope="row">Lung</th><td>19</td><td>8</td></tr><tr><th scope="row">Bone</th><td>36</td><td>23</td></tr><tr><th scope="row">Brain</th><td>24</td><td>3</td></tr></tbody></table></div></details>
+    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>How often did a promising result repeat?</caption><thead><tr><th scope="col">Search</th><th scope="col">First above target</th><th scope="col">Repeated</th></tr></thead><tbody><tr><th scope="row">Lung</th><td data-label="First above target">19</td><td data-label="Repeated">8</td></tr><tr><th scope="row">Bone</th><td data-label="First above target">36</td><td data-label="Repeated">23</td></tr><tr><th scope="row">Brain</th><td data-label="First above target">24</td><td data-label="Repeated">3</td></tr></tbody></table></div></details>
     <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/individual_wells/README.md">Which results changed?</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/individual_wells/overview.csv">Chart data</a> · <a href="individual.csv" download>By medicine after identity checks (CSV)</a> · <a href="individual-levels.csv" download>By level (CSV)</a> · <a href="#flags">What about rejected samples?</a></p>
   </details>
   <details id="flags">
@@ -812,7 +812,7 @@
     </div>
     <p>For bortezomib the growth signal fell to 45% of control near the higher level. We’d keep it on hold. Ruxolitinib had readings near both levels without a warning.</p>
     <p>We filtered for estimated blood levels after scoring the original lists. The last row combines models without generated cell profiles. The chart shows the ParticleGAN run that finished without a restart.</p>
-    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>Warnings found in ten checks</caption><thead><tr><th scope="col">Study</th><th scope="col">How we chose</th><th scope="col">Warnings in 10</th></tr></thead><tbody><tr><th scope="row">NCI and CTRP</th><td>One reading</td><td>2</td></tr><tr><th scope="row">NCI and CTRP</th><td>Growth curve</td><td>6</td></tr><tr><th scope="row">NCI and CTRP</th><td>ParticleGAN</td><td>6</td></tr><tr><th scope="row">NCI and CTRP</th><td>Other models combined</td><td>7</td></tr><tr><th scope="row">Sanger</th><td>One reading</td><td>1</td></tr><tr><th scope="row">Sanger</th><td>Growth curve</td><td>2</td></tr><tr><th scope="row">Sanger</th><td>ParticleGAN</td><td>2</td></tr><tr><th scope="row">Sanger</th><td>Other models combined</td><td>2</td></tr></tbody></table></div></details>
+    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>Warnings found in ten checks</caption><thead><tr><th scope="col">Study</th><th scope="col">How we chose</th><th scope="col">Warnings in 10</th></tr></thead><tbody><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">One reading</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">Growth curve</td><td data-label="Warnings in 10">6</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">ParticleGAN</td><td data-label="Warnings in 10">6</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">Other models combined</td><td data-label="Warnings in 10">7</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">One reading</td><td data-label="Warnings in 10">1</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">Growth curve</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">ParticleGAN</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">Other models combined</td><td data-label="Warnings in 10">2</td></tr></tbody></table></div></details>
     <p><a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/growth_transfer/README.md">Which tests could change?</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/growth_transfer/scores.csv">Source data</a> · <a href="warning-data.csv" download>All scores (CSV)</a></p>
   </details>
   <details id="blood-data">
@@ -14235,7 +14235,7 @@
   </section>
 </main>
 <footer><div class="wrap">
-  <span>Report updated · 20 December 2026</span>
+  <span>Report updated · 21 December 2026</span>
   <a href="https://github.com/difflabai/osteoporosis-perturb-gan">Project repository ↗</a>
   <a href="#report-start">Back to top ↑</a>
 </div></footer>
