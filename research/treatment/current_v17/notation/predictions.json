@@ -1,0 +1,33 @@
+{
+  "digests": {
+    "direct": "9197dc2322e3d64d81c28fa0c04d5ef61b1f80ca93c257155e4dae3fcc4fca5c",
+    "generated": "af8b8ac37c58cc5247b4d3bf31de7462c38c7b5d6c9e8698c2210c399caf09c4",
+    "projected": "388eeea837b6d04b3eb0c5511f20acc5ececb4bb609826b3e24fe467efa7e9bf",
+    "reference": "07e0d2bb9112866181426aa42fd44189237dcf95be79b159f147e9135881544f"
+  },
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "notation/diagnostics.csv": "0e75cef009e36851eba8a1ce44e6c23be2c77e6524268597084c103c3b8b7ce0",
+    "notation/inputs.json": "1d525ac9585216c4bde27841c741118b2967ed9f0932a0673e579fe5586896f4",
+    "notation_infer.py": "5f0c0bf9a4669b8dae64fd2dbe7b16cd38d193c9629c5c9efbb26d44d9bded5d"
+  },
+  "keys": [
+    "blank",
+    "CHEMBL1550_A",
+    "CHEMBL1550_B",
+    "CHEMBL481611_A",
+    "CHEMBL481611_B",
+    "CHEMBL923_A",
+    "CHEMBL923_B",
+    "CHEMBL924_A",
+    "CHEMBL924_B"
+  ],
+  "runs_per_prompt": 2
+}

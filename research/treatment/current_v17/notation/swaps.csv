@@ -1,0 +1,265 @@
+panel,rule,left,right,n,slots,common,swapped,retained,added,removed,largest,mean,rho,length_matches
+daily,adjusted_direct,original,A,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1,0.39999999999999997,4
+daily,adjusted_direct,original,B,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.19999999999999998,4
+daily,adjusted_direct,A,B,4,2,2,0,zoledronic_acid|odanacatib,,,1,0.5,0.79999999999999993,4
+daily,adjusted_direct,without_A,without_B,4,2,2,0,zoledronic_acid|risedronate,,,1,0.5,0.79999999999999993,0
+daily,adjusted_direct,without_A,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,1,0.5,0.79999999999999993,0
+daily,adjusted_direct,without_B,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1,0.39999999999999997,0
+daily,adjusted_direct,original,all,4,2,2,0,risedronate|zoledronic_acid,,,1,0.5,0.79999999999999993,0
+daily,adjusted_direct,original,worst,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.19999999999999998,0
+daily,adjusted_direct,original,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1,0.39999999999999997,0
+daily,adjusted_direct,A,without_A,4,2,1,1,zoledronic_acid,risedronate,odanacatib,1,0.5,0.79999999999999993,0
+daily,adjusted_direct,B,without_B,4,2,1,1,zoledronic_acid,risedronate,odanacatib,3,1.5,-0.19999999999999998,0
+daily,adjusted_generated,original,A,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1.5,0,4
+daily,adjusted_generated,original,B,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.39999999999999997,4
+daily,adjusted_generated,A,B,4,2,2,0,zoledronic_acid|odanacatib,,,1,0.5,0.79999999999999993,4
+daily,adjusted_generated,without_A,without_B,4,2,2,0,zoledronic_acid|risedronate,,,0,0,1,0
+daily,adjusted_generated,without_A,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,1,0.5,0.79999999999999993,0
+daily,adjusted_generated,without_B,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,1,0.5,0.79999999999999993,0
+daily,adjusted_generated,original,all,4,2,2,0,risedronate|zoledronic_acid,,,1,1,0.60000000000000009,0
+daily,adjusted_generated,original,worst,4,2,1,1,zoledronic_acid,phylloquinone,risedronate,3,1.5,-0.19999999999999998,0
+daily,adjusted_generated,original,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1.5,0,0
+daily,adjusted_generated,A,without_A,4,2,1,1,zoledronic_acid,risedronate,odanacatib,1,0.5,0.79999999999999993,0
+daily,adjusted_generated,B,without_B,4,2,1,1,zoledronic_acid,risedronate,odanacatib,2,1,0.39999999999999997,0
+daily,adjusted_projected,original,A,4,2,1,1,risedronate,odanacatib,zoledronic_acid,2,1,0.39999999999999997,4
+daily,adjusted_projected,original,B,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.39999999999999997,4
+daily,adjusted_projected,A,B,4,2,1,1,odanacatib,zoledronic_acid,risedronate,2,1,0.39999999999999997,4
+daily,adjusted_projected,without_A,without_B,4,2,1,1,odanacatib,risedronate,zoledronic_acid,2,1,0.39999999999999997,0
+daily,adjusted_projected,without_A,without_original,4,2,2,0,odanacatib|zoledronic_acid,,,1,0.5,0.79999999999999993,0
+daily,adjusted_projected,without_B,without_original,4,2,1,1,odanacatib,zoledronic_acid,risedronate,3,1.5,-0.19999999999999998,0
+daily,adjusted_projected,original,all,4,2,1,1,zoledronic_acid,odanacatib,risedronate,2,1,0.19999999999999998,0
+daily,adjusted_projected,original,worst,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.39999999999999997,0
+daily,adjusted_projected,original,without_original,4,2,1,1,zoledronic_acid,odanacatib,risedronate,3,1.5,-0.39999999999999997,0
+daily,adjusted_projected,A,without_A,4,2,1,1,odanacatib,zoledronic_acid,risedronate,1,0.5,0.79999999999999993,0
+daily,adjusted_projected,B,without_B,4,2,1,1,odanacatib,risedronate,zoledronic_acid,3,1.5,-0.19999999999999998,0
+daily,balanced_direct,original,A,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,4
+daily,balanced_direct,original,B,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,4
+daily,balanced_direct,A,B,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.39999999999999997,4
+daily,balanced_direct,without_A,without_B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_direct,without_A,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_direct,without_B,without_original,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_direct,original,all,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_direct,original,worst,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,1,0.5,0.79999999999999993,0
+daily,balanced_direct,original,without_original,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_direct,A,without_A,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.19999999999999998,0
+daily,balanced_direct,B,without_B,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_generated,original,A,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,3,1.5,-0.19999999999999998,4
+daily,balanced_generated,original,B,4,2,2,0,phylloquinone|odanacatib,,,1,1,0.60000000000000009,4
+daily,balanced_generated,A,B,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.19999999999999998,4
+daily,balanced_generated,without_A,without_B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_generated,without_A,without_original,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.39999999999999997,0
+daily,balanced_generated,without_B,without_original,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.19999999999999998,0
+daily,balanced_generated,original,all,4,2,2,0,phylloquinone|odanacatib,,,1,1,0.60000000000000009,0
+daily,balanced_generated,original,worst,4,2,2,0,phylloquinone|odanacatib,,,1,1,0.60000000000000009,0
+daily,balanced_generated,original,without_original,4,2,1,1,odanacatib,risedronate,phylloquinone,3,1.5,-0.39999999999999997,0
+daily,balanced_generated,A,without_A,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.19999999999999998,0
+daily,balanced_generated,B,without_B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,balanced_projected,original,A,4,2,2,0,phylloquinone|odanacatib,,,1,0.5,0.79999999999999993,4
+daily,balanced_projected,original,B,4,2,2,0,phylloquinone|odanacatib,,,1,1,0.60000000000000009,4
+daily,balanced_projected,A,B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,4
+daily,balanced_projected,without_A,without_B,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_projected,without_A,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_projected,without_B,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_projected,original,all,4,2,2,0,phylloquinone|odanacatib,,,1,0.5,0.79999999999999993,0
+daily,balanced_projected,original,worst,4,2,2,0,phylloquinone|odanacatib,,,0,0,1,0
+daily,balanced_projected,original,without_original,4,2,2,0,phylloquinone|odanacatib,,,1,0.5,0.79999999999999993,0
+daily,balanced_projected,A,without_A,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,balanced_projected,B,without_B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,negative_direct,original,A,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.19999999999999998,4
+daily,negative_direct,original,B,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,4
+daily,negative_direct,A,B,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.19999999999999998,4
+daily,negative_direct,without_A,without_B,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,0
+daily,negative_direct,without_A,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,negative_direct,without_B,without_original,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.39999999999999997,0
+daily,negative_direct,original,all,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,negative_direct,original,worst,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,1,0.5,0.79999999999999993,0
+daily,negative_direct,original,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,negative_direct,A,without_A,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.19999999999999998,0
+daily,negative_direct,B,without_B,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,0
+daily,negative_generated,original,A,4,2,1,1,zoledronic_acid,odanacatib,phylloquinone,3,1.5,-0.79999999999999993,4
+daily,negative_generated,original,B,4,2,1,1,phylloquinone,odanacatib,zoledronic_acid,3,1.5,-0.19999999999999998,4
+daily,negative_generated,A,B,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.39999999999999997,4
+daily,negative_generated,without_A,without_B,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,0
+daily,negative_generated,without_A,without_original,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,0
+daily,negative_generated,without_B,without_original,4,2,2,0,odanacatib|zoledronic_acid,,,0,0,1,0
+daily,negative_generated,original,all,4,2,1,1,zoledronic_acid,odanacatib,phylloquinone,3,1.5,-0.79999999999999993,0
+daily,negative_generated,original,worst,4,2,2,0,phylloquinone|zoledronic_acid,,,1,1,0.60000000000000009,0
+daily,negative_generated,original,without_original,4,2,1,1,zoledronic_acid,odanacatib,phylloquinone,3,1.5,-0.79999999999999993,0
+daily,negative_generated,A,without_A,4,2,1,1,odanacatib,phylloquinone,zoledronic_acid,2,1,0.39999999999999997,0
+daily,negative_generated,B,without_B,4,2,1,1,odanacatib,zoledronic_acid,phylloquinone,2,1,0.39999999999999997,0
+daily,negative_projected,original,A,4,2,1,1,odanacatib,risedronate,phylloquinone,1,0.5,0.79999999999999993,4
+daily,negative_projected,original,B,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,4
+daily,negative_projected,A,B,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.39999999999999997,4
+daily,negative_projected,without_A,without_B,4,2,1,1,odanacatib,risedronate,phylloquinone,1,0.5,0.79999999999999993,0
+daily,negative_projected,without_A,without_original,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,negative_projected,without_B,without_original,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.39999999999999997,0
+daily,negative_projected,original,all,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,negative_projected,original,worst,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,negative_projected,original,without_original,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,0
+daily,negative_projected,A,without_A,4,2,1,1,odanacatib,phylloquinone,risedronate,1,0.5,0.79999999999999993,0
+daily,negative_projected,B,without_B,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.39999999999999997,0
+daily,positive_direct,original,A,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,4
+daily,positive_direct,original,B,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1.5,0,4
+daily,positive_direct,A,B,4,2,1,1,odanacatib,risedronate,phylloquinone,3,1.5,-0.39999999999999997,4
+daily,positive_direct,without_A,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.39999999999999997,0
+daily,positive_direct,without_A,without_original,4,2,1,1,odanacatib,phylloquinone,risedronate,1,0.5,0.79999999999999993,0
+daily,positive_direct,without_B,without_original,4,2,2,0,phylloquinone|odanacatib,,,1,0.5,0.79999999999999993,0
+daily,positive_direct,original,all,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,positive_direct,original,worst,4,2,1,1,odanacatib,risedronate,phylloquinone,1,0.5,0.79999999999999993,0
+daily,positive_direct,original,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,positive_direct,A,without_A,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.39999999999999997,0
+daily,positive_direct,B,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,3,1.5,-0.39999999999999997,0
+daily,positive_generated,original,A,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,4
+daily,positive_generated,original,B,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1.5,0,4
+daily,positive_generated,A,B,4,2,1,1,odanacatib,risedronate,phylloquinone,3,1.5,-0.39999999999999997,4
+daily,positive_generated,without_A,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.39999999999999997,0
+daily,positive_generated,without_A,without_original,4,2,1,1,risedronate,phylloquinone,odanacatib,2,1,0.19999999999999998,0
+daily,positive_generated,without_B,without_original,4,2,1,1,phylloquinone,risedronate,odanacatib,1,0.5,0.79999999999999993,0
+daily,positive_generated,original,all,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,positive_generated,original,worst,4,2,1,1,odanacatib,risedronate,phylloquinone,1,0.5,0.79999999999999993,0
+daily,positive_generated,original,without_original,4,2,1,1,phylloquinone,risedronate,odanacatib,2,1,0.39999999999999997,0
+daily,positive_generated,A,without_A,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.39999999999999997,0
+daily,positive_generated,B,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,3,1.5,-0.39999999999999997,0
+daily,positive_projected,original,A,4,2,2,0,odanacatib|phylloquinone,,,1,0.5,0.79999999999999993,4
+daily,positive_projected,original,B,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1.5,0,4
+daily,positive_projected,A,B,4,2,1,1,odanacatib,risedronate,phylloquinone,3,1.5,-0.39999999999999997,4
+daily,positive_projected,without_A,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,2,1,0.39999999999999997,0
+daily,positive_projected,without_A,without_original,4,2,1,1,odanacatib,phylloquinone,risedronate,1,0.5,0.79999999999999993,0
+daily,positive_projected,without_B,without_original,4,2,2,0,phylloquinone|odanacatib,,,1,0.5,0.79999999999999993,0
+daily,positive_projected,original,all,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,positive_projected,original,worst,4,2,1,1,odanacatib,risedronate,phylloquinone,1,0.5,0.79999999999999993,0
+daily,positive_projected,original,without_original,4,2,2,0,odanacatib|phylloquinone,,,0,0,1,0
+daily,positive_projected,A,without_A,4,2,1,1,odanacatib,risedronate,phylloquinone,2,1,0.39999999999999997,0
+daily,positive_projected,B,without_B,4,2,1,1,odanacatib,phylloquinone,risedronate,3,1.5,-0.39999999999999997,0
+primary,adjusted_direct,original,A,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_direct,original,B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_direct,A,B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_direct,without_A,without_B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,without_A,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,without_B,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,original,all,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,original,worst,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,original,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,A,without_A,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_direct,B,without_B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,original,A,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_generated,original,B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_generated,A,B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,2
+primary,adjusted_generated,without_A,without_B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,without_A,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,without_B,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,original,all,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,original,worst,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,original,without_original,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,A,without_A,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_generated,B,without_B,2,1,1,0,ZOLEDRONIC ACID,,,0,0,0.99999999999999989,0
+primary,adjusted_projected,original,A,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,2
+primary,adjusted_projected,original,B,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,2
+primary,adjusted_projected,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,adjusted_projected,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,adjusted_projected,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,adjusted_projected,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,adjusted_projected,original,all,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,adjusted_projected,original,worst,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,adjusted_projected,original,without_original,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,adjusted_projected,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,adjusted_projected,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_direct,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_direct,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_direct,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_direct,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_generated,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_generated,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_generated,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_generated,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_projected,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_projected,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,balanced_projected,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,balanced_projected,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_direct,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_direct,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_direct,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_direct,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_generated,original,A,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,2
+primary,negative_generated,original,B,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,2
+primary,negative_generated,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_generated,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_generated,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_generated,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_generated,original,all,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,negative_generated,original,worst,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,negative_generated,original,without_original,2,1,0,1,,ODANACATIB,ZOLEDRONIC ACID,1,1,-0.99999999999999989,0
+primary,negative_generated,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_generated,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_projected,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_projected,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,negative_projected,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,negative_projected,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_direct,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_direct,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_direct,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_direct,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_generated,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_generated,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_generated,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_generated,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,original,A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_projected,original,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_projected,A,B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,2
+primary,positive_projected,without_A,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,without_A,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,without_B,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,original,all,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,original,worst,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,original,without_original,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,A,without_A,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
+primary,positive_projected,B,without_B,2,1,1,0,ODANACATIB,,,0,0,0.99999999999999989,0
