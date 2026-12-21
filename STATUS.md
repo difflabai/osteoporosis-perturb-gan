@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](research/treatment/current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use.
+
 **21 December 2026** · **We couldn’t show an increase.** In a large COPD trial, **2.1%** of people in each group had a fracture over one year. ParticleGAN and CellGemma flagged budesonide. [Rewriting the same number](research/treatment/current_v17/INHALER_PLASMA.md) moved the flag to another inhaler. [Why the hip scans still matter](research/treatment/current_v17/INHALER_BONE.md)
 
 **21 December 2026** · **We then tested seven other drugs against placebo.** All seven estimates pointed to fewer new spine fractures, as ParticleGAN predicted. It underestimated the difference for abaloparatide. A simple comparison using real trials was slightly more accurate overall. [Compare forecasts with scans](research/treatment/current_v17/OTHER_TRIALS.md)

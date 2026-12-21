@@ -4,6 +4,8 @@
 
 Changing to cells that form bone switched both picks to teriparatide. We knew the outcomes and a simple average did the same. The new model also failed to recognize drug responses consistently in human biopsies. [See what changed](FORMATION.md)
 
+**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use.
+
 **Adding the cell model made fracture forecasts worse for 8 of 9 drugs.** Once we had the change in hip density, using CellGemma and ParticleGAN to model bone formation and breakdown raised average error by 10%. [Which forecasts changed?](HIP_FORECAST.md)
 
 **Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
