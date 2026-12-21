@@ -34,6 +34,8 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **All five picks failed the comparison test.** ParticleGAN missed the only complete pass in 12 candidates. All 12 changed the bone signal, but only one left both the comparison signal and cell health checks clear. [See where the five fell short](PRIOR_USE.md)
 
+**Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](CONTROL_FILTER.md)
+
 ## Did repeating the search help?
 
 **Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](ITERATION.md) [What limited the search?](CHOICE.md)
