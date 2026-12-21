@@ -175006,6 +175006,454 @@
       }
     },
     {
+      "id": "2026-12-21-inhaler-bone",
+      "status": "Scored",
+      "design": "Retrospective safety screen. One choice from three inhaled steroids. A match flags a follow-up question. It does not establish fracture risk.",
+      "endpoint": "An additional total hip density loss of at least 0.5 percentage points per year by point estimate in the specified trial.",
+      "source": "research/treatment/current_v17/INHALER_BONE_PLAN.md",
+      "title": "Which inhaled steroid merits a closer look at bone loss?",
+      "results": [
+        {
+          "method": "Compressed · Both",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Breakdown",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Negative position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Odd samples",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Original first position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Positive position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Reference subtracted",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Both",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Breakdown",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Even samples",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Formation",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Negative position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Odd samples",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Original first position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Positive position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured · Reference subtracted",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Both",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Breakdown",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Even samples",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Negative position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Odd samples",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Original first position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Positive position",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Reference subtracted",
+          "hits": 1,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Even samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1676",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Formation",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1676",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Formation",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1676",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-inhaler-bone/round.json": "7220dfb9bb7d765906c3a7ce3d1c01384273b78693953917b8b49a85116b8c69",
+        "research/rounds/2026-12-21-inhaler-bone/picks.json": "83dabb43511f3d9e405d4522777cf247ebb29401f96a2660ad48f35fdaeb80bf",
+        "research/treatment/current_v17/INHALER_BONE_PLAN.md": "e67e1bf9c7b7e1515d757206461834effb928a07cf35f39e459d9ef738d55d84",
+        "research/rounds/2026-12-21-inhaler-bone/outcomes.csv": "f9c9ecb815284e19e6e2d1e00036f1ae7c932c11e980fbbdfb5a94832a113eba"
+      }
+    },
+    {
       "id": "2026-12-21-inverse-lab",
       "status": "Scored",
       "design": "Retrospective. Same compounds and slots for each ranking, frozen before grading.",

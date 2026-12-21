@@ -52,6 +52,24 @@
     </div>
   </div>
 </section>
+<section class="wrap priority" id="inhaler-bone">
+  <div>
+    <p class="eyebrow">Bone health and COPD</p>
+    <h2>Did the inhaler we flagged lead to more fractures?</h2>
+    <p><strong>We couldn’t show an increase.</strong> ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, <strong>2.1%</strong> of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BONE.md">See why we checked and what is still unknown</a></p>
+
+  </div>
+
+    <figure>
+      <a class="enlarge" href="inhaler-bone.svg" aria-label="Open full-size chart. Budesonide was flagged in 39 of 343 ways of writing the same three drugs. In ETHOS, 46 of 2,144 people with budesonide and 44 of 2,125 without it had a fracture.">
+        <img src="inhaler-bone.svg" width="540" height="498" alt="Budesonide was flagged in 39 of 343 ways of writing the same three drugs. In ETHOS, 46 of 2,144 people with budesonide and 44 of 2,125 without it had a fracture.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Which inhaled steroid did our model flag?</caption><thead><tr><th scope="col">Steroid</th><th scope="col">Times flagged</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">Budesonide</th><td data-label="Times flagged">39 of 343</td><td data-label="Share">11.4%</td></tr><tr><th scope="row">Fluticasone furoate</th><td data-label="Times flagged">134 of 343</td><td data-label="Share">39.1%</td></tr><tr><th scope="row">Fluticasone propionate</th><td data-label="Times flagged">170 of 343</td><td data-label="Share">49.6%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/inhaler_text/frequency.csv">Source data</a>
+      </figcaption>
+    </figure>
+</section>
 <section class="wrap priority" id="diabetes-medicines">
   <div>
     <p class="eyebrow">Looking for a new use</p>
@@ -16252,6 +16270,156 @@
 <tr>
 <td>Three neighbors</td>
 <td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="which-inhaled-steroid-merits-a-closer-look-at-bone-loss" class="level3">
+<h3>Which inhaled steroid merits a closer look at bone loss?</h3>
+<p>An additional total hip density loss of at least 0.5 percentage points per year by point estimate in the specified trial. Retrospective safety screen. One choice from three inhaled steroids. A match flags a follow-up question. It does not establish fracture risk. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BONE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-21-inhaler-bone/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compressed · Both</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Breakdown</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Odd samples</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Original first position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Reference subtracted</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Breakdown</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Even samples</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Formation</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Negative position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Odd samples</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Original first position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Reference subtracted</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Breakdown</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Even samples</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Odd samples</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Original first position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive position</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Reference subtracted</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Even samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Formation</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Formation</td>
+<td style="text-align: right;">0 / 1</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>

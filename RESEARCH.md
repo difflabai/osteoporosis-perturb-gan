@@ -10,6 +10,12 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
+### Did the inhaler we flagged lead to more fractures?
+
+**We couldn’t show an increase.** ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, **2.1%** of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. [See why we checked and what is still unknown](research/treatment/current_v17/INHALER_BONE.md)
+
+![Budesonide was flagged in 39 of 343 ways of writing the same three drugs. In ETHOS, 46 of 2,144 people with budesonide and 44 of 2,125 without it had a fracture.](docs/inhaler-bone.svg)
+
 ### Could a diabetes drug prevent falls?
 
 **We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](research/treatment/current_v17/METABOLIC.md)
@@ -3697,6 +3703,40 @@ Day 14 upper formation reading no more than 70% of control Retrospective. Hold o
 | Forward + shuffled | 0 / 5 | 0 |
 | Hidden | 0 / 5 | 1 |
 | Three neighbors | 0 / 5 | 0 |
+
+### Which inhaled steroid merits a closer look at bone loss?
+
+An additional total hip density loss of at least 0.5 percentage points per year by point estimate in the specified trial. Retrospective safety screen. One choice from three inhaled steroids. A match flags a follow-up question. It does not establish fracture risk. [Source](research/treatment/current_v17/INHALER_BONE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inhaler-bone/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Compressed · Both | 1 / 1 | 0 |
+| Compressed · Breakdown | 1 / 1 | 0 |
+| Compressed · Negative position | 1 / 1 | 0 |
+| Compressed · Odd samples | 1 / 1 | 0 |
+| Compressed · Original first position | 1 / 1 | 0 |
+| Compressed · Positive position | 1 / 1 | 0 |
+| Compressed · Reference subtracted | 1 / 1 | 0 |
+| Measured · Both | 1 / 1 | 0 |
+| Measured · Breakdown | 1 / 1 | 0 |
+| Measured · Even samples | 1 / 1 | 0 |
+| Measured · Formation | 1 / 1 | 0 |
+| Measured · Negative position | 1 / 1 | 0 |
+| Measured · Odd samples | 1 / 1 | 0 |
+| Measured · Original first position | 1 / 1 | 0 |
+| Measured · Positive position | 1 / 1 | 0 |
+| Measured · Reference subtracted | 1 / 1 | 0 |
+| ParticleGAN · Both | 1 / 1 | 0 |
+| ParticleGAN · Breakdown | 1 / 1 | 0 |
+| ParticleGAN · Even samples | 1 / 1 | 0 |
+| ParticleGAN · Negative position | 1 / 1 | 0 |
+| ParticleGAN · Odd samples | 1 / 1 | 0 |
+| ParticleGAN · Original first position | 1 / 1 | 0 |
+| ParticleGAN · Positive position | 1 / 1 | 0 |
+| ParticleGAN · Reference subtracted | 1 / 1 | 0 |
+| Compressed · Even samples | 0 / 1 | 0 |
+| Compressed · Formation | 0 / 1 | 0 |
+| ParticleGAN · Formation | 0 / 1 | 0 |
 
 ### Osteoporosis · reverse drug search · lab
 
