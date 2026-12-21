@@ -72,6 +72,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![None of 121 drugs passed in all three donors. The model matched 60% of drug pairs, chemistry 63% and lab repeats 84%.](docs/calibration.svg)
 
+**The reverse search could never have found the three warnings.** It could rank 31 of 79 drugs. All three that lowered the bone formation marker fell outside that list. Two have measured RNA we can still use. [Which drugs dropped out?](research/treatment/current_v17/INVERSE.md)
+
+![DrugReflector matched 31 of 79 drugs. None of the three warnings were in reach. Every rule scored zero on the matched set.](docs/inverse.svg)
+
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
@@ -3418,6 +3422,52 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Subtract reference · Compressed | 0 / 1 | 0 |
 | Subtract reference · Measured | 0 / 1 | 0 |
 | Subtract reference · ParticleGAN | 0 / 1 | 0 |
+
+### Osteoporosis · reverse drug search · lab
+
+Day 14 upper formation reading no more than 70% of control Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-lab/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 0 / 5 | 1 |
+| Breakdown | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Combined | 0 / 5 | 1 |
+| Combined breakdown | 0 / 5 | 0 |
+| Combined unscaled | 0 / 5 | 1 |
+| Combined · measured | 0 / 5 | 1 |
+| Combined · projected average | 0 / 5 | 1 |
+| Difference | 0 / 5 | 1 |
+| Forward | 0 / 5 | 0 |
+| Forward · measured | 0 / 5 | 0 |
+| Forward · projected average | 0 / 5 | 0 |
+| Opposite | 0 / 5 | 1 |
+| Reverse | 0 / 5 | 1 |
+| Reverse · measured | 0 / 5 | 1 |
+| Reverse · projected average | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+| Unscaled | 0 / 5 | 1 |
+
+### Osteoporosis · reverse drug search · rna
+
+Myeloid RNA clears the noise, plate and cell share checks in all three donors. Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-rna/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 0 / 10 | 0 |
+| Chemistry | 0 / 10 | 0 |
+| Combined | 0 / 10 | 0 |
+| Combined · measured | 0 / 10 | 0 |
+| Combined · projected average | 0 / 10 | 0 |
+| Difference | 0 / 10 | 0 |
+| Forward | 0 / 10 | 0 |
+| Forward · measured | 0 / 10 | 0 |
+| Forward · projected average | 0 / 10 | 0 |
+| Opposite | 0 / 10 | 0 |
+| Reverse | 0 / 10 | 0 |
+| Reverse · measured | 0 / 10 | 0 |
+| Reverse · projected average | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 
