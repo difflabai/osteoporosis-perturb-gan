@@ -80,6 +80,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Direct matching moved AGK2 from 34th to first of 37. The main test missed both warnings.](docs/bridge.svg)
 
+**Adding the cell model made fracture forecasts worse for 8 of 9 drugs.** Once we had the change in hip density, using CellGemma and ParticleGAN to model bone formation and breakdown raised average error by 10%. [Which forecasts changed?](research/treatment/current_v17/HIP_FORECAST.md)
+
+![Adding the model increased average error from 0.173 to 0.191. Only alendronate improved, by less than 0.001.](docs/hip-forecast.svg)
+
 **We could finally score all three bone warnings. We still missed them.** A new way to compare RNA expanded the search from 31 drugs to all 79. The first warning ranked 24th. Matching against bone formation directly had put AGK2 first among the 37 with RNA. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
 
 ![The first low bone signal ranked 24th of 79. Scriptaid ranked 64th and AGK2 ranked 78th.](docs/expanded.svg)
