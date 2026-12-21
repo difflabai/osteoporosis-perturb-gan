@@ -1,0 +1,17 @@
+trial,series,left,right,method,label,first,second,preferred,margin,key,drug,against,status,a,n,b,m,outcome
+NCT03136484,peptide,canagliflozin,semaglutide,generated,ParticleGAN target,0.076150941011360399,0.00049053897177442688,canagliflozin,0.075660402039585975,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,direct,Measured target,0.070969408885378352,0.00032422772641069631,canagliflozin,0.07064518115896766,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,projected,Compressed target,0.071883012092780418,0.00031881962139590253,canagliflozin,0.071564192471384513,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,abundance,Reference target activity,0.053461235951600003,0.00039981148536200002,canagliflozin,0.053061424466238002,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,other,Other indications,13,17,semaglutide,-4,NCT03136484-semaglutide,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,popularity,Number of drugs,19,17,canagliflozin,2,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,enrolled,Study size,9134,7460,canagliflozin,1674,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT03136484,peptide,canagliflozin,semaglutide,alphabetical,Alphabetical,-2,-14,canagliflozin,12,NCT03136484-canagliflozin,canagliflozin,semaglutide,absent,,,,,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,generated,ParticleGAN target,0.35508268015543987,0.00049053897177442688,tirzepatide,0.35459214118366544,NCT04255433-tirzepatide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,direct,Measured target,0.33593340133872918,0.00032422772641069631,tirzepatide,0.33560917361231846,NCT04255433-tirzepatide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,projected,Compressed target,0.33606810082772659,0.00031881962139590253,tirzepatide,0.33574928120633069,NCT04255433-tirzepatide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,abundance,Reference target activity,0.045506006336799999,0.00039981148536200002,tirzepatide,0.045106194851437999,NCT04255433-tirzepatide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,other,Other indications,17,17,tie,0,NCT04255433-tie,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,popularity,Number of drugs,17,17,tie,0,NCT04255433-tie,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,enrolled,Study size,13299,14004,dulaglutide,-705,NCT04255433-dulaglutide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
+NCT04255433,peptide,tirzepatide,dulaglutide,alphabetical,Alphabetical,-17,-4,dulaglutide,-13,NCT04255433-dulaglutide,tirzepatide,dulaglutide,complete,21,6647,17,6647,unknown
