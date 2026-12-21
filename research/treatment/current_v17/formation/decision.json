@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "formation/agreement.csv": "48ddbc7f318d4cb2315d7d74c7707110df3dce63cae9d805d05d60bbd68b2268",
+    "formation/genes.csv.gz": "ba69cb6f10bce62b8cc440be5d8d1c014023e37a7ae0f11f5cacf552db6117cd",
+    "formation/lock.json": "d4b5cf94a2f0243e5c0deb65475fe76c361f1dc4c692bc6c4f3fae475ac6e2bf",
+    "formation/metrics.csv": "83e5519be8c44cc0b42d9542ca19f86fef3b0996ebb2b7e5722a49487dd97428",
+    "formation/paired.csv": "b5f997a4785cef825840afd7e0da0be0e89b0617c7b8aaf316a9dda73da0c8ab",
+    "formation/people.csv.gz": "2a6be6945725f1d9a2b873184cd8fb488096ae79edd22adc061df507135905db",
+    "formation_eval.py": "d9b6dc68504def2cced6cddb0a9c16d314456ed15bd0b48d44af443e2f08020d"
+  },
+  "external": "GSE185951_hMSCdonor_normalized_counts.txt.gz",
+  "genes": 60607,
+  "prefer_generated": false,
+  "repeatable_direction": {
+    "CALCR": false,
+    "CTSK": true,
+    "FDPS": false,
+    "PTH1R": false,
+    "SOST": false,
+    "TNFSF11": false
+  },
+  "source_sha256": "8f8494bdefbca566ea6649737622ed677ef25943f4ef17523104ccee3ba2d499"
+}
