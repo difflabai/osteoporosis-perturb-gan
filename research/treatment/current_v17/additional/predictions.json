@@ -1,0 +1,32 @@
+{
+  "digests": {
+    "direct": "c918a2b9a45fa84c8ce08219a5e12c12036b005d0ad23ab2e3da7b6406a1751b",
+    "generated": "7d4bc83a6be5b61909e73e3c1f3f371a9a23d161268d16cfa8794bee82377b19",
+    "projected": "3148400a58c82d6477713c4233ac4534f65b106a1655160590a4cbd405e711fa",
+    "reference": "7d1de4b5c21b15fb08995fff5b4351c9c8d0620ef18b6a2c657cd93bc90650bc"
+  },
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "active_receipts.py": "1cfe152e62418ca17ead13b500f4ea3aec35a1256783f5c9274007c7b8bfc5ed",
+    "additional/diagnostics.csv": "feab6aeabb691f4c75022439f0f4452366552693597f9951745b41a82fbc887a",
+    "additional/inputs.json": "8af68cd36b511c0948144c5bc02f056d290ffcd6a3d91c295b924265e76ca5a2",
+    "additional_infer.py": "0649997b686c5f4564415675ffd40e2da1cb6f272aba32d1a62461934f507317",
+    "metabolic/predictions.json": "1e8961d2ab97f6ec3688fc6330e99b07be20f6ebae96215deaaf830c72b22d22",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30"
+  },
+  "keys": [
+    "blank",
+    "CHEMBL1073",
+    "CHEMBL1481",
+    "CHEMBL1770248",
+    "CHEMBL1808388",
+    "CHEMBL2048484"
+  ]
+}

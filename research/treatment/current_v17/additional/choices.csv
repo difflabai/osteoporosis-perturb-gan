@@ -1,0 +1,394 @@
+trial,series,left,right,method,label,first,second,preferred,margin,key
+NCT01243424,pair,linagliptin,glimepiride,generated,ParticleGAN target,2.1219360680173063,0,linagliptin,2.1219360680173063,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,direct,Measured target,2.0940066609706416,0,linagliptin,2.0940066609706416,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,projected,Compressed target,2.0916687354356869,0,linagliptin,2.0916687354356869,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,abundance,Reference target activity,0.0036884065097700001,0,linagliptin,0.0036884065097700001,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,other,Other indications,16,0,linagliptin,16,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,popularity,Number of drugs,23,0,linagliptin,23,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,enrolled,Study size,11126,12947,glimepiride,-1821,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,alphabetical,Alphabetical,-9,-7,glimepiride,-2,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.053583285933318292,0.042923837926158538,linagliptin,0.010659448007159754,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,balanced_direct,Measured · Both signs,0.059897339818726816,0.046944934037887666,linagliptin,0.01295240578083915,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,balanced_projected,Compressed · Both signs,0.056417018202128535,0.04494470248076228,linagliptin,0.011472315721366255,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,positive_generated,ParticleGAN · Positive only,0.017771649080299105,-0.012655980968497184,linagliptin,0.030427630048796291,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,positive_direct,Measured · Positive only,0.024004234085184869,-0.014630254899452378,linagliptin,0.038634488984637248,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,positive_projected,Compressed · Positive only,0.026286613063264328,-0.025271436015162241,linagliptin,0.051558049078426565,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,negative_generated,ParticleGAN · Negative only,0.053748699368318109,0.055190075150033727,glimepiride,-0.0014413757817156175,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,negative_direct,Measured · Negative only,0.060675650809445841,0.055950650616720519,linagliptin,0.0047250001927253218,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,negative_projected,Compressed · Negative only,0.050984891171882048,0.05663818422867567,glimepiride,-0.0056532930567936221,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,odd_generated,ParticleGAN · Odd points,0.049759040163099032,0.041565039377132691,linagliptin,0.0081940007859663405,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,odd_direct,Measured · Odd points,0.054684596706996484,0.044372345673477913,linagliptin,0.010312251033518571,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,odd_projected,Compressed · Odd points,0.053022367240284876,0.043439439245624219,linagliptin,0.0095829279946606574,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,even_generated,ParticleGAN · Even points,0.056327521054834892,0.044120743547971082,linagliptin,0.01220677750686381,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,even_direct,Measured · Even points,0.063381818289130434,0.04931166774434248,linagliptin,0.014070150544787954,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,even_projected,Compressed · Even points,0.057690520949491522,0.045325929726879849,linagliptin,0.012364591222611673,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.021437005433382027,0.01126257083641667,glimepiride,-0.032699576269798698,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.02883866818096972,0.018842094391302567,glimepiride,-0.047680762572272287,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,adjusted_projected,Compressed · Subtract reference,-0.031094169286785631,0.011583689930726537,glimepiride,-0.042677859217512167,NCT01243424-glimepiride
+NCT01243424,pair,linagliptin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.017574445193347395,-0.01247775308194349,linagliptin,0.030052198275290883,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,uncached_direct,Measured · First gene replay,0.023789957580207997,-0.014410960579371314,linagliptin,0.038200918159579308,NCT01243424-linagliptin
+NCT01243424,pair,linagliptin,glimepiride,uncached_projected,Compressed · First gene replay,0.026041457730077995,-0.024822149607880307,linagliptin,0.050863607337958305,NCT01243424-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,generated,ParticleGAN target,2.1219360680173063,0,linagliptin,2.1219360680173063,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,direct,Measured target,2.0940066609706416,0,linagliptin,2.0940066609706416,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,projected,Compressed target,2.0916687354356869,0,linagliptin,2.0916687354356869,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,abundance,Reference target activity,0.0036884065097700001,0,linagliptin,0.0036884065097700001,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,other,Other indications,16,0,linagliptin,16,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,popularity,Number of drugs,23,0,linagliptin,23,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,enrolled,Study size,11126,12947,glimepiride,-1821,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,alphabetical,Alphabetical,-9,-7,glimepiride,-2,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.053583285933318292,0.042923837926158538,linagliptin,0.010659448007159754,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,balanced_direct,Measured · Both signs,0.059897339818726816,0.046944934037887666,linagliptin,0.01295240578083915,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,balanced_projected,Compressed · Both signs,0.056417018202128535,0.04494470248076228,linagliptin,0.011472315721366255,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,positive_generated,ParticleGAN · Positive only,0.017771649080299105,-0.012655980968497184,linagliptin,0.030427630048796291,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,positive_direct,Measured · Positive only,0.024004234085184869,-0.014630254899452378,linagliptin,0.038634488984637248,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,positive_projected,Compressed · Positive only,0.026286613063264328,-0.025271436015162241,linagliptin,0.051558049078426565,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,negative_generated,ParticleGAN · Negative only,0.053748699368318109,0.055190075150033727,glimepiride,-0.0014413757817156175,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,negative_direct,Measured · Negative only,0.060675650809445841,0.055950650616720519,linagliptin,0.0047250001927253218,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,negative_projected,Compressed · Negative only,0.050984891171882048,0.05663818422867567,glimepiride,-0.0056532930567936221,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,odd_generated,ParticleGAN · Odd points,0.049759040163099032,0.041565039377132691,linagliptin,0.0081940007859663405,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,odd_direct,Measured · Odd points,0.054684596706996484,0.044372345673477913,linagliptin,0.010312251033518571,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,odd_projected,Compressed · Odd points,0.053022367240284876,0.043439439245624219,linagliptin,0.0095829279946606574,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,even_generated,ParticleGAN · Even points,0.056327521054834892,0.044120743547971082,linagliptin,0.01220677750686381,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,even_direct,Measured · Even points,0.063381818289130434,0.04931166774434248,linagliptin,0.014070150544787954,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,even_projected,Compressed · Even points,0.057690520949491522,0.045325929726879849,linagliptin,0.012364591222611673,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.021437005433382027,0.01126257083641667,glimepiride,-0.032699576269798698,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.02883866818096972,0.018842094391302567,glimepiride,-0.047680762572272287,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,adjusted_projected,Compressed · Subtract reference,-0.031094169286785631,0.011583689930726537,glimepiride,-0.042677859217512167,NCT00622284-glimepiride
+NCT00622284,pair,linagliptin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.017574445193347395,-0.01247775308194349,linagliptin,0.030052198275290883,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,uncached_direct,Measured · First gene replay,0.023789957580207997,-0.014410960579371314,linagliptin,0.038200918159579308,NCT00622284-linagliptin
+NCT00622284,pair,linagliptin,glimepiride,uncached_projected,Compressed · First gene replay,0.026041457730077995,-0.024822149607880307,linagliptin,0.050863607337958305,NCT00622284-linagliptin
+NCT01006603,pair,saxagliptin,glimepiride,generated,ParticleGAN target,2.1219360680173063,0,saxagliptin,2.1219360680173063,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,direct,Measured target,2.0940066609706416,0,saxagliptin,2.0940066609706416,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,projected,Compressed target,2.0916687354356869,0,saxagliptin,2.0916687354356869,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,abundance,Reference target activity,0.0036884065097700001,0,saxagliptin,0.0036884065097700001,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,other,Other indications,16,0,saxagliptin,16,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,popularity,Number of drugs,23,0,saxagliptin,23,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,enrolled,Study size,2984,12947,glimepiride,-9963,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,alphabetical,Alphabetical,-13,-7,glimepiride,-6,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.032337812554456814,0.042923837926158538,glimepiride,-0.010586025371701724,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,balanced_direct,Measured · Both signs,0.056062243145230721,0.046944934037887666,saxagliptin,0.0091173091073430551,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,balanced_projected,Compressed · Both signs,0.056234900241521397,0.04494470248076228,saxagliptin,0.011290197760759117,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,positive_generated,ParticleGAN · Positive only,0.0090791863333960811,-0.012655980968497184,saxagliptin,0.021735167301893267,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,positive_direct,Measured · Positive only,0.0078900751102161208,-0.014630254899452378,saxagliptin,0.0225203300096685,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,positive_projected,Compressed · Positive only,0.0036437580320981353,-0.025271436015162241,saxagliptin,0.028915194047260374,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,negative_generated,ParticleGAN · Negative only,0.037190987185334132,0.055190075150033727,glimepiride,-0.017999087964699595,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,negative_direct,Measured · Negative only,0.078481213980657549,0.055950650616720519,saxagliptin,0.02253056336393703,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,negative_projected,Compressed · Negative only,0.090792067070088855,0.05663818422867567,saxagliptin,0.034153882841413186,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,odd_generated,ParticleGAN · Odd points,0.036658206972277327,0.041565039377132691,glimepiride,-0.0049068324048553644,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,odd_direct,Measured · Odd points,0.054463351233794394,0.044372345673477913,saxagliptin,0.010091005560316481,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,odd_projected,Compressed · Odd points,0.062129428725959279,0.043439439245624219,saxagliptin,0.018689989480335061,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,even_generated,ParticleGAN · Even points,0.026565659720329614,0.044120743547971082,glimepiride,-0.017555083827641468,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,even_direct,Measured · Even points,0.05674788119229076,0.04931166774434248,saxagliptin,0.0074362134479482797,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,even_projected,Compressed · Even points,0.041875868816927939,0.045325929726879849,glimepiride,-0.0034500609099519103,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.044370962938123648,0.01126257083641667,glimepiride,-0.05563353377454032,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.039943878429962443,0.018842094391302567,glimepiride,-0.058785972821265006,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,adjusted_projected,Compressed · Subtract reference,-0.053165855965869237,0.011583689930726537,glimepiride,-0.064749545896595775,NCT01006603-glimepiride
+NCT01006603,pair,saxagliptin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.007733484400714411,-0.01247775308194349,saxagliptin,0.0202112374826579,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,uncached_direct,Measured · First gene replay,0.0066395899534612106,-0.014410960579371314,saxagliptin,0.021050550532832522,NCT01006603-saxagliptin
+NCT01006603,pair,saxagliptin,glimepiride,uncached_projected,Compressed · First gene replay,0.0023400925821093388,-0.024822149607880307,saxagliptin,0.027162242189989645,NCT01006603-saxagliptin
+NCT00509262,pair,sitagliptin,glipizide,generated,ParticleGAN target,2.1219360680173063,0,sitagliptin,2.1219360680173063,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,direct,Measured target,2.0940066609706416,0,sitagliptin,2.0940066609706416,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,projected,Compressed target,2.0916687354356869,0,sitagliptin,2.0916687354356869,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,abundance,Reference target activity,0.0036884065097700001,0,sitagliptin,0.0036884065097700001,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,other,Other indications,16,0,sitagliptin,16,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,popularity,Number of drugs,23,0,sitagliptin,23,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,enrolled,Study size,4621,555,sitagliptin,4066,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,alphabetical,Alphabetical,-15,-8,glipizide,-7,NCT00509262-glipizide
+NCT00509262,pair,sitagliptin,glipizide,balanced_generated,ParticleGAN · Both signs,0.073400342024170853,0.029728738366265439,sitagliptin,0.043671603657905414,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,balanced_direct,Measured · Both signs,0.072939094190098946,0.019242614153503472,sitagliptin,0.053696480036595474,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,balanced_projected,Compressed · Both signs,0.085489004034938837,0.042926839248481896,sitagliptin,0.042562164786456941,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,positive_generated,ParticleGAN · Positive only,0.0074192777519779193,-0.0039570072877350617,sitagliptin,0.011376285039712981,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,positive_direct,Measured · Positive only,0.0077110576832810241,-0.012913815648761347,sitagliptin,0.020624873332042371,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,positive_projected,Compressed · Positive only,0.0050470026537694293,-0.021970950749488755,sitagliptin,0.027017953403258185,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,negative_generated,ParticleGAN · Negative only,0.097811298404768682,0.044637746210426134,sitagliptin,0.053173552194342548,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,negative_direct,Measured · Negative only,0.12679580622674777,0.035844562027071689,sitagliptin,0.090951244199676082,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,negative_projected,Compressed · Negative only,0.1133141040048703,0.068011287582214905,sitagliptin,0.045302816422655393,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,odd_generated,ParticleGAN · Odd points,0.075342681315616514,0.0220524617214541,sitagliptin,0.053290219594162413,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,odd_direct,Measured · Odd points,0.075119050644685118,0.015041352470486966,sitagliptin,0.060077698174198155,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,odd_projected,Compressed · Odd points,0.082939301420458883,0.042068604663523163,sitagliptin,0.04087069675693572,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,even_generated,ParticleGAN · Even points,0.067659637478944837,0.038061962492085308,sitagliptin,0.029597674986859529,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,even_direct,Measured · Even points,0.068056186131365118,0.023911383550634675,sitagliptin,0.044144802580730447,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,even_projected,Compressed · Even points,0.08251873557633771,0.040505916600416074,sitagliptin,0.042012818975921636,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,adjusted_generated,ParticleGAN · Subtract reference,-0.014675030006414871,-0.020887496302197901,sitagliptin,0.0062124662957830298,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,adjusted_direct,Measured · Subtract reference,-0.028654021755715808,-0.033128837638561989,sitagliptin,0.0044748158828461816,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,adjusted_projected,Compressed · Subtract reference,-0.027833125082845515,-0.023027941573000043,glipizide,-0.0048051835098454725,NCT00509262-glipizide
+NCT00509262,pair,sitagliptin,glipizide,uncached_generated,ParticleGAN · First gene replay,0.0072467571615534038,-0.0039260273743810447,sitagliptin,0.011172784535934448,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,uncached_direct,Measured · First gene replay,0.0075908507891876377,-0.01286935914137385,sitagliptin,0.020460209930561489,NCT00509262-sitagliptin
+NCT00509262,pair,sitagliptin,glipizide,uncached_projected,Compressed · First gene replay,0.0050103000037459381,-0.021794526308542915,sitagliptin,0.026804826312288851,NCT00509262-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,generated,ParticleGAN target,2.1219360680173063,0,sitagliptin,2.1219360680173063,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,direct,Measured target,2.0940066609706416,0,sitagliptin,2.0940066609706416,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,projected,Compressed target,2.0916687354356869,0,sitagliptin,2.0916687354356869,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,abundance,Reference target activity,0.0036884065097700001,0,sitagliptin,0.0036884065097700001,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,other,Other indications,16,0,sitagliptin,16,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,popularity,Number of drugs,23,0,sitagliptin,23,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,enrolled,Study size,4621,555,sitagliptin,4066,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,alphabetical,Alphabetical,-15,-8,glipizide,-7,NCT00509236-glipizide
+NCT00509236,pair,sitagliptin,glipizide,balanced_generated,ParticleGAN · Both signs,0.073400342024170853,0.029728738366265439,sitagliptin,0.043671603657905414,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,balanced_direct,Measured · Both signs,0.072939094190098946,0.019242614153503472,sitagliptin,0.053696480036595474,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,balanced_projected,Compressed · Both signs,0.085489004034938837,0.042926839248481896,sitagliptin,0.042562164786456941,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,positive_generated,ParticleGAN · Positive only,0.0074192777519779193,-0.0039570072877350617,sitagliptin,0.011376285039712981,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,positive_direct,Measured · Positive only,0.0077110576832810241,-0.012913815648761347,sitagliptin,0.020624873332042371,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,positive_projected,Compressed · Positive only,0.0050470026537694293,-0.021970950749488755,sitagliptin,0.027017953403258185,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,negative_generated,ParticleGAN · Negative only,0.097811298404768682,0.044637746210426134,sitagliptin,0.053173552194342548,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,negative_direct,Measured · Negative only,0.12679580622674777,0.035844562027071689,sitagliptin,0.090951244199676082,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,negative_projected,Compressed · Negative only,0.1133141040048703,0.068011287582214905,sitagliptin,0.045302816422655393,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,odd_generated,ParticleGAN · Odd points,0.075342681315616514,0.0220524617214541,sitagliptin,0.053290219594162413,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,odd_direct,Measured · Odd points,0.075119050644685118,0.015041352470486966,sitagliptin,0.060077698174198155,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,odd_projected,Compressed · Odd points,0.082939301420458883,0.042068604663523163,sitagliptin,0.04087069675693572,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,even_generated,ParticleGAN · Even points,0.067659637478944837,0.038061962492085308,sitagliptin,0.029597674986859529,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,even_direct,Measured · Even points,0.068056186131365118,0.023911383550634675,sitagliptin,0.044144802580730447,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,even_projected,Compressed · Even points,0.08251873557633771,0.040505916600416074,sitagliptin,0.042012818975921636,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,adjusted_generated,ParticleGAN · Subtract reference,-0.014675030006414871,-0.020887496302197901,sitagliptin,0.0062124662957830298,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,adjusted_direct,Measured · Subtract reference,-0.028654021755715808,-0.033128837638561989,sitagliptin,0.0044748158828461816,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,adjusted_projected,Compressed · Subtract reference,-0.027833125082845515,-0.023027941573000043,glipizide,-0.0048051835098454725,NCT00509236-glipizide
+NCT00509236,pair,sitagliptin,glipizide,uncached_generated,ParticleGAN · First gene replay,0.0072467571615534038,-0.0039260273743810447,sitagliptin,0.011172784535934448,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,uncached_direct,Measured · First gene replay,0.0075908507891876377,-0.01286935914137385,sitagliptin,0.020460209930561489,NCT00509236-sitagliptin
+NCT00509236,pair,sitagliptin,glipizide,uncached_projected,Compressed · First gene replay,0.0050103000037459381,-0.021794526308542915,sitagliptin,0.026804826312288851,NCT00509236-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,generated,ParticleGAN target,2.1219360680173063,2.1219360680173063,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,direct,Measured target,2.0940066609706416,2.0940066609706416,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,projected,Compressed target,2.0916687354356869,2.0916687354356869,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,abundance,Reference target activity,0.0036884065097700001,0.0036884065097700001,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,other,Other indications,16,16,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,popularity,Number of drugs,23,23,tie,0,NCT01841697-tie
+NCT01841697,pair,omarigliptin,sitagliptin,enrolled,Study size,642,4621,sitagliptin,-3979,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,alphabetical,Alphabetical,-12,-15,omarigliptin,3,NCT01841697-omarigliptin
+NCT01841697,pair,omarigliptin,sitagliptin,balanced_generated,ParticleGAN · Both signs,0.013405575954817577,0.073400342024170853,sitagliptin,-0.059994766069353278,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,balanced_direct,Measured · Both signs,0.030957959348376137,0.072939094190098946,sitagliptin,-0.041981134841722806,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,balanced_projected,Compressed · Both signs,0.027986280775606057,0.085489004034938837,sitagliptin,-0.057502723259332783,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,positive_generated,ParticleGAN · Positive only,-0.0043689047333483524,0.0074192777519779193,sitagliptin,-0.011788182485326272,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,positive_direct,Measured · Positive only,-0.0021201774395387374,0.0077110576832810241,sitagliptin,-0.009831235122819762,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,positive_projected,Compressed · Positive only,-0.0052434672971604689,0.0050470026537694293,sitagliptin,-0.010290469950929897,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,negative_generated,ParticleGAN · Negative only,0.046073989471687254,0.097811298404768682,sitagliptin,-0.051737308933081427,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,negative_direct,Measured · Negative only,0.084776158119249406,0.12679580622674777,sitagliptin,-0.042019648107498364,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,negative_projected,Compressed · Negative only,0.077726812975857665,0.1133141040048703,sitagliptin,-0.035587291029012633,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,odd_generated,ParticleGAN · Odd points,0.011977777488530876,0.075342681315616514,sitagliptin,-0.063364903827085636,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,odd_direct,Measured · Odd points,0.030385224533400153,0.075119050644685118,sitagliptin,-0.044733826111284965,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,odd_projected,Compressed · Odd points,0.030279172631066237,0.082939301420458883,sitagliptin,-0.052660128789392649,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,even_generated,ParticleGAN · Even points,0.014751848772156633,0.067659637478944837,sitagliptin,-0.052907788706788202,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,even_direct,Measured · Even points,0.031293083916711352,0.068056186131365118,sitagliptin,-0.036763102214653766,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,even_projected,Compressed · Even points,0.025284635051413634,0.08251873557633771,sitagliptin,-0.057234100524924073,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,adjusted_generated,ParticleGAN · Subtract reference,-0.037904972316823528,-0.014675030006414871,sitagliptin,-0.023229942310408657,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,adjusted_direct,Measured · Subtract reference,-0.030657086095780269,-0.028654021755715808,sitagliptin,-0.0020030643400644615,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,adjusted_projected,Compressed · Subtract reference,-0.038049188848311266,-0.027833125082845515,sitagliptin,-0.010216063765465751,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,uncached_generated,ParticleGAN · First gene replay,-0.0044868682672520137,0.0072467571615534038,sitagliptin,-0.011733625428805418,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,uncached_direct,Measured · First gene replay,-0.0022810774533065163,0.0075908507891876377,sitagliptin,-0.0098719282424941535,NCT01841697-sitagliptin
+NCT01841697,pair,omarigliptin,sitagliptin,uncached_projected,Compressed · First gene replay,-0.005397015481397139,0.0050103000037459381,sitagliptin,-0.010407315485143077,NCT01841697-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,generated,ParticleGAN target,0.076150941011360399,2.1219360680173063,sitagliptin,-2.0457851270059457,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,direct,Measured target,0.070969408885378352,2.0940066609706416,sitagliptin,-2.0230372520852633,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,projected,Compressed target,0.071883012092780418,2.0916687354356869,sitagliptin,-2.0197857233429066,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,abundance,Reference target activity,0.053461235951600003,0.0036884065097700001,canagliflozin,0.049772829441830001,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,other,Other indications,13,16,sitagliptin,-3,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,popularity,Number of drugs,19,23,sitagliptin,-4,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,enrolled,Study size,9134,4621,canagliflozin,4513,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,alphabetical,Alphabetical,-2,-15,canagliflozin,13,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,balanced_generated,ParticleGAN · Both signs,0.044207148023437955,0.073400342024170853,sitagliptin,-0.029193194000732899,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,balanced_direct,Measured · Both signs,0.05430657173098806,0.072939094190098946,sitagliptin,-0.018632522459110887,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,balanced_projected,Compressed · Both signs,0.052881882661343686,0.085489004034938837,sitagliptin,-0.032607121373595151,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,positive_generated,ParticleGAN · Positive only,0.025774818279911679,0.0074192777519779193,canagliflozin,0.018355540527933759,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,positive_direct,Measured · Positive only,0.026997346602892498,0.0077110576832810241,canagliflozin,0.019286288919611476,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,positive_projected,Compressed · Positive only,0.030529184886410238,0.0050470026537694293,canagliflozin,0.025482182232640808,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,negative_generated,ParticleGAN · Negative only,0.036715060500877465,0.097811298404768682,sitagliptin,-0.061096237903891217,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,negative_direct,Measured · Negative only,0.05223696187314017,0.12679580622674777,sitagliptin,-0.074558844353607601,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,negative_projected,Compressed · Negative only,0.044131286714193335,0.1133141040048703,sitagliptin,-0.069182817290676962,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,odd_generated,ParticleGAN · Odd points,0.040995053494832935,0.075342681315616514,sitagliptin,-0.034347627820783579,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,odd_direct,Measured · Odd points,0.051432570389602819,0.075119050644685118,sitagliptin,-0.023686480255082298,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,odd_projected,Compressed · Odd points,0.040247074126756925,0.082939301420458883,sitagliptin,-0.042692227293701958,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,even_generated,ParticleGAN · Even points,0.046126640262816092,0.067659637478944837,sitagliptin,-0.021532997216128745,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,even_direct,Measured · Even points,0.054132181974810636,0.068056186131365118,sitagliptin,-0.013924004156554481,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,even_projected,Compressed · Even points,0.0593342629479418,0.08251873557633771,sitagliptin,-0.023184472628395909,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,adjusted_generated,ParticleGAN · Subtract reference,-0.038076343668595219,-0.014675030006414871,sitagliptin,-0.023401313662180349,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,adjusted_direct,Measured · Subtract reference,-0.043321759049891079,-0.028654021755715808,sitagliptin,-0.014667737294175271,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,adjusted_projected,Compressed · Subtract reference,-0.052574625686651659,-0.027833125082845515,sitagliptin,-0.024741500603806144,NCT01137812-sitagliptin
+NCT01137812,pair,canagliflozin,sitagliptin,uncached_generated,ParticleGAN · First gene replay,0.025738753631134537,0.0072467571615534038,canagliflozin,0.018491996469581135,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,uncached_direct,Measured · First gene replay,0.026947509761802289,0.0075908507891876377,canagliflozin,0.019356658972614651,NCT01137812-canagliflozin
+NCT01137812,pair,canagliflozin,sitagliptin,uncached_projected,Compressed · First gene replay,0.03060975517577114,0.0050103000037459381,canagliflozin,0.0255994551720252,NCT01137812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,generated,ParticleGAN target,0.076150941011360399,0,canagliflozin,0.076150941011360399,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,direct,Measured target,0.070969408885378352,0,canagliflozin,0.070969408885378352,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,projected,Compressed target,0.071883012092780418,0,canagliflozin,0.071883012092780418,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,abundance,Reference target activity,0.053461235951600003,0,canagliflozin,0.053461235951600003,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,other,Other indications,13,0,canagliflozin,13,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,popularity,Number of drugs,19,0,canagliflozin,19,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,enrolled,Study size,9134,12947,glimepiride,-3813,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,alphabetical,Alphabetical,-2,-7,canagliflozin,5,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.044207148023437955,0.042923837926158538,canagliflozin,0.0012833100972794165,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,balanced_direct,Measured · Both signs,0.05430657173098806,0.046944934037887666,canagliflozin,0.0073616376931003938,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,balanced_projected,Compressed · Both signs,0.052881882661343686,0.04494470248076228,canagliflozin,0.007937180180581406,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,positive_generated,ParticleGAN · Positive only,0.025774818279911679,-0.012655980968497184,canagliflozin,0.038430799248408865,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,positive_direct,Measured · Positive only,0.026997346602892498,-0.014630254899452378,canagliflozin,0.041627601502344874,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,positive_projected,Compressed · Positive only,0.030529184886410238,-0.025271436015162241,canagliflozin,0.055800620901572479,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,negative_generated,ParticleGAN · Negative only,0.036715060500877465,0.055190075150033727,glimepiride,-0.018475014649156261,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,negative_direct,Measured · Negative only,0.05223696187314017,0.055950650616720519,glimepiride,-0.0037136887435803498,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,negative_projected,Compressed · Negative only,0.044131286714193335,0.05663818422867567,glimepiride,-0.012506897514482335,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,odd_generated,ParticleGAN · Odd points,0.040995053494832935,0.041565039377132691,glimepiride,-0.00056998588229975611,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,odd_direct,Measured · Odd points,0.051432570389602819,0.044372345673477913,canagliflozin,0.0070602247161249063,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,odd_projected,Compressed · Odd points,0.040247074126756925,0.043439439245624219,glimepiride,-0.0031923651188672936,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,even_generated,ParticleGAN · Even points,0.046126640262816092,0.044120743547971082,canagliflozin,0.0020058967148450096,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,even_direct,Measured · Even points,0.054132181974810636,0.04931166774434248,canagliflozin,0.0048205142304681564,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,even_projected,Compressed · Even points,0.0593342629479418,0.045325929726879849,canagliflozin,0.014008333221061951,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.038076343668595219,0.01126257083641667,glimepiride,-0.049338914505011891,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.043321759049891079,0.018842094391302567,glimepiride,-0.062163853441193642,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,adjusted_projected,Compressed · Subtract reference,-0.052574625686651659,0.011583689930726537,glimepiride,-0.064158315617378198,NCT00968812-glimepiride
+NCT00968812,pair,canagliflozin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.025738753631134537,-0.01247775308194349,canagliflozin,0.038216506713078024,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,uncached_direct,Measured · First gene replay,0.026947509761802289,-0.014410960579371314,canagliflozin,0.041358470341173605,NCT00968812-canagliflozin
+NCT00968812,pair,canagliflozin,glimepiride,uncached_projected,Compressed · First gene replay,0.03060975517577114,-0.024822149607880307,canagliflozin,0.055431904783651446,NCT00968812-canagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,generated,ParticleGAN target,0.076150941011360399,0,empagliflozin,0.076150941011360399,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,direct,Measured target,0.070969408885378352,0,empagliflozin,0.070969408885378352,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,projected,Compressed target,0.071883012092780418,0,empagliflozin,0.071883012092780418,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,abundance,Reference target activity,0.053461235951600003,0,empagliflozin,0.053461235951600003,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,other,Other indications,13,0,empagliflozin,13,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,popularity,Number of drugs,19,0,empagliflozin,19,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,enrolled,Study size,13449,12947,empagliflozin,502,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,alphabetical,Alphabetical,-5,-7,empagliflozin,2,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.069347913668583588,0.042923837926158538,empagliflozin,0.02642407574242505,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,balanced_direct,Measured · Both signs,0.082185244987909772,0.046944934037887666,empagliflozin,0.035240310950022107,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,balanced_projected,Compressed · Both signs,0.10323043745595588,0.04494470248076228,empagliflozin,0.058285734975193598,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,positive_generated,ParticleGAN · Positive only,0.00086571411350301684,-0.012655980968497184,empagliflozin,0.0135216950820002,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,positive_direct,Measured · Positive only,-0.0044695890696411205,-0.014630254899452378,empagliflozin,0.010160665829811257,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,positive_projected,Compressed · Positive only,-0.013234636632252871,-0.025271436015162241,empagliflozin,0.01203679938290937,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,negative_generated,ParticleGAN · Negative only,0.088901125832976033,0.055190075150033727,empagliflozin,0.033711050682942306,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,negative_direct,Measured · Negative only,0.1170462321849854,0.055950650616720519,empagliflozin,0.061095581568264883,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,negative_projected,Compressed · Negative only,0.11977615094596344,0.05663818422867567,empagliflozin,0.063137966717287775,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,odd_generated,ParticleGAN · Odd points,0.086429151544067537,0.041565039377132691,empagliflozin,0.044864112166934846,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,odd_direct,Measured · Odd points,0.0760674028003481,0.044372345673477913,empagliflozin,0.031695057126870187,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,odd_projected,Compressed · Odd points,0.097049194326274485,0.043439439245624219,empagliflozin,0.053609755080650266,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,even_generated,ParticleGAN · Even points,0.045521666077675389,0.044120743547971082,empagliflozin,0.0014009225297043071,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,even_direct,Measured · Even points,0.087068296786885657,0.04931166774434248,empagliflozin,0.037756629042543177,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,even_projected,Compressed · Even points,0.10201521906710535,0.045325929726879849,empagliflozin,0.056689289340225504,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.013011190816710235,0.01126257083641667,glimepiride,-0.024273761653126905,NCT01167881-glimepiride
+NCT01167881,pair,empagliflozin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.015836418871853514,0.018842094391302567,glimepiride,-0.034678513263156081,NCT01167881-glimepiride
+NCT01167881,pair,empagliflozin,glimepiride,adjusted_projected,Compressed · Subtract reference,0.014960889842196829,0.011583689930726537,empagliflozin,0.0033771999114702925,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.0010609787154166838,-0.01247775308194349,empagliflozin,0.013538731797360173,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,uncached_direct,Measured · First gene replay,-0.0042052200749670837,-0.014410960579371314,empagliflozin,0.01020574050440423,NCT01167881-empagliflozin
+NCT01167881,pair,empagliflozin,glimepiride,uncached_projected,Compressed · First gene replay,-0.012794468373162216,-0.024822149607880307,empagliflozin,0.012027681234718091,NCT01167881-empagliflozin
+NCT03115112,pair,bexagliflozin,sitagliptin,generated,ParticleGAN target,0.076150941011360399,2.1219360680173063,sitagliptin,-2.0457851270059457,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,direct,Measured target,0.070969408885378352,2.0940066609706416,sitagliptin,-2.0230372520852633,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,projected,Compressed target,0.071883012092780418,2.0916687354356869,sitagliptin,-2.0197857233429066,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,abundance,Reference target activity,0.053461235951600003,0.0036884065097700001,bexagliflozin,0.049772829441830001,NCT03115112-bexagliflozin
+NCT03115112,pair,bexagliflozin,sitagliptin,other,Other indications,13,16,sitagliptin,-3,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,popularity,Number of drugs,19,23,sitagliptin,-4,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,enrolled,Study size,3110,4621,sitagliptin,-1511,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,alphabetical,Alphabetical,-1,-15,bexagliflozin,14,NCT03115112-bexagliflozin
+NCT03115112,pair,bexagliflozin,sitagliptin,balanced_generated,ParticleGAN · Both signs,0.041845224079045888,0.073400342024170853,sitagliptin,-0.031555117945124965,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,balanced_direct,Measured · Both signs,0.044004416727480705,0.072939094190098946,sitagliptin,-0.028934677462618241,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,balanced_projected,Compressed · Both signs,0.049290303278080448,0.085489004034938837,sitagliptin,-0.036198700756858389,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,positive_generated,ParticleGAN · Positive only,-0.0057416149120211512,0.0074192777519779193,sitagliptin,-0.013160892663999071,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,positive_direct,Measured · Positive only,-0.012911268799498334,0.0077110576832810241,sitagliptin,-0.020622326482779358,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,positive_projected,Compressed · Positive only,-0.020651550085053635,0.0050470026537694293,sitagliptin,-0.025698552738823065,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,negative_generated,ParticleGAN · Negative only,0.048360334473381693,0.097811298404768682,sitagliptin,-0.049450963931386989,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,negative_direct,Measured · Negative only,0.063708862290832793,0.12679580622674777,sitagliptin,-0.063086943935914977,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,negative_projected,Compressed · Negative only,0.069331368465220214,0.1133141040048703,sitagliptin,-0.043982735539650084,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,odd_generated,ParticleGAN · Odd points,0.043084273657743505,0.075342681315616514,sitagliptin,-0.032258407657873009,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,odd_direct,Measured · Odd points,0.049130859376650002,0.075119050644685118,sitagliptin,-0.025988191268035116,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,odd_projected,Compressed · Odd points,0.05719417558021242,0.082939301420458883,sitagliptin,-0.025745125840246463,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,even_generated,ParticleGAN · Even points,0.040451842182422593,0.067659637478944837,sitagliptin,-0.027207795296522244,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,even_direct,Measured · Even points,0.037002408975253247,0.068056186131365118,sitagliptin,-0.031053777156111871,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,even_projected,Compressed · Even points,0.042038090904816292,0.08251873557633771,sitagliptin,-0.040480644671521418,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,adjusted_generated,ParticleGAN · Subtract reference,-0.010866443691172421,-0.014675030006414871,bexagliflozin,0.0038085863152424494,NCT03115112-bexagliflozin
+NCT03115112,pair,bexagliflozin,sitagliptin,adjusted_direct,Measured · Subtract reference,-0.032305548274329451,-0.028654021755715808,sitagliptin,-0.0036515265186136438,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,adjusted_projected,Compressed · Subtract reference,-0.031605986142857638,-0.027833125082845515,sitagliptin,-0.0037728610600121226,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,uncached_generated,ParticleGAN · First gene replay,-0.0055914460228455171,0.0072467571615534038,sitagliptin,-0.012838203184398921,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,uncached_direct,Measured · First gene replay,-0.012727384976631293,0.0075908507891876377,sitagliptin,-0.02031823576581893,NCT03115112-sitagliptin
+NCT03115112,pair,bexagliflozin,sitagliptin,uncached_projected,Compressed · First gene replay,-0.020243468827739301,0.0050103000037459381,sitagliptin,-0.025253768831485238,NCT03115112-sitagliptin
+NCT01422876,pair,empagliflozin,linagliptin,generated,ParticleGAN target,0.076150941011360399,2.1219360680173063,linagliptin,-2.0457851270059457,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,direct,Measured target,0.070969408885378352,2.0940066609706416,linagliptin,-2.0230372520852633,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,projected,Compressed target,0.071883012092780418,2.0916687354356869,linagliptin,-2.0197857233429066,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,abundance,Reference target activity,0.053461235951600003,0.0036884065097700001,empagliflozin,0.049772829441830001,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,other,Other indications,13,16,linagliptin,-3,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,popularity,Number of drugs,19,23,linagliptin,-4,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,enrolled,Study size,13449,11126,empagliflozin,2323,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,alphabetical,Alphabetical,-5,-9,empagliflozin,4,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,balanced_generated,ParticleGAN · Both signs,0.069347913668583588,0.053583285933318292,empagliflozin,0.015764627735265296,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,balanced_direct,Measured · Both signs,0.082185244987909772,0.059897339818726816,empagliflozin,0.022287905169182956,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,balanced_projected,Compressed · Both signs,0.10323043745595588,0.056417018202128535,empagliflozin,0.046813419253827343,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,positive_generated,ParticleGAN · Positive only,0.00086571411350301684,0.017771649080299105,linagliptin,-0.016905934966796089,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,positive_direct,Measured · Positive only,-0.0044695890696411205,0.024004234085184869,linagliptin,-0.028473823154825988,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,positive_projected,Compressed · Positive only,-0.013234636632252871,0.026286613063264328,linagliptin,-0.039521249695517201,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,negative_generated,ParticleGAN · Negative only,0.088901125832976033,0.053748699368318109,empagliflozin,0.035152426464657924,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,negative_direct,Measured · Negative only,0.1170462321849854,0.060675650809445841,empagliflozin,0.056370581375539561,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,negative_projected,Compressed · Negative only,0.11977615094596344,0.050984891171882048,empagliflozin,0.068791259774081404,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,odd_generated,ParticleGAN · Odd points,0.086429151544067537,0.049759040163099032,empagliflozin,0.036670111380968505,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,odd_direct,Measured · Odd points,0.0760674028003481,0.054684596706996484,empagliflozin,0.021382806093351615,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,odd_projected,Compressed · Odd points,0.097049194326274485,0.053022367240284876,empagliflozin,0.044026827085989609,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,even_generated,ParticleGAN · Even points,0.045521666077675389,0.056327521054834892,linagliptin,-0.010805854977159503,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,even_direct,Measured · Even points,0.087068296786885657,0.063381818289130434,empagliflozin,0.023686478497755223,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,even_projected,Compressed · Even points,0.10201521906710535,0.057690520949491522,empagliflozin,0.044324698117613831,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,adjusted_generated,ParticleGAN · Subtract reference,-0.013011190816710235,-0.021437005433382027,empagliflozin,0.008425814616671792,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,adjusted_direct,Measured · Subtract reference,-0.015836418871853514,-0.02883866818096972,empagliflozin,0.013002249309116205,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,adjusted_projected,Compressed · Subtract reference,0.014960889842196829,-0.031094169286785631,empagliflozin,0.046055059128982459,NCT01422876-empagliflozin
+NCT01422876,pair,empagliflozin,linagliptin,uncached_generated,ParticleGAN · First gene replay,0.0010609787154166838,0.017574445193347395,linagliptin,-0.01651346647793071,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,uncached_direct,Measured · First gene replay,-0.0042052200749670837,0.023789957580207997,linagliptin,-0.02799517765517508,NCT01422876-linagliptin
+NCT01422876,pair,empagliflozin,linagliptin,uncached_projected,Compressed · First gene replay,-0.012794468373162216,0.026041457730077995,linagliptin,-0.038835926103240215,NCT01422876-linagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,generated,ParticleGAN target,0.076150941011360399,2.1219360680173063,sitagliptin,-2.0457851270059457,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,direct,Measured target,0.070969408885378352,2.0940066609706416,sitagliptin,-2.0230372520852633,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,projected,Compressed target,0.071883012092780418,2.0916687354356869,sitagliptin,-2.0197857233429066,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,abundance,Reference target activity,0.053461235951600003,0.0036884065097700001,ertugliflozin,0.049772829441830001,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,other,Other indications,13,16,sitagliptin,-3,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,popularity,Number of drugs,19,23,sitagliptin,-4,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,enrolled,Study size,11269,4621,ertugliflozin,6648,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,alphabetical,Alphabetical,-6,-15,ertugliflozin,9,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,balanced_generated,ParticleGAN · Both signs,0.035716298915316594,0.073400342024170853,sitagliptin,-0.037684043108854259,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,balanced_direct,Measured · Both signs,0.030508986270999856,0.072939094190098946,sitagliptin,-0.04243010791909909,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,balanced_projected,Compressed · Both signs,0.05331191260110154,0.085489004034938837,sitagliptin,-0.032177091433837297,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,positive_generated,ParticleGAN · Positive only,0.0051635145292278544,0.0074192777519779193,sitagliptin,-0.002255763222750065,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,positive_direct,Measured · Positive only,0.0050690391968910668,0.0077110576832810241,sitagliptin,-0.0026420184863899573,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,positive_projected,Compressed · Positive only,0.0087595979076847547,0.0050470026537694293,ertugliflozin,0.0037125952539153254,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,negative_generated,ParticleGAN · Negative only,0.038586274355381131,0.097811298404768682,sitagliptin,-0.059225024049387551,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,negative_direct,Measured · Negative only,0.034745233301456985,0.12679580622674777,sitagliptin,-0.092050572925290786,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,negative_projected,Compressed · Negative only,0.060188863131504802,0.1133141040048703,sitagliptin,-0.053125240873365495,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,odd_generated,ParticleGAN · Odd points,0.036007944368135328,0.075342681315616514,sitagliptin,-0.039334736947481186,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,odd_direct,Measured · Odd points,0.014052953621817488,0.075119050644685118,sitagliptin,-0.061066097022867631,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,odd_projected,Compressed · Odd points,0.053506708064770224,0.082939301420458883,sitagliptin,-0.029432593355688659,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,even_generated,ParticleGAN · Even points,0.033107965496507109,0.067659637478944837,sitagliptin,-0.034551671982437727,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,even_direct,Measured · Even points,0.041530424177590709,0.068056186131365118,sitagliptin,-0.026525761953774409,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,even_projected,Compressed · Even points,0.049311138995487246,0.08251873557633771,sitagliptin,-0.033207596580850464,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,adjusted_generated,ParticleGAN · Subtract reference,-0.008692000588669823,-0.014675030006414871,ertugliflozin,0.0059830294177450477,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,adjusted_direct,Measured · Subtract reference,-0.026562927897729842,-0.028654021755715808,ertugliflozin,0.0020910938579859657,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,adjusted_projected,Compressed · Subtract reference,-0.017621002888334656,-0.027833125082845515,ertugliflozin,0.010212122194510859,NCT02099110-ertugliflozin
+NCT02099110,pair,ertugliflozin,sitagliptin,uncached_generated,ParticleGAN · First gene replay,0.0051878396809994691,0.0072467571615534038,sitagliptin,-0.0020589174805539347,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,uncached_direct,Measured · First gene replay,0.005064013275236391,0.0075908507891876377,sitagliptin,-0.0025268375139512467,NCT02099110-sitagliptin
+NCT02099110,pair,ertugliflozin,sitagliptin,uncached_projected,Compressed · First gene replay,0.0089204508117567884,0.0050103000037459381,ertugliflozin,0.0039101508080108503,NCT02099110-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,generated,ParticleGAN target,0.076150941011360399,0,ertugliflozin,0.076150941011360399,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,direct,Measured target,0.070969408885378352,0,ertugliflozin,0.070969408885378352,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,projected,Compressed target,0.071883012092780418,0,ertugliflozin,0.071883012092780418,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,abundance,Reference target activity,0.053461235951600003,0,ertugliflozin,0.053461235951600003,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,other,Other indications,13,0,ertugliflozin,13,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,popularity,Number of drugs,19,0,ertugliflozin,19,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,enrolled,Study size,11269,12947,glimepiride,-1678,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,alphabetical,Alphabetical,-6,-7,ertugliflozin,1,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,balanced_generated,ParticleGAN · Both signs,0.035716298915316594,0.042923837926158538,glimepiride,-0.0072075390108419443,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,balanced_direct,Measured · Both signs,0.030508986270999856,0.046944934037887666,glimepiride,-0.01643594776688781,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,balanced_projected,Compressed · Both signs,0.05331191260110154,0.04494470248076228,ertugliflozin,0.0083672101203392593,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,positive_generated,ParticleGAN · Positive only,0.0051635145292278544,-0.012655980968497184,ertugliflozin,0.017819495497725039,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,positive_direct,Measured · Positive only,0.0050690391968910668,-0.014630254899452378,ertugliflozin,0.019699294096343446,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,positive_projected,Compressed · Positive only,0.0087595979076847547,-0.025271436015162241,ertugliflozin,0.034031033922846995,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,negative_generated,ParticleGAN · Negative only,0.038586274355381131,0.055190075150033727,glimepiride,-0.016603800794652596,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,negative_direct,Measured · Negative only,0.034745233301456985,0.055950650616720519,glimepiride,-0.021205417315263535,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,negative_projected,Compressed · Negative only,0.060188863131504802,0.05663818422867567,ertugliflozin,0.0035506789028291325,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,odd_generated,ParticleGAN · Odd points,0.036007944368135328,0.041565039377132691,glimepiride,-0.0055570950089973634,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,odd_direct,Measured · Odd points,0.014052953621817488,0.044372345673477913,glimepiride,-0.030319392051660427,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,odd_projected,Compressed · Odd points,0.053506708064770224,0.043439439245624219,ertugliflozin,0.010067268819146005,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,even_generated,ParticleGAN · Even points,0.033107965496507109,0.044120743547971082,glimepiride,-0.011012778051463973,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,even_direct,Measured · Even points,0.041530424177590709,0.04931166774434248,glimepiride,-0.0077812435667517707,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,even_projected,Compressed · Even points,0.049311138995487246,0.045325929726879849,ertugliflozin,0.0039852092686073967,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,adjusted_generated,ParticleGAN · Subtract reference,-0.008692000588669823,0.01126257083641667,glimepiride,-0.019954571425086491,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,adjusted_direct,Measured · Subtract reference,-0.026562927897729842,0.018842094391302567,glimepiride,-0.045405022289032412,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,adjusted_projected,Compressed · Subtract reference,-0.017621002888334656,0.011583689930726537,glimepiride,-0.029204692819061191,NCT01999218-glimepiride
+NCT01999218,pair,ertugliflozin,glimepiride,uncached_generated,ParticleGAN · First gene replay,0.0051878396809994691,-0.01247775308194349,ertugliflozin,0.01766559276294296,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,uncached_direct,Measured · First gene replay,0.005064013275236391,-0.014410960579371314,ertugliflozin,0.019474973854607704,NCT01999218-ertugliflozin
+NCT01999218,pair,ertugliflozin,glimepiride,uncached_projected,Compressed · First gene replay,0.0089204508117567884,-0.024822149607880307,ertugliflozin,0.033742600419637094,NCT01999218-ertugliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,generated,ParticleGAN target,0.076150941011360399,0.00049053897177442688,canagliflozin,0.075660402039585975,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,direct,Measured target,0.070969408885378352,0.00032422772641069631,canagliflozin,0.07064518115896766,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,projected,Compressed target,0.071883012092780418,0.00031881962139590253,canagliflozin,0.071564192471384513,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,abundance,Reference target activity,0.053461235951600003,0.00039981148536200002,canagliflozin,0.053061424466238002,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,other,Other indications,13,17,semaglutide,-4,NCT03136484-semaglutide
+NCT03136484,peptide,canagliflozin,semaglutide,popularity,Number of drugs,19,17,canagliflozin,2,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,enrolled,Study size,9134,7460,canagliflozin,1674,NCT03136484-canagliflozin
+NCT03136484,peptide,canagliflozin,semaglutide,alphabetical,Alphabetical,-2,-14,canagliflozin,12,NCT03136484-canagliflozin
+NCT04255433,peptide,tirzepatide,dulaglutide,generated,ParticleGAN target,0.35508268015543987,0.00049053897177442688,tirzepatide,0.35459214118366544,NCT04255433-tirzepatide
+NCT04255433,peptide,tirzepatide,dulaglutide,direct,Measured target,0.33593340133872918,0.00032422772641069631,tirzepatide,0.33560917361231846,NCT04255433-tirzepatide
+NCT04255433,peptide,tirzepatide,dulaglutide,projected,Compressed target,0.33606810082772659,0.00031881962139590253,tirzepatide,0.33574928120633069,NCT04255433-tirzepatide
+NCT04255433,peptide,tirzepatide,dulaglutide,abundance,Reference target activity,0.045506006336799999,0.00039981148536200002,tirzepatide,0.045106194851437999,NCT04255433-tirzepatide
+NCT04255433,peptide,tirzepatide,dulaglutide,other,Other indications,17,17,tie,0,NCT04255433-tie
+NCT04255433,peptide,tirzepatide,dulaglutide,popularity,Number of drugs,17,17,tie,0,NCT04255433-tie
+NCT04255433,peptide,tirzepatide,dulaglutide,enrolled,Study size,13299,14004,dulaglutide,-705,NCT04255433-dulaglutide
+NCT04255433,peptide,tirzepatide,dulaglutide,alphabetical,Alphabetical,-17,-4,dulaglutide,-13,NCT04255433-dulaglutide
