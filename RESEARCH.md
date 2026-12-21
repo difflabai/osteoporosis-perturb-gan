@@ -2,19 +2,19 @@
 
 ## Drug search
 
-### No. We missed a drug that prevented fractures.
+### We missed the better drug in both fracture trials.
 
-Both lists missed **zoledronic acid**. It rose from fourth to third of four drugs in our model, one place outside the top two. In a two-year trial, 1.6% of men on it had a new spine fracture on imaging versus 4.9% on placebo. Both lists chose **odanacatib**. It reduced fractures but raised stroke risk. Development stopped.
+Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
 
-We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Vitamin K1 moved to first, but the picks stayed the same.** [Compare all 4 drugs](research/treatment/current_v17/SECOND_GENE.md) · [First test](research/treatment/current_v17/EVERYDAY.md) · [Repeat trials](research/treatment/current_v17/RECOVERY.md)
+The same two drug targets decided both picks. **ParticleGAN 0.19.0** learned from cells that break down bone. Teriparatide acts on cells that build bone. Using the original measurements gave the same wrong answers. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
 
-![Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.](docs/second-gene.svg)
+![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
-### Does the vitamin K1 result hold up?
+### Could data from bone-forming cells fix the miss?
 
-Both lists also picked **vitamin K1**. A trial recorded 11 fractures on K1 and 21 on placebo. We checked how many women had a fracture. Over four years it was **9 of 217 versus 20 of 223**, a secondary finding.
+We’d check whether the signal for teriparatide appears in other people’s bone-forming cells. Trial benefits have to be weighed against harms. In the two-year trial, **138 of 683** people on teriparatide had a serious event versus **117 of 683** on risedronate. Those counts alone can’t tell us the cause.
 
-The main bone density tests found no clear benefit. We’d look for another trial of K1 in women with low bone mass after menopause, with fractures as a main outcome. This finding doesn’t justify starting a supplement. [Review the evidence and risks](research/treatment/current_v17/EVERYDAY.md)
+Google’s **CellGemma** could score both drugs in only one other direct comparison. That trial had no clear winner. In our earlier four-drug search we missed **zoledronic acid** and picked **odanacatib**, which raised stroke risk. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Why vitamin K1 needs more evidence](research/treatment/current_v17/EVERYDAY.md)
 
 ### No reliable lab lead. The growth tests disagreed.
 
@@ -52,7 +52,7 @@ The original result also depended on a brief peak in one blood study. The higher
 
 After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
-**Both lists missed zoledronic acid.** Starting CellGemma with a learned tissue pattern changed the order of our picks. It didn’t change the two drugs we picked.
+**Both lists missed teriparatide twice.** Measuring RNA at the same targets kept the same choices. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. [Which drugs could we compare?](research/treatment/current_v17/COMPARATORS.md)
 
 **ParticleGAN had no clear advantage.** Each run picked one medicine with a repeat gene change, azacitidine. A model using another cell type found five in ten. Four of the five had growth warnings. At two levels within the blood estimates, only pralatrexate repeated the change at both. Near the higher level, growth was just 21% of the control signal. We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain. In a separate check, we compared the same samples with all three patterns. The two bone matches without growth warnings both faded at a lower level.
 
