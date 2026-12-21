@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "release": "0.19.1",
+    "sha256": {
+      "../formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+      "LINKED_PLAN.md": "8ce809a4886e14adcb8f6b864ae33c3058bb7f45e1beb155f10a44d45617a0c3",
+      "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+      "iteration_scope.py": "9405baf3fb2861fd2bbe4093ce66a6bd10dc56f71ea7e1bda785146e9cc868e0",
+      "linked/input.json": "e384cb89103e470cebc09037ff85de889e832d2fc0bb286283b6b551af9f4696",
+      "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+      "linked/review.csv": "dc4e1bbe5dafa0a97ad48549817063b08a9d7f24a039b2f24e88fe82772f6600",
+      "linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+      "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7"
+    },
+    "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+  },
+  "outputs": {
+    "models": "13b6e44dd697b011a1e372719b19aeb9b4f5a6ba28300e974b315490b171093f",
+    "moments": "a521d1cedb711fe62cfca9c163287b859b0b40eb07ebe375bdc8a7bc23c33031",
+    "simple": "910e3dab0fbef164602667f169112917e314516ba9e6f82a60d5089827ccc323"
+  }
+}

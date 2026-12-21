@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "candidate": "b477ee418254deb6a81eb4de93e2ef16e76175bc",
+    "implementation": "3ce6a41c7710dd7c8a0a76a4ebc05bb8fc894b05909ec457a1d09208e67b232d",
+    "original": {
+      "release": "0.19.1",
+      "sha256": {
+        "../formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+        "LINKED_PLAN.md": "8ce809a4886e14adcb8f6b864ae33c3058bb7f45e1beb155f10a44d45617a0c3",
+        "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+        "iteration_scope.py": "9405baf3fb2861fd2bbe4093ce66a6bd10dc56f71ea7e1bda785146e9cc868e0",
+        "linked/input.json": "e384cb89103e470cebc09037ff85de889e832d2fc0bb286283b6b551af9f4696",
+        "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+        "linked/review.csv": "dc4e1bbe5dafa0a97ad48549817063b08a9d7f24a039b2f24e88fe82772f6600",
+        "linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+        "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7"
+      },
+      "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+    },
+    "plan": "f1100bf1b4c71b15b033c91bd3ea8cb193419664ef76aa21cc67e48f69d6c820",
+    "sha256": {
+      "v17": {
+        "corrected": "a0bae7658edd275e7c55914c6762f4d6ee454e6ca1abc7b5e33a623f2e9a02cb",
+        "original": "d96e93c9b12450089b8dfb74da1646a2a8951dfd8ed8463c43ad86027017966b"
+      },
+      "v21": {
+        "corrected": "106bd968ea668eda962f06fcc5a36511ab3d9b9f7602a4964027348187d79dba",
+        "original": "8094d97fb8dadeee90f37d13dc7556b2d45af1d9a1aaacd84b64b9884c6a2c6c"
+      }
+    }
+  },
+  "outputs": {
+    "initial_models": "c071d1f7cc51a5259f36f43a91115b92506ab3c326b53257c299115f7a6421d7",
+    "initial_moments": "ebc79770a7c8e977b0d94c689996e03eea20b41bb38e590308f79d51da6ba5c6"
+  }
+}

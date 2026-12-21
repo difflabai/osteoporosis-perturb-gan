@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **We recovered both fracture choices using hip density.** A rounding error had left ParticleGAN predicting two near ties. After we fixed it, the model favored teriparatide over both alternatives, as did a simple calculation. About six fewer people per 100 with follow-up scans had a new spine fracture in each study. [See the results and missing scans](research/treatment/current_v17/LINKED.md)
+
 **21 December 2026** · **We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](research/treatment/current_v17/METABOLIC.md)
 
 **21 December 2026** · **Same drug, different pick.** Rewriting the chemical structures moved vitamin K1 from first to fourth and put zoledronic acid on our two-drug list. Standardizing the text removed the variation. It didn’t improve the original choices. [See which drugs moved](research/treatment/current_v17/NOTATION.md)

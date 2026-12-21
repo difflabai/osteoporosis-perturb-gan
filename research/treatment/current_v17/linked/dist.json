@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "implementation": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "original": {
+      "code": "5afce6f9480902df5f497e64e5b9dac4ef8254803f768cbf0e9b58b38fc6fbd1",
+      "plan": "95bec1d80c5931cddfc97495a0cb4d6a82e6237e15f41b50af296200ca06b98f",
+      "prior": {
+        "release": "0.19.1",
+        "sha256": {
+          "../formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+          "LINKED_PLAN.md": "8ce809a4886e14adcb8f6b864ae33c3058bb7f45e1beb155f10a44d45617a0c3",
+          "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+          "iteration_scope.py": "9405baf3fb2861fd2bbe4093ce66a6bd10dc56f71ea7e1bda785146e9cc868e0",
+          "linked/input.json": "e384cb89103e470cebc09037ff85de889e832d2fc0bb286283b6b551af9f4696",
+          "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+          "linked/review.csv": "dc4e1bbe5dafa0a97ad48549817063b08a9d7f24a039b2f24e88fe82772f6600",
+          "linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+          "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7"
+        },
+        "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+      }
+    },
+    "plan": "2db69893abcf1c0625f5551f2d43f6f0b65724de9b30516b34801d635c38fca2"
+  },
+  "outputs": {
+    "dist_batches": "6d972b8a0679f2e921948e82066487d1ad45bab0e9e341f3941a8c8161421ae2",
+    "dist_models": "b0d133073f61e76a3bb93ce541f2fb458714043b49470d2d18b0a21522552ca1",
+    "dist_moments": "2d15d0e5e0434f7a30ba77a01edd6df1190efd79e67c14ba2334fd745df36820"
+  }
+}
