@@ -1,0 +1,27 @@
+{
+  "lock": "60571068ccef76820be3e2f3f50cc4425eb1186c33b559a04cbb5bc6fe0c9858",
+  "outcomes": "c6b82ed15f13b7535805173217c73f347cd05456069d1a952e4c479b78f02f20",
+  "scopes": {
+    "all_hip": {
+      "error": 0.5323081824882125,
+      "groups": 4,
+      "passes": false,
+      "reference": "origin",
+      "reference_error": 0.4603568804192574
+    },
+    "direct_hip": {
+      "error": 0.6569806525430851,
+      "groups": 3,
+      "passes": false,
+      "reference": "origin",
+      "reference_error": 0.5794843904204875
+    },
+    "full": {
+      "error": 0.4157495705356566,
+      "groups": 7,
+      "passes": false,
+      "reference": "local",
+      "reference_error": 0.40156638856036947
+    }
+  }
+}
