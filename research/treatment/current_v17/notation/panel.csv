@@ -1,0 +1,13 @@
+parent,version,name,smiles,um,inchikey,field_tokens,distinct
+CHEMBL1550,original,phytonadione,CC1=C(C/C=C(\C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)C(=O)c2ccccc2C1=O,1,MBWXNTAXLNYFJB-NKFFZRIASA-N,55,3
+CHEMBL1550,A,phytonadione,CC(C)CCC[C@@H](C)CCC[C@H](CCC/C(=C/CC1=C(C)C(c2ccccc2C1=O)=O)C)C,1,MBWXNTAXLNYFJB-NKFFZRIASA-N,55,3
+CHEMBL1550,B,phytonadione,O=C1c2ccccc2C(C(=C1C/C=C(/CCC[C@H](C)CCC[C@@H](CCCC(C)C)C)C)C)=O,1,MBWXNTAXLNYFJB-NKFFZRIASA-N,55,3
+CHEMBL481611,original,odanacatib,CC(C)(F)C[C@H](N[C@@H](c1ccc(-c2ccc(S(C)(=O)=O)cc2)cc1)C(F)(F)F)C(=O)NC1(C#N)CC1,1,FWIVDMJALNEADT-SFTDATJTSA-N,69,3
+CHEMBL481611,A,odanacatib,C(#N)C1(CC1)NC(=O)[C@@H](N[C@@H](c1ccc(cc1)-c1ccc(S(=O)(=O)C)cc1)C(F)(F)F)CC(F)(C)C,1,FWIVDMJALNEADT-SFTDATJTSA-N,69,3
+CHEMBL481611,B,odanacatib,c1cc(-c2ccc(cc2)S(=O)(C)=O)ccc1[C@H](N[C@H](C(=O)NC1(C#N)CC1)CC(C)(C)F)C(F)(F)F,1,FWIVDMJALNEADT-SFTDATJTSA-N,69,3
+CHEMBL923,original,risedronic acid,O=P(O)(O)C(O)(Cc1cccnc1)P(=O)(O)O,1,IIDJRNMFWXDHID-UHFFFAOYSA-N,32,3
+CHEMBL923,A,risedronic acid,C(P(O)(=O)O)(O)(P(O)(O)=O)Cc1cccnc1,1,IIDJRNMFWXDHID-UHFFFAOYSA-N,32,3
+CHEMBL923,B,risedronic acid,c1ncccc1CC(O)(P(=O)(O)O)P(=O)(O)O,1,IIDJRNMFWXDHID-UHFFFAOYSA-N,32,3
+CHEMBL924,original,zoledronic acid anhydrous,O=P(O)(O)C(O)(Cn1ccnc1)P(=O)(O)O,1,XRASPMIURGNCCH-UHFFFAOYSA-N,32,3
+CHEMBL924,A,zoledronic acid anhydrous,P(O)(C(P(O)(O)=O)(O)Cn1ccnc1)(O)=O,1,XRASPMIURGNCCH-UHFFFAOYSA-N,32,3
+CHEMBL924,B,zoledronic acid anhydrous,O=P(C(Cn1ccnc1)(O)P(O)(O)=O)(O)O,1,XRASPMIURGNCCH-UHFFFAOYSA-N,32,3

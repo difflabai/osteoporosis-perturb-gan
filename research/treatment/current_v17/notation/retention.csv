@@ -1,0 +1,49 @@
+panel,rule,subset,n,matched,any_change,top_k,stable,sometimes,mean_range,median_range,max_range,max_solo,moved_alone,stable_pair,held_out_original
+daily,adjusted_direct,all,4,4,4,2,1,3,1.5,1,3,3,1,1,1
+daily,adjusted_direct,matched length,4,4,4,2,1,3,1.5,1,3,3,1,1,1
+daily,adjusted_generated,all,4,4,4,2,1,3,1.75,1.5,3,3,4,1,1
+daily,adjusted_generated,matched length,4,4,4,2,1,3,1.75,1.5,3,3,4,1,1
+daily,adjusted_projected,all,4,4,4,2,0,3,1.75,1.5,3,3,3,1,1
+daily,adjusted_projected,matched length,4,4,4,2,0,3,1.75,1.5,3,3,3,1,1
+daily,balanced_direct,all,4,4,3,2,1,3,1,1,2,3,2,2,2
+daily,balanced_direct,matched length,4,4,3,2,1,3,1,1,2,3,2,2,2
+daily,balanced_generated,all,4,4,4,2,1,3,1.75,1.5,3,2,4,1,1
+daily,balanced_generated,matched length,4,4,4,2,1,3,1.75,1.5,3,2,4,1,1
+daily,balanced_projected,all,4,4,4,2,2,2,1,1,1,1,3,2,2
+daily,balanced_projected,matched length,4,4,4,2,2,2,1,1,1,1,3,2,2
+daily,negative_direct,all,4,4,2,2,1,3,1,1,2,2,2,1,2
+daily,negative_direct,matched length,4,4,2,2,1,3,1,1,2,2,2,1,2
+daily,negative_generated,all,4,4,4,2,0,3,2,2,3,3,4,1,1
+daily,negative_generated,matched length,4,4,4,2,0,3,2,2,3,3,4,1,1
+daily,negative_projected,all,4,4,3,2,1,3,1,1,2,2,1,1,2
+daily,negative_projected,matched length,4,4,3,2,1,3,1,1,2,2,1,1,2
+daily,positive_direct,all,4,4,4,2,1,3,1.75,1.5,3,3,3,1,2
+daily,positive_direct,matched length,4,4,4,2,1,3,1.75,1.5,3,3,3,1,2
+daily,positive_generated,all,4,4,4,2,1,3,1.75,1.5,3,3,3,0,1
+daily,positive_generated,matched length,4,4,4,2,1,3,1.75,1.5,3,3,3,0,1
+daily,positive_projected,all,4,4,4,2,1,3,1.75,1.5,3,3,3,1,2
+daily,positive_projected,matched length,4,4,4,2,1,3,1.75,1.5,3,3,3,1,2
+primary,adjusted_direct,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,adjusted_direct,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,adjusted_generated,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,adjusted_generated,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,adjusted_projected,all,2,2,2,1,0,2,1,1,1,1,2,1,0
+primary,adjusted_projected,matched length,2,2,2,1,0,2,1,1,1,1,2,1,0
+primary,balanced_direct,all,2,2,0,1,1,1,0,0,0,1,1,1,1
+primary,balanced_direct,matched length,2,2,0,1,1,1,0,0,0,1,1,1,1
+primary,balanced_generated,all,2,2,0,1,1,1,0,0,0,1,1,1,1
+primary,balanced_generated,matched length,2,2,0,1,1,1,0,0,0,1,1,1,1
+primary,balanced_projected,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,balanced_projected,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,negative_direct,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,negative_direct,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,negative_generated,all,2,2,2,1,0,2,1,1,1,1,1,1,0
+primary,negative_generated,matched length,2,2,2,1,0,2,1,1,1,1,1,1,0
+primary,negative_projected,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,negative_projected,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_direct,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_direct,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_generated,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_generated,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_projected,all,2,2,0,1,1,1,0,0,0,0,0,1,1
+primary,positive_projected,matched length,2,2,0,1,1,1,0,0,0,0,0,1,1

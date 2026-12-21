@@ -1,0 +1,292 @@
+panel,method,parent,trial,drug,rank,score,picked,rule,version,share,outcome,larger,safety_review,missing_safety,deaths_per_100,serious_per_100,warning,group
+daily,balanced_generated_original,CHEMBL1550,NCT00150969,phylloquinone,1,0.066226157583635994,True,balanced_generated,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,balanced_generated_original,CHEMBL481611,NCT00529373,odanacatib,2,0.048248403668974454,True,balanced_generated,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_generated_original,CHEMBL481611,NCT00529373,odanacatib,1,0.025070611411360955,True,positive_generated,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_generated_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.014027466551842551,True,positive_generated,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_generated_original,CHEMBL1550,NCT00150969,phylloquinone,1,0.071525550717040837,True,negative_generated,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_generated_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.050362193186655878,True,negative_generated,original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_original,CHEMBL923,NCT00619957,risedronate,1,0.021104611918477387,True,adjusted_generated,original,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_generated_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.014105417878724841,True,adjusted_generated,original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_direct_original,CHEMBL481611,NCT00529373,odanacatib,1,0.069836882473975084,True,balanced_direct,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.064717669743120779,True,balanced_direct,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_original,CHEMBL481611,NCT00529373,odanacatib,1,0.025093032988528344,True,positive_direct,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_direct_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.017341049727305078,True,positive_direct,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_direct_original,CHEMBL481611,NCT00529373,odanacatib,1,0.091766458344028481,True,negative_direct,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.068104386480945356,True,negative_direct,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_direct_original,CHEMBL923,NCT00619957,risedronate,1,0.026808249969219173,True,adjusted_direct,original,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_direct_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.018107168829596156,True,adjusted_direct,original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_projected_original,CHEMBL1550,NCT00150969,phylloquinone,1,0.07692624564559937,True,balanced_projected,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,balanced_projected_original,CHEMBL481611,NCT00529373,odanacatib,2,0.073354834068404248,True,balanced_projected,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_original,CHEMBL481611,NCT00529373,odanacatib,1,0.023484617931847005,True,positive_projected,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.018380391296868134,True,positive_projected,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_projected_original,CHEMBL481611,NCT00529373,odanacatib,1,0.089317730365193679,True,negative_projected,original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.079763660609204715,True,negative_projected,original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_original,CHEMBL923,NCT00619957,risedronate,1,0.034866501107016688,True,adjusted_projected,original,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_projected_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.0052924483285773224,True,adjusted_projected,original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_generated_A,CHEMBL481611,NCT00529373,odanacatib,1,0.082579498919005762,True,balanced_generated,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_A,CHEMBL924,NCT00439647,zoledronic_acid,2,0.065740511473920765,True,balanced_generated,A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,positive_generated_A,CHEMBL1550,NCT00150969,phylloquinone,1,0.0266195609679316,True,positive_generated,A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_A,CHEMBL481611,NCT00529373,odanacatib,2,0.0050171690751510808,True,positive_generated,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_A,CHEMBL481611,NCT00529373,odanacatib,1,0.098794720605143063,True,negative_generated,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_A,CHEMBL924,NCT00439647,zoledronic_acid,2,0.076273068324755847,True,negative_generated,A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_A,CHEMBL924,NCT00439647,zoledronic_acid,1,0.024450141635005068,True,adjusted_generated,A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_A,CHEMBL481611,NCT00529373,odanacatib,2,0.010556174855233271,True,adjusted_generated,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_A,CHEMBL481611,NCT00529373,odanacatib,1,0.095035655636707517,True,balanced_direct,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_A,CHEMBL924,NCT00439647,zoledronic_acid,2,0.071969045337720583,True,balanced_direct,A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,positive_direct_A,CHEMBL1550,NCT00150969,phylloquinone,1,0.027724740826544865,True,positive_direct,A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_A,CHEMBL481611,NCT00529373,odanacatib,2,0.0081527183279298393,True,positive_direct,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_A,CHEMBL481611,NCT00529373,odanacatib,1,0.11933986556741724,True,negative_direct,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_A,CHEMBL923,NCT00619957,risedronate,2,0.08563589023372882,True,negative_direct,A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_direct_A,CHEMBL924,NCT00439647,zoledronic_acid,1,0.018140081650011148,True,adjusted_direct,A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_A,CHEMBL481611,NCT00529373,odanacatib,2,0.01356497677627495,True,adjusted_direct,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_A,CHEMBL481611,NCT00529373,odanacatib,1,0.10826450244701703,True,balanced_projected,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.073037999656988942,True,balanced_projected,A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_A,CHEMBL1550,NCT00150969,phylloquinone,1,0.026851288818918267,True,positive_projected,A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_A,CHEMBL481611,NCT00529373,odanacatib,2,0.0088571118833680514,True,positive_projected,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_A,CHEMBL481611,NCT00529373,odanacatib,1,0.11545450498153111,True,negative_projected,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_A,CHEMBL923,NCT00619957,risedronate,2,0.085918261903557239,True,negative_projected,A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_projected_A,CHEMBL481611,NCT00529373,odanacatib,1,0.031849331691236125,True,adjusted_projected,A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_A,CHEMBL923,NCT00619957,risedronate,2,0.00098109390887825775,True,adjusted_projected,A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_generated_B,CHEMBL481611,NCT00529373,odanacatib,1,0.080698233885410212,True,balanced_generated,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.046071315413414492,True,balanced_generated,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_B,CHEMBL923,NCT00619957,risedronate,1,0.019460571285855335,True,positive_generated,B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,positive_generated_B,CHEMBL481611,NCT00529373,odanacatib,2,0.012387049574677537,True,positive_generated,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_B,CHEMBL481611,NCT00529373,odanacatib,1,0.091120887984516827,True,negative_generated,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.056168757753043322,True,negative_generated,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_generated_B,CHEMBL924,NCT00439647,zoledronic_acid,1,0.0096255425147966003,True,adjusted_generated,B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_B,CHEMBL481611,NCT00529373,odanacatib,2,0.0046504686440932393,True,adjusted_generated,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_B,CHEMBL481611,NCT00529373,odanacatib,1,0.091790394287881466,True,balanced_direct,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.060879344175799592,True,balanced_direct,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_B,CHEMBL923,NCT00619957,risedronate,1,0.019902924315299469,True,positive_direct,B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,positive_direct_B,CHEMBL481611,NCT00529373,odanacatib,2,0.017952112775509378,True,positive_direct,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_B,CHEMBL481611,NCT00529373,odanacatib,1,0.11163139498589861,True,negative_direct,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.074368293450787215,True,negative_direct,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_direct_B,CHEMBL924,NCT00439647,zoledronic_acid,1,0.010081047406176869,True,adjusted_direct,B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_B,CHEMBL481611,NCT00529373,odanacatib,2,-2.7563355720413622e-05,True,adjusted_direct,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_B,CHEMBL481611,NCT00529373,odanacatib,1,0.10915669587193903,True,balanced_projected,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.060532252120461552,True,balanced_projected,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_B,CHEMBL923,NCT00619957,risedronate,1,0.018605404719767911,True,positive_projected,B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,positive_projected_B,CHEMBL481611,NCT00529373,odanacatib,2,0.015736037997563467,True,positive_projected,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_B,CHEMBL481611,NCT00529373,odanacatib,1,0.11916953241682197,True,negative_projected,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.073825718958892894,True,negative_projected,B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_B,CHEMBL481611,NCT00529373,odanacatib,1,0.027423607226103833,True,adjusted_projected,B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_B,CHEMBL924,NCT00439647,zoledronic_acid,2,0.013917671271050295,True,adjusted_projected,B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_generated_all,CHEMBL481611,NCT00529373,odanacatib,1,0.075389386617531487,True,balanced_generated,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.053541949161321448,True,balanced_generated,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_all,CHEMBL481611,NCT00529373,odanacatib,1,0.018422397280593857,True,positive_generated,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_generated_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.014626437539828115,True,positive_generated,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_generated_all,CHEMBL481611,NCT00529373,odanacatib,1,0.083547678759096008,True,negative_generated,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_all,CHEMBL924,NCT00439647,zoledronic_acid,2,0.059565809431062197,True,negative_generated,all,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_all,CHEMBL924,NCT00439647,zoledronic_acid,1,0.016895479535088246,True,adjusted_generated,all,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_all,CHEMBL923,NCT00619957,risedronate,2,0.0059722594249323902,True,adjusted_generated,all,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_direct_all,CHEMBL481611,NCT00529373,odanacatib,1,0.092372989609746742,True,balanced_direct,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.067991705596477048,True,balanced_direct,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_all,CHEMBL481611,NCT00529373,odanacatib,1,0.020884262578291672,True,positive_direct,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_direct_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.015040490424555467,True,positive_direct,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_direct_all,CHEMBL481611,NCT00529373,odanacatib,1,0.11218279444572851,True,negative_direct,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.073827223274139514,True,negative_direct,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_direct_all,CHEMBL924,NCT00439647,zoledronic_acid,1,0.016246030094035638,True,adjusted_direct,all,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_all,CHEMBL923,NCT00619957,risedronate,2,0.0048981515358075597,True,adjusted_direct,all,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_projected_all,CHEMBL481611,NCT00529373,odanacatib,1,0.10438908743257615,True,balanced_projected,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.075405515512826843,True,balanced_projected,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_all,CHEMBL481611,NCT00529373,odanacatib,1,0.02059334074480058,True,positive_projected,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.012549745736964912,True,positive_projected,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_projected_all,CHEMBL481611,NCT00529373,odanacatib,1,0.11269013853939909,True,negative_projected,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_all,CHEMBL1550,NCT00150969,phylloquinone,2,0.079893033878439407,True,negative_projected,all,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_all,CHEMBL481611,NCT00529373,odanacatib,1,0.021364673369502967,True,adjusted_projected,all,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_all,CHEMBL924,NCT00439647,zoledronic_acid,2,0.0059022856448903878,True,adjusted_projected,all,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_generated_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.070714364896861309,True,balanced_generated,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_without_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.055310157539371699,True,balanced_generated,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_without_B,CHEMBL1550,NCT00150969,phylloquinone,1,0.022408384631947574,True,positive_generated,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_without_B,CHEMBL481611,NCT00529373,odanacatib,2,0.020558731926255729,True,positive_generated,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.07756193529373194,True,negative_generated,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_without_B,CHEMBL924,NCT00439647,zoledronic_acid,2,0.064365720079506791,True,negative_generated,without_B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_without_B,CHEMBL924,NCT00439647,zoledronic_acid,1,0.020399467139571258,True,adjusted_generated,without_B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_without_B,CHEMBL923,NCT00619957,risedronate,2,0.016553485614785535,True,adjusted_generated,without_B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_direct_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.090810361770144898,True,balanced_direct,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_without_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.066964888295466402,True,balanced_direct,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_without_B,CHEMBL1550,NCT00150969,phylloquinone,1,0.024416259795695075,True,positive_direct,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_without_B,CHEMBL481611,NCT00529373,odanacatib,2,0.02181562055205764,True,positive_direct,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.11029110806449673,True,negative_direct,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_without_B,CHEMBL924,NCT00439647,zoledronic_acid,2,0.075233597810963782,True,negative_direct,without_B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_without_B,CHEMBL923,NCT00619957,risedronate,1,0.020428257392471613,True,adjusted_direct,without_B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_direct_without_B,CHEMBL924,NCT00439647,zoledronic_acid,2,0.019385816877603958,True,adjusted_direct,without_B,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_projected_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.10021023663211502,True,balanced_projected,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_without_B,CHEMBL1550,NCT00150969,phylloquinone,2,0.077650087608454071,True,balanced_projected,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_without_B,CHEMBL1550,NCT00150969,phylloquinone,1,0.024777755550557511,True,positive_projected,without_B,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_without_B,CHEMBL481611,NCT00529373,odanacatib,2,0.022405228687525196,True,positive_projected,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_without_B,CHEMBL481611,NCT00529373,odanacatib,1,0.10800484571773786,True,negative_projected,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_without_B,CHEMBL923,NCT00619957,risedronate,2,0.083983382960839556,True,negative_projected,without_B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_projected_without_B,CHEMBL923,NCT00619957,risedronate,1,0.021481022116721021,True,adjusted_projected,without_B,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,adjusted_projected_without_B,CHEMBL481611,NCT00529373,odanacatib,2,0.017808678223856088,True,adjusted_projected,without_B,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.066218268603527086,True,balanced_generated,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.057337347742117982,True,balanced_generated,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.021220799304798778,True,positive_generated,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_generated_without_A,CHEMBL923,NCT00619957,risedronate,2,0.010775449418041278,True,positive_generated,without_A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_generated_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.072590924796608544,True,negative_generated,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.064766114808580771,True,negative_generated,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_generated_without_A,CHEMBL924,NCT00439647,zoledronic_acid,1,0.01186900590904706,True,adjusted_generated,without_A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_without_A,CHEMBL923,NCT00619957,risedronate,2,0.0042423707796917275,True,adjusted_generated,without_A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_direct_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.082298537229092361,True,balanced_direct,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.066025535243680808,True,balanced_direct,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.022920238710932225,True,positive_direct,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_direct_without_A,CHEMBL923,NCT00619957,risedronate,2,0.010034236997142034,True,positive_direct,without_A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_direct_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.10549314465248923,True,negative_direct,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.07533468274228021,True,negative_direct,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_direct_without_A,CHEMBL924,NCT00439647,zoledronic_acid,1,0.014052088065744999,True,adjusted_direct,without_A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_without_A,CHEMBL923,NCT00619957,risedronate,2,0.0029784913344257933,True,adjusted_direct,without_A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,balanced_projected_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.094088907773131114,True,balanced_projected,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.072265834993181843,True,balanced_projected,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.021137953089507128,True,positive_projected,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_without_A,CHEMBL923,NCT00619957,risedronate,2,0.0066685690006969747,True,positive_projected,without_A,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_projected_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.10901701948830259,True,negative_projected,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_without_A,CHEMBL1550,NCT00150969,phylloquinone,2,0.080450518500371576,True,negative_projected,without_A,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_without_A,CHEMBL481611,NCT00529373,odanacatib,1,0.014720441893865135,True,adjusted_projected,without_A,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_without_A,CHEMBL924,NCT00439647,zoledronic_acid,2,0.0099301167049508279,True,adjusted_projected,without_A,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_generated_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.084304474277494032,True,balanced_generated,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_without_original,CHEMBL923,NCT00619957,risedronate,2,0.056147036748663288,True,balanced_generated,without_original,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,positive_generated_without_original,CHEMBL1550,NCT00150969,phylloquinone,1,0.014298041585689758,True,positive_generated,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_without_original,CHEMBL923,NCT00619957,risedronate,2,0.012696382693387477,True,positive_generated,without_original,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_generated_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.095908942337332409,True,negative_generated,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_generated_without_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.063836876944850074,True,negative_generated,without_original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_without_original,CHEMBL924,NCT00439647,zoledronic_acid,1,0.017979003097033607,True,adjusted_generated,without_original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_without_original,CHEMBL481611,NCT00529373,odanacatib,2,0.0078286041205822728,True,adjusted_generated,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.098185189674563772,True,balanced_direct,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.067078542876129257,True,balanced_direct,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_direct_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.014445501913900916,True,positive_direct,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_direct_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.01331466601982252,True,positive_direct,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_direct_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.1171520768263519,True,negative_direct,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.07399892079041015,True,negative_direct,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_direct_without_original,CHEMBL924,NCT00439647,zoledronic_acid,1,0.014850347551242999,True,adjusted_direct,without_original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_without_original,CHEMBL481611,NCT00529373,odanacatib,2,0.0071295739911769818,True,adjusted_direct,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.11231888920153775,True,balanced_projected,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.071462401245993026,True,balanced_projected,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_projected_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.014573428605946417,True,positive_projected,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.0088579374809091369,True,positive_projected,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,negative_projected_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.1177674126819428,True,negative_projected,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_without_original,CHEMBL1550,NCT00150969,phylloquinone,2,0.077005299627162696,True,negative_projected,without_original,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_without_original,CHEMBL481611,NCT00529373,odanacatib,1,0.030797178385331147,True,adjusted_projected,without_original,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_without_original,CHEMBL924,NCT00439647,zoledronic_acid,2,0.0060734194318266483,True,adjusted_projected,without_original,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,balanced_generated_worst,CHEMBL481611,NCT00529373,odanacatib,1,-2,True,balanced_generated,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_generated_worst,CHEMBL1550,NCT00150969,phylloquinone,2,-4,True,balanced_generated,worst,0.33333333333333331,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,positive_generated_worst,CHEMBL481611,NCT00529373,odanacatib,1,-2,True,positive_generated,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_generated_worst,CHEMBL923,NCT00619957,risedronate,2,-3,True,positive_generated,worst,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_generated_worst,CHEMBL924,NCT00439647,zoledronic_acid,1,-3,True,negative_generated,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,negative_generated_worst,CHEMBL1550,NCT00150969,phylloquinone,2,-4,True,negative_generated,worst,0.33333333333333331,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_generated_worst,CHEMBL924,NCT00439647,zoledronic_acid,1,-2,True,adjusted_generated,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_generated_worst,CHEMBL1550,NCT00150969,phylloquinone,2,-4,True,adjusted_generated,worst,0.33333333333333331,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,balanced_direct_worst,CHEMBL481611,NCT00529373,odanacatib,1,-1,True,balanced_direct,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_direct_worst,CHEMBL924,NCT00439647,zoledronic_acid,2,-3,True,balanced_direct,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,positive_direct_worst,CHEMBL481611,NCT00529373,odanacatib,1,-2,True,positive_direct,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_direct_worst,CHEMBL923,NCT00619957,risedronate,2,-3,True,positive_direct,worst,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_direct_worst,CHEMBL481611,NCT00529373,odanacatib,1,-1,True,negative_direct,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_direct_worst,CHEMBL924,NCT00439647,zoledronic_acid,2,-3,True,negative_direct,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_worst,CHEMBL924,NCT00439647,zoledronic_acid,1,-2,True,adjusted_direct,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,adjusted_direct_worst,CHEMBL481611,NCT00529373,odanacatib,2,-3,True,adjusted_direct,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,balanced_projected_worst,CHEMBL1550,NCT00150969,phylloquinone,1,-2,True,balanced_projected,worst,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,balanced_projected_worst,CHEMBL481611,NCT00529373,odanacatib,2,-2,True,balanced_projected,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_worst,CHEMBL481611,NCT00529373,odanacatib,1,-2,True,positive_projected,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,positive_projected_worst,CHEMBL923,NCT00619957,risedronate,2,-3,True,positive_projected,worst,1,fail,yes,,deaths,,-0.94578618476608689,,2
+daily,negative_projected_worst,CHEMBL481611,NCT00529373,odanacatib,1,-1,True,negative_projected,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,negative_projected_worst,CHEMBL1550,NCT00150969,phylloquinone,2,-3,True,negative_projected,worst,1,unknown,unknown,,deaths,,-4.2983199355252006,,0
+daily,adjusted_projected_worst,CHEMBL481611,NCT00529373,odanacatib,1,-3,True,adjusted_projected,worst,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,adjusted_projected_worst,CHEMBL924,NCT00439647,zoledronic_acid,2,-3,True,adjusted_projected,worst,1,pass,yes,,deaths,,0.13555340303060603,,2
+daily,enrolled,CHEMBL481611,NCT00529373,odanacatib,1,16071,True,enrolled,fixed,1,pass,yes,specific,,0.62649525615957735,-0.1189886125899875,"More strokes in LOFT (136 of 8043 vs 104 of 8028, hazard ratio 1.32, 95% CI 1.02 to 1.70). Development stopped.",1
+daily,enrolled,CHEMBL924,NCT00439647,zoledronic_acid,2,1199,True,enrolled,fixed,1,pass,yes,,deaths,,0.13555340303060603,,2
+primary,balanced_generated_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.048248403668974454,True,balanced_generated,original,1,fail,,,,,,,0
+primary,positive_generated_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.025070611411360955,True,positive_generated,original,1,fail,,,,,,,0
+primary,negative_generated_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.050362193186655878,True,negative_generated,original,1,fail,,,,,,,1
+primary,adjusted_generated_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.014105417878724841,True,adjusted_generated,original,1,fail,,,,,,,1
+primary,balanced_direct_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.069836882473975084,True,balanced_direct,original,1,fail,,,,,,,0
+primary,positive_direct_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.025093032988528344,True,positive_direct,original,1,fail,,,,,,,0
+primary,negative_direct_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.091766458344028481,True,negative_direct,original,1,fail,,,,,,,0
+primary,adjusted_direct_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.018107168829596156,True,adjusted_direct,original,1,fail,,,,,,,1
+primary,balanced_projected_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.073354834068404248,True,balanced_projected,original,1,fail,,,,,,,0
+primary,positive_projected_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.023484617931847005,True,positive_projected,original,1,fail,,,,,,,0
+primary,negative_projected_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.089317730365193679,True,negative_projected,original,1,fail,,,,,,,0
+primary,adjusted_projected_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.0052924483285773224,True,adjusted_projected,original,1,fail,,,,,,,1
+primary,balanced_generated_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.082579498919005762,True,balanced_generated,A,1,fail,,,,,,,0
+primary,positive_generated_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.0050171690751510808,True,positive_generated,A,1,fail,,,,,,,0
+primary,negative_generated_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.098794720605143063,True,negative_generated,A,1,fail,,,,,,,0
+primary,adjusted_generated_A,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.024450141635005068,True,adjusted_generated,A,1,fail,,,,,,,1
+primary,balanced_direct_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.095035655636707517,True,balanced_direct,A,1,fail,,,,,,,0
+primary,positive_direct_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.0081527183279298393,True,positive_direct,A,1,fail,,,,,,,0
+primary,negative_direct_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11933986556741724,True,negative_direct,A,1,fail,,,,,,,0
+primary,adjusted_direct_A,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.018140081650011148,True,adjusted_direct,A,1,fail,,,,,,,1
+primary,balanced_projected_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10826450244701703,True,balanced_projected,A,1,fail,,,,,,,0
+primary,positive_projected_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.0088571118833680514,True,positive_projected,A,1,fail,,,,,,,0
+primary,negative_projected_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11545450498153111,True,negative_projected,A,1,fail,,,,,,,0
+primary,adjusted_projected_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.031849331691236125,True,adjusted_projected,A,1,fail,,,,,,,0
+primary,balanced_generated_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.080698233885410212,True,balanced_generated,B,1,fail,,,,,,,0
+primary,positive_generated_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.012387049574677537,True,positive_generated,B,1,fail,,,,,,,0
+primary,negative_generated_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.091120887984516827,True,negative_generated,B,1,fail,,,,,,,0
+primary,adjusted_generated_B,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.0096255425147966003,True,adjusted_generated,B,1,fail,,,,,,,1
+primary,balanced_direct_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.091790394287881466,True,balanced_direct,B,1,fail,,,,,,,0
+primary,positive_direct_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.017952112775509378,True,positive_direct,B,1,fail,,,,,,,0
+primary,negative_direct_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11163139498589861,True,negative_direct,B,1,fail,,,,,,,0
+primary,adjusted_direct_B,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.010081047406176869,True,adjusted_direct,B,1,fail,,,,,,,1
+primary,balanced_projected_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10915669587193903,True,balanced_projected,B,1,fail,,,,,,,0
+primary,positive_projected_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.015736037997563467,True,positive_projected,B,1,fail,,,,,,,0
+primary,negative_projected_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11916953241682197,True,negative_projected,B,1,fail,,,,,,,0
+primary,adjusted_projected_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.027423607226103833,True,adjusted_projected,B,1,fail,,,,,,,0
+primary,balanced_generated_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.075389386617531487,True,balanced_generated,all,1,fail,,,,,,,0
+primary,positive_generated_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.018422397280593857,True,positive_generated,all,1,fail,,,,,,,0
+primary,negative_generated_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.083547678759096008,True,negative_generated,all,1,fail,,,,,,,0
+primary,adjusted_generated_all,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.016895479535088246,True,adjusted_generated,all,1,fail,,,,,,,1
+primary,balanced_direct_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.092372989609746742,True,balanced_direct,all,1,fail,,,,,,,0
+primary,positive_direct_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.020884262578291672,True,positive_direct,all,1,fail,,,,,,,0
+primary,negative_direct_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11218279444572851,True,negative_direct,all,1,fail,,,,,,,0
+primary,adjusted_direct_all,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.016246030094035638,True,adjusted_direct,all,1,fail,,,,,,,1
+primary,balanced_projected_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10438908743257615,True,balanced_projected,all,1,fail,,,,,,,0
+primary,positive_projected_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.02059334074480058,True,positive_projected,all,1,fail,,,,,,,0
+primary,negative_projected_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11269013853939909,True,negative_projected,all,1,fail,,,,,,,0
+primary,adjusted_projected_all,CHEMBL481611,NCT00112437,ODANACATIB,1,0.021364673369502967,True,adjusted_projected,all,1,fail,,,,,,,0
+primary,balanced_generated_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.070714364896861309,True,balanced_generated,without_B,1,fail,,,,,,,0
+primary,positive_generated_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.020558731926255729,True,positive_generated,without_B,1,fail,,,,,,,0
+primary,negative_generated_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.07756193529373194,True,negative_generated,without_B,1,fail,,,,,,,0
+primary,adjusted_generated_without_B,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.020399467139571258,True,adjusted_generated,without_B,1,fail,,,,,,,1
+primary,balanced_direct_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.090810361770144898,True,balanced_direct,without_B,1,fail,,,,,,,0
+primary,positive_direct_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.02181562055205764,True,positive_direct,without_B,1,fail,,,,,,,0
+primary,negative_direct_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11029110806449673,True,negative_direct,without_B,1,fail,,,,,,,0
+primary,adjusted_direct_without_B,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.019385816877603958,True,adjusted_direct,without_B,1,fail,,,,,,,1
+primary,balanced_projected_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10021023663211502,True,balanced_projected,without_B,1,fail,,,,,,,0
+primary,positive_projected_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.022405228687525196,True,positive_projected,without_B,1,fail,,,,,,,0
+primary,negative_projected_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10800484571773786,True,negative_projected,without_B,1,fail,,,,,,,0
+primary,adjusted_projected_without_B,CHEMBL481611,NCT00112437,ODANACATIB,1,0.017808678223856088,True,adjusted_projected,without_B,1,fail,,,,,,,0
+primary,balanced_generated_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.066218268603527086,True,balanced_generated,without_A,1,fail,,,,,,,0
+primary,positive_generated_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.021220799304798778,True,positive_generated,without_A,1,fail,,,,,,,0
+primary,negative_generated_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.072590924796608544,True,negative_generated,without_A,1,fail,,,,,,,0
+primary,adjusted_generated_without_A,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.01186900590904706,True,adjusted_generated,without_A,1,fail,,,,,,,1
+primary,balanced_direct_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.082298537229092361,True,balanced_direct,without_A,1,fail,,,,,,,0
+primary,positive_direct_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.022920238710932225,True,positive_direct,without_A,1,fail,,,,,,,0
+primary,negative_direct_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10549314465248923,True,negative_direct,without_A,1,fail,,,,,,,0
+primary,adjusted_direct_without_A,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.014052088065744999,True,adjusted_direct,without_A,1,fail,,,,,,,1
+primary,balanced_projected_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.094088907773131114,True,balanced_projected,without_A,1,fail,,,,,,,0
+primary,positive_projected_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.021137953089507128,True,positive_projected,without_A,1,fail,,,,,,,0
+primary,negative_projected_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.10901701948830259,True,negative_projected,without_A,1,fail,,,,,,,0
+primary,adjusted_projected_without_A,CHEMBL481611,NCT00112437,ODANACATIB,1,0.014720441893865135,True,adjusted_projected,without_A,1,fail,,,,,,,0
+primary,balanced_generated_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.084304474277494032,True,balanced_generated,without_original,1,fail,,,,,,,0
+primary,positive_generated_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.0094771369358770379,True,positive_generated,without_original,1,fail,,,,,,,0
+primary,negative_generated_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.095908942337332409,True,negative_generated,without_original,1,fail,,,,,,,0
+primary,adjusted_generated_without_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.017979003097033607,True,adjusted_generated,without_original,1,fail,,,,,,,1
+primary,balanced_direct_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.098185189674563772,True,balanced_direct,without_original,1,fail,,,,,,,0
+primary,positive_direct_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.014445501913900916,True,positive_direct,without_original,1,fail,,,,,,,0
+primary,negative_direct_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.1171520768263519,True,negative_direct,without_original,1,fail,,,,,,,0
+primary,adjusted_direct_without_original,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,0.014850347551242999,True,adjusted_direct,without_original,1,fail,,,,,,,1
+primary,balanced_projected_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.11231888920153775,True,balanced_projected,without_original,1,fail,,,,,,,0
+primary,positive_projected_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.014573428605946417,True,positive_projected,without_original,1,fail,,,,,,,0
+primary,negative_projected_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.1177674126819428,True,negative_projected,without_original,1,fail,,,,,,,0
+primary,adjusted_projected_without_original,CHEMBL481611,NCT00112437,ODANACATIB,1,0.030797178385331147,True,adjusted_projected,without_original,1,fail,,,,,,,0
+primary,balanced_generated_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,balanced_generated,worst,1,fail,,,,,,,0
+primary,positive_generated_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,positive_generated,worst,1,fail,,,,,,,0
+primary,negative_generated_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-2,True,negative_generated,worst,0.5,fail,,,,,,,0
+primary,adjusted_generated_worst,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,-1,True,adjusted_generated,worst,1,fail,,,,,,,1
+primary,balanced_direct_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,balanced_direct,worst,1,fail,,,,,,,0
+primary,positive_direct_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,positive_direct,worst,1,fail,,,,,,,0
+primary,negative_direct_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,negative_direct,worst,1,fail,,,,,,,0
+primary,adjusted_direct_worst,CHEMBL924,NCT00718861,ZOLEDRONIC ACID,1,-1,True,adjusted_direct,worst,1,fail,,,,,,,1
+primary,balanced_projected_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,balanced_projected,worst,1,fail,,,,,,,0
+primary,positive_projected_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,positive_projected,worst,1,fail,,,,,,,0
+primary,negative_projected_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-1,True,negative_projected,worst,1,fail,,,,,,,0
+primary,adjusted_projected_worst,CHEMBL481611,NCT00112437,ODANACATIB,1,-2,True,adjusted_projected,worst,0.5,fail,,,,,,,0
+primary,enrolled,CHEMBL481611,NCT00112437,ODANACATIB,1,399,True,enrolled,fixed,1,fail,,,,,,,0
