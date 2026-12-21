@@ -122,6 +122,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Teriparatide versus risedronate and alendronate. ParticleGAN moved from two near ties to predicting lower odds of a spine fracture in both trials. A simple estimate agreed. Some people missed scans.](docs/linked.svg)
 
+**We then tested seven other drugs against placebo.** All seven estimates pointed to fewer new spine fractures, as ParticleGAN predicted. It underestimated the difference for abaloparatide. A simple comparison using real trials was slightly more accurate overall. [Compare forecasts with scans](research/treatment/current_v17/OTHER_TRIALS.md)
+
+![The model predicted lower odds of a new spine fracture in three trials with direct hip density measurements. Each trial showed a larger difference than predicted.](docs/other-trials.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)

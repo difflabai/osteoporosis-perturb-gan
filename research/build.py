@@ -62,7 +62,7 @@ from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import calibration_chart, inverse_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -454,6 +454,7 @@ def build():
         ),
         ROOT / "docs/order.svg": rank_figure.chart().svg(),
         ROOT / "docs/inverse.svg": inverse_chart.render(),
+        ROOT / "docs/other-trials.svg": other_trials_chart.render(),
         ROOT / "docs/linked.svg": linked_chart.render(),
         ROOT / "docs/metabolic.svg": metabolic_chart.render(),
         ROOT / "docs/notation.svg": notation_chart.render(),
