@@ -126,7 +126,7 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Serious hip fractures in a trial of blood pressure medicines. Twenty of 5,757 people on hydrochlorothiazide and 22 of 5,740 on amlodipine. No clear winner.](docs/pressure.svg)
 
-**Same drug, different pick.** Rewriting the chemical structures moved vitamin K1 from first to fourth and put zoledronic acid on our two-drug list. Standardizing the text removed the variation. It didn’t improve the original choices. [See which drugs moved](research/treatment/current_v17/NOTATION.md)
+**Same drug, different pick.** Rewriting the chemical structures moved vitamin K1 from first to fourth and put zoledronic acid on our two-drug list. Standardizing the text removed the variation. It didn’t improve the original choices. [See which drugs moved](research/treatment/current_v17/NOTATION.md) · [Our rounding check](research/treatment/current_v17/PRECISION.md)
 
 ![Vitamin K1 ranked first, fourth and second across three ways of writing the same molecules. Zoledronic acid took its place in one of the two-drug lists.](docs/notation.svg)
 
