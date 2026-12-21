@@ -118,6 +118,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Vitamin K1 ranked first, fourth and second across three ways of writing the same molecules. Zoledronic acid took its place in one of the two-drug lists.](docs/notation.svg)
 
+**We recovered both fracture choices using hip density.** A rounding error had left ParticleGAN predicting two near ties. After we fixed it, the model favored teriparatide over both alternatives, as did a simple calculation. About six fewer people per 100 with follow-up scans had a new spine fracture in each study. [See the results and missing scans](research/treatment/current_v17/LINKED.md)
+
+![Teriparatide versus risedronate and alendronate. ParticleGAN moved from two near ties to predicting lower odds of a spine fracture in both trials. A simple estimate agreed. Some people missed scans.](docs/linked.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)

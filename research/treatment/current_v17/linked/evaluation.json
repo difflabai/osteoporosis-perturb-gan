@@ -1,0 +1,18 @@
+{
+  "comparison": {
+    "direct": 2,
+    "placebo": 2,
+    "trial_results": "1a204802e5807fe9868def65e461e65d67c1af6c429e5bf4cef91dadaa1c5a1f"
+  },
+  "drug_count": 11,
+  "inputs_same_direction": 14,
+  "mae": 0.20750566297098205,
+  "meets_development_gate": false,
+  "outside_training_range": 2,
+  "prediction_lock": "48403eb8cef6a89b8cb26537207765a3882d780157c30e7932b3d146e4066b0c",
+  "reference_mae": 0.1367041575697938,
+  "seed_gap_mean": 0.05726943616244078,
+  "selected_reference": "local",
+  "sign_matches": 14,
+  "trial_count": 14
+}
