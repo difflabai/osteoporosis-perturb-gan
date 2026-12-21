@@ -62,7 +62,7 @@ from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,8 +230,21 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 23:
-            raise ValueError("Missing additional study comparison")
+        if len(blocks) != 26:
+            raise ValueError("Missing responder comparison")
+        response_head, response_text, response_figure = blocks[4:7]
+        del blocks[4:7]
+        if not response_head.startswith("### ") or not response_figure.endswith("](docs/response.svg)"):
+            raise ValueError("Check the patient response chart")
+        response = Chart(
+            title=response_chart.TITLE,
+            subtitle='Women with osteoporosis. Weekly delayed-release risedronate after breakfast versus immediate-release daily risedronate before breakfast. The trial carried earlier observations forward.',
+            columns=('Spine scan', 'Weekly', 'Daily'),
+            rows=response_chart.table(),
+            marks=[],
+            height=response_chart.HEIGHT,
+            source="current_v17/responders/outcomes.csv",
+        )
         outside_head, outside_text, outside_figure = blocks[4:7]
         del blocks[4:7]
         if not outside_head.startswith("### ") or not outside_figure.endswith("](docs/outside.svg)"):
@@ -278,6 +291,14 @@ def feature(name, body, path, chart, title, models):
       {render(comparison)}
     </div>
   </div>
+</section>
+<section class="wrap priority" id="improvement">
+  <div>
+    <p class="eyebrow">A weekly or daily tablet</p>
+    <h2>{escape(response_head[4:])}</h2>
+    {render(response_text)}
+  </div>
+{chart_html(response_figure, "response.svg", response)}
 </section>
 <section class="wrap priority" id="extra-trials">
   <div>
@@ -472,6 +493,7 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/response.svg": response_chart.render(),
         ROOT / "docs/outside.svg": outside_chart.render(),
         ROOT / "docs/gene-levels.svg": figures.bone_rna().svg(),
         ROOT / "docs/people.svg": previous_figures.people().svg(),

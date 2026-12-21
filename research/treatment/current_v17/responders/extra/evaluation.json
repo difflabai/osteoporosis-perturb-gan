@@ -1,0 +1,105 @@
+{
+  "code": {
+    "responder_eval.py": "543c816ac0d86359eff421e9e1f78dc5466770a220536f73f7883d394eb0cad2",
+    "responder_models.py": "33348da1637131d7acc7141c8da975bacb4a40953da3fa3f5e86c12fe08bf516"
+  },
+  "fit": "b1cd4c635bd71c86da269f92e4d44e1e7049205f42284e8fb5424f19a820e388",
+  "outcomes": "288e6322e2e60bc81cec4d70b81c846ec64be4663e6ccaaf2c968c4418dccf79",
+  "scopes": {
+    "all": {
+      "direction": 9,
+      "direction_tie": 0,
+      "error": 12.146174676619177,
+      "groups": 5,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 7.507033768373512,
+      "trials": 9
+    },
+    "different_or_unknown_denominators": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 15.985346178824226,
+      "groups": 4,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 9.690092240554975,
+      "trials": 5
+    },
+    "equal_denominators": {
+      "direction": 4,
+      "direction_tie": 0,
+      "error": 1.782719717543599,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "smooth_linear_3000",
+      "reference_error": 2.0588366337323825,
+      "trials": 4
+    },
+    "maintain_or_gain": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 12.424077952766272,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 11.500664920286486,
+      "trials": 5
+    },
+    "observed_magnitude": {
+      "direction": 7,
+      "direction_tie": 0,
+      "error": 11.6184438225438,
+      "groups": 4,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 8.124932694073875,
+      "trials": 7
+    },
+    "outside": {
+      "direction": 1,
+      "direction_tie": 0,
+      "error": 11.916573348315765,
+      "groups": 1,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 3.117172138589112,
+      "trials": 1
+    },
+    "strict_gain": {
+      "direction": 4,
+      "direction_tie": 0,
+      "error": 11.960905825854447,
+      "groups": 3,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 4.844613000431529,
+      "trials": 4
+    },
+    "within": {
+      "direction": 8,
+      "direction_tie": 0,
+      "error": 12.20357500869503,
+      "groups": 4,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 8.604499175819612,
+      "trials": 8
+    }
+  },
+  "tables": {
+    "by_group": "7c291eb0a8fcd5c06056987b458aa05f43b4fcdefc9728af5d881b33f6e5a97a",
+    "errors": "196068101e59f702f888a2c368a0b565cba66e85c0962b8ba62fc4e580efc2e6",
+    "graded": "43a5925cd8a460af23611caa76b1e64bf30fa71febb0cd0e07eca87575acba7c",
+    "omission": "decd4e4319ec94b86748c5448c1ac1dd8c3120b922e6fe4ea3ae36d6b76eda7d",
+    "rounding": "5bbed22521cb93141e09eb3416bdf713f7d0bc0c21443d0ed12fc576e21f29e2"
+  }
+}
