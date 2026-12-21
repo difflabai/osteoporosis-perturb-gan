@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "copd/cell_state/encode.py": "adb287ac56a950d46ffbe50feca494d676f0bfaf69c89af85fe4de7e380a96af",
+    "copd/cell_state/study.py": "1b8eaf5d02cf50eb47e931ff8a46e492ed8cd4fe34bfe67f28122cfcc3a0d86c",
+    "copd/generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "current_v17/FORMATION_BRIDGE_PLAN.md": "8a448ff7ec71976f77bc31eb7b00cd239ae43200fd0283f87715d24b0f6c3161",
+    "current_v17/context/inference.json": "2cac319072c2f6b3a374996337e08b395d3c60584fdf64928835118bc49e36b9",
+    "current_v17/context/profiles.json": "eada704d77dffc4bc6fc3394c869f865740b48936c5afff37177bffd97b9bf75",
+    "current_v17/context_data.py": "198ff8f73e12f35a6ae4b693afe5d8240e90e4306c6af311028c815ac9fe3258",
+    "current_v17/context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "current_v17/context_rank.py": "5f9cb986d01fd57807b6f44593b021de315835230958681b981c62043723116a",
+    "current_v17/formation/lock.json": "d4b5cf94a2f0243e5c0deb65475fe76c361f1dc4c692bc6c4f3fae475ac6e2bf",
+    "current_v17/formation_bridge.py": "9a7607b8c9f2a951e0813bcfaa4ebdea68622680177321a3f2c060f49e282dc3",
+    "current_v17/formation_bridge/breakdown/profiles.csv.gz": "1d111a36f9faa5e820bf5fd4f5d3f9f9b43fcb12d902ca5899bccbe5883116f7",
+    "current_v17/formation_bridge/differences.csv.gz": "b597e4f8219191cf76a68893a7060293162d46c45f7cf5fab8b4fc183bcfb339",
+    "current_v17/formation_bridge/formation/profiles.csv.gz": "c7deab7dd5e86afc9a422bd324684f43646513712f04c70df38bd287567e65c3",
+    "current_v17/formation_bridge/input_genes.csv": "96b1d2f9f044cb52fb2d442ba435611bf3f2927f4a0456fb111f61512da0de26",
+    "current_v17/formation_bridge/prompts.csv.gz": "fe82c5eae4a59dd131d2d43aa78f7bdf7065010fc6887256dac7170a3482cbc2",
+    "wider_tests/compounds.csv": "d06e172a0709fbedca001d587c72d8ffd5690198b91a1cc3b7fcacc74b429fdd",
+    "wider_tests/roster.py": "eac727a43cf6f514ed74e0a817159c784ab9c243c28264f9d51cba947bb1bc66",
+    "wider_tests/vectors.py": "2819ce15f7d240dde7d4e1c5f72b0dbfbf097e24b3c2d3fd33a65190ac792509"
+  },
+  "plan": "ebd322a59ccd03568682566167e4ad934dbb189d",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76"
+}
