@@ -76,6 +76,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![DrugReflector matched 31 of 79 drugs. None of the three warnings were in reach. Every rule scored zero on the matched set.](docs/inverse.svg)
 
+**Comparing drug RNA with bone formation moved AGK2 from 34th to first.** It showed a warning in a lab test for slower bone formation. Measured cells found the same warning. Changing which cells we fed CellGemma left our five picks unchanged and missed both warnings. [What made the difference?](research/treatment/current_v17/FORMATION_BRIDGE.md)
+
+![Direct matching moved AGK2 from 34th to first of 37. The main test missed both warnings.](docs/bridge.svg)
+
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
@@ -3212,6 +3216,72 @@ Active Shn3 response with both checks clear. A missing result earns no pass. Ret
 | Full ridge | 0 / 20 | 0 |
 | Joint Full logistic | 0 / 20 | 0 |
 | Stack ridge | 0 / 20 | 0 |
+
+### Osteoporosis · using bone-forming cells with CellGemma
+
+Warning for low formation marker on day 14. Retrospective. Select five low formation warnings in a separate lab. Hold out related compounds. [Source](research/treatment/current_v17/FORMATION_BRIDGE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-bone-formation/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| breakdown_all | 2 / 5 | 0 |
+| breakdown_best | 2 / 5 | 0 |
+| Formation · reversal · ParticleGAN | 1 / 5 | 0 |
+| Formation · reversal · measured | 1 / 5 | 0 |
+| Formation · reversal · projected average | 1 / 5 | 0 |
+| Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Breakdown · reversal · ParticleGAN | 0 / 5 | 0 |
+| Breakdown · reversal · measured | 0 / 5 | 0 |
+| Breakdown · reversal · projected average | 0 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Denosumab | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Formation · CellGemma · measured | 0 / 5 | 0 |
+| Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Lower COL1A1 | 0 / 5 | 0 |
+| Lower SPP1 | 0 / 5 | 1 |
+| New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| New CellGemma · measured | 0 / 5 | 0 |
+| New CellGemma · projected average | 0 / 5 | 0 |
+| New tissue · ParticleGAN | 0 / 5 | 0 |
+| New tissue · measured | 0 / 5 | 0 |
+| New tissue · projected average | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · measured | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Reversal + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + New CellGemma · measured | 0 / 5 | 0 |
+| Reversal + New CellGemma · projected average | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · measured | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Tissue + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + New CellGemma · measured | 0 / 5 | 0 |
+| Tissue + New CellGemma · projected average | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 1 |
+| Two markers · ParticleGAN | 0 / 5 | 0 |
+| Two markers · lower | 0 / 5 | 0 |
+| formation_all | 0 / 5 | 1 |
+| formation_best | 0 / 5 | 1 |
+| formation_measured | 0 / 5 | 0 |
 
 ### Osteoporosis · learning myeloid RNA
 

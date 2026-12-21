@@ -1,0 +1,30 @@
+{
+  "controls": [
+    "Three neighbors",
+    "Chemistry",
+    "Combined with measured cells",
+    "Combined with ParticleGAN",
+    "Tissue + New CellGemma \u00b7 ParticleGAN",
+    "Training mean",
+    "Tissue + Breakdown \u00b7 CellGemma \u00b7 ParticleGAN",
+    "Tissue + Formation \u00b7 CellGemma \u00b7 measured",
+    "Tissue + Formation \u00b7 CellGemma \u00b7 projected average"
+  ],
+  "files": {
+    "rounds/2026-12-21-bone-formation/picks.json": "f347b8fbc9ee588aedf291644fc2c6f0a908b4a6db7d5005479a7c4907f0e815",
+    "rounds/2026-12-21-bone-formation/round.json": "baa95c45be4ae08a04b88f12cd13f50f7814528902de194490aaf50b34a97436",
+    "treatment/current_v17/context/lock.json": "0ceef297d0e90d01eff8aed4e4868b851bc585cda402aebda7ac56e785ff6e9c",
+    "treatment/current_v17/formation_bridge/features.csv.gz": "fdbba8aa21b1037cf77a011c2f8e6d15135615f860bccbc17bf4039ccf373371",
+    "treatment/current_v17/formation_bridge/inference.json": "1fb2cc6751c374e08a97c202d24acfd5a7bfcc2b2e93b3db647a46f10c8d9702",
+    "treatment/current_v17/formation_bridge/rankings.csv.gz": "4f6c8a83494a21145cf4e0016dd44b75b93a0f1f549024cbfb2798b840029735",
+    "treatment/current_v17/formation_bridge/training.csv": "d8db0a6ba0e3060ac1d60a7f7d5945da9111452072e0ac4a5d8f723026d08f0d",
+    "treatment/current_v17/formation_bridge_rank.py": "06e3d38389035766286d5770d4ffa5c0aebac59c28f85d71361c879a1dc37e43",
+    "treatment/morphology/parents.csv": "f8cfce3177f4daa3ca5ac2321334e0e00d323ad12b7434175258233bfec3ed37",
+    "treatment/morphology/training.csv": "b00a7937f7e5c26d78ab2f03d3a8bd24d695d9e0edd22a41de671bc0d356fe01",
+    "treatment/wider_tests/fit.py": "dba97567b999568ec04e382e03dd497586f131f20ecb79d89e0f4542c52cd9fc",
+    "treatment/wider_tests/inputs.py": "13d2956a5af9cee10d869b834fc3270b208d873998dec33afb35630b3866593e"
+  },
+  "kernel": "d1a43f2bd796a458fe36d60869a50d59a9875fd3c7dc6f6731db49f6a4449f7b",
+  "model": "Tissue + Formation \u00b7 CellGemma \u00b7 ParticleGAN",
+  "plan": "ebd322a59ccd03568682566167e4ad934dbb189d"
+}
