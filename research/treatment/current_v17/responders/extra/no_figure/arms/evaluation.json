@@ -1,0 +1,50 @@
+{
+  "code": {
+    "responder_arm_eval.py": "79f5c3219a4edc0c10e4dcbfe371d660c70c5d0966c4ffed81685c3132eda276",
+    "responder_eval.py": "543c816ac0d86359eff421e9e1f78dc5466770a220536f73f7883d394eb0cad2"
+  },
+  "fit": "5184290512c570bbf6f80a3686f1ed04a086a7e16dbf671f4bddb075ae6045bb",
+  "prior": "5375f605cef3f337b9228cdf04002298b0cb433ef2fe857838b1e66c3e475d02",
+  "scopes": {
+    "all": {
+      "direction": 8,
+      "direction_tie": 0,
+      "error": 12.041869296419721,
+      "groups": 4,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "arm_shape",
+      "reference_error": 7.171189885710351,
+      "trials": 8
+    },
+    "outside": {
+      "direction": 2,
+      "direction_tie": 0,
+      "error": 9.181694178882978,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "arm_shape",
+      "reference_error": 1.0117005679561757,
+      "trials": 2
+    },
+    "within": {
+      "direction": 6,
+      "direction_tie": 0,
+      "error": 11.763714211199684,
+      "groups": 3,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 8.954338719447387,
+      "trials": 6
+    }
+  },
+  "tables": {
+    "arms": "c4c5b1a650928a5e359a5b6682b0437c950eddcdc021d1e38f62edf56b4094f7",
+    "by_group": "14591ed16094a008673511d1c25fcf63b2518ced38c5c699e3ed4e0f4f999644",
+    "errors": "c0d51d932dc7e4ed77c97e968c8c98bd159e6c04672e1cbcb6a3ac26a8caf574",
+    "graded": "c81eba99a66cca55671b04ac327b5c92ee95d239842044c3521e5bd6934670b6",
+    "omission": "c3aa8004abddbe2b2f48dff924b96eb802329ab2667fd7a19fdc9ac3b115a865"
+  }
+}

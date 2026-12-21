@@ -1,0 +1,104 @@
+{
+  "code": {
+    "responder_eval.py": "543c816ac0d86359eff421e9e1f78dc5466770a220536f73f7883d394eb0cad2",
+    "responder_models.py": "33348da1637131d7acc7141c8da975bacb4a40953da3fa3f5e86c12fe08bf516"
+  },
+  "fit": "7470e8857f74be8ef7b9a7204ca671669c189198e1ceb834f48d6258c63fddfe",
+  "outcomes": "c2651139a190b94c786ec14ab126c1de997cf480e09bfcaae1673c07bcffe96b",
+  "scopes": {
+    "all": {
+      "direction": 8,
+      "direction_tie": 0,
+      "error": 13.737491427439899,
+      "groups": 4,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 7.218325556095568,
+      "trials": 8
+    },
+    "different_or_unknown_denominators": {
+      "direction": 4,
+      "direction_tie": 0,
+      "error": 18.534597646942448,
+      "groups": 3,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 9.958296600715064,
+      "trials": 4
+    },
+    "equal_denominators": {
+      "direction": 4,
+      "direction_tie": 0,
+      "error": 3.7177544569252428,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 2.6977155070127985,
+      "trials": 4
+    },
+    "maintain_or_gain": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 13.152243530449674,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 11.500664920286486,
+      "trials": 5
+    },
+    "observed_magnitude": {
+      "direction": 6,
+      "direction_tie": 0,
+      "error": 9.91974225491824,
+      "groups": 3,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 7.96087914589661,
+      "trials": 6
+    },
+    "outside": {
+      "direction": 1,
+      "direction_tie": 0,
+      "error": 24.382876648178055,
+      "groups": 1,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "smooth_linear_3000",
+      "reference_error": 0.2580785264163836,
+      "trials": 1
+    },
+    "strict_gain": {
+      "direction": 3,
+      "direction_tie": 0,
+      "error": 14.322739324430124,
+      "groups": 2,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 2.93598619190465,
+      "trials": 3
+    },
+    "within": {
+      "direction": 7,
+      "direction_tie": 0,
+      "error": 10.189029687193846,
+      "groups": 3,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "normal",
+      "reference_error": 8.50480702848956,
+      "trials": 7
+    }
+  },
+  "tables": {
+    "by_group": "ba10c02e7fc46d5ef01b14366c370e417d4312ae5b49ef6813b6eca696d35eef",
+    "errors": "56492b77c75c1b30a6ee5300c615056c5b65b2ffd6e80a7e8cdec91d0e3d3345",
+    "graded": "6e892dcb36d151cacf2226644fd61ea240f3369de08237b55739a4d22876f28a",
+    "omission": "c81d2930f76ce9139988ad74ac7a6b0c52d6accdb6afb246b885401aa69cd715"
+  }
+}
