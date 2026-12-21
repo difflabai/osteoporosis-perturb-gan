@@ -4,7 +4,7 @@
 
 ### We missed the better drug in both fracture trials.
 
-Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
+Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug. [A separate trial of two blood pressure drugs](research/treatment/current_v17/PRESSURE.md) recorded too few hip fractures to tell which was better.
 
 **ParticleGAN** learned from cells that break down bone. We repeated the test with cells that build bone. **Both picks changed to teriparatide.** A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
 
@@ -103,6 +103,10 @@ The original result also depended on a brief peak in one blood study. The higher
 **Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](research/treatment/current_v17/CONTROL_FILTER.md)
 
 ![Among 20 picks, our new control-based model found three complete passes and a simple rule found nine. Requiring the first screen narrowed the difference to five versus six. The familiar set overlaps the larger one.](docs/control-filter.svg)
+
+**A bone scan can’t answer the fracture question.** Our model picked amlodipine over hydrochlorothiazide for people who also needed blood pressure treatment. A trial recorded serious hip fractures in 22 and 20 people, respectively. The difference was too small to call. [See how the trial and two US surveys compare](research/treatment/current_v17/PRESSURE.md)
+
+![Serious hip fractures in a trial of blood pressure medicines. Twenty of 5,757 people on hydrochlorothiazide and 22 of 5,740 on amlodipine. No clear winner.](docs/pressure.svg)
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
@@ -3685,6 +3689,41 @@ Myeloid RNA clears the noise, plate and cell share checks in all three donors. R
 | Reverse · measured | 0 / 10 | 0 |
 | Reverse · projected average | 0 / 10 | 0 |
 | Three neighbors | 0 / 10 | 0 |
+
+### Which addition to benazepril would we check for fewer hip fractures?
+
+Fewer people with serious hip fracture reports in the same trial and an exact 95% odds interval excluding one. Retrospective. One prespecified pair. Count an unclear difference as unresolved for both arms. Other benefits and harms affect any decision. [Source](research/treatment/current_v17/PRESSURE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-pressure/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Compressed · Both | 0 / 1 | 1 |
+| Compressed · Breakdown | 0 / 1 | 1 |
+| Compressed · Even samples | 0 / 1 | 1 |
+| Compressed · Formation | 0 / 1 | 1 |
+| Compressed · Negative position | 0 / 1 | 1 |
+| Compressed · Odd samples | 0 / 1 | 1 |
+| Compressed · Original first position | 0 / 1 | 1 |
+| Compressed · Positive position | 0 / 1 | 1 |
+| Compressed · Reference subtracted | 0 / 1 | 1 |
+| Measured · Both | 0 / 1 | 1 |
+| Measured · Breakdown | 0 / 1 | 1 |
+| Measured · Even samples | 0 / 1 | 1 |
+| Measured · Formation | 0 / 1 | 1 |
+| Measured · Negative position | 0 / 1 | 1 |
+| Measured · Odd samples | 0 / 1 | 1 |
+| Measured · Original first position | 0 / 1 | 1 |
+| Measured · Positive position | 0 / 1 | 1 |
+| Measured · Reference subtracted | 0 / 1 | 1 |
+| ParticleGAN · Both | 0 / 1 | 1 |
+| ParticleGAN · Breakdown | 0 / 1 | 1 |
+| ParticleGAN · Even samples | 0 / 1 | 1 |
+| ParticleGAN · Formation | 0 / 1 | 1 |
+| ParticleGAN · Negative position | 0 / 1 | 1 |
+| ParticleGAN · Odd samples | 0 / 1 | 1 |
+| ParticleGAN · Original first position | 0 / 1 | 1 |
+| ParticleGAN · Positive position | 0 / 1 | 1 |
+| ParticleGAN · Reference subtracted | 0 / 1 | 1 |
+| Thiazide prior | 0 / 1 | 1 |
 
 ### Which five compounds would we pick if medicines had their own slots?
 

@@ -33,7 +33,7 @@
     <div class="finding">
       <p class="eyebrow">Did our search find a new use for a drug in osteoporosis?</p>
       <h1>We missed the better drug in both fracture trials.</h1>
-      <p>Our model picked <strong>risedronate</strong> in one trial and <strong>alendronate</strong> in another. In both, fewer people on <strong>teriparatide</strong> had a new spine fracture on scans. We found no new use for a drug.</p>
+      <p>Our model picked <strong>risedronate</strong> in one trial and <strong>alendronate</strong> in another. In both, fewer people on <strong>teriparatide</strong> had a new spine fracture on scans. We found no new use for a drug. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PRESSURE.md">A separate trial of two blood pressure drugs</a> recorded too few hip fractures to tell which was better.</p>
 
     </div>
 
@@ -174,6 +174,8 @@
 <p><img src="prior-use.svg" alt="None of the five choices passed. Equal weights found the only pass, cortisone acetate, which carries a fracture warning." /></p>
 <p><strong>Training on the two control tests found fewer lab passes.</strong> Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/CONTROL_FILTER.md">What changed in the comparison</a></p>
 <p><img src="control-filter.svg" alt="Among 20 picks, our new control-based model found three complete passes and a simple rule found nine. Requiring the first screen narrowed the difference to five versus six. The familiar set overlaps the larger one." /></p>
+<p><strong>A bone scan can’t answer the fracture question.</strong> Our model picked amlodipine over hydrochlorothiazide for people who also needed blood pressure treatment. A trial recorded serious hip fractures in 22 and 20 people, respectively. The difference was too small to call. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PRESSURE.md">See how the trial and two US surveys compare</a></p>
+<p><img src="pressure.svg" alt="Serious hip fractures in a trial of blood pressure medicines. Twenty of 5,757 people on hydrochlorothiazide and 22 of 5,740 on amlodipine. No clear winner." /></p>
 <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
 <p><strong>We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.</strong> Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See why we’d set it aside</a></p>
 <p><strong>We found repeat signals, then checked cell growth.</strong> In a separate test at a single lab concentration per compound, all ten of ParticleGAN’s first choices repeated. Nine raised growth warnings. Using direct averages also found ten repeat signals. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
@@ -16262,6 +16264,161 @@
 <td>Three neighbors</td>
 <td style="text-align: right;">0 / 10</td>
 <td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="which-addition-to-benazepril-would-we-check-for-fewer-hip-fractures" class="level3">
+<h3>Which addition to benazepril would we check for fewer hip fractures?</h3>
+<p>Fewer people with serious hip fracture reports in the same trial and an exact 95% odds interval excluding one. Retrospective. One prespecified pair. Count an unclear difference as unresolved for both arms. Other benefits and harms affect any decision. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PRESSURE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-21-pressure/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compressed · Both</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Breakdown</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Even samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Formation</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Negative position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Odd samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Original first position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Positive position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Reference subtracted</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Both</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Breakdown</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Even samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Formation</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Odd samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Original first position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Positive position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Reference subtracted</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Breakdown</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Even samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Formation</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Odd samples</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Original first position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive position</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Reference subtracted</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Thiazide prior</td>
+<td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">1</td>
 </tr>
 </tbody>
 </table>
