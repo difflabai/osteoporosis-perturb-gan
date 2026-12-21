@@ -13,13 +13,24 @@ import decision
 import explorer
 import figures
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, comparators_chart, everyday_chart, formation_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_long_decoder(self):
+        self.assertIn("current_v17/FULL_DECODER.md", (ROOT / "docs/index.html").read_text())
+        image = full_chart.render()
+        self.assertEqual((ROOT / "docs/decoder.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, k, rows = full_chart.rows()
+        self.assertEqual((n, k), (4, 2))
+        for col in range(5):
+            self.assertEqual(sorted(r[col] for _, r, _ in rows if r[col] <= k), list(range(1, k + 1)))
+        self.assertIn("8,192", image)
+
     def test_paired_model_records_are_available(self):
         # Check on a fresh checkout too. A global runs/ ignore used to omit the fits.
         base = ROOT / "research"

@@ -2,6 +2,8 @@
 
 **Zoledronic acid moved up one place. We still missed it.** The same two drugs made both shortlists. Splitting the calculation in half changed one of those choices.
 
+**Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
+
 ![Both lists chose vitamin K1 and odanacatib. Zoledronic acid, which reduced fractures, rose from fourth to third and stayed outside the top two.](../../../docs/second-gene.svg)
 
 [Every drug and its trial](second_gene/display.csv) · [Original test](EVERYDAY.md) · [Can we see it twice?](RECOVERY.md)

@@ -2,6 +2,8 @@
 
 **The two lists were identical. Both missed a drug with a clear fracture result.** We asked which drugs prevented fractures. Bone density alone couldn’t settle that question.
 
+**Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
+
 **We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
 
 **Zoledronic acid moved up one place. We still missed it.** The same two drugs made both shortlists. Splitting the calculation in half changed one of those choices. [Compare both directions](SECOND_GENE.md)
