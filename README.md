@@ -10,6 +10,8 @@
 
 Only sometimes. In 30 women, a score using six genes picked up the expected difference between denosumab and placebo in **93% of comparisons**. A simple score got **92%**. The six genes gave no clear answer in a separate study of estradiol. [See both tests](research/treatment/current_v17/FORMATION.md)
 
+**Adding the cell model made fracture forecasts worse for 8 of 9 drugs.** Once we had the change in hip density, using CellGemma and ParticleGAN to model bone formation and breakdown raised average error by 10%. [Which forecasts changed?](research/treatment/current_v17/HIP_FORECAST.md)
+
 **Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](research/treatment/current_v17/FULL_DECODER.md) Another pick, **odanacatib**, raised stroke risk. [Earlier choices](research/treatment/current_v17/SECOND_GENE.md) · [Safety](research/treatment/current_v17/EVERYDAY.md)
 
 [Open the report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
