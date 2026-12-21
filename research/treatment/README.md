@@ -59,6 +59,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **All five picks failed the comparison test.** ParticleGAN missed the only complete pass in 12 candidates. All 12 changed the bone signal, but only one left both the comparison signal and cell health checks clear. [See where the five fell short](current_v17/PRIOR_USE.md)
 
+**Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](current_v17/CONTROL_FILTER.md)
+
 [Did feedback help?](current_v17/ITERATION.md) · [What happened in a second lab?](current_v17/SPIN.md) · [More model tests](current_v17/README.md) · [Earlier results](../../HISTORY.md)
 
 <details>

@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](research/treatment/current_v17/CONTROL_FILTER.md)
+
 **21 December 2026** · **Changing cells switched both fracture picks.** When we used cells that build bone, ParticleGAN and a simple average both picked teriparatide. We knew the results. A six-gene score picked up the denosumab difference in 209 of 225 biopsy pairs (30 women), against 207 for direct weights. The estradiol result was inconclusive and the score failed a further test in another disease. Keep it out of drug selection. [See every test](research/treatment/current_v17/FORMATION.md)
 
 **21 December 2026** · **Both times, we missed teriparatide.** The model picked the drug with the higher rate of new spine fractures in both trials. The tests shared two targets and both used cells that break down bone. [Additional trials](research/treatment/current_v17/COMPARATORS.md)

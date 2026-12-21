@@ -1,0 +1,461 @@
+panel,selection,job,method,group,eligible,target,comparison,health,both,complete,unresolved,initial_and_complete,clean_no_target,picks,families,passing_families,missed_target,gain
+screen,any,quarter,ParticleGAN,0,369,4,5,4,4,3,0,1,1,5,4,2,1,0
+screen,any,quarter,ParticleGAN,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,ParticleGAN,2,369,5,2,1,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,ParticleGAN,3,369,3,1,4,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Starting winner,0,369,5,3,4,3,3,0,1,0,5,3,2,0,0
+screen,any,quarter,Starting winner,1,369,4,3,3,2,1,0,1,1,5,4,1,1,0
+screen,any,quarter,Starting winner,2,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,quarter,Starting winner,3,369,4,0,1,0,0,0,0,0,5,5,0,1,0
+screen,any,quarter,Round 1,0,369,5,4,3,3,3,0,1,0,5,4,2,0,0
+screen,any,quarter,Round 1,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Round 1,2,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,quarter,Round 1,3,369,3,1,3,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Fixed examples,0,369,5,4,3,3,3,0,1,0,5,4,2,0,0
+screen,any,quarter,Fixed examples,1,369,5,2,4,2,2,0,1,0,5,5,2,0,-1
+screen,any,quarter,Fixed examples,2,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,quarter,Fixed examples,3,369,3,1,3,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Fresh,0,369,5,4,4,3,3,0,1,0,5,3,2,0,0
+screen,any,quarter,Fresh,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Fresh,2,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,quarter,Fresh,3,369,3,2,3,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Local,0,369,4,5,4,4,3,0,1,1,5,4,2,1,0
+screen,any,quarter,Local,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Local,2,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,quarter,Local,3,369,3,1,3,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Covariance,0,369,4,5,4,4,3,0,1,1,5,5,3,1,0
+screen,any,quarter,Covariance,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Covariance,2,369,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,any,quarter,Covariance,3,369,4,2,2,1,1,0,0,0,5,5,1,1,-1
+screen,any,quarter,Example mean,0,369,5,3,3,2,2,0,1,0,5,4,2,0,1
+screen,any,quarter,Example mean,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Example mean,2,369,5,2,1,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Example mean,3,369,4,1,2,1,0,0,0,1,5,5,0,1,0
+screen,any,quarter,Equal vote,0,369,5,3,3,2,2,0,1,0,5,4,2,0,1
+screen,any,quarter,Equal vote,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Equal vote,2,369,5,2,2,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Equal vote,3,369,4,1,2,1,0,0,0,1,5,5,0,1,0
+screen,any,quarter,Deposited score,0,369,5,1,0,0,0,0,0,0,5,5,0,0,3
+screen,any,quarter,Deposited score,1,369,5,0,2,0,0,0,0,0,5,5,0,0,1
+screen,any,quarter,Deposited score,2,369,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Deposited score,3,369,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Previous ParticleGAN,0,369,3,3,3,2,0,0,0,2,5,5,0,2,3
+screen,any,quarter,Previous ParticleGAN,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Previous ParticleGAN,2,369,4,2,3,1,0,0,0,1,5,5,0,1,0
+screen,any,quarter,Previous ParticleGAN,3,369,4,1,3,1,0,0,0,1,5,5,0,1,0
+screen,any,quarter,Weakest of three,0,369,5,3,3,2,2,0,0,0,5,5,2,0,1
+screen,any,quarter,Weakest of three,1,369,5,3,3,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Weakest of three,2,369,5,1,2,0,0,0,0,0,5,4,0,0,0
+screen,any,quarter,Weakest of three,3,369,4,1,2,1,1,0,0,0,5,5,1,1,-1
+screen,any,quarter,Two control product,0,369,5,1,4,1,1,0,1,0,5,3,1,0,2
+screen,any,quarter,Two control product,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,quarter,Two control product,2,369,5,2,1,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Two control product,3,369,3,2,2,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Weaker control,0,369,3,2,4,2,1,0,1,1,5,4,1,2,2
+screen,any,quarter,Weaker control,1,369,5,3,1,0,0,0,0,0,5,4,0,0,1
+screen,any,quarter,Weaker control,2,369,5,2,0,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Weaker control,3,369,3,2,2,1,0,0,0,1,5,5,0,2,0
+screen,any,quarter,Target alone,0,369,5,1,1,1,1,0,1,0,5,5,1,0,2
+screen,any,quarter,Target alone,1,369,5,0,0,0,0,0,0,0,5,3,0,0,1
+screen,any,quarter,Target alone,2,369,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,any,quarter,Target alone,3,369,5,0,0,0,0,0,0,0,5,4,0,0,0
+screen,first,quarter,ParticleGAN,0,244,5,4,4,4,4,0,4,0,5,4,3,0,0
+screen,first,quarter,ParticleGAN,1,232,4,3,3,2,1,0,1,1,5,4,1,1,0
+screen,first,quarter,ParticleGAN,2,241,4,1,3,1,0,0,0,1,5,4,0,1,0
+screen,first,quarter,ParticleGAN,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Starting winner,0,244,5,3,4,3,3,0,3,0,5,4,2,0,1
+screen,first,quarter,Starting winner,1,232,4,3,3,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Starting winner,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Starting winner,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Round 1,0,244,5,4,4,4,4,0,4,0,5,4,3,0,0
+screen,first,quarter,Round 1,1,232,4,3,4,3,2,0,2,1,5,4,2,1,-1
+screen,first,quarter,Round 1,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Round 1,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Fixed examples,0,244,5,4,4,4,4,0,4,0,5,4,3,0,0
+screen,first,quarter,Fixed examples,1,232,4,2,3,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Fixed examples,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Fixed examples,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Fresh,0,244,5,4,4,3,3,0,3,0,5,4,2,0,1
+screen,first,quarter,Fresh,1,232,4,4,3,3,2,0,2,1,5,5,2,1,-1
+screen,first,quarter,Fresh,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Fresh,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Local,0,244,5,3,4,3,3,0,3,0,5,4,2,0,1
+screen,first,quarter,Local,1,232,5,3,2,1,1,0,1,0,5,5,1,0,0
+screen,first,quarter,Local,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Local,3,242,4,2,3,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Covariance,0,244,5,4,4,4,4,0,4,0,5,3,2,0,0
+screen,first,quarter,Covariance,1,232,4,3,3,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Covariance,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Covariance,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Example mean,0,244,5,4,4,4,4,0,4,0,5,4,3,0,0
+screen,first,quarter,Example mean,1,232,4,4,3,3,2,0,2,1,5,5,2,1,-1
+screen,first,quarter,Example mean,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Example mean,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Equal vote,0,244,5,3,3,2,2,0,2,0,5,5,2,0,2
+screen,first,quarter,Equal vote,1,232,4,3,2,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Equal vote,2,241,5,1,3,1,1,0,1,0,5,5,1,0,-1
+screen,first,quarter,Equal vote,3,242,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,first,quarter,Deposited score,0,244,5,1,0,0,0,0,0,0,5,5,0,0,4
+screen,first,quarter,Deposited score,1,232,5,0,2,0,0,0,0,0,5,5,0,0,1
+screen,first,quarter,Deposited score,2,241,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,first,quarter,Deposited score,3,242,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,first,quarter,Previous ParticleGAN,0,244,5,3,2,2,2,0,2,0,5,5,2,0,2
+screen,first,quarter,Previous ParticleGAN,1,232,4,4,3,3,2,0,2,1,5,5,2,1,-1
+screen,first,quarter,Previous ParticleGAN,2,241,5,1,3,1,1,0,1,0,5,4,1,0,-1
+screen,first,quarter,Previous ParticleGAN,3,242,4,2,4,2,1,0,1,1,5,5,1,1,-1
+screen,first,quarter,Weakest of three,0,244,5,3,3,2,2,0,2,0,5,4,1,0,2
+screen,first,quarter,Weakest of three,1,232,5,2,3,2,2,0,2,0,5,4,2,0,-1
+screen,first,quarter,Weakest of three,2,241,5,0,2,0,0,0,0,0,5,4,0,0,0
+screen,first,quarter,Weakest of three,3,242,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,first,quarter,Two control product,0,244,5,2,3,1,1,0,1,0,5,5,1,0,3
+screen,first,quarter,Two control product,1,232,4,3,2,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Two control product,2,241,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,first,quarter,Two control product,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Weaker control,0,244,5,2,1,1,1,0,1,0,5,4,1,0,3
+screen,first,quarter,Weaker control,1,232,4,3,2,2,1,0,1,1,5,5,1,1,0
+screen,first,quarter,Weaker control,2,241,5,0,1,0,0,0,0,0,5,4,0,0,0
+screen,first,quarter,Weaker control,3,242,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,first,quarter,Target alone,0,244,5,1,1,1,1,0,1,0,5,5,1,0,3
+screen,first,quarter,Target alone,1,232,5,0,0,0,0,0,0,0,5,3,0,0,1
+screen,first,quarter,Target alone,2,241,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,first,quarter,Target alone,3,242,5,0,0,0,0,0,0,0,5,4,0,0,0
+screen,any,half,ParticleGAN,0,369,4,1,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,ParticleGAN,1,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,ParticleGAN,2,369,5,2,2,0,0,0,0,0,5,5,0,0,0
+screen,any,half,ParticleGAN,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Starting winner,0,369,4,1,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Starting winner,1,369,4,2,2,1,1,0,0,0,5,4,1,1,-1
+screen,any,half,Starting winner,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,half,Starting winner,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Round 1,0,369,4,1,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Round 1,1,369,5,4,2,2,2,0,0,0,5,4,2,0,-2
+screen,any,half,Round 1,2,369,4,2,3,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Round 1,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Fixed examples,0,369,4,2,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Fixed examples,1,369,5,4,2,2,2,0,0,0,5,4,2,0,-2
+screen,any,half,Fixed examples,2,369,5,1,3,0,0,0,0,0,5,5,0,0,0
+screen,any,half,Fixed examples,3,369,5,3,3,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Fresh,0,369,4,1,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Fresh,1,369,4,2,2,1,1,0,0,0,5,4,1,1,-1
+screen,any,half,Fresh,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Fresh,3,369,5,3,3,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Local,0,369,4,1,4,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Local,1,369,5,4,2,2,2,0,0,0,5,4,2,0,-2
+screen,any,half,Local,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Local,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Covariance,0,369,4,2,3,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Covariance,1,369,4,3,3,2,2,0,0,0,5,4,2,1,-2
+screen,any,half,Covariance,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Covariance,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Example mean,0,369,4,1,4,1,1,0,1,0,5,5,1,1,0
+screen,any,half,Example mean,1,369,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,any,half,Example mean,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Example mean,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Equal vote,0,369,4,2,4,2,2,0,2,0,5,5,2,1,-1
+screen,any,half,Equal vote,1,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Equal vote,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Equal vote,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Deposited score,0,369,5,1,0,0,0,0,0,0,5,5,0,0,1
+screen,any,half,Deposited score,1,369,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,any,half,Deposited score,2,369,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,any,half,Deposited score,3,369,5,0,2,0,0,0,0,0,5,5,0,0,2
+screen,any,half,Previous ParticleGAN,0,369,5,3,3,2,2,0,1,0,5,5,2,0,-1
+screen,any,half,Previous ParticleGAN,1,369,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,half,Previous ParticleGAN,2,369,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Previous ParticleGAN,3,369,5,4,3,2,2,0,0,0,5,3,1,0,0
+screen,any,half,Weakest of three,0,369,5,3,4,3,3,0,3,0,5,5,3,0,-2
+screen,any,half,Weakest of three,1,369,4,1,0,0,0,0,0,0,5,4,0,1,0
+screen,any,half,Weakest of three,2,369,4,2,3,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Weakest of three,3,369,5,3,3,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Two control product,0,369,5,4,4,3,3,0,3,0,5,5,3,0,-2
+screen,any,half,Two control product,1,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,half,Two control product,2,369,4,3,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Two control product,3,369,5,3,4,2,2,0,0,0,5,4,1,0,0
+screen,any,half,Weaker control,0,369,5,3,2,2,2,0,2,0,5,5,2,0,-1
+screen,any,half,Weaker control,1,369,5,2,1,0,0,0,0,0,5,4,0,0,0
+screen,any,half,Weaker control,2,369,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,any,half,Weaker control,3,369,5,4,3,2,2,0,0,0,5,3,1,0,0
+screen,any,half,Target alone,0,369,5,0,0,0,0,0,0,0,5,5,0,0,1
+screen,any,half,Target alone,1,369,5,0,0,0,0,0,0,0,5,5,0,0,0
+screen,any,half,Target alone,2,369,5,0,0,0,0,0,0,0,5,5,0,0,0
+screen,any,half,Target alone,3,369,5,0,0,0,0,0,0,0,5,4,0,0,2
+screen,first,half,ParticleGAN,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,ParticleGAN,1,232,4,2,1,1,0,0,0,1,5,4,0,1,0
+screen,first,half,ParticleGAN,2,241,5,2,3,2,2,0,2,0,5,5,2,0,0
+screen,first,half,ParticleGAN,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Starting winner,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Starting winner,1,232,5,1,1,0,0,0,0,0,5,4,0,0,0
+screen,first,half,Starting winner,2,241,5,3,3,2,2,0,2,0,5,5,2,0,0
+screen,first,half,Starting winner,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Round 1,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Round 1,1,232,5,1,1,0,0,0,0,0,5,4,0,0,0
+screen,first,half,Round 1,2,241,5,1,3,1,1,0,1,0,5,5,1,0,1
+screen,first,half,Round 1,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Fixed examples,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Fixed examples,1,232,5,1,1,0,0,0,0,0,5,4,0,0,0
+screen,first,half,Fixed examples,2,241,5,2,3,2,2,0,2,0,5,5,2,0,0
+screen,first,half,Fixed examples,3,242,5,3,1,0,0,0,0,0,5,4,0,0,1
+screen,first,half,Fresh,0,244,5,2,3,2,2,0,2,0,5,5,2,0,1
+screen,first,half,Fresh,1,232,5,1,1,0,0,0,0,0,5,4,0,0,0
+screen,first,half,Fresh,2,241,5,1,3,0,0,0,0,0,5,5,0,0,2
+screen,first,half,Fresh,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Local,0,244,5,2,3,2,2,0,2,0,5,5,2,0,1
+screen,first,half,Local,1,232,5,2,2,1,1,0,1,0,5,4,1,0,-1
+screen,first,half,Local,2,241,4,0,3,0,0,0,0,0,5,5,0,1,2
+screen,first,half,Local,3,242,5,1,1,0,0,0,0,0,5,5,0,0,1
+screen,first,half,Covariance,0,244,5,2,3,2,2,0,2,0,5,5,2,0,1
+screen,first,half,Covariance,1,232,5,2,1,0,0,0,0,0,5,4,0,0,0
+screen,first,half,Covariance,2,241,5,2,5,2,2,0,2,0,5,4,2,0,0
+screen,first,half,Covariance,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Example mean,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Example mean,1,232,4,3,2,2,1,0,1,1,5,4,1,1,-1
+screen,first,half,Example mean,2,241,5,2,4,2,2,0,2,0,5,4,2,0,0
+screen,first,half,Example mean,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Equal vote,0,244,5,2,3,2,2,0,2,0,5,5,2,0,1
+screen,first,half,Equal vote,1,232,4,3,2,2,1,0,1,1,5,4,1,1,-1
+screen,first,half,Equal vote,2,241,4,1,4,1,1,0,1,0,5,5,1,1,1
+screen,first,half,Equal vote,3,242,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,first,half,Deposited score,0,244,5,1,0,0,0,0,0,0,5,5,0,0,3
+screen,first,half,Deposited score,1,232,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,first,half,Deposited score,2,241,5,0,1,0,0,0,0,0,5,5,0,0,2
+screen,first,half,Deposited score,3,242,5,0,2,0,0,0,0,0,5,5,0,0,1
+screen,first,half,Previous ParticleGAN,0,244,5,2,3,1,1,0,1,0,5,5,1,0,2
+screen,first,half,Previous ParticleGAN,1,232,5,3,3,2,2,0,2,0,5,4,2,0,-2
+screen,first,half,Previous ParticleGAN,2,241,5,3,3,2,2,0,2,0,5,4,2,0,0
+screen,first,half,Previous ParticleGAN,3,242,5,3,1,0,0,0,0,0,5,4,0,0,1
+screen,first,half,Weakest of three,0,244,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Weakest of three,1,232,5,2,1,1,1,0,1,0,5,4,1,0,-1
+screen,first,half,Weakest of three,2,241,4,1,4,1,1,0,1,0,5,5,1,1,1
+screen,first,half,Weakest of three,3,242,5,2,1,0,0,0,0,0,5,4,0,0,1
+screen,first,half,Two control product,0,244,5,4,4,3,3,0,3,0,5,5,3,0,0
+screen,first,half,Two control product,1,232,4,3,2,2,1,0,1,1,5,5,1,1,-1
+screen,first,half,Two control product,2,241,5,1,3,1,1,0,1,0,5,5,1,0,1
+screen,first,half,Two control product,3,242,5,2,1,0,0,0,0,0,5,4,0,0,1
+screen,first,half,Weaker control,0,244,5,3,2,2,2,0,2,0,5,5,2,0,1
+screen,first,half,Weaker control,1,232,4,3,2,2,1,0,1,1,5,5,1,1,-1
+screen,first,half,Weaker control,2,241,5,3,4,2,2,0,2,0,5,5,2,0,0
+screen,first,half,Weaker control,3,242,5,3,1,0,0,0,0,0,5,4,0,0,1
+screen,first,half,Target alone,0,244,5,0,0,0,0,0,0,0,5,5,0,0,3
+screen,first,half,Target alone,1,232,5,0,0,0,0,0,0,0,5,5,0,0,0
+screen,first,half,Target alone,2,241,5,0,0,0,0,0,0,0,5,5,0,0,2
+screen,first,half,Target alone,3,242,5,0,0,0,0,0,0,0,5,4,0,0,1
+screen,any,all,ParticleGAN,0,369,5,3,1,1,1,0,0,0,5,2,1,0,0
+screen,any,all,ParticleGAN,1,369,2,3,4,2,1,0,0,1,5,5,1,3,0
+screen,any,all,ParticleGAN,2,369,4,2,2,1,0,0,0,1,5,5,0,1,0
+screen,any,all,ParticleGAN,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Starting winner,0,369,4,3,2,1,1,0,0,0,5,4,1,1,0
+screen,any,all,Starting winner,1,369,2,1,5,1,0,0,0,1,5,5,0,3,1
+screen,any,all,Starting winner,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Starting winner,3,369,5,4,1,1,1,0,0,0,5,5,1,0,0
+screen,any,all,Round 1,0,369,4,3,2,1,1,0,0,0,5,4,1,1,0
+screen,any,all,Round 1,1,369,2,1,5,1,0,0,0,1,5,5,0,3,1
+screen,any,all,Round 1,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Round 1,3,369,5,4,1,1,1,0,0,0,5,5,1,0,0
+screen,any,all,Fixed examples,0,369,5,3,1,1,1,0,0,0,5,2,1,0,0
+screen,any,all,Fixed examples,1,369,4,3,3,1,0,0,0,1,5,5,0,1,1
+screen,any,all,Fixed examples,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Fixed examples,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Fresh,0,369,5,3,1,1,1,0,0,0,5,3,1,0,0
+screen,any,all,Fresh,1,369,3,2,4,1,1,0,1,0,5,5,1,2,0
+screen,any,all,Fresh,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Fresh,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Local,0,369,5,3,1,1,1,0,0,0,5,2,1,0,0
+screen,any,all,Local,1,369,5,3,3,2,2,0,2,0,5,3,1,0,-1
+screen,any,all,Local,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Local,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Covariance,0,369,4,2,2,1,1,0,0,0,5,3,1,1,0
+screen,any,all,Covariance,1,369,3,4,4,3,2,0,2,1,5,4,1,2,-1
+screen,any,all,Covariance,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Covariance,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Example mean,0,369,4,3,4,3,3,0,0,0,5,5,3,1,-2
+screen,any,all,Example mean,1,369,5,4,3,2,2,0,2,0,5,4,1,0,-1
+screen,any,all,Example mean,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Example mean,3,369,4,4,2,1,1,0,0,0,5,5,1,1,0
+screen,any,all,Equal vote,0,369,4,4,4,3,3,0,1,0,5,5,3,1,-2
+screen,any,all,Equal vote,1,369,5,3,3,1,1,0,1,0,5,5,1,0,0
+screen,any,all,Equal vote,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Equal vote,3,369,4,4,3,2,2,0,0,0,5,4,1,1,-1
+screen,any,all,Deposited score,0,369,5,1,0,0,0,0,0,0,5,5,0,0,1
+screen,any,all,Deposited score,1,369,5,0,2,0,0,0,0,0,5,5,0,0,1
+screen,any,all,Deposited score,2,369,5,0,1,0,0,0,0,0,5,5,0,0,0
+screen,any,all,Deposited score,3,369,5,0,2,0,0,0,0,0,5,5,0,0,1
+screen,any,all,Previous ParticleGAN,0,369,5,3,1,1,1,0,0,0,5,3,1,0,0
+screen,any,all,Previous ParticleGAN,1,369,5,3,3,2,2,0,2,0,5,3,1,0,-1
+screen,any,all,Previous ParticleGAN,2,369,4,4,4,3,2,0,1,1,5,5,2,1,-2
+screen,any,all,Previous ParticleGAN,3,369,5,4,2,1,1,0,0,0,5,4,1,0,0
+screen,any,all,Weakest of three,0,369,3,3,4,3,2,0,1,1,5,5,2,2,-1
+screen,any,all,Weakest of three,1,369,4,4,5,4,3,0,3,1,5,3,2,1,-2
+screen,any,all,Weakest of three,2,369,5,3,2,2,2,0,2,0,5,5,2,0,-2
+screen,any,all,Weakest of three,3,369,5,3,2,2,2,0,0,0,5,4,1,0,-1
+screen,any,all,Two control product,0,369,5,3,1,1,1,0,0,0,5,3,1,0,0
+screen,any,all,Two control product,1,369,5,3,2,1,1,0,1,0,5,4,1,0,0
+screen,any,all,Two control product,2,369,4,3,3,2,1,0,1,1,5,5,1,1,-1
+screen,any,all,Two control product,3,369,5,4,3,2,2,0,0,0,5,4,1,0,-1
+screen,any,all,Weaker control,0,369,5,3,1,1,1,0,0,0,5,3,1,0,0
+screen,any,all,Weaker control,1,369,5,4,3,2,2,0,2,0,5,4,1,0,-1
+screen,any,all,Weaker control,2,369,5,4,3,3,3,0,2,0,5,5,3,0,-3
+screen,any,all,Weaker control,3,369,5,4,2,1,1,0,0,0,5,4,1,0,0
+screen,any,all,Target alone,0,369,5,0,0,0,0,0,0,0,5,4,0,0,1
+screen,any,all,Target alone,1,369,5,0,1,0,0,0,0,0,5,4,0,0,1
+screen,any,all,Target alone,2,369,5,0,1,0,0,0,0,0,5,4,0,0,0
+screen,any,all,Target alone,3,369,5,1,1,1,1,0,0,0,5,5,1,0,0
+screen,any,all,Shuffled controls,0,369,5,2,2,1,1,0,1,0,5,5,1,0,0
+screen,any,all,Shuffled controls,1,369,5,0,0,0,0,0,0,0,5,5,0,0,1
+screen,any,all,Shuffled controls,2,369,5,1,2,1,1,0,1,0,5,5,1,0,-1
+screen,any,all,Shuffled controls,3,369,5,2,3,1,1,0,0,0,5,5,1,0,0
+screen,first,all,ParticleGAN,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,ParticleGAN,1,232,2,4,5,4,2,0,2,2,5,4,1,3,0
+screen,first,all,ParticleGAN,2,241,4,3,5,3,3,0,3,0,5,5,3,1,0
+screen,first,all,ParticleGAN,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Starting winner,0,244,5,2,0,0,0,0,0,0,5,3,0,0,0
+screen,first,all,Starting winner,1,232,2,2,4,2,0,0,0,2,5,5,0,3,2
+screen,first,all,Starting winner,2,241,5,2,5,2,2,0,2,0,5,5,2,0,1
+screen,first,all,Starting winner,3,242,5,3,1,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Round 1,0,244,5,2,0,0,0,0,0,0,5,3,0,0,0
+screen,first,all,Round 1,1,232,2,2,4,2,0,0,0,2,5,5,0,3,2
+screen,first,all,Round 1,2,241,4,2,5,2,2,0,2,0,5,5,2,1,1
+screen,first,all,Round 1,3,242,5,3,1,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Fixed examples,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Fixed examples,1,232,4,4,5,4,3,0,3,1,5,3,2,1,-1
+screen,first,all,Fixed examples,2,241,4,2,5,2,2,0,2,0,5,5,2,1,1
+screen,first,all,Fixed examples,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Fresh,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Fresh,1,232,2,4,5,4,2,0,2,2,5,4,1,3,0
+screen,first,all,Fresh,2,241,4,2,5,2,2,0,2,0,5,5,2,1,1
+screen,first,all,Fresh,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Local,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Local,1,232,3,3,4,3,2,0,2,1,5,3,1,2,0
+screen,first,all,Local,2,241,4,2,5,2,2,0,2,0,5,5,2,1,1
+screen,first,all,Local,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Covariance,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Covariance,1,232,3,3,5,3,2,0,2,1,5,3,1,2,0
+screen,first,all,Covariance,2,241,5,4,5,4,4,0,4,0,5,5,4,0,-1
+screen,first,all,Covariance,3,242,5,3,1,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Example mean,0,244,5,3,2,2,2,0,2,0,5,3,2,0,-2
+screen,first,all,Example mean,1,232,3,4,5,4,2,0,2,2,5,3,1,2,0
+screen,first,all,Example mean,2,241,4,2,5,2,2,0,2,0,5,5,2,1,1
+screen,first,all,Example mean,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Equal vote,0,244,5,3,4,3,3,0,3,0,5,5,3,0,-3
+screen,first,all,Equal vote,1,232,3,3,4,3,2,0,2,1,5,3,1,2,0
+screen,first,all,Equal vote,2,241,4,4,5,4,4,0,4,0,5,5,4,1,-1
+screen,first,all,Equal vote,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Deposited score,0,244,5,1,0,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Deposited score,1,232,5,0,2,0,0,0,0,0,5,5,0,0,2
+screen,first,all,Deposited score,2,241,5,0,1,0,0,0,0,0,5,5,0,0,3
+screen,first,all,Deposited score,3,242,5,0,2,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Previous ParticleGAN,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Previous ParticleGAN,1,232,5,3,3,2,2,0,2,0,5,3,1,0,0
+screen,first,all,Previous ParticleGAN,2,241,5,2,3,2,2,0,2,0,5,5,2,0,1
+screen,first,all,Previous ParticleGAN,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Weakest of three,0,244,5,2,1,1,1,0,1,0,5,4,1,0,-1
+screen,first,all,Weakest of three,1,232,5,3,5,3,3,0,3,0,5,2,2,0,-1
+screen,first,all,Weakest of three,2,241,4,3,4,3,2,0,2,1,5,5,2,1,1
+screen,first,all,Weakest of three,3,242,5,3,0,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Two control product,0,244,5,3,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Two control product,1,232,5,2,3,2,2,0,2,0,5,2,1,0,0
+screen,first,all,Two control product,2,241,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,all,Two control product,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Weaker control,0,244,5,2,0,0,0,0,0,0,5,2,0,0,0
+screen,first,all,Weaker control,1,232,5,3,3,3,3,0,3,0,5,3,2,0,-1
+screen,first,all,Weaker control,2,241,5,3,4,3,3,0,3,0,5,5,3,0,0
+screen,first,all,Weaker control,3,242,5,3,1,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Target alone,0,244,5,0,0,0,0,0,0,0,5,4,0,0,0
+screen,first,all,Target alone,1,232,5,0,1,0,0,0,0,0,5,4,0,0,2
+screen,first,all,Target alone,2,241,5,0,1,0,0,0,0,0,5,4,0,0,3
+screen,first,all,Target alone,3,242,5,0,0,0,0,0,0,0,5,5,0,0,0
+screen,first,all,Shuffled controls,0,244,5,2,2,1,1,0,1,0,5,5,1,0,-1
+screen,first,all,Shuffled controls,1,232,5,0,0,0,0,0,0,0,5,5,0,0,2
+screen,first,all,Shuffled controls,2,241,5,1,2,1,1,0,1,0,5,5,1,0,2
+screen,first,all,Shuffled controls,3,242,5,1,1,0,0,0,0,0,5,5,0,0,0
+reserved,any,quarter,ParticleGAN,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Starting winner,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Round 1,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Fixed examples,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Fresh,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Local,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Covariance,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,quarter,Example mean,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Equal vote,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Deposited score,reserved,12,5,2,0,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Previous ParticleGAN,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Weakest of three,reserved,12,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Two control product,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Weaker control,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,1
+reserved,any,quarter,Target alone,reserved,12,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,first,quarter,ParticleGAN,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Starting winner,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Round 1,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Fixed examples,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Fresh,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Local,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Covariance,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Example mean,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Equal vote,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Deposited score,reserved,10,5,2,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,quarter,Previous ParticleGAN,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Weakest of three,reserved,10,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,first,quarter,Two control product,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,quarter,Weaker control,reserved,10,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,first,quarter,Target alone,reserved,10,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,any,half,ParticleGAN,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Starting winner,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Round 1,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Fixed examples,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Fresh,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Local,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Covariance,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Example mean,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Equal vote,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Deposited score,reserved,12,5,2,0,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Previous ParticleGAN,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Weakest of three,reserved,12,5,1,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Two control product,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Weaker control,reserved,12,5,0,2,0,0,0,0,0,5,5,0,0,0
+reserved,any,half,Target alone,reserved,12,5,0,0,0,0,0,0,0,5,5,0,0,0
+reserved,first,half,ParticleGAN,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Starting winner,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Round 1,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Fixed examples,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Fresh,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Local,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Covariance,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Example mean,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Equal vote,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Deposited score,reserved,10,5,2,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,half,Previous ParticleGAN,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Weakest of three,reserved,10,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,first,half,Two control product,reserved,10,5,2,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,half,Weaker control,reserved,10,5,1,1,0,0,0,0,0,5,5,0,0,1
+reserved,first,half,Target alone,reserved,10,5,0,0,0,0,0,0,0,5,5,0,0,1
+reserved,any,all,ParticleGAN,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Starting winner,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Round 1,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Fixed examples,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Fresh,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Local,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Covariance,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Example mean,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Equal vote,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Deposited score,reserved,12,5,2,0,0,0,0,0,0,5,5,0,0,1
+reserved,any,all,Previous ParticleGAN,reserved,12,5,0,1,0,0,0,0,0,5,5,0,0,1
+reserved,any,all,Weakest of three,reserved,12,5,0,1,0,0,0,0,0,5,5,0,0,1
+reserved,any,all,Two control product,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Weaker control,reserved,12,5,1,3,1,1,0,1,0,5,5,1,0,0
+reserved,any,all,Target alone,reserved,12,5,0,0,0,0,0,0,0,5,5,0,0,1
+reserved,any,all,Shuffled controls,reserved,12,5,1,2,0,0,0,0,0,5,5,0,0,1
+reserved,first,all,ParticleGAN,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Starting winner,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Round 1,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Fixed examples,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Fresh,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Local,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Covariance,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Example mean,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Equal vote,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Deposited score,reserved,10,5,2,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,all,Previous ParticleGAN,reserved,10,5,1,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,all,Weakest of three,reserved,10,5,1,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,all,Two control product,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Weaker control,reserved,10,5,1,2,1,1,0,1,0,5,5,1,0,0
+reserved,first,all,Target alone,reserved,10,5,0,0,0,0,0,0,0,5,5,0,0,1
+reserved,first,all,Shuffled controls,reserved,10,5,2,1,0,0,0,0,0,5,5,0,0,1
