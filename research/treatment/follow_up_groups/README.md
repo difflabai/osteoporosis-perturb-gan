@@ -20,7 +20,7 @@ A fracture in the second year could have happened earlier or followed a major in
 
 There was no clear difference among women or people with a second purchase. The direction changed when requiring earlier use or repeat purchases. After restricting to women with an osteoporosis record, only 34 on atenolol and 74 on other drugs remained. All groups may have different indications even when they share a record of high blood pressure.
 
-**Decision.** No clear reason here to prioritize atenolol for preventing fractures. We still need the [two-year hip result](https://clinicaltrials.gov/study/NCT04905277) and a comparison focused on fragile bones. The [wrist finding](../missing_reports/README.md) measures density at one site. It does not answer either question.
+**Decision.** We see little reason to prioritize atenolol for fracture prevention. The [separate trial](../missing_reports/README.md) found no clear difference in hip density after two years. We still need a direct comparison of fractures caused by fragile bones.
 
 ## How to read the differences
 

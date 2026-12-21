@@ -35,6 +35,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
+**Atenolol fell short at both concentrations.** A separate trial of 420 women found an early advantage in hip density that was no longer clear at two years. [Compare our predictions with the measurements](research/treatment/missing_reports/README.md)
+
 ## What did ParticleGAN add?
 
 **ParticleGAN 0.19.1 reproduced all 22 current fits.** For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)

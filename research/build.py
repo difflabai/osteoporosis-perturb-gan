@@ -522,7 +522,7 @@ def build():
         ROOT / "docs/follow-up-groups.svg": follow_up_groups.svg(),
         ROOT / "docs/follow-up-groups.csv": (HERE / "treatment/follow_up_groups/results.csv").read_text(),
         ROOT / "docs/missing-reports.svg": missing_reports.svg(),
-        ROOT / "docs/missing-reports.csv": (HERE / "treatment/missing_reports/trials.csv").read_text(),
+        ROOT / "docs/missing-reports.csv": (HERE / "treatment/missing_reports/updated/trials.csv").read_text(),
         ROOT / "docs/active-comparisons.svg": active_comparisons.svg(),
         ROOT / "docs/active-comparisons.csv": (HERE / "treatment/active_comparisons/trials.csv").read_text(),
         ROOT / "docs/blood-bands.svg": blood_bands.svg(),
