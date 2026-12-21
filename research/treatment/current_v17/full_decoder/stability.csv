@@ -1,0 +1,97 @@
+panel,state,representation,left,right,n,shared,k,spearman,ordered_rho,entered,left_list
+daily,generated,decoded,decoded_generated_61,decoded_generated_127,4,1,2,-0.39999999999999997,-0.39999999999999997,risedronate,phylloquinone
+daily,generated,decoded,decoded_generated_61,decoded_generated_293,4,1,2,0.19999999999999998,0.19999999999999998,risedronate,phylloquinone
+daily,generated,decoded,decoded_generated_127,decoded_generated_293,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,generated,decoded,decoded_generated,decoded_generated_mean,4,2,2,1,1,,
+daily,generated,decoded,decoded_generated,signs_generated,4,2,2,0.60000000000000009,0.60000000000000009,,
+daily,generated,decoded,decoded_generated,short_generated,4,2,2,0.60000000000000009,0.60000000000000009,,
+daily,generated,decoded,decoded_generated,gene_generated,4,0,2,-0.79999999999999993,-0.79999999999999993,odanacatib|phylloquinone,zoledronic_acid|risedronate
+daily,generated,decoded,decoded_generated,balanced_generated,4,0,2,-0.79999999999999993,-0.79999999999999993,odanacatib|phylloquinone,zoledronic_acid|risedronate
+daily,generated,short,short_generated_61,short_generated_127,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,generated,short,short_generated_61,short_generated_293,4,1,2,0,0,phylloquinone,zoledronic_acid
+daily,generated,short,short_generated_127,short_generated_293,4,1,2,0.39999999999999997,0.39999999999999997,phylloquinone,zoledronic_acid
+daily,generated,short,short_generated,short_generated_mean,4,2,2,1,1,,
+daily,generated,signs,signs_generated_61,signs_generated_127,4,2,2,0.60000000000000009,0.60000000000000009,,
+daily,generated,signs,signs_generated_61,signs_generated_293,4,1,2,-0.19999999999999998,-0.19999999999999998,phylloquinone,risedronate
+daily,generated,signs,signs_generated_127,signs_generated_293,4,1,2,0.19999999999999998,0.19999999999999998,phylloquinone,risedronate
+daily,generated,signs,signs_generated,signs_generated_mean,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,direct,decoded,decoded_direct_61,decoded_direct_127,4,1,2,-0.79999999999999993,-0.79999999999999993,phylloquinone,risedronate
+daily,direct,decoded,decoded_direct_61,decoded_direct_293,4,1,2,0.79999999999999993,0.79999999999999993,zoledronic_acid,odanacatib
+daily,direct,decoded,decoded_direct_127,decoded_direct_293,4,0,2,-1,-1,zoledronic_acid|risedronate,phylloquinone|odanacatib
+daily,direct,decoded,decoded_direct,decoded_direct_mean,4,1,2,0,0,odanacatib,risedronate
+daily,direct,decoded,decoded_direct,signs_direct,4,1,2,0.39999999999999997,0.39999999999999997,phylloquinone,zoledronic_acid
+daily,direct,decoded,decoded_direct,short_direct,4,1,2,0.79999999999999993,0.79999999999999993,phylloquinone,zoledronic_acid
+daily,direct,decoded,decoded_direct,gene_direct,4,0,2,-0.79999999999999993,-0.79999999999999993,phylloquinone|odanacatib,risedronate|zoledronic_acid
+daily,direct,decoded,decoded_direct,balanced_direct,4,0,2,-1,-1,phylloquinone|odanacatib,risedronate|zoledronic_acid
+daily,direct,short,short_direct_61,short_direct_127,4,1,2,0.39999999999999997,0.39999999999999997,phylloquinone,zoledronic_acid
+daily,direct,short,short_direct_61,short_direct_293,4,1,2,0.79999999999999993,0.79999999999999993,phylloquinone,zoledronic_acid
+daily,direct,short,short_direct_127,short_direct_293,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,direct,short,short_direct,short_direct_mean,4,2,2,1,1,,
+daily,direct,signs,signs_direct_61,signs_direct_127,4,2,2,1,1,,
+daily,direct,signs,signs_direct_61,signs_direct_293,4,1,2,0.39999999999999997,0.39999999999999997,zoledronic_acid,phylloquinone
+daily,direct,signs,signs_direct_127,signs_direct_293,4,1,2,0.39999999999999997,0.39999999999999997,zoledronic_acid,phylloquinone
+daily,direct,signs,signs_direct,signs_direct_mean,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,decoded,decoded_projected_61,decoded_projected_127,4,2,2,1,1,,
+daily,projected,decoded,decoded_projected_61,decoded_projected_293,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,decoded,decoded_projected_127,decoded_projected_293,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,decoded,decoded_projected,decoded_projected_mean,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,decoded,decoded_projected,signs_projected,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,decoded,decoded_projected,short_projected,4,2,2,1,1,,
+daily,projected,decoded,decoded_projected,gene_projected,4,0,2,-1,-1,phylloquinone|odanacatib,zoledronic_acid|risedronate
+daily,projected,decoded,decoded_projected,balanced_projected,4,0,2,-0.79999999999999993,-0.79999999999999993,phylloquinone|odanacatib,zoledronic_acid|risedronate
+daily,projected,short,short_projected_61,short_projected_127,4,1,2,0.79999999999999993,0.79999999999999993,phylloquinone,risedronate
+daily,projected,short,short_projected_61,short_projected_293,4,2,2,0.79999999999999993,0.79999999999999993,,
+daily,projected,short,short_projected_127,short_projected_293,4,1,2,0.39999999999999997,0.39999999999999997,risedronate,phylloquinone
+daily,projected,short,short_projected,short_projected_mean,4,2,2,1,1,,
+daily,projected,signs,signs_projected_61,signs_projected_127,4,1,2,0,0,risedronate,odanacatib
+daily,projected,signs,signs_projected_61,signs_projected_293,4,1,2,0.39999999999999997,0.39999999999999997,risedronate,zoledronic_acid
+daily,projected,signs,signs_projected_127,signs_projected_293,4,1,2,-0.19999999999999998,-0.19999999999999998,odanacatib,zoledronic_acid
+daily,projected,signs,signs_projected,signs_projected_mean,4,2,2,1,1,,
+primary,generated,decoded,decoded_generated_61,decoded_generated_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated_61,decoded_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated_127,decoded_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated,decoded_generated_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated,signs_generated,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated,short_generated,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,decoded,decoded_generated,gene_generated,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,generated,decoded,decoded_generated,balanced_generated,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,generated,short,short_generated_61,short_generated_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,short,short_generated_61,short_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,short,short_generated_127,short_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,short,short_generated,short_generated_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,signs,signs_generated_61,signs_generated_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,signs,signs_generated_61,signs_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,signs,signs_generated_127,signs_generated_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,generated,signs,signs_generated,signs_generated_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,decoded,decoded_direct_61,decoded_direct_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,decoded,decoded_direct_61,decoded_direct_293,2,0,1,-0.99999999999999989,-0.99999999999999989,ZOLEDRONIC ACID,ODANACATIB
+primary,direct,decoded,decoded_direct_127,decoded_direct_293,2,0,1,-0.99999999999999989,-0.99999999999999989,ZOLEDRONIC ACID,ODANACATIB
+primary,direct,decoded,decoded_direct,decoded_direct_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,decoded,decoded_direct,signs_direct,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,decoded,decoded_direct,short_direct,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,decoded,decoded_direct,gene_direct,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,direct,decoded,decoded_direct,balanced_direct,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,direct,short,short_direct_61,short_direct_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,short,short_direct_61,short_direct_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,short,short_direct_127,short_direct_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,short,short_direct,short_direct_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,signs,signs_direct_61,signs_direct_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,signs,signs_direct_61,signs_direct_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,signs,signs_direct_127,signs_direct_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,direct,signs,signs_direct,signs_direct_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected_61,decoded_projected_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected_61,decoded_projected_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected_127,decoded_projected_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected,decoded_projected_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected,signs_projected,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected,short_projected,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,decoded,decoded_projected,gene_projected,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,projected,decoded,decoded_projected,balanced_projected,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,projected,short,short_projected_61,short_projected_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,short,short_projected_61,short_projected_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,short,short_projected_127,short_projected_293,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,short,short_projected,short_projected_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,signs,signs_projected_61,signs_projected_127,2,1,1,0.99999999999999989,0.99999999999999989,,
+primary,projected,signs,signs_projected_61,signs_projected_293,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,projected,signs,signs_projected_127,signs_projected_293,2,0,1,-0.99999999999999989,-0.99999999999999989,ODANACATIB,ZOLEDRONIC ACID
+primary,projected,signs,signs_projected,signs_projected_mean,2,1,1,0.99999999999999989,0.99999999999999989,,
