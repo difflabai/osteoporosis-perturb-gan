@@ -42,6 +42,8 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **Same drug, different pick.** Rewriting the chemical structures moved vitamin K1 from first to fourth and put zoledronic acid on our two-drug list. Standardizing the text removed the variation. It didn’t improve the original choices. [See which drugs moved](NOTATION.md)
 
+**We recovered both fracture choices using hip density.** A rounding error had left ParticleGAN predicting two near ties. After we fixed it, the model favored teriparatide over both alternatives, as did a simple calculation. About six fewer people per 100 with follow-up scans had a new spine fracture in each study. [See the results and missing scans](LINKED.md)
+
 ## Did repeating the search help?
 
 **Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](ITERATION.md) [What limited the search?](CHOICE.md)
