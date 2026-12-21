@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **Same drug, different pick.** Rewriting the chemical structures moved vitamin K1 from first to fourth and put zoledronic acid on our two-drug list. Standardizing the text removed the variation. It didn’t improve the original choices. [See which drugs moved](research/treatment/current_v17/NOTATION.md)
+
 **21 December 2026** · **A bone scan can’t answer the fracture question.** Our model picked amlodipine over hydrochlorothiazide for people who also needed blood pressure treatment. A trial recorded serious hip fractures in 22 and 20 people, respectively. The difference was too small to call. [See how the trial and two US surveys compare](research/treatment/current_v17/PRESSURE.md)
 
 **21 December 2026** · **Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](research/treatment/current_v17/CONTROL_FILTER.md)

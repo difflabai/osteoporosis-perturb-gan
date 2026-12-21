@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
@@ -21,6 +21,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_notation_chart(self):
+        self.assertIn("current_v17/NOTATION.md", (ROOT / "docs/index.html").read_text())
+        image = notation_chart.render()
+        self.assertEqual((ROOT / "docs/notation.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("Vitamin K1 1, 4, 2, 2, 4.", image)
+        self.assertIn("Zoledronic acid 3, 2, 4, 4, 3.", image)
+
     def test_pressure_chart(self):
         self.assertIn("current_v17/PRESSURE.md", (ROOT / "docs/index.html").read_text())
         image = pressure_chart.render()
