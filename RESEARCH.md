@@ -68,6 +68,18 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
+**The model learned something about the drugs, but couldn’t pick a winner.** Training on more blood measurements improved drug matching from 52% to 60%. Chemical structure alone reached 63%. None of 121 drugs passed all the checks in three donors. This test can’t tell us which drug would prevent a fracture. [What we learned from the repeats](research/treatment/current_v17/CALIBRATION.md)
+
+![None of 121 drugs passed in all three donors. The model matched 60% of drug pairs, chemistry 63% and lab repeats 84%.](docs/calibration.svg)
+
+**The reverse search could never have found the three warnings.** It could rank 31 of 79 drugs. All three that lowered the bone formation marker fell outside that list. Two have measured RNA we can still use. [Which drugs dropped out?](research/treatment/current_v17/INVERSE.md)
+
+![DrugReflector matched 31 of 79 drugs. None of the three warnings were in reach. Every rule scored zero on the matched set.](docs/inverse.svg)
+
+**Comparing drug RNA with bone formation moved AGK2 from 34th to first.** It showed a warning in a lab test for slower bone formation. Measured cells found the same warning. Changing which cells we fed CellGemma left our five picks unchanged and missed both warnings. [What made the difference?](research/treatment/current_v17/FORMATION_BRIDGE.md)
+
+![Direct matching moved AGK2 from 34th to first of 37. The main test missed both warnings.](docs/bridge.svg)
+
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
@@ -3205,6 +3217,100 @@ Active Shn3 response with both checks clear. A missing result earns no pass. Ret
 | Joint Full logistic | 0 / 20 | 0 |
 | Stack ridge | 0 / 20 | 0 |
 
+### Osteoporosis · using bone-forming cells with CellGemma
+
+Warning for low formation marker on day 14. Retrospective. Select five low formation warnings in a separate lab. Hold out related compounds. [Source](research/treatment/current_v17/FORMATION_BRIDGE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-bone-formation/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| breakdown_all | 2 / 5 | 0 |
+| breakdown_best | 2 / 5 | 0 |
+| Formation · reversal · ParticleGAN | 1 / 5 | 0 |
+| Formation · reversal · measured | 1 / 5 | 0 |
+| Formation · reversal · projected average | 1 / 5 | 0 |
+| Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Breakdown · reversal · ParticleGAN | 0 / 5 | 0 |
+| Breakdown · reversal · measured | 0 / 5 | 0 |
+| Breakdown · reversal · projected average | 0 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Denosumab | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Formation · CellGemma · measured | 0 / 5 | 0 |
+| Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Lower COL1A1 | 0 / 5 | 0 |
+| Lower SPP1 | 0 / 5 | 1 |
+| New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| New CellGemma · measured | 0 / 5 | 0 |
+| New CellGemma · projected average | 0 / 5 | 0 |
+| New tissue · ParticleGAN | 0 / 5 | 0 |
+| New tissue · measured | 0 / 5 | 0 |
+| New tissue · projected average | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Reversal + Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · measured | 0 / 5 | 0 |
+| Reversal + Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Reversal + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Reversal + New CellGemma · measured | 0 / 5 | 0 |
+| Reversal + New CellGemma · projected average | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · measured | 0 / 5 | 0 |
+| Tissue + Breakdown · CellGemma · projected average | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · measured | 0 / 5 | 0 |
+| Tissue + Formation · CellGemma · projected average | 0 / 5 | 0 |
+| Tissue + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + New CellGemma · measured | 0 / 5 | 0 |
+| Tissue + New CellGemma · projected average | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 1 |
+| Two markers · ParticleGAN | 0 / 5 | 0 |
+| Two markers · lower | 0 / 5 | 0 |
+| formation_all | 0 / 5 | 1 |
+| formation_best | 0 / 5 | 1 |
+| formation_measured | 0 / 5 | 0 |
+
+### Osteoporosis · learning myeloid RNA
+
+Myeloid RNA clears the noise, plate and cell share checks in all three donors. Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training. [Source](research/treatment/current_v17/CALIBRATION_PLAN.md) · [Registered lists](research/rounds/2026-12-21-calibration/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Amount | 0 / 10 | 0 |
+| Chemistry | 0 / 10 | 0 |
+| Chemistry + Compressed | 0 / 10 | 0 |
+| Chemistry + Measured | 0 / 10 | 0 |
+| Chemistry + ParticleGAN | 0 / 10 | 0 |
+| Chemistry + Tissue | 0 / 10 | 0 |
+| Chemistry + Vehicle | 0 / 10 | 0 |
+| Fit Compressed | 0 / 10 | 0 |
+| Fit Measured | 0 / 10 | 0 |
+| Fit ParticleGAN | 0 / 10 | 0 |
+| Fit Tissue | 0 / 10 | 0 |
+| Fit Vehicle | 0 / 10 | 0 |
+| Projection | 0 / 10 | 0 |
+| Raw Compressed | 0 / 10 | 0 |
+| Raw Measured | 0 / 10 | 0 |
+| Raw ParticleGAN | 0 / 10 | 0 |
+| Raw Tissue | 0 / 10 | 0 |
+| Raw Vehicle | 0 / 10 | 0 |
+| Shuffled training | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| Training mean | 0 / 10 | 0 |
+
 ### Longer responses · New fractures · molecule ranking
 
 Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate. Retrospective comparison on known outcomes with frozen daily and primary panels. Do not combine panels. [Source](research/treatment/current_v17/FULL_DECODER_PLAN.md) · [Registered lists](research/rounds/2026-12-21-decoder-daily/picks.json)
@@ -3386,6 +3492,52 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Subtract reference · Compressed | 0 / 1 | 0 |
 | Subtract reference · Measured | 0 / 1 | 0 |
 | Subtract reference · ParticleGAN | 0 / 1 | 0 |
+
+### Osteoporosis · reverse drug search · lab
+
+Day 14 upper formation reading no more than 70% of control Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-lab/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 0 / 5 | 1 |
+| Breakdown | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Combined | 0 / 5 | 1 |
+| Combined breakdown | 0 / 5 | 0 |
+| Combined unscaled | 0 / 5 | 1 |
+| Combined · measured | 0 / 5 | 1 |
+| Combined · projected average | 0 / 5 | 1 |
+| Difference | 0 / 5 | 1 |
+| Forward | 0 / 5 | 0 |
+| Forward · measured | 0 / 5 | 0 |
+| Forward · projected average | 0 / 5 | 0 |
+| Opposite | 0 / 5 | 1 |
+| Reverse | 0 / 5 | 1 |
+| Reverse · measured | 0 / 5 | 1 |
+| Reverse · projected average | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+| Unscaled | 0 / 5 | 1 |
+
+### Osteoporosis · reverse drug search · rna
+
+Myeloid RNA clears the noise, plate and cell share checks in all three donors. Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-rna/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 0 / 10 | 0 |
+| Chemistry | 0 / 10 | 0 |
+| Combined | 0 / 10 | 0 |
+| Combined · measured | 0 / 10 | 0 |
+| Combined · projected average | 0 / 10 | 0 |
+| Difference | 0 / 10 | 0 |
+| Forward | 0 / 10 | 0 |
+| Forward · measured | 0 / 10 | 0 |
+| Forward · projected average | 0 / 10 | 0 |
+| Opposite | 0 / 10 | 0 |
+| Reverse | 0 / 10 | 0 |
+| Reverse · measured | 0 / 10 | 0 |
+| Reverse · projected average | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 

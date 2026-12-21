@@ -12,6 +12,7 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
+from treatment.current_v17 import calibration_chart, inverse_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
@@ -20,6 +21,34 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_bridge_chart(self):
+        self.assertIn("current_v17/FORMATION_BRIDGE.md", (ROOT / "docs/index.html").read_text())
+        image = bridge_chart.render()
+        self.assertEqual((ROOT / "docs/bridge.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertEqual([r[1:] for r in bridge_chart.rows()[:2]], [(34, 27), (1, 32)])
+        self.assertIn("37 drugs", image)
+
+    def test_inverse_search(self):
+        self.assertIn("current_v17/INVERSE.md", (ROOT / "docs/index.html").read_text())
+        image = inverse_chart.render()
+        self.assertEqual((ROOT / "docs/inverse.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, found, lost, tests = inverse_chart.rows()
+        self.assertEqual((n, found, lost), (31, 0, 3))
+        self.assertEqual(tests["Combined"]["hits"], "0")
+        self.assertEqual({r["slots"] for r in tests.values()}, {"5"})
+
+    def test_assay_calibration(self):
+        self.assertIn("current_v17/CALIBRATION.md", (ROOT / "docs/index.html").read_text())
+        image = calibration_chart.render()
+        self.assertEqual((ROOT / "docs/calibration.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, hits, selected, profiles = calibration_chart.rows()
+        self.assertEqual((n, hits, selected), (121, 0, [0, 0]))
+        self.assertTrue(all(x < profiles[-1] for x in profiles[:-1]))
+        self.assertIn("50%", image)
+
     def test_long_decoder(self):
         self.assertIn("current_v17/FULL_DECODER.md", (ROOT / "docs/index.html").read_text())
         image = full_chart.render()

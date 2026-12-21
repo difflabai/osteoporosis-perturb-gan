@@ -62,6 +62,7 @@ from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
+from treatment.current_v17 import calibration_chart, inverse_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -436,6 +437,9 @@ def build():
             URL, {r["key"]: decision.outcome(r)[0] for r in medicines}
         ),
         ROOT / "docs/order.svg": rank_figure.chart().svg(),
+        ROOT / "docs/inverse.svg": inverse_chart.render(),
+        ROOT / "docs/bridge.svg": bridge_chart.render(),
+        ROOT / "docs/calibration.svg": calibration_chart.render(),
         ROOT / "docs/cell-tests.svg": explorer.cell_tests.chart().svg(),
         ROOT / "docs/cell-results.csv": (HERE / "treatment/cell_checks/lookup.csv").read_text(),
         ROOT / "docs/cell-tests.csv": (HERE / "treatment/cell_checks/cells.csv").read_text(),
