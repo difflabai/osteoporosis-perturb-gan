@@ -1,0 +1,73 @@
+parent,drug,trial,panel,rule,distinct,matched,slots,A,A_tokens,A_alone,B,B_tokens,B_alone,all,original,original_tokens,original_alone,without_A,without_B,without_original,worst,range,solo_range,stable,sometimes,pair_stable,outcome,group
+CHEMBL1550,phylloquinone,NCT00150969,daily,adjusted_direct,3,True,2,4,55,4,3,55,4,4,4,55,4,4,4,4,3,1,0,False,False,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,adjusted_generated,3,True,2,4,55,4,3,55,4,4,3,55,3,4,4,4,2,1,1,False,False,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,adjusted_projected,3,True,2,4,55,4,3,55,4,4,4,55,4,4,4,3,3,1,0,False,False,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,balanced_direct,3,True,2,4,55,2,2,55,2,2,2,55,2,2,2,2,3,2,0,False,True,True,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,balanced_generated,3,True,2,4,55,3,2,55,2,2,1,55,1,2,2,4,2,3,2,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,balanced_projected,3,True,2,2,55,2,2,55,2,2,1,55,1,2,2,2,1,1,1,True,True,True,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,negative_direct,3,True,2,4,55,2,2,55,2,2,2,55,2,2,4,2,3,2,0,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,negative_generated,3,True,2,4,55,4,2,55,1,4,1,55,1,2,4,4,2,3,3,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,negative_projected,3,True,2,3,55,2,2,55,2,2,2,55,2,2,3,2,2,1,0,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,positive_direct,3,True,2,1,55,1,4,55,4,2,2,55,2,3,1,2,3,3,3,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,positive_generated,3,True,2,1,55,1,4,55,4,2,2,55,2,3,1,1,3,3,3,False,True,False,unknown,0
+CHEMBL1550,phylloquinone,NCT00150969,daily,positive_projected,3,True,2,1,55,1,4,55,4,2,2,55,2,3,1,2,3,3,3,False,True,False,unknown,0
+CHEMBL481611,odanacatib,NCT00529373,daily,adjusted_direct,3,True,2,2,69,3,2,69,3,3,3,69,3,3,3,2,2,1,0,False,True,False,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,adjusted_generated,3,True,2,2,69,3,2,69,3,3,4,69,4,3,3,2,3,2,1,False,True,False,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,adjusted_projected,3,True,2,1,69,2,1,69,2,1,3,69,3,1,2,1,1,2,1,False,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,balanced_direct,3,True,2,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,balanced_generated,3,True,2,1,69,1,1,69,1,1,2,69,2,1,1,1,1,1,1,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,balanced_projected,3,True,2,1,69,1,1,69,1,1,2,69,2,1,1,1,2,1,1,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,negative_direct,3,True,2,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,negative_generated,3,True,2,1,69,1,1,69,1,1,4,69,4,1,1,1,3,3,3,False,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,negative_projected,3,True,2,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,positive_direct,3,True,2,2,69,2,2,69,1,1,1,69,1,1,2,1,1,1,1,True,True,True,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,positive_generated,3,True,2,2,69,2,2,69,2,1,1,69,1,1,2,3,1,1,1,True,True,False,pass,1
+CHEMBL481611,odanacatib,NCT00529373,daily,positive_projected,3,True,2,2,69,2,2,69,2,1,1,69,1,1,2,1,1,1,1,True,True,True,pass,1
+CHEMBL923,risedronate,NCT00619957,daily,adjusted_direct,3,True,2,3,32,2,4,32,4,2,1,32,1,2,1,3,4,3,3,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,adjusted_generated,3,True,2,3,32,2,4,32,4,2,1,32,1,2,2,3,4,3,3,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,adjusted_projected,3,True,2,2,32,3,4,32,4,3,1,32,1,3,1,4,4,3,3,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,balanced_direct,3,True,2,3,32,2,4,32,4,3,4,32,4,3,4,3,4,1,2,False,False,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,balanced_generated,3,True,2,3,32,2,3,32,4,3,4,32,4,3,4,2,3,1,2,False,False,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,balanced_projected,3,True,2,3,32,3,4,32,4,3,3,32,3,3,3,3,3,1,1,False,False,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,negative_direct,3,True,2,2,32,2,4,32,4,3,4,32,4,4,3,4,4,2,2,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,negative_generated,3,True,2,3,32,1,4,32,4,3,3,32,3,4,3,3,4,1,3,False,False,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,negative_projected,3,True,2,2,32,2,4,32,4,3,3,32,3,3,2,4,3,2,2,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,positive_direct,3,True,2,3,32,3,1,32,2,3,3,32,3,2,3,3,2,2,1,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,positive_generated,3,True,2,3,32,3,1,32,2,3,3,32,3,2,3,2,2,2,1,False,True,False,fail,2
+CHEMBL923,risedronate,NCT00619957,daily,positive_projected,3,True,2,3,32,3,1,32,2,3,3,32,3,2,3,3,2,2,1,False,True,False,fail,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,adjusted_direct,3,True,2,1,32,2,1,32,2,1,2,32,2,1,2,1,1,1,0,True,True,True,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,adjusted_generated,3,True,2,1,32,1,1,32,2,1,2,32,2,1,1,1,1,1,1,True,True,True,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,adjusted_projected,3,True,2,3,32,3,2,32,2,2,2,32,2,2,3,2,2,1,1,False,True,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,balanced_direct,3,True,2,2,32,1,3,32,4,4,3,32,3,4,3,4,2,1,3,False,True,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,balanced_generated,3,True,2,2,32,2,4,32,4,4,3,32,3,4,3,3,4,2,2,False,True,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,balanced_projected,3,True,2,4,32,4,3,32,4,4,4,32,4,4,4,4,4,1,0,False,False,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,negative_direct,3,True,2,3,32,2,3,32,4,4,3,32,3,3,2,3,2,0,2,False,False,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,negative_generated,3,True,2,2,32,1,3,32,2,2,2,32,2,3,2,2,1,1,1,False,True,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,negative_projected,3,True,2,4,32,4,3,32,4,4,4,32,4,4,4,3,4,1,0,False,False,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,positive_direct,3,True,2,4,32,4,3,32,4,4,4,32,4,4,4,4,4,1,0,False,False,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,positive_generated,3,True,2,4,32,4,3,32,4,4,4,32,4,4,4,4,4,1,0,False,False,False,pass,2
+CHEMBL924,zoledronic_acid,NCT00439647,daily,positive_projected,3,True,2,4,32,4,3,32,4,4,4,32,4,4,4,4,4,1,0,False,False,False,pass,2
+CHEMBL481611,ODANACATIB,NCT00112437,primary,adjusted_direct,3,True,1,2,69,2,2,69,2,2,2,69,2,2,2,2,2,0,0,False,False,False,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,adjusted_generated,3,True,1,2,69,2,2,69,2,2,2,69,2,2,2,2,2,0,0,False,False,False,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,adjusted_projected,3,True,1,1,69,1,1,69,1,1,2,69,2,1,1,1,1,1,1,False,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,balanced_direct,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,balanced_generated,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,balanced_projected,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,negative_direct,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,negative_generated,3,True,1,1,69,1,1,69,1,1,2,69,2,1,1,1,1,1,1,False,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,negative_projected,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,positive_direct,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,positive_generated,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL481611,ODANACATIB,NCT00112437,primary,positive_projected,3,True,1,1,69,1,1,69,1,1,1,69,1,1,1,1,1,0,0,True,True,True,fail,0
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,adjusted_direct,3,True,1,1,32,1,1,32,1,1,1,32,1,1,1,1,1,0,0,True,True,True,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,adjusted_generated,3,True,1,1,32,1,1,32,1,1,1,32,1,1,1,1,1,0,0,True,True,True,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,adjusted_projected,3,True,1,2,32,2,2,32,1,2,1,32,1,2,2,2,2,1,1,False,True,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,balanced_direct,3,True,1,2,32,1,2,32,2,2,2,32,2,2,2,2,2,0,1,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,balanced_generated,3,True,1,2,32,1,2,32,2,2,2,32,2,2,2,2,2,0,1,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,balanced_projected,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,negative_direct,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,negative_generated,3,True,1,2,32,1,2,32,1,2,1,32,1,2,2,2,2,1,0,False,True,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,negative_projected,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,positive_direct,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,positive_generated,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
+CHEMBL924,ZOLEDRONIC ACID,NCT00718861,primary,positive_projected,3,True,1,2,32,2,2,32,2,2,2,32,2,2,2,2,2,0,0,False,False,False,fail,1
