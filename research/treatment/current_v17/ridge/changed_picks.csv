@@ -1,0 +1,15 @@
+fraction,fold,shuffled,before,after,id,was,now,outcome
+0.25,3,False,ParticleGAN 0.19.1,Earlier precision switch,SID 57262135 (RINOYCMSWBRPGQ-UHFFFAOYSA-N),5,,fail
+0.25,3,False,ParticleGAN 0.19.1,Earlier precision switch,SID 844525 (ZUDUIVDMNJJWCM-UHFFFAOYSA-N),,5,pass
+0.5,0,False,ParticleGAN,ParticleGAN 0.19.1,SID 49821033 (UZRJRZXGUYBCGF-UHFFFAOYSA-N),5,4,fail
+0.5,0,False,ParticleGAN,ParticleGAN 0.19.1,SID 7969673 (HDIRSVJGBJGHFV-UHFFFAOYSA-N),4,3,pass
+0.5,0,False,ParticleGAN,ParticleGAN 0.19.1,SID 85148411 (TUQUIAMCTKRLLB-OAHLLOKOSA-N),3,5,fail
+0.5,0,False,ParticleGAN 0.19.1,Earlier precision switch,SID 49821033 (UZRJRZXGUYBCGF-UHFFFAOYSA-N),4,5,fail
+0.5,0,False,ParticleGAN 0.19.1,Earlier precision switch,SID 7969673 (HDIRSVJGBJGHFV-UHFFFAOYSA-N),3,4,pass
+0.5,0,False,ParticleGAN 0.19.1,Earlier precision switch,SID 85148411 (TUQUIAMCTKRLLB-OAHLLOKOSA-N),5,3,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 17510686 (AYPWDUGRNFDGTN-UHFFFAOYSA-N),3,,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 22413135 (XSWVBZHBJKXQMC-UHFFFAOYSA-N),4,,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 26725306 (ZVLOPMNVFLSSAA-XEPQRQSNSA-N),,3,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 47200941 (MWQWZIWMSWUMLW-UHFFFAOYSA-N),,5,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 49669722 (LGCMVDLTQWHUBD-CXUHLZMHSA-N),5,,fail
+1,1,True,ParticleGAN 0.19.1 shuffled,Earlier precision switch shuffled,SID 92763373 (DBMOJKQLJLJRSN-UHFFFAOYSA-N),,4,fail

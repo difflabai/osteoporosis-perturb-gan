@@ -1,0 +1,64 @@
+{
+  "evidence": {
+    "component_eval.py": "c0286c6ee1325eb593884254cf7746a8dc549e50339abcd2a91b3f3f2b0d3ebc",
+    "components/orders.csv.gz": "ba66c11de59d0376010cda82eac99ee743bd6b2ffd7708da7d4eacf6a0e6664d",
+    "family_metrics.py": "8d291f8dfbefc67b63c7badf87b352e1813808f0dc2d965050b0590b0147356e",
+    "iteration/precision/orders.csv.gz": "f56bdcf7fbd8382eec032f231bf33bbdb3d24e2022bed0039ee064ff031dc1be",
+    "iteration_eval.py": "1a0ad489b59984d1a93a83ab6ad66345f71cd0c936ab536b81718c382480952f",
+    "recheck_eval.py": "f43564aecf4ce0e7dae612860879b298fa71c0a557f68b51bd2bfb0788766608",
+    "ridge/lock.json": "e0e74a383471e01d17683db7a0bc35f88663f302e44f061425bb10d2cb11189c",
+    "ridge_eval.py": "9fce8bc1d34884a89f232c54ed1f80e9c4c186375fad456fe05b0abc61253dcf"
+  },
+  "results": {
+    "Earlier precision switch": {
+      "advance": false,
+      "clears_all": false,
+      "diagnostic": true,
+      "hits": 6,
+      "rule": "Earlier precision switch",
+      "tests": {
+        "Covariance": false,
+        "Earlier ParticleGAN": false,
+        "Earlier precision switch shuffled": false,
+        "First logistic": false,
+        "Forest": false,
+        "Fresh": false,
+        "Joint Full forest": false,
+        "Local": false,
+        "Minimum Full forest": false,
+        "Precision fixed examples": false,
+        "Precision round 1": false,
+        "Previous component search": false,
+        "Product Full forest": false,
+        "Stack logistic": false,
+        "Starting winner": false
+      },
+      "unknown": 0
+    },
+    "ParticleGAN 0.19.1": {
+      "advance": false,
+      "clears_all": false,
+      "diagnostic": true,
+      "hits": 6,
+      "rule": "ParticleGAN 0.19.1",
+      "tests": {
+        "Covariance": false,
+        "Earlier ParticleGAN": false,
+        "First logistic": false,
+        "Forest": false,
+        "Fresh": false,
+        "Joint Full forest": false,
+        "Local": false,
+        "Minimum Full forest": false,
+        "ParticleGAN 0.19.1 shuffled": false,
+        "Precision fixed examples": false,
+        "Precision round 1": false,
+        "Previous component search": false,
+        "Product Full forest": false,
+        "Stack logistic": false,
+        "Starting winner": false
+      },
+      "unknown": 0
+    }
+  }
+}

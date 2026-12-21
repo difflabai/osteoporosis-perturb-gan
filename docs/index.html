@@ -47,7 +47,7 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p><strong>ParticleGAN 0.19.0</strong> learned from cells that break down bone. We repeated the test with cells that build bone. <strong>Both picks changed to teriparatide.</strong> A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
+      <p><strong>ParticleGAN</strong> learned from cells that break down bone. We repeated the test with cells that build bone. <strong>Both picks changed to teriparatide.</strong> A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
 
     </div>
   </div>
@@ -127,7 +127,7 @@
 </section>
 <section id="model-test">
   <h2>Did training with ParticleGAN help?</h2>
-  <p><strong>ParticleGAN 0.19.1 reproduced all 22 current fits.</strong> For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">See the errors and repeat the training</a></p>
+  <p><strong>ParticleGAN 0.19.1 reproduced all 22 current fits.</strong> For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">See the errors and repeat the training</a> The tissue profiles from ParticleGAN 0.19.0 matched exactly. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RIDGE.md">All 20 compound picks also stayed the same</a>. A simpler rule found 9 passes against our 6.</p>
 
   <div class="question"><p><strong>The type of cell changed both picks.</strong> ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Which drugs could we compare?</a></p>
 </div>
@@ -15933,6 +15933,86 @@
 <tr>
 <td>Three neighbors</td>
 <td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="does-particlegan-0191-change-which-compounds-we-would-test" class="level3">
+<h3>Does ParticleGAN 0.19.1 change which compounds we would test?</h3>
+<p>Active Shn3 response with both checks clear. We repeated the same four-round search and varied when the calculation switched precision. Shuffled controls break the training association. The same measurements are reused. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RIDGE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-21-ridge/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum Full forest</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier precision switch</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 0.19.1</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Precision fixed examples</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Precision repair</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Starting winner</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier precision switch shuffled</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forest</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint Full forest</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 0.19.1 shuffled</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First logistic</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Stack logistic</td>
+<td style="text-align: right;">1 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>

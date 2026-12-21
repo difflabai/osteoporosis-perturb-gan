@@ -6,7 +6,7 @@
 
 Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
 
-**ParticleGAN 0.19.0** learned from cells that break down bone. We repeated the test with cells that build bone. **Both picks changed to teriparatide.** A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
+**ParticleGAN** learned from cells that break down bone. We repeated the test with cells that build bone. **Both picks changed to teriparatide.** A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
@@ -50,7 +50,7 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ### Did training with ParticleGAN help?
 
-**ParticleGAN 0.19.1 reproduced all 22 current fits.** For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
+**ParticleGAN 0.19.1 reproduced all 22 current fits.** For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison) The tissue profiles from ParticleGAN 0.19.0 matched exactly. [All 20 compound picks also stayed the same](research/treatment/current_v17/RIDGE.md). A simpler rule found 9 passes against our 6.
 
 **The type of cell changed both picks.** ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. [Which drugs could we compare?](research/treatment/current_v17/COMPARATORS.md)
 
@@ -3593,6 +3593,26 @@ Myeloid RNA clears the noise, plate and cell share checks in all three donors. R
 | Reverse · measured | 0 / 10 | 0 |
 | Reverse · projected average | 0 / 10 | 0 |
 | Three neighbors | 0 / 10 | 0 |
+
+### Does ParticleGAN 0.19.1 change which compounds we would test?
+
+Active Shn3 response with both checks clear. We repeated the same four-round search and varied when the calculation switched precision. Shuffled controls break the training association. The same measurements are reused. [Source](research/treatment/current_v17/RIDGE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-ridge/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| Earlier precision switch | 6 / 20 | 0 |
+| ParticleGAN | 6 / 20 | 0 |
+| ParticleGAN 0.19.1 | 6 / 20 | 0 |
+| Precision fixed examples | 6 / 20 | 0 |
+| Precision repair | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Earlier precision switch shuffled | 2 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| ParticleGAN 0.19.1 shuffled | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
 
 <!-- end follow-ups -->
 

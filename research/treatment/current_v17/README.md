@@ -6,7 +6,9 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
 
-**ParticleGAN 0.19.1 reproduced all 22 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md)
+**ParticleGAN 0.19.1 reproduced all 22 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+**The latest release fixed the crash and kept all 20 picks.** With every training family available, 6 passed all three bone lab tests. A simpler rule found 9. [Check the ParticleGAN 0.19.1 replay](RIDGE.md)
 
 ## Did real measurements help the model?
 
