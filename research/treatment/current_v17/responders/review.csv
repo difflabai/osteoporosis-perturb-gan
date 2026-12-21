@@ -1,0 +1,19 @@
+trial,selection,ingredients,treatment,visit,x_index,x_row,y_index,y_row,left,right,format,why
+NCT00048061,use,ibandronate,Ibandronate monthly vs daily,24 months,2,1,6,2,3,0,rate,MOBILE. 150 mg monthly vs 2.5 mg daily. Per protocol at month 24. Maintain or gain.
+NCT00048074,use,ibandronate,Ibandronate every three months IV vs oral daily,24 months,2,1,8,2,2,0,rate,DIVA. 3 mg every three months vs daily. Per protocol at month 24. Definition includes no change despite abbreviated row text.
+NCT00129623,use,ibandronate,Ibandronate in women with low bone mass,12 months,1,1,7,1,1,0,rate,150 mg monthly vs placebo. Maintain or gain. Month defined in description. Analysis populations differ.
+NCT00259857,omit,,,,,,,,,,,Pediatric population. No matching adult mean.
+NCT00357331,omit,,,,,,,,,,,No paired lumbar percentage mean and response meeting the rule.
+NCT00397839,use,ibandronate,Ibandronate in men,12 months,1,1,5,4,1,0,count,Monthly oral vs placebo. Maintain or gain. Recipe uses the posted overall response denominators. Check denominators against reported ratio.
+NCT00471237,use,ronacaleret,Ronacaleret,12 months,1,1,11,7,1,0,count,First randomized active dose 100 mg vs placebo. Lumbar spine. Site and time-specific denominators. Class and definition include no loss. Exclude nonrandom teriparatide arm.
+NCT00541658,use,risedronate,Risedronate weekly vs daily,52 weeks,1,1,8,1,1,0,rate,35 mg after breakfast vs daily 5 mg before. Gain above zero. Week 104 responder titles conflict with week 52 time fields. Use week 52 with last observation carried forward.
+NCT00545051,omit,,,,,,,,,,,Withdrawal for a decline is not the number maintaining density.
+NCT00619957,use,risedronate,Risedronate in men,24 months,4,1,35,1,1,0,rate,35 mg weekly vs placebo. Strict gain. Month 24 and matched denominators.
+NCT00655681,omit,,,,,,,,,,,Pediatric post-operative comparison. No responder count.
+NCT01011556,omit,,,,,,,,,,,Time course of mean change. No responder proportion.
+NCT01426555,omit,,,,,,,,,,,Spinal cord injury intervention. No paired lumbar response.
+NCT03087851,omit,,,,,,,,,,,Loss of at least 3% after denosumab. Different threshold and treatment sequence.
+NCT03512262,omit,,,,,,,,,,,All three sites must improve. This cannot identify isolated spine response.
+NCT03819478,omit,,,,,,,,,,,Weight loss study. No corresponding lumbar responder endpoint.
+NCT03974100,omit,,,,,,,,,,,No lumbar maintain-or-gain count for both groups.
+NCT05405725,omit,,,,,,,,,,,No lumbar maintain-or-gain count for both groups.
