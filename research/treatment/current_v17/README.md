@@ -4,6 +4,8 @@
 
 Changing to cells that form bone switched both picks to teriparatide. We knew the outcomes and a simple average did the same. The new model also failed to recognize drug responses consistently in human biopsies. [See what changed](FORMATION.md)
 
+**Zoledronic acid went from third to first** when we read more of CellGemma’s answer. It reduced spine fractures in a trial in men. Removing genes that the model said both rose and fell knocked it out of the top two. [Compare all four drugs](FULL_DECODER.md)
+
 ## Did more measurements give us a bone treatment lead?
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)
