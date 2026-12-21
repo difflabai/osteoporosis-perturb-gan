@@ -165864,6 +165864,1342 @@
         "research/treatment/current_v17/FULL_DECODER_PLAN.md": "3551c457c1f1241d62379dba01f72c9cd9f0c61f5116e180d1a0c15a52185722",
         "research/rounds/2026-12-21-decoder-primary/outcomes.csv": "2506b7555d97f8a9c8adb6ab16961e6199a1cfa09bd7b11f52af0938cbd3c10e"
       }
+    },
+    {
+      "id": "2026-12-21-inverse-lab",
+      "status": "Scored",
+      "design": "Retrospective. Same compounds and slots for each ranking, frozen before grading.",
+      "endpoint": "Day 14 upper formation reading no more than 70% of control",
+      "source": "research/treatment/current_v17/INVERSE_PLAN.md",
+      "title": "Osteoporosis · reverse drug search · lab",
+      "results": [
+        {
+          "method": "Blank",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Anacardic Acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Breakdown",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Anacardic Acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined breakdown",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined unscaled",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Combined · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Forward",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Opposite",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lomeguatrib (JUJPKFNFCWJBCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Anacardic Acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pimelic Diphenylamide 106 (WTKBRPXPNAKVEQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pimelic Diphenylamide 106 (WTKBRPXPNAKVEQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pimelic Diphenylamide 106 (WTKBRPXPNAKVEQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-1 (WOWJIWFCOPZFGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Unscaled",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pimelic Diphenylamide 106 (WTKBRPXPNAKVEQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J1 (sodium salt) (AVZCPICCWKMZDT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-inverse-lab/round.json": "7755bcbbc3fc7d523810c65e72d3bbfa68eec48d150354e7a6c00981e6db8aed",
+        "research/rounds/2026-12-21-inverse-lab/picks.json": "3cd9c1938e7eb02437c06f61249b2bf389b548fe512fe967f31047f6be151ec5",
+        "research/treatment/current_v17/INVERSE_PLAN.md": "578c634eade41fee6528c45585d6e4b970dafb1494ba624f671db8615a3fd939",
+        "research/rounds/2026-12-21-inverse-lab/outcomes.csv": "ddf6af5f89ff04e2a96990821864b52f106097be83101635e8cfac6ec0e1cb86"
+      }
+    },
+    {
+      "id": "2026-12-21-inverse-rna",
+      "status": "Scored",
+      "design": "Retrospective. Same compounds and slots for each ranking, frozen before grading.",
+      "endpoint": "Myeloid RNA clears the noise, plate and cell share checks in all three donors.",
+      "source": "research/treatment/current_v17/INVERSE_PLAN.md",
+      "title": "Osteoporosis · reverse drug search · rna",
+      "results": [
+        {
+          "method": "Blank",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorpheniramine (SOYKEARSMXGVTM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Isoniazid (QRXWMOHMRWLFEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TGX 221 (CPRAGQJXBLMUEL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dovitinib (PIQCTGMSNWUMAF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Linagliptin (LTXREWYXXSTFRX-QGZVFWFLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SCH-58261 (UTLPKQYUXOEJIL-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Flutamide (MKXKFYHWDHIYRV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "MGCD-265 (UFICVEHDQUKCEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Crizotinib (KTEIFNKAUNYNJU-GFCCVEGCSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined · measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Linagliptin (LTXREWYXXSTFRX-QGZVFWFLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GLPG0634 (RIJLVEAXPNLDTC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined · projected average",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quizartinib (CVWXJKQAOSCOAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Difference",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BAY 87-2243 (CDJNNOJINJAXPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Crizotinib (KTEIFNKAUNYNJU-GFCCVEGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MK-5108 (LCVIRAZGMYMNNT-VVONHTQRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MGCD-265 (UFICVEHDQUKCEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TGX 221 (CPRAGQJXBLMUEL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward · measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PF-03814735 (RYYNGWLOYLRZLK-RBUKOAKNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward · projected average",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nilotinib (HHZIURLSWUIHRB-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Opposite",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "BMS-777607 (VNBRGSXVFBYQNN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Linagliptin (LTXREWYXXSTFRX-QGZVFWFLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Palbociclib (AHJRHEGDXFFMBM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chlorpheniramine (SOYKEARSMXGVTM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TGX 221 (CPRAGQJXBLMUEL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quizartinib (CVWXJKQAOSCOAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Flutamide (MKXKFYHWDHIYRV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BAY 87-2243 (CDJNNOJINJAXPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse · measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quizartinib (CVWXJKQAOSCOAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TL_HRAS26 (VIBHJPDPEVVDTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reverse · projected average",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quizartinib (CVWXJKQAOSCOAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vandetanib (UHTHHESEBZOYNR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TR-14035 (DRSJLVGDSNWQBI-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Dovitinib (PIQCTGMSNWUMAF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZD4547 (VRQMAABPASPXMW-HDICACEKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-1070916 (QTBWCSQGBMPECM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-inverse-rna/round.json": "9075d71c722b982b8d31dd8ad4df7ee241160e98160683562d8975cbc41da52c",
+        "research/rounds/2026-12-21-inverse-rna/picks.json": "61b7844c009ed08a27fce77503e8e84c3b0161c928860f5df2b7ba93a02e2170",
+        "research/treatment/current_v17/INVERSE_PLAN.md": "578c634eade41fee6528c45585d6e4b970dafb1494ba624f671db8615a3fd939",
+        "research/rounds/2026-12-21-inverse-rna/outcomes.csv": "df41e58017ba89a1c51f9a2ccd70cdf20710c3e3fbb56a5f1d70c251d53c8bc3"
+      }
     }
   ]
 }
