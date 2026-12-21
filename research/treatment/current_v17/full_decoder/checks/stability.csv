@@ -1,0 +1,85 @@
+panel,pool,state,cut,rule,n,k,shared,correlation,unique,max_shift,picks
+daily,all,direct,decoded,original,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,direct,decoded,first,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,direct,decoded,consistent,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,direct,decoded,blank1,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,direct,decoded,blank2,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,direct,decoded,no_blank,4,2,1,0.19999999999999998,4,2,risedronate|odanacatib
+daily,all,direct,decoded,empty_zero,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,direct,short,original,4,2,2,1,4,0,risedronate|phylloquinone
+daily,all,direct,short,first,4,2,2,0.79999999999999993,4,1,phylloquinone|risedronate
+daily,all,direct,short,consistent,4,2,2,0.79999999999999993,4,1,phylloquinone|risedronate
+daily,all,direct,short,blank1,4,2,2,0.79999999999999993,4,1,phylloquinone|risedronate
+daily,all,direct,short,blank2,4,2,2,1,4,0,risedronate|phylloquinone
+daily,all,direct,short,no_blank,4,2,2,0.79999999999999993,4,1,phylloquinone|risedronate
+daily,all,direct,short,empty_zero,4,2,2,1,4,0,risedronate|phylloquinone
+daily,all,generated,decoded,original,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,generated,decoded,first,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,generated,decoded,consistent,4,2,1,0.39999999999999997,4,2,risedronate|odanacatib
+daily,all,generated,decoded,blank1,4,2,1,0.79999999999999993,4,1,zoledronic_acid|odanacatib
+daily,all,generated,decoded,blank2,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,generated,decoded,no_blank,4,2,1,0.39999999999999997,4,2,zoledronic_acid|odanacatib
+daily,all,generated,decoded,empty_zero,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,generated,short,original,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,generated,short,first,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,generated,short,consistent,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,generated,short,blank1,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,generated,short,blank2,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,generated,short,no_blank,4,2,1,0.79999999999999993,4,1,risedronate|phylloquinone
+daily,all,generated,short,empty_zero,4,2,2,1,4,0,risedronate|zoledronic_acid
+daily,all,projected,decoded,original,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,decoded,first,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,decoded,consistent,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,decoded,blank1,4,2,2,0.79999999999999993,4,1,risedronate|zoledronic_acid
+daily,all,projected,decoded,blank2,4,2,2,0.79999999999999993,4,1,zoledronic_acid|risedronate
+daily,all,projected,decoded,no_blank,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,decoded,empty_zero,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,short,original,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,short,first,4,2,1,0.79999999999999993,4,1,zoledronic_acid|phylloquinone
+daily,all,projected,short,consistent,4,2,1,0.79999999999999993,4,1,zoledronic_acid|phylloquinone
+daily,all,projected,short,blank1,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,short,blank2,4,2,2,1,4,0,zoledronic_acid|risedronate
+daily,all,projected,short,no_blank,4,2,1,0.79999999999999993,4,1,zoledronic_acid|phylloquinone
+daily,all,projected,short,empty_zero,4,2,2,1,4,0,zoledronic_acid|risedronate
+primary,all,direct,decoded,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,decoded,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,decoded,consistent,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,decoded,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,decoded,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,decoded,no_blank,2,1,0,-0.99999999999999989,2,1,ODANACATIB
+primary,all,direct,decoded,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,consistent,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,no_blank,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,direct,short,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,consistent,2,1,0,-0.99999999999999989,2,1,ODANACATIB
+primary,all,generated,decoded,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,no_blank,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,decoded,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,consistent,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,no_blank,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,generated,short,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,consistent,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,no_blank,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,decoded,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,original,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,first,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,consistent,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,blank1,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,blank2,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,no_blank,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID
+primary,all,projected,short,empty_zero,2,1,1,0.99999999999999989,2,0,ZOLEDRONIC ACID

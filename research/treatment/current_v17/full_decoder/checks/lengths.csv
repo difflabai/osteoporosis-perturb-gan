@@ -1,0 +1,13 @@
+cut,state,blank,n,capped,empty,tokens_median,usable_median,unique_median,duplicates_median,opposed_median,original_median,first_median,consistent_median,different_median,opposite_median
+decoded,direct,False,12,11,0,8192,3980.5,2728,1194.5,5,2667.5,2671,2655,2652.5,2619
+decoded,direct,True,6,6,0,8192,3980.5,2304.5,1677,1.5,2265,2260.5,2259.5,2265,2242.5
+decoded,generated,False,12,10,0,8192,3985,2714,1245.5,7.5,2651,2648.5,2643,2634,2613
+decoded,generated,True,6,6,0,8192,3983,2310,1672,1,2267,2264.5,2264,2272.5,2175.5
+decoded,projected,False,12,10,0,8192,3979,2672,1265,6,2617,2612.5,2607,2601,2576
+decoded,projected,True,6,5,0,8192,3981,2325.5,1634,2,2288.5,2284.5,2283.5,2288.5,2197
+short,direct,False,12,12,0,1024,498.5,476,20,0,468,468.5,468.5,459.5,0
+short,direct,True,6,6,0,1024,495,489,5,0,484,484,484,478.5,0
+short,generated,False,12,11,0,1024,499,476.5,21.5,0,465.5,467,467,456,0
+short,generated,True,6,6,0,1024,493.5,491.5,2,0,483,483,483,476.5,0
+short,projected,False,12,11,0,1024,498,477.5,18.5,0,468,468,468,460,0
+short,projected,True,6,6,0,1024,495,488,6,0,483,483,483,478.5,0
