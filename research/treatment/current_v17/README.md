@@ -18,6 +18,8 @@
 
 **We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
 
+**Zoledronic acid moved up one place. We still missed it.** The same two drugs made both shortlists. Splitting the calculation in half changed one of those choices. [Compare both directions](SECOND_GENE.md)
+
 ## Did a drug pass the blood test in all three people?
 
 **Five drugs passed the blood RNA check twice. All five missed in the third person.** No drug cleared the full test among 121. The results can’t tell us which drug prevents fractures. [Compare the 121 drugs](BLOOD_DRUGS.md)
