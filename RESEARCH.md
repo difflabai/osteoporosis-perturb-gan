@@ -96,6 +96,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Of 100 lab passes, 36 could reach the top five in their group. The starting rules reached 22. The extra ParticleGAN proposals added none.](docs/attainable.svg)
 
+**All five picks failed the comparison test.** ParticleGAN missed the only complete pass in 12 candidates. All 12 changed the bone signal, but only one left both the comparison signal and cell health checks clear. [See where the five fell short](research/treatment/current_v17/PRIOR_USE.md)
+
+![None of the five choices passed. Equal weights found the only pass, cortisone acetate, which carries a fracture warning.](docs/prior-use.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
@@ -3631,6 +3635,61 @@ Myeloid RNA clears the noise, plate and cell share checks in all three donors. R
 | Reverse · measured | 0 / 10 | 0 |
 | Reverse · projected average | 0 / 10 | 0 |
 | Three neighbors | 0 / 10 | 0 |
+
+### Which five compounds would we pick if medicines had their own slots?
+
+Active Shn3 response with both checks clear. Retrospective. We reserved every candidate family across all groups and compared five choices per rule. Clinical and historical database matches can include experimental or withdrawn compounds. The smaller product subset and earlier search are reported separately. [Source](research/treatment/current_v17/PRIOR_USE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-prior-use/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Covariance | 1 / 5 | 0 |
+| Equal vote | 1 / 5 | 0 |
+| Example mean | 1 / 5 | 0 |
+| Joint First boosting | 1 / 5 | 0 |
+| Joint Full forest | 1 / 5 | 0 |
+| Joint Full logistic | 1 / 5 | 0 |
+| Minimum First logistic | 1 / 5 | 0 |
+| Minimum Full logistic | 1 / 5 | 0 |
+| Product First logistic | 1 / 5 | 0 |
+| Product Full forest | 1 / 5 | 0 |
+| Product Full logistic | 1 / 5 | 0 |
+| Product consensus | 1 / 5 | 0 |
+| Raw Average First logistic | 1 / 5 | 0 |
+| Raw Average Full forest | 1 / 5 | 0 |
+| Raw Average Full logistic | 1 / 5 | 0 |
+| Raw Joint First boosting | 1 / 5 | 0 |
+| Raw Joint Full forest | 1 / 5 | 0 |
+| Raw Joint Full logistic | 1 / 5 | 0 |
+| Raw Minimum First logistic | 1 / 5 | 0 |
+| Raw Minimum Full logistic | 1 / 5 | 0 |
+| Raw Product First logistic | 1 / 5 | 0 |
+| Raw Product Full forest | 1 / 5 | 0 |
+| Raw Product Full logistic | 1 / 5 | 0 |
+| Raw Product consensus | 1 / 5 | 0 |
+| Shuffled | 1 / 5 | 0 |
+| Deposited score | 0 / 5 | 0 |
+| Fixed examples | 0 / 5 | 0 |
+| Fresh | 0 / 5 | 0 |
+| Joint First forest | 0 / 5 | 0 |
+| Joint First logistic | 0 / 5 | 0 |
+| Local | 0 / 5 | 0 |
+| Minimum First boosting | 0 / 5 | 0 |
+| Minimum First forest | 0 / 5 | 0 |
+| Minimum Full forest | 0 / 5 | 0 |
+| ParticleGAN | 0 / 5 | 0 |
+| Product First boosting | 0 / 5 | 0 |
+| Product First forest | 0 / 5 | 0 |
+| Raw Average First boosting | 0 / 5 | 0 |
+| Raw Average First forest | 0 / 5 | 0 |
+| Raw Joint First forest | 0 / 5 | 0 |
+| Raw Joint First logistic | 0 / 5 | 0 |
+| Raw Minimum First boosting | 0 / 5 | 0 |
+| Raw Minimum First forest | 0 / 5 | 0 |
+| Raw Minimum Full forest | 0 / 5 | 0 |
+| Raw Product First boosting | 0 / 5 | 0 |
+| Raw Product First forest | 0 / 5 | 0 |
+| Round 1 | 0 / 5 | 0 |
+| Starting winner | 0 / 5 | 0 |
 
 ### Does ParticleGAN 0.19.1 change which compounds we would test?
 
