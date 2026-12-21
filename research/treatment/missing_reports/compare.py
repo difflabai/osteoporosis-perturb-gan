@@ -53,7 +53,7 @@ def wanted(r, bone):
     )
 
 
-def summarize(check=False):
+def summarize(check=False, *, updated=False):
     matches = read("matches.csv")
     drugs = single(read("../active_comparisons/medicines.csv"), "key")
     diff = single(read("differences.csv"), "key")
@@ -65,6 +65,17 @@ def summarize(check=False):
     if expected != review:
         raise ValueError("Review set changed")
     why = single(read("adjudication.csv"), "trial")
+    if updated:
+        changes = single(read("hip.csv"), "trial")
+        trial = "NCT04905277"
+        if (
+            set(changes) != {trial}
+            or why[trial]["classification"] != "missing"
+            or changes[trial]["classification"] != "density"
+        ):
+            raise ValueError("Unexpected change to the original hip review")
+        why.update(changes)
+    dest = "updated/" if updated else ""
     if set(why) != {r["trial"] for r in review}:
         raise ValueError("Review incomplete")
     if set(why) & {r["trial"] for r in read("../active_comparisons/trials.csv")}:
@@ -131,8 +142,8 @@ def summarize(check=False):
                 decisions="|".join(n + "=" + c for n, c in sorted(rr.items())),
             )
         )
-    emit("trials.csv", trials, check)
-    emit("medicines.csv", audit, check)
+    emit(dest + "trials.csv", trials, check)
+    emit(dest + "medicines.csv", audit, check)
     lists = []
     for l in sorted(MODEL | {"ALL", "PLANNED", "DISPUTED"}):
         a = [
@@ -159,7 +170,7 @@ def summarize(check=False):
                 "first_names": "|".join(sorted(r["name"] for r in first)),
             }
         )
-    emit("coverage.csv", lists, check)
+    emit(dest + "coverage.csv", lists, check)
     print(
         len(trials),
         "records",
@@ -173,6 +184,7 @@ def summarize(check=False):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
+    p.add_argument("--updated", action="store_true")
     opt = p.parse_args()
-    replay(opt.check)
-    summarize(opt.check)
+    replay(opt.check or opt.updated)
+    summarize(opt.check, updated=opt.updated)
