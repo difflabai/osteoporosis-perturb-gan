@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="582" viewBox="0 0 540 582" role="img" aria-labelledby="title desc">
+<title id="title">The fix broke two near ties</title>
+<desc id="desc">Odds of a new spine fracture on teriparatide relative to each alternative. A value of one means a tie. Against risedronate, the original model gave 0.999, the corrected forecast 0.54 and the direct trial 0.42. Against alendronate, the original model gave 0.999, the corrected forecast 0.61 and the direct trial 0.21.</desc>
+<rect width="540" height="582" rx="18" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="22" y="36" font-size="23" fill="#102e42" font-weight="700" text-anchor="start">The fix broke two near ties</text>
+<text x="22" y="68" font-size="19" fill="#102e42" font-weight="400" text-anchor="start">Odds of a new spine fracture on teriparatide</text>
+<text x="22" y="95" font-size="18" fill="#415a6c" font-weight="400" text-anchor="start">Lower favors teriparatide. Equal odds = 1.</text>
+<text x="22" y="134" font-size="21" fill="#102e42" font-weight="700" text-anchor="start">vs risedronate  ·  2 years</text>
+<text x="22" y="159" font-size="17" fill="#415a6c" font-weight="400" text-anchor="start">Women with severe osteoporosis</text>
+<path d="M417 176v87" stroke="#8da4ad" stroke-dasharray="3 4" stroke-width="2"/>
+<text x="22" y="192" font-size="18" fill="#102e42" font-weight="400" text-anchor="start">Original</text>
+<path d="M163 186H417" stroke="#dce7eb" stroke-width="3"/>
+<rect x="410.7" y="180" height="12" width="12" rx="2" fill="#415a6c"/>
+<text x="473" y="192" font-size="18" fill="#415a6c" font-weight="700" text-anchor="middle">0.999</text>
+<text x="22" y="224" font-size="18" fill="#102e42" font-weight="400" text-anchor="start">After the fix</text>
+<path d="M163 218H417" stroke="#dce7eb" stroke-width="3"/>
+<path d="M301.0,210l8,8 -8,8 -8,-8z" fill="#975013"/>
+<text x="473" y="224" font-size="18" fill="#975013" font-weight="700" text-anchor="middle">0.54</text>
+<text x="22" y="256" font-size="18" fill="#102e42" font-weight="700" text-anchor="start">Trial result</text>
+<path d="M163 250H417" stroke="#dce7eb" stroke-width="3"/>
+<circle cx="269.8" cy="250" r="7" fill="#08665f"/>
+<text x="473" y="256" font-size="18" fill="#08665f" font-weight="700" text-anchor="middle">0.42</text>
+<text x="22" y="287" font-size="18" fill="#08665f" font-weight="700" text-anchor="start">6.6 fewer of 100 scanned had a new fracture</text>
+<path d="M20 307H520" stroke="#ccdae0"/>
+<text x="22" y="339" font-size="21" fill="#102e42" font-weight="700" text-anchor="start">vs alendronate  ·  3 years</text>
+<text x="22" y="364" font-size="17" fill="#415a6c" font-weight="400" text-anchor="start">Adults taking steroids</text>
+<path d="M417 381v87" stroke="#8da4ad" stroke-dasharray="3 4" stroke-width="2"/>
+<text x="22" y="397" font-size="18" fill="#102e42" font-weight="400" text-anchor="start">Original</text>
+<path d="M163 391H417" stroke="#dce7eb" stroke-width="3"/>
+<rect x="410.8" y="385" height="12" width="12" rx="2" fill="#415a6c"/>
+<text x="473" y="397" font-size="18" fill="#415a6c" font-weight="700" text-anchor="middle">0.999</text>
+<text x="22" y="429" font-size="18" fill="#102e42" font-weight="400" text-anchor="start">After the fix</text>
+<path d="M163 423H417" stroke="#dce7eb" stroke-width="3"/>
+<path d="M319.2,415l8,8 -8,8 -8,-8z" fill="#975013"/>
+<text x="473" y="429" font-size="18" fill="#975013" font-weight="700" text-anchor="middle">0.61</text>
+<text x="22" y="461" font-size="18" fill="#102e42" font-weight="700" text-anchor="start">Trial result</text>
+<path d="M163 455H417" stroke="#dce7eb" stroke-width="3"/>
+<circle cx="216.8" cy="455" r="7" fill="#08665f"/>
+<text x="473" y="461" font-size="18" fill="#08665f" font-weight="700" text-anchor="middle">0.21</text>
+<text x="22" y="492" font-size="18" fill="#08665f" font-weight="700" text-anchor="start">6.0 fewer of 100 scanned had a new fracture</text>
+<path d="M20 512H520" stroke="#ccdae0"/>
+<text x="22" y="544" font-size="18" fill="#102e42" font-weight="700" text-anchor="start">A simple estimate picked the same drug twice.</text>
+<text x="22" y="568" font-size="17" fill="#415a6c" font-weight="400" text-anchor="start">Different trials. Some people missed scans.</text>
+</g>
+</svg>
