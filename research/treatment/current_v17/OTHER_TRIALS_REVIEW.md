@@ -1,0 +1,6 @@
+# Which comparisons are actually possible?
+
+The [trial review](other_trials/review.csv) and [training list](other_trials/training.csv) are fixed before fitting. [Queries](other_trials/query.csv) contain only the easier measurement plus identifiers. The additional outcomes and some preliminary contrasts were already known. These are retrospective data from separate studies.
+
+* Use the same preselected contrasts even when the easier measurement favors the second treatment. Score an exact tie as a tie and retain it in the absolute error. The direct choice count excludes comparisons to placebo and uses the registry contrast, not an assertion of superiority. In the score, compare different parents as ordered pairs. Other contrasts for the same parent share one weight, including comparisons between doses. Keep each trial and the comparison type in the table.
+* The primary test uses the entire eligible training set. For interpretation, show trials with density measured at the hip, including the interpolated value, and a separate check restricted to direct hip measurements. No extra training exclusions. All comparisons are against placebo.

@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **We then tested seven other drugs against placebo.** All seven estimates pointed to fewer new spine fractures, as ParticleGAN predicted. It underestimated the difference for abaloparatide. A simple comparison using real trials was slightly more accurate overall. [Compare forecasts with scans](research/treatment/current_v17/OTHER_TRIALS.md)
+
 **21 December 2026** · **We recovered both fracture choices using hip density.** A rounding error had left ParticleGAN predicting two near ties. After we fixed it, the model favored teriparatide over both alternatives, as did a simple calculation. About six fewer people per 100 with follow-up scans had a new spine fracture in each study. [See the results and missing scans](research/treatment/current_v17/LINKED.md)
 
 **21 December 2026** · **We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](research/treatment/current_v17/METABOLIC.md)

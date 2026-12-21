@@ -1,0 +1,35 @@
+{
+  "outputs": {
+    "baselines": "55ecddd025226505d9f10842b0253b8fa0f1d2f011ff3f425aa80f2d9830f840",
+    "forecasts": "d964f35f00b3a63c547e55e413373e0f86d540b6f3a0bae29ac6e33e6f0246d0",
+    "runs": "7e79480cfdc932ae8cc4da7d21fbcceac141afde042a38d8561b5415cf8f34da"
+  },
+  "source": {
+    "inputs": {
+      "OTHER_TRIALS_PLAN.md": "ee42cd9464a5d7dba48b23934387aeb4dbb7be8536693ed5bd2c37dbbd1ce2c1",
+      "OTHER_TRIALS_REVIEW.md": "7f961d943a0c603054f56fa1edec173d83934f2dbede4b593a40f7024522127f",
+      "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+      "linked_repair.py": "5afce6f9480902df5f497e64e5b9dac4ef8254803f768cbf0e9b58b38fc6fbd1",
+      "other_trials/query.csv": "a0ae4cba31345c57b612f18793490f3e54a0b2506dbf0e1481e90e48da4b9981",
+      "other_trials/selection.json": "d4d158390bee42d9b0267c8d1d3e95fc406318662c3db7036d02a44fef6dad44",
+      "other_trials/training.csv": "6030472258c2f6f46a47eeb36f3ab1daf2713f215fe5712919ab8c4500f84581",
+      "other_trials_data.py": "913794c1c16f197439cd57e6590e0285230409f23608e8da5293dbbaa4112b8f",
+      "other_trials_fit.py": "ce518cf1d69c914cda066e6f2987f943fd0f7accccda44942959a3d1bd90be69"
+    },
+    "original": {
+      "release": "0.19.1",
+      "sha256": {
+        "../formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+        "LINKED_PLAN.md": "8ce809a4886e14adcb8f6b864ae33c3058bb7f45e1beb155f10a44d45617a0c3",
+        "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+        "iteration_scope.py": "9405baf3fb2861fd2bbe4093ce66a6bd10dc56f71ea7e1bda785146e9cc868e0",
+        "linked/input.json": "e384cb89103e470cebc09037ff85de889e832d2fc0bb286283b6b551af9f4696",
+        "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+        "linked/review.csv": "dc4e1bbe5dafa0a97ad48549817063b08a9d7f24a039b2f24e88fe82772f6600",
+        "linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+        "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7"
+      },
+      "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+    }
+  }
+}

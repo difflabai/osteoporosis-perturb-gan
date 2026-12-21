@@ -1,0 +1,37 @@
+{
+  "comparisons": 8,
+  "excluded_drugs": [
+    "zoledronic acid"
+  ],
+  "keys": [
+    "PTH 1-84",
+    "abaloparatide",
+    "calcitonin",
+    "clodronic acid",
+    "etidronic acid",
+    "sodium fluoride",
+    "tiludronic acid",
+    "zoledronic acid"
+  ],
+  "names": [
+    "PTH 1-84",
+    "abaloparatide",
+    "calcitonin",
+    "clodronic acid",
+    "etidronic acid",
+    "sodium fluoride",
+    "tiludronic acid",
+    "zoledronic acid"
+  ],
+  "retained": 7,
+  "sources": {
+    "current_v17/OTHER_TRIALS_PLAN.md": "ee42cd9464a5d7dba48b23934387aeb4dbb7be8536693ed5bd2c37dbbd1ce2c1",
+    "current_v17/linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+    "current_v17/linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+    "current_v17/other_trials_data.py": "913794c1c16f197439cd57e6590e0285230409f23608e8da5293dbbaa4112b8f",
+    "fractures/original.csv": "bcddd6bf1486929dd20f9ad22a34313e32e152df81058ea7e54d4562a155112c",
+    "fractures/original_errors.csv": "93d8c675c7dc82c8d280d763584b316172facc486721e3e7241e2a0dbee4effa",
+    "fractures/validation_inputs.csv": "8ef10ec39883590cbc08ccc5d1d3225a7997130c474b03042eb5be5addebcc57"
+  },
+  "training_drugs": 10
+}
