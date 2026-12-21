@@ -121538,6 +121538,1454 @@
       }
     },
     {
+      "id": "2026-12-20-second-daily",
+      "status": "Scored",
+      "design": "Development comparison on previously observed trials with the same labels and budget. Do not combine panels.",
+      "endpoint": "Nominal superiority in new fractures. A test of ranking only. Larger effects, harms and replication are separate.",
+      "source": "research/treatment/current_v17/SECOND_GENE_PLAN.md",
+      "title": "Second gene · New fractures · molecule ranking",
+      "results": [
+        {
+          "method": "Study size",
+          "hits": 2,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Alphabetical",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Both signs · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Both signs · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Both signs · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 56815 · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 56815 · complete",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 56815 · compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 56815 · measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Even points · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Even points · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Even points · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Negative only · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Negative only · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Negative only · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Odd points · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Odd points · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Positive only · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Positive only · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Positive only · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · Compressed",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · Measured",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · ParticleGAN",
+          "hits": 1,
+          "budget": 2,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL924",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Odd points · Compressed",
+          "hits": 0,
+          "budget": 2,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1550",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL923",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-second-daily/round.json": "0610b99c2976d34112ae31349e44211f9f058adc22c5072fde16590c0685f287",
+        "research/rounds/2026-12-20-second-daily/picks.json": "65d431dc41dbde7722b4fd765d124ad2cf924e6854d836c8d68f18134489a380",
+        "research/treatment/current_v17/SECOND_GENE_PLAN.md": "58ae4ec38b45b4348954919b38eb7d6afde307381659f8ea7dcb384d69354425",
+        "research/rounds/2026-12-20-second-daily/outcomes.csv": "f62315eca2e90d8b35fdfc01443eb19aff40d4e7d0bb493bcfcbd27f5bfdf2af"
+      }
+    },
+    {
+      "id": "2026-12-20-second-primary",
+      "status": "Scored",
+      "design": "Development comparison on previously observed trials with the same labels and budget. Do not combine panels.",
+      "endpoint": "Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "source": "research/treatment/current_v17/SECOND_GENE_PLAN.md",
+      "title": "Second gene · Additional placebo comparisons · CellGemma and molecule",
+      "results": [
+        {
+          "method": "Both signs · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Both signs · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Both signs · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma change with Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma change with Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma change with ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma reversal with ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Enrollment",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Even points · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Even points · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Even points · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First gene replay · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint v17",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Negative only · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Negative only · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Negative only · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Odd points · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Odd points · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Odd points · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN v21",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Positive only · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Positive only · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Positive only · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate v17",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL481611",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · Compressed",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · Measured",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Subtract reference · ParticleGAN",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL924",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-second-primary/round.json": "0ee7535a8cf57d508993f3f08b17dea39a0a93ce49e1471a348180167115627f",
+        "research/rounds/2026-12-20-second-primary/picks.json": "7391fbe43eba51a9afa0b14b4bb70c9ace2d6e58be9b3587ba6d9a70bc1f6bde",
+        "research/treatment/current_v17/SECOND_GENE_PLAN.md": "58ae4ec38b45b4348954919b38eb7d6afde307381659f8ea7dcb384d69354425",
+        "research/rounds/2026-12-20-second-primary/outcomes.csv": "2506b7555d97f8a9c8adb6ab16961e6199a1cfa09bd7b11f52af0938cbd3c10e"
+      }
+    },
+    {
       "id": "2026-12-20-three",
       "status": "Scored",
       "design": "Four chemical family groups. Five picks per group. Other tissues supplied where stated.",

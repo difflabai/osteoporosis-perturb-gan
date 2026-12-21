@@ -4,6 +4,8 @@
 
 **We missed denosumab.** It was the only drug to pass in both trials. Both rankings based on drug targets put it fifth of eight. [Compare the four pairs](RECOVERY.md)
 
+**Zoledronic acid moved up one place. We still missed it.** The same two drugs made both shortlists. Splitting the calculation in half changed one of those choices. [Compare both directions](SECOND_GENE.md)
+
 ![The two lists both chose odanacatib and vitamin K1. Neither picked zoledronic acid, which reduced fractures.](../../../docs/everyday.svg)
 
 ### First check the miss
