@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="618" viewBox="0 0 540 618" role="img" aria-labelledby="title desc">
+<title id="title">Adding the cell model raised error for 8 of 9 drugs</title>
+<desc id="desc">Spine fracture forecasts. A shorter bar means a smaller increase in error. Only alendronate improved, by less than 0.001. The two largest increases in error were for risedronate and lasofoxifene.</desc>
+<rect width="540" height="618" rx="18" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="35" font-size="25" fill="#102e42" font-weight="700" text-anchor="start">Did the cell model improve the forecast?</text>
+<text x="20" y="66" font-size="21" fill="#08665f" font-weight="700" text-anchor="start">Spine fractures on scans</text>
+<text x="20" y="99" font-size="19" fill="#415a6c" font-weight="400" text-anchor="start">We tested each drug after training on the other eight.</text>
+<text x="20" y="128" font-size="20" fill="#102e42" font-weight="700" text-anchor="start">Change in error from adding the model</text>
+<text x="20" y="155" font-size="19" fill="#415a6c" font-weight="700" text-anchor="start">Drug</text>
+<text x="247" y="155" font-size="18" fill="#975013" font-weight="700" text-anchor="start">More error →</text>
+<path d="M20 168H520" stroke="#ccdae0"/>
+<text x="20" y="196" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Risedronate</text>
+<rect x="231.00" y="181" width="186.71" height="16" rx="2" fill="#975013"/>
+<text x="445" y="196" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0441</text>
+<text x="20" y="233" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Lasofoxifene</text>
+<rect x="231.00" y="218" width="173.71" height="16" rx="2" fill="#975013"/>
+<text x="445" y="233" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0411</text>
+<text x="20" y="270" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Odanacatib</text>
+<rect x="231.00" y="255" width="96.21" height="16" rx="2" fill="#975013"/>
+<text x="445" y="270" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0227</text>
+<text x="20" y="307" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Ibandronate</text>
+<rect x="231.00" y="292" width="92.25" height="16" rx="2" fill="#975013"/>
+<text x="445" y="307" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0218</text>
+<text x="20" y="344" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Bazedoxifene</text>
+<rect x="231.00" y="329" width="57.19" height="16" rx="2" fill="#975013"/>
+<text x="445" y="344" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0135</text>
+<text x="20" y="381" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Zoledronate</text>
+<rect x="231.00" y="366" width="34.49" height="16" rx="2" fill="#975013"/>
+<text x="445" y="381" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0082</text>
+<text x="20" y="418" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Arzoxifene</text>
+<rect x="231.00" y="403" width="22.17" height="16" rx="2" fill="#975013"/>
+<text x="445" y="418" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0052</text>
+<text x="20" y="455" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Raloxifene</text>
+<rect x="231.00" y="440" width="1.06" height="16" rx="2" fill="#975013"/>
+<text x="445" y="455" font-size="19" fill="#975013" font-weight="700" text-anchor="start">+0.0003</text>
+<text x="20" y="492" font-size="20" fill="#102e42" font-weight="400" text-anchor="start">Alendronate</text>
+<rect x="227.88" y="477" width="3.12" height="16" rx="2" fill="#08665f"/>
+<text x="445" y="492" font-size="19" fill="#08665f" font-weight="700" text-anchor="start">−0.0007</text>
+<path d="M230 169V507" stroke="#415a6c" stroke-width="1.5"/>
+<path d="M20 516H520" stroke="#ccdae0"/>
+<text x="20" y="546" font-size="23" fill="#975013" font-weight="700" text-anchor="start">Average error rose 10% with the model</text>
+<text x="20" y="576" font-size="20" fill="#102e42" font-weight="700" text-anchor="start">Density alone 0.173   ·   With the model 0.191</text>
+<text x="20" y="604" font-size="19" fill="#415a6c" font-weight="400" text-anchor="start">Mean absolute difference in log odds ratios.</text>
+</g>
+</svg>
