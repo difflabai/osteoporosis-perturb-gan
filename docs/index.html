@@ -162,6 +162,8 @@
 <p><img src="inverse.svg" alt="DrugReflector matched 31 of 79 drugs. None of the three warnings were in reach. Every rule scored zero on the matched set." /></p>
 <p><strong>Comparing drug RNA with bone formation moved AGK2 from 34th to first.</strong> It showed a warning in a lab test for slower bone formation. Measured cells found the same warning. Changing which cells we fed CellGemma left our five picks unchanged and missed both warnings. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/FORMATION_BRIDGE.md">What made the difference?</a></p>
 <p><img src="bridge.svg" alt="Direct matching moved AGK2 from 34th to first of 37. The main test missed both warnings." /></p>
+<p><strong>We could finally score all three bone warnings. We still missed them.</strong> A new way to compare RNA expanded the search from 31 drugs to all 79. The first warning ranked 24th. Matching against bone formation directly had put AGK2 first among the 37 with RNA. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED.md">Which comparisons did we recover?</a></p>
+<p><img src="expanded.svg" alt="The first low bone signal ranked 24th of 79. Scriptaid ranked 64th and AGK2 ranked 78th." /></p>
 <p><strong>ParticleGAN went from six to eight complete lab passes in 20.</strong> A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20." /></p>
 <p><strong>All six rankings put bortezomib first among 26 drugs with missing data.</strong> All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&amp;q=bortezomib">See the result</a></p>
@@ -15527,6 +15529,221 @@
 <tr>
 <td>Subtract reference · ParticleGAN</td>
 <td style="text-align: right;">0 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--extending-the-search--all-compounds" class="level3">
+<h3>Osteoporosis · extending the search · all compounds</h3>
+<p>Day 14 upper formation reading no more than 70% of control Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-21-expanded-all/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry fill</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + chemistry fill</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + first layer</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · compressed tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · measured tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + landmarks</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + output</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + shuffled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="osteoporosis--extending-the-search--compounds-with-measured-rna" class="level3">
+<h3>Osteoporosis · extending the search · compounds with measured RNA</h3>
+<p>Day 14 upper formation reading no more than 70% of control Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED_PLAN.md">Source</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/rounds/2026-12-21-expanded-near/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chemistry estimates only</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier combination</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + first layer</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · compressed tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · measured tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + landmarks</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + output</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + shuffled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>

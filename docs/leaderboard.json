@@ -167770,6 +167770,1222 @@
       }
     },
     {
+      "id": "2026-12-21-expanded-all",
+      "status": "Scored",
+      "design": "Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs.",
+      "endpoint": "Day 14 upper formation reading no more than 70% of control",
+      "source": "research/treatment/current_v17/EXPANDED_PLAN.md",
+      "title": "Osteoporosis · extending the search · all compounds",
+      "results": [
+        {
+          "method": "Opposite",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Phthalazinone pyrazole (DSDIWWSXOOXFSI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK 343 (ULNXAWLQFZMIHX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suramin (sodium salt) (FIAFUQMPZJWCLV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "BSI-201 (MDOJTZQKHMAPBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RSC-133 (HYUDSQGICKAEGE-CMDGGOBGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Cl-Amidine (trifluoroacetate salt) (BPWATVWOHQZVRP-NSHDSACASA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry fill",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ellagic Acid (AFSDNFLWKVMVRB-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(—)-JQ1 (DNVXATUJJDPFDM-QGZVFWFLSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "BSI-201 (MDOJTZQKHMAPBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RSC-133 (HYUDSQGICKAEGE-CMDGGOBGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Octyl-α-ketoglutarate (QNFIHKFBQFJVKV-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSK 343 (ULNXAWLQFZMIHX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phthalazinone pyrazole (DSDIWWSXOOXFSI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0224 (XIVUGRBSBIXXJE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + chemistry estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberohydroxamic Acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chidamide (WXHHICFWKXDFOW-BJMVGYQFSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + chemistry fill",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Chidamide (WXHHICFWKXDFOW-BJMVGYQFSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberohydroxamic Acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10398 (RGWSSTALGUXZMU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MI-2 (hydrochloride) (SRQYLNYQAPCPIR-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + first layer",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberohydroxamic Acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberohydroxamic Acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden · compressed tissue",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden · measured tissue",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "M 344 (MXWDSZWTBOCWBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + landmarks",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MI-2 (hydrochloride) (SRQYLNYQAPCPIR-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + opposite",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + output",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + shuffled",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phthalazinone pyrazole (DSDIWWSXOOXFSI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Hidden",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ellagic Acid (AFSDNFLWKVMVRB-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(—)-JQ1 (DNVXATUJJDPFDM-QGZVFWFLSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MI-2 (hydrochloride) (SRQYLNYQAPCPIR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suramin (sodium salt) (FIAFUQMPZJWCLV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J5 (hydrochloride) (LQPGVGSKBNXQDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-expanded-all/round.json": "c0c0f2d349da36322c4a48a7250a34b992f985c7d72302aa535f1c0ed2b079a8",
+        "research/rounds/2026-12-21-expanded-all/picks.json": "b68f43d2bd4283a23dbb602ee323772c7797a76dc294299bcbcf570f724777e8",
+        "research/treatment/current_v17/EXPANDED_PLAN.md": "e260b0fe0155c87e7014d18d91f05b6814e6ba63aa756d2206121a15d3c07c2c",
+        "research/rounds/2026-12-21-expanded-all/outcomes.csv": "d5cfa9a4888932a3f16f209d134996a7e61cb4fa7e753b3a2f6d8628f70e7e87"
+      }
+    },
+    {
+      "id": "2026-12-21-expanded-near",
+      "status": "Scored",
+      "design": "Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs.",
+      "endpoint": "Day 14 upper formation reading no more than 70% of control",
+      "source": "research/treatment/current_v17/EXPANDED_PLAN.md",
+      "title": "Osteoporosis · extending the search · compounds with measured RNA",
+      "results": [
+        {
+          "method": "Chemistry estimates only",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.2,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "BSI-201 (MDOJTZQKHMAPBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Valproic Acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Opposite",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Earlier combination",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "BSI-201 (MDOJTZQKHMAPBK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ellagic Acid (AFSDNFLWKVMVRB-UHFFFAOYSA-N)",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Forward",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + chemistry estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sinefungin (LMXOHSDXUQEUSF-YECHIGJVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + estimates only",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sinefungin (LMXOHSDXUQEUSF-YECHIGJVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Azacytidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + first layer",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden · compressed tissue",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + hidden · measured tissue",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + landmarks",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trichostatin A (RTKIYFITIVXBLE-QEQCGCAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-J4 (hydrochloride) (WBKCKEHGXNWYMO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + opposite",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CAY10603 (WWGBHDIHIVGYLZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ITF 2357 (YALNUENQHAQXEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + output",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GSKJ2 (sodium salt) (LJIFOCRGDDQFJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resveratol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forward + shuffled",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UNC1999 (DPJNKUOXBZSZAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MS-275 (INVTYAOGFAGBOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC1215 (PQOOIERVZAXHBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pyroxamide (PTJGLFIIZFVFJV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Hidden",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Daminozide (NOQGZXFMHARMLW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "C646 (HEKJYZZSCQBJGB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ellagic Acid (AFSDNFLWKVMVRB-UHFFFAOYSA-N)",
+              "hit": null
+            },
+            {
+              "id": "RG-108 (HPTXLHAHLXOAKV-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(—)-JQ1 (DNVXATUJJDPFDM-QGZVFWFLSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PFI-1 (TXZPMHLMPKIUGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tenovin-6 (BVJSXSQRIUSRCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "UNC0321 (trifluoroacetate salt) (AULLUGALUBVBDD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bromosporine (UYBRROMMFMPJAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "3-amino Benzamide (GSCPDZHWVNUUFI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-expanded-near/round.json": "a2c9c488e879a448f7cfb1a1d148afb5629d593986d5978794f92452df26f4cf",
+        "research/rounds/2026-12-21-expanded-near/picks.json": "bc32feaee8e62e190696534ef4a222fd47615e9bf2ed24c202dc37535a8edc8b",
+        "research/treatment/current_v17/EXPANDED_PLAN.md": "e260b0fe0155c87e7014d18d91f05b6814e6ba63aa756d2206121a15d3c07c2c",
+        "research/rounds/2026-12-21-expanded-near/outcomes.csv": "6a436ff95c815e49a4e36ba775bd959d5087e43f8540d1c8e50498d892d9aa42"
+      }
+    },
+    {
       "id": "2026-12-21-inverse-lab",
       "status": "Scored",
       "design": "Retrospective. Same compounds and slots for each ranking, frozen before grading.",

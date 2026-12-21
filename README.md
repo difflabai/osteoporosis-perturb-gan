@@ -45,6 +45,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **Comparing drug RNA with bone formation moved AGK2 from 34th to first.** It showed a warning in a lab test for slower bone formation. Measured cells found the same warning. Changing which cells we fed CellGemma left our five picks unchanged and missed both warnings. [What made the difference?](research/treatment/current_v17/FORMATION_BRIDGE.md)
 
+**We could finally score all three bone warnings. We still missed them.** A new way to compare RNA expanded the search from 31 drugs to all 79. The first warning ranked 24th. Matching against bone formation directly had put AGK2 first among the 37 with RNA. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
+
 After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
