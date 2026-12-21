@@ -30,6 +30,8 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](SIGNED.md)
 
+**Our original scoring rule could never pick cortisone acetate.** It was the only one of seven familiar compounds to pass the later checks. At least five competitors would always rank higher. Its fracture warning still rules it out as a lead here. [What our search could reach](ATTAINABLE.md)
+
 ## Did repeating the search help?
 
 **Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20. [See which checks failed](ITERATION.md) [What limited the search?](CHOICE.md)
