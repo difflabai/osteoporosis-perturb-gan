@@ -1,0 +1,48 @@
+{
+  "code": {
+    "outside_eval.py": "85eb5e5ac66ee0ba5f437688952ee59def0642204e1cb92b6d4bf41aee8f8ba5",
+    "outside_join.py": "4022815cdb66f05d8476c6d8c4cb128439dd089c94f833695de75c8686344fa9"
+  },
+  "fit": "bc8a3565c5640a5b29d5cd0a49259cc0c7c09d623dfbe35f5840c82b0e4955d5",
+  "outcomes": "4ffea9f526cf63e29f99e60897cb03dec66d4f5709e151d53ff3ccd0b2c75b14",
+  "scopes": {
+    "all": {
+      "direction": 1,
+      "direction_tie": 0,
+      "error": 0.09580184707878836,
+      "groups": 1,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "local",
+      "reference_error": 0.07571030432183701,
+      "trials": 1
+    },
+    "at_least_20": {
+      "direction": 1,
+      "direction_tie": 0,
+      "error": 0.09580184707878836,
+      "groups": 1,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "local",
+      "reference_error": 0.07571030432183701,
+      "trials": 1
+    },
+    "earlier_mentions_removed": {
+      "direction": 1,
+      "direction_tie": 0,
+      "error": 0.09580184707878836,
+      "groups": 1,
+      "holds_each_omission": false,
+      "passes": false,
+      "reference": "local",
+      "reference_error": 0.07571030432183701,
+      "trials": 1
+    }
+  },
+  "tables": {
+    "by_group": "8a7ee6ade5214b19642fa6420f7d330ba954fd32744149af3d5541eb7b49fb04",
+    "errors": "401670bc7c2e9c205905e496895624ddc2f914f12d6b31422da52f274e269fa1",
+    "graded": "d892e7847e8834899df9b7682ed0e5e17df190be4b3a751ff49f703e4cae655e"
+  }
+}
