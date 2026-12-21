@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
@@ -21,6 +21,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_control_chart(self):
+        self.assertIn("current_v17/CONTROL_FILTER.md", (ROOT / "docs/index.html").read_text())
+        image = control_chart.render()
+        self.assertEqual((ROOT / "docs/control-filter.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("cortisone acetate passed", image)
+        self.assertEqual(control_chart.rows()[2][1:], (3, 5, 1))
+
     def test_prior_chart(self):
         self.assertIn("current_v17/PRIOR_USE.md", (ROOT / "docs/index.html").read_text())
         image = prior_chart.render()

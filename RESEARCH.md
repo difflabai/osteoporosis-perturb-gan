@@ -100,6 +100,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![None of the five choices passed. Equal weights found the only pass, cortisone acetate, which carries a fracture warning.](docs/prior-use.svg)
 
+**Training on the two control tests found fewer lab passes.** Our new ParticleGAN search found three full passes in 20 picks. A simple rule found nine. Among 12 compounds with prior human use or development records, the only pass rose from eighth to fourth. It was cortisone acetate, which carries a fracture warning. [What changed in the comparison](research/treatment/current_v17/CONTROL_FILTER.md)
+
+![Among 20 picks, our new control-based model found three complete passes and a simple rule found nine. Requiring the first screen narrowed the difference to five versus six. The familiar set overlaps the larger one.](docs/control-filter.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
@@ -3326,6 +3330,52 @@ Myeloid RNA clears the noise, plate and cell share checks in all three donors. R
 | Shuffled training | 0 / 10 | 0 |
 | Three neighbors | 0 / 10 | 0 |
 | Training mean | 0 / 10 | 0 |
+
+### Do two control checks predict a better shortlist?
+
+Active Shn3 response with both checks clear. Retrospective, five choices from the overlapping 12 prior-use matches. Do not add the two panels together. Single-screen results cannot establish bone function. [Source](research/treatment/current_v17/CONTROL_PLAN.md) · [Registered lists](research/rounds/2026-12-21-controls-reserved/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Covariance | 1 / 5 | 0 |
+| Equal vote | 1 / 5 | 0 |
+| Example mean | 1 / 5 | 0 |
+| Fixed examples | 1 / 5 | 0 |
+| Fresh | 1 / 5 | 0 |
+| Local | 1 / 5 | 0 |
+| ParticleGAN | 1 / 5 | 0 |
+| Round 1 | 1 / 5 | 0 |
+| Starting winner | 1 / 5 | 0 |
+| Two control product | 1 / 5 | 0 |
+| Weaker control | 1 / 5 | 0 |
+| Deposited score | 0 / 5 | 0 |
+| Previous ParticleGAN | 0 / 5 | 0 |
+| Shuffled controls | 0 / 5 | 0 |
+| Target alone | 0 / 5 | 0 |
+| Weakest of three | 0 / 5 | 0 |
+
+### Do two control checks predict a better shortlist?
+
+Active Shn3 response with both checks clear. Retrospective, 20 assignments, five per family group. Do not add the two panels together. Single-screen results cannot establish bone function. [Source](research/treatment/current_v17/CONTROL_PLAN.md) · [Registered lists](research/rounds/2026-12-21-controls-screen/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Weakest of three | 9 / 20 | 0 |
+| Equal vote | 7 / 20 | 0 |
+| Example mean | 7 / 20 | 0 |
+| Weaker control | 7 / 20 | 0 |
+| Previous ParticleGAN | 6 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Two control product | 5 / 20 | 0 |
+| Fresh | 4 / 20 | 0 |
+| Fixed examples | 3 / 20 | 0 |
+| ParticleGAN | 3 / 20 | 0 |
+| Round 1 | 3 / 20 | 0 |
+| Shuffled controls | 3 / 20 | 0 |
+| Starting winner | 3 / 20 | 0 |
+| Target alone | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
 
 ### Longer responses · New fractures · molecule ranking
 
