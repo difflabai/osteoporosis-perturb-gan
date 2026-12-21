@@ -161690,6 +161690,1114 @@
       }
     },
     {
+      "id": "2026-12-21-calibration",
+      "status": "Scored",
+      "design": "Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training.",
+      "endpoint": "Myeloid RNA clears the noise, plate and cell share checks in all three donors.",
+      "source": "research/treatment/current_v17/CALIBRATION_PLAN.md",
+      "title": "Osteoporosis · learning myeloid RNA",
+      "results": [
+        {
+          "method": "Amount",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZD3514 (JMEYDSHPKCSIJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Dovitinib (PIQCTGMSNWUMAF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RN-486 (ZTUJNJAKTLHBEX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pitavastatin Calcium (VGYFMXBACGZSIL-MCBHFWOFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tosedostat (FWFGIHPGRQZWIW-SQNIBIBYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MK-5108 (LCVIRAZGMYMNNT-VVONHTQRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MGCD-265 (UFICVEHDQUKCEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GO-6976 (VWVYILCFSYNJHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TGX 221 (CPRAGQJXBLMUEL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Tissue",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Linagliptin (LTXREWYXXSTFRX-QGZVFWFLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GLPG0634 (RIJLVEAXPNLDTC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Riociguat (WXXSNCNJFUAIDG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BI-D1870 (DTEKTGDVSARYDS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PF-03814735 (RYYNGWLOYLRZLK-RBUKOAKNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Vehicle",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Navitoclax (JLYAXFNOILIKPP-KXQOOQHDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BAY 61-3606 (JWQOJVOKBAAAAR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pitavastatin Calcium (VGYFMXBACGZSIL-MCBHFWOFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Decitabine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Mubritinib (TAK 165) (ZTFBIUXIQYRUNT-MDWZMJQESA-N)",
+              "hit": false
+            },
+            {
+              "id": "SCH-58261 (UTLPKQYUXOEJIL-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit Compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "BMS-777607 (VNBRGSXVFBYQNN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ketoconazole (XMAYWYJOQHXEEK-OZXSUGGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Proscillaridin A;Proscillaridin-A (MYEJFUXQJGHEQK-ALRJYLEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tipifarnib (PLHJCIYEEKOWNM-HHHXNRCGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CHIR-99021 (AQGNHMOJWBZFQQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit Measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BMS-777607 (VNBRGSXVFBYQNN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BAY 61-3606 (JWQOJVOKBAAAAR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BX 912 (DMMILYKXNCVKOJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GLPG0634 (RIJLVEAXPNLDTC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GW843682X (JSKUWFIZUALZLX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MK-5108 (LCVIRAZGMYMNNT-VVONHTQRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "K-02288 (CJLMANFTWLNAKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Masitinib (WJEOLQLKVOPQFV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MGCD-265 (UFICVEHDQUKCEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Crizotinib (KTEIFNKAUNYNJU-GFCCVEGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7090 (UPZWINBEAHDTLA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit Tissue",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "IMD-0354 (CHILCFMQWMQVAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Methotrexate (FBOZXECLQNJBKD-ZDUSSCGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "I-BET151 (VUVUVNZRUGEAHB-CYBMUJFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Linagliptin (LTXREWYXXSTFRX-QGZVFWFLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GLPG0634 (RIJLVEAXPNLDTC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RG7112 (QBGKPEROWUKSBK-QPPIDDCLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "OSI-930 (FGTCROZDHDSNIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Defactinib (FWLMVFUGMHIOAA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit Vehicle",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BAY 61-3606 (JWQOJVOKBAAAAR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RVX-208 (NETXMUIMUZJUTB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "K-02288 (CJLMANFTWLNAKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SLx-2119 (GKHIVNAUVKXIIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GLPG0634 (RIJLVEAXPNLDTC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-1070916 (QTBWCSQGBMPECM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Mubritinib (TAK 165) (ZTFBIUXIQYRUNT-MDWZMJQESA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Projection",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Porcn Inhibitor III (QESQGTFWEQMCMH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Mometasone Furoate (WOFMFGQZHJDGCX-ZULDAHANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "STK219801 (HEKJYZZSCQBJGB-XDHOZWIPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MGCD-265 (UFICVEHDQUKCEA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GO-6976 (VWVYILCFSYNJHF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw Compressed",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Pomalidomide (UVSMNLNDYGZFPF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Sgc-cbp30 (GEPYBHCJBORHCE-SFHVURJKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azacitidine (NMUSYJAQQFHJEW-KVTDHHQDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw Measured",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Idelalisib (IFSDAJWBUCMOAH-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "O-Demethylated Adapalene (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw ParticleGAN",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Resminostat (FECGNJPYVFEKOD-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HYDROXYUREA (VSNHCAURESNICA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw Tissue",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Scriptaid (JTDYUFSDZATMKU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lapatinib (BCFGMOOMADDAQU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Isoniazid (QRXWMOHMRWLFEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-1070916 (QTBWCSQGBMPECM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Saracatinib (OUKYUETWWIPKQR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Midostaurin (BMGQWWVMWDBQGC-IIFHNQTCSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw Vehicle",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ruxolitinib (HFNKQEVNSGCOJV-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phenylbutazone (VYMDGNCVAMGZFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "FK 866 (KPBNHDGDUADAGP-VAWYXSNFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ricolinostat (QGZYDVAGYRLSKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HMN-214 (OCKHRKSTDPOHEN-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Shuffled training",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Penfluridol (MDLAAYDRRZXJIF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RN-486 (ZTUJNJAKTLHBEX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TIE2 Kinase Inhibitor (SINQIEAULQKUPD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Protriptyline (BWPIARFWQZKAIA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Mubritinib (TAK 165) (ZTFBIUXIQYRUNT-MDWZMJQESA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tipifarnib (PLHJCIYEEKOWNM-HHHXNRCGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Selumetinib (CYOHGALHFOKKQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buspirone (QWCRAEMEVRGPNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Trametinib (LIRYPHYGHXZJBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-0325901 (SUDAHWBOROXANE-SECBINFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY2090314 (HRJWTAWVFDCTGO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZD4547 (VRQMAABPASPXMW-HDICACEKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GSK-1070916 (QTBWCSQGBMPECM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AMD-070 (hydrochloride) (WVLHHLRVNDMIAR-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "AVL-292 (KXBDTLQSDKGAEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Alogliptin (ZSBOMTDTBDDKMP-OAHLLOKOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT-199 (GDC-0199) (LQBVNQSMGBZMKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ABT737 (HPLNQCPCUACXLM-PGUFJCEWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AT 7867 (LZMOSYUFVYJEPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZ628 (ZGBGPEDJXCYQPH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AZD3514 (JMEYDSHPKCSIJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-calibration/round.json": "e8439469d45a8308ff133d74fbb3784859acda232352c0f883c6262db021f78b",
+        "research/rounds/2026-12-21-calibration/picks.json": "7b2a72e34ea71588992c000fd5c150de6d6f698fce1928752a725dd92e563a85",
+        "research/treatment/current_v17/CALIBRATION_PLAN.md": "b5be0a8d375edff5cdcde680e479b12be096061edebb24fbce8e872da63c9b16",
+        "research/rounds/2026-12-21-calibration/outcomes.csv": "9fcc92b7f866a9f405e36d009ca40ac8e9c1f2dcfb10a7e4a8dad2dcca3bd8aa"
+      }
+    },
+    {
       "id": "2026-12-21-decoder-daily",
       "status": "Scored",
       "design": "Retrospective comparison on known outcomes with frozen daily and primary panels. Do not combine panels.",
