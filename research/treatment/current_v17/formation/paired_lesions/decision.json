@@ -1,0 +1,21 @@
+{
+  "advance": false,
+  "archive": {
+    "FORMATION_PAIR_PLAN.md": "54e9859080b626cbf13824443b54dd91c602239b77bfa6d794a3f5a7ec118805",
+    "formation/coverage/decision.json": "496072656420bbe3021c8e3e708f2bed3b69b026ec63eed54f67139b3d6d2765",
+    "formation/paired_lesions/paired.csv": "02b639751141fdffd50a62666812b83d67e6a92a9de0b35eac68ad0081dfffcc",
+    "formation/paired_lesions/pairs.csv": "c40094d29563ffc64e1bd5cf0cfc5a269684e2ce07758f9fb00cd2b0ab025f35",
+    "formation/paired_lesions/scores.csv": "dfbed3599f2baa94da548700519c45294baf20049bbc8eca5ec71318434aee22",
+    "formation/paired_lesions/summary.csv": "ab1de8da00cb0994ea24e4c2ca62b67289650a7de0066a7ce9d2b623c3b30c16",
+    "formation_pairs.py": "51f0d69b537f918dbbe20158b0636ad953d7c108079ef290f063f23bee77b080"
+  },
+  "breakdown": true,
+  "formation": false,
+  "inputs": {
+    "GSE250355.matrix.gz": "6e25b3aa87894b56f6dca822d505d79147090b977d70e940f7cef4a5110f2571",
+    "GSE250355_CPM_TMM_counts.txt.gz": "1888f20f1bcaed03a8957675d72cbdb8f8453e9740fec00403549d605e9a2592",
+    "GSE250355_raw_counts_GRCh38.p13_NCBI.tsv.gz": "de1d061b3d6589318eab914e8873a7174ec612ede1f96da323b8a7b323a78dc1"
+  },
+  "model_credit": false,
+  "plan": "97af91cedd8ac6decb6552a301d6dde435ddaddb"
+}
