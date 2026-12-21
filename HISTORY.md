@@ -127,7 +127,7 @@ Earlier five-pick comparison · [Check missed warnings](research/treatment/drug_
 
 **Fracture records were similar with atenolol and related drugs.** We could compare 3,373 older adults. Only 108 women had a prior record of osteoporosis, too few to answer the question for them. [Compare the fracture counts](research/treatment/follow_up_groups/README.md)
 
-**Atenolol improved bone density at one wrist site.** We found a two-year hip study in 420 women, but couldn’t verify its results. Whether atenolol prevents fractures remains unknown. [What the wrist result tells us](research/treatment/missing_reports/README.md)
+**Atenolol showed no clear hip benefit at two years.** Our screen found no repeat signal at two concentrations. In a separate trial of 420 women, hip density was higher than with placebo at six months. The difference was no longer clear at two years. Whether it prevents fractures remains unknown. [Compare our screen with the hip trial](research/treatment/missing_reports/README.md)
 
 **Two trials compared drugs in women with low bone density.** One measured hip scores and the other a marker of bone breakdown. Neither showed whether the drugs prevent fractures. [What did the hip scans show?](research/treatment/active_comparisons/README.md)
 

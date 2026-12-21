@@ -58,7 +58,7 @@ def section(url):
     <p><strong>Fracture records were similar with atenolol and related drugs.</strong> We could compare 3,373 older adults. Only 108 women had a prior record of osteoporosis, too few to answer the question for them.</p>
     <p>A trial found higher bone density at one wrist site. We looked for a difference in actual fracture records in a separate US survey of people 65 and older with high blood pressure.</p>
     <figure style="margin:1rem 0"><a href="follow-up-groups.svg"><img src="follow-up-groups.svg" alt="{ALT}" width="428" height="288" style="height:auto;width:100%;max-width:31rem"></a><figcaption>After we balanced the groups, about 2 in 100 people in each group had a fracture on record. The survey does not tell us which fractures followed minor falls or when a fracture first happened.</figcaption></figure>
-    <p>Metoprolol accounted for 95% of the comparison group. Without it there were too few fracture records to compare. We still need the result of the separate hip study.</p>
+    <p>Metoprolol accounted for 95% of the comparison group. Without it there were too few fracture records to compare. The separate hip study found no clear difference in bone density at two years.</p>
     <p>We used a US survey. People and their clinicians chose treatment. Differences in health and care can explain these results.</p>
     <p><a href="{repo}README.md">Compare the estimates</a> · <a href="#missing-reports">Wrist and hip studies</a> · <a href="follow-up-groups.csv">All comparisons</a> · <a href="{repo}weighting.csv">Weight checks</a></p>
   </details>
