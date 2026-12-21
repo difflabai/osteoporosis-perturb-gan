@@ -14,6 +14,8 @@ Changing to cells that form bone switched both picks to teriparatide. We knew th
 
 **Comparing drug RNA with bone formation moved AGK2 from 34th to first.** It showed a warning in a lab test for slower bone formation. Measured cells found the same warning. Changing which cells we fed CellGemma left our five picks unchanged and missed both warnings. [What made the difference?](FORMATION_BRIDGE.md)
 
+**We could finally score all three bone warnings. We still missed them.** A new way to compare RNA expanded the search from 31 drugs to all 79. The first warning ranked 24th. Matching against bone formation directly had put AGK2 first among the 37 with RNA. [Which comparisons did we recover?](EXPANDED.md)
+
 ## Did more measurements give us a bone treatment lead?
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)

@@ -80,6 +80,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![Direct matching moved AGK2 from 34th to first of 37. The main test missed both warnings.](docs/bridge.svg)
 
+**We could finally score all three bone warnings. We still missed them.** A new way to compare RNA expanded the search from 31 drugs to all 79. The first warning ranked 24th. Matching against bone formation directly had put AGK2 first among the 37 with RNA. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
+
+![The first low bone signal ranked 24th of 79. Scriptaid ranked 64th and AGK2 ranked 78th.](docs/expanded.svg)
+
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
@@ -3492,6 +3496,57 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Subtract reference · Compressed | 0 / 1 | 0 |
 | Subtract reference · Measured | 0 / 1 | 0 |
 | Subtract reference · ParticleGAN | 0 / 1 | 0 |
+
+### Osteoporosis · extending the search · all compounds
+
+Day 14 upper formation reading no more than 70% of control Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. [Source](research/treatment/current_v17/EXPANDED_PLAN.md) · [Registered lists](research/rounds/2026-12-21-expanded-all/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Opposite | 1 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry estimates only | 0 / 5 | 0 |
+| Chemistry fill | 0 / 5 | 1 |
+| Estimates only | 0 / 5 | 1 |
+| Forward | 0 / 5 | 0 |
+| Forward + chemistry estimates only | 0 / 5 | 0 |
+| Forward + chemistry fill | 0 / 5 | 0 |
+| Forward + estimates only | 0 / 5 | 0 |
+| Forward + first layer | 0 / 5 | 0 |
+| Forward + hidden | 0 / 5 | 0 |
+| Forward + hidden · compressed tissue | 0 / 5 | 0 |
+| Forward + hidden · measured tissue | 0 / 5 | 0 |
+| Forward + landmarks | 0 / 5 | 0 |
+| Forward + opposite | 0 / 5 | 0 |
+| Forward + output | 0 / 5 | 0 |
+| Forward + shuffled | 0 / 5 | 0 |
+| Hidden | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
+
+### Osteoporosis · extending the search · compounds with measured RNA
+
+Day 14 upper formation reading no more than 70% of control Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. [Source](research/treatment/current_v17/EXPANDED_PLAN.md) · [Registered lists](research/rounds/2026-12-21-expanded-near/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Chemistry estimates only | 1 / 5 | 1 |
+| Opposite | 1 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Earlier combination | 0 / 5 | 0 |
+| Estimates only | 0 / 5 | 1 |
+| Forward | 0 / 5 | 0 |
+| Forward + chemistry estimates only | 0 / 5 | 0 |
+| Forward + estimates only | 0 / 5 | 0 |
+| Forward + first layer | 0 / 5 | 0 |
+| Forward + hidden | 0 / 5 | 0 |
+| Forward + hidden · compressed tissue | 0 / 5 | 0 |
+| Forward + hidden · measured tissue | 0 / 5 | 0 |
+| Forward + landmarks | 0 / 5 | 0 |
+| Forward + opposite | 0 / 5 | 0 |
+| Forward + output | 0 / 5 | 0 |
+| Forward + shuffled | 0 / 5 | 0 |
+| Hidden | 0 / 5 | 1 |
+| Three neighbors | 0 / 5 | 0 |
 
 ### Osteoporosis · reverse drug search · lab
 

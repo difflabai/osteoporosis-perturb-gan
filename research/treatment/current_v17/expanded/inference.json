@@ -1,0 +1,46 @@
+{
+  "common": 948,
+  "dose": "near",
+  "drug": {
+    "genes": 978,
+    "inputs": "e4a8d281cef3f6cbd403d6002d79c71213ddca7c46fbd6127fcd7cd07e737852",
+    "matched": 978,
+    "renamed": {
+      "DIPK1A": "FAM69A",
+      "DMAC2L": "ATP5S"
+    },
+    "rows": 89,
+    "unresolved": 0,
+    "unused": 0
+  },
+  "network": {
+    "genes": 15883,
+    "inputs": "78b983a4fc886f318d2a80f2c2c166b50cb2800b6cc7659071a028a70fe51a5f",
+    "matched": 948,
+    "rows": 7,
+    "unresolved": 1,
+    "unused": 0
+  },
+  "output_keys": 60,
+  "permutation": "9942259a1727c3b9c82cb1d7f636419447c01cf7c650155d908da3831948ef9d",
+  "record": {
+    "files": {
+      "current_v17/EXPANDED_PLAN.md": "e260b0fe0155c87e7014d18d91f05b6814e6ba63aa756d2206121a15d3c07c2c",
+      "current_v17/expanded/directions.csv.gz": "6944ae7d2bed057ccb2d07097259bbcfdeb0670852e3e4382f370019e30b4958",
+      "current_v17/expanded_infer.py": "69bc045eb1ebd8ab902e218da9f12d352d863a1846874cd8131a4d98324a1654",
+      "current_v17/inverse/inputs.json": "4f406c5a61f6639162484c43c26d1cd863711c40821d1f24e5132e8c29002c8e",
+      "current_v17/inverse/lock.json": "428090be9528a45a762eecd088a04767055f8ef9534303613fee72687d08386e",
+      "current_v17/inverse_model.py": "8e01b6a3b6a39a0c32d574dfee23c704659fb98bb86cb9c229413c0cfd6533ba",
+      "current_v17/inverse_tissue.py": "4b04a20f0f5daf4cb16a9d5f800bde644ca88d84fc49acaa887337baa60c1924",
+      "wider_tests/vectors.csv.gz": "ecff66a0ac37400b627353243ae3ac5989463d8b54f2053b8832a78c8a3dc594"
+    },
+    "plan": "0c5d9410f7bb5875ff1cb99a88a9079ae10e48f7",
+    "view": "formation",
+    "weights": [
+      "f69fd9500f503f983b2cdb291fe3f96047f967abef90379cdc361d1477c80894",
+      "7ae907fd95c548d6e2570aa88c53854c76302070b63e5b57c84be7ccae26f10a",
+      "4ac8f179d3bc7c5edacbb8c1baaf0f6df6462bd3daece3b7210ba263720b68bb"
+    ]
+  },
+  "seed": 21122026
+}
