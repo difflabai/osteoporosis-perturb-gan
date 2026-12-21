@@ -9,6 +9,7 @@ class Comparisons(unittest.TestCase):
     def test_replay(self):
         replay(check=True)
         summarize(check=True)
+        summarize(check=True, updated=True)
         verify()
 
     def test_no_double_count(self):
@@ -54,6 +55,28 @@ class Comparisons(unittest.TestCase):
         for m in read("medicines.csv"):
             if m["planned"] == "1":
                 self.assertEqual(m["usable"], "0")
+
+    def test_hip_update(self):
+        original = single(read("trials.csv"), "trial")
+        current = single(read("updated/trials.csv"), "trial")
+        trial = "NCT04905277"
+        self.assertEqual(original.keys(), current.keys())
+        self.assertEqual({n for n in current if original[n] != current[n]}, {trial})
+        self.assertEqual(original[trial]["used"], "0")
+        self.assertEqual(current[trial]["source_linked"], "0")
+        self.assertEqual(current[trial]["used"], "1")
+        self.assertIn("10.1093/jbmr/zjag152", current[trial]["sources"])
+        self.assertIn("24 months", current[trial]["finding"])
+        prior = single(read("medicines.csv"), "name")
+        drugs = single(read("updated/medicines.csv"), "name")
+        self.assertEqual(prior.keys(), drugs.keys())
+        self.assertEqual({n for n in drugs if drugs[n] != prior[n]}, {"atenolol"})
+        self.assertEqual(
+            set(drugs["atenolol"]["trial_ids"].split("|")), {trial, "NCT02467400"}
+        )
+        self.assertEqual(drugs["atenolol"]["density"], "2")
+        self.assertEqual(drugs["atenolol"]["outcome"], "0")
+        self.assertEqual(read("coverage.csv"), read("updated/coverage.csv"))
 
     def test_manual_link(self):
         sources = {
