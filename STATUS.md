@@ -2,7 +2,7 @@
 
 **Existing medicines · 21 December 2026**
 
-**21 December 2026** · **We couldn’t show an increase.** ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, **2.1%** of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. [See why we checked and what is still unknown](research/treatment/current_v17/INHALER_BONE.md)
+**21 December 2026** · **We couldn’t show an increase.** In a large COPD trial, **2.1%** of people in each group had a fracture over one year. ParticleGAN and CellGemma flagged budesonide. [Rewriting the same number](research/treatment/current_v17/INHALER_PLASMA.md) moved the flag to another inhaler. [Why the hip scans still matter](research/treatment/current_v17/INHALER_BONE.md)
 
 **21 December 2026** · **We then tested seven other drugs against placebo.** All seven estimates pointed to fewer new spine fractures, as ParticleGAN predicted. It underestimated the difference for abaloparatide. A simple comparison using real trials was slightly more accurate overall. [Compare forecasts with scans](research/treatment/current_v17/OTHER_TRIALS.md)
 
