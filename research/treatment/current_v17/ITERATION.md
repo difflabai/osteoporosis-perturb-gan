@@ -1,5 +1,7 @@
 # Did ParticleGAN learn to make better picks from its own results?
 
+[What happened when we allowed negative weights?](SIGNED.md)
+
 **Four rounds still gave six complete bone test results in 20.** ParticleGAN kept the same 20 compounds. A simpler rule that ranked each compound by its least promising test found nine passes. No medicine on our lists made the 20.
 
 ![Six of 20 passed after either one or four rounds. Ranking by the weakest predicted test gave nine passes.](../../../docs/iteration.svg)

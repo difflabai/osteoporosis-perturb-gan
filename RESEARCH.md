@@ -52,7 +52,7 @@ The original result also depended on a brief peak in one blood study. The higher
 
 After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
-**Switching to the model found no extra positive trial.** Both lists used CellGemma. We changed the tissue pattern it started with.
+**Both lists missed zoledronic acid.** Starting CellGemma with a learned tissue pattern changed the order of our picks. It didn’t change the two drugs we picked.
 
 **ParticleGAN had no clear advantage.** Each run picked one medicine with a repeat gene change, azacitidine. A model using another cell type found five in ten. Four of the five had growth warnings. At two levels within the blood estimates, only pralatrexate repeated the change at both. Near the higher level, growth was just 21% of the control signal. We gave 33 methods the same 158 medicines. Each picked ten. We compared the first lab plate with the remaining plates together. Only two of the other model’s five signals held up on every plate. The difference between models is uncertain. In a separate check, we compared the same samples with all three patterns. The two bone matches without growth warnings both faded at a lower level.
 
@@ -67,6 +67,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
+
+**ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
+
+![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
 
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
@@ -2753,6 +2757,78 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Subtract reference · Measured | 0 / 1 | 0 |
 | Subtract reference · ParticleGAN | 0 / 1 | 0 |
 
+### Allowing negative weights in the search
+
+Active Shn3 response with both checks clear. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/SIGNED_PLAN.md) · [Registered lists](research/rounds/2026-12-20-signed/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| ParticleGAN | 8 / 20 | 0 |
+| ParticleGAN 22 | 8 / 20 | 0 |
+| Round 3 | 8 / 20 | 0 |
+| ParticleGAN 251 | 7 / 20 | 0 |
+| Covariance round 1 | 6 / 20 | 0 |
+| Covariance round 2 | 6 / 20 | 0 |
+| Covariance round 3 | 6 / 20 | 0 |
+| Equal vote | 6 / 20 | 0 |
+| Fixed examples | 6 / 20 | 0 |
+| Fixed examples round 1 | 6 / 20 | 0 |
+| Fixed examples round 2 | 6 / 20 | 0 |
+| Fixed examples round 3 | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Fresh round 1 | 6 / 20 | 0 |
+| Fresh round 2 | 6 / 20 | 0 |
+| Fresh round 3 | 6 / 20 | 0 |
+| Minimum First boosting | 6 / 20 | 0 |
+| Minimum First forest | 6 / 20 | 0 |
+| Positive Fixed examples | 6 / 20 | 0 |
+| Positive Fresh | 6 / 20 | 0 |
+| Positive feedback | 6 / 20 | 0 |
+| Positive first round | 6 / 20 | 0 |
+| Previous component search | 6 / 20 | 0 |
+| Round 1 | 6 / 20 | 0 |
+| Round 2 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Average Full logistic | 5 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Example mean | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Local round 1 | 5 / 20 | 0 |
+| Local round 2 | 5 / 20 | 0 |
+| Local round 3 | 5 / 20 | 0 |
+| Positive Covariance | 5 / 20 | 0 |
+| Positive Local | 5 / 20 | 0 |
+| Product First forest | 5 / 20 | 0 |
+| Product First logistic | 5 / 20 | 0 |
+| Average First boosting | 4 / 20 | 0 |
+| Average First logistic | 4 / 20 | 0 |
+| Joint First logistic | 4 / 20 | 0 |
+| Minimum First logistic | 4 / 20 | 0 |
+| Product Full logistic | 4 / 20 | 0 |
+| Product consensus | 4 / 20 | 0 |
+| Average First forest | 3 / 20 | 0 |
+| Average Full forest | 3 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Product First boosting | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Stack forest | 3 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint First boosting | 2 / 20 | 0 |
+| Joint First forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Minimum Full logistic | 2 / 20 | 0 |
+| Positive Shuffled | 2 / 20 | 0 |
+| Readable | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Shuffled | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Joint Full logistic | 0 / 20 | 0 |
+| Stack ridge | 0 / 20 | 0 |
+
 ### Osteoporosis · low activity in bone cells · three cell screens
 
 Osteoporosis · low activity in bone cells. One hit means a laboratory warning that needs a tissue check. Four chemical family groups. Five picks per group. Other tissues supplied where stated. [Source](research/treatment/current_v17/THREE_FIT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-three/picks.json)
@@ -3039,6 +3115,95 @@ A correct warning means over 30% inhibition of an osteoblast ATP signal at 2.5 �
 | Reversed average · without CellGemma | 0 / 20 | 0 |
 | Reversed average · without either | 0 / 20 | 0 |
 | Ridge · without CellGemma | 0 / 20 | 0 |
+
+### Testing a fifth choice by agreement
+
+Active Shn3 response with both checks clear. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/AGREEMENT_PLAN.md) · [Registered lists](research/rounds/2026-12-21-agreement/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| ParticleGAN 22 | 8 / 20 | 0 |
+| Round 3 | 8 / 20 | 0 |
+| Signed winner | 8 / 20 | 0 |
+| ParticleGAN 251 | 7 / 20 | 0 |
+| Covariance round 1 | 6 / 20 | 0 |
+| Covariance round 2 | 6 / 20 | 0 |
+| Covariance round 3 | 6 / 20 | 0 |
+| Equal vote | 6 / 20 | 0 |
+| Fixed examples | 6 / 20 | 0 |
+| Fixed examples points | 6 / 20 | 0 |
+| Fixed examples round 1 | 6 / 20 | 0 |
+| Fixed examples round 2 | 6 / 20 | 0 |
+| Fixed examples round 3 | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Fresh round 1 | 6 / 20 | 0 |
+| Fresh round 2 | 6 / 20 | 0 |
+| Fresh round 3 | 6 / 20 | 0 |
+| Initial agreement | 6 / 20 | 0 |
+| Minimum First boosting | 6 / 20 | 0 |
+| Minimum First forest | 6 / 20 | 0 |
+| Positive Fixed examples | 6 / 20 | 0 |
+| Positive Fresh | 6 / 20 | 0 |
+| Positive feedback | 6 / 20 | 0 |
+| Positive first round | 6 / 20 | 0 |
+| Previous component search | 6 / 20 | 0 |
+| Round 1 | 6 / 20 | 0 |
+| Round 2 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Average Full logistic | 5 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Covariance votes | 5 / 20 | 0 |
+| Example mean | 5 / 20 | 0 |
+| Fixed examples change | 5 / 20 | 0 |
+| Fixed examples votes | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Local round 1 | 5 / 20 | 0 |
+| Local round 2 | 5 / 20 | 0 |
+| Local round 3 | 5 / 20 | 0 |
+| Local votes | 5 / 20 | 0 |
+| ParticleGAN | 5 / 20 | 0 |
+| ParticleGAN points | 5 / 20 | 0 |
+| ParticleGAN votes | 5 / 20 | 0 |
+| Positive Covariance | 5 / 20 | 0 |
+| Positive Local | 5 / 20 | 0 |
+| Product First forest | 5 / 20 | 0 |
+| Product First logistic | 5 / 20 | 0 |
+| Average First boosting | 4 / 20 | 0 |
+| Average First logistic | 4 / 20 | 0 |
+| Covariance points | 4 / 20 | 0 |
+| Fresh change | 4 / 20 | 0 |
+| Fresh points | 4 / 20 | 0 |
+| Joint First logistic | 4 / 20 | 0 |
+| Local points | 4 / 20 | 0 |
+| Minimum First logistic | 4 / 20 | 0 |
+| Product Full logistic | 4 / 20 | 0 |
+| Product consensus | 4 / 20 | 0 |
+| Average First forest | 3 / 20 | 0 |
+| Average Full forest | 3 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Fresh votes | 3 / 20 | 0 |
+| Local change | 3 / 20 | 0 |
+| Product First boosting | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Stack forest | 3 / 20 | 0 |
+| Covariance change | 2 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint First boosting | 2 / 20 | 0 |
+| Joint First forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Minimum Full logistic | 2 / 20 | 0 |
+| Positive Shuffled | 2 / 20 | 0 |
+| Readable | 2 / 20 | 0 |
+| Shuffled change | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Shuffled | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
+| Deposited score | 0 / 20 | 0 |
+| Full logistic | 0 / 20 | 0 |
+| Full ridge | 0 / 20 | 0 |
+| Joint Full logistic | 0 / 20 | 0 |
+| Stack ridge | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 

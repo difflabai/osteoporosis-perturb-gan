@@ -1,0 +1,41 @@
+{
+  "evidence": {
+    "choice/dominance.csv.gz": "03cc58c5bcb2506879f3f949b79704ada924e6fbac2bb944a8671f1c7d119ac1",
+    "choice/rules.csv.gz": "d37c2a92938b7305b5791fdc1f95ebf1947012391770f2a8a99a636e30f04ba2",
+    "choice_eval.py": "63b9200b6c160fc444d10e0a74e619270e6217cf51ba484231f9271d93d9cb4a",
+    "component_eval.py": "c0286c6ee1325eb593884254cf7746a8dc549e50339abcd2a91b3f3f2b0d3ebc",
+    "family_metrics.py": "8d291f8dfbefc67b63c7badf87b352e1813808f0dc2d965050b0590b0147356e",
+    "iteration/orders.csv.gz": "739bd6d632211a64892eabcc82129023e1dc7aeab1f3bef85d9f45232eb06d64",
+    "iteration_eval.py": "1a0ad489b59984d1a93a83ab6ad66345f71cd0c936ab536b81718c382480952f",
+    "recheck_eval.py": "f43564aecf4ce0e7dae612860879b298fa71c0a557f68b51bd2bfb0788766608",
+    "signed/lock.json": "39dc781de0497f0887ec462d49b7473d1894ccfbc247ac0faa51d1b02bc979e4"
+  },
+  "hits": 8,
+  "passing_families": 7,
+  "proceed": false,
+  "tests": {
+    "Covariance": false,
+    "Earlier ParticleGAN": false,
+    "First logistic": false,
+    "Fixed examples": false,
+    "Forest": false,
+    "Fresh": false,
+    "Joint Full forest": false,
+    "Local": false,
+    "Minimum Full forest": false,
+    "Positive Covariance": false,
+    "Positive Fixed examples": false,
+    "Positive Fresh": false,
+    "Positive Local": false,
+    "Positive Shuffled": false,
+    "Positive feedback": false,
+    "Positive first round": false,
+    "Previous component search": false,
+    "Product Full forest": false,
+    "Round 1": false,
+    "Shuffled": false,
+    "Stack logistic": false,
+    "Starting winner": false
+  },
+  "unknown": 0
+}
