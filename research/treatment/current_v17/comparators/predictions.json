@@ -1,0 +1,29 @@
+{
+  "digests": {
+    "direct": "64d2cdde023d7ccc8fbb8fd5efe6750eba97013613cca45bdc13d80206cb1d3a",
+    "generated": "c0d9e7795cc0080509978e68c964099105f0f340c40e18ce803fbb3368233787",
+    "projected": "5803d70991e8b5ad41496ba032201ef2c14528e6466d4c5b828b7a5e6e947a6f",
+    "reference": "d89d863f9db57c5590b1d505b1a598b357182f35bee0a54795befaa2bfe48761"
+  },
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "comparators/diagnostics.csv": "a69c42937ff11a4fcc9fa4157b4e544dd360371b996f4f878a5d8dc78e43deb2",
+    "comparators/inputs.json": "4b24b6ed7ba3586e494928439bee272cb90b5593a8e26d7958535700e20062a5",
+    "comparators_infer.py": "1d2785e37def0828c59921787d01f9dc7c1f255d15c3f79d957ccc1d432c1aa4",
+    "second_gene/receipts.json": "e376118966c52647d9879a3136c8fa14df1a3ff73637ac906519ccaceb9a20ae"
+  },
+  "keys": [
+    "blank",
+    "CHEMBL1601669",
+    "CHEMBL259223",
+    "CHEMBL870",
+    "CHEMBL923"
+  ]
+}
