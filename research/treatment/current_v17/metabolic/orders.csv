@@ -1,0 +1,382 @@
+drug,parent,group,method,title,score,rank,best,worst,share,picked,panel
+alogliptin,CHEMBL376359,dpp,generated,ParticleGAN target,2.1219360680173063,1,1,5,0.59999999999999998,True,target
+linagliptin,CHEMBL237500,dpp,generated,ParticleGAN target,2.1219360680173063,2,1,5,0.59999999999999998,True,target
+omarigliptin,CHEMBL2105762,dpp,generated,ParticleGAN target,2.1219360680173063,3,1,5,0.59999999999999998,True,target
+saxagliptin,CHEMBL385517,dpp,generated,ParticleGAN target,2.1219360680173063,4,1,5,0.59999999999999998,False,target
+sitagliptin,CHEMBL1422,dpp,generated,ParticleGAN target,2.1219360680173063,5,1,5,0.59999999999999998,False,target
+canagliflozin,CHEMBL2048484,sglt,generated,ParticleGAN target,0.076150941011360399,6,6,9,0,False,target
+dapagliflozin,CHEMBL429910,sglt,generated,ParticleGAN target,0.076150941011360399,7,6,9,0,False,target
+empagliflozin,CHEMBL2107830,sglt,generated,ParticleGAN target,0.076150941011360399,8,6,9,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,generated,ParticleGAN target,0.076150941011360399,9,6,9,0,False,target
+albiglutide,CHEMBL2107841,glp,generated,ParticleGAN target,0.00049053897177442688,10,10,15,0,False,target
+dulaglutide,CHEMBL2108027,glp,generated,ParticleGAN target,0.00049053897177442688,11,10,15,0,False,target
+exenatide,CHEMBL414357,glp,generated,ParticleGAN target,0.00049053897177442688,12,10,15,0,False,target
+liraglutide,CHEMBL4084119,glp,generated,ParticleGAN target,0.00049053897177442688,13,10,15,0,False,target
+lixisenatide,CHEMBL2108336,glp,generated,ParticleGAN target,0.00049053897177442688,14,10,15,0,False,target
+semaglutide,CHEMBL2108724,glp,generated,ParticleGAN target,0.00049053897177442688,15,10,15,0,False,target
+alogliptin,CHEMBL376359,dpp,direct,Measured target,2.0940066609706416,1,1,5,0.59999999999999998,True,target
+linagliptin,CHEMBL237500,dpp,direct,Measured target,2.0940066609706416,2,1,5,0.59999999999999998,True,target
+omarigliptin,CHEMBL2105762,dpp,direct,Measured target,2.0940066609706416,3,1,5,0.59999999999999998,True,target
+saxagliptin,CHEMBL385517,dpp,direct,Measured target,2.0940066609706416,4,1,5,0.59999999999999998,False,target
+sitagliptin,CHEMBL1422,dpp,direct,Measured target,2.0940066609706416,5,1,5,0.59999999999999998,False,target
+canagliflozin,CHEMBL2048484,sglt,direct,Measured target,0.070969408885378352,6,6,9,0,False,target
+dapagliflozin,CHEMBL429910,sglt,direct,Measured target,0.070969408885378352,7,6,9,0,False,target
+empagliflozin,CHEMBL2107830,sglt,direct,Measured target,0.070969408885378352,8,6,9,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,direct,Measured target,0.070969408885378352,9,6,9,0,False,target
+albiglutide,CHEMBL2107841,glp,direct,Measured target,0.00032422772641069631,10,10,15,0,False,target
+dulaglutide,CHEMBL2108027,glp,direct,Measured target,0.00032422772641069631,11,10,15,0,False,target
+exenatide,CHEMBL414357,glp,direct,Measured target,0.00032422772641069631,12,10,15,0,False,target
+liraglutide,CHEMBL4084119,glp,direct,Measured target,0.00032422772641069631,13,10,15,0,False,target
+lixisenatide,CHEMBL2108336,glp,direct,Measured target,0.00032422772641069631,14,10,15,0,False,target
+semaglutide,CHEMBL2108724,glp,direct,Measured target,0.00032422772641069631,15,10,15,0,False,target
+alogliptin,CHEMBL376359,dpp,projected,Compressed target,2.0916687354356869,1,1,5,0.59999999999999998,True,target
+linagliptin,CHEMBL237500,dpp,projected,Compressed target,2.0916687354356869,2,1,5,0.59999999999999998,True,target
+omarigliptin,CHEMBL2105762,dpp,projected,Compressed target,2.0916687354356869,3,1,5,0.59999999999999998,True,target
+saxagliptin,CHEMBL385517,dpp,projected,Compressed target,2.0916687354356869,4,1,5,0.59999999999999998,False,target
+sitagliptin,CHEMBL1422,dpp,projected,Compressed target,2.0916687354356869,5,1,5,0.59999999999999998,False,target
+canagliflozin,CHEMBL2048484,sglt,projected,Compressed target,0.071883012092780418,6,6,9,0,False,target
+dapagliflozin,CHEMBL429910,sglt,projected,Compressed target,0.071883012092780418,7,6,9,0,False,target
+empagliflozin,CHEMBL2107830,sglt,projected,Compressed target,0.071883012092780418,8,6,9,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,projected,Compressed target,0.071883012092780418,9,6,9,0,False,target
+albiglutide,CHEMBL2107841,glp,projected,Compressed target,0.00031881962139590253,10,10,15,0,False,target
+dulaglutide,CHEMBL2108027,glp,projected,Compressed target,0.00031881962139590253,11,10,15,0,False,target
+exenatide,CHEMBL414357,glp,projected,Compressed target,0.00031881962139590253,12,10,15,0,False,target
+liraglutide,CHEMBL4084119,glp,projected,Compressed target,0.00031881962139590253,13,10,15,0,False,target
+lixisenatide,CHEMBL2108336,glp,projected,Compressed target,0.00031881962139590253,14,10,15,0,False,target
+semaglutide,CHEMBL2108724,glp,projected,Compressed target,0.00031881962139590253,15,10,15,0,False,target
+canagliflozin,CHEMBL2048484,sglt,abundance,Reference target activity,0.053461235951600003,1,1,4,0.75,True,target
+dapagliflozin,CHEMBL429910,sglt,abundance,Reference target activity,0.053461235951600003,2,1,4,0.75,True,target
+empagliflozin,CHEMBL2107830,sglt,abundance,Reference target activity,0.053461235951600003,3,1,4,0.75,True,target
+sotagliflozin,CHEMBL3039507,sglt,abundance,Reference target activity,0.053461235951600003,4,1,4,0.75,False,target
+alogliptin,CHEMBL376359,dpp,abundance,Reference target activity,0.0036884065097700001,5,5,9,0,False,target
+linagliptin,CHEMBL237500,dpp,abundance,Reference target activity,0.0036884065097700001,6,5,9,0,False,target
+omarigliptin,CHEMBL2105762,dpp,abundance,Reference target activity,0.0036884065097700001,7,5,9,0,False,target
+saxagliptin,CHEMBL385517,dpp,abundance,Reference target activity,0.0036884065097700001,8,5,9,0,False,target
+sitagliptin,CHEMBL1422,dpp,abundance,Reference target activity,0.0036884065097700001,9,5,9,0,False,target
+albiglutide,CHEMBL2107841,glp,abundance,Reference target activity,0.00039981148536200002,10,10,15,0,False,target
+dulaglutide,CHEMBL2108027,glp,abundance,Reference target activity,0.00039981148536200002,11,10,15,0,False,target
+exenatide,CHEMBL414357,glp,abundance,Reference target activity,0.00039981148536200002,12,10,15,0,False,target
+liraglutide,CHEMBL4084119,glp,abundance,Reference target activity,0.00039981148536200002,13,10,15,0,False,target
+lixisenatide,CHEMBL2108336,glp,abundance,Reference target activity,0.00039981148536200002,14,10,15,0,False,target
+semaglutide,CHEMBL2108724,glp,abundance,Reference target activity,0.00039981148536200002,15,10,15,0,False,target
+albiglutide,CHEMBL2107841,glp,other,Other indications,17,1,1,6,0.5,True,target
+dulaglutide,CHEMBL2108027,glp,other,Other indications,17,2,1,6,0.5,True,target
+exenatide,CHEMBL414357,glp,other,Other indications,17,3,1,6,0.5,True,target
+liraglutide,CHEMBL4084119,glp,other,Other indications,17,4,1,6,0.5,False,target
+lixisenatide,CHEMBL2108336,glp,other,Other indications,17,5,1,6,0.5,False,target
+semaglutide,CHEMBL2108724,glp,other,Other indications,17,6,1,6,0.5,False,target
+alogliptin,CHEMBL376359,dpp,other,Other indications,16,7,7,11,0,False,target
+linagliptin,CHEMBL237500,dpp,other,Other indications,16,8,7,11,0,False,target
+omarigliptin,CHEMBL2105762,dpp,other,Other indications,16,9,7,11,0,False,target
+saxagliptin,CHEMBL385517,dpp,other,Other indications,16,10,7,11,0,False,target
+sitagliptin,CHEMBL1422,dpp,other,Other indications,16,11,7,11,0,False,target
+canagliflozin,CHEMBL2048484,sglt,other,Other indications,13,12,12,15,0,False,target
+dapagliflozin,CHEMBL429910,sglt,other,Other indications,13,13,12,15,0,False,target
+empagliflozin,CHEMBL2107830,sglt,other,Other indications,13,14,12,15,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,other,Other indications,13,15,12,15,0,False,target
+alogliptin,CHEMBL376359,dpp,popularity,Number of drugs,23,1,1,5,0.59999999999999998,True,target
+linagliptin,CHEMBL237500,dpp,popularity,Number of drugs,23,2,1,5,0.59999999999999998,True,target
+omarigliptin,CHEMBL2105762,dpp,popularity,Number of drugs,23,3,1,5,0.59999999999999998,True,target
+saxagliptin,CHEMBL385517,dpp,popularity,Number of drugs,23,4,1,5,0.59999999999999998,False,target
+sitagliptin,CHEMBL1422,dpp,popularity,Number of drugs,23,5,1,5,0.59999999999999998,False,target
+canagliflozin,CHEMBL2048484,sglt,popularity,Number of drugs,19,6,6,9,0,False,target
+dapagliflozin,CHEMBL429910,sglt,popularity,Number of drugs,19,7,6,9,0,False,target
+empagliflozin,CHEMBL2107830,sglt,popularity,Number of drugs,19,8,6,9,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,popularity,Number of drugs,19,9,6,9,0,False,target
+albiglutide,CHEMBL2107841,glp,popularity,Number of drugs,17,10,10,15,0,False,target
+dulaglutide,CHEMBL2108027,glp,popularity,Number of drugs,17,11,10,15,0,False,target
+exenatide,CHEMBL414357,glp,popularity,Number of drugs,17,12,10,15,0,False,target
+liraglutide,CHEMBL4084119,glp,popularity,Number of drugs,17,13,10,15,0,False,target
+lixisenatide,CHEMBL2108336,glp,popularity,Number of drugs,17,14,10,15,0,False,target
+semaglutide,CHEMBL2108724,glp,popularity,Number of drugs,17,15,10,15,0,False,target
+dapagliflozin,CHEMBL429910,sglt,enrolled,Study size,36518,1,1,1,1,True,target
+semaglutide,CHEMBL2108724,glp,enrolled,Study size,33971,2,2,2,1,True,target
+empagliflozin,CHEMBL2107830,sglt,enrolled,Study size,22849,3,3,3,1,True,target
+saxagliptin,CHEMBL385517,dpp,enrolled,Study size,18206,4,4,4,0,False,target
+exenatide,CHEMBL414357,glp,enrolled,Study size,14752,5,5,5,0,False,target
+sitagliptin,CHEMBL1422,dpp,enrolled,Study size,14671,6,6,6,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,enrolled,Study size,10584,7,7,7,0,False,target
+canagliflozin,CHEMBL2048484,sglt,enrolled,Study size,10214,8,8,8,0,False,target
+dulaglutide,CHEMBL2108027,glp,enrolled,Study size,9901,9,9,9,0,False,target
+albiglutide,CHEMBL2107841,glp,enrolled,Study size,9463,10,10,10,0,False,target
+liraglutide,CHEMBL4084119,glp,enrolled,Study size,9341,11,11,11,0,False,target
+linagliptin,CHEMBL237500,dpp,enrolled,Study size,6991,12,12,12,0,False,target
+lixisenatide,CHEMBL2108336,glp,enrolled,Study size,6068,13,13,13,0,False,target
+alogliptin,CHEMBL376359,dpp,enrolled,Study size,5380,14,14,14,0,False,target
+omarigliptin,CHEMBL2105762,dpp,enrolled,Study size,4202,15,15,15,0,False,target
+albiglutide,CHEMBL2107841,glp,alphabetical,Alphabetical,-1,1,1,1,1,True,target
+alogliptin,CHEMBL376359,dpp,alphabetical,Alphabetical,-2,2,2,2,1,True,target
+canagliflozin,CHEMBL2048484,sglt,alphabetical,Alphabetical,-3,3,3,3,1,True,target
+dapagliflozin,CHEMBL429910,sglt,alphabetical,Alphabetical,-4,4,4,4,0,False,target
+dulaglutide,CHEMBL2108027,glp,alphabetical,Alphabetical,-5,5,5,5,0,False,target
+empagliflozin,CHEMBL2107830,sglt,alphabetical,Alphabetical,-6,6,6,6,0,False,target
+exenatide,CHEMBL414357,glp,alphabetical,Alphabetical,-7,7,7,7,0,False,target
+linagliptin,CHEMBL237500,dpp,alphabetical,Alphabetical,-8,8,8,8,0,False,target
+liraglutide,CHEMBL4084119,glp,alphabetical,Alphabetical,-9,9,9,9,0,False,target
+lixisenatide,CHEMBL2108336,glp,alphabetical,Alphabetical,-10,10,10,10,0,False,target
+omarigliptin,CHEMBL2105762,dpp,alphabetical,Alphabetical,-11,11,11,11,0,False,target
+saxagliptin,CHEMBL385517,dpp,alphabetical,Alphabetical,-12,12,12,12,0,False,target
+semaglutide,CHEMBL2108724,glp,alphabetical,Alphabetical,-13,13,13,13,0,False,target
+sitagliptin,CHEMBL1422,dpp,alphabetical,Alphabetical,-14,14,14,14,0,False,target
+sotagliflozin,CHEMBL3039507,sglt,alphabetical,Alphabetical,-15,15,15,15,0,False,target
+alogliptin,CHEMBL376359,dpp,generated,ParticleGAN target,2.1219360680173063,1,1,5,0.59999999999999998,True,molecule
+linagliptin,CHEMBL237500,dpp,generated,ParticleGAN target,2.1219360680173063,2,1,5,0.59999999999999998,True,molecule
+omarigliptin,CHEMBL2105762,dpp,generated,ParticleGAN target,2.1219360680173063,3,1,5,0.59999999999999998,True,molecule
+saxagliptin,CHEMBL385517,dpp,generated,ParticleGAN target,2.1219360680173063,4,1,5,0.59999999999999998,False,molecule
+sitagliptin,CHEMBL1422,dpp,generated,ParticleGAN target,2.1219360680173063,5,1,5,0.59999999999999998,False,molecule
+canagliflozin,CHEMBL2048484,sglt,generated,ParticleGAN target,0.076150941011360399,6,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,generated,ParticleGAN target,0.076150941011360399,7,6,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,generated,ParticleGAN target,0.076150941011360399,8,6,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,generated,ParticleGAN target,0.076150941011360399,9,6,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,direct,Measured target,2.0940066609706416,1,1,5,0.59999999999999998,True,molecule
+linagliptin,CHEMBL237500,dpp,direct,Measured target,2.0940066609706416,2,1,5,0.59999999999999998,True,molecule
+omarigliptin,CHEMBL2105762,dpp,direct,Measured target,2.0940066609706416,3,1,5,0.59999999999999998,True,molecule
+saxagliptin,CHEMBL385517,dpp,direct,Measured target,2.0940066609706416,4,1,5,0.59999999999999998,False,molecule
+sitagliptin,CHEMBL1422,dpp,direct,Measured target,2.0940066609706416,5,1,5,0.59999999999999998,False,molecule
+canagliflozin,CHEMBL2048484,sglt,direct,Measured target,0.070969408885378352,6,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,direct,Measured target,0.070969408885378352,7,6,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,direct,Measured target,0.070969408885378352,8,6,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,direct,Measured target,0.070969408885378352,9,6,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,projected,Compressed target,2.0916687354356869,1,1,5,0.59999999999999998,True,molecule
+linagliptin,CHEMBL237500,dpp,projected,Compressed target,2.0916687354356869,2,1,5,0.59999999999999998,True,molecule
+omarigliptin,CHEMBL2105762,dpp,projected,Compressed target,2.0916687354356869,3,1,5,0.59999999999999998,True,molecule
+saxagliptin,CHEMBL385517,dpp,projected,Compressed target,2.0916687354356869,4,1,5,0.59999999999999998,False,molecule
+sitagliptin,CHEMBL1422,dpp,projected,Compressed target,2.0916687354356869,5,1,5,0.59999999999999998,False,molecule
+canagliflozin,CHEMBL2048484,sglt,projected,Compressed target,0.071883012092780418,6,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,projected,Compressed target,0.071883012092780418,7,6,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,projected,Compressed target,0.071883012092780418,8,6,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,projected,Compressed target,0.071883012092780418,9,6,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,abundance,Reference target activity,0.053461235951600003,1,1,4,0.75,True,molecule
+dapagliflozin,CHEMBL429910,sglt,abundance,Reference target activity,0.053461235951600003,2,1,4,0.75,True,molecule
+empagliflozin,CHEMBL2107830,sglt,abundance,Reference target activity,0.053461235951600003,3,1,4,0.75,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,abundance,Reference target activity,0.053461235951600003,4,1,4,0.75,False,molecule
+alogliptin,CHEMBL376359,dpp,abundance,Reference target activity,0.0036884065097700001,5,5,9,0,False,molecule
+linagliptin,CHEMBL237500,dpp,abundance,Reference target activity,0.0036884065097700001,6,5,9,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,abundance,Reference target activity,0.0036884065097700001,7,5,9,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,abundance,Reference target activity,0.0036884065097700001,8,5,9,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,abundance,Reference target activity,0.0036884065097700001,9,5,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,other,Other indications,16,1,1,5,0.59999999999999998,True,molecule
+linagliptin,CHEMBL237500,dpp,other,Other indications,16,2,1,5,0.59999999999999998,True,molecule
+omarigliptin,CHEMBL2105762,dpp,other,Other indications,16,3,1,5,0.59999999999999998,True,molecule
+saxagliptin,CHEMBL385517,dpp,other,Other indications,16,4,1,5,0.59999999999999998,False,molecule
+sitagliptin,CHEMBL1422,dpp,other,Other indications,16,5,1,5,0.59999999999999998,False,molecule
+canagliflozin,CHEMBL2048484,sglt,other,Other indications,13,6,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,other,Other indications,13,7,6,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,other,Other indications,13,8,6,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,other,Other indications,13,9,6,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,popularity,Number of drugs,23,1,1,5,0.59999999999999998,True,molecule
+linagliptin,CHEMBL237500,dpp,popularity,Number of drugs,23,2,1,5,0.59999999999999998,True,molecule
+omarigliptin,CHEMBL2105762,dpp,popularity,Number of drugs,23,3,1,5,0.59999999999999998,True,molecule
+saxagliptin,CHEMBL385517,dpp,popularity,Number of drugs,23,4,1,5,0.59999999999999998,False,molecule
+sitagliptin,CHEMBL1422,dpp,popularity,Number of drugs,23,5,1,5,0.59999999999999998,False,molecule
+canagliflozin,CHEMBL2048484,sglt,popularity,Number of drugs,19,6,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,popularity,Number of drugs,19,7,6,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,popularity,Number of drugs,19,8,6,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,popularity,Number of drugs,19,9,6,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,enrolled,Study size,36518,1,1,1,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,enrolled,Study size,22849,2,2,2,1,True,molecule
+saxagliptin,CHEMBL385517,dpp,enrolled,Study size,18206,3,3,3,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,enrolled,Study size,14671,4,4,4,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,enrolled,Study size,10584,5,5,5,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,enrolled,Study size,10214,6,6,6,0,False,molecule
+linagliptin,CHEMBL237500,dpp,enrolled,Study size,6991,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,enrolled,Study size,5380,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,enrolled,Study size,4202,9,9,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,alphabetical,Alphabetical,-2,1,1,1,1,True,molecule
+canagliflozin,CHEMBL2048484,sglt,alphabetical,Alphabetical,-3,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,alphabetical,Alphabetical,-4,3,3,3,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,alphabetical,Alphabetical,-6,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,alphabetical,Alphabetical,-8,5,5,5,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,alphabetical,Alphabetical,-11,6,6,6,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,alphabetical,Alphabetical,-12,7,7,7,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,alphabetical,Alphabetical,-14,8,8,8,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,alphabetical,Alphabetical,-15,9,9,9,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,balanced_generated,ParticleGAN · Both signs,0.073400342024170853,1,1,1,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,balanced_generated,ParticleGAN · Both signs,0.069347913668583588,2,2,2,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,balanced_generated,ParticleGAN · Both signs,0.060994486033454864,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,balanced_generated,ParticleGAN · Both signs,0.056131757633688988,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,balanced_generated,ParticleGAN · Both signs,0.053583285933318292,5,5,5,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,balanced_generated,ParticleGAN · Both signs,0.044207148023437955,6,6,6,0,False,molecule
+alogliptin,CHEMBL376359,dpp,balanced_generated,ParticleGAN · Both signs,0.036093319029814566,7,7,7,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,balanced_generated,ParticleGAN · Both signs,0.032337812554456814,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,balanced_generated,ParticleGAN · Both signs,0.013405575954817577,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,balanced_direct,Measured · Both signs,0.082185244987909772,1,1,1,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,balanced_direct,Measured · Both signs,0.075021686547797561,2,2,2,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,balanced_direct,Measured · Both signs,0.072939094190098946,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,balanced_direct,Measured · Both signs,0.061930097069073986,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,balanced_direct,Measured · Both signs,0.059897339818726816,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,balanced_direct,Measured · Both signs,0.056062243145230721,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,balanced_direct,Measured · Both signs,0.05430657173098806,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,balanced_direct,Measured · Both signs,0.038629047307641474,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,balanced_direct,Measured · Both signs,0.030957959348376137,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,balanced_projected,Compressed · Both signs,0.10323043745595588,1,1,1,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,balanced_projected,Compressed · Both signs,0.088746412823241708,2,2,2,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,balanced_projected,Compressed · Both signs,0.085489004034938837,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,balanced_projected,Compressed · Both signs,0.081130346497816502,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,balanced_projected,Compressed · Both signs,0.056417018202128535,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,balanced_projected,Compressed · Both signs,0.056234900241521397,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,balanced_projected,Compressed · Both signs,0.052881882661343686,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,balanced_projected,Compressed · Both signs,0.036538934978700074,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,balanced_projected,Compressed · Both signs,0.027986280775606057,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,positive_generated,ParticleGAN · Positive only,0.025774818279911679,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,positive_generated,ParticleGAN · Positive only,0.017771649080299105,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,positive_generated,ParticleGAN · Positive only,0.011323926928477784,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,positive_generated,ParticleGAN · Positive only,0.010073028480973828,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,positive_generated,ParticleGAN · Positive only,0.0090791863333960811,5,5,5,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,positive_generated,ParticleGAN · Positive only,0.0074192777519779193,6,6,6,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,positive_generated,ParticleGAN · Positive only,0.00086571411350301684,7,7,7,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,positive_generated,ParticleGAN · Positive only,-0.0043689047333483524,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,positive_generated,ParticleGAN · Positive only,-0.008845702096298572,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,positive_direct,Measured · Positive only,0.026997346602892498,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,positive_direct,Measured · Positive only,0.024004234085184869,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,positive_direct,Measured · Positive only,0.011862376273523177,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,positive_direct,Measured · Positive only,0.0081167281571194096,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,positive_direct,Measured · Positive only,0.0078900751102161208,5,5,5,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,positive_direct,Measured · Positive only,0.0077110576832810241,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,positive_direct,Measured · Positive only,-0.0021201774395387374,7,7,7,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,positive_direct,Measured · Positive only,-0.0044695890696411205,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,positive_direct,Measured · Positive only,-0.0084381147104485073,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,positive_projected,Compressed · Positive only,0.030529184886410238,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,positive_projected,Compressed · Positive only,0.026286613063264328,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,positive_projected,Compressed · Positive only,0.016555894695968448,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,positive_projected,Compressed · Positive only,0.0066310607142880127,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,positive_projected,Compressed · Positive only,0.0050470026537694293,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,positive_projected,Compressed · Positive only,0.0036437580320981353,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,positive_projected,Compressed · Positive only,-0.0052434672971604689,7,7,7,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,positive_projected,Compressed · Positive only,-0.013234636632252871,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,positive_projected,Compressed · Positive only,-0.017381193163954381,9,9,9,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,negative_generated,ParticleGAN · Negative only,0.097811298404768682,1,1,1,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,negative_generated,ParticleGAN · Negative only,0.088901125832976033,2,2,2,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,negative_generated,ParticleGAN · Negative only,0.064421745792980711,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,negative_generated,ParticleGAN · Negative only,0.057813993877125026,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,negative_generated,ParticleGAN · Negative only,0.053748699368318109,5,5,5,0,False,molecule
+alogliptin,CHEMBL376359,dpp,negative_generated,ParticleGAN · Negative only,0.04877441752449501,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,negative_generated,ParticleGAN · Negative only,0.046073989471687254,7,7,7,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,negative_generated,ParticleGAN · Negative only,0.037190987185334132,8,8,8,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,negative_generated,ParticleGAN · Negative only,0.036715060500877465,9,9,9,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,negative_direct,Measured · Negative only,0.12679580622674777,1,1,1,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,negative_direct,Measured · Negative only,0.1170462321849854,2,2,2,1,True,molecule
+omarigliptin,CHEMBL2105762,dpp,negative_direct,Measured · Negative only,0.084776158119249406,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,negative_direct,Measured · Negative only,0.081238396949637137,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,negative_direct,Measured · Negative only,0.078481213980657549,5,5,5,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,negative_direct,Measured · Negative only,0.066682542759882432,6,6,6,0,False,molecule
+linagliptin,CHEMBL237500,dpp,negative_direct,Measured · Negative only,0.060675650809445841,7,7,7,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,negative_direct,Measured · Negative only,0.05223696187314017,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,negative_direct,Measured · Negative only,0.051281218499418767,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,negative_projected,Compressed · Negative only,0.11977615094596344,1,1,1,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,negative_projected,Compressed · Negative only,0.1133141040048703,2,2,2,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,negative_projected,Compressed · Negative only,0.094011152224099323,3,3,3,1,True,molecule
+saxagliptin,CHEMBL385517,dpp,negative_projected,Compressed · Negative only,0.090792067070088855,4,4,4,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,negative_projected,Compressed · Negative only,0.083617012546206709,5,5,5,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,negative_projected,Compressed · Negative only,0.077726812975857665,6,6,6,0,False,molecule
+alogliptin,CHEMBL376359,dpp,negative_projected,Compressed · Negative only,0.053640400461834721,7,7,7,0,False,molecule
+linagliptin,CHEMBL237500,dpp,negative_projected,Compressed · Negative only,0.050984891171882048,8,8,8,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,negative_projected,Compressed · Negative only,0.044131286714193335,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,odd_generated,ParticleGAN · Odd points,0.086429151544067537,1,1,1,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,odd_generated,ParticleGAN · Odd points,0.075342681315616514,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,odd_generated,ParticleGAN · Odd points,0.064168970418714069,3,3,3,1,True,molecule
+linagliptin,CHEMBL237500,dpp,odd_generated,ParticleGAN · Odd points,0.049759040163099032,4,4,4,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,odd_generated,ParticleGAN · Odd points,0.049019954424910299,5,5,5,0,False,molecule
+alogliptin,CHEMBL376359,dpp,odd_generated,ParticleGAN · Odd points,0.041088238784300166,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,odd_generated,ParticleGAN · Odd points,0.040995053494832935,7,7,7,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,odd_generated,ParticleGAN · Odd points,0.036658206972277327,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,odd_generated,ParticleGAN · Odd points,0.011977777488530876,9,9,9,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,odd_direct,Measured · Odd points,0.084709884118251991,1,1,1,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,odd_direct,Measured · Odd points,0.0760674028003481,2,2,2,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,odd_direct,Measured · Odd points,0.075119050644685118,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,odd_direct,Measured · Odd points,0.060485656455856733,4,4,4,0,False,molecule
+linagliptin,CHEMBL237500,dpp,odd_direct,Measured · Odd points,0.054684596706996484,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,odd_direct,Measured · Odd points,0.054463351233794394,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,odd_direct,Measured · Odd points,0.051432570389602819,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,odd_direct,Measured · Odd points,0.040215534418659465,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,odd_direct,Measured · Odd points,0.030385224533400153,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,odd_projected,Compressed · Odd points,0.097049194326274485,1,1,1,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,odd_projected,Compressed · Odd points,0.088393337816324941,2,2,2,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,odd_projected,Compressed · Odd points,0.082939301420458883,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,odd_projected,Compressed · Odd points,0.07818245146624718,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,odd_projected,Compressed · Odd points,0.062129428725959279,5,5,5,0,False,molecule
+linagliptin,CHEMBL237500,dpp,odd_projected,Compressed · Odd points,0.053022367240284876,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,odd_projected,Compressed · Odd points,0.040247074126756925,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,odd_projected,Compressed · Odd points,0.034101959731161646,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,odd_projected,Compressed · Odd points,0.030279172631066237,9,9,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,even_generated,ParticleGAN · Even points,0.072529349864731738,1,1,1,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,even_generated,ParticleGAN · Even points,0.067659637478944837,2,2,2,1,True,molecule
+linagliptin,CHEMBL237500,dpp,even_generated,ParticleGAN · Even points,0.056327521054834892,3,3,3,1,True,molecule
+canagliflozin,CHEMBL2048484,sglt,even_generated,ParticleGAN · Even points,0.046126640262816092,4,4,4,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,even_generated,ParticleGAN · Even points,0.045521666077675389,5,5,5,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,even_generated,ParticleGAN · Even points,0.043504022330447138,6,6,6,0,False,molecule
+alogliptin,CHEMBL376359,dpp,even_generated,ParticleGAN · Even points,0.030047463956308459,7,7,7,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,even_generated,ParticleGAN · Even points,0.026565659720329614,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,even_generated,ParticleGAN · Even points,0.014751848772156633,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,even_direct,Measured · Even points,0.087068296786885657,1,1,1,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,even_direct,Measured · Even points,0.068056186131365118,2,2,2,1,True,molecule
+linagliptin,CHEMBL237500,dpp,even_direct,Measured · Even points,0.063381818289130434,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,even_direct,Measured · Even points,0.062768487401540937,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,even_direct,Measured · Even points,0.05674788119229076,5,5,5,0,False,molecule
+dapagliflozin,CHEMBL429910,sglt,even_direct,Measured · Even points,0.055178668391945275,6,6,6,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,even_direct,Measured · Even points,0.054132181974810636,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,even_direct,Measured · Even points,0.036606125961336174,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,even_direct,Measured · Even points,0.031293083916711352,9,9,9,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,even_projected,Compressed · Even points,0.10201521906710535,1,1,1,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,even_projected,Compressed · Even points,0.093887912432700588,2,2,2,1,True,molecule
+sitagliptin,CHEMBL1422,dpp,even_projected,Compressed · Even points,0.08251873557633771,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,even_projected,Compressed · Even points,0.065747510714590729,4,4,4,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,even_projected,Compressed · Even points,0.0593342629479418,5,5,5,0,False,molecule
+linagliptin,CHEMBL237500,dpp,even_projected,Compressed · Even points,0.057690520949491522,6,6,6,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,even_projected,Compressed · Even points,0.041875868816927939,7,7,7,0,False,molecule
+alogliptin,CHEMBL376359,dpp,even_projected,Compressed · Even points,0.03816738435688688,8,8,8,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,even_projected,Compressed · Even points,0.025284635051413634,9,9,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,adjusted_generated,ParticleGAN · Subtract reference,0.02114676552690542,1,1,1,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,adjusted_generated,ParticleGAN · Subtract reference,0.019103856106128293,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,adjusted_generated,ParticleGAN · Subtract reference,5.7971565102023773e-05,3,3,3,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,adjusted_generated,ParticleGAN · Subtract reference,-0.013011190816710235,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,adjusted_generated,ParticleGAN · Subtract reference,-0.014675030006414871,5,5,5,0,False,molecule
+linagliptin,CHEMBL237500,dpp,adjusted_generated,ParticleGAN · Subtract reference,-0.021437005433382027,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,adjusted_generated,ParticleGAN · Subtract reference,-0.037904972316823528,7,7,7,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,adjusted_generated,ParticleGAN · Subtract reference,-0.038076343668595219,8,8,8,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,adjusted_generated,ParticleGAN · Subtract reference,-0.044370962938123648,9,9,9,0,False,molecule
+alogliptin,CHEMBL376359,dpp,adjusted_direct,Measured · Subtract reference,0.021679269428431951,1,1,1,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,adjusted_direct,Measured · Subtract reference,0.0093528199828838022,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,adjusted_direct,Measured · Subtract reference,0.0056251222190429658,3,3,3,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,adjusted_direct,Measured · Subtract reference,-0.015836418871853514,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,adjusted_direct,Measured · Subtract reference,-0.028654021755715808,5,5,5,0,False,molecule
+linagliptin,CHEMBL237500,dpp,adjusted_direct,Measured · Subtract reference,-0.02883866818096972,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,adjusted_direct,Measured · Subtract reference,-0.030657086095780269,7,7,7,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,adjusted_direct,Measured · Subtract reference,-0.039943878429962443,8,8,8,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,adjusted_direct,Measured · Subtract reference,-0.043321759049891079,9,9,9,0,False,molecule
+sotagliflozin,CHEMBL3039507,sglt,adjusted_projected,Compressed · Subtract reference,0.039031689679399156,1,1,1,1,True,molecule
+alogliptin,CHEMBL376359,dpp,adjusted_projected,Compressed · Subtract reference,0.01513667965919561,2,2,2,1,True,molecule
+empagliflozin,CHEMBL2107830,sglt,adjusted_projected,Compressed · Subtract reference,0.014960889842196829,3,3,3,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,adjusted_projected,Compressed · Subtract reference,0.0052318327132124384,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,adjusted_projected,Compressed · Subtract reference,-0.027833125082845515,5,5,5,0,False,molecule
+linagliptin,CHEMBL237500,dpp,adjusted_projected,Compressed · Subtract reference,-0.031094169286785631,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,adjusted_projected,Compressed · Subtract reference,-0.038049188848311266,7,7,7,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,adjusted_projected,Compressed · Subtract reference,-0.052574625686651659,8,8,8,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,adjusted_projected,Compressed · Subtract reference,-0.053165855965869237,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,uncached_generated,ParticleGAN · First gene replay,0.025738753631134537,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,uncached_generated,ParticleGAN · First gene replay,0.017574445193347395,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,uncached_generated,ParticleGAN · First gene replay,0.011279698475197272,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,uncached_generated,ParticleGAN · First gene replay,0.0099891374370230761,4,4,4,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,uncached_generated,ParticleGAN · First gene replay,0.007733484400714411,5,5,5,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,uncached_generated,ParticleGAN · First gene replay,0.0072467571615534038,6,6,6,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,uncached_generated,ParticleGAN · First gene replay,0.0010609787154166838,7,7,7,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,uncached_generated,ParticleGAN · First gene replay,-0.0044868682672520137,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,uncached_generated,ParticleGAN · First gene replay,-0.0091468659089538554,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,uncached_direct,Measured · First gene replay,0.026947509761802289,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,uncached_direct,Measured · First gene replay,0.023789957580207997,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,uncached_direct,Measured · First gene replay,0.011747481319242119,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,uncached_direct,Measured · First gene replay,0.0079332635544483651,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,uncached_direct,Measured · First gene replay,0.0075908507891876377,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,uncached_direct,Measured · First gene replay,0.0066395899534612106,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,uncached_direct,Measured · First gene replay,-0.0022810774533065163,7,7,7,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,uncached_direct,Measured · First gene replay,-0.0042052200749670837,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,uncached_direct,Measured · First gene replay,-0.0086399323003364583,9,9,9,0,False,molecule
+canagliflozin,CHEMBL2048484,sglt,uncached_projected,Compressed · First gene replay,0.03060975517577114,1,1,1,1,True,molecule
+linagliptin,CHEMBL237500,dpp,uncached_projected,Compressed · First gene replay,0.026041457730077995,2,2,2,1,True,molecule
+dapagliflozin,CHEMBL429910,sglt,uncached_projected,Compressed · First gene replay,0.01661213116812818,3,3,3,1,True,molecule
+sotagliflozin,CHEMBL3039507,sglt,uncached_projected,Compressed · First gene replay,0.0067532384338274331,4,4,4,0,False,molecule
+sitagliptin,CHEMBL1422,dpp,uncached_projected,Compressed · First gene replay,0.0050103000037459381,5,5,5,0,False,molecule
+saxagliptin,CHEMBL385517,dpp,uncached_projected,Compressed · First gene replay,0.0023400925821093388,6,6,6,0,False,molecule
+omarigliptin,CHEMBL2105762,dpp,uncached_projected,Compressed · First gene replay,-0.005397015481397139,7,7,7,0,False,molecule
+empagliflozin,CHEMBL2107830,sglt,uncached_projected,Compressed · First gene replay,-0.012794468373162216,8,8,8,0,False,molecule
+alogliptin,CHEMBL376359,dpp,uncached_projected,Compressed · First gene replay,-0.017385787881400747,9,9,9,0,False,molecule
