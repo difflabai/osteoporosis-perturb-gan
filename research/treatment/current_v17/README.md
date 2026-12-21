@@ -2,6 +2,8 @@
 
 **Both times, we missed teriparatide.** The model picked the drug with the higher rate of new spine fractures in both trials. The tests shared two targets and both used cells that break down bone. [Compare the trials and harms](COMPARATORS.md)
 
+Changing to cells that form bone switched both picks to teriparatide. We knew the outcomes and a simple average did the same. The new model also failed to recognize drug responses consistently in human biopsies. [See what changed](FORMATION.md)
+
 ## Did more measurements give us a bone treatment lead?
 
 **No. We found enough repeat measurements for 161 drugs, up from 120.** Only pralatrexate consistently changed gene activity at two plausible concentrations. Other tests showed much less cell growth. We wouldn’t move it forward. [See every comparison](PLATES.md)

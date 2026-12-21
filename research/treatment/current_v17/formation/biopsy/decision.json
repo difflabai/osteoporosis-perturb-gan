@@ -1,0 +1,33 @@
+{
+  "archive": {
+    "biopsy/datasets_geo.py": "878fc241a8bcbb0a6056f87c16f13b968a94ba17bc3feb1462051d43f6561aae",
+    "biopsy/sources.csv": "ec83c0f6789a38be4feb47b37c1116fc454799362003b12258f43dc8f7a5df7e",
+    "current_v17/FORMATION_HUMAN_PLAN.md": "5d933b4a043966402d2498be10cc9e90e6cd5400c1b291fb0e6418b200c83747",
+    "current_v17/formation/biopsy/individual.csv": "9ec307763df6ac90af8802d9eb499ee4753d09d607f304b20736d1b63765f3b3",
+    "current_v17/formation/biopsy/metrics.csv": "38772e056607918b8d871c4dc59ca2f5530251901df0e37f2a1af5cfe329f1ef",
+    "current_v17/formation/biopsy/paired.csv": "aef30b457c8e94b654a46f6600e268c75d30bf2d2b1a9fe5785d3a16a3140e26",
+    "current_v17/formation/biopsy/symbols.csv": "4beea5aca3f1e9ff78a25ed98429c9bf0e6d83ffd4dc24198d9c88894d350897",
+    "current_v17/formation/lock.json": "d4b5cf94a2f0243e5c0deb65475fe76c361f1dc4c692bc6c4f3fae475ac6e2bf",
+    "current_v17/formation_human.py": "d17d42282ce5b53042a0edca9f25ab9a52a4e00194184eb48e289e81c078d142",
+    "tissue_check/extract_study.py": "c0d960b2a7ffaa3ce2d70dae6789f12c6c8a902d5ee07805f5b96b9664a1b21c"
+  },
+  "checks": {
+    "centrifuged": {
+      "direction": true,
+      "meets_primary_rule": false,
+      "robust": false
+    },
+    "enriched": {
+      "direction": false,
+      "meets_primary_rule": false,
+      "robust": false
+    },
+    "estradiol": {
+      "direction": false,
+      "meets_primary_rule": false,
+      "robust": false
+    }
+  },
+  "plan": "373381c9159488574e6b211401549d85952e11d9",
+  "replace_markers": false
+}

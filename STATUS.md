@@ -2,6 +2,8 @@
 
 **Existing medicines · 21 December 2026**
 
+**21 December 2026** · **Changing cells switched both fracture picks.** When we used cells that build bone, ParticleGAN and a simple average both picked teriparatide. We knew the results. A six-gene score picked up the denosumab difference in 209 of 225 biopsy pairs (30 women), against 207 for direct weights. The estradiol result was inconclusive and the score failed a further test in another disease. Keep it out of drug selection. [See every test](research/treatment/current_v17/FORMATION.md)
+
 **21 December 2026** · **Both times, we missed teriparatide.** The model picked the drug with the higher rate of new spine fractures in both trials. The tests shared two targets and both used cells that break down bone. [Additional trials](research/treatment/current_v17/COMPARATORS.md)
 
 **No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.

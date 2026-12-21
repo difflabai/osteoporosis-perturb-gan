@@ -32,7 +32,7 @@ We kept 12 of 14 records. None had been scored in the earlier daily outcome rank
 * **Order of treatment.** In [ARCH](https://clinicaltrials.gov/study/NCT01631214?tab=results), both groups eventually took alendronate. The registry reports 4.1% with a new vertebral fracture at two years after starting with romosozumab versus 8.0% after starting with alendronate. It carried forward prior scans. The [publication](https://pubmed.ncbi.nlm.nih.gov/28892457/) used a different method for missing data. Consider [cardiovascular risk](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7) separately from fracture benefit.
 * **Dose and formulation.** The three dosing studies and four denosumab product comparisons cannot distinguish the ingredients by design. Missing tests are common. Check [severe hypocalcemia in advanced kidney disease](https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease) for denosumab products.
 
-**What would change our approach?** Check the two targets in a study of bone-forming cells, then see whether that signal holds up in different people. The two trials here motivated that check and cannot validate a revised model.
+**We ran the follow-up.** Using cells that form bone changed both picks to teriparatide. Averaging both cell types gave the original misses. We knew the trial outcomes, and measured profiles made the same choices. [What held up in other people?](FORMATION.md)
 
 ## How to read the comparison
 
