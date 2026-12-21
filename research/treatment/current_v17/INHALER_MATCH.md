@@ -2,6 +2,8 @@
 
 **It did not give us a more reliable bone warning.** The measured and compressed profiles picked the same drug. Which structure we entered made a bigger difference than changing the model.
 
+**Writing the same amount two ways changed our warning.** We would drop the drug-specific flag. The hip scan result still warrants a closer look at longer follow-up. [See both entries side by side](INHALER_PLASMA.md)
+
 [Back to our result](INHALER_BONE.md) · [Compare clinical trials](INHALER_TRIALS.md)
 
 ## Where did the ranking come from?
