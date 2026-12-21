@@ -47,7 +47,7 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p>The same two drug targets decided both picks. <strong>ParticleGAN 0.19.0</strong> learned from cells that break down bone. Teriparatide acts on cells that build bone. Using the original measurements gave the same wrong answers. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
+      <p><strong>ParticleGAN 0.19.0</strong> learned from cells that break down bone. We repeated the test with cells that build bone. <strong>Both picks changed to teriparatide.</strong> A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
 
     </div>
   </div>
@@ -55,12 +55,12 @@
 <section class="wrap priority" id="trial-question">
   <div>
     <p class="eyebrow">What we’d check next</p>
-    <h2>Could data from bone-forming cells fix the miss?</h2>
+    <h2>Can the model recognize a real drug response?</h2>
   </div>
   <div>
-    <p>We’d check whether the signal for teriparatide appears in other people’s bone-forming cells. Trial benefits have to be weighed against harms. In the two-year trial, <strong>138 of 683</strong> people on teriparatide had a serious event versus <strong>117 of 683</strong> on risedronate. Those counts alone can’t tell us the cause.</p>
+    <p>Only sometimes. In 30 women, a score using six genes picked up the expected difference between denosumab and placebo in <strong>93% of comparisons</strong>. A simple score got <strong>92%</strong>. The six genes gave no clear answer in a separate study of estradiol. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/FORMATION.md">See both tests</a></p>
 
-    <p>Google’s <strong>CellGemma</strong> could score both drugs in only one other direct comparison. That trial had no clear winner. In our earlier four-drug search we missed <strong>zoledronic acid</strong> and picked <strong>odanacatib</strong>, which raised stroke risk. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Why vitamin K1 needs more evidence</a></p>
+    <p>We’d test whether the model can flag medicines that interfere with bone formation. Harms matter too. One of our earlier picks, <strong>odanacatib</strong>, raised stroke risk. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Why vitamin K1 needs more evidence</a></p>
 
   </div>
 </section>
@@ -129,7 +129,7 @@
   <h2>Did training with ParticleGAN help?</h2>
   <p>After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
 
-  <div class="question"><p><strong>Both lists missed teriparatide twice.</strong> Measuring RNA at the same targets kept the same choices. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Which drugs could we compare?</a></p>
+  <div class="question"><p><strong>The type of cell changed both picks.</strong> ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Which drugs could we compare?</a></p>
 </div>
   <details class="evidence">
     <summary>Compare model results</summary>

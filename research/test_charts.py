@@ -13,7 +13,7 @@ import decision
 import explorer
 import figures
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, comparators_chart, everyday_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -420,6 +420,16 @@ class MedicineTests(unittest.TestCase):
                     self.assertEqual((self.summary["study"], r["name"]), ("copd", "ranitidine"))
             elif r["audit"]["previous"] == decision.MISS:
                 self.assertEqual(decision.outcome(r)[0], decision.MISS)
+
+    def test_formation_pairs(self):
+        image = formation_chart.render()
+        self.assertEqual((ROOT / "docs/formation.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).attrib["role"], "img")
+        rows = formation_chart.rows()
+        self.assertEqual([round(x * a * b) for _, _, _, x, lo, hi, a, b in rows],
+                         [118, 207, 209, 191, 233, 229])
+        self.assertEqual([a + b for *_, a, b in rows], [30] * 3 + [39] * 3)
+        self.assertIn("current_v17/FORMATION.md", (ROOT / "docs/index.html").read_text())
 
     def test_verdict_before_other_tests(self):
         title = "We missed the better drug in both fracture trials."
