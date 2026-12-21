@@ -59,6 +59,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **Our original scoring rule could never pick cortisone acetate.** It was the only one of seven familiar compounds to pass the later checks. At least five competitors would always rank higher. Its fracture warning still rules it out as a lead here. [What our search could reach](research/treatment/current_v17/ATTAINABLE.md)
 
+**All five picks failed the comparison test.** ParticleGAN missed the only complete pass in 12 candidates. All 12 changed the bone signal, but only one left both the comparison signal and cell health checks clear. [See where the five fell short](research/treatment/current_v17/PRIOR_USE.md)
+
 [Did feedback help?](research/treatment/current_v17/ITERATION.md) · [What happened in a second lab?](research/treatment/current_v17/SPIN.md) · [More model tests](research/treatment/current_v17/README.md) · [Earlier results](HISTORY.md)
 
 <details>
