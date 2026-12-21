@@ -1,0 +1,37 @@
+{
+  "files": {
+    "current_v17/PRIOR_IDENTITY.md": "47d9e54d424f59bf409cc079c39f91bd80213e3369dd3d374b11f45038aa14a0",
+    "current_v17/PRIOR_USE_PLAN.md": "bfd701055a59edff7ff1c63f7acb782b749c3a79094484e6c71480b766b17a69",
+    "current_v17/prior_use.py": "304f0481ed9e24f6efd03abb216ca8ca9a2d3b49f5af531bb4c2f43e3caeaa00",
+    "current_v17/prior_use/all_matches.csv": "1d0b96bd4e752668d7802027601cee04f3a24a7a1aa948232c3e74c4d9f327fd",
+    "current_v17/prior_use/candidates.csv": "1094e2cf33b3484663c76f7c6ec4bcee31ed7af71d78a1b509ab05e2bd5ca732",
+    "current_v17/prior_use/chembl.csv": "9af4ded300cab897ab648f06d8f70ff689b2b394c411023ef779c7bf036097d5",
+    "current_v17/prior_use/holdout.csv": "74786e0443f405cc7444f438c0430069dbaad10829a94f563e8caf65886391fe",
+    "current_v17/prior_use/identity.csv": "47e3f415c3598b973767e3617a37e968f57c2e4339b769a20b822db83258de45",
+    "current_v17/prior_use/listing.csv": "b51cb768aa3c849f3d17d4d11bc5e73e114a4ae4e6c5fe1af9d05a5386f0f95f",
+    "current_v17/prior_use/structures.csv": "f5f3d4dbda39c79a98135bed9d68a5c32045be50e50dfb81aa0f5c3f7fdfdd4a",
+    "current_v17/recheck/keys.csv.gz": "a888e921afc321dcf20d77a1bccff51462e93d14739029c73edbafcaab9850aa",
+    "current_v17/recheck/materials.csv.gz": "e0626ad58b5760eb6484264a68d74a99e7556e69d0fd79e6e089da524fdaf346",
+    "current_v17/recheck/materials.json": "b3f5572940460cfc928bd16985605aabde5155620b6b707da2057c94f3f9619f",
+    "repurpose/market.py": "f0a55952688920e8ecfa6f10fb06e6f6afe22955211a103875a9000b67366ee7"
+  },
+  "products": {
+    "ca.zip": "505409bc9b8addebc5f4d8fb68bdc2c11dfd22fcddafcd469a0fa2c0d646bbaf",
+    "us.zip": "8c29dc2fb576b08f17412981159757736c46dcd72f96463d6bf0614d0f0ee922"
+  },
+  "source": {
+    "EMA_Approved.csv": "58e32326c89fa4f1901e51303c92fa77c685e82bf3bb79b05fee87ef155d0de8",
+    "FDA_Approved.csv": "e645cf89a6f2f01317b9a42354ba761c13b21908c0212444f6aead0791a88186",
+    "PMDA_Approved.csv": "b88d9bb693e015a31dd838bcb7ec6033cb472216adc3946da2891d90236e1e9b",
+    "structure.pgdump": "5afea88f6a1916f250c28c10ab988e7464ca6fd5ccf2c42f080600473de732dc",
+    "structures.molV3.sdf.gz": "52fa2938e266a99bfe1c843aa32f0c90c458a05a858d4705ec08c8fb8f90aa13",
+    "structures.smiles.tsv": "5b81423a2ec1e2766e9666ec4a172d5a5b47045ea2cc032d1ba06085956bc1fc"
+  },
+  "structures": {
+    "empty": 0,
+    "processed": 4310,
+    "records": 4310,
+    "unreadable": 0
+  },
+  "version": "2025.09.6"
+}
