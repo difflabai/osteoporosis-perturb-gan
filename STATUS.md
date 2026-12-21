@@ -1,6 +1,8 @@
 # Osteoporosis research status
 
-**Existing medicines · 20 December 2026**
+**Existing medicines · 21 December 2026**
+
+**21 December 2026** · **Both times, we missed teriparatide.** The model picked the drug with the higher rate of new spine fractures in both trials. The tests shared two targets and both used cells that break down bone. [Additional trials](research/treatment/current_v17/COMPARATORS.md)
 
 **No clear treatment lead.** Of 329 medicines, 160 fell short and 168 still lack data. [Azacitidine](research/treatment/growth_panels/README.md) depended on the study. Other growth tests raised concerns.
 

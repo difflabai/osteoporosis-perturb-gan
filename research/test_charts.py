@@ -13,7 +13,7 @@ import decision
 import explorer
 import figures
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, everyday_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -121,7 +121,7 @@ class ReportTests(unittest.TestCase):
         study = (ROOT / "RESEARCH.md").read_text()
         treatments = (ROOT / "research/treatment/README.md").read_text()
         site = (ROOT / "docs/index.html").read_text()
-        names = ("second-gene.svg", "decision.svg", "search.svg", "methods.svg", "order.svg")
+        names = ("comparators.svg", "decision.svg", "search.svg", "methods.svg", "order.svg")
         for name in names:
             self.assertEqual(site.count(f'src="{name}"'), 1)
             for doc in (root, study):
@@ -422,22 +422,31 @@ class MedicineTests(unittest.TestCase):
                 self.assertEqual(decision.outcome(r)[0], decision.MISS)
 
     def test_verdict_before_other_tests(self):
-        title = "No. We missed a drug that prevented fractures."
+        title = "We missed the better drug in both fracture trials."
         site = (ROOT / "docs/index.html").read_text()
         self.assertIn(f"<h1>{title}</h1>", site)
-        self.assertLess(site.index(title), site.index('src="second-gene.svg"'))
-        self.assertLess(site.index('src="second-gene.svg"'), site.index('id="trial-question"'))
+        self.assertLess(site.index(title), site.index('src="comparators.svg"'))
+        self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
+        self.assertIn("research.css?v=patient-21", site)
+        for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
+            self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())
         self.assertEqual((ROOT / "docs/second-gene.svg").read_text(), second_gene_chart.render())
         self.assertIn("current_v17/SECOND_GENE.md", site)
+        self.assertIn("current_v17/COMPARATORS.md", site)
+        self.assertEqual((ROOT / "docs/comparators.svg").read_text(), comparators_chart.render())
         chart = clinical_chart()
-        (_, _, _, _, _), rows, n, k = second_gene_chart.rows()
+        *_, rows = comparators_chart.table()
+        self.assertEqual(rows, chart.rows)
+        n, k = 4, 2
         self.assertEqual(len(chart.rows), len(rows))
-        for j in (1, 2, 3):
-            self.assertEqual(sum(row[j] <= k for row in chart.rows), k)
-            self.assertTrue(all(1 <= row[j] <= n for row in chart.rows))
+        self.assertEqual(len(rows), n)
+        self.assertEqual(sum(r[4] == "Yes" for r in rows), k)
+        for a, b in zip(rows[::2], rows[1::2], strict=True):
+            self.assertEqual((a[0], a[1], b[4]), (b[0], "Teriparatide", "Yes"))
+            self.assertLess(float(a[3][:-1]), float(b[3][:-1]))
         self.assertIn('ParticleGAN 0.19.0', site)
         self.assertIn('CellGemma', site)
         self.assertIn('odanacatib', site.lower())
@@ -463,7 +472,7 @@ class MedicineTests(unittest.TestCase):
                 self.assertIn(title, doc[:220])
             if "repurpose/" not in path:
                 alt = next(l for l in doc.splitlines() if l.startswith("!["))
-                self.assertIn("second-gene.svg", alt)
+                self.assertIn("comparators.svg", alt)
                 self.assertIn("No reliable lab lead. The growth tests disagreed.", doc)
                 self.assertIn("ParticleGAN 0.19.0", doc)
                 self.assertIn("CellGemma", doc)
