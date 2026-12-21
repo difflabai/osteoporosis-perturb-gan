@@ -2,15 +2,15 @@
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
 
-The same two drug targets decided both picks. **ParticleGAN 0.19.0** learned from cells that break down bone. Teriparatide acts on cells that build bone. Using the original measurements gave the same wrong answers. [Compare the two trials](current_v17/COMPARATORS.md)
+**ParticleGAN 0.19.0** learned from cells that break down bone. We repeated the test with cells that build bone. **Both picks changed to teriparatide.** A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. [Compare the two trials](current_v17/COMPARATORS.md)
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](../../docs/comparators.svg)
 
-## Could data from bone-forming cells fix the miss?
+## Can the model recognize a real drug response?
 
-We’d check whether the signal for teriparatide appears in other people’s bone-forming cells. Trial benefits have to be weighed against harms. In the two-year trial, **138 of 683** people on teriparatide had a serious event versus **117 of 683** on risedronate. Those counts alone can’t tell us the cause.
+Only sometimes. In 30 women, a score using six genes picked up the expected difference between denosumab and placebo in **93% of comparisons**. A simple score got **92%**. The six genes gave no clear answer in a separate study of estradiol. [See both tests](current_v17/FORMATION.md)
 
-Google’s **CellGemma** could score both drugs in only one other direct comparison. That trial had no clear winner. In our earlier four-drug search we missed **zoledronic acid** and picked **odanacatib**, which raised stroke risk. [Earlier ranking](current_v17/SECOND_GENE.md) · [Why vitamin K1 needs more evidence](current_v17/EVERYDAY.md)
+We’d test whether the model can flag medicines that interfere with bone formation. Harms matter too. One of our earlier picks, **odanacatib**, raised stroke risk. [Earlier ranking](current_v17/SECOND_GENE.md) · [Why vitamin K1 needs more evidence](current_v17/EVERYDAY.md)
 
 [Open the report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 
@@ -37,7 +37,7 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 ## What did ParticleGAN add?
 
-**Both lists missed teriparatide twice.** Measuring RNA at the same targets kept the same choices. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. [Which drugs could we compare?](current_v17/COMPARATORS.md)
+**The type of cell changed both picks.** ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. [Which drugs could we compare?](current_v17/COMPARATORS.md)
 
 After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. [What we fixed in ParticleGAN](current_v17/LABELS.md) · [Repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison)
 

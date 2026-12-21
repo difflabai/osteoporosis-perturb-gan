@@ -12,7 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
-from treatment.current_v17 import comparators_chart, everyday_chart, second_gene_chart
+from treatment.current_v17 import comparators_chart, everyday_chart, formation_chart, second_gene_chart
 
 import decision
 import explorer
@@ -419,6 +419,7 @@ def build():
         ROOT / "docs/candidates.svg": previous_figures.candidates().svg(),
         ROOT / "docs/everyday.svg": everyday_chart.render(),
         ROOT / "docs/comparators.svg": comparators_chart.render(),
+        ROOT / "docs/formation.svg": formation_chart.render(),
         ROOT / "docs/second-gene.svg": second_gene_chart.render(),
         md_path: md,
         ROOT / "docs/leaderboard.json": json.dumps(
