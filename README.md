@@ -6,6 +6,12 @@
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
+## Could a diabetes drug prevent falls?
+
+**We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](research/treatment/current_v17/METABOLIC.md)
+
+![Fewer serious low blood sugar reports with DPP-4 inhibitors than with sulfonylureas in both sets of diabetes trials. The direction for serious falls reversed, with 8 versus 2 in the follow-up trials.](docs/metabolic.svg)
+
 ## Can the model recognize a real drug response?
 
 Only sometimes. In 30 women, a score using six genes picked up the expected difference between denosumab and placebo in **93% of comparisons**. A simple score got **92%**. The six genes gave no clear answer in a separate study of estradiol. [See both tests](research/treatment/current_v17/FORMATION.md)

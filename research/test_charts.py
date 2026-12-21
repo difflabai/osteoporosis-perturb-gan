@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart, study
 from charts import bars, read
@@ -21,6 +21,21 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_metabolic_chart(self):
+        self.assertIn("current_v17/METABOLIC.md", (ROOT / "docs/index.html").read_text())
+        image = metabolic_chart.render()
+        self.assertEqual((ROOT / "docs/metabolic.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("Only 10", image)
+        root = ET.fromstring(image)
+        nodes = list(root.iter("{http://www.w3.org/2000/svg}text"))
+        bars = list(root.iter("{http://www.w3.org/2000/svg}rect"))[1:]
+        last_bar = max(float(r.get("y")) + float(r.get("height")) for r in bars)
+        self.assertGreater(float(nodes[-3].get("y")) - last_bar, 35)
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual(site.count('src="metabolic.svg"'), 1)
+        self.assertLess(site.index('src="metabolic.svg"'), site.index('id="trial-question"'))
+
     def test_notation_chart(self):
         self.assertIn("current_v17/NOTATION.md", (ROOT / "docs/index.html").read_text())
         image = notation_chart.render()
