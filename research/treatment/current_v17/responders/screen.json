@@ -1,0 +1,23 @@
+{
+  "files": {
+    "RESPONDERS_PLAN.md": "f85f7e9d122da86244c07a218a92b3abd5fa0f82de67c2b67070c9ca6ab3e5e5",
+    "outside/search.json": "893435a2c72eff98ee7fc839e625446491e96f1902c53c86b79433243bbd146f",
+    "outside_search.py": "13415185fb73bdeef8da36a9111376c05eae39acc68f077dce8e09d62e72e82e",
+    "responder_screen.py": "32f4ad5a1fc21400da8f90c25869a5a81207890dc06a49d475308446d8b54409",
+    "responders/screen.csv": "9c26c870deff0afcd01100dfb697b84f96c922a8cd48ba842d8f296d6e173f46"
+  },
+  "headings_sha256": "2dfca2187a5da8355ab45a4f9e286de03b4bedcb0d00f22688fcc1cc2efead5a",
+  "params": {
+    "countTotal": "true",
+    "fields": "NCTId,BriefTitle,HasResults,OutcomeMeasureTitle,OutcomeMeasureTimeFrame,OutcomeMeasureType,OutcomeGroupTitle,OutcomeClassTitle,StudyType,DesignAllocation,InterventionType,InterventionName,Condition",
+    "filter.advanced": "AREA[HasResults]true AND AREA[StudyType]INTERVENTIONAL",
+    "pageSize": 250,
+    "query.cond": "Osteoporosis OR Osteopenia OR Osteoporotic Fractures OR Bone Loss"
+  },
+  "selected": 18,
+  "total": 418,
+  "version": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-21T10:00:04"
+  }
+}
