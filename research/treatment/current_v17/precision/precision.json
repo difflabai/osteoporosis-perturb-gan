@@ -1,0 +1,23 @@
+{
+  "diagnostics": "2cf1c9570d62cbda8959dee491dae9c85241ce70920d74d7beea9d1ecf5d9616",
+  "matmul": "highest",
+  "original_env": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "precision": "float32",
+  "source": {
+    "PRECISION_PLAN.md": "60fc5575b4ab8b42152583f55e44db7ff3e032ffede2e6f2bf1652553e379a3f",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "inhaler_plasma/inputs.json": "6355e6c45bb71da18ec41bb4ce07380d0d042dec781369b764e5a0dcbf485de7",
+    "inhaler_plasma/panel.csv": "9b9e5f823f1aaca532d449984c0adc71c472add94a056344d1515d429ba77ab1",
+    "inhaler_plasma/predictions.json": "35c7f8f59976fca200be4a77bfddc42b984a354eeb441463904dd1eb1187f802",
+    "inhaler_plasma_infer.py": "2a911cfad25d1753cd8cb25c7c16d1b9c2dd14b8d780acf44d46a3a0042abcf9",
+    "precision_infer.py": "339c17c2f0ed62868f65ea1fab1d6d2f0b567412aa627a6b24612cb51139098e",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30"
+  }
+}

@@ -4,6 +4,8 @@
 
 ![Three ways to write four molecules. Vitamin K1 ranked first, fourth and second. Zoledronic acid ranked third, second and fourth. Only odanacatib stayed in the top two.](../../../docs/notation.svg)
 
+Using more precise arithmetic [didn’t fix the dose comparison](PRECISION.md). The same drug still changed rank.
+
 ## What changed?
 
 Google’s CellGemma reads a line of text describing each drug and a profile of bone cells. We used the same [ParticleGAN 0.19.1 profiles](RELEASE.md), name and concentration. The three descriptions of each compound took up the same number of input tokens. We ran **36 prompts twice**, including the blank controls. Repeating any prompt gave exactly the same prediction. Rewriting it could move every drug on the list.

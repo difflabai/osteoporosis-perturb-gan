@@ -11,6 +11,8 @@ We kept the three medicines, their chemical structures, the tissue, the units an
 
 The [scores](inhaler_plasma/fixed.csv) for two of the three drugs changed sign. We ranked the lowest average of the bone formation and breakdown scores first for review. Every prediction repeated exactly. We can reproduce the error. This is a flag our research code assigned. It says nothing about whether a regulator is reviewing the medicine.
 
+Using more precise arithmetic [didn’t fix the dose comparison](PRECISION.md). The same drug still changed rank.
+
 ## Would using measured blood levels help?
 
 **No.** We used [reported total blood peaks](inhaler_bone/exposure.csv), rounded to three significant digits. They came from different studies. They give us a realistic range of numbers to test. They cannot tell us the active concentration inside bone. We kept each blood value fixed while changing its notation.
