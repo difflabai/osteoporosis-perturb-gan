@@ -92,6 +92,10 @@ The original result also depended on a brief peak in one blood study. The higher
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
 
+**Our original scoring rule could never pick cortisone acetate.** It was the only one of seven familiar compounds to pass the later checks. At least five competitors would always rank higher. Its fracture warning still rules it out as a lead here. [What our search could reach](research/treatment/current_v17/ATTAINABLE.md)
+
+![Of 100 lab passes, 36 could reach the top five in their group. The starting rules reached 22. The extra ParticleGAN proposals added none.](docs/attainable.svg)
+
 **All six rankings put bortezomib first among 26 drugs with missing data.** All three existing readings at the lower amount fell short, and growth screens raised warnings. We’d set this test aside. [See the result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension&q=bortezomib)
 
 **We recovered 41 more drug comparisons. Pralatrexate was still the only repeat.** Across 161 drugs it alone passed the gene check at two amounts. The growth tests raised warnings. [See why we’d set it aside](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
@@ -3500,6 +3504,36 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Subtract reference · Compressed | 0 / 1 | 0 |
 | Subtract reference · Measured | 0 / 1 | 0 |
 | Subtract reference · ParticleGAN | 0 / 1 | 0 |
+
+### Can four inputs help ParticleGAN choose what to measure?
+
+Active Shn3 response with both checks clear. We proposed combinations in four directions learned inside the training set. Each control had the same budget. Each method chose five compounds in each group of held-out families. [Source](research/treatment/current_v17/DIRECTIONS_PLAN.md) · [Registered lists](research/rounds/2026-12-21-directions/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Minimum Full forest | 9 / 20 | 0 |
+| First four-direction round | 6 / 20 | 0 |
+| Fixed examples | 6 / 20 | 0 |
+| Four directions | 6 / 20 | 0 |
+| Fresh | 6 / 20 | 0 |
+| Local directions | 6 / 20 | 0 |
+| ParticleGAN | 6 / 20 | 0 |
+| ParticleGAN 0.19.1 | 6 / 20 | 0 |
+| Previous component search | 6 / 20 | 0 |
+| Round 1 | 6 / 20 | 0 |
+| Starting winner | 6 / 20 | 0 |
+| Untrained directions | 6 / 20 | 0 |
+| Covariance | 5 / 20 | 0 |
+| Local | 5 / 20 | 0 |
+| Gaussian directions | 4 / 20 | 0 |
+| Earlier ParticleGAN | 3 / 20 | 0 |
+| Product Full forest | 3 / 20 | 0 |
+| Shuffled directions | 3 / 20 | 0 |
+| Forest | 2 / 20 | 0 |
+| Joint Full forest | 2 / 20 | 0 |
+| Shuffled | 2 / 20 | 0 |
+| First logistic | 1 / 20 | 0 |
+| Stack logistic | 1 / 20 | 0 |
 
 ### Osteoporosis · extending the search · all compounds
 
