@@ -1,0 +1,175 @@
+method,label,drug,score,rank,best,worst
+generated,ParticleGAN target,bexagliflozin,0.076150941011360399,1,1,6
+generated,ParticleGAN target,canagliflozin,0.076150941011360399,2,1,6
+generated,ParticleGAN target,dapagliflozin,0.076150941011360399,3,1,6
+generated,ParticleGAN target,empagliflozin,0.076150941011360399,4,1,6
+generated,ParticleGAN target,ertugliflozin,0.076150941011360399,5,1,6
+generated,ParticleGAN target,sotagliflozin,0.076150941011360399,6,1,6
+direct,Measured target,bexagliflozin,0.070969408885378352,1,1,6
+direct,Measured target,canagliflozin,0.070969408885378352,2,1,6
+direct,Measured target,dapagliflozin,0.070969408885378352,3,1,6
+direct,Measured target,empagliflozin,0.070969408885378352,4,1,6
+direct,Measured target,ertugliflozin,0.070969408885378352,5,1,6
+direct,Measured target,sotagliflozin,0.070969408885378352,6,1,6
+projected,Compressed target,bexagliflozin,0.071883012092780418,1,1,6
+projected,Compressed target,canagliflozin,0.071883012092780418,2,1,6
+projected,Compressed target,dapagliflozin,0.071883012092780418,3,1,6
+projected,Compressed target,empagliflozin,0.071883012092780418,4,1,6
+projected,Compressed target,ertugliflozin,0.071883012092780418,5,1,6
+projected,Compressed target,sotagliflozin,0.071883012092780418,6,1,6
+abundance,Reference target activity,bexagliflozin,0.053461235951600003,1,1,6
+abundance,Reference target activity,canagliflozin,0.053461235951600003,2,1,6
+abundance,Reference target activity,dapagliflozin,0.053461235951600003,3,1,6
+abundance,Reference target activity,empagliflozin,0.053461235951600003,4,1,6
+abundance,Reference target activity,ertugliflozin,0.053461235951600003,5,1,6
+abundance,Reference target activity,sotagliflozin,0.053461235951600003,6,1,6
+other,Other indications,bexagliflozin,13,1,1,6
+other,Other indications,canagliflozin,13,2,1,6
+other,Other indications,dapagliflozin,13,3,1,6
+other,Other indications,empagliflozin,13,4,1,6
+other,Other indications,ertugliflozin,13,5,1,6
+other,Other indications,sotagliflozin,13,6,1,6
+popularity,Number of drugs,bexagliflozin,19,1,1,6
+popularity,Number of drugs,canagliflozin,19,2,1,6
+popularity,Number of drugs,dapagliflozin,19,3,1,6
+popularity,Number of drugs,empagliflozin,19,4,1,6
+popularity,Number of drugs,ertugliflozin,19,5,1,6
+popularity,Number of drugs,sotagliflozin,19,6,1,6
+enrolled,Study size,empagliflozin,13449,1,1,1
+enrolled,Study size,ertugliflozin,11269,2,2,2
+enrolled,Study size,canagliflozin,9134,3,3,3
+enrolled,Study size,sotagliflozin,6708,4,4,4
+enrolled,Study size,dapagliflozin,6018,5,5,5
+enrolled,Study size,bexagliflozin,3110,6,6,6
+alphabetical,Alphabetical,bexagliflozin,-1,1,1,1
+alphabetical,Alphabetical,canagliflozin,-2,2,2,2
+alphabetical,Alphabetical,dapagliflozin,-3,3,3,3
+alphabetical,Alphabetical,empagliflozin,-5,4,4,4
+alphabetical,Alphabetical,ertugliflozin,-6,5,5,5
+alphabetical,Alphabetical,sotagliflozin,-16,6,6,6
+balanced_generated,ParticleGAN · Both signs,empagliflozin,0.069347913668583588,1,1,1
+balanced_generated,ParticleGAN · Both signs,sotagliflozin,0.060994486033454864,2,2,2
+balanced_generated,ParticleGAN · Both signs,dapagliflozin,0.056131757633688988,3,3,3
+balanced_generated,ParticleGAN · Both signs,canagliflozin,0.044207148023437955,4,4,4
+balanced_generated,ParticleGAN · Both signs,bexagliflozin,0.041845224079045888,5,5,5
+balanced_generated,ParticleGAN · Both signs,ertugliflozin,0.035716298915316594,6,6,6
+balanced_direct,Measured · Both signs,empagliflozin,0.082185244987909772,1,1,1
+balanced_direct,Measured · Both signs,dapagliflozin,0.075021686547797561,2,2,2
+balanced_direct,Measured · Both signs,sotagliflozin,0.061930097069073986,3,3,3
+balanced_direct,Measured · Both signs,canagliflozin,0.05430657173098806,4,4,4
+balanced_direct,Measured · Both signs,bexagliflozin,0.044004416727480705,5,5,5
+balanced_direct,Measured · Both signs,ertugliflozin,0.030508986270999856,6,6,6
+balanced_projected,Compressed · Both signs,empagliflozin,0.10323043745595588,1,1,1
+balanced_projected,Compressed · Both signs,sotagliflozin,0.088746412823241708,2,2,2
+balanced_projected,Compressed · Both signs,dapagliflozin,0.081130346497816502,3,3,3
+balanced_projected,Compressed · Both signs,ertugliflozin,0.05331191260110154,4,4,4
+balanced_projected,Compressed · Both signs,canagliflozin,0.052881882661343686,5,5,5
+balanced_projected,Compressed · Both signs,bexagliflozin,0.049290303278080448,6,6,6
+positive_generated,ParticleGAN · Positive only,canagliflozin,0.025774818279911679,1,1,1
+positive_generated,ParticleGAN · Positive only,dapagliflozin,0.011323926928477784,2,2,2
+positive_generated,ParticleGAN · Positive only,sotagliflozin,0.010073028480973828,3,3,3
+positive_generated,ParticleGAN · Positive only,ertugliflozin,0.0051635145292278544,4,4,4
+positive_generated,ParticleGAN · Positive only,empagliflozin,0.00086571411350301684,5,5,5
+positive_generated,ParticleGAN · Positive only,bexagliflozin,-0.0057416149120211512,6,6,6
+positive_direct,Measured · Positive only,canagliflozin,0.026997346602892498,1,1,1
+positive_direct,Measured · Positive only,dapagliflozin,0.011862376273523177,2,2,2
+positive_direct,Measured · Positive only,sotagliflozin,0.0081167281571194096,3,3,3
+positive_direct,Measured · Positive only,ertugliflozin,0.0050690391968910668,4,4,4
+positive_direct,Measured · Positive only,empagliflozin,-0.0044695890696411205,5,5,5
+positive_direct,Measured · Positive only,bexagliflozin,-0.012911268799498334,6,6,6
+positive_projected,Compressed · Positive only,canagliflozin,0.030529184886410238,1,1,1
+positive_projected,Compressed · Positive only,dapagliflozin,0.016555894695968448,2,2,2
+positive_projected,Compressed · Positive only,ertugliflozin,0.0087595979076847547,3,3,3
+positive_projected,Compressed · Positive only,sotagliflozin,0.0066310607142880127,4,4,4
+positive_projected,Compressed · Positive only,empagliflozin,-0.013234636632252871,5,5,5
+positive_projected,Compressed · Positive only,bexagliflozin,-0.020651550085053635,6,6,6
+negative_generated,ParticleGAN · Negative only,empagliflozin,0.088901125832976033,1,1,1
+negative_generated,ParticleGAN · Negative only,sotagliflozin,0.064421745792980711,2,2,2
+negative_generated,ParticleGAN · Negative only,dapagliflozin,0.057813993877125026,3,3,3
+negative_generated,ParticleGAN · Negative only,bexagliflozin,0.048360334473381693,4,4,4
+negative_generated,ParticleGAN · Negative only,ertugliflozin,0.038586274355381131,5,5,5
+negative_generated,ParticleGAN · Negative only,canagliflozin,0.036715060500877465,6,6,6
+negative_direct,Measured · Negative only,empagliflozin,0.1170462321849854,1,1,1
+negative_direct,Measured · Negative only,dapagliflozin,0.081238396949637137,2,2,2
+negative_direct,Measured · Negative only,sotagliflozin,0.066682542759882432,3,3,3
+negative_direct,Measured · Negative only,bexagliflozin,0.063708862290832793,4,4,4
+negative_direct,Measured · Negative only,canagliflozin,0.05223696187314017,5,5,5
+negative_direct,Measured · Negative only,ertugliflozin,0.034745233301456985,6,6,6
+negative_projected,Compressed · Negative only,empagliflozin,0.11977615094596344,1,1,1
+negative_projected,Compressed · Negative only,sotagliflozin,0.094011152224099323,2,2,2
+negative_projected,Compressed · Negative only,dapagliflozin,0.083617012546206709,3,3,3
+negative_projected,Compressed · Negative only,bexagliflozin,0.069331368465220214,4,4,4
+negative_projected,Compressed · Negative only,ertugliflozin,0.060188863131504802,5,5,5
+negative_projected,Compressed · Negative only,canagliflozin,0.044131286714193335,6,6,6
+odd_generated,ParticleGAN · Odd points,empagliflozin,0.086429151544067537,1,1,1
+odd_generated,ParticleGAN · Odd points,dapagliflozin,0.064168970418714069,2,2,2
+odd_generated,ParticleGAN · Odd points,sotagliflozin,0.049019954424910299,3,3,3
+odd_generated,ParticleGAN · Odd points,bexagliflozin,0.043084273657743505,4,4,4
+odd_generated,ParticleGAN · Odd points,canagliflozin,0.040995053494832935,5,5,5
+odd_generated,ParticleGAN · Odd points,ertugliflozin,0.036007944368135328,6,6,6
+odd_direct,Measured · Odd points,dapagliflozin,0.084709884118251991,1,1,1
+odd_direct,Measured · Odd points,empagliflozin,0.0760674028003481,2,2,2
+odd_direct,Measured · Odd points,sotagliflozin,0.060485656455856733,3,3,3
+odd_direct,Measured · Odd points,canagliflozin,0.051432570389602819,4,4,4
+odd_direct,Measured · Odd points,bexagliflozin,0.049130859376650002,5,5,5
+odd_direct,Measured · Odd points,ertugliflozin,0.014052953621817488,6,6,6
+odd_projected,Compressed · Odd points,empagliflozin,0.097049194326274485,1,1,1
+odd_projected,Compressed · Odd points,dapagliflozin,0.088393337816324941,2,2,2
+odd_projected,Compressed · Odd points,sotagliflozin,0.07818245146624718,3,3,3
+odd_projected,Compressed · Odd points,bexagliflozin,0.05719417558021242,4,4,4
+odd_projected,Compressed · Odd points,ertugliflozin,0.053506708064770224,5,5,5
+odd_projected,Compressed · Odd points,canagliflozin,0.040247074126756925,6,6,6
+even_generated,ParticleGAN · Even points,sotagliflozin,0.072529349864731738,1,1,1
+even_generated,ParticleGAN · Even points,canagliflozin,0.046126640262816092,2,2,2
+even_generated,ParticleGAN · Even points,empagliflozin,0.045521666077675389,3,3,3
+even_generated,ParticleGAN · Even points,dapagliflozin,0.043504022330447138,4,4,4
+even_generated,ParticleGAN · Even points,bexagliflozin,0.040451842182422593,5,5,5
+even_generated,ParticleGAN · Even points,ertugliflozin,0.033107965496507109,6,6,6
+even_direct,Measured · Even points,empagliflozin,0.087068296786885657,1,1,1
+even_direct,Measured · Even points,sotagliflozin,0.062768487401540937,2,2,2
+even_direct,Measured · Even points,dapagliflozin,0.055178668391945275,3,3,3
+even_direct,Measured · Even points,canagliflozin,0.054132181974810636,4,4,4
+even_direct,Measured · Even points,ertugliflozin,0.041530424177590709,5,5,5
+even_direct,Measured · Even points,bexagliflozin,0.037002408975253247,6,6,6
+even_projected,Compressed · Even points,empagliflozin,0.10201521906710535,1,1,1
+even_projected,Compressed · Even points,sotagliflozin,0.093887912432700588,2,2,2
+even_projected,Compressed · Even points,dapagliflozin,0.065747510714590729,3,3,3
+even_projected,Compressed · Even points,canagliflozin,0.0593342629479418,4,4,4
+even_projected,Compressed · Even points,ertugliflozin,0.049311138995487246,5,5,5
+even_projected,Compressed · Even points,bexagliflozin,0.042038090904816292,6,6,6
+adjusted_generated,ParticleGAN · Subtract reference,sotagliflozin,0.019103856106128293,1,1,1
+adjusted_generated,ParticleGAN · Subtract reference,dapagliflozin,5.7971565102023773e-05,2,2,2
+adjusted_generated,ParticleGAN · Subtract reference,ertugliflozin,-0.008692000588669823,3,3,3
+adjusted_generated,ParticleGAN · Subtract reference,bexagliflozin,-0.010866443691172421,4,4,4
+adjusted_generated,ParticleGAN · Subtract reference,empagliflozin,-0.013011190816710235,5,5,5
+adjusted_generated,ParticleGAN · Subtract reference,canagliflozin,-0.038076343668595219,6,6,6
+adjusted_direct,Measured · Subtract reference,sotagliflozin,0.0093528199828838022,1,1,1
+adjusted_direct,Measured · Subtract reference,dapagliflozin,0.0056251222190429658,2,2,2
+adjusted_direct,Measured · Subtract reference,empagliflozin,-0.015836418871853514,3,3,3
+adjusted_direct,Measured · Subtract reference,ertugliflozin,-0.026562927897729842,4,4,4
+adjusted_direct,Measured · Subtract reference,bexagliflozin,-0.032305548274329451,5,5,5
+adjusted_direct,Measured · Subtract reference,canagliflozin,-0.043321759049891079,6,6,6
+adjusted_projected,Compressed · Subtract reference,sotagliflozin,0.039031689679399156,1,1,1
+adjusted_projected,Compressed · Subtract reference,empagliflozin,0.014960889842196829,2,2,2
+adjusted_projected,Compressed · Subtract reference,dapagliflozin,0.0052318327132124384,3,3,3
+adjusted_projected,Compressed · Subtract reference,ertugliflozin,-0.017621002888334656,4,4,4
+adjusted_projected,Compressed · Subtract reference,bexagliflozin,-0.031605986142857638,5,5,5
+adjusted_projected,Compressed · Subtract reference,canagliflozin,-0.052574625686651659,6,6,6
+uncached_generated,ParticleGAN · First gene replay,canagliflozin,0.025738753631134537,1,1,1
+uncached_generated,ParticleGAN · First gene replay,dapagliflozin,0.011279698475197272,2,2,2
+uncached_generated,ParticleGAN · First gene replay,sotagliflozin,0.0099891374370230761,3,3,3
+uncached_generated,ParticleGAN · First gene replay,ertugliflozin,0.0051878396809994691,4,4,4
+uncached_generated,ParticleGAN · First gene replay,empagliflozin,0.0010609787154166838,5,5,5
+uncached_generated,ParticleGAN · First gene replay,bexagliflozin,-0.0055914460228455171,6,6,6
+uncached_direct,Measured · First gene replay,canagliflozin,0.026947509761802289,1,1,1
+uncached_direct,Measured · First gene replay,dapagliflozin,0.011747481319242119,2,2,2
+uncached_direct,Measured · First gene replay,sotagliflozin,0.0079332635544483651,3,3,3
+uncached_direct,Measured · First gene replay,ertugliflozin,0.005064013275236391,4,4,4
+uncached_direct,Measured · First gene replay,empagliflozin,-0.0042052200749670837,5,5,5
+uncached_direct,Measured · First gene replay,bexagliflozin,-0.012727384976631293,6,6,6
+uncached_projected,Compressed · First gene replay,canagliflozin,0.03060975517577114,1,1,1
+uncached_projected,Compressed · First gene replay,dapagliflozin,0.01661213116812818,2,2,2
+uncached_projected,Compressed · First gene replay,ertugliflozin,0.0089204508117567884,3,3,3
+uncached_projected,Compressed · First gene replay,sotagliflozin,0.0067532384338274331,4,4,4
+uncached_projected,Compressed · First gene replay,empagliflozin,-0.012794468373162216,5,5,5
+uncached_projected,Compressed · First gene replay,bexagliflozin,-0.020243468827739301,6,6,6

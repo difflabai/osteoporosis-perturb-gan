@@ -1,0 +1,182 @@
+term,severity,population,primary,stable,listed,complete,a,n,b,m,informative,favor,higher,estimate,low,high,p,direction,grade
+Fall,other,CAROLINA,False,False,1,1,151,3023,170,3010,1,1,0,0.87835739239519173,0.69633328017305041,1.1071398201572764,0.28362308779470008,-1,unknown
+Fall,other,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Fall,other,all other masked,False,False,13,1,7,302,0,307,1,0,1,inf,1.4827749209184871,inf,0.014235361133965388,1,fail
+Fall,other,all masked,False,False,14,2,158,3325,170,3317,2,1,1,0.92190996170161399,0.73310128275702602,1.1588253817538492,0.50937734198673668,-1,unknown
+Hypoglycaemia,other,CAROLINA,False,False,1,1,299,3023,1067,3010,1,1,0,0.19993475759256327,0.17304584907666912,0.23052699797104301,8.1163854470702854e-130,-1,unknown
+Hypoglycaemia,other,same two drugs,False,False,2,1,55,776,267,775,1,1,0,0.14531328466498156,0.10434282867513575,0.19957446908516832,1.3779246172709748e-42,-1,unknown
+Hypoglycaemia,other,all other masked,False,False,13,10,189,4957,999,4072,10,10,0,0.12892010360524342,0.10876434029502492,0.15220728752585802,1.6730421565955593e-174,-1,pass
+Hypoglycaemia,other,all masked,False,False,14,11,488,7980,2066,7082,11,11,0,0.16421814221293599,0.14732287490452212,0.1828027175404634,3.7902135507265626e-299,-1,pass
+Ankle fracture,serious,CAROLINA,False,False,1,1,6,3023,11,3010,1,1,0,0.54225367842342787,0.16444177946078781,1.6020240432015536,0.32715951529445153,-1,unknown
+Ankle fracture,serious,same two drugs,False,False,2,1,2,776,2,775,1,1,0,0.99870884280217198,0.072223460228610967,13.810185056478554,1,-1,unknown
+Ankle fracture,serious,all other masked,False,False,13,4,5,3474,5,2587,4,3,1,0.75546714750963717,0.16991446767323892,3.3556626033114516,0.89882359982089988,-1,unknown
+Ankle fracture,serious,all masked,False,False,14,5,11,6497,16,5597,5,4,1,0.61511431542301231,0.25609586878784674,1.4222536485962018,0.29495916539938627,-1,unknown
+Avulsion fracture,serious,CAROLINA,False,False,1,0,0,0,0,0,0,0,0,,,,,,unknown
+Avulsion fracture,serious,same two drugs,False,False,2,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Avulsion fracture,serious,all other masked,False,False,13,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Avulsion fracture,serious,all masked,False,False,14,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Cervical vertebral fracture,serious,CAROLINA,False,False,1,1,2,3023,0,3010,1,0,1,inf,0.18701113507106473,inf,0.50207424593825545,1,fail
+Cervical vertebral fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Cervical vertebral fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Cervical vertebral fracture,serious,all masked,False,False,14,1,2,3023,0,3010,1,0,1,inf,0.18701113507106473,inf,0.50207424593825545,1,fail
+Clavicle fracture,serious,CAROLINA,False,False,1,0,0,0,0,0,0,0,0,,,,,,unknown
+Clavicle fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Clavicle fracture,serious,all other masked,False,False,13,1,0,516,1,518,1,1,0,0,0,39.151162790693952,1,-1,unknown
+Clavicle fracture,serious,all masked,False,False,14,1,0,516,1,518,1,1,0,0,0,39.151162790693952,1,-1,unknown
+Comminuted fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Comminuted fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Comminuted fracture,serious,all other masked,False,False,13,1,1,1751,0,869,1,0,1,inf,0.012725329115970454,inf,1,1,fail
+Comminuted fracture,serious,all masked,False,False,14,2,1,4774,1,3879,2,1,1,0.70296060859974452,0.0084446377089133166,58.516852264879084,1,-1,unknown
+Facial bones fracture,serious,CAROLINA,False,False,1,1,1,3023,2,3010,1,1,0,0.49773903738482805,0.0084329748374575731,9.5657868398216515,0.99676724626530844,-1,unknown
+Facial bones fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Facial bones fracture,serious,all other masked,False,False,13,1,0,1751,1,869,1,1,0,0,0,19.355225585391057,0.66335877862621251,-1,unknown
+Facial bones fracture,serious,all masked,False,False,14,2,1,4774,3,3879,2,2,0,0.27277414420053564,0.0050513398849782072,3.5057061416092332,0.49652663194305757,-1,unknown
+Fall,serious,CAROLINA,False,False,1,1,31,3023,44,3010,1,1,0,0.69846422772261885,0.42512726905320553,1.1348679667278263,0.15720047676459808,-1,unknown
+Fall,serious,same two drugs,True,False,2,1,3,776,2,775,1,0,1,1.4996131627070051,0.17129323987852674,18.000748314856104,1,1,fail
+Fall,serious,all other masked,True,False,13,4,8,3337,2,2447,4,0,4,3.5501075459769105,0.69888490203731335,34.611144746452133,0.16269298784357122,1,fail
+Fall,serious,all masked,False,False,14,5,39,6360,46,5457,5,1,4,0.82881181626131284,0.5250906212397628,1.302324226232964,0.45411260227408839,-1,unknown
+Femoral neck fracture,serious,CAROLINA,False,False,1,1,4,3023,4,3010,1,1,0,0.99569465060521467,0.18527722553889986,5.350942799124021,1,-1,unknown
+Femoral neck fracture,serious,same two drugs,False,False,2,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Femoral neck fracture,serious,all other masked,False,False,13,2,2,1204,0,1205,2,0,2,inf,0.18812620484759807,inf,0.49915612004537635,1,fail
+Femoral neck fracture,serious,all masked,False,False,14,3,6,4227,4,4215,3,1,2,1.4958940890579848,0.35448215891317081,7.2117597880087354,0.75761071152166182,1,fail
+Femur fracture,serious,CAROLINA,False,False,1,1,9,3023,6,3010,1,0,1,1.4949249192914331,0.47453238480729887,5.1105989495250972,0.61272426894556786,1,fail
+Femur fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Femur fracture,serious,all other masked,False,False,13,5,3,3050,2,2177,5,2,3,1.3254722944826418,0.14856048005662187,16.132570142285775,1,1,fail
+Femur fracture,serious,all masked,False,False,14,6,12,6073,8,5187,6,2,4,1.4515089382185338,0.54361482944967809,4.1061572919314315,0.55419325151323606,1,fail
+Fibula fracture,serious,CAROLINA,False,False,1,1,1,3023,2,3010,1,1,0,0.49773903738482805,0.0084329748374575731,9.5657868398216515,0.99676724626530844,-1,unknown
+Fibula fracture,serious,same two drugs,False,False,2,1,2,776,0,775,1,0,1,inf,0.18760522760972947,inf,0.5003223726625593,1,fail
+Fibula fracture,serious,all other masked,False,False,13,2,2,1078,1,1082,2,1,1,2.0098511894816018,0.10456134698177291,118.64467963609329,0.9965370082753785,1,fail
+Fibula fracture,serious,all masked,False,False,14,3,3,4101,3,4092,3,2,1,1.0001521530724296,0.13390695588323837,7.4701366802301976,1,1,fail
+Foot fracture,serious,CAROLINA,False,False,1,1,1,3023,4,3010,1,1,0,0.24872607247188896,0.0050478894893062724,2.5153325311951162,0.37210500944470637,-1,unknown
+Foot fracture,serious,same two drugs,False,False,2,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Foot fracture,serious,all other masked,False,False,13,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Foot fracture,serious,all masked,False,False,14,2,2,3799,4,3785,2,1,1,0.49791570542958219,0.045019361555509292,3.4761917660328452,0.68383058834948773,-1,unknown
+Forearm fracture,serious,CAROLINA,False,False,1,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Forearm fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Forearm fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Forearm fracture,serious,all masked,False,False,14,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture,serious,all masked,False,False,14,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Fracture displacement,serious,CAROLINA,False,False,1,1,0,3023,3,3010,1,1,0,0,0,2.4090744202392371,0.24826330022044807,-1,unknown
+Fracture displacement,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture displacement,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture displacement,serious,all masked,False,False,14,1,0,3023,3,3010,1,1,0,0,0,2.4090744202392371,0.24826330022044807,-1,unknown
+Fracture of penis,serious,CAROLINA,False,False,1,1,1,3023,0,3010,1,0,1,inf,0.025530759900618264,inf,1,1,fail
+Fracture of penis,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture of penis,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Fracture of penis,serious,all masked,False,False,14,1,1,3023,0,3010,1,0,1,inf,0.025530759900618264,inf,1,1,fail
+Hand fracture,serious,CAROLINA,False,False,1,1,2,3023,2,3010,1,1,0,0.99569750088730502,0.072130077048341706,13.744800414937044,1,-1,unknown
+Hand fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Hand fracture,serious,all other masked,False,False,13,1,1,359,0,359,1,0,1,inf,0.025641025641025644,inf,1,1,fail
+Hand fracture,serious,all masked,False,False,14,2,3,3382,2,3369,2,1,1,1.4950736912518523,0.17118860509367317,17.907272155589158,1,1,fail
+Hip fracture,serious,CAROLINA,False,False,1,1,7,3023,16,3010,1,1,0,0.43436558939378378,0.15089456084951616,1.1179039685577183,0.090528649664816357,-1,unknown
+Hip fracture,serious,same two drugs,True,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Hip fracture,serious,all other masked,True,False,13,1,1,64,0,65,1,0,1,inf,0.026041666666665873,inf,0.99224806201551885,1,fail
+Hip fracture,serious,all masked,False,False,14,2,8,3087,16,3075,2,1,1,0.49708936080860805,0.18391374448051293,1.2330556540218074,0.14841807396198134,-1,unknown
+Humerus fracture,serious,CAROLINA,False,False,1,1,1,3023,6,3010,1,1,0,0.16571336611158402,0.0036006307408669039,1.3671292122081284,0.12337557033397191,-1,unknown
+Humerus fracture,serious,same two drugs,False,False,2,1,0,776,1,775,1,1,0,0,0,38.949742268124659,0.99935525467547426,-1,unknown
+Humerus fracture,serious,all other masked,False,False,13,3,1,1720,2,1723,3,2,1,0.5012077095941162,0.0084954314913034176,9.6277536238631516,1,-1,unknown
+Humerus fracture,serious,all masked,False,False,14,4,2,4743,8,4733,4,3,1,0.24921735249431395,0.025772222497946303,1.24947776286535,0.10843513328969367,-1,unknown
+Hypoglycaemia,serious,CAROLINA,False,False,1,1,3,3023,29,3010,1,1,0,0.10214017789115734,0.01988959604161631,0.33005973710153552,2.2865441253179083e-06,-1,unknown
+Hypoglycaemia,serious,same two drugs,True,False,2,1,0,776,3,775,1,1,0,0,0,2.4150035110515971,0.24903319418661904,-1,unknown
+Hypoglycaemia,serious,all other masked,True,True,13,5,2,3398,9,2522,5,4,1,0.20567453877188646,0.02142659504878805,1.0057939018692399,0.051121484766732866,-1,unknown
+Hypoglycaemia,serious,all masked,False,False,14,6,5,6421,38,5532,6,5,1,0.12763066789669031,0.039137035235697532,0.32557877803552615,1.6804305385874429e-07,-1,pass
+Ilium fracture,serious,CAROLINA,False,False,1,1,1,3023,0,3010,1,0,1,inf,0.025530759900618264,inf,1,1,fail
+Ilium fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Ilium fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Ilium fracture,serious,all masked,False,False,14,1,1,3023,0,3010,1,0,1,inf,0.025530759900618264,inf,1,1,fail
+Impacted fracture,serious,CAROLINA,False,False,1,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Impacted fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Impacted fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Impacted fracture,serious,all masked,False,False,14,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Jaw fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Jaw fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Jaw fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Jaw fracture,serious,all masked,False,False,14,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Lower limb fracture,serious,CAROLINA,False,False,1,1,7,3023,5,3010,1,0,1,1.394817671761976,0.38059910079476861,5.5798053483024068,0.78003364306335887,1,fail
+Lower limb fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Lower limb fracture,serious,all other masked,False,False,13,2,1,2339,2,1453,2,2,0,0.38745875325043089,0.006308947291391114,7.7564116604107651,0.82812464144875053,-1,unknown
+Lower limb fracture,serious,all masked,False,False,14,3,8,5362,7,4463,3,2,1,1.088711960939224,0.3431174341468069,3.5432748774058829,1,1,fail
+Lumbar vertebral fracture,serious,CAROLINA,False,False,1,1,3,3023,2,3010,1,0,1,1.4939416634705149,0.17100887802808482,17.898430951417705,1,1,fail
+Lumbar vertebral fracture,serious,same two drugs,False,False,2,1,0,776,1,775,1,1,0,0,0,38.949742268124659,0.99935525467547426,-1,unknown
+Lumbar vertebral fracture,serious,all other masked,False,False,13,3,3,1563,1,1564,3,1,2,3.0046307680401072,0.24103665591985945,157.84390792639337,0.62419283347836629,1,fail
+Lumbar vertebral fracture,serious,all masked,False,False,14,4,6,4586,3,4574,4,1,3,1.9968685350614435,0.42622797366469883,12.34561834009631,0.50963524819419181,1,fail
+Multiple fractures,serious,CAROLINA,False,False,1,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Multiple fractures,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Multiple fractures,serious,all other masked,False,False,13,1,1,222,0,219,1,0,1,inf,0.025294525294526519,inf,1,1,fail
+Multiple fractures,serious,all masked,False,False,14,2,2,3245,1,3229,2,1,1,1.9853893870390904,0.10333928601325129,117.15027764423183,1,1,fail
+Patella fracture,serious,CAROLINA,False,False,1,1,2,3023,0,3010,1,0,1,inf,0.18701113507106473,inf,0.50207424593825545,1,fail
+Patella fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Patella fracture,serious,all other masked,False,False,13,4,3,2905,1,2029,4,1,3,2.5902924948594741,0.20241701282848504,138.34340180747597,0.74748688398756302,1,fail
+Patella fracture,serious,all masked,False,False,14,5,5,5928,1,5039,5,1,4,4.553877166827867,0.50241844490818233,217.01395219059032,0.27045019450730312,1,fail
+Pathological fracture,serious,CAROLINA,False,False,1,1,2,3023,1,3010,1,0,1,1.9918367991881918,0.10364175449044152,117.56408026317725,1,1,fail
+Pathological fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Pathological fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Pathological fracture,serious,all masked,False,False,14,1,2,3023,1,3010,1,0,1,1.9918367991881918,0.10364175449044152,117.56408026317725,1,1,fail
+Pelvic fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Pelvic fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Pelvic fracture,serious,all other masked,False,False,13,1,1,64,0,65,1,0,1,inf,0.026041666666665873,inf,0.99224806201551885,1,fail
+Pelvic fracture,serious,all masked,False,False,14,2,1,3087,1,3075,2,1,1,1.0056129687601096,0.012810252012373114,78.941260637321733,1,1,fail
+People with any serious report,serious,CAROLINA,False,False,1,1,1403,3023,1448,3010,1,1,0,0.93424336534683994,0.8432885078578416,1.0349851306201594,0.19597205202949122,-1,unknown
+People with any serious report,serious,same two drugs,False,False,2,2,136,842,163,840,2,2,0,0.79843470319489951,0.61469790683168168,1.0359741161154794,0.092027963824584308,-1,unknown
+People with any serious report,serious,all other masked,False,False,13,13,632,5898,548,5014,13,6,7,0.99133539353855282,0.87368086215527785,1.1250820995998694,0.91564764185885494,-1,unknown
+People with any serious report,serious,all masked,False,False,14,14,2035,8921,1996,8024,14,7,7,0.95654977679756048,0.88369624446390005,1.0354320348680572,0.27565635628106339,-1,unknown
+Pubis fracture,serious,CAROLINA,False,False,1,1,2,3023,1,3010,1,0,1,1.9918367991881918,0.10364175449044152,117.56408026317725,1,1,fail
+Pubis fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Pubis fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Pubis fracture,serious,all masked,False,False,14,1,2,3023,1,3010,1,0,1,1.9918367991881918,0.10364175449044152,117.56408026317725,1,1,fail
+Radius fracture,serious,CAROLINA,False,False,1,1,2,3023,6,3010,1,1,0,0.33151284662030994,0.03269768099968947,1.8558463139520387,0.28591740161165413,-1,unknown
+Radius fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Radius fracture,serious,all other masked,False,False,13,1,1,588,1,584,1,1,0,0.99319148441323224,0.012631310054439375,78.093983954124568,1,-1,unknown
+Radius fracture,serious,all masked,False,False,14,2,3,3611,7,3594,2,2,0,0.42613610773548177,0.071057195594067243,1.8682251626197772,0.33951541505890237,-1,unknown
+Reported deaths,serious,CAROLINA,False,False,1,1,308,3023,336,3010,1,1,0,0.90283911219315161,0.76385004784947097,1.0668522406239684,0.23656026060731963,-1,unknown
+Reported deaths,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Reported deaths,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Reported deaths,serious,all masked,False,False,14,1,308,3023,336,3010,1,1,0,0.90283911219315161,0.76385004784947097,1.0668522406239684,0.23656026060731963,-1,unknown
+Rib fracture,serious,CAROLINA,False,False,1,1,5,3023,4,3010,1,0,1,1.2449847831756191,0.26768592104174588,6.2805087964609774,1,1,fail
+Rib fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Rib fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Rib fracture,serious,all masked,False,False,14,1,5,3023,4,3010,1,0,1,1.2449847831756191,0.26768592104174588,6.2805087964609774,1,1,fail
+Severe Hypoglycemia,serious,open,False,False,1,1,9,1268,28,1254,1,1,0,0.31313482191911929,0.12944103555833245,0.68604672211447515,0.0021336807195129555,-1,unknown
+Skull fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Skull fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Skull fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Skull fracture,serious,all masked,False,False,14,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Spinal compression fracture,serious,CAROLINA,False,False,1,1,8,3023,1,3010,1,0,1,7.9820222260282483,1.0690495035388199,354.38991145948143,0.039531264100672821,1,fail
+Spinal compression fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Spinal compression fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Spinal compression fracture,serious,all masked,False,False,14,1,8,3023,1,3010,1,0,1,7.9820222260282483,1.0690495035388199,354.38991145948143,0.039531264100672821,1,fail
+Spinal fracture,serious,CAROLINA,False,False,1,1,2,3023,4,3010,1,1,0,0.49757277468916522,0.044977850589954217,3.4747774239572933,0.6833072534373833,-1,unknown
+Spinal fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Spinal fracture,serious,all other masked,False,False,13,1,1,302,0,307,1,0,1,inf,0.026065545933100898,inf,0.99178981937592481,1,fail
+Spinal fracture,serious,all masked,False,False,14,2,3,3325,4,3317,2,1,1,0.74883374835548377,0.10962499778567819,4.4293069069972688,0.99852531614202911,-1,unknown
+Sternal fracture,serious,CAROLINA,False,False,1,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Sternal fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Sternal fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Sternal fracture,serious,all masked,False,False,14,1,0,3023,1,3010,1,1,0,0,0,38.832285808840389,0.99784518481737106,-1,unknown
+Stress fracture,serious,CAROLINA,False,False,1,0,0,0,0,0,0,0,0,,,,,,unknown
+Stress fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Stress fracture,serious,all other masked,False,False,13,1,0,222,1,219,1,1,0,0,0,38.472972972974844,0.99319727891158871,-1,unknown
+Stress fracture,serious,all masked,False,False,14,1,0,222,1,219,1,1,0,0,0,38.472972972974844,0.99319727891158871,-1,unknown
+Thoracic vertebral fracture,serious,CAROLINA,False,False,1,1,2,3023,0,3010,1,0,1,inf,0.18701113507106473,inf,0.50207424593825545,1,fail
+Thoracic vertebral fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Thoracic vertebral fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Thoracic vertebral fracture,serious,all masked,False,False,14,1,2,3023,0,3010,1,0,1,inf,0.18701113507106473,inf,0.50207424593825545,1,fail
+Tibia fracture,serious,CAROLINA,False,False,1,1,3,3023,1,3010,1,0,1,2.9885791794589167,0.23981062683353327,156.96960614639914,0.62811187065518925,1,fail
+Tibia fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Tibia fracture,serious,all other masked,False,False,13,3,2,2641,1,1760,3,1,2,1.6203493085224809,0.081114649996654895,98.532041642791143,1,1,fail
+Tibia fracture,serious,all masked,False,False,14,4,5,5664,2,4770,4,1,3,2.2908975455361165,0.37034037976630874,24.257565028371125,0.53294608540606025,1,fail
+Ulna fracture,serious,CAROLINA,False,False,1,1,1,3023,3,3010,1,1,0,0.33173406270627442,0.0063159584598777383,4.1341517114576716,0.62164636318728983,-1,unknown
+Ulna fracture,serious,same two drugs,False,False,2,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Ulna fracture,serious,all other masked,False,False,13,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Ulna fracture,serious,all masked,False,False,14,2,2,3799,3,3785,2,1,1,0.66409399441691253,0.055445026547943178,5.7998545905205789,0.99652538883055319,-1,unknown
+Upper limb fracture,serious,CAROLINA,False,False,1,1,2,3023,2,3010,1,1,0,0.99569750088730502,0.072130077048341706,13.744800414937044,1,-1,unknown
+Upper limb fracture,serious,same two drugs,False,False,2,1,1,776,0,775,1,0,1,inf,0.025607983082264727,inf,1,1,fail
+Upper limb fracture,serious,all other masked,False,False,13,3,3,1426,0,1424,3,0,3,inf,0.4118276919736254,inf,0.25127586995480922,1,fail
+Upper limb fracture,serious,all masked,False,False,14,4,5,4449,2,4434,4,1,3,2.4908252252302776,0.40767235988265665,26.162721009200748,0.45627135090641163,1,fail
+Wrist fracture,serious,CAROLINA,False,False,1,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown
+Wrist fracture,serious,same two drugs,False,False,2,0,0,0,0,0,0,0,0,,,,,,unknown
+Wrist fracture,serious,all other masked,False,False,13,0,0,0,0,0,0,0,0,,,,,,unknown
+Wrist fracture,serious,all masked,False,False,14,1,1,3023,1,3010,1,1,0,0.99569892461281029,0.012680421892900263,78.184807796513311,1,-1,unknown

@@ -154130,6 +154130,1878 @@
       }
     },
     {
+      "id": "2026-12-21-additional-pairs",
+      "status": "Scored",
+      "design": "Development comparison. One decision per trial. Same medicines may recur. A tie uses a slot and stays unresolved. Do not treat slots as independent treatments.",
+      "endpoint": "An exact two-sided 95% interval below equal odds for the chosen medicine on “Hip fracture”. Retain all missing or inconclusive outcomes.",
+      "source": "research/treatment/current_v17/ADDITIONAL_PLAN.md",
+      "title": "Which medicine in each of 13 trials had fewer serious reports?",
+      "results": [
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-glipizide",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-glipizide",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-omarigliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-bexagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Both signs",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Even points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · First gene replay",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Negative only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Odd points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Positive only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Subtract reference",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-glipizide",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-glipizide",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Both signs",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Even points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · First gene replay",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Negative only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Odd points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Positive only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Subtract reference",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Both signs",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Even points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · First gene replay",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Negative only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Odd points",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Positive only",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Subtract reference",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-bexagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-linagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-saxagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-tie",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-bexagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-ertugliflozin",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study size",
+          "hits": 0,
+          "budget": 13,
+          "unresolved": 13,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "NCT01243424-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00622284-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01006603-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT00509262-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT00509236-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01841697-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01137812-canagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT00968812-glimepiride",
+              "hit": null
+            },
+            {
+              "id": "NCT01167881-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT03115112-sitagliptin",
+              "hit": null
+            },
+            {
+              "id": "NCT01422876-empagliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT02099110-ertugliflozin",
+              "hit": null
+            },
+            {
+              "id": "NCT01999218-glimepiride",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-additional-pairs/round.json": "37038a2ca1205b283e2162de4848d6c4cccb4df998a82f7c8fdd2c70d384d451",
+        "research/rounds/2026-12-21-additional-pairs/picks.json": "4917dfa782e9a2f5e2cd429f2c9324e4aced93ba26a15d55415d81978cf2db97",
+        "research/treatment/current_v17/ADDITIONAL_PLAN.md": "6d107a406a449db73273bccdaa47bd2fcbb79839492dfffca5e2825906445ee5",
+        "research/rounds/2026-12-21-additional-pairs/outcomes.csv": "77467d6a063290c27615ea911fdb3fc210abdcaa5d8807764497b6724cbf4517"
+      }
+    },
+    {
       "id": "2026-12-21-agreement",
       "status": "Scored",
       "design": "Retrospective. Five choices per held group of chemical families. Earlier assay results were known.",
@@ -174467,6 +176339,926 @@
         "research/rounds/2026-12-21-inverse-rna/picks.json": "61b7844c009ed08a27fce77503e8e84c3b0161c928860f5df2b7ba93a02e2170",
         "research/treatment/current_v17/INVERSE_PLAN.md": "578c634eade41fee6528c45585d6e4b970dafb1494ba624f671db8615a3fd939",
         "research/rounds/2026-12-21-inverse-rna/outcomes.csv": "df41e58017ba89a1c51f9a2ccd70cdf20710c3e3fbb56a5f1d70c251d53c8bc3"
+      }
+    },
+    {
+      "id": "2026-12-21-metabolic-molecule",
+      "status": "Scored",
+      "design": "Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order.",
+      "endpoint": "Fewer serious reports coded “Hip fracture” in at least two informative trials, with a pooled upper 95% odds ratio limit below one.",
+      "source": "research/treatment/current_v17/METABOLIC_PLAN.md",
+      "title": "Which three of nine small molecules merit a closer look at serious event reports?",
+      "results": [
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Both signs",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Even points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · First gene replay",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Negative only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Odd points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Positive only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Subtract reference",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Both signs",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Even points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · First gene replay",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured · Negative only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Odd points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Positive only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured · Subtract reference",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Both signs",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Even points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · First gene replay",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Negative only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Odd points",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1422",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Positive only",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Subtract reference",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039507",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study size",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL385517",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-metabolic-molecule/round.json": "768272014384cd4838b2cdb0de10457201529f3ec5030c398dc04ebc1494642f",
+        "research/rounds/2026-12-21-metabolic-molecule/picks.json": "ede265bf117659cd42dec2914ce1c381111f72cdd5cfcfcc34eee9ff1dcd3b8e",
+        "research/treatment/current_v17/METABOLIC_PLAN.md": "5782b0416257276581916bb6e7a46243d2dbc27bd01869f7aa3d2ba99dbce3b2",
+        "research/rounds/2026-12-21-metabolic-molecule/outcomes.csv": "084db15fae24b24258d890a950b076880d724a3123f84b77c2cece98fd02598d"
+      }
+    },
+    {
+      "id": "2026-12-21-metabolic-target",
+      "status": "Scored",
+      "design": "Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order.",
+      "endpoint": "Fewer serious reports coded “Hip fracture” in at least two informative trials, with a pooled upper 95% odds ratio limit below one.",
+      "source": "research/treatment/current_v17/METABOLIC_PLAN.md",
+      "title": "Which three of all 15 medicines merit a closer look at serious event reports?",
+      "results": [
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107841",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.3333333333333333
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2107841",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2108027",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL414357",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL376359",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL237500",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2105762",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.6666666666666666
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2048484",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study size",
+          "hits": 0,
+          "budget": 3,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.3333333333333333
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL429910",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2108724",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2107830",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-metabolic-target/round.json": "4a022113a6072e69e64618ec8dfbbf87f1608fbcfe554f005f795741ed3ccf16",
+        "research/rounds/2026-12-21-metabolic-target/picks.json": "67cdaccfffbc839b42d56c25a80d2a613de4b89ebaabdde53e5a360aa1861dca",
+        "research/treatment/current_v17/METABOLIC_PLAN.md": "5782b0416257276581916bb6e7a46243d2dbc27bd01869f7aa3d2ba99dbce3b2",
+        "research/rounds/2026-12-21-metabolic-target/outcomes.csv": "409231cfc5be9daf23b56e26d59ef01f7ba42256938cd5d9048984f854392d46"
       }
     },
     {

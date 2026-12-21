@@ -1,0 +1,11 @@
+comparison,kind,check,first_start,first_n,second_start,second_n,decision,df,first_clusters,second_clusters,first_effective,second_effective,before,after,worst,first_events,second_events,unadjusted,first_pct,second_pct,difference,low,high,se,p
+all,drug class,main,219,204,770,711,few outcomes,,,,,,,,,,,,,,,,,,
+2012-16,drug class,period,84,74,350,325,few outcomes,,,,,,,,,,,,,,,,,,
+2017-23,drug class,period,135,130,420,386,few outcomes,,,,,,,,,,,,,,,,,,
+limb,drug class,limb,219,204,770,711,few outcomes,,,,,,,,,,,,,,,,,,
+stairs,drug class,stairs,156,153,522,515,comparable,156,128,326,89.215681028042667,180.0657293846873,0.60826489375531079,0.012406804894445457,years_on,28,82,0.68683724098580257,16.488719315172858,17.122201155494913,-0.63348184032205523,-7.3416595395525448,6.0746958589084343,3.3960512953665076,0.85226772666094219
+women,drug class,women,127,119,368,340,few outcomes,,,,,,,,,,,,,,,,,,
+women_bone,drug class,women_bone,<10,<10,13,12,few people,,,,,,,,,,,,,,,,,,
+sustained,drug class,sustained,171,161,624,577,few outcomes,,,,,,,,,,,,,,,,,,
+other members,drug class,other,191,177,505,471,few outcomes,,,,,,,,,,,,,,,,,,
+no insulin,drug class,subset,183,169,656,610,few outcomes,,,,,,,,,,,,,,,,,,

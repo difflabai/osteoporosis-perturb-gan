@@ -10,6 +10,12 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
+### Could a diabetes drug prevent falls?
+
+**We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](research/treatment/current_v17/METABOLIC.md)
+
+![Fewer serious low blood sugar reports with DPP-4 inhibitors than with sulfonylureas in both sets of diabetes trials. The direction for serious falls reversed, with 8 versus 2 in the follow-up trials.](docs/metabolic.svg)
+
 ### Can the model recognize a real drug response?
 
 Only sometimes. In 30 women, a score using six genes picked up the expected difference between denosumab and placebo in **93% of comparisons**. A simple score got **92%**. The six genes gave no clear answer in a separate study of estradiol. [See both tests](research/treatment/current_v17/FORMATION.md)
@@ -3156,6 +3162,42 @@ A correct warning means over 30% inhibition of an osteoblast ATP signal at 2.5 �
 | Reversed average · without either | 0 / 20 | 0 |
 | Ridge · without CellGemma | 0 / 20 | 0 |
 
+### Which medicine in each of 13 trials had fewer serious reports?
+
+An exact two-sided 95% interval below equal odds for the chosen medicine on “Hip fracture”. Retain all missing or inconclusive outcomes. Development comparison. One decision per trial. Same medicines may recur. A tie uses a slot and stays unresolved. Do not treat slots as independent treatments. [Source](research/treatment/current_v17/ADDITIONAL_PLAN.md) · [Registered lists](research/rounds/2026-12-21-additional-pairs/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 0 / 13 | 13 |
+| Compressed target | 0 / 13 | 13 |
+| Compressed · Both signs | 0 / 13 | 13 |
+| Compressed · Even points | 0 / 13 | 13 |
+| Compressed · First gene replay | 0 / 13 | 13 |
+| Compressed · Negative only | 0 / 13 | 13 |
+| Compressed · Odd points | 0 / 13 | 13 |
+| Compressed · Positive only | 0 / 13 | 13 |
+| Compressed · Subtract reference | 0 / 13 | 13 |
+| Measured target | 0 / 13 | 13 |
+| Measured · Both signs | 0 / 13 | 13 |
+| Measured · Even points | 0 / 13 | 13 |
+| Measured · First gene replay | 0 / 13 | 13 |
+| Measured · Negative only | 0 / 13 | 13 |
+| Measured · Odd points | 0 / 13 | 13 |
+| Measured · Positive only | 0 / 13 | 13 |
+| Measured · Subtract reference | 0 / 13 | 13 |
+| Number of drugs | 0 / 13 | 13 |
+| Other indications | 0 / 13 | 13 |
+| ParticleGAN target | 0 / 13 | 13 |
+| ParticleGAN · Both signs | 0 / 13 | 13 |
+| ParticleGAN · Even points | 0 / 13 | 13 |
+| ParticleGAN · First gene replay | 0 / 13 | 13 |
+| ParticleGAN · Negative only | 0 / 13 | 13 |
+| ParticleGAN · Odd points | 0 / 13 | 13 |
+| ParticleGAN · Positive only | 0 / 13 | 13 |
+| ParticleGAN · Subtract reference | 0 / 13 | 13 |
+| Reference target activity | 0 / 13 | 13 |
+| Study size | 0 / 13 | 13 |
+
 ### Testing a fifth choice by agreement
 
 Active Shn3 response with both checks clear. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/AGREEMENT_PLAN.md) · [Registered lists](research/rounds/2026-12-21-agreement/picks.json)
@@ -3693,6 +3735,57 @@ Myeloid RNA clears the noise, plate and cell share checks in all three donors. R
 | Reverse · measured | 0 / 10 | 0 |
 | Reverse · projected average | 0 / 10 | 0 |
 | Three neighbors | 0 / 10 | 0 |
+
+### Which three of nine small molecules merit a closer look at serious event reports?
+
+Fewer serious reports coded “Hip fracture” in at least two informative trials, with a pooled upper 95% odds ratio limit below one. Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order. [Source](research/treatment/current_v17/METABOLIC_PLAN.md) · [Registered lists](research/rounds/2026-12-21-metabolic-molecule/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 0 / 3 | 2 |
+| Compressed target | 0 / 3 | 3 |
+| Compressed · Both signs | 0 / 3 | 3 |
+| Compressed · Even points | 0 / 3 | 3 |
+| Compressed · First gene replay | 0 / 3 | 2 |
+| Compressed · Negative only | 0 / 3 | 3 |
+| Compressed · Odd points | 0 / 3 | 2 |
+| Compressed · Positive only | 0 / 3 | 2 |
+| Compressed · Subtract reference | 0 / 3 | 3 |
+| Measured target | 0 / 3 | 3 |
+| Measured · Both signs | 0 / 3 | 2 |
+| Measured · Even points | 0 / 3 | 3 |
+| Measured · First gene replay | 0 / 3 | 2 |
+| Measured · Negative only | 0 / 3 | 3 |
+| Measured · Odd points | 0 / 3 | 2 |
+| Measured · Positive only | 0 / 3 | 2 |
+| Measured · Subtract reference | 0 / 3 | 2 |
+| Number of drugs | 0 / 3 | 3 |
+| Other indications | 0 / 3 | 3 |
+| ParticleGAN target | 0 / 3 | 3 |
+| ParticleGAN · Both signs | 0 / 3 | 3 |
+| ParticleGAN · Even points | 0 / 3 | 3 |
+| ParticleGAN · First gene replay | 0 / 3 | 2 |
+| ParticleGAN · Negative only | 0 / 3 | 3 |
+| ParticleGAN · Odd points | 0 / 3 | 2 |
+| ParticleGAN · Positive only | 0 / 3 | 2 |
+| ParticleGAN · Subtract reference | 0 / 3 | 2 |
+| Reference target activity | 0 / 3 | 2 |
+| Study size | 0 / 3 | 2 |
+
+### Which three of all 15 medicines merit a closer look at serious event reports?
+
+Fewer serious reports coded “Hip fracture” in at least two informative trials, with a pooled upper 95% odds ratio limit below one. Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order. [Source](research/treatment/current_v17/METABOLIC_PLAN.md) · [Registered lists](research/rounds/2026-12-21-metabolic-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 0 / 3 | 2 |
+| Compressed target | 0 / 3 | 3 |
+| Measured target | 0 / 3 | 3 |
+| Number of drugs | 0 / 3 | 3 |
+| Other indications | 0 / 3 | 1 |
+| ParticleGAN target | 0 / 3 | 3 |
+| Reference target activity | 0 / 3 | 2 |
+| Study size | 0 / 3 | 1 |
 
 ### Equivalent notation · New fractures · molecule ranking
 

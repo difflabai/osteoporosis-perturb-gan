@@ -1,0 +1,691 @@
+trial,series,drug,against,previous,term,left_arm,right_arm,status,a,n,b,m,organ,assessment,notes,active_per_1000,control_per_1000,difference_per_1000,severity
+NCT01243424,discovery,linagliptin,glimepiride,True,Fall,0,1,complete,31,3023,44,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,10.254713860403573,14.617940199335548,-4.3632263389319741,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Hip fracture,0,1,complete,7,3023,16,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3155805491233874,5.3156146179401995,-3.0000340688168126,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Hypoglycaemia,0,1,complete,3,3023,29,3010,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,0.9923916639100232,9.6345514950166109,-8.6421598311065875,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,People with any serious report,0,1,complete,1403,3023,1448,3010,,,,464.10850148858748,481.06312292358803,-16.95462143500054,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Reported deaths,0,1,complete,308,3023,336,3010,,,,101.88554416142904,111.62790697674419,-9.7423628153151398,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Ankle fracture,0,1,complete,6,3023,11,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.9847833278200464,3.654485049833887,-1.6697017220138406,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Cervical vertebral fracture,0,1,complete,2,3023,0,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0,0.6615944426066821,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Comminuted fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Facial bones fracture,0,1,complete,1,3023,2,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.66445182724252494,-0.33365460593918389,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Femoral neck fracture,0,1,complete,4,3023,4,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.3231888852133642,1.3289036544850499,-0.0057147692716856113,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Femur fracture,0,1,complete,9,3023,6,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.9771749917300694,1.9933554817275747,0.98381951000249501,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Fibula fracture,0,1,complete,1,3023,2,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.66445182724252494,-0.33365460593918389,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Foot fracture,0,1,complete,1,3023,4,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,1.3289036544850499,-0.99810643318170877,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Forearm fracture,0,1,complete,1,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.33222591362126247,-0.0014286923179214028,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Fracture displacement,0,1,complete,0,3023,3,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.99667774086378735,-0.99667774086378724,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Fracture of penis,0,1,complete,1,3023,0,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0,0.33079722130334105,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Hand fracture,0,1,complete,2,3023,2,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0.66445182724252494,-0.0028573846358428056,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Humerus fracture,0,1,complete,1,3023,6,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,1.9933554817275747,-1.6625582604242335,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Ilium fracture,0,1,complete,1,3023,0,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0,0.33079722130334105,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Impacted fracture,0,1,complete,1,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.33222591362126247,-0.0014286923179214028,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Jaw fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Lower limb fracture,0,1,complete,7,3023,5,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3155805491233874,1.6611295681063123,0.65445098101707488,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Lumbar vertebral fracture,0,1,complete,3,3023,2,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.9923916639100232,0.66445182724252494,0.32793983666749815,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Multiple fractures,0,1,complete,1,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.33222591362126247,-0.0014286923179214028,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Patella fracture,0,1,complete,2,3023,0,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0,0.6615944426066821,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Pathological fracture,0,1,complete,2,3023,1,3010,Musculoskeletal and connective tissue disorders,SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0.33222591362126247,0.32936852898541968,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Pelvic fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Pubis fracture,0,1,complete,2,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0.33222591362126247,0.32936852898541968,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Radius fracture,0,1,complete,2,3023,6,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,1.9933554817275747,-1.3317610391208925,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Rib fracture,0,1,complete,5,3023,4,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.6539861065167052,1.3289036544850499,0.32508245203165537,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Skull fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Spinal compression fracture,0,1,complete,8,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.6463777704267284,0.33222591362126247,2.314151856805466,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Spinal fracture,0,1,complete,2,3023,4,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,1.3289036544850499,-0.66730921187836778,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Sternal fracture,0,1,complete,0,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,0.33222591362126247,-0.33222591362126247,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Thoracic vertebral fracture,0,1,complete,2,3023,0,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0,0.6615944426066821,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Tibia fracture,0,1,complete,3,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.9923916639100232,0.33222591362126247,0.66016575028876068,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Ulna fracture,0,1,complete,1,3023,3,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.99667774086378735,-0.66588051956044625,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Upper limb fracture,0,1,complete,2,3023,2,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.6615944426066821,0.66445182724252494,-0.0028573846358428056,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Wrist fracture,0,1,complete,1,3023,1,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.33079722130334105,0.33222591362126247,-0.0014286923179214028,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Fall,0,1,complete,3,776,2,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,3.865979381443299,2.5806451612903225,1.2853342201529765,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Hypoglycaemia,0,1,complete,0,776,3,775,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,0,3.870967741935484,-3.870967741935484,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,People with any serious report,0,1,complete,135,776,162,775,,,,173.96907216494844,209.03225806451613,-35.063185899567692,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Ankle fracture,0,1,complete,2,776,2,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.5773195876288661,2.5806451612903225,-0.0033255736614566482,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Avulsion fracture,0,1,complete,1,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.2886597938144331,0,1.2886597938144331,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Femoral neck fracture,0,1,complete,1,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.2886597938144331,0,1.2886597938144331,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Fibula fracture,0,1,complete,2,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.5773195876288661,0,2.5773195876288661,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Foot fracture,0,1,complete,1,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.2886597938144331,0,1.2886597938144331,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Humerus fracture,0,1,complete,0,776,1,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,1.2903225806451613,-1.2903225806451613,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Lumbar vertebral fracture,0,1,complete,0,776,1,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,1.2903225806451613,-1.2903225806451613,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Ulna fracture,0,1,complete,1,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.2886597938144331,0,1.2886597938144331,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Upper limb fracture,0,1,complete,1,776,0,775,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.2886597938144331,0,1.2886597938144331,serious
+NCT00622284,repeat,linagliptin,glimepiride,True,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Fall,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Hip fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Hypoglycaemia,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Severe Hypoglycemia,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,People with any serious report,2,4,complete,1,66,1,65,,,,15.151515151515152,15.384615384615385,-0.23310023310023353,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Reported deaths,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Ankle fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Avulsion fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Cervical vertebral fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Clavicle fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Comminuted fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Facial bones fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Femoral neck fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Femur fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Fibula fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Foot fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Forearm fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Fracture displacement,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Fracture of penis,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Hand fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Humerus fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Ilium fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Impacted fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Jaw fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Lower limb fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Lumbar vertebral fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Multiple fractures,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Patella fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Pathological fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Pelvic fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Pubis fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Radius fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Rib fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Skull fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Spinal compression fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Spinal fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Sternal fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Stress fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Thoracic vertebral fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Tibia fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Ulna fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Upper limb fracture,2,4,absent,,,,,,,,,,,serious
+NCT00309608,repeat,linagliptin,glimepiride,False,Wrist fracture,2,4,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Fall,0+1,2,complete,2,1751,0,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.1422044545973729,0,1.1422044545973729,serious
+NCT00856284,other,alogliptin,glipizide,False,Hip fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Hypoglycaemia,0+1,2,complete,0,1751,1,869,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,0,1.1507479861910241,-1.1507479861910241,serious
+NCT00856284,other,alogliptin,glipizide,False,Severe Hypoglycemia,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,People with any serious report,0+1,2,complete,183,1751,81,869,,,,104.51170759565963,93.210586881472963,11.301120714186666,serious
+NCT00856284,other,alogliptin,glipizide,False,Reported deaths,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Ankle fracture,0+1,2,complete,3,1751,1,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,1.7133066818960594,1.1507479861910241,0.56255869570503514,serious
+NCT00856284,other,alogliptin,glipizide,False,Avulsion fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Cervical vertebral fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Clavicle fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Comminuted fracture,0+1,2,complete,1,1751,0,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.57110222729868643,0,0.57110222729868643,serious
+NCT00856284,other,alogliptin,glipizide,False,Facial bones fracture,0+1,2,complete,0,1751,1,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,1.1507479861910241,-1.1507479861910241,serious
+NCT00856284,other,alogliptin,glipizide,False,Femoral neck fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Femur fracture,0+1,2,complete,1,1751,0,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.57110222729868643,0,0.57110222729868643,serious
+NCT00856284,other,alogliptin,glipizide,False,Fibula fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Foot fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Forearm fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Fracture displacement,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Fracture of penis,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Hand fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Humerus fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Ilium fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Impacted fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Jaw fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Lower limb fracture,0+1,2,complete,0,1751,1,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,1.1507479861910241,-1.1507479861910241,serious
+NCT00856284,other,alogliptin,glipizide,False,Lumbar vertebral fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Multiple fractures,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Patella fracture,0+1,2,complete,0,1751,1,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,1.1507479861910241,-1.1507479861910241,serious
+NCT00856284,other,alogliptin,glipizide,False,Pathological fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Pelvic fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Pubis fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Radius fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Rib fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Skull fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Spinal compression fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Spinal fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Sternal fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Stress fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Thoracic vertebral fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Tibia fracture,0+1,2,complete,1,1751,0,869,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0.57110222729868643,0,0.57110222729868643,serious
+NCT00856284,other,alogliptin,glipizide,False,Ulna fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Upper limb fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00856284,other,alogliptin,glipizide,False,Wrist fracture,0+1,2,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Fall,0,1,complete,1,588,0,584,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.7006802721088434,0,1.7006802721088434,serious
+NCT00094770,other,sitagliptin,glipizide,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,People with any serious report,0,1,complete,64,588,73,584,,,,108.84353741496598,125,-16.156462585034017,serious
+NCT00094770,other,sitagliptin,glipizide,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Ankle fracture,0,1,complete,0,588,1,584,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,0,1.7123287671232876,-1.7123287671232876,serious
+NCT00094770,other,sitagliptin,glipizide,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Lower limb fracture,0,1,complete,1,588,1,584,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.7006802721088434,1.7123287671232876,-0.011648495014444102,serious
+NCT00094770,other,sitagliptin,glipizide,False,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Radius fracture,0,1,complete,1,588,1,584,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.7006802721088434,1.7123287671232876,-0.011648495014444102,serious
+NCT00094770,other,sitagliptin,glipizide,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Tibia fracture,0,1,complete,1,588,0,584,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.7006802721088434,0,1.7006802721088434,serious
+NCT00094770,other,sitagliptin,glipizide,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00094770,other,sitagliptin,glipizide,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Fall,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Hip fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Hypoglycaemia,1,2,complete,1,302,0,307,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,3.3112582781456954,0,3.3112582781456954,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Severe Hypoglycemia,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,People with any serious report,1,2,complete,32,302,36,307,,,,105.96026490066225,117.26384364820846,-11.303578747546213,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Reported deaths,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Ankle fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Avulsion fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Cervical vertebral fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Clavicle fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Comminuted fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Facial bones fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Femoral neck fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Femur fracture,1,2,complete,1,302,0,307,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,3.3112582781456954,0,3.3112582781456954,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Fibula fracture,1,2,complete,0,302,1,307,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,3.2573289902280131,-3.2573289902280131,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Foot fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Forearm fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Fracture displacement,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Fracture of penis,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Hand fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Humerus fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Ilium fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Impacted fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Jaw fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Lower limb fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Lumbar vertebral fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Multiple fractures,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Patella fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Pathological fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Pelvic fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Pubis fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Radius fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Rib fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Skull fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Spinal compression fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Spinal fracture,1,2,complete,1,302,0,307,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,3.3112582781456954,0,3.3112582781456954,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Sternal fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Stress fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Thoracic vertebral fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Tibia fracture,1,2,complete,0,302,1,307,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,3.2573289902280131,-3.2573289902280131,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Ulna fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Upper limb fracture,1,2,absent,,,,,,,,,,,serious
+NCT00838903,other,sitagliptin,glimepiride,True,Wrist fracture,1,2,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,People with any serious report,0,1,complete,16,516,11,518,,,,31.007751937984494,21.235521235521237,9.7722307024632613,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Clavicle fracture,0,1,complete,0,516,1,518,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,0,1.9305019305019304,-1.9305019305019306,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Humerus fracture,0,1,complete,1,516,0,518,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.9379844961240309,0,1.9379844961240309,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Patella fracture,0,1,complete,1,516,0,518,"Injury, poisoning and procedural complications",NON_SYSTEMATIC_ASSESSMENT,,1.9379844961240309,0,1.9379844961240309,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00701090,other,sitagliptin,glimepiride,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Fall,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Hypoglycaemia,0,1,complete,0,359,1,359,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,0,2.785515320334262,-2.785515320334262,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,People with any serious report,0,1,complete,41,359,32,359,,,,114.20612813370474,89.136490250696383,25.069637883008351,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Ankle fracture,0,1,complete,0,359,1,359,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,2.785515320334262,-2.785515320334262,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Femur fracture,0,1,complete,1,359,0,359,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.785515320334262,0,2.785515320334262,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Hand fracture,0,1,complete,1,359,0,359,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.785515320334262,0,2.785515320334262,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Lumbar vertebral fracture,0,1,complete,2,359,0,359,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,5.5710306406685239,0,5.5710306406685239,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01006603,other,saxagliptin,glimepiride,True,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Fall,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,People with any serious report,0,1,complete,54,428,55,430,,,,126.16822429906541,127.90697674418605,-1.7387524451206449,serious
+NCT00575588,other,saxagliptin,glipizide,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Femoral neck fracture,0,1,complete,1,428,0,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3364485981308412,0,2.3364485981308412,serious
+NCT00575588,other,saxagliptin,glipizide,False,Femur fracture,0,1,complete,0,428,1,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,2.3255813953488373,-2.3255813953488373,serious
+NCT00575588,other,saxagliptin,glipizide,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Humerus fracture,0,1,complete,0,428,1,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,2.3255813953488373,-2.3255813953488373,serious
+NCT00575588,other,saxagliptin,glipizide,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Lumbar vertebral fracture,0,1,complete,1,428,0,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3364485981308412,0,2.3364485981308412,serious
+NCT00575588,other,saxagliptin,glipizide,False,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Patella fracture,0,1,complete,1,428,0,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3364485981308412,0,2.3364485981308412,serious
+NCT00575588,other,saxagliptin,glipizide,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00575588,other,saxagliptin,glipizide,False,Upper limb fracture,0,1,complete,1,428,0,430,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,2.3364485981308412,0,2.3364485981308412,serious
+NCT00575588,other,saxagliptin,glipizide,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,People with any serious report,0,1,complete,24,375,18,375,,,,64,48,16,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01682759,other,omarigliptin,glimepiride,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,People with any serious report,0,1,complete,7,241,6,236,,,,29.045643153526971,25.423728813559322,3.6219143399676481,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT01189890,other,sitagliptin,glimepiride,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Fall,0,1,complete,2,222,0,219,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,9.0090090090090094,0,9.0090090090090094,serious
+NCT00707993,other,alogliptin,glipizide,False,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,People with any serious report,0,1,complete,16,222,13,219,,,,72.072072072072075,59.360730593607308,12.711341478464769,serious
+NCT00707993,other,alogliptin,glipizide,False,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Multiple fractures,0,1,complete,1,222,0,219,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,4.5045045045045047,0,4.5045045045045047,serious
+NCT00707993,other,alogliptin,glipizide,False,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Stress fracture,0,1,complete,0,222,1,219,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,4.5662100456621006,-4.5662100456620998,serious
+NCT00707993,other,alogliptin,glipizide,False,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00707993,other,alogliptin,glipizide,False,Upper limb fracture,0,1,complete,1,222,0,219,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,4.5045045045045047,0,4.5045045045045047,serious
+NCT00707993,other,alogliptin,glipizide,False,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Fall,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Hip fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Hypoglycaemia,0,1,complete,1,210,4,212,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,4.7619047619047619,18.867924528301888,-14.106019766397123,serious
+NCT00509262,other,sitagliptin,glipizide,True,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,People with any serious report,0,1,complete,36,210,38,212,,,,171.42857142857142,179.24528301886792,-7.8167115902964825,serious
+NCT00509262,other,sitagliptin,glipizide,True,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Femur fracture,0,1,complete,0,210,1,212,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,0,4.716981132075472,-4.7169811320754711,serious
+NCT00509262,other,sitagliptin,glipizide,True,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Patella fracture,0,1,complete,1,210,0,212,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,4.7619047619047619,0,4.7619047619047628,serious
+NCT00509262,other,sitagliptin,glipizide,True,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Pelvic fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509262,other,sitagliptin,glipizide,True,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Fall,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Hip fracture,0,1,complete,1,64,0,65,"Injury, poisoning and procedural complications",,,15.625,0,15.625,serious
+NCT00509236,other,sitagliptin,glipizide,True,Hypoglycaemia,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Severe Hypoglycemia,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,People with any serious report,0,1,complete,23,64,22,65,,,,359.375,338.46153846153845,20.913461538461519,serious
+NCT00509236,other,sitagliptin,glipizide,True,Reported deaths,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Ankle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Avulsion fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Cervical vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Clavicle fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Comminuted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Facial bones fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Femoral neck fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Femur fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Fibula fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Foot fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Forearm fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Fracture displacement,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Fracture of penis,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Hand fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Humerus fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Ilium fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Impacted fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Jaw fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Lower limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Lumbar vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Multiple fractures,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Patella fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Pathological fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Pelvic fracture,0,1,complete,1,64,0,65,"Injury, poisoning and procedural complications",,,15.625,0,15.625,serious
+NCT00509236,other,sitagliptin,glipizide,True,Pubis fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Radius fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Rib fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Skull fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Spinal compression fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Spinal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Sternal fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Stress fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Thoracic vertebral fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Tibia fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Ulna fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Upper limb fracture,0,1,absent,,,,,,,,,,,serious
+NCT00509236,other,sitagliptin,glipizide,True,Wrist fracture,0,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Fall,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Hip fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Hypoglycaemia,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Severe Hypoglycemia,3,1,complete,9,1268,28,1254,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,7.0977917981072558,22.328548644338117,-15.230756846230861,serious
+NCT01794143,open,sitagliptin,glimepiride,False,People with any serious report,3,1,complete,272,1268,315,1254,,,,214.51104100946372,251.19617224880383,-36.685131239340087,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Reported deaths,3,1,complete,41,1268,43,1254,,,,32.334384858044167,34.290271132376397,-1.9558862743322345,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Ankle fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Avulsion fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Cervical vertebral fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Clavicle fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Comminuted fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Facial bones fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Femoral neck fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Femur fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Fibula fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Foot fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Forearm fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Fracture displacement,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Fracture of penis,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Hand fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Humerus fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Ilium fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Impacted fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Jaw fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Lower limb fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Lumbar vertebral fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Multiple fractures,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Patella fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Pathological fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Pelvic fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Pubis fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Radius fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Rib fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Skull fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Spinal compression fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Spinal fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Sternal fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Stress fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Thoracic vertebral fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Tibia fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Ulna fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Upper limb fracture,3,1,absent,,,,,,,,,,,serious
+NCT01794143,open,sitagliptin,glimepiride,False,Wrist fracture,3,1,absent,,,,,,,,,,,serious
+NCT01243424,discovery,linagliptin,glimepiride,True,Fall,0,1,complete,151,3023,170,3010,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,49.950380416804499,56.478405315614616,-6.5280248988101235,other
+NCT01243424,discovery,linagliptin,glimepiride,True,Hypoglycaemia,0,1,complete,299,3023,1067,3010,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,98.908369169698972,354.48504983388705,-255.5766806641881,other
+NCT00622284,repeat,linagliptin,glimepiride,True,Fall,0,1,absent,,,,,,,,,,,other
+NCT00622284,repeat,linagliptin,glimepiride,True,Hypoglycaemia,0,1,complete,55,776,267,775,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,70.876288659793815,344.51612903225805,-273.63984037246428,other
+NCT00309608,repeat,linagliptin,glimepiride,False,Fall,2,4,absent,,,,,,,,,,,other
+NCT00309608,repeat,linagliptin,glimepiride,False,Hypoglycaemia,2,4,absent,,,,,,,,,,,other
+NCT00856284,other,alogliptin,glipizide,False,Fall,0+1,2,absent,,,,,,,,,,,other
+NCT00856284,other,alogliptin,glipizide,False,Hypoglycaemia,0+1,2,complete,24,1751,91,869,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,13.706453455168475,104.7180667433832,-91.011613288214718,other
+NCT00094770,other,sitagliptin,glipizide,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT00094770,other,sitagliptin,glipizide,False,Hypoglycaemia,0,1,complete,31,588,199,584,Metabolism and nutrition disorders,NON_SYSTEMATIC_ASSESSMENT,,52.721088435374149,340.75342465753425,-288.03233622216004,other
+NCT00838903,other,sitagliptin,glimepiride,True,Fall,1,2,complete,7,302,0,307,"Injury, poisoning and procedural complications",SYSTEMATIC_ASSESSMENT,,23.178807947019866,0,23.17880794701987,other
+NCT00838903,other,sitagliptin,glimepiride,True,Hypoglycaemia,1,2,complete,24,302,102,307,Musculoskeletal and connective tissue disorders,SYSTEMATIC_ASSESSMENT,,79.47019867549669,332.24755700325733,-252.7773583277606,other
+NCT00701090,other,sitagliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT00701090,other,sitagliptin,glimepiride,False,Hypoglycaemia,0,1,incomplete,,,,,,,Other-event denominators exceed enrollment. No estimate.,,,,other
+NCT01006603,other,saxagliptin,glimepiride,True,Fall,0,1,absent,,,,,,,,,,,other
+NCT01006603,other,saxagliptin,glimepiride,True,Hypoglycaemia,0,1,absent,,,,,,,,,,,other
+NCT00575588,other,saxagliptin,glipizide,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT00575588,other,saxagliptin,glipizide,False,Hypoglycaemia,0,1,complete,15,428,165,430,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,35.046728971962615,383.72093023255815,-348.67420126059557,other
+NCT01682759,other,omarigliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT01682759,other,omarigliptin,glimepiride,False,Hypoglycaemia,0,1,complete,21,375,110,375,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,56,293.33333333333331,-237.33333333333334,other
+NCT01189890,other,sitagliptin,glimepiride,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT01189890,other,sitagliptin,glimepiride,False,Hypoglycaemia,0,1,complete,3,241,15,236,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,12.448132780082988,63.559322033898304,-51.111189253815319,other
+NCT00707993,other,alogliptin,glipizide,False,Fall,0,1,absent,,,,,,,,,,,other
+NCT00707993,other,alogliptin,glipizide,False,Hypoglycaemia,0,1,complete,0,222,8,219,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,0,36.529680365296805,-36.529680365296798,other
+NCT00509262,other,sitagliptin,glipizide,True,Fall,0,1,absent,,,,,,,,,,,other
+NCT00509262,other,sitagliptin,glipizide,True,Hypoglycaemia,0,1,complete,12,210,35,212,Metabolism and nutrition disorders,SYSTEMATIC_ASSESSMENT,,57.142857142857146,165.09433962264151,-107.95148247978436,other
+NCT00509236,other,sitagliptin,glipizide,True,Fall,0,1,absent,,,,,,,,,,,other
+NCT00509236,other,sitagliptin,glipizide,True,Hypoglycaemia,0,1,complete,4,64,7,65,Metabolism and nutrition disorders,,,62.5,107.69230769230769,-45.192307692307701,other
+NCT01794143,open,sitagliptin,glimepiride,False,Fall,3,1,absent,,,,,,,,,,,other
+NCT01794143,open,sitagliptin,glimepiride,False,Hypoglycaemia,3,1,absent,,,,,,,,,,,other
