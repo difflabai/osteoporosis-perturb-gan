@@ -39,6 +39,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **The type of cell changed both picks.** ParticleGAN and a simple average agreed in both cell types. We couldn’t test CellGemma on these two pairs because its small molecule list left out teriparatide. [Which drugs could we compare?](research/treatment/current_v17/COMPARATORS.md)
 
+**The model learned something about the drugs, but couldn’t pick a winner.** Training on more blood measurements improved drug matching from 52% to 60%. Chemical structure alone reached 63%. None of 121 drugs passed all the checks in three donors. This test can’t tell us which drug would prevent a fracture. [What we learned from the repeats](research/treatment/current_v17/CALIBRATION.md)
+
 After we fixed training, the model learned how bone cells change as they mature. A simple average still predicted the difference more accurately in people left out of training. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)

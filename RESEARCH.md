@@ -68,6 +68,10 @@ After we fixed training, the model learned how bone cells change as they mature.
 
 ![Lab repeats agreed on the order 68% of the time at the high level and 59% at lower levels. Regression matched the high-level order 58% of the time. ParticleGAN matched 53% and 55%.](docs/order.svg)
 
+**The model learned something about the drugs, but couldn’t pick a winner.** Training on more blood measurements improved drug matching from 52% to 60%. Chemical structure alone reached 63%. None of 121 drugs passed all the checks in three donors. This test can’t tell us which drug would prevent a fracture. [What we learned from the repeats](research/treatment/current_v17/CALIBRATION.md)
+
+![None of 121 drugs passed in all three donors. The model matched 60% of drug pairs, chemistry 63% and lab repeats 84%.](docs/calibration.svg)
+
 **ParticleGAN went from six to eight complete lab passes in 20.** A simpler model got nine. A vote on one pick per group cut our count to five. The only extra medicine to pass was cortisone acetate, which carries a fracture warning. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![Allowing negative weights raised bone lab passes from six to eight. Voting reduced this to five. The forest had nine in 20.](docs/signed.svg)
@@ -3204,6 +3208,34 @@ Active Shn3 response with both checks clear. A missing result earns no pass. Ret
 | Full ridge | 0 / 20 | 0 |
 | Joint Full logistic | 0 / 20 | 0 |
 | Stack ridge | 0 / 20 | 0 |
+
+### Osteoporosis · learning myeloid RNA
+
+Myeloid RNA clears the noise, plate and cell share checks in all three donors. Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training. [Source](research/treatment/current_v17/CALIBRATION_PLAN.md) · [Registered lists](research/rounds/2026-12-21-calibration/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Amount | 0 / 10 | 0 |
+| Chemistry | 0 / 10 | 0 |
+| Chemistry + Compressed | 0 / 10 | 0 |
+| Chemistry + Measured | 0 / 10 | 0 |
+| Chemistry + ParticleGAN | 0 / 10 | 0 |
+| Chemistry + Tissue | 0 / 10 | 0 |
+| Chemistry + Vehicle | 0 / 10 | 0 |
+| Fit Compressed | 0 / 10 | 0 |
+| Fit Measured | 0 / 10 | 0 |
+| Fit ParticleGAN | 0 / 10 | 0 |
+| Fit Tissue | 0 / 10 | 0 |
+| Fit Vehicle | 0 / 10 | 0 |
+| Projection | 0 / 10 | 0 |
+| Raw Compressed | 0 / 10 | 0 |
+| Raw Measured | 0 / 10 | 0 |
+| Raw ParticleGAN | 0 / 10 | 0 |
+| Raw Tissue | 0 / 10 | 0 |
+| Raw Vehicle | 0 / 10 | 0 |
+| Shuffled training | 0 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| Training mean | 0 / 10 | 0 |
 
 ### Longer responses · New fractures · molecule ranking
 
