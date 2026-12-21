@@ -1,0 +1,29 @@
+first,second,method,label,margin,choice,parent,tie,outcome
+hydrochlorothiazide,amlodipine,Thiazide prior,Thiazide prior,1,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,direct_formation,Measured · Formation,0.0038262422435646351,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,direct_breakdown,Measured · Breakdown,-0.027194164348061746,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,direct_positive,Measured · Positive position,0.015672737861421704,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,direct_negative,Measured · Negative position,-0.01936211216584232,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,direct_odd,Measured · Odd samples,-0.016376361162972919,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,direct_even,Measured · Even samples,-0.0069800118899873975,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,direct_joint,Measured · Both,-0.011683961052248556,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,direct_uncached,Measured · Original first position,0.017056835642352254,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,direct_adjusted,Measured · Reference subtracted,-0.016736734797528019,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_formation,Compressed · Formation,0.0055886548575185616,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,projected_breakdown,Compressed · Breakdown,-0.029704995306594956,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_positive,Compressed · Positive position,0.017694275109065842,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,projected_negative,Compressed · Negative position,-0.025235170106223663,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_odd,Compressed · Odd samples,-0.014223471559658913,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_even,Compressed · Even samples,-0.0083116169751167503,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_joint,Compressed · Both,-0.012058170224538199,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,projected_uncached,Compressed · Original first position,0.01794117814273017,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,projected_adjusted,Compressed · Reference subtracted,-0.016338670278771686,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_formation,ParticleGAN · Formation,0.0034086648033090682,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,generated_breakdown,ParticleGAN · Breakdown,-0.038047729135911722,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_positive,ParticleGAN · Positive position,0.020411457127401104,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,generated_negative,ParticleGAN · Negative position,-0.027959952327956235,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_odd,ParticleGAN · Odd samples,-0.013641063170778867,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_even,ParticleGAN · Even samples,-0.020655576088092056,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_joint,ParticleGAN · Both,-0.017319532166301325,amlodipine,CHEMBL1491,False,unknown
+hydrochlorothiazide,amlodipine,generated_uncached,ParticleGAN · Original first position,0.019895386208795801,hydrochlorothiazide,CHEMBL435,False,unknown
+hydrochlorothiazide,amlodipine,generated_adjusted,ParticleGAN · Reference subtracted,-0.019235149764140019,amlodipine,CHEMBL1491,False,unknown

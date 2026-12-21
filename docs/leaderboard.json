@@ -174470,6 +174470,470 @@
       }
     },
     {
+      "id": "2026-12-21-pressure",
+      "status": "Scored",
+      "design": "Retrospective. One prespecified pair. Count an unclear difference as unresolved for both arms. Other benefits and harms affect any decision.",
+      "endpoint": "Fewer people with serious hip fracture reports in the same trial and an exact 95% odds interval excluding one.",
+      "source": "research/treatment/current_v17/PRESSURE_PLAN.md",
+      "title": "Which addition to benazepril would we check for fewer hip fractures?",
+      "results": [
+        {
+          "method": "Compressed · Both",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Breakdown",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Even samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Formation",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Negative position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Odd samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Original first position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Positive position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Compressed · Reference subtracted",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Both",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Breakdown",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Even samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Formation",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Negative position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Odd samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Original first position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Positive position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured · Reference subtracted",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Both",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Breakdown",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Even samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Formation",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Negative position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Odd samples",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Original first position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Positive position",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN · Reference subtracted",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1491",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Thiazide prior",
+          "hits": 0,
+          "budget": 1,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL435",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-pressure/round.json": "cf91792e71acb9921a6020f54cc2953adee744969a649bb09e2ec2e466621730",
+        "research/rounds/2026-12-21-pressure/picks.json": "e1a934df9103463ab7d6e7edd3230347d37835cccf41b6db803160e3f2b629e7",
+        "research/treatment/current_v17/PRESSURE_PLAN.md": "c296aa7a2608ca4ef3f21d6892b477f2fa15207a6954563e224281e884b9d0ba",
+        "research/rounds/2026-12-21-pressure/outcomes.csv": "2165dcb186d663baf08eb9357026fdf283179b4de00e83dc920b9fd1211fbf41"
+      }
+    },
+    {
       "id": "2026-12-21-prior-use",
       "status": "Scored",
       "design": "Retrospective. We reserved every candidate family across all groups and compared five choices per rule. Clinical and historical database matches can include experimental or withdrawn compounds. The smaller product subset and earlier search are reported separately.",
