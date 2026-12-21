@@ -2,6 +2,8 @@
 
 **No. Our model’s warning was unreliable.** We flagged budesonide for a closer look at bone loss. The choice changed in 304 of 343 comparisons that described exactly the same drugs. In the largest one-year comparison, fractures were reported in **46 of 2,144** people with budesonide and **44 of 2,125** without it.
 
+**Writing the same amount two ways changed our warning.** We would drop the drug-specific flag. The hip scan result still warrants a closer look at longer follow-up. [See both entries side by side](INHALER_PLASMA.md)
+
 **Why keep the question open?** A smaller study found a little more hip bone loss with budesonide. It could have been a chance difference. The study excluded people with severe osteoporosis and a single year says little about long-term fracture risk. The next useful comparison would track fractures and loss of independence over several years in people who already have fragile bones.
 
 ![The original model flagged budesonide. Of 343 combinations of equivalent chemical descriptions, budesonide was flagged 39 times, fluticasone furoate 134 times and fluticasone propionate 170 times. One-year fracture percentages were similar in ETHOS.](../../../docs/inhaler-bone.svg)

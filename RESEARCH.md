@@ -12,7 +12,7 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ### Did the inhaler we flagged lead to more fractures?
 
-**We couldn’t show an increase.** ParticleGAN and CellGemma flagged budesonide, but the choice changed when we rewrote the same molecules. In a large COPD trial, **2.1%** of people in each group had a fracture over one year. A smaller study leaves open the possibility of extra bone loss at the hip. [See why we checked and what is still unknown](research/treatment/current_v17/INHALER_BONE.md)
+**We couldn’t show an increase.** In a large COPD trial, **2.1%** of people in each group had a fracture over one year. ParticleGAN and CellGemma flagged budesonide. [Rewriting the same number](research/treatment/current_v17/INHALER_PLASMA.md) moved the flag to another inhaler. [Why the hip scans still matter](research/treatment/current_v17/INHALER_BONE.md)
 
 ![Budesonide was flagged in 39 of 343 ways of writing the same three drugs. In ETHOS, 46 of 2,144 people with budesonide and 44 of 2,125 without it had a fracture.](docs/inhaler-bone.svg)
 
