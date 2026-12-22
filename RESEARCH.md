@@ -10,6 +10,12 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ![ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.](docs/comparators.svg)
 
+### Did adverse events lead more people to leave?
+
+**Possibly with teriparatide.** More people left after an adverse event in both trials, but chance could explain either gap. We also checked two other fracture trials. With abaloparatide, about **four more people in 100** left for this reason than on placebo. [Compare benefits and reasons for leaving](research/treatment/current_v17/COMPLETION.md).
+
+![Adverse-event exits per 100. For teriparatide we estimate 1.2 more than risedronate and 5.6 more than alendronate. Against placebo, abaloparatide had 4.35 more and romosozumab had virtually no difference.](docs/completion.svg)
+
 ### Did the weekly tablet prevent more fractures?
 
 **We couldn’t tell.** We checked fracture counts behind the scan results. More women gained spine density on weekly risedronate after breakfast than on the daily tablet before breakfast. The gap was uncertain. **Two women in each group** had a new spine fracture at one year. ParticleGAN got the direction right on nine density comparisons, but a simple curve came closer on size. [Check the schedules and fractures](research/treatment/current_v17/RESPONDERS.md).

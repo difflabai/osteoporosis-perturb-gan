@@ -1,0 +1,73 @@
+method,trial,drug,side,rank,picked,scope,threshold,benefit,exit_difference,lower,upper,exit_status,combined
+formation_direct,NCT00051558,teriparatide,left,1,True,registry,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,registry,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_direct,NCT00051558,alendronate,right,1,True,registry,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,registry,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,registry,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,registry,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_projected,NCT00051558,alendronate,right,1,True,registry,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,registry,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,registry,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,registry,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_generated,NCT00051558,alendronate,right,1,True,registry,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,registry,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_direct,NCT00051558,teriparatide,left,1,True,registry,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,registry,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_direct,NCT00051558,alendronate,right,1,True,registry,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,registry,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,registry,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,registry,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_projected,NCT00051558,alendronate,right,1,True,registry,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,registry,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,registry,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,registry,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_generated,NCT00051558,alendronate,right,1,True,registry,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,registry,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_direct,NCT00051558,teriparatide,left,1,True,registry,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,registry,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_direct,NCT00051558,alendronate,right,1,True,registry,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,registry,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,registry,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,registry,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_projected,NCT00051558,alendronate,right,1,True,registry,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,registry,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,registry,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,registry,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_generated,NCT00051558,alendronate,right,1,True,registry,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,registry,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_direct,NCT00051558,teriparatide,left,1,True,with reports,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,with reports,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_direct,NCT00051558,alendronate,right,1,True,with reports,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,with reports,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,with reports,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,with reports,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_projected,NCT00051558,alendronate,right,1,True,with reports,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,with reports,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,with reports,1,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,with reports,1,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_generated,NCT00051558,alendronate,right,1,True,with reports,1,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,with reports,1,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,uncertain,miss
+formation_direct,NCT00051558,teriparatide,left,1,True,with reports,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,with reports,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_direct,NCT00051558,alendronate,right,1,True,with reports,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,with reports,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,with reports,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,with reports,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_projected,NCT00051558,alendronate,right,1,True,with reports,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,with reports,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,with reports,2,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,with reports,2,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,uncertain,unresolved
+breakdown_generated,NCT00051558,alendronate,right,1,True,with reports,2,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,with reports,2,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_direct,NCT00051558,teriparatide,left,1,True,with reports,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_direct,NCT01709110,teriparatide,left,1,True,with reports,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_direct,NCT00051558,alendronate,right,1,True,with reports,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_direct,NCT01709110,risedronate,right,1,True,with reports,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_projected,NCT00051558,teriparatide,left,1,True,with reports,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_projected,NCT01709110,teriparatide,left,1,True,with reports,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_projected,NCT00051558,alendronate,right,1,True,with reports,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_projected,NCT01709110,risedronate,right,1,True,with reports,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss
+formation_generated,NCT00051558,teriparatide,left,1,True,with reports,5,pass,5.6074766355140175,-0.4197584391082018,11.699654125209165,uncertain,unresolved
+formation_generated,NCT01709110,teriparatide,left,1,True,with reports,5,pass,1.171303074670571,-1.6658609732074674,4.0223360502933705,below,met both
+breakdown_generated,NCT00051558,alendronate,right,1,True,with reports,5,fail,-5.6074766355140175,-11.699654125209165,0.4197584391082018,below,miss
+breakdown_generated,NCT01709110,risedronate,right,1,True,with reports,5,fail,-1.171303074670571,-4.0223360502933705,1.6658609732074674,below,miss

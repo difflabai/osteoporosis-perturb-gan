@@ -2,6 +2,8 @@
 
 **We can’t tell.** We paired each change in spine density with the number of women whose scan improved. A weekly risedronate tablet taken after breakfast looked a little better on that measure. At one year, **two women in each group** had a new spine fracture. For a clearer example of fewer fractures, see [abaloparatide against placebo](#where-did-we-see-fewer-fractures). No new use for a medicine emerged.
 
+[Check why people left the trial](COMPLETION.md#does-the-weekly-tablet-help) and how we resolved conflicting time labels in the safety record.
+
 ![Weekly versus daily risedronate. 87.4% versus 81.5% gained spine density. Two women per group had a new spine fracture at one year, and two versus five by two years.](../../../docs/response.svg)
 
 ## What would switching schedules change?
