@@ -1,0 +1,19 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "diagnostics.csv": "b6199d9851921a82122cf7098ab055e682f36d74f78820e7bb03e696d766022e",
+    "requests.json": "51b69d393b4d6f8356072ae86fbed67e47e3ffb5ef31cff2291d5646f4ddf730",
+    "scores.csv": "df1266efb0ab50fb9e58a21d9b5511ab73936e09b816f48f9fb84045dd272a60"
+  },
+  "vectors": {
+    "breakdown": "a4c7b788f7f2993e71cd07cfe7ddd664911f6dddd9f062aa48638a34c3449176",
+    "formation": "f66d0469ca1b9d8e6f5c830cc89830661a5d8431a4cd3a12f97d5b33168f47e9"
+  }
+}
