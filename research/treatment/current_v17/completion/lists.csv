@@ -1,0 +1,13 @@
+method,trial,drug,side,rank,picked
+formation_direct,NCT00051558,teriparatide,left,1,True
+formation_direct,NCT01709110,teriparatide,left,1,True
+breakdown_direct,NCT00051558,alendronate,right,1,True
+breakdown_direct,NCT01709110,risedronate,right,1,True
+formation_projected,NCT00051558,teriparatide,left,1,True
+formation_projected,NCT01709110,teriparatide,left,1,True
+breakdown_projected,NCT00051558,alendronate,right,1,True
+breakdown_projected,NCT01709110,risedronate,right,1,True
+formation_generated,NCT00051558,teriparatide,left,1,True
+formation_generated,NCT01709110,teriparatide,left,1,True
+breakdown_generated,NCT00051558,alendronate,right,1,True
+breakdown_generated,NCT01709110,risedronate,right,1,True

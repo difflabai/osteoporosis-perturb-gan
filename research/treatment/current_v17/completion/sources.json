@@ -1,0 +1,27 @@
+{
+  "fields": "NCTId,BriefTitle,HasResults,EligibilityModule,DesignModule,ArmsInterventionsModule,OutcomeMeasuresModule,ParticipantFlowModule,AdverseEventsModule,ConditionsModule,StatusModule",
+  "files": {
+    "COMPLETION_PLAN.md": "d52e8a04a81300261d557e3d8b440fffe46233d8a6e83cd1e2c819cd43d7af30",
+    "comparators/harms.csv": "3f892c6d109c6b12629b538f7258d0673ae301e6bef605e3b0ff012fed34fea4",
+    "comparators/population.csv": "1ff3c1b1ae889cbfbc7e5e70c06a5b75c867c3985da5ff0ad3b00fb9400adb92",
+    "comparators/protocols.csv": "0138d894acd8a0ac0b6ea59ce9c9a30ead75570b8ff3ebbb4acc5ac5ac655955",
+    "comparators/results.csv": "1a204802e5807fe9868def65e461e65d67c1af6c429e5bf4cef91dadaa1c5a1f",
+    "comparators_choices.csv": "d2c36d2d4efa7f90bd40cc10bb006db7e03b331c7b4a374acb0d73170a4b0ffc",
+    "completion_source.py": "c68fad6f910d217832fae6e7a5805f6ddf3c61a9e84606cbd43a6f6d2ea945bb",
+    "everyday/harms.csv": "29d75dc85a89c4def6665f31fb43ce0f77d8d40fd064bbb5683f2a045232e2e2",
+    "everyday/population.csv": "f1557abf1b6ba47d517884473e055fd2c5af6fda42097038b362e6d663235153",
+    "everyday/protocols.csv": "33755de6fdb64f83d046b7205e83a37f0fd69de6f4db2ab0272351f64749a6ca",
+    "everyday/results.csv": "605b6aa6179a6d33b743a8f51dd38f7050403efdde0a9cb4225e078ffbffd0ca",
+    "everyday_choices.csv": "0772e9d9938d517b0aaa90e5aa5e211bec3df1176b9998eb081b3ec0a8ad6f42",
+    "formation/choices.csv": "d1797a4a8af51d242dad1d3fd39576b4ae2900025e67eba9509807ff3e599c66",
+    "outside_search.py": "13415185fb73bdeef8da36a9111376c05eae39acc68f077dce8e09d62e72e82e",
+    "responder_fetch.py": "d3b4deb8d383c805f0c86e793549e87717a85b6289b085216f8af6d54378a286"
+  },
+  "lists": "6eeb37255671b4f5aec592dc54d1707409b8e1c38caeeafab6d71346f2fdb3ab",
+  "sources": "6ec8a49afd3e58b1d3d3c759dcb1667d1e8e8aa306d2ef90cfe186c988002559",
+  "study": "osteo",
+  "version": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-21T10:00:04"
+  }
+}
