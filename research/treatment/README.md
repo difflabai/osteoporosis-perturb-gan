@@ -14,7 +14,7 @@
 
 ### What we’d check next
 
-For people with diabetes at high risk of fracture, we’d compare **linagliptin** with **glimepiride**. We found fewer serious reports of low blood sugar with linagliptin. We couldn’t confirm fewer falls or broken hips. [Compare the diabetes drugs](current_v17/METABOLIC.md)
+For older people with diabetes who are at risk of falling, we’d compare **linagliptin** with **glimepiride**. We found fewer serious low blood sugar reports with linagliptin. Two trials disagreed about broken hips. [What the two trials showed](current_v17/MATCHED_REPORTS.md)
 
 ### What could change the decision?
 
@@ -29,13 +29,19 @@ We recovered zoledronic acid by counting how many fractures a treatment prevente
 [Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](../../STUDY_GUIDE.md)
 
 <details>
-<summary>What did the other fracture trials find?</summary>
+<summary>See more drug comparisons and model results</summary>
 
 ## Did a blood pressure medicine help prevent fractures?
 
 **We couldn’t confirm fewer fractures.** Comparing people on the same other blood pressure medicines gave us nine usable comparisons, up from six. We saw higher hip density with hydrochlorothiazide and with valsartan than with amlodipine. Our model had picked amlodipine both times. People taking valsartan also reported less new trouble with stairs. We couldn’t confirm a difference in walking. [See the scans, fractures and mobility results](current_v17/BLOOD_PRESSURE.md)
 
 ![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](../../docs/blood-pressure.svg)
+
+## We found more hip fractures under other names.
+
+**We still can’t say which drug prevents more broken hips.** Looking for fractures at the neck of the thigh bone helped us compare eight trials, up from three. The largest comparison favored linagliptin over glimepiride. A smaller one went the other way. [Check the 30 trials](current_v17/MATCHED_REPORTS.md)
+
+![Of 18 drug pairs, six had a lower rate of serious hip fracture reports on one drug. Changing one case could change all six results, one pair at a time.](../../docs/matched-reports.svg)
 
 ## Did the cell scores alone pick zoledronic acid?
 

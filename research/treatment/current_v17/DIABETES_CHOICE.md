@@ -2,6 +2,8 @@
 
 **We have no usable answer for that pair.** Our model picked empagliflozin. [Their trial](https://clinicaltrials.gov/study/NCT01177813?tab=results) didn’t list the hip fracture outcome we needed. Across 11 trials of related drugs, we found just one person with a serious event labeled hip fracture. That trial tested a different drug.
 
+[What changed when we compared 30 diabetes trials?](MATCHED_REPORTS.md) Our strongest reason to study linagliptin is fewer serious reports of low blood sugar. The hip fracture results conflict.
+
 ![Only one trial listed hip fractures. One person on canagliflozin and none on sitagliptin had one. There was no hip fracture count for empagliflozin versus sitagliptin.](../../../docs/diabetes-choice.svg)
 
 **What the trials tell us.** The [one hip fracture report](https://clinicaltrials.gov/study/NCT01137812?tab=results) was among 377 people taking canagliflozin. There were none among 378 taking sitagliptin. A [different trial](https://clinicaltrials.gov/study/NCT02532855?tab=results) listed one fracture of the femoral neck on each side. We kept the terms separate. These trials did not establish an effect on fragility fractures in people with osteoporosis.
