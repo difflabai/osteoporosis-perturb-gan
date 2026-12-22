@@ -36,7 +36,7 @@
 
 ## Did hip density predict fewer spine fractures?
 
-**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](research/treatment/current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use.
+**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](research/treatment/current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use. **Could the cell model help?** We tested nine medicines by leaving out each drug class in turn. Combining ParticleGAN and CellGemma underestimated the benefit of zoledronic acid. [Hip density alone was more accurate](research/treatment/current_v17/MOLECULE_FORECAST.md).
 
 ![By year three, 3.86% on placebo had a new spine fracture. With denosumab, ParticleGAN predicted 1.62%, similar trials predicted 1.59% and X-rays showed 1.47%.](docs/outside.svg)
 

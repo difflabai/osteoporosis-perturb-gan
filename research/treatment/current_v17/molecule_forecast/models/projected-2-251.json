@@ -1,0 +1,61 @@
+{
+  "arm": "projected",
+  "center": 0.003963415067146489,
+  "drugs": 8,
+  "fold": 2,
+  "held": "osteo",
+  "matrix": "ec22605401df4e4abc297f20d00db2651fc6d2b86a4a888aff338fe3ea552af0",
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "69c05c84b1f0ca97a95883295475c85fae457808af6d5d85e631df934f50c473",
+      "params": "6afad5e7b4ab49e8400830def31a8242876cacdf41fd4614901ae85127e3bd8c",
+      "step": 750
+    },
+    {
+      "draws": "6fe6c6a731c7b9e1f3b0f0a2c65425dc6007013791130e684f810832d30dfbfb",
+      "params": "0efd42743c3ab4e84c13b49b6371177c7f0a3c35071ef6c5fdf5ba6f0f7ef748",
+      "step": 1500
+    },
+    {
+      "draws": "d0ea0e1a9db42ada1baec7b7069bd641c13c2bd44aef0b315414d4b1e43333d0",
+      "params": "48f23bfa8c65eae4cdfd8fd804f9de03b59d95dce25261b437d45cbd1ae406fa",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.7997031092599802,
+    0.012720756044711293,
+    0.642392690390765
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "BZA",
+    "FIT-CF",
+    "FIT-VF",
+    "GENERATIONS",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "MEN",
+    "MORE",
+    "PEARL",
+    "VERT-NA"
+  ],
+  "weights": "9f93eabcd6842ab7f4831419bffeefa87c7234ed9da5e255b555f6d624de733f"
+}

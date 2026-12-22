@@ -1,0 +1,52 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "drugs": 3,
+  "fold": 0,
+  "held": "osteo",
+  "matrix": "da5603070a2ec0e8a6dc0a0faa75ff0157cca6ee5f57cd3a0d31c3a3ea39a0be",
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "df165931fc384cc6121aed6a36b5937794b9fc567267331a0a5b3e6e8b12bc94",
+      "params": "f6ac51325789242311d774329af511ad845edd8d06fe5225ea7a6ea7711ab5e8",
+      "step": 750
+    },
+    {
+      "draws": "9f9e02bc09beb7cdf084e3eb5ae186076fabd0bd5ec9e9aeb87fb7ff9250bace",
+      "params": "32fa6a6392d79245589cc4e2ef1d52bee2afe8458c9b1b3e902144dc2ebedcea",
+      "step": 1500
+    },
+    {
+      "draws": "71f9c23bb61d6bb48bd12369961f8d7046f35b7725aafd3068ec7bf77a807abd",
+      "params": "cfb427d22f1fb7975f36c5acbabbb270cffdd5565d6211813939110e70b3dc4a",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.969719403131099,
+    0.6111361610420092
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "LOFT",
+    "MORE"
+  ],
+  "weights": "52950246a9009306a12db679d1f01b7866b9b7c91414a136c2bf0b207da4121d"
+}
