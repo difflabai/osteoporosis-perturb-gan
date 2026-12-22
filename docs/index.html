@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osteoporosis · We missed the better drug in both fracture trials. · DiffLab</title>
-<meta name="description" content="Our model picked risedronate in one trial and alendronate in another. In both, fewer people on teriparatide had a new spine fracture on scans. We found no new use for a drug.">
+<title>Osteoporosis · Zoledronic acid helped in all three trials we matched. · DiffLab</title>
+<meta name="description" content="About 3 to 6 fewer people in 100 had a new spine fracture on X-ray over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first.">
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=rank-22">
+<link rel="stylesheet" href="research.css?v=trials-22">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -31,11 +31,36 @@
 <section class="lead" id="drug-search">
   <div class="wrap comparison">
     <div class="finding">
-      <p class="eyebrow">Did our search find a new use for a drug in osteoporosis?</p>
-      <h1>We missed the better drug in both fracture trials.</h1>
-      <p>Our model picked <strong>risedronate</strong> in one trial and <strong>alendronate</strong> in another. In both, fewer people on <strong>teriparatide</strong> had a new spine fracture on scans. We found no new use for a drug. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PRESSURE.md">A separate trial of two blood pressure drugs</a> recorded too few hip fractures to tell which was better.</p>
+      <p class="eyebrow">Can an existing drug prevent spine fractures in osteoporosis?</p>
+      <h1>Zoledronic acid helped in all three trials we matched.</h1>
+      <p><strong>About 3 to 6 fewer people in 100 had a new spine fracture on X-ray</strong> over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first.</p>
 
     </div>
+
+    <figure>
+      <a class="enlarge" href="same-question.svg" aria-label="Open full-size chart. Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.">
+        <img src="same-question.svg" width="540" height="440" alt="Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>New spine fractures on X-ray</caption><thead><tr><th scope="col">Study</th><th scope="col">Treated</th><th scope="col">Placebo</th><th scope="col">Fewer per 100</th><th scope="col">95% range</th></tr></thead><tbody><tr><th scope="row">Men</th><td data-label="Treated">9/553</td><td data-label="Placebo">28/574</td><td data-label="Fewer per 100">3.3</td><td data-label="95% range">1.2 to 5.5</td></tr><tr><th scope="row">Women · HORIZON</th><td data-label="Treated">63/2822</td><td data-label="Placebo">220/2853</td><td data-label="Fewer per 100">5.5</td><td data-label="95% range">4.4 to 6.6</td></tr><tr><th scope="row">Japan · ZONE</th><td data-label="Treated">10/330</td><td data-label="Placebo">29/327</td><td data-label="Fewer per 100">5.8</td><td data-label="95% range">2.2 to 9.7</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/same_question/observed.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p><strong>We matched results in men, women and a mostly female group in Japan.</strong> One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_EVIDENCE.md">Check the scans, harms and forecasts</a></p>
+
+    </div>
+  </div>
+</section>
+<section class="wrap priority" id="initial-search">
+  <div>
+    <p class="eyebrow">Our earlier drug search</p>
+    <h2>We missed the better drug in both fracture trials.</h2>
+    <p>Our model picked <strong>risedronate</strong> in one trial and <strong>alendronate</strong> in another. In both, fewer people on <strong>teriparatide</strong> had a new spine fracture on scans. We found no new use for a drug. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/PRESSURE.md">A separate trial of two blood pressure drugs</a> recorded too few hip fractures to tell which was better.</p>
+
+    <p><strong>ParticleGAN</strong> learned from cells that break down bone. We repeated the test with cells that build bone. <strong>Both picks changed to teriparatide.</strong> A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
+
+  </div>
 
     <figure>
       <a class="enlarge" href="comparators.svg" aria-label="Open full-size chart. ParticleGAN chose the drug with more new spine fractures in both trials. The rates were 12.0% with risedronate versus 5.4% with teriparatide and 7.7% with alendronate versus 1.7% with teriparatide.">
@@ -46,11 +71,6 @@
         <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/comparators/results.csv">Source data</a>
       </figcaption>
     </figure>
-    <div class="context">
-      <p><strong>ParticleGAN</strong> learned from cells that break down bone. We repeated the test with cells that build bone. <strong>Both picks changed to teriparatide.</strong> A simple average made the same switch. We already knew the trial results, so we can’t count these as new wins. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
-
-    </div>
-  </div>
 </section>
 <section class="wrap priority" id="trial-exits">
   <div>
