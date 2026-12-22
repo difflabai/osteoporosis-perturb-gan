@@ -1,0 +1,39 @@
+{
+  "examples": "b9b45e1c34739dd712103a031fe86e823c973ec8aaa7faa1e8cc908733325002",
+  "held": "osteo",
+  "pairs": 348,
+  "records": [
+    {
+      "draws": "14263baef5d13dfcab5c3241b5d8c43d0e63ba9ba89d3b336f103e9159b6a715",
+      "params": "160d618d3ae8f8318b9e254ff71577de4adac923bde8cd0e0a2b183ee97db887",
+      "step": 0
+    },
+    {
+      "draws": "87ab77e30b2194091c4257a5ee993e8875e6bd61ce77c9cf17d7cacdac666565",
+      "params": "33b04f08670df370968281ec1ea45ac5d02dab1dd21f69845cb373da600bbf7f",
+      "step": 300
+    },
+    {
+      "draws": "9cd45ccc09004ea7a320fa8c2d4504f155b51e9ca408e8db69be9144e6125071",
+      "params": "b71ff32ecac99ef37e35479819706b57c0cc4e2514fe14b20ee239c127c691f1",
+      "step": 750
+    },
+    {
+      "draws": "39af61fd1f426074bd0e33b519e45183521b4200166cebe818ca5e5e1b295c6d",
+      "params": "87414e319d4ff52aaeecce049ad23caeef3804fff734a752f15c20436e4960ed",
+      "step": 1200
+    }
+  ],
+  "scope": "soft-controller",
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

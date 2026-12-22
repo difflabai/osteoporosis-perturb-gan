@@ -1,0 +1,39 @@
+{
+  "examples": "9d86e273f9c41558721733f8b6a3f9faa49303583f63324d62f7e6fc0fdc4e29",
+  "held": "osteo",
+  "pairs": 345,
+  "records": [
+    {
+      "draws": "070d3bed522d1a331a9b317f6ffce458d678f4d5baad0fd9035a76595c42c403",
+      "params": "5b86cd6470beaa53b0fccccfce8152c093b4e464a9f2d1c9d461d6e9f9de95cf",
+      "step": 0
+    },
+    {
+      "draws": "41559e1cd510e0fd642a9c52a213509d09e5005f35a4b01ff41676777ce0728d",
+      "params": "7b2987fe118ed1178de0f3fd0df7d242db062a6716bd49080c64eafe03e18696",
+      "step": 300
+    },
+    {
+      "draws": "9784311d462905d7aa6f695a16725d52941916747887b80d195406b54c7d0def",
+      "params": "52310701e4e6300e7f2d83ddc7798aec5bc07d9f0f4e865d843afdb608774dad",
+      "step": 750
+    },
+    {
+      "draws": "d53230d42d2f1b70c5f764a5377cd85b55524e92b996985434bcc88c0d7285ac",
+      "params": "e18a85fc31531e563325ddfb68715ff7bb97fc7095a1d0c5672d1d6f1358caf6",
+      "step": 1200
+    }
+  ],
+  "scope": "magnitude-alz",
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

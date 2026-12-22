@@ -1,0 +1,39 @@
+{
+  "examples": "011d3b93bc6e8d854a1c8589b360e15ad19a2160c68fed123736a9c6c650d3a7",
+  "held": "osteo",
+  "pairs": 345,
+  "records": [
+    {
+      "draws": "14263baef5d13dfcab5c3241b5d8c43d0e63ba9ba89d3b336f103e9159b6a715",
+      "params": "160d618d3ae8f8318b9e254ff71577de4adac923bde8cd0e0a2b183ee97db887",
+      "step": 0
+    },
+    {
+      "draws": "961e795b01118a17b142167220e5a0317c8bf2c03bdad2c93c19ff8cd6be5bea",
+      "params": "466406dd11e72b28ff4835da466953c9fa190647bfc90d130cec1397932c4f65",
+      "step": 300
+    },
+    {
+      "draws": "b98cd950b47d76e471a4df1241174b19a88be5d09c3102bcaab9563c4abd7e6b",
+      "params": "06382f0a973f6a26e16bc33bb0cc95881fe8f76334233b15ee20a3a177ae80f9",
+      "step": 750
+    },
+    {
+      "draws": "8fd732bbabd0f32c0dfc8aef6404e2e7c7b225c279239426db6563ff830a171a",
+      "params": "e8df196a8f04fc19152c6b60b9aeb27faaf6c36f019dad3691ac6b2b0af23e1f",
+      "step": 1200
+    }
+  ],
+  "scope": "permuted-controller",
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

@@ -6,6 +6,8 @@
 
 We used lung and Alzheimer’s trials to combine 16 scores from drug targets, tissue samples and Google’s CellGemma. With two places, the search kept **one favorable result with a serious warning and one miss**. Two of four drugs had fewer fractures in the selected trials, one fell short and one was unclear. Choosing the two largest trials found both favorable results. This is a different test from [comparing teriparatide with two alternatives](COMPARATORS.md).
 
+[Counting the size of the benefit](PREFERENCES.md) moved zoledronic acid to first and dropped odanacatib. The change came from the starting rule.
+
 ## What is worth following up?
 
 **Zoledronic acid** was third. Over two years [1.6% of men on treatment vs 4.9% on placebo](https://pubmed.ncbi.nlm.nih.gov/23113482/) had a new spine fracture visible on X-ray. That is about three fewer per 100. [Eleven in each group](https://clinicaltrials.gov/study/NCT00439647?tab=results) left because of adverse events. A [second trial in older women](https://clinicaltrials.gov/study/NCT02589600?tab=results) studied a different fracture outcome and didn’t show the same advantage. Use the men’s study to check whether a future search can find a known benefit.

@@ -1,0 +1,39 @@
+{
+  "examples": "eba9baf84979497ba28bf49684802e3e923d527ed54815de074a3b65926e84f2",
+  "held": "osteo",
+  "pairs": 52,
+  "records": [
+    {
+      "draws": "e8d30a6257c48aa524f915a3d07ffa99aa922a73f9dfc054e103736b1c5e85df",
+      "params": "5b86cd6470beaa53b0fccccfce8152c093b4e464a9f2d1c9d461d6e9f9de95cf",
+      "step": 0
+    },
+    {
+      "draws": "a9b602378082e44e03bd10c45506708a136ec64d7040d93f64fd1fe5bfd23843",
+      "params": "91882c7a8452569b924f05a9de378717df4ca99da66e72f8ca56f622a8c6762d",
+      "step": 300
+    },
+    {
+      "draws": "f6e15feed156767ae78d7e1e50051d6e2adda9f7104872659f94e30ff86588c8",
+      "params": "dede53bb993e7fa1a279580689852e6627073372def35d02996f53d6916c63af",
+      "step": 750
+    },
+    {
+      "draws": "59daada5d13d437774eb7fdffca4a784df2f3496f5b9efc1d86443685388dc4c",
+      "params": "2b91b7e5dfd50b974c16ba1f75823b80dae82d4021f5125e82f959055e0034d6",
+      "step": 1200
+    }
+  ],
+  "scope": "original-alz_tanh",
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

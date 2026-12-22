@@ -1,0 +1,39 @@
+{
+  "examples": "a8ab84782364f4f690a7736e7f3810e942a04fa0376b6b6fe1591dc41a236ed5",
+  "held": "osteo",
+  "pairs": 52,
+  "records": [
+    {
+      "draws": "14263baef5d13dfcab5c3241b5d8c43d0e63ba9ba89d3b336f103e9159b6a715",
+      "params": "160d618d3ae8f8318b9e254ff71577de4adac923bde8cd0e0a2b183ee97db887",
+      "step": 0
+    },
+    {
+      "draws": "34103e250235944c4d2c1726316854fab81f97eda9107369e3459faa49b1ab06",
+      "params": "34cec86c85f0edd489b50a757452332c28dfb7874861b08f7b238d3d81ce4203",
+      "step": 300
+    },
+    {
+      "draws": "bf5fec2e7c2e8e976c050c6ac4195e97019d138f146c75fa4ab387a7660a9ae6",
+      "params": "5da41a9a891ce1f9afc299c024fba2b72f3ff8865d6c1ea04de6d00aba8bfe25",
+      "step": 750
+    },
+    {
+      "draws": "92f589306bdd14cb40e59ba3e52d09b3738541e2591854212291cf9679f16aad",
+      "params": "7dbeaf1e1a8be87f0215977efa008af89dd232f450c04d0b1d313a81aa50a6c3",
+      "step": 1200
+    }
+  ],
+  "scope": "original_measured-controller",
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

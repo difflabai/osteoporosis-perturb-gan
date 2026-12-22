@@ -18,7 +18,7 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ### Did the new search pick zoledronic acid?
 
-**No. It ranked third for two places.** In a separate test of four drugs, ParticleGAN kept both starting picks. Odanacatib reduced fractures but increased strokes. Risedronate’s result was uncertain. We also checked a vitamin K1 trial. A single unreported first fracture could erase the smallest apparent benefit. [Compare all four and check the vitamin K1 counts](research/treatment/current_v17/RANK_TRANSFER.md).
+**No. It ranked third for two places.** In a separate test of four drugs, ParticleGAN kept both starting picks. Odanacatib reduced fractures but increased strokes. Risedronate’s result was uncertain. We also checked a vitamin K1 trial. A single unreported first fracture could erase the smallest apparent benefit. [Compare all four and check the vitamin K1 counts](research/treatment/current_v17/RANK_TRANSFER.md). [Counting the size of the benefit](research/treatment/current_v17/PREFERENCES.md) moved zoledronic acid to first and dropped odanacatib. The change came from the starting rule.
 
 ![Odanacatib and risedronate stayed first and second. Zoledronic acid, which reduced spine fractures, stayed third. Vitamin K1 stayed fourth and its result remains unclear.](docs/rank-transfer.svg)
 
@@ -4205,6 +4205,41 @@ A reported favorable statistical comparison for fractures in osteoporosis in the
 | Initial distance change | 1 / 2 | 0 |
 | ParticleGAN 0.19.1 | 1 / 2 | 0 |
 | Precision change | 1 / 2 | 0 |
+| Random proposals | 1 / 2 | 0 |
+| Small changes to the best 24 | 1 / 2 | 0 |
+| Target · compressed tissue | 1 / 2 | 0 |
+| Target · generated tissue | 1 / 2 | 0 |
+| Target · measured tissue | 1 / 2 | 0 |
+| 1,024 tokens · measured tissue | 0 / 2 | 1 |
+
+### Can a wider search improve our picks for fractures in osteoporosis?
+
+A favorable statistical comparison for fractures in osteoporosis in the largest eligible study after the updated review. We check repeat results and harms separately. Retrospective. We gave ParticleGAN the same 24 examples under four settings. Only complete pairs at 1,200 updates on the published release appear here. The effect size and software checks are separate. [Source](research/treatment/current_v17/PREFERENCE_PLAN.md) · [Registered lists](research/rounds/2026-12-22-search-diversity/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Ridge regression | 2 / 2 | 0 |
+| Trial size | 2 / 2 | 0 |
+| 1,024 tokens · compressed tissue | 1 / 2 | 0 |
+| 1,024 tokens · generated tissue | 1 / 2 | 0 |
+| 8,192 tokens · compressed tissue | 1 / 2 | 0 |
+| 8,192 tokens · generated tissue | 1 / 2 | 0 |
+| 8,192 tokens · measured tissue | 1 / 2 | 0 |
+| Alzheimer’s settings | 1 / 2 | 0 |
+| Alzheimer’s settings with bounded outputs | 1 / 2 | 0 |
+| Average difference | 1 / 2 | 1 |
+| Average of the top 24 | 1 / 2 | 0 |
+| Best starting rule | 1 / 2 | 0 |
+| Both directions · compressed tissue | 1 / 2 | 1 |
+| Both directions · generated tissue | 1 / 2 | 1 |
+| Both directions · measured tissue | 1 / 2 | 1 |
+| Controller | 1 / 2 | 0 |
+| Controller with linear outputs | 1 / 2 | 0 |
+| Equal weights | 1 / 2 | 0 |
+| First position minus reference on generated tissue | 1 / 2 | 0 |
+| First position · compressed tissue | 1 / 2 | 1 |
+| First position · generated tissue | 1 / 2 | 1 |
+| First position · measured tissue | 1 / 2 | 1 |
 | Random proposals | 1 / 2 | 0 |
 | Small changes to the best 24 | 1 / 2 | 0 |
 | Target · compressed tissue | 1 / 2 | 0 |
