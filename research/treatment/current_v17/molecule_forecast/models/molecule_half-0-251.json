@@ -1,0 +1,53 @@
+{
+  "arm": "molecule_half",
+  "center": 0.00046468693864381894,
+  "drugs": 3,
+  "fold": 0,
+  "held": "osteo",
+  "matrix": "682f577ec9a1b80f4e3e07963f4e86a78c2a70212241d397eb46f486d41a10af",
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "c9df375ae6723300870666085c254f64de74275553231678ad0e8e3e7694baea",
+      "params": "065f1141342d9584640a801925c0198eba32324c151838a894b40742325c9055",
+      "step": 750
+    },
+    {
+      "draws": "642fa95421a630d74b591016d208c22bdbb235b0d05896a8cbc03775a0535230",
+      "params": "5d5d09377c49af562a603d07e65ff8e85a636a113db428b4ea851ae1b6e3ddf8",
+      "step": 1500
+    },
+    {
+      "draws": "436ec66a107e11617bd36f1f945193a40fd9964da7b80261fbbbcb373a4932f7",
+      "params": "8d37a3a58c8b6aee86e7d9846b5a6093bc0668b15381ed64589d0db20f83a23e",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.969719403131099,
+    0.006815884410467459,
+    0.6111361610420092
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "LOFT",
+    "MORE"
+  ],
+  "weights": "52950246a9009306a12db679d1f01b7866b9b7c91414a136c2bf0b207da4121d"
+}

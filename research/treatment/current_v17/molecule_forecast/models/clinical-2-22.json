@@ -1,0 +1,60 @@
+{
+  "arm": "clinical",
+  "center": null,
+  "drugs": 8,
+  "fold": 2,
+  "held": "osteo",
+  "matrix": "febbb9e9142fd4c7b126e7d52b67e93170a7bf5700a66d86529fe4d88f295bb0",
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "88819b70fd00dadff37816a7d60a4cba5685dd5991f2148672981c623ab4f185",
+      "params": "28b36dfc33f002e0d343510cce185540019be8bca04dd37cbd5737e3aee2fa71",
+      "step": 750
+    },
+    {
+      "draws": "66c52e46769569cfc03925095ea21425828fd67434c46d8b9a6788eec7888fdd",
+      "params": "baed34cd269b7ba6ac8856ed57e77979b9bbc45c71ed5bb5bc8e5ce482ae430c",
+      "step": 1500
+    },
+    {
+      "draws": "aa4f5a134aa6404829470389327fce135faddba11016e15769fa7e2819ae9ff4",
+      "params": "7606eee1ea5fe93d9c23f3b579d86af4879f601b7de9e28873fa734925201ca3",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.7997031092599802,
+    0.642392690390765
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "BZA",
+    "FIT-CF",
+    "FIT-VF",
+    "GENERATIONS",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "MEN",
+    "MORE",
+    "PEARL",
+    "VERT-NA"
+  ],
+  "weights": "9f93eabcd6842ab7f4831419bffeefa87c7234ed9da5e255b555f6d624de733f"
+}

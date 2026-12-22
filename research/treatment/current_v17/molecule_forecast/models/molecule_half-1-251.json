@@ -1,0 +1,54 @@
+{
+  "arm": "molecule_half",
+  "center": 0.00624869672957148,
+  "drugs": 3,
+  "fold": 1,
+  "held": "osteo",
+  "matrix": "f96247e9d98042bdc1b856ef5b5c577194f3dc7f9e8ca38346396236a29446d2",
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "5b0012228b0a06bff346043acf6e167dbc7431fee8cb940396993e1471739d05",
+      "params": "0cc7f8ad7dee04d5b7e0c6950a76c59e883243736a3711d520855655bb7b877e",
+      "step": 750
+    },
+    {
+      "draws": "0de40ee2e5cca8e25900ee65e93f60f8d0adcec1c77137b6066e1cd2b4e6bae4",
+      "params": "169a47f4aeb114ffac48a1097aaf9a35231a054a567769889dcb81daec9c80c1",
+      "step": 1500
+    },
+    {
+      "draws": "65d00b1de2cc3151df5ee539034bba27a621029860e3c71092bd9a694978896c",
+      "params": "11e6249cd19b929ced3e5d6030064749ef3f347b8c1657e1faf97b1957014865",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    4.087713297187071,
+    0.011628330579048085,
+    0.843565596452231
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT"
+  ],
+  "weights": "6358e754b7012b5b9c264040726faf052fa2c0ea64f3d5a3864ec5dc8f1aaa50"
+}
