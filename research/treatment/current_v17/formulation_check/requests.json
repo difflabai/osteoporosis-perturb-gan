@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "everyday/panel.csv": "f39b985ad0c0f1f7bd8b23b37ffc0746543a985f52ba0f41c7eee5c1ae694315",
+    "formulation_check/molecules.csv": "66abb355bdf9aaf851a1d0f57c3cbc2aeac36f65ff6bb82be0a663ee670911f1",
+    "formulation_check/profiles.json": "032d7ffb192673d5e8cc477e7a6dfc3d01eef7aec5eca39851f1aeaf816a7247",
+    "formulation_check/prompts.csv": "835bc0e794604d8ae85a2dd3c023d661eeb828650f9b773339d8df7592705cc1",
+    "formulation_infer.py": "26ee9a2ae697587cd88eabbbf3c7ac3c9f67ba7fbb66698eba78d9aa50325842",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30",
+    "second_gene/receipts.json": "e376118966c52647d9879a3136c8fa14df1a3ff73637ac906519ccaceb9a20ae"
+  },
+  "study": "osteo"
+}
