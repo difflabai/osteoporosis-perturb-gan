@@ -31,6 +31,12 @@ We recovered zoledronic acid by counting how many fractures a treatment prevente
 <details>
 <summary>What did the other fracture trials find?</summary>
 
+## Did a blood pressure medicine help prevent fractures?
+
+**We couldn’t confirm fewer fractures.** Comparing people on the same other blood pressure medicines gave us nine usable comparisons, up from six. We saw higher hip density with hydrochlorothiazide and with valsartan than with amlodipine. Our model had picked amlodipine both times. People taking valsartan also reported less new trouble with stairs. We couldn’t confirm a difference in walking. [See the scans, fractures and mobility results](current_v17/BLOOD_PRESSURE.md)
+
+![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](../../docs/blood-pressure.svg)
+
 ## What happened in the two head-to-head trials?
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.

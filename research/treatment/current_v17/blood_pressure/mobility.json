@@ -1,0 +1,22 @@
+{
+  "exploratory": true,
+  "files": {
+    "BLOOD_PRESSURE_MOBILITY_PLAN.md": "8599410d072602b97169968ab6692170da146b3084cb1018f4d7e97cb9013968",
+    "blood_pressure/background.json": "d5522405089d16c660d8cd97292064e230bbb52eea56cc0ad77849d2fb8e67b7",
+    "blood_pressure/mobility_multiple.csv": "9cbac3a0c02afdc3aab5f81637e4ff801f14715f5a06b90ce6cf305eaccaa7e6",
+    "blood_pressure/mobility_panels.csv": "8f486e7d21871d39e075f64262a86c813c421e25b31053283545477d4a501f8c",
+    "blood_pressure/mobility_tasks.csv": "7e53dfb20dd7b651fc7480f6ef8e5f788e93ba81d2ba292e925641b8e4537412",
+    "blood_pressure/mobility_weights.csv": "90e0f0711d9889c36e8f1a76fab16840a146805b0f1dfdd3768ce28284d315fc",
+    "blood_pressure/survey.json": "eaf0b5004b9773ae2d70ce747a2c7189e2a1a49225fd3c0313b22128975d29f3",
+    "blood_pressure_mobility.py": "1d99b0acd571e69827856c65d0b4971d98966437c25b59ba750144f23195407c",
+    "blood_pressure_sensitivity.py": "a21c266655d95495212be0190cbb018894dc09b6fe082503b22bc025ee685106"
+  },
+  "first": "amlodipine",
+  "rule": {
+    "all_panels": true,
+    "follow_up": false,
+    "periods_and_separate": false,
+    "walking_or_standing": false
+  },
+  "second": "valsartan"
+}

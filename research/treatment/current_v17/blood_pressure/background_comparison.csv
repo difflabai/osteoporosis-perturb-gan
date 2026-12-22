@@ -1,0 +1,31 @@
+survey,first,second,primary,coverage,original,current,previous_point,point,supported,direct,direct_point,direct_supported,projected,projected_point,projected_supported,generated,generated_point,generated_supported
+exam,amlodipine,chlorthalidone,False,unavailable,few users,few users,unknown,unknown,unknown,amlodipine,unavailable,unavailable,amlodipine,unavailable,unavailable,amlodipine,unavailable,unavailable
+exam,amlodipine,hydrochlorothiazide,False,retained,comparable,comparable,hydrochlorothiazide,hydrochlorothiazide,hydrochlorothiazide,amlodipine,opposes,opposes,amlodipine,opposes,opposes,amlodipine,opposes,opposes
+exam,amlodipine,lisinopril,False,retained,comparable,comparable,lisinopril,lisinopril,unknown,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable
+exam,amlodipine,losartan,False,retained,comparable,comparable,losartan,losartan,unknown,amlodipine,opposes,unavailable,amlodipine,opposes,unavailable,amlodipine,opposes,unavailable
+exam,amlodipine,valsartan,False,retained,comparable,comparable,valsartan,valsartan,valsartan,valsartan,agrees,agrees,valsartan,agrees,agrees,amlodipine,opposes,opposes
+exam,chlorthalidone,hydrochlorothiazide,False,unavailable,few users,few users,unknown,unknown,unknown,hydrochlorothiazide,unavailable,unavailable,hydrochlorothiazide,unavailable,unavailable,hydrochlorothiazide,unavailable,unavailable
+exam,chlorthalidone,lisinopril,True,unavailable,few users,few users,unknown,unknown,unknown,lisinopril,unavailable,unavailable,lisinopril,unavailable,unavailable,lisinopril,unavailable,unavailable
+exam,chlorthalidone,losartan,False,unavailable,few users,few users,unknown,unknown,unknown,losartan,unavailable,unavailable,losartan,unavailable,unavailable,chlorthalidone,unavailable,unavailable
+exam,chlorthalidone,valsartan,False,unavailable,few users,few users,unknown,unknown,unknown,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable
+exam,hydrochlorothiazide,lisinopril,False,retained,comparable,comparable,hydrochlorothiazide,hydrochlorothiazide,unknown,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable
+exam,hydrochlorothiazide,losartan,False,retained,comparable,comparable,hydrochlorothiazide,hydrochlorothiazide,unknown,hydrochlorothiazide,agrees,unavailable,hydrochlorothiazide,agrees,unavailable,hydrochlorothiazide,agrees,unavailable
+exam,hydrochlorothiazide,valsartan,False,retained,comparable,comparable,valsartan,valsartan,unknown,valsartan,agrees,unavailable,valsartan,agrees,unavailable,valsartan,agrees,unavailable
+exam,lisinopril,losartan,False,retained,comparable,comparable,lisinopril,losartan,unknown,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable
+exam,lisinopril,valsartan,False,retained,comparable,comparable,valsartan,valsartan,unknown,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable
+exam,losartan,valsartan,False,retained,comparable,comparable,valsartan,valsartan,unknown,valsartan,agrees,unavailable,valsartan,agrees,unavailable,valsartan,agrees,unavailable
+follow_up,amlodipine,chlorthalidone,False,unavailable,few users,few outcomes,unknown,unknown,unknown,amlodipine,unavailable,unavailable,amlodipine,unavailable,unavailable,amlodipine,unavailable,unavailable
+follow_up,amlodipine,hydrochlorothiazide,False,retained,comparable,comparable,amlodipine,amlodipine,unknown,amlodipine,agrees,unavailable,amlodipine,agrees,unavailable,amlodipine,agrees,unavailable
+follow_up,amlodipine,lisinopril,False,retained,comparable,comparable,amlodipine,lisinopril,unknown,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable
+follow_up,amlodipine,losartan,False,retained,comparable,comparable,losartan,losartan,unknown,amlodipine,opposes,unavailable,amlodipine,opposes,unavailable,amlodipine,opposes,unavailable
+follow_up,amlodipine,valsartan,False,new,few outcomes,comparable,unknown,amlodipine,unknown,valsartan,opposes,unavailable,valsartan,opposes,unavailable,amlodipine,agrees,unavailable
+follow_up,chlorthalidone,hydrochlorothiazide,False,unavailable,few users,few outcomes,unknown,unknown,unknown,hydrochlorothiazide,unavailable,unavailable,hydrochlorothiazide,unavailable,unavailable,hydrochlorothiazide,unavailable,unavailable
+follow_up,chlorthalidone,lisinopril,True,unavailable,few users,few outcomes,unknown,unknown,unknown,lisinopril,unavailable,unavailable,lisinopril,unavailable,unavailable,lisinopril,unavailable,unavailable
+follow_up,chlorthalidone,losartan,False,unavailable,few users,few outcomes,unknown,unknown,unknown,losartan,unavailable,unavailable,losartan,unavailable,unavailable,chlorthalidone,unavailable,unavailable
+follow_up,chlorthalidone,valsartan,False,unavailable,few users,few users,unknown,unknown,unknown,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable
+follow_up,hydrochlorothiazide,lisinopril,False,retained,comparable,comparable,lisinopril,lisinopril,unknown,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable
+follow_up,hydrochlorothiazide,losartan,False,retained,comparable,comparable,losartan,losartan,unknown,hydrochlorothiazide,opposes,unavailable,hydrochlorothiazide,opposes,unavailable,hydrochlorothiazide,opposes,unavailable
+follow_up,hydrochlorothiazide,valsartan,False,unavailable,few outcomes,few outcomes,unknown,unknown,unknown,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable,valsartan,unavailable,unavailable
+follow_up,lisinopril,losartan,False,retained,comparable,comparable,losartan,losartan,unknown,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable,lisinopril,opposes,unavailable
+follow_up,lisinopril,valsartan,False,new,few outcomes,comparable,unknown,lisinopril,unknown,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable,lisinopril,agrees,unavailable
+follow_up,losartan,valsartan,False,new,few outcomes,comparable,unknown,valsartan,unknown,valsartan,agrees,unavailable,valsartan,agrees,unavailable,valsartan,agrees,unavailable

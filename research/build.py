@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import blood_pressure_mobility_chart
 from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart
 
 import decision
@@ -62,7 +63,7 @@ from treatment.reframe import display as second_lab
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import matched_evidence_chart, rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
+from treatment.current_v17 import blood_pressure_chart, matched_evidence_chart, rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, metabolic_chart, notation_chart, pressure_chart, control_chart, prior_chart, attainable_chart, hip_chart, expanded_chart, bridge_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -253,10 +254,23 @@ def treatment_guide():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 36:
+        if len(blocks) != 39:
             raise ValueError("Missing responder comparison")
         primary_head, primary_text, primary_notes, primary_figure = blocks[:4]
         del blocks[:4]
+        pressure_head, pressure_text, pressure_figure = blocks[:3]
+        del blocks[:3]
+        if not pressure_head.startswith("### ") or not pressure_figure.endswith("](docs/blood-pressure.svg)"):
+            raise ValueError("Check the blood pressure comparison")
+        pressure = Chart(
+            title=blood_pressure_chart.TITLE,
+            subtitle=blood_pressure_chart.SUBTITLE,
+            columns=blood_pressure_chart.COLUMNS,
+            rows=blood_pressure_chart.rows(),
+            marks=[],
+            height=blood_pressure_chart.HEIGHT,
+            source=blood_pressure_chart.SOURCE,
+        )
         if not primary_head.startswith("### ") or not primary_figure.endswith("](docs/same-question.svg)"):
             raise ValueError("Check the matched trial summary")
         clinical = Chart(
@@ -355,6 +369,14 @@ def feature(name, body, path, chart, title, models):
   </div>
 </section>
 {treatment_guide()}
+<section class="wrap priority" id="blood-pressure">
+  <div>
+    <p class="eyebrow">Checking other medicines</p>
+    <h2>{escape(pressure_head[4:])}</h2>
+    {render(pressure_text)}
+  </div>
+{chart_html(pressure_figure, "blood-pressure.svg", pressure)}
+</section>
 <details class="wrap more-results" id="clinical-comparisons">
   <summary>What did the other fracture trials find?</summary>
 <section class="wrap priority" id="initial-search">
@@ -585,6 +607,8 @@ def build():
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
         ROOT / "docs/completion.svg": completion_chart.render(),
+        ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
+        ROOT / "docs/mobility.svg": blood_pressure_mobility_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),

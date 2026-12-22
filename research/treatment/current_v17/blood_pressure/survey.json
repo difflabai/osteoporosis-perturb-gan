@@ -1,0 +1,24 @@
+{
+  "disease": "osteo",
+  "files": {
+    "current_v17/blood_pressure/checks.csv": "805aba2eb3072122c130563b4606b916ef091b76811b7d69f7fc713ccc65ae30",
+    "current_v17/blood_pressure/coverage.csv": "cd21291ebb1ecf18c66aab3ce1635a11793fd58efa207292c39f5be9e9a4e84c",
+    "current_v17/blood_pressure/omitted.csv": "b5c03d30646b361a42dcda3af6a5af7591fd4ca2df5c86c7ad13247d57e56b8a",
+    "current_v17/blood_pressure/rank.json": "d4593c835ae2e49f3d19812c2758d0bad977d51bda4bd38a2b079ffc3c091243",
+    "current_v17/blood_pressure/results.csv": "f675b60caf8efbd203b513b3e9c7a4902b0d9225625455cc007105cb4e9e5a17",
+    "current_v17/blood_pressure/weights.csv": "5dbd0317f8a975beffd7bc340b524434c0d791d5b9897945c1fbdaf5c6f9b9c9",
+    "current_v17/blood_pressure_meps.py": "649f3956a535f0de53aab196e763f4b22ab8e61fb851ef7eef7f2413050751b0",
+    "daily_function/cohorts.py": "0a4584b75523cd157c233508858d19e97f801238f76230c8a63e8b80b3f73ff0",
+    "daily_function/compare.py": "5cf04854cb6b6d7f125ea375146ff47e3bd33adc96741051ad093852e3d0bfeb",
+    "daily_function/design.json": "917892b994ea2477b471cf69b3efdea536dc58153f726c15454f92560ab15b91",
+    "daily_function/files.py": "4ab93b7936644f08a6b284053361c6646a75cc0c20f5cab5ddfba476b6b58bbd",
+    "daily_function/sources.csv": "c63d24d1a856152f848ca0cad152d77ce3bee1c02b95a106e2b969ade9fae19a",
+    "follow_up_groups/baseline.py": "38808a8b728648cbf74767cd0276073af209bc2b0cc055cb8c03aa2349cee0f4",
+    "follow_up_groups/effects.py": "498c60708d7d6e063bae5263852c6d53503d771a78d51a0cbccb74f6fde7e731",
+    "follow_up_groups/followup.py": "fe82429f7297458574fdcc28f0daf47725f595da1bd038abab234b00898145f8",
+    "follow_up_groups/sensitivity.py": "4feab28893f782228c97b620b6bae7f5cf6964fa611191a88056a04ad961c294",
+    "survey_exams/exams.py": "64791d3a4109aaaa304fb4c96b5d8f5acee761a890caa40794ec93aa474d646a",
+    "survey_exams/groups.csv": "a5b94023423d3d02d9c155ecdd81674e7e176d1a0ee76c1c533906b346d06f42"
+  },
+  "source_count": 55
+}
