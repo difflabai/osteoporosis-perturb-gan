@@ -1,0 +1,16 @@
+left,right,slots,shared
+formation_direct,breakdown_direct,2,0
+formation_direct,formation_projected,2,2
+formation_direct,breakdown_projected,2,0
+formation_direct,formation_generated,2,2
+formation_direct,breakdown_generated,2,0
+breakdown_direct,formation_projected,2,0
+breakdown_direct,breakdown_projected,2,2
+breakdown_direct,formation_generated,2,0
+breakdown_direct,breakdown_generated,2,2
+formation_projected,breakdown_projected,2,0
+formation_projected,formation_generated,2,2
+formation_projected,breakdown_generated,2,0
+breakdown_projected,formation_generated,2,0
+breakdown_projected,breakdown_generated,2,2
+formation_generated,breakdown_generated,2,0
