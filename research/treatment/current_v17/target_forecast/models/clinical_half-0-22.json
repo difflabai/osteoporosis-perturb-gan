@@ -1,0 +1,61 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 0,
+  "inputs": "0d736770d507f5de35d760965f60cbb9dab2a2e31f4b08e38ce9957cb3cb52bf",
+  "keys": [
+    "denosumab",
+    "odanacatib",
+    "teriparatide",
+    "zoledronic acid"
+  ],
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "7f3b8182310f95463b79078746bff5b1e9ae722e2b1a09b1d775d73e59f106af",
+      "params": "992b13034251921d7a2aaa37d1abb9edd23c7fcd6fea5075e5c77edacb47c3b8",
+      "step": 750
+    },
+    {
+      "draws": "1226f4a67e7e66f79db88bbaf1a3679f73b83aeb82757ceab139d48ebe7064b0",
+      "params": "4554ebb85877ff3734996226b0b8ab60241be0869385ec7d6f3d6b164995f87d",
+      "step": 1500
+    },
+    {
+      "draws": "e742bd5e0fc7ccb5820731f445e1e78bac3572af071dbf2f56c2e88b5e866831",
+      "params": "2298112cde9043417ca7ad1f4bdb7c8a4b62af54ed2ebf7225b16fbdc8b2cb6a",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    4.97694183208926,
+    1.0960508592253266
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "FPT",
+    "FREEDOM",
+    "HORIZON-PFT",
+    "LOFT"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

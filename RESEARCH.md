@@ -10,6 +10,12 @@
 
 ![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
 
+### Could we predict the drop in spine fractures?
+
+**We came close for teriparatide and denosumab.** Drug targets took us from 12 to all 14 comparisons. Hip density alone did just as well for these two and won overall after we removed one discontinued drug and trained again. [See the fracture rates and the failed retest](research/treatment/current_v17/TARGET_FORECAST.md)
+
+![Lower spine fracture odds. Teriparatide forecast 70.9%, revised 69.7%, observed 71%. Denosumab forecast 71.5%, revised 70.3%, observed 69%.](docs/target-forecast.svg)
+
 ### Did a blood pressure medicine help prevent fractures?
 
 **We couldn’t confirm fewer fractures.** Comparing people on the same other blood pressure medicines gave us nine usable comparisons, up from six. We saw higher hip density with hydrochlorothiazide and with valsartan than with amlodipine. Our model had picked amlodipine both times. People taking valsartan also reported less new trouble with stairs. We couldn’t confirm a difference in walking. [See the scans, fractures and mobility results](research/treatment/current_v17/BLOOD_PRESSURE.md)

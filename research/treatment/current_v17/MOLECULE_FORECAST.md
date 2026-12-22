@@ -2,6 +2,8 @@
 
 **No. Using hip density alone gave a closer answer for six of the nine drugs.** We gave ParticleGAN the hip scan result and Google CellGemma’s estimate of what the drug would do in bone cells. The biggest miss was zoledronic acid. We would have underestimated its benefit.
 
+[What changed when we used drug targets?](TARGET_FORECAST.md) Hip density alone did just as well for teriparatide and denosumab.
+
 **Keep zoledronic acid in the comparison.** In our [three matched trials](MATCHED_EVIDENCE.md), about 3 to 6 fewer people in 100 had a new spine fracture on X-ray over two years than with placebo. One trial found more serious heart rhythm problems. Whether the drug prevents painful fractures or helps people stay mobile needs separate evidence.
 
 ## How far off were we?

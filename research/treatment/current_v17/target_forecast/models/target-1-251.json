@@ -1,0 +1,68 @@
+{
+  "arm": "target",
+  "center": 0.6740077595207105,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 1,
+  "inputs": "5ca703e5b67f097b7e08592acda6853413aa62ddb4140f99ef8309fe5ffbaf1b",
+  "keys": [
+    "arzoxifene",
+    "bazedoxifene",
+    "denosumab",
+    "lasofoxifene",
+    "odanacatib",
+    "raloxifene",
+    "teriparatide"
+  ],
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "c1ce8ac89a3b72f119fc3e836751d334359212caf0d40491630b09ee463b5a08",
+      "params": "da45b3d7ed4ca2be42ba6aa8940badd172cc588db8743780a806ec66ba4e76a2",
+      "step": 750
+    },
+    {
+      "draws": "35b70f995a847db654bcc07834fc9d334d0cf66a019e9328d90672d3e683f36d",
+      "params": "7a11d974d0eff16810c8a07a4fe71f36dcfc2c00f38e6a0e8c58f98ae8ff376f",
+      "step": 1500
+    },
+    {
+      "draws": "b21f19909ba3789d3c4d0cbcdf26e57c23f7e9ce7b515d5fff901bb0b9204d02",
+      "params": "5259ff902a840d2c5a6610ce43d66b96fd8ebc6132ea972e6f878689e078c94e",
+      "step": 3000
+    }
+  ],
+  "scored": 7,
+  "sd": [
+    3.699480658532646,
+    7.119566997015875,
+    0.8019648378378366
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "FPT",
+    "FREEDOM",
+    "GENERATIONS",
+    "LOFT",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "751e1145976ec6c360d9b9a494fb71b3fae7f3635d519057979c2e4f079e13a0",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

@@ -54,8 +54,28 @@
 </section>
 <section class="wrap answer-guide" id="treatment-guide"><h2>We found no new use for a medicine.</h2><div class="answers"><section><h3>What we’d check next</h3><p>For older people with diabetes who are at risk of falling, we’d compare <strong>linagliptin</strong> with <strong>glimepiride</strong>. We found fewer serious low blood sugar reports with linagliptin. Two trials disagreed about broken hips. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md">What the two trials showed</a></p>
 </section><section><h3>What could change the decision?</h3><p><strong>Teriparatide</strong> prevented more spine fractures than risedronate in one trial and alendronate in another. More people left after adverse events on teriparatide, though chance could explain those differences. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the two trials</a></p>
-</section><section><h3>Did the model help?</h3><p>We recovered zoledronic acid by counting how many fractures a treatment prevented. For 6 of 9 medicines, hip density alone predicted benefit more closely than our combined <strong>ParticleGAN and Google CellGemma</strong> model. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md">See where the model missed</a></p>
+</section><section><h3>Did the model help?</h3><p>Hip density alone beat <strong>ParticleGAN and Google’s CellGemma</strong> for 6 of 9 drugs. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md">See our first forecasts</a></p>
 </section></div></section>
+<section class="wrap priority" id="target-forecast">
+  <div>
+    <p class="eyebrow">Our forecasts and the trial results</p>
+    <h2>Could we predict the drop in spine fractures?</h2>
+    <p><strong>We came close for teriparatide and denosumab.</strong> Drug targets took us from 12 to all 14 comparisons. Hip density alone did just as well for these two and won overall after we removed one discontinued drug and trained again. <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TARGET_FORECAST.md">See the fracture rates and the failed retest</a></p>
+
+  </div>
+
+    <figure>
+      <a class="enlarge" href="target-forecast.svg" aria-label="Open full-size chart. Lower spine fracture odds. Teriparatide forecast 70.9%, revised 69.7%, observed 71%. Denosumab forecast 71.5%, revised 70.3%, observed 69%.">
+        <img src="target-forecast.svg" width="540" height="491" alt="Lower spine fracture odds. Teriparatide forecast 70.9%, revised 69.7%, observed 71%. Denosumab forecast 71.5%, revised 70.3%, observed 69%.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Did we predict fewer fractures?</caption><thead><tr><th scope="col">Trial</th><th scope="col">First forecast</th><th scope="col">Revised forecast</th><th scope="col">Trial result</th></tr></thead><tbody><tr><th scope="row">Teriparatide · FPT</th><td data-label="First forecast">70.9%</td><td data-label="Revised forecast">69.7%</td><td data-label="Trial result">71.0%</td></tr><tr><th scope="row">Denosumab · FREEDOM</th><td data-label="First forecast">71.5%</td><td data-label="Revised forecast">70.3%</td><td data-label="Trial result">69.0%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/target_forecast/mix/comparisons.csv">Source data</a>
+      </figcaption>
+    </figure>
+</section>
+<details class="wrap more-results" id="clinical-comparisons">
+  <summary>See more drug comparisons and model results</summary>
 <section class="wrap priority" id="blood-pressure">
   <div>
     <p class="eyebrow">Checking other medicines</p>
@@ -74,8 +94,6 @@
       </figcaption>
     </figure>
 </section>
-<details class="wrap more-results" id="clinical-comparisons">
-  <summary>See more drug comparisons and model results</summary>
 <section class="wrap priority" id="matched-reports">
   <div>
     <p class="eyebrow">30 diabetes trials</p>

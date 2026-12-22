@@ -1,0 +1,73 @@
+{
+  "arm": "rotated",
+  "center": 0.31451955264584147,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 2,
+  "inputs": "ece80191e06819b7870d7ceceebe39b26c3cb6cf162dffd17c5993767a65f83c",
+  "keys": [
+    "alendronic acid",
+    "arzoxifene",
+    "bazedoxifene",
+    "ibandronic acid",
+    "lasofoxifene",
+    "raloxifene",
+    "risedronic acid",
+    "zoledronic acid"
+  ],
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "168ce75d1dcc4b5e25e38af1f846858162010d734cf0fa236e3cba348731df40",
+      "params": "b1bfc5e017233eaa09d3ce7f6b5da2053cc26f8a92869178d481edc1babfa6de",
+      "step": 750
+    },
+    {
+      "draws": "12e6800d0a8b6235190464501906d5d3531807c21d315ff4fe19cbbef4c6fe9b",
+      "params": "541b585bd39c09c3a9275c6762e448ae11bc3603a7fcea970b5dbb0bb746e558",
+      "step": 1500
+    },
+    {
+      "draws": "c309d5f0511d83885320e2e466406b694ce16f77c34e464b11990aae1c43d000",
+      "params": "daaa7f468c0798c8edae84c15b7719541ab9b7e684a975a20340e4b832e6b0c9",
+      "step": 3000
+    }
+  ],
+  "scored": 8,
+  "sd": [
+    2.7997031092599802,
+    0.8025388528431081,
+    0.642392690390765
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "BZA",
+    "FIT-CF",
+    "FIT-VF",
+    "GENERATIONS",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "MEN",
+    "MORE",
+    "PEARL",
+    "VERT-NA"
+  ],
+  "weights": "9f93eabcd6842ab7f4831419bffeefa87c7234ed9da5e255b555f6d624de733f",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

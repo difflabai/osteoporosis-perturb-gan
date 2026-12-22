@@ -1,0 +1,61 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 1,
+  "inputs": "9d428852e32a4f5915f9eccbded75cdc64db19b314d78dfe0be665979007e27c",
+  "keys": [
+    "bazedoxifene",
+    "denosumab",
+    "odanacatib",
+    "raloxifene"
+  ],
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "93dd7fa6c50462930c821237343ae0b3877b9d41e27f2c553321815902b241cd",
+      "params": "b9b94bd112df16bd50eaa21aab4f745d3ae4058da338c5d879f7603ae87898b5",
+      "step": 750
+    },
+    {
+      "draws": "69ec2fb923117c2d1c11f88cf4a865615bbb17c491f112890567c55e7e4cf8da",
+      "params": "c817586d8b9cc73fac1bd341dc6fdf3de019cd41075aa06261ad31f4ea509565",
+      "step": 1500
+    },
+    {
+      "draws": "368daf67b92f249616d2f1c8aa92d0770da95afa03e53c3e2aaf11f7db64e32b",
+      "params": "eac7cfe89c9f98458edc2430001d1c977abcffc830cffa84c54ad709264ef3ca",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    3.710801800150474,
+    0.7893243626928067
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "FREEDOM",
+    "LOFT",
+    "MORE"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}
