@@ -79,11 +79,11 @@ The same ParticleGAN settings we used for Alzheimer’s moved zoledronic acid fr
 
 ![Budesonide was flagged in 39 of 343 ways of writing the same three drugs. In ETHOS, 46 of 2,144 people with budesonide and 44 of 2,125 without it had a fracture.](../../docs/inhaler-bone.svg)
 
-## Could a diabetes drug prevent falls?
+## Can diabetes medicines prevent broken hips?
 
-**We couldn’t confirm a fall benefit.** Our model and a simple rule both chose linagliptin over glimepiride. In other trials, drugs like linagliptin had fewer serious reports of low blood sugar. Falls went the other way, with only ten people affected. [Check the injury results](current_v17/METABOLIC.md)
+The direct trial of **empagliflozin** and sitagliptin gave no hip fracture count. A difference on stairs depended heavily on a few survey reports. [See the 11 trials and the stair check](current_v17/DIABETES_CHOICE.md) · [Check the earlier low blood sugar comparison](current_v17/METABOLIC.md)
 
-![Fewer serious low blood sugar reports with DPP-4 inhibitors than with sulfonylureas in both sets of diabetes trials. The direction for serious falls reversed, with 8 versus 2 in the follow-up trials.](../../docs/metabolic.svg)
+![Only one trial listed hip fractures. One person on canagliflozin and none on sitagliptin had one. There was no hip fracture count for empagliflozin versus sitagliptin.](../../docs/diabetes-choice.svg)
 
 ## Can the model recognize a real drug response?
 

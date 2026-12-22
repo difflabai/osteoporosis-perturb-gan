@@ -1,5 +1,7 @@
 # Could a diabetes medicine help prevent falls or hip fractures?
 
+[See our later direct comparison of two kinds of diabetes medicine](DIABETES_CHOICE.md)
+
 **We found a reason to look at low blood sugar. We couldn't confirm fewer injuries.** In a large diabetes trial, both our model and a simple rule picked **linagliptin** over **glimepiride**. Fewer people on linagliptin had reports of serious low blood sugar, falls or hip fractures. Only the low blood sugar difference was clear in our comparison. **We wouldn’t choose an osteoporosis treatment from this result.**
 
 ![Fewer serious low blood sugar reports with DPP-4 inhibitors than with sulfonylureas in both sets of diabetes trials. The direction for serious falls reversed, with 8 versus 2 in the follow-up trials.](../../../docs/metabolic.svg)
