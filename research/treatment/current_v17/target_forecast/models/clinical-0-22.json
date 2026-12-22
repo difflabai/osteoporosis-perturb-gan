@@ -1,0 +1,70 @@
+{
+  "arm": "clinical",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 0,
+  "inputs": "450bb29494521d35e489439c7f3c906868350752e534a67dcabe412b8c0d5f30",
+  "keys": [
+    "alendronic acid",
+    "denosumab",
+    "ibandronic acid",
+    "odanacatib",
+    "risedronic acid",
+    "teriparatide",
+    "zoledronic acid"
+  ],
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "cdb3bea38dd1e988405b41a8e3d896813fb459be3334c1227384ff4fb4228f07",
+      "params": "8bae2d7af45b64489f25be9f23081d0fa2757112b14b55ec265f1d7a0af19055",
+      "step": 750
+    },
+    {
+      "draws": "7b801ae950468105475d4b3c07e21910cdc1f07bc90f198d9ee3f58a93b27126",
+      "params": "1ab775614fe847ad66342a8e408e7a7c43c6b3cdac9d3dff9a0edacebbb7e296",
+      "step": 1500
+    },
+    {
+      "draws": "462bae852ee7b44d6cf8b38e62ea87e4e8953d1be53befa9785de5d7f122920e",
+      "params": "9a503ea0976c1699e07a30cfd11ebc9627333ca003ff6e2a52cbcf971abb362f",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    4.158828818652811,
+    0.9113030433788325
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "FPT",
+    "FREEDOM",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "c08b6deeea2852c5ac47d0c15cdc884c8799dd19b5e6fa5b520af30542e8aa06",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

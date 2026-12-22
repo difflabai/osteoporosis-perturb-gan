@@ -1,0 +1,61 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 2,
+  "inputs": "29392f130472b5e9a380025dd2dc8d5718347e1a09364e63b89c47855bbef2c4",
+  "keys": [
+    "arzoxifene",
+    "bazedoxifene",
+    "lasofoxifene",
+    "raloxifene"
+  ],
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "a9e55d313eab0a5118420b118df73003ac7fb5a25b7932a1c70a8b9f9145dacb",
+      "params": "9edb549baba31051b9daf5a7be547f4c0ed7af53ebae9aee97e38249c0836600",
+      "step": 750
+    },
+    {
+      "draws": "2f60755d32bdf59c362eb10e73e502b0f061e76996b70409002e6ea4978f70c4",
+      "params": "8b592a5ec9d0cd03f465ae28b0ec3618749d96a41f4e6c454c9ccd17d6da2b37",
+      "step": 1500
+    },
+    {
+      "draws": "d0143181e0d097244d5f2e630821226069333b53adeacf76fcb40f090efa75ff",
+      "params": "eb23f14c37c90263720c6ee6feac5232abb16b91049e5f35465c2b382e49ddba",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    2.1632960962383305,
+    0.4987568920748237
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "GENERATIONS",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

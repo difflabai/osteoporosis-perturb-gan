@@ -22,11 +22,17 @@ For older people with diabetes who are at risk of falling, we’d compare **lina
 
 ### Did the model help?
 
-We recovered zoledronic acid by counting how many fractures a treatment prevented. For 6 of 9 medicines, hip density alone predicted benefit more closely than our combined **ParticleGAN and Google CellGemma** model. [See where the model missed](research/treatment/current_v17/MOLECULE_FORECAST.md)
+Hip density alone beat **ParticleGAN and Google’s CellGemma** for 6 of 9 drugs. [See our first forecasts](research/treatment/current_v17/MOLECULE_FORECAST.md)
 
 <!-- end treatment guide -->
 
 [Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](STUDY_GUIDE.md)
+
+## Could we predict the drop in spine fractures?
+
+**We came close for teriparatide and denosumab.** Drug targets took us from 12 to all 14 comparisons. Hip density alone did just as well for these two and won overall after we removed one discontinued drug and trained again. [See the fracture rates and the failed retest](research/treatment/current_v17/TARGET_FORECAST.md)
+
+![Lower spine fracture odds. Teriparatide forecast 70.9%, revised 69.7%, observed 71%. Denosumab forecast 71.5%, revised 70.3%, observed 69%.](docs/target-forecast.svg)
 
 <details>
 <summary>See more drug comparisons and model results</summary>

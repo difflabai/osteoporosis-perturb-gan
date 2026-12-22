@@ -1,0 +1,61 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 2,
+  "inputs": "29392f130472b5e9a380025dd2dc8d5718347e1a09364e63b89c47855bbef2c4",
+  "keys": [
+    "arzoxifene",
+    "bazedoxifene",
+    "lasofoxifene",
+    "raloxifene"
+  ],
+  "records": [
+    {
+      "draws": "040ba0b7bac359caffbe6dcde1f9398bec45960d17445bc7ac214308819a8dbf",
+      "params": "9d8386b399b35ecdff7b0db1ecd947b1e75983c6bc4fcc3871df3c23d1052acf",
+      "step": 0
+    },
+    {
+      "draws": "eb32f9fc7af2c2d147bcc5554d0c0c4b67b138e5c5de5dd4a2a2cb07b8a115d4",
+      "params": "b69362193bd6bf27589f6fe67f255c7507a114aa938866205cf506c0794f1765",
+      "step": 750
+    },
+    {
+      "draws": "d66dc92e6aa5b70c81cde2b5c784485a031686aa3956eb105beee679c225adea",
+      "params": "1947b2b52333a121292d4570ca3867d12e1b017b23b987cc7e5a87e6151a2cca",
+      "step": 1500
+    },
+    {
+      "draws": "39d54747b731fd1a8d7fe139a335ea913e74de738580c1eaa6243456574d7ead",
+      "params": "24f5e1a1286e9521106643b0de445f7f36b4e91d93e6714984333055cc93b5d4",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    2.1632960962383305,
+    0.4987568920748237
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "GENERATIONS",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

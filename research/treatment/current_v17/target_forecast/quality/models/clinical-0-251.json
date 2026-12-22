@@ -1,0 +1,68 @@
+{
+  "arm": "clinical",
+  "center": null,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 0,
+  "inputs": "63550d5975b6186e9835a070361d5a775b96c54c3c73e3069d51befecdb6c356",
+  "keys": [
+    "alendronic acid",
+    "denosumab",
+    "ibandronic acid",
+    "risedronic acid",
+    "teriparatide",
+    "zoledronic acid"
+  ],
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "987d48b11eb1d9c2581ddfd70bfb6fa837d10228e1ed2cc943bce22b46cac366",
+      "params": "b69282245445dee6eacd8622f405b475eec40cb2d56fd4bf10d036d9585536b0",
+      "step": 750
+    },
+    {
+      "draws": "1acd7d74e0aece43eba87a388e7734c77d8703d59f01bfe2635f1a30a8a86ebf",
+      "params": "51123046430d935c928c88a6b5a1695e4a4bf16a8a26cd86f44018e107effeca",
+      "step": 1500
+    },
+    {
+      "draws": "b9ad9bfb6c0ed507ee7b4f33712b5fd5825d5b3176a51a3f852ba0203ffd43b6",
+      "params": "86c0ce8be2bea5fdef337808d432d792bcf638cf111800a624c17793152bafc8",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    4.08814138698749,
+    0.9318722817693312
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "FPT",
+    "FREEDOM",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "059a4faaddc4bad2c2f00867c2d88d2beb6c4fb8ad1c56dc5e856975f1186e4f",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

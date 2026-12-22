@@ -1,0 +1,62 @@
+{
+  "arm": "target_half",
+  "center": 1.30193818119173,
+  "disease": "osteo",
+  "fallback": false,
+  "fold": 0,
+  "inputs": "eeeb39a674a6e1c9bcc507b6f621dec28d8d1b9e0b65713909522cf3c1a4e33f",
+  "keys": [
+    "denosumab",
+    "odanacatib",
+    "teriparatide",
+    "zoledronic acid"
+  ],
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "e183c30ab1428260ae59e9296a78a53dcb3e88a7e30549d7b90316bc6687e492",
+      "params": "6e8eeb47e07d3fd41062bfbef4f339cc6e3b8291cd01cfc336fd68a46153424a",
+      "step": 750
+    },
+    {
+      "draws": "a3ffa214a45591fd8a89983bfeceb8538890fee560f2c3c7c6947b5034286639",
+      "params": "26909d20cf8e6ba9bb743bdbdb9c7554e464d3cd37b8850c45fc3dae44a5f951",
+      "step": 1500
+    },
+    {
+      "draws": "25db6b2a405acc9f1a87ae9523ec9d6fba5ec20421c7bbc4addb523ba102f852",
+      "params": "c382995799b934926f6b8a43ed51743fc8457f0a35358de2390fa9ce261ef338",
+      "step": 3000
+    }
+  ],
+  "scored": 4,
+  "sd": [
+    4.97694183208926,
+    9.12610975095814,
+    1.0960508592253266
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "FPT",
+    "FREEDOM",
+    "HORIZON-PFT",
+    "LOFT"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}
