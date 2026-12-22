@@ -1,4 +1,14 @@
-# Did our search find a new use for a drug in osteoporosis?
+# Can an existing drug prevent spine fractures in osteoporosis?
+
+**Zoledronic acid helped in all three trials we matched.**
+
+**About 3 to 6 fewer people in 100 had a new spine fracture on X-ray** over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first.
+
+**We matched results in men, women and a mostly female group in Japan.** One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+
+![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
+
+## What happened in the two head-to-head trials?
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
 
