@@ -1,12 +1,16 @@
 # Which drug prevented more fractures?
 
+**Zoledronic acid helped in all three trials we matched.** About 3 to 6 fewer people in 100 had a new spine fracture on X-ray over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first. We matched results in men, women and a mostly female group in Japan. One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](MATCHED_EVIDENCE.md)
+
+[See the current candidates](https://difflabai.github.io/osteoporosis-perturb-gan/#treatment-guide) · [Compare predictions with patient outcomes](MOLECULE_FORECAST.md) · [Check the latest release used](RELEASE.md)
+
 **Both times, we missed teriparatide.** The model picked the drug with the higher rate of new spine fractures in both trials. The tests shared two targets and both used cells that break down bone. [Compare the trials and harms](COMPARATORS.md)
 
 Changing to cells that form bone switched both picks to teriparatide. We knew the outcomes and a simple average did the same. The new model also failed to recognize drug responses consistently in human biopsies. [See what changed](FORMATION.md)
 
 **More people on teriparatide left both trials because of adverse events.** Chance could explain either gap. We also checked two other fracture trials. With abaloparatide, about **four more people in 100** left for this reason than on placebo. [Compare benefits and reasons for leaving](COMPLETION.md).
 
-**No. It ranked third for two places.** In a separate test of four drugs, ParticleGAN kept both starting picks. Odanacatib reduced fractures but increased strokes. Risedronate’s result was uncertain. We also checked a vitamin K1 trial. A single unreported first fracture could erase the smallest apparent benefit. [Compare all four and check the vitamin K1 counts](RANK_TRANSFER.md).
+**No. It ranked third for two places.** In a separate test of four drugs, ParticleGAN kept both starting picks. Odanacatib reduced fractures but increased strokes. Risedronate’s result was uncertain. We also checked a vitamin K1 trial. A single unreported first fracture could erase the smallest apparent benefit. [Compare all four and check the vitamin K1 counts](RANK_TRANSFER.md). [Counting the size of the benefit](PREFERENCES.md) moved zoledronic acid to first and dropped odanacatib. The change came from the starting rule.
 
 **We couldn’t tell.** We checked fracture counts behind the scan results. More women gained spine density on weekly risedronate after breakfast than on the daily tablet before breakfast. The gap was uncertain. **Two women in each group** had a new spine fracture at one year. ParticleGAN got the direction right on nine density comparisons, but a simple curve came closer on size. [Check the schedules and fractures](RESPONDERS.md).
 

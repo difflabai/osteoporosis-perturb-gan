@@ -1,0 +1,58 @@
+{
+  "arm": "molecule_smooth",
+  "center": 0.011160828447657256,
+  "drugs": 5,
+  "fold": 1,
+  "held": "osteo",
+  "matrix": "25f583f87cfe575f6a9b981290e4e7636692c0b4c318dc369328d47136795af8",
+  "records": [
+    {
+      "draws": "374066e6b5970ff70dfdf413596cf6aa5a0c11c328841c2a0763c2464bc0b936",
+      "params": "f3076cb6e8cb48ef2491668c98e8d4f6a76a047306ebd2d770843d25ca6fa4db",
+      "step": 0
+    },
+    {
+      "draws": "122c4b8c0c50866e5ae0dd4c9c24a02a3065873ace8deb8b1c67f99039d04e75",
+      "params": "4d3d13c596c607f397d0134fe0a8de90a24f4f3efe3bd83de067f5eb6679e0de",
+      "step": 750
+    },
+    {
+      "draws": "3b60da388ceabb650c933cc1b66e818b366b934b01b142b27e7789a5f15cfc17",
+      "params": "59bf087d40af0d5c206b825d5ce07e1a0219a0101fd4799de77972efc2658fde",
+      "step": 1500
+    },
+    {
+      "draws": "9d9e8e3698e71a43ba5ee0550e3c735f38c9dd5242110b0ebb486511304c6f95",
+      "params": "99dddddda70128d2761a9367410adbfe317140ae5f5dae9e21d6f3745e455469",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    3.5994694053429597,
+    0.010972262023041466,
+    0.7627988149823135
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "e591a01dd14c90010739ddc75284506e53cd8934bcd827908887d29dde322fb5"
+}

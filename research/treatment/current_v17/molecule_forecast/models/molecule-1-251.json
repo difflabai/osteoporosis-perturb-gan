@@ -1,0 +1,58 @@
+{
+  "arm": "molecule",
+  "center": 0.011160828447657256,
+  "drugs": 5,
+  "fold": 1,
+  "held": "osteo",
+  "matrix": "25f583f87cfe575f6a9b981290e4e7636692c0b4c318dc369328d47136795af8",
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "71ad6701ec7692f947777b59fce78fdbe940afdf930c2264e50e94df93b26dfd",
+      "params": "e0c57e6798e7b44b6fa8e7abcc6acb435d2a7697fdc744d75f7ff014be3fdfc8",
+      "step": 750
+    },
+    {
+      "draws": "271644e2568978b545f27acb6ee728f73d051fa75a8dceed0b64ff1d4a39adb6",
+      "params": "f5ff559704a44e60ef613e94ecb434e521db6f752a475fb1591f56541c66f4c1",
+      "step": 1500
+    },
+    {
+      "draws": "5e31480f60e784ef3ed1a2968e08e3121e74994d1ff9306b3679cbf7c12d2a54",
+      "params": "1b22199a0995c20bae2aa0003e67a7fde20124af2b51e7274378a0a2f5210094",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    3.5994694053429597,
+    0.010972262023041466,
+    0.7627988149823135
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "e591a01dd14c90010739ddc75284506e53cd8934bcd827908887d29dde322fb5"
+}

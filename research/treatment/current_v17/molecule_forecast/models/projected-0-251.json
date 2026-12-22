@@ -1,0 +1,55 @@
+{
+  "arm": "projected",
+  "center": -0.0012600436536132954,
+  "drugs": 5,
+  "fold": 0,
+  "held": "osteo",
+  "matrix": "3e1b12e9d3e443350f02fe86467eb6d49fd21eba5d82355ba16b83cb1d1bb192",
+  "records": [
+    {
+      "draws": "6bee9aae606baab9c7707d90a733f002d50fa463ef5a59e9e35f2d4967844634",
+      "params": "9cb99d52c509e63e298d7c00cfcbd6c039fbb5a190c69a4c1d57cc54e215f26e",
+      "step": 0
+    },
+    {
+      "draws": "8ada4a7484ee6241eb58808d16699ecc0f4ab6ffe77e55cb54092e815f7c18d1",
+      "params": "d485be8f947c640a57caed29805935d8dccea8b33e7d9ecd202e1f25f4a35cca",
+      "step": 750
+    },
+    {
+      "draws": "9a175e5c562e0537974c1402483b95787bc2e25f826f57878a5d6f7c463850bb",
+      "params": "1527e6c388ecead1186efc34b0cbfc3829dcffcbbe24fd649fa2bac9ae480933",
+      "step": 1500
+    },
+    {
+      "draws": "71db069bdb66d34ba8eedd0e5e2761f40ed0b4a005d21ad32512c02c7fed63f4",
+      "params": "85f52ba36e9a0482984b74d43cda5412e92335284609f7870955db8b15637e24",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.8111563457054465,
+    0.012297371106343411,
+    0.5653371932730635
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "GENERATIONS",
+    "LOFT",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "aec75911cfd21467e2b1c9f8bb3fc0dc65c630ff5f47af89c9410c1e04ad6804"
+}

@@ -1,0 +1,39 @@
+{
+  "examples": "eba9baf84979497ba28bf49684802e3e923d527ed54815de074a3b65926e84f2",
+  "held": "osteo",
+  "pairs": 52,
+  "records": [
+    {
+      "draws": "347dc0d4955f43eb3f5a81e8c6c48dc6378b962fd228bebe25881bf0335d0b79",
+      "params": "9b667f85d2d5f172baec03dbcbb3d4ce7529a2064a602027d0c60b61597b2f6f",
+      "step": 0
+    },
+    {
+      "draws": "22c6584059ea547b92a6baa40569c28af64f0e69c0cc840f90e7cb05ae3f4153",
+      "params": "e28437a29e34e72a9021464b25df8c2f733041c90497fadb00dc7ec9d5a91257",
+      "step": 300
+    },
+    {
+      "draws": "5f15955dbcb79a1f3acc3ca48979a0c0ea32adebccfede366e14e09f57e9c0b8",
+      "params": "76c39d7b8cff6951bf976ef54c2cf9385bd90ec3593921f6291fe1792ecd6aeb",
+      "step": 750
+    },
+    {
+      "draws": "372d7939d3d48b5d6d5d472fc0a8130b5585b6b34acca725934799ec1ccde703",
+      "params": "a6554f3a7a1060b048822995e0515d104df1b1f9e76ec1c92662c4f8fa321a39",
+      "step": 1200
+    }
+  ],
+  "scope": "original-controller",
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "rank_transfer_precision.py": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "rank_transfer_rank.py": "738e8f6539c796b5606b314ca228cfa2a48485322bb504a35d3519a8d41f6e09",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "status": "ok"
+}

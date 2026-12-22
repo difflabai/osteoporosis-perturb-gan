@@ -1,0 +1,33 @@
+{
+  "arm": "plain",
+  "checkpoints": [
+    {
+      "draws": "b086c92300349a12d133e50013c427e9bbb340bc7959d3ace9597516fc9caf28",
+      "params": "a986a1a38bb952afdfeb0cc19d4d5c21ce4fe14436962563d3ca0ab714f45227",
+      "step": 750
+    },
+    {
+      "draws": "4b3f4031678d951282f95e41564472449fec29190e15a8e14befb3f0b0e18d13",
+      "params": "9cb2e8e4a11b0b011bd188715402471a63fab67d109784b41fe3398eb59e30b6",
+      "step": 1500
+    },
+    {
+      "draws": "79a4d453a0a32e443b33478627276c122fd9018d1776d414ae8cf449aab118ff",
+      "params": "6c27ea5db6e99adba20623e08198e025330475f91986a18b15705b6e65fa7154",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "seed": 22,
+  "source": {
+    "MATCHED_EVIDENCE_PLAN.md": "0db279c0b9cf6347abf5b28451391016d50cd9eb3b492be160230737b4af76dc",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "matched_evidence_fit.py": "7713c2f3fe5b588099b2a7ade6b2a500c5e72f4a53656e9f2d4051f7c7e5e326",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "same_question/inputs.csv": "3e3c7560420169a3d5b847e547d264112383b1712d5ce474ca694a566e8312a5"
+  },
+  "status": "ok"
+}

@@ -1,0 +1,271 @@
+model,control,key,drug,family,difference
+molecule,zero,alendronic acid,alendronic acid,bisphosphonate,-0.5548188572928847
+molecule,zero,arzoxifene,arzoxifene,SERM,-0.4197595938650799
+molecule,zero,bazedoxifene,bazedoxifene,SERM,-0.3644833994260658
+molecule,zero,ibandronic acid,ibandronic acid,bisphosphonate,-0.2085470944131001
+molecule,zero,lasofoxifene,lasofoxifene,SERM,-0.23704547168664358
+molecule,zero,odanacatib,odanacatib,cathepsin-K,-0.6531069746615985
+molecule,zero,raloxifene,raloxifene,SERM,-0.508260190523816
+molecule,zero,risedronic acid,risedronic acid,bisphosphonate,-0.29845679955535676
+molecule,zero,zoledronic acid,zoledronic acid,bisphosphonate,-0.5702728577514082
+molecule,origin,alendronic acid,alendronic acid,bisphosphonate,0.04047222347139226
+molecule,origin,arzoxifene,arzoxifene,SERM,0.05550357498211028
+molecule,origin,bazedoxifene,bazedoxifene,SERM,-0.10022068916189536
+molecule,origin,ibandronic acid,ibandronic acid,bisphosphonate,0.05230015461177984
+molecule,origin,lasofoxifene,lasofoxifene,SERM,0.0880808983517829
+molecule,origin,odanacatib,odanacatib,cathepsin-K,-0.11036442250499356
+molecule,origin,raloxifene,raloxifene,SERM,-0.09855056220727271
+molecule,origin,risedronic acid,risedronic acid,bisphosphonate,0.018595699300461066
+molecule,origin,zoledronic acid,zoledronic acid,bisphosphonate,0.3442230650982335
+molecule,nearby,alendronic acid,alendronic acid,bisphosphonate,-0.01138868147130534
+molecule,nearby,arzoxifene,arzoxifene,SERM,0.03930228119736845
+molecule,nearby,bazedoxifene,bazedoxifene,SERM,0.08314450910201943
+molecule,nearby,ibandronic acid,ibandronic acid,bisphosphonate,0.0038712657624058178
+molecule,nearby,lasofoxifene,lasofoxifene,SERM,0.017537506217193632
+molecule,nearby,odanacatib,odanacatib,cathepsin-K,0.07557429833427454
+molecule,nearby,raloxifene,raloxifene,SERM,0.05276299688688901
+molecule,nearby,risedronic acid,risedronic acid,bisphosphonate,-0.055874673506571104
+molecule,nearby,zoledronic acid,zoledronic acid,bisphosphonate,0.07501212837237803
+molecule,line_generated,alendronic acid,alendronic acid,bisphosphonate,-0.0020846575462841466
+molecule,line_generated,arzoxifene,arzoxifene,SERM,-0.0776493924711465
+molecule,line_generated,bazedoxifene,bazedoxifene,SERM,-0.21870893799946872
+molecule,line_generated,ibandronic acid,ibandronic acid,bisphosphonate,0.0533401448769219
+molecule,line_generated,lasofoxifene,lasofoxifene,SERM,0.020491800715491615
+molecule,line_generated,odanacatib,odanacatib,cathepsin-K,-0.11919511538610061
+molecule,line_generated,raloxifene,raloxifene,SERM,-0.13364852410173222
+molecule,line_generated,risedronic acid,risedronic acid,bisphosphonate,0.043147915454906816
+molecule,line_generated,zoledronic acid,zoledronic acid,bisphosphonate,0.2706284572945724
+molecule,local_generated,alendronic acid,alendronic acid,bisphosphonate,-0.03611611109090723
+molecule,local_generated,arzoxifene,arzoxifene,SERM,-0.0034298519385363435
+molecule,local_generated,bazedoxifene,bazedoxifene,SERM,0.0016870648516477682
+molecule,local_generated,ibandronic acid,ibandronic acid,bisphosphonate,-0.0022470309599064153
+molecule,local_generated,lasofoxifene,lasofoxifene,SERM,-0.02319233599283621
+molecule,local_generated,odanacatib,odanacatib,cathepsin-K,0.02263820360605362
+molecule,local_generated,raloxifene,raloxifene,SERM,0.022562876392474784
+molecule,local_generated,risedronic acid,risedronic acid,bisphosphonate,0.018367654783005893
+molecule,local_generated,zoledronic acid,zoledronic acid,bisphosphonate,-0.0892405876436344
+molecule,line_direct,alendronic acid,alendronic acid,bisphosphonate,-0.03612336081923262
+molecule,line_direct,arzoxifene,arzoxifene,SERM,-0.09051272617457146
+molecule,line_direct,bazedoxifene,bazedoxifene,SERM,-0.25118627179251835
+molecule,line_direct,ibandronic acid,ibandronic acid,bisphosphonate,0.053510788501326734
+molecule,line_direct,lasofoxifene,lasofoxifene,SERM,-0.015829272902167735
+molecule,line_direct,odanacatib,odanacatib,cathepsin-K,-0.13429814165661624
+molecule,line_direct,raloxifene,raloxifene,SERM,-0.2194842735220105
+molecule,line_direct,risedronic acid,risedronic acid,bisphosphonate,0.02826511806686749
+molecule,line_direct,zoledronic acid,zoledronic acid,bisphosphonate,0.271410590757986
+molecule,local_direct,alendronic acid,alendronic acid,bisphosphonate,-0.10465386440627106
+molecule,local_direct,arzoxifene,arzoxifene,SERM,0.012904055644499812
+molecule,local_direct,bazedoxifene,bazedoxifene,SERM,0.01509391610734545
+molecule,local_direct,ibandronic acid,ibandronic acid,bisphosphonate,0.0054096079564809885
+molecule,local_direct,lasofoxifene,lasofoxifene,SERM,0.04383196236258724
+molecule,local_direct,odanacatib,odanacatib,cathepsin-K,-0.035626673890264304
+molecule,local_direct,raloxifene,raloxifene,SERM,-0.08187296044430492
+molecule,local_direct,risedronic acid,risedronic acid,bisphosphonate,0.020988842499110205
+molecule,local_direct,zoledronic acid,zoledronic acid,bisphosphonate,-0.03359690709907914
+molecule,line_projected,alendronic acid,alendronic acid,bisphosphonate,-0.006557707514042915
+molecule,line_projected,arzoxifene,arzoxifene,SERM,-0.06994789783135508
+molecule,line_projected,bazedoxifene,bazedoxifene,SERM,-0.26595272869705416
+molecule,line_projected,ibandronic acid,ibandronic acid,bisphosphonate,0.05385231010516334
+molecule,line_projected,lasofoxifene,lasofoxifene,SERM,-0.02409052376751264
+molecule,line_projected,odanacatib,odanacatib,cathepsin-K,-0.13286615885247421
+molecule,line_projected,raloxifene,raloxifene,SERM,-0.3080784751925254
+molecule,line_projected,risedronic acid,risedronic acid,bisphosphonate,0.03583503732508747
+molecule,line_projected,zoledronic acid,zoledronic acid,bisphosphonate,0.2418149683227222
+molecule,local_projected,alendronic acid,alendronic acid,bisphosphonate,0.027725199782948295
+molecule,local_projected,arzoxifene,arzoxifene,SERM,0.026134337050889467
+molecule,local_projected,bazedoxifene,bazedoxifene,SERM,0.024493111194941408
+molecule,local_projected,ibandronic acid,ibandronic acid,bisphosphonate,0.009514008562528875
+molecule,local_projected,lasofoxifene,lasofoxifene,SERM,-0.18137413388016455
+molecule,local_projected,odanacatib,odanacatib,cathepsin-K,-0.052797411189489774
+molecule,local_projected,raloxifene,raloxifene,SERM,-0.09689223292789984
+molecule,local_projected,risedronic acid,risedronic acid,bisphosphonate,0.03356145538940819
+molecule,local_projected,zoledronic acid,zoledronic acid,bisphosphonate,-0.09936506274850143
+molecule,clinical,alendronic acid,alendronic acid,bisphosphonate,-0.08227661007007114
+molecule,clinical,arzoxifene,arzoxifene,SERM,0.10709171738452417
+molecule,clinical,bazedoxifene,bazedoxifene,SERM,0.04205485097277639
+molecule,clinical,ibandronic acid,ibandronic acid,bisphosphonate,-0.00044345395723385805
+molecule,clinical,lasofoxifene,lasofoxifene,SERM,0.10412317389240411
+molecule,clinical,odanacatib,odanacatib,cathepsin-K,-0.03433993998908558
+molecule,clinical,raloxifene,raloxifene,SERM,-0.0062945631763676735
+molecule,clinical,risedronic acid,risedronic acid,bisphosphonate,0.0008619732922178214
+molecule,clinical,zoledronic acid,zoledronic acid,bisphosphonate,-0.03550268639796117
+molecule,rotated,alendronic acid,alendronic acid,bisphosphonate,0.04020271031087519
+molecule,rotated,arzoxifene,arzoxifene,SERM,0.045372160171703646
+molecule,rotated,bazedoxifene,bazedoxifene,SERM,-0.06320941410954256
+molecule,rotated,ibandronic acid,ibandronic acid,bisphosphonate,-0.007005219955940556
+molecule,rotated,lasofoxifene,lasofoxifene,SERM,-0.09735169747055616
+molecule,rotated,odanacatib,odanacatib,cathepsin-K,-0.12789463383524646
+molecule,rotated,raloxifene,raloxifene,SERM,-0.147164025102672
+molecule,rotated,risedronic acid,risedronic acid,bisphosphonate,-0.13465835306865326
+molecule,rotated,zoledronic acid,zoledronic acid,bisphosphonate,0.19001512134856346
+molecule,direct,alendronic acid,alendronic acid,bisphosphonate,-0.13131209437689734
+molecule,direct,arzoxifene,arzoxifene,SERM,0.01181924370656906
+molecule,direct,bazedoxifene,bazedoxifene,SERM,0.01378469829127732
+molecule,direct,ibandronic acid,ibandronic acid,bisphosphonate,0.007134743308880087
+molecule,direct,lasofoxifene,lasofoxifene,SERM,0.0522366762661608
+molecule,direct,odanacatib,odanacatib,cathepsin-K,-0.054084844602906745
+molecule,direct,raloxifene,raloxifene,SERM,-0.08507618262431071
+molecule,direct,risedronic acid,risedronic acid,bisphosphonate,0.048949275090706346
+molecule,direct,zoledronic acid,zoledronic acid,bisphosphonate,-0.06654903571724746
+molecule,projected,alendronic acid,alendronic acid,bisphosphonate,-0.04162092211900492
+molecule,projected,arzoxifene,arzoxifene,SERM,0.0033085742282147335
+molecule,projected,bazedoxifene,bazedoxifene,SERM,-0.0034303820605697255
+molecule,projected,ibandronic acid,ibandronic acid,bisphosphonate,0.012586658861193256
+molecule,projected,lasofoxifene,lasofoxifene,SERM,0.01762355941701077
+molecule,projected,odanacatib,odanacatib,cathepsin-K,-0.04709381550671665
+molecule,projected,raloxifene,raloxifene,SERM,-0.12993040126125893
+molecule,projected,risedronic acid,risedronic acid,bisphosphonate,0.0439246899408009
+molecule,projected,zoledronic acid,zoledronic acid,bisphosphonate,-0.08058028888184365
+clinical,zero,alendronic acid,alendronic acid,bisphosphonate,-0.47254224722281357
+clinical,zero,arzoxifene,arzoxifene,SERM,-0.526851311249604
+clinical,zero,bazedoxifene,bazedoxifene,SERM,-0.40653825039884217
+clinical,zero,ibandronic acid,ibandronic acid,bisphosphonate,-0.20810364045586624
+clinical,zero,lasofoxifene,lasofoxifene,SERM,-0.3411686455790477
+clinical,zero,odanacatib,odanacatib,cathepsin-K,-0.6187670346725129
+clinical,zero,raloxifene,raloxifene,SERM,-0.5019656273474483
+clinical,zero,risedronic acid,risedronic acid,bisphosphonate,-0.2993187728475746
+clinical,zero,zoledronic acid,zoledronic acid,bisphosphonate,-0.5347701713534471
+clinical,origin,alendronic acid,alendronic acid,bisphosphonate,0.1227488335414634
+clinical,origin,arzoxifene,arzoxifene,SERM,-0.051588142402413883
+clinical,origin,bazedoxifene,bazedoxifene,SERM,-0.14227554013467175
+clinical,origin,ibandronic acid,ibandronic acid,bisphosphonate,0.052743608569013695
+clinical,origin,lasofoxifene,lasofoxifene,SERM,-0.01604227554062121
+clinical,origin,odanacatib,odanacatib,cathepsin-K,-0.07602448251590799
+clinical,origin,raloxifene,raloxifene,SERM,-0.09225599903090503
+clinical,origin,risedronic acid,risedronic acid,bisphosphonate,0.017733726008243245
+clinical,origin,zoledronic acid,zoledronic acid,bisphosphonate,0.3797257514961947
+clinical,nearby,alendronic acid,alendronic acid,bisphosphonate,0.0708879285987658
+clinical,nearby,arzoxifene,arzoxifene,SERM,-0.06778943618715572
+clinical,nearby,bazedoxifene,bazedoxifene,SERM,0.041089658129243034
+clinical,nearby,ibandronic acid,ibandronic acid,bisphosphonate,0.004314719719639676
+clinical,nearby,lasofoxifene,lasofoxifene,SERM,-0.08658566767521048
+clinical,nearby,odanacatib,odanacatib,cathepsin-K,0.10991423832336011
+clinical,nearby,raloxifene,raloxifene,SERM,0.05905756006325669
+clinical,nearby,risedronic acid,risedronic acid,bisphosphonate,-0.056736646798788926
+clinical,nearby,zoledronic acid,zoledronic acid,bisphosphonate,0.1105148147703392
+clinical,clinical_smooth,alendronic acid,alendronic acid,bisphosphonate,0.062201535365516564
+clinical,clinical_smooth,arzoxifene,arzoxifene,SERM,-0.05657132001617726
+clinical,clinical_smooth,bazedoxifene,bazedoxifene,SERM,0.022148737867613733
+clinical,clinical_smooth,ibandronic acid,ibandronic acid,bisphosphonate,0.005461785384705958
+clinical,clinical_smooth,lasofoxifene,lasofoxifene,SERM,-0.07649781888123852
+clinical,clinical_smooth,odanacatib,odanacatib,cathepsin-K,0.08743831600852658
+clinical,clinical_smooth,raloxifene,raloxifene,SERM,0.04596347045652249
+clinical,clinical_smooth,risedronic acid,risedronic acid,bisphosphonate,-0.045150247655361686
+clinical,clinical_smooth,zoledronic acid,zoledronic acid,bisphosphonate,0.09696835124150571
+molecule,molecule_smooth,alendronic acid,alendronic acid,bisphosphonate,-0.06504586292187903
+molecule,molecule_smooth,arzoxifene,arzoxifene,SERM,-0.012918559871004764
+molecule,molecule_smooth,bazedoxifene,bazedoxifene,SERM,-0.022358042067250117
+molecule,molecule_smooth,ibandronic acid,ibandronic acid,bisphosphonate,0.00073426704450269
+molecule,molecule_smooth,lasofoxifene,lasofoxifene,SERM,0.0018402104216341808
+molecule,molecule_smooth,odanacatib,odanacatib,cathepsin-K,0.0004086373940076493
+molecule,molecule_smooth,raloxifene,raloxifene,SERM,-0.006888348247461096
+molecule,molecule_smooth,risedronic acid,risedronic acid,bisphosphonate,0.042558541959376806
+molecule,molecule_smooth,zoledronic acid,zoledronic acid,bisphosphonate,-0.09735864617124679
+clinical_half,clinical,alendronic acid,alendronic acid,bisphosphonate,0.1541085518971504
+clinical_half,clinical,arzoxifene,arzoxifene,SERM,0.10942578355877486
+clinical_half,clinical,bazedoxifene,bazedoxifene,SERM,-0.02475450247273636
+clinical_half,clinical,ibandronic acid,ibandronic acid,bisphosphonate,-0.0016378949520526598
+clinical_half,clinical,lasofoxifene,lasofoxifene,SERM,0.1273276280226886
+clinical_half,clinical,odanacatib,odanacatib,cathepsin-K,0.1245209220164778
+clinical_half,clinical,raloxifene,raloxifene,SERM,-0.02322270613064248
+clinical_half,clinical,risedronic acid,risedronic acid,bisphosphonate,0.013276489639028721
+clinical_half,clinical,zoledronic acid,zoledronic acid,bisphosphonate,0.1879859189984242
+molecule_half,molecule,alendronic acid,alendronic acid,bisphosphonate,0.13345110500749746
+molecule_half,molecule,arzoxifene,arzoxifene,SERM,0.03801329409166887
+molecule_half,molecule,bazedoxifene,bazedoxifene,SERM,0.046645233562944255
+molecule_half,molecule,ibandronic acid,ibandronic acid,bisphosphonate,0.006253178166128581
+molecule_half,molecule,lasofoxifene,lasofoxifene,SERM,0.2967160166918384
+molecule_half,molecule,odanacatib,odanacatib,cathepsin-K,0.11775033577616145
+molecule_half,molecule,raloxifene,raloxifene,SERM,0.03486614581260716
+molecule_half,molecule,risedronic acid,risedronic acid,bisphosphonate,0.6574512457611965
+molecule_half,molecule,zoledronic acid,zoledronic acid,bisphosphonate,-0.10937764197985744
+molecule_half,clinical_half,alendronic acid,alendronic acid,bisphosphonate,-0.10293405695972407
+molecule_half,clinical_half,arzoxifene,arzoxifene,SERM,0.03567922791741818
+molecule_half,clinical_half,bazedoxifene,bazedoxifene,SERM,0.11345458700845701
+molecule_half,clinical_half,ibandronic acid,ibandronic acid,bisphosphonate,0.007447619160947383
+molecule_half,clinical_half,lasofoxifene,lasofoxifene,SERM,0.2735115625615539
+molecule_half,clinical_half,odanacatib,odanacatib,cathepsin-K,-0.04111052622940192
+molecule_half,clinical_half,raloxifene,raloxifene,SERM,0.05179428876688197
+molecule_half,clinical_half,risedronic acid,risedronic acid,bisphosphonate,0.6450367294143855
+molecule_half,clinical_half,zoledronic acid,zoledronic acid,bisphosphonate,-0.3328662473762428
+molecule_half,zero_half,alendronic acid,alendronic acid,bisphosphonate,-0.42136775228538725
+molecule_half,zero_half,arzoxifene,arzoxifene,SERM,-0.381746299773411
+molecule_half,zero_half,bazedoxifene,bazedoxifene,SERM,-0.3178381658631215
+molecule_half,zero_half,ibandronic acid,ibandronic acid,bisphosphonate,-0.20229391624697152
+molecule_half,zero_half,lasofoxifene,lasofoxifene,SERM,0.05967054500519481
+molecule_half,zero_half,odanacatib,odanacatib,cathepsin-K,-0.535356638885437
+molecule_half,zero_half,raloxifene,raloxifene,SERM,-0.47339404471120883
+molecule_half,zero_half,risedronic acid,risedronic acid,bisphosphonate,0.3589944462058397
+molecule_half,zero_half,zoledronic acid,zoledronic acid,bisphosphonate,-0.6796504997312657
+molecule_half,origin_half,alendronic acid,alendronic acid,bisphosphonate,0.16931246217562437
+molecule_half,origin_half,arzoxifene,arzoxifene,SERM,0.08589149477577324
+molecule_half,origin_half,bazedoxifene,bazedoxifene,SERM,-0.05781542665258371
+molecule_half,origin_half,ibandronic acid,ibandronic acid,bisphosphonate,0.05958513502759022
+molecule_half,origin_half,lasofoxifene,lasofoxifene,SERM,0.39390134901149904
+molecule_half,origin_half,odanacatib,odanacatib,cathepsin-K,0.0034561972332026736
+molecule_half,origin_half,raloxifene,raloxifene,SERM,-0.07025801492742928
+molecule_half,origin_half,risedronic acid,risedronic acid,bisphosphonate,0.6690177922357006
+molecule_half,origin_half,zoledronic acid,zoledronic acid,bisphosphonate,0.24996777484027444
+molecule_half,nearby_half,alendronic acid,alendronic acid,bisphosphonate,0.17484322195871563
+molecule_half,nearby_half,arzoxifene,arzoxifene,SERM,0.007613465886624038
+molecule_half,nearby_half,bazedoxifene,bazedoxifene,SERM,0.0913929866432951
+molecule_half,nearby_half,ibandronic acid,ibandronic acid,bisphosphonate,0.026861367302257133
+molecule_half,nearby_half,lasofoxifene,lasofoxifene,SERM,0.23955628489889763
+molecule_half,nearby_half,odanacatib,odanacatib,cathepsin-K,-0.051573340133972245
+molecule_half,nearby_half,raloxifene,raloxifene,SERM,0.026634837099425823
+molecule_half,nearby_half,risedronic acid,risedronic acid,bisphosphonate,0.5950059025606991
+molecule_half,nearby_half,zoledronic acid,zoledronic acid,bisphosphonate,0.04478892448938676
+molecule_half,line_generated_half,alendronic acid,alendronic acid,bisphosphonate,0.09469632719736082
+molecule_half,line_generated_half,arzoxifene,arzoxifene,SERM,-0.046844904269612075
+molecule_half,line_generated_half,bazedoxifene,bazedoxifene,SERM,-0.16966930903414212
+molecule_half,line_generated_half,ibandronic acid,ibandronic acid,bisphosphonate,0.04057472609439744
+molecule_half,line_generated_half,lasofoxifene,lasofoxifene,SERM,0.28798996475533506
+molecule_half,line_generated_half,odanacatib,odanacatib,cathepsin-K,-0.003014296005165895
+molecule_half,line_generated_half,raloxifene,raloxifene,SERM,-0.08467237307574876
+molecule_half,line_generated_half,risedronic acid,risedronic acid,bisphosphonate,0.642886136454754
+molecule_half,line_generated_half,zoledronic acid,zoledronic acid,bisphosphonate,0.11852761099866993
+molecule_half,local_generated_half,alendronic acid,alendronic acid,bisphosphonate,-0.020556641227373273
+molecule_half,local_generated_half,arzoxifene,arzoxifene,SERM,0.03677613039837391
+molecule_half,local_generated_half,bazedoxifene,bazedoxifene,SERM,0.06244858359661115
+molecule_half,local_generated_half,ibandronic acid,ibandronic acid,bisphosphonate,0.00014829818730771605
+molecule_half,local_generated_half,lasofoxifene,lasofoxifene,SERM,-0.12203660415269812
+molecule_half,local_generated_half,odanacatib,odanacatib,cathepsin-K,0.008361319582775417
+molecule_half,local_generated_half,raloxifene,raloxifene,SERM,-0.056253752626478915
+molecule_half,local_generated_half,risedronic acid,risedronic acid,bisphosphonate,-0.022311755329099126
+molecule_half,local_generated_half,zoledronic acid,zoledronic acid,bisphosphonate,-0.005453498030091097
+molecule_half,line_direct_half,alendronic acid,alendronic acid,bisphosphonate,-0.2085565220963178
+molecule_half,line_direct_half,arzoxifene,arzoxifene,SERM,-0.0735719911727667
+molecule_half,line_direct_half,bazedoxifene,bazedoxifene,SERM,-0.21967337665030345
+molecule_half,line_direct_half,ibandronic acid,ibandronic acid,bisphosphonate,0.06447755613556544
+molecule_half,line_direct_half,lasofoxifene,lasofoxifene,SERM,0.20121750358087537
+molecule_half,line_direct_half,odanacatib,odanacatib,cathepsin-K,-0.0155753196239804
+molecule_half,line_direct_half,raloxifene,raloxifene,SERM,-0.19274246244095655
+molecule_half,line_direct_half,risedronic acid,risedronic acid,bisphosphonate,0.34784925271370154
+molecule_half,line_direct_half,zoledronic acid,zoledronic acid,bisphosphonate,-0.09763616941405162
+molecule_half,local_direct_half,alendronic acid,alendronic acid,bisphosphonate,0.1931069042137252
+molecule_half,local_direct_half,arzoxifene,arzoxifene,SERM,0.043835198599113834
+molecule_half,local_direct_half,bazedoxifene,bazedoxifene,SERM,0.029679950738632555
+molecule_half,local_direct_half,ibandronic acid,ibandronic acid,bisphosphonate,0.017978547584452886
+molecule_half,local_direct_half,lasofoxifene,lasofoxifene,SERM,-0.17426880216086515
+molecule_half,local_direct_half,odanacatib,odanacatib,cathepsin-K,0.003403331288657996
+molecule_half,local_direct_half,raloxifene,raloxifene,SERM,-0.03323502590030697
+molecule_half,local_direct_half,risedronic acid,risedronic acid,bisphosphonate,0.33062894955632977
+molecule_half,local_direct_half,zoledronic acid,zoledronic acid,bisphosphonate,0.09686392042882186
+molecule_half,line_projected_half,alendronic acid,alendronic acid,bisphosphonate,0.002224429822276719
+molecule_half,line_projected_half,arzoxifene,arzoxifene,SERM,-0.0281840139094352
+molecule_half,line_projected_half,bazedoxifene,bazedoxifene,SERM,-0.21205377923362512
+molecule_half,line_projected_half,ibandronic acid,ibandronic acid,bisphosphonate,0.0636592422638847
+molecule_half,line_projected_half,lasofoxifene,lasofoxifene,SERM,0.25579026511355135
+molecule_half,line_projected_half,odanacatib,odanacatib,cathepsin-K,-0.00480638557851687
+molecule_half,line_projected_half,raloxifene,raloxifene,SERM,-0.27312690038906035
+molecule_half,line_projected_half,risedronic acid,risedronic acid,bisphosphonate,0.5281462791895754
+molecule_half,line_projected_half,zoledronic acid,zoledronic acid,bisphosphonate,-0.030340684860865497
+molecule_half,local_projected_half,alendronic acid,alendronic acid,bisphosphonate,0.19245489123660517
+molecule_half,local_projected_half,arzoxifene,arzoxifene,SERM,0.09021814042862086
+molecule_half,local_projected_half,bazedoxifene,bazedoxifene,SERM,0.03944422809867432
+molecule_half,local_projected_half,ibandronic acid,ibandronic acid,bisphosphonate,0.09544180736648095
+molecule_half,local_projected_half,lasofoxifene,lasofoxifene,SERM,-0.15651110998435125
+molecule_half,local_projected_half,odanacatib,odanacatib,cathepsin-K,-0.01415164953707393
+molecule_half,local_projected_half,raloxifene,raloxifene,SERM,-0.09418139102826056
+molecule_half,local_projected_half,risedronic acid,risedronic acid,bisphosphonate,0.3308857504542511
+molecule_half,local_projected_half,zoledronic acid,zoledronic acid,bisphosphonate,0.09687654150630087
