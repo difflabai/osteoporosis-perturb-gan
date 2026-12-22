@@ -1,0 +1,38 @@
+{
+  "examples": "e5bc49f9daf6f3c53fccb586b3f8ccdc9d70087776fab3f16776deea8ff91864",
+  "pairs": 52,
+  "records": [
+    {
+      "draws": "f1d0c0c3753553ca2ad135bc948d66edcbc984a5dd10c72bd4a9384773482374",
+      "params": "ccea2b2c9fe62eeb254ea11a24091add4e0189480a7f080d42dafdff754031ef",
+      "step": 0
+    },
+    {
+      "draws": "3cc1cf06e884992fcd423e245920fc0b362cc747f1f152f77dc682cfa56e98a5",
+      "params": "3e65568624b754c4f4660dd4b90362113229dcbd4dc891ee01d789fa16478194",
+      "step": 300
+    },
+    {
+      "draws": "77691ece11150da41965e2b0bd1a9a24966eaa5b443c54fc91be279fef2ec22b",
+      "params": "0d747c1cc637ba078740d4c6e496fc7831ba230131670d0d402bf6244b6289b9",
+      "step": 750
+    },
+    {
+      "draws": "2cc38c49d817d9816a185c7ab8c76131251147fc062d13b0a84ac79f76cf286a",
+      "params": "c3b25525bde385f1acc0b53d2c0c557db48be23ca965940bc831e2b83fbd0bbb",
+      "step": 1200
+    },
+    {
+      "draws": "752c57416211fe2ad5194273f5875a259e7425eeed2974e892c217061531a9a2",
+      "params": "6d741493aa411e3074b85c966dd6e7acbfcdd5bd8fe0eb80c5fd0a8951cb661e",
+      "step": 3000
+    }
+  ],
+  "scope": "targets",
+  "seed": 22,
+  "source": {
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "sources.json": "0aa96b6260ffd8d77eb11d2956641bedac692ad69bf8a7b129ae3739ac778f3f"
+  },
+  "status": "ok"
+}

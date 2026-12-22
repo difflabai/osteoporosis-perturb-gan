@@ -1,0 +1,32 @@
+{
+  "diagnostic": {
+    "changed": {
+      "particlegan/_unified_v17/prior.py": "a0bae7658edd275e7c55914c6762f4d6ee454e6ca1abc7b5e33a623f2e9a02cb"
+    },
+    "published": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+    "script": "29176faec52acc7d137d454e986e2cc853d2b46ef791b613fb9f0710ad4f463c",
+    "upstream": "1d27e97dc5128a29496b8845aaaa56909bc866e3"
+  },
+  "examples": "14140ca9e1845a8296ce090531774a02141ed112765583d9df77f4f99306ad5a",
+  "failed_at": 406,
+  "pairs": 50,
+  "records": [
+    {
+      "draws": "f1d0c0c3753553ca2ad135bc948d66edcbc984a5dd10c72bd4a9384773482374",
+      "params": "ccea2b2c9fe62eeb254ea11a24091add4e0189480a7f080d42dafdff754031ef",
+      "step": 0
+    },
+    {
+      "draws": "95473e48529e27dc9eca2660efc3161364d1048b9e847fff9a0bdf668d870e60",
+      "params": "abbc5c0852b3276fc879ee4b57fb2a3e60a062ffcca12dca09c0b88d4b14092a",
+      "step": 300
+    }
+  ],
+  "scope": "shuffled",
+  "seed": 22,
+  "source": {
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "sources.json": "0aa96b6260ffd8d77eb11d2956641bedac692ad69bf8a7b129ae3739ac778f3f"
+  },
+  "status": "_LinAlgError"
+}

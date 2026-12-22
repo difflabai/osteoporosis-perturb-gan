@@ -1,0 +1,46 @@
+{
+  "diagnostic": {
+    "changed": {
+      "particlegan/_unified_v17/prior.py": "a0bae7658edd275e7c55914c6762f4d6ee454e6ca1abc7b5e33a623f2e9a02cb"
+    },
+    "published": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+    "script": "29176faec52acc7d137d454e986e2cc853d2b46ef791b613fb9f0710ad4f463c",
+    "upstream": "1d27e97dc5128a29496b8845aaaa56909bc866e3"
+  },
+  "examples": "14140ca9e1845a8296ce090531774a02141ed112765583d9df77f4f99306ad5a",
+  "pairs": 50,
+  "records": [
+    {
+      "draws": "070d3bed522d1a331a9b317f6ffce458d678f4d5baad0fd9035a76595c42c403",
+      "params": "5b86cd6470beaa53b0fccccfce8152c093b4e464a9f2d1c9d461d6e9f9de95cf",
+      "step": 0
+    },
+    {
+      "draws": "39bdab716a7ae37d3242055214543d0e9466354413616c166a9749fa6cfc521a",
+      "params": "4fb179a37cc2e63a353ddd41b41afb35059f75ac63f35bc06781746826514769",
+      "step": 300
+    },
+    {
+      "draws": "3173c23e4fa06fb48206fbcb5a438ad06243eb5e5aa591557de5e8f36026499e",
+      "params": "a3d0b92c4537f4f4dac30709d0f3996a9a7de0ac7388e37d28d0f2a34020fb8f",
+      "step": 750
+    },
+    {
+      "draws": "3f84d0265f7c7b3e2361a0816e392df841b3f317733ba02c8a4e6a356b866778",
+      "params": "40ab9275f760879b8dac87c1e9eb009efe633f79c04fa99431ffd6fd473c2818",
+      "step": 1200
+    },
+    {
+      "draws": "451a0fabcd6148be4c26ca5b3b2e9ca9dd4325054119200991d676cb2acc220c",
+      "params": "b70078e5aacb9b869e7872bfa90a6b9372c9e66c5a6a2743e154881a16bca04b",
+      "step": 3000
+    }
+  ],
+  "scope": "shuffled",
+  "seed": 251,
+  "source": {
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "sources.json": "0aa96b6260ffd8d77eb11d2956641bedac692ad69bf8a7b129ae3739ac778f3f"
+  },
+  "status": "ok"
+}
