@@ -1,0 +1,841 @@
+trial,key,drug,family,fold,covered,arm,seed,step,raw,value
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,22,0,0.012119318948610867,0.012119318948610867
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,22,0,0.018789641780792041,0.018789641780792041
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,22,0,0.021795984465718767,0.021795984465718767
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,22,0,0.026023653866396979,0.026023653866396979
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,22,750,0.33258095664472637,0.33258095664472637
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,22,750,0.51562939014686249,0.51562939014686249
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,22,750,0.59813009257036054,0.59813009257036054
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,22,750,0.71414670535340463,0.71414670535340463
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,22,1500,0.23701435495186055,0.23701435495186055
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,22,1500,0.36746411620443498,0.36746411620443498
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,22,1500,0.42625837479714451,0.42625837479714451
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,22,1500,0.50893780094314245,0.50893780094314245
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,22,3000,0.24101105159909988,0.24101105159909988
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,22,3000,0.37366054511488356,0.37366054511488356
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,22,3000,0.43344623233326496,0.43344623233326496
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,22,3000,0.51751985498411379,0.51751985498411379
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,251,0,-0.026722733243433338,-0.026722733243433338
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,251,0,-0.041430594175865643,-0.041430594175865643
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,251,0,-0.04805948924400414,-0.04805948924400414
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,251,0,-0.057381372933573919,-0.057381372933573919
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,251,750,0.21041799970242547,0.21041799970242547
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,251,750,0.32622945690298522,0.32622945690298522
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,251,750,0.37842617000746287,0.37842617000746287
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,251,750,0.45182779781063459,0.45182779781063459
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,251,1500,0.24400929834806676,0.24400929834806676
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,251,1500,0.37830898968692522,0.37830898968692522
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,251,1500,0.43883842803683321,0.43883842803683321
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,251,1500,0.5239579507163914,0.5239579507163914
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical,251,3000,0.21537812442315196,0.21537812442315196
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical,251,3000,0.33391957274907286,0.33391957274907286
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical,251,3000,0.38734670438892449,0.38734670438892449
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical,251,3000,0.4624786082574659,0.4624786082574659
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,22,0,0.020261322462803127,0.020261322462803127
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,0,0.022027217539836427,0.022027217539836427
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,0,0.023421345232231133,0.023421345232231133
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,0,0.027975495694053852,0.027975495694053852
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,0,0.028997856001809978,0.028997856001809978
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,0,0.034295541232909878,0.034295541232909878
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,22,0,0.043589725848874612,0.043589725848874612
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,22,750,0.50047126179663537,0.50047126179663537
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,750,0.5440903167238651,0.5440903167238651
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,750,0.57852641271904637,0.57852641271904637
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,750,0.69101765963663875,0.69101765963663875
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,750,0.71627079669977178,0.71627079669977178
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,750,0.84712796148146075,0.84712796148146075
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,22,750,1.0767019347826698,1.0767019347826698
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,22,1500,0.5282546632674413,0.5282546632674413
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,1500,0.57429520731368622,0.57429520731368622
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,1500,0.6106430052449322,0.6106430052449322
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,1500,0.72937914515366897,0.72937914515366897
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,1500,0.75603419696991603,0.75603419696991603
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,1500,0.89415582910865066,0.89415582910865066
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,22,1500,1.1364744819836237,1.1364744819836237
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,22,3000,0.54103722014875233,0.54103722014875233
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,3000,0.58819184025346016,0.58819184025346016
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,3000,0.62541917191507146,0.62541917191507146
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,22,3000,0.747028455343002,0.747028455343002
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,3000,0.7743284985615172,0.7743284985615172
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,22,3000,0.91579235887564026,0.91579235887564026
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,22,3000,1.1639745699530499,1.1639745699530499
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,251,0,-0.044675605752147657,-0.044675605752147657
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,0,-0.048569351207610072,-0.048569351207610072
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,0,-0.051643360777711964,-0.051643360777711964
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,0,-0.061685125373378183,-0.061685125373378183
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,0,-0.063939399058119586,-0.063939399058119586
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,0,-0.07562063542450681,-0.07562063542450681
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,251,0,-0.09611403255851951,-0.09611403255851951
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,251,750,0.49911502690429077,0.49911502690429077
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,750,0.54261587787301335,0.54261587787301335
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,750,0.57695865495358378,0.57695865495358378
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,750,0.68914506008344723,0.68914506008344723
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,750,0.71432976327586561,0.71432976327586561
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,750,0.84483231618203336,0.84483231618203336
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,251,750,1.0737841633858365,1.0737841633858365
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,251,1500,0.4876169155796789,0.4876169155796789
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,1500,0.53011563757974256,0.53011563757974256
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,1500,0.56366726021137192,0.56366726021137192
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,1500,0.6732692274746942,0.6732692274746942
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,1500,0.69787375073788893,0.69787375073788893
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,1500,0.82536991673808024,0.82536991673808024
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,251,1500,1.0490474009489421,1.0490474009489421
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical,251,3000,0.49950620151768937,0.49950620151768937
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,3000,0.54304114568666229,0.54304114568666229
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,3000,0.57741083845164087,0.57741083845164087
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical,251,3000,0.68968516815057102,0.68968516815057102
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,3000,0.71488960951155534,0.71488960951155534
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical,251,3000,0.84549444201847401,0.84549444201847401
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical,251,3000,1.0746257271183317,1.0746257271183317
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,22,0,0.044859061410518354,0.044859061410518354
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,22,0,0.051745320837571621,0.051745320837571621
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,22,0,0.052630697049621318,0.052630697049621318
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,22,0,0.056073826763147962,0.056073826763147962
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,22,750,0.97377550488592335,0.97377550488592335
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,22,750,1.1232585867763063,1.1232585867763063
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,22,750,1.1424778401622127,1.1424778401622127
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,22,750,1.2172193811074044,1.2172193811074044
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,22,1500,0.98333600781888608,0.98333600781888608
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,22,1500,1.1342867107735397,1.1342867107735397
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,22,1500,1.1536946582962808,1.1536946582962808
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,22,1500,1.229170009773608,1.229170009773608
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,22,3000,0.91277461265627213,0.91277461265627213
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,22,3000,1.0528935224938578,1.0528935224938578
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,22,3000,1.0709088109015474,1.0709088109015474
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,22,3000,1.1409682658203406,1.1409682658203406
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,251,0,-0.098912879239099458,-0.098912879239099458
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,251,0,-0.11409687385913665,-0.11409687385913665
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,251,0,-0.11604910173885571,-0.11604910173885571
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,251,0,-0.12364109904887434,-0.12364109904887434
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,251,750,1.0389075075470573,1.0389075075470573
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,251,750,1.198388923179281,1.198388923179281
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,251,750,1.2188936766177099,1.2188936766177099
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,251,750,1.2986343844338217,1.2986343844338217
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,251,1500,0.98901167095136366,0.98901167095136366
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,251,1500,1.1408336379833715,1.1408336379833715
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,251,1500,1.1603536051732011,1.1603536051732011
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,251,1500,1.236264588689205,1.236264588689205
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical,251,3000,0.95439742263488225,0.95439742263488225
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical,251,3000,1.1009057989165529,1.1009057989165529
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical,251,3000,1.1197425901527678,1.1197425901527678
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical,251,3000,1.1929967782936033,1.1929967782936033
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,22,0,-0.083164631829941382,-0.083164631829941382
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,22,0,-0.12893741368983158,-0.12893741368983158
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,22,0,-0.14956739988020465,-0.14956739988020465
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,22,0,-0.17857831796041679,-0.17857831796041679
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,22,750,0.28508626665999276,0.28508626665999276
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,22,750,0.44199421187595783,0.44199421187595783
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,22,750,0.51271328577611097,0.51271328577611097
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,22,750,0.61216198344820161,0.61216198344820161
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,22,1500,0.29056109122216806,0.29056109122216806
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,22,1500,0.45048231197235356,0.45048231197235356
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,22,1500,0.52255948188793022,0.52255948188793022
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,22,1500,0.62391800208170978,0.62391800208170978
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,22,3000,0.29019895555400094,0.29019895555400094
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,22,3000,0.44992086132403247,0.44992086132403247
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,22,3000,0.5219081991358776,0.5219081991358776
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,22,3000,0.62314039293378509,0.62314039293378509
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,251,0,0.11028373567122855,0.11028373567122855
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,251,0,0.17098253592438534,0.17098253592438534
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,251,0,0.19833974167228702,0.19833974167228702
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,251,0,0.23681081225527376,0.23681081225527376
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,251,750,0.24905214475111032,0.24905214475111032
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,251,750,0.38612735620327177,0.38612735620327177
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,251,750,0.4479077331957953,0.4479077331957953
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,251,750,0.53478638834153158,0.53478638834153158
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,251,1500,0.27702032088451251,0.27702032088451251
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,251,1500,0.42948886958839155,0.42948886958839155
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,251,1500,0.49820708872253416,0.49820708872253416
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,251,1500,0.59484208437992236,0.59484208437992236
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target,251,3000,0.28545610896057277,0.28545610896057277
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target,251,3000,0.44256761079158574,0.44256761079158574
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target,251,3000,0.51337842851823945,0.51337842851823945
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target,251,3000,0.61295614094634632,0.61295614094634632
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,22,0,-0.13891556392251678,-0.13891556392251678
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,0,-0.1510228837139288,-0.1510228837139288
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,0,-0.16058129407556984,-0.16058129407556984
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,0,-0.191805434590264,-0.191805434590264
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,0,-0.19881493552213411,-0.19881493552213411
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,0,-0.23513689489637013,-0.23513689489637013
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,22,0,-0.29885963064064391,-0.29885963064064391
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,22,750,0.47302759387361853,0.47302759387361853
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,750,0.51425476948645688,0.51425476948645688
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,750,0.54680253970711867,0.54680253970711867
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,750,0.65312525576128067,0.65312525576128067
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,750,0.67699362058976598,0.67699362058976598
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,750,0.80067514742828094,0.80067514742828094
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,22,750,1.0176602822326932,1.0176602822326932
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,22,1500,0.52931903365014066,0.52931903365014066
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,1500,0.57545234392240074,0.57545234392240074
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,1500,0.61187337834786903,0.61187337834786903
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,1500,0.73084875747106581,0.73084875747106581
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,1500,0.75755751604974275,0.75755751604974275
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,1500,0.89595744686652268,0.89595744686652268
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,22,1500,1.1387643430363119,1.1387643430363119
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,22,3000,0.49976457263940427,0.49976457263940427
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,3000,0.54332203539237989,0.54332203539237989
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,3000,0.57770950598683435,0.57770950598683435
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,22,3000,0.69004190992871861,0.69004190992871861
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,3000,0.71525938836465208,0.71525938836465208
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,22,3000,0.84593177662357877,0.84593177662357877
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,22,3000,1.0751815805866085,1.0751815805866085
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,251,0,0.18394038434641677,0.18394038434641677
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,0,0.19997188573440725,0.19997188573440725
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,0,0.21262833419861024,0.21262833419861024
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,0,0.25397273251500663,0.25397273251500663
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,0,0.2632541280554222,0.2632541280554222
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,0,0.31134863221939352,0.31134863221939352
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,251,0,0.39572495531408014,0.39572495531408014
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,251,750,0.50825011643036977,0.50825011643036977
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,750,0.55254714492659462,0.55254714492659462
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,750,0.58751848321308797,0.58751848321308797
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,750,0.70175818828229941,0.70175818828229941
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,750,0.72740383635906125,0.72740383635906125
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,750,0.86029492184773593,0.86029492184773593
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,251,750,1.0934371770910247,1.0934371770910247
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,251,1500,0.49815301114108346,0.49815301114108346
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,1500,0.54157001669925131,0.54157001669925131
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,1500,0.57584660003464694,0.57584660003464694
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,1500,0.68781677226360594,0.68781677226360594
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,1500,0.71295293337622956,0.71295293337622956
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,1500,0.8432039500507329,0.8432039500507329
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,251,1500,1.0717145056200374,1.0717145056200374
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target,251,3000,0.4972840409732675,0.4972840409732675
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,3000,0.54062531059937802,0.54062531059937802
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,3000,0.57484210240946521,0.57484210240946521
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target,251,3000,0.68661695565574998,0.68661695565574998
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,3000,0.71170926964981407,0.71170926964981407
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target,251,3000,0.84173307852814538,0.84173307852814538
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target,251,3000,1.0698450239287269,1.0698450239287269
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,22,0,-0.30025070728620351,-0.30025070728620351
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,22,0,-0.35537118774485615,-0.35537118774485615
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,22,0,-0.36145047610326492,-0.36145047610326492
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,22,0,-0.38509676893245048,-0.38509676893245048
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,22,750,1.0786034832946467,1.0786034832946467
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,22,750,1.1609274405788641,1.1609274405788641
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,22,750,1.1808023489736101,1.1808023489736101
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,22,750,1.2580511007756221,1.2580511007756221
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,22,1500,0.20197401548124577,0.20197401548124577
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,22,1500,1.2234336876479182,1.2234336876479182
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,22,1500,1.2442345372709418,1.2442345372709418
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,22,1500,1.3256330584008169,1.3256330584008169
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,22,3000,0.74698632751165872,0.74698632751165872
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,22,3000,1.172503767088837,1.172503767088837
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,22,3000,1.1925240573638574,1.1925240573638574
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,22,3000,1.2705396499016799,1.2705396499016799
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,251,0,0.38095664168193233,0.38095664168193233
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,251,0,0.47190499943464687,0.47190499943464687
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,251,0,0.47997507849786758,0.47997507849786758
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,251,0,0.51137531727810204,0.51137531727810204
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,251,750,0.45754256644279168,0.45754256644279168
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,251,750,1.3212590229220782,1.3212590229220782
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,251,750,1.3437600261706975,1.3437600261706975
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,251,750,1.43166956059308,1.43166956059308
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,251,1500,0.71561074141261705,0.71561074141261705
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,251,1500,1.262064130917893,1.262064130917893
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,251,1500,1.2836000094345899,1.2836000094345899
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,251,1500,1.3675738418275072,1.3675738418275072
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target,251,3000,0.68848008814457495,0.68848008814457495
+FPT,teriparatide,teriparatide,teriparatide,2,True,target,251,3000,1.2966543452614303,1.2966543452614303
+FREEDOM,denosumab,denosumab,denosumab,2,True,target,251,3000,1.318773262467404,1.318773262467404
+NCT00089674,denosumab,denosumab,denosumab,2,True,target,251,3000,1.4050481487970474,1.4050481487970474
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,22,0,-0.083164700803045541,-0.083164700803045541
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,22,0,-0.12893752062487682,-0.12893752062487682
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,22,0,-0.14956752392485712,-0.14956752392485712
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,22,0,-0.17857846606545441,-0.17857846606545441
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,22,750,0.27235266521137841,0.27235266521137841
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,22,750,0.42225219412616805,0.42225219412616805
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,22,750,0.48981254518635492,0.48981254518635492
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,22,750,0.58481928886474277,0.58481928886474277
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,22,1500,0.28528572684129189,0.28528572684129189
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,22,1500,0.44230345246711922,0.44230345246711922
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,22,1500,0.51307200486185833,0.51307200486185833
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,22,1500,0.61259028166696006,0.61259028166696006
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,22,3000,0.29414492831939992,0.29414492831939992
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,22,3000,0.45603864855720905,0.45603864855720905
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,22,3000,0.52900483232636264,0.52900483232636264
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,22,3000,0.63161352825173467,0.63161352825173467
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,251,0,0.11028398368767772,0.11028398368767772
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,251,0,0.17098292044601196,0.17098292044601196
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,251,0,0.19834018771737388,0.19834018771737388
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,251,0,0.23681134481772664,0.23681134481772664
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,251,750,0.23968083176210542,0.23968083176210542
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,251,750,0.37159818877845796,0.37159818877845796
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,251,750,0.43105389898301127,0.43105389898301127
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,251,750,0.51466349145816448,0.51466349145816448
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,251,1500,0.2811427404379937,0.2811427404379937
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,251,1500,0.43588021773332364,0.43588021773332364
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,251,1500,0.50562105257065537,0.50562105257065537
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,251,1500,0.60369410156065328,0.60369410156065328
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,measured,251,3000,0.28666728372440281,0.28666728372440281
+MORE,raloxifene,raloxifene,arzoxifene,0,True,measured,251,3000,0.44444540112310521,0.44444540112310521
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,measured,251,3000,0.51555666530280198,0.51555666530280198
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,measured,251,3000,0.61555688055550073,0.61555688055550073
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,22,0,-0.13891533647914259,-0.13891533647914259
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,0,-0.15102263644750821,-0.15102263644750821
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,0,-0.16058103115937583,-0.16058103115937583
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,0,-0.19180512055147667,-0.19180512055147667
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,0,-0.19881461000684628,-0.19881461000684628
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,0,-0.23513650991194313,-0.23513650991194313
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,22,0,-0.2988591413243939,-0.2988591413243939
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,22,750,0.47338198080637095,0.47338198080637095
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,750,0.51464004335371527,0.51464004335371527
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,750,0.54721219799635545,0.54721219799635545
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,750,0.65361456982898014,0.65361456982898014
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,750,0.67750081656691619,0.67750081656691619
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,750,0.80127500420894893,0.80127500420894893
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,22,750,1.0184227018265506,1.0184227018265506
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,22,1500,0.49397558877628117,0.49397558877628117
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,1500,0.53702850706412231,0.53702850706412231
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,1500,0.57101765308083874,0.57101765308083874
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,1500,0.68204886340211301,0.68204886340211301
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,1500,0.70697423714770513,0.70697423714770513
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,1500,0.83613299201122804,0.83613299201122804
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,22,1500,1.062727298789339,1.062727298789339
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,22,3000,0.49987141132373281,0.49987141132373281
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,3000,0.543438185705159,0.543438185705159
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,3000,0.57783300758523237,0.57783300758523237
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,22,3000,0.69018942572680542,0.69018942572680542
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,3000,0.71541229510552584,0.71541229510552584
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,22,3000,0.84611261824980455,0.84611261824980455
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,22,3000,1.0754114307836269,1.0754114307836269
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,251,0,0.18393956649576712,0.18393956649576712
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,0,0.19997099660319639,0.19997099660319639
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,0,0.21262738879327212,0.21262738879327212
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,0,0.25397160328085278,0.25397160328085278
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,0,0.26325295755357503,0.26325295755357503
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,0,0.31134724787586271,0.31134724787586271
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,251,0,0.39572319580970089,0.39572319580970089
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,251,750,0.52715290715888086,0.52715290715888086
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,750,0.57309742659015961,0.57309742659015961
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,750,0.60936941561485314,0.60936941561485314
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,750,0.72785791309551906,0.72785791309551906
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,750,0.7544573717136277,0.7544573717136277
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,750,0.89229093000746351,0.89229093000746351
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,251,750,1.1341041901720879,1.1341041901720879
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,251,1500,0.50130554381905834,0.50130554381905834
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,1500,0.54499731139961849,0.54499731139961849
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,1500,0.57949081212111331,0.57949081212111331
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,1500,0.69216958114466309,0.69216958114466309
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,1500,0.71746481500709269,0.71746481500709269
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,1500,0.84854011774877303,0.84854011774877303
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,251,1500,1.0784967892254054,1.0784967892254054
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,measured,251,3000,0.5027866481591865,0.5027866481591865
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,3000,0.54660750281526227,0.54660750281526227
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,3000,0.58120291438584859,0.58120291438584859
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,measured,251,3000,0.69421459218309689,0.69421459218309689
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,3000,0.71958456066819354,0.71958456066819354
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,measured,251,3000,0.85104712463642096,0.85104712463642096
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,measured,251,3000,1.0816832017736626,1.0816832017736626
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,22,0,-0.30027528091434341,-0.30027528091434341
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,22,0,-0.35537210639093159,-0.35537210639093159
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,22,0,-0.36145152282649423,-0.36145152282649423
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,22,0,-0.38509788413290047,-0.38509788413290047
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,22,750,1.0783769133248076,1.0783769133248076
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,22,750,1.1609189706202394,1.1609189706202394
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,22,750,1.1807926981377974,1.1807926981377974
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,22,750,1.2580408185767191,1.2580408185767191
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,22,1500,0.20466956220272686,0.20466956220272686
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,22,1500,1.2235344563827089,1.2235344563827089
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,22,1500,1.2443493551298679,1.2443493551298679
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,22,1500,1.3257553877084578,1.3257553877084578
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,22,3000,0.74783230911666299,0.74783230911666299
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,22,3000,1.1725353927680777,1.1725353927680777
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,22,3000,1.1925600922787052,1.1925600922787052
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,22,3000,1.2705780422408639,1.2705780422408639
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,251,0,0.38104500458899987,0.38104500458899987
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,251,0,0.47190830274164447,0.47190830274164447
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,251,0,0.47997884235019378,0.47997884235019378
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,251,0,0.51137932736375791,0.51137932736375791
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,251,750,0.45970204035416318,0.45970204035416318
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,251,750,1.3213397514259204,1.3213397514259204
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,251,750,1.3438520098001907,1.3438520098001907
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,251,750,1.4317675618431942,1.4317675618431942
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,251,1500,0.71679896112754726,0.71679896112754726
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,251,1500,1.2621085506255438,1.2621085506255438
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,251,1500,1.283650622114576,1.283650622114576
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,251,1500,1.367627765617399,1.367627765617399
+LOFT,odanacatib,odanacatib,odanacatib,2,True,measured,251,3000,0.68984761726483468,0.68984761726483468
+FPT,teriparatide,teriparatide,teriparatide,2,True,measured,251,3000,1.2967054681665315,1.2967054681665315
+FREEDOM,denosumab,denosumab,denosumab,2,True,measured,251,3000,1.3188315129011123,1.3188315129011123
+NCT00089674,denosumab,denosumab,denosumab,2,True,measured,251,3000,1.4051102100067929,1.4051102100067929
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,22,0,-0.083165169439733219,-0.083165169439733219
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,22,0,-0.12893824719338481,-0.12893824719338481
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,22,0,-0.14956836674432639,-0.14956836674432639
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,22,0,-0.178579472362838,-0.178579472362838
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,22,750,0.27299620634405009,0.27299620634405009
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,22,750,0.42324993231635671,0.42324993231635671
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,22,750,0.49096992148697377,0.49096992148697377
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,22,750,0.58620115625815417,0.58620115625815417
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,22,1500,0.28441539577230796,0.28441539577230796
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,22,1500,0.44095410197257046,0.44095410197257046
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,22,1500,0.51150675828818182,0.51150675828818182
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,22,1500,0.61072143123201017,0.61072143123201017
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,22,3000,0.28308300722602292,0.28308300722602292
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,22,3000,0.43888838329615959,0.43888838329615959
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,22,3000,0.50911052462354511,0.50911052462354511
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,22,3000,0.60786041086518106,0.60786041086518106
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,251,0,0.11028566883159886,0.11028566883159886
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,251,0,0.17098553307224629,0.17098553307224629
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,251,0,0.1983432183638057,0.1983432183638057
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,251,0,0.23681496330506119,0.23681496330506119
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,251,750,0.27687148426735231,0.27687148426735231
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,251,750,0.42925811514318191,0.42925811514318191
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,251,750,0.49793941356609089,0.49793941356609089
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,251,750,0.59452248947330699,0.59452248947330699
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,251,1500,0.28648996284805295,0.28648996284805295
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,251,1500,0.44417048503574097,0.44417048503574097
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,251,1500,0.51523776264145971,0.51523776264145971
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,251,1500,0.61517612177450132,0.61517612177450132
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,compressed,251,3000,0.28454523544609589,0.28454523544609589
+MORE,raloxifene,raloxifene,arzoxifene,0,True,compressed,251,3000,0.44115540379239676,0.44115540379239676
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,compressed,251,3000,0.5117402683991803,0.5117402683991803
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,compressed,251,3000,0.61100023425246952,0.61100023425246952
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,22,0,-0.1389143206267234,-0.1389143206267234
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,0,-0.15102153205749289,-0.15102153205749289
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,0,-0.16057985687125825,-0.16057985687125825
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,0,-0.19180371792955847,-0.19180371792955847
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,0,-0.19881315612631975,-0.19881315612631975
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,0,-0.23513479041862811,-0.23513479041862811
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,22,0,-0.29885695584373068,-0.29885695584373068
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,22,750,0.49721472578259207,0.49721472578259207
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,750,0.54054995417648777,0.54054995417648777
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,750,0.5747619765927211,0.5747619765927211
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,750,0.68652124981908358,0.68652124981908358
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,750,0.71161006625765466,0.71161006625765466
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,750,0.84161575143934175,0.84161575143934175
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,22,750,1.0696959008808977,1.0696959008808977
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,22,1500,0.50600421145302532,0.50600421145302532
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,1500,0.55010549593746338,0.55010549593746338
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,1500,0.58492229947780916,0.58492229947780916
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,1500,0.69865719104293855,0.69865719104293855
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,1500,0.72418951363919215,0.72418951363919215
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,1500,0.85649336709250601,0.85649336709250601
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,22,1500,1.0886053906948114,1.0886053906948114
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,22,3000,0.48227145346462968,0.48227145346462968
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,3000,0.52430428656475803,0.52430428656475803
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,3000,0.55748810217012246,0.55748810217012246
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,22,3000,0.66588856648097949,0.66588856648097949
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,3000,0.69022336459158018,0.69022336459158018
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,22,3000,0.81632186389196493,0.81632186389196493
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,22,3000,1.0375473012610612,1.0375473012610612
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,251,0,0.18393591365002546,0.18393591365002546
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,0,0.19996702539016531,0.19996702539016531
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,0,0.21262316623764413,0.21262316623764413
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,0,0.25396655967274157,0.25396655967274157
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,0,0.26324772962755943,0.26324772962755943
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,0,0.31134106484797891,0.31134106484797891
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,251,0,0.39571533716450435,0.39571533716450435
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,251,750,0.5117669430774332,0.5117669430774332
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,750,0.55637048398785172,0.55637048398785172
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,750,0.59158380575923464,0.59158380575923464
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,750,0.70661399021241911,0.70661399021241911
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,750,0.73243709284476677,0.73243709284476677
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,750,0.86624771557602209,0.86624771557602209
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,251,750,1.1010031940519089,1.1010031940519089
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,251,1500,0.50345652247402473,0.50345652247402473
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,1500,0.54733576067130219,0.54733576067130219
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,1500,0.58197726451125797,0.58197726451125797
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,1500,0.6951395103884469,0.6951395103884469
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,1500,0.72054327987108124,0.72054327987108124
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,1500,0.8521809944629134,0.8521809944629134
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,251,1500,1.0831243533959525,1.0831243533959525
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,compressed,251,3000,0.49564457266387174,0.49564457266387174
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,3000,0.53884295285017247,0.53884295285017247
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,3000,0.57294693720777834,0.57294693720777834
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,compressed,251,3000,0.6843532861092908,0.6843532861092908
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,3000,0.7093628746382018,0.7093628746382018
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,compressed,251,3000,0.83895801519710389,0.83895801519710389
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,compressed,251,3000,1.0663179109144765,1.0663179109144765
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,22,0,-0.3003954830587815,-0.3003954830587815
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,22,0,-0.35537014539198852,-0.35537014539198852
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,22,0,-0.36144954614418251,-0.36144954614418251
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,22,0,-0.38509577813492341,-0.38509577813492341
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,22,750,1.0772686440824779,1.0772686440824779
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,22,750,1.160937051119743,1.160937051119743
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,22,750,1.1808109232386743,1.1808109232386743
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,22,750,1.258060235973915,1.258060235973915
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,22,1500,0.21785485557943049,0.21785485557943049
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,22,1500,1.223319349185606,1.223319349185606
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,22,1500,1.2441325275822814,1.2441325275822814
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,22,1500,1.3255243751811225,1.3255243751811225
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,22,3000,0.7519704364822114,0.7519704364822114
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,22,3000,1.1724678826298178,1.1724678826298178
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,22,3000,1.1924920422184875,1.1924920422184875
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,22,3000,1.2705055403075478,1.2705055403075478
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,251,0,0.38147723262052291,0.38147723262052291
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,251,0,0.4719012512974548,0.4719012512974548
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,251,0,0.47997173451107367,0.47997173451107367
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,251,0,0.51137175452581685,0.51137175452581685
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,251,750,0.47026512829245198,0.47026512829245198
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,251,750,1.3211674233499164,1.3211674233499164
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,251,750,1.3436783035058242,1.3436783035058242
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,251,750,1.4315824915856448,1.4315824915856448
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,251,1500,0.72261114958359862,0.72261114958359862
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,251,1500,1.2620137295599752,1.2620137295599752
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,251,1500,1.2835550427040137,1.2835550427040137
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,251,1500,1.3675259333482015,1.3675259333482015
+LOFT,odanacatib,odanacatib,odanacatib,2,True,compressed,251,3000,0.69653689944574304,0.69653689944574304
+FPT,teriparatide,teriparatide,teriparatide,2,True,compressed,251,3000,1.296596338039544,1.296596338039544
+FREEDOM,denosumab,denosumab,denosumab,2,True,compressed,251,3000,1.3187215099903722,1.3187215099903722
+NCT00089674,denosumab,denosumab,denosumab,2,True,compressed,251,3000,1.4049930106439483,1.4049930106439483
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,22,0,-0.083224977899476887,-0.083224977899476887
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,22,0,-0.12903097348756104,-0.12903097348756104
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,22,0,-0.14967592924557085,-0.14967592924557085
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,22,0,-0.17870789828027209,-0.17870789828027209
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,22,750,0.28997810686568787,0.28997810686568787
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,22,750,0.44957846025688036,0.44957846025688036
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,22,750,0.52151101389798127,0.52151101389798127
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,22,750,0.62266616745577941,0.62266616745577941
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,22,1500,0.27245301043856468,0.27245301043856468
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,22,1500,0.42240776812180569,0.42240776812180569
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,22,1500,0.48999301102129461,0.48999301102129461
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,22,1500,0.58503475884870093,0.58503475884870093
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,22,3000,0.27115433376752651,0.27115433376752651
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,22,3000,0.42039431591864573,0.42039431591864573
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,22,3000,0.48765740646562905,0.48765740646562905
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,22,3000,0.58224612754732441,0.58224612754732441
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,251,0,0.11050073065885888,0.11050073065885888
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,251,0,0.17131896226179669,0.17131896226179669
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,251,0,0.19872999622368417,0.19872999622368417
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,251,0,0.23727676273258849,0.23727676273258849
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,251,750,0.24647370337287328,0.24647370337287328
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,251,750,0.38212977267112136,0.38212977267112136
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,251,750,0.44327053629850083,0.44327053629850083
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,251,750,0.52924973514950313,0.52924973514950313
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,251,1500,0.2688909922063728,0.2688909922063728
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,251,1500,0.4168852592346865,0.4168852592346865
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,251,1500,0.48358690071223631,0.48358690071223631
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,251,1500,0.57738608404004088,0.57738608404004088
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,rotated,251,3000,0.27817316937454056,0.27817316937454056
+MORE,raloxifene,raloxifene,arzoxifene,0,True,rotated,251,3000,0.43127623158843498,0.43127623158843498
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,rotated,251,3000,0.50028042864258448,0.50028042864258448
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,rotated,251,3000,0.59731758074998254,0.59731758074998254
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,22,0,-0.13892287320391464,-0.13892287320391464
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,0,-0.15103083004278792,-0.15103083004278792
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,0,-0.16058974333663525,-0.16058974333663525
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,0,-0.19181552676320324,-0.19181552676320324
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,0,-0.19882539651202463,-0.19882539651202463
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,0,-0.23514926702864447,-0.23514926702864447
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,22,0,-0.29887535565429341,-0.29887535565429341
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,22,750,0.46151855016678328,0.46151855016678328
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,750,0.50174264398865875,0.50174264398865875
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,750,0.53349850753224481,0.53349850753224481
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,750,0.63723432844129246,0.63723432844129246
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,750,0.66052196170658883,0.66052196170658883
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,750,0.78119424317221553,0.78119424317221553
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,22,750,0.99290000012945567,0.99290000012945567
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,22,1500,0.45044368767842041,0.45044368767842041
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,1500,0.48970254119167728,0.48970254119167728
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,1500,0.52069637291266946,0.52069637291266946
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,1500,0.6219428898679108,0.6219428898679108
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,1500,0.64467169979663841,0.64467169979663841
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,1500,0.76244826033640889,0.76244826033640889
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,22,1500,0.96907380514302399,0.96907380514302399
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,22,3000,0.47839525656839971,0.47839525656839971
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,3000,0.52009025599408598,0.52009025599408598
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,3000,0.55300736080383806,0.55300736080383806
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,22,3000,0.66053656984902875,0.66053656984902875
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,3000,0.68467578004284724,0.68467578004284724
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,22,3000,0.80976077831990578,0.80976077831990578
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,22,3000,1.0292081437182545,1.0292081437182545
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,251,0,0.18396666737427131,0.18396666737427131
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,0,0.20000045948487294,0.20000045948487294
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,0,0.21265871641429526,0.21265871641429526
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,0,0.25400902238374157,0.25400902238374157
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,0,0.26329174413198464,0.26329174413198464
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,0,0.31139312046378947,0.31139312046378947
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,251,0,0.39578149999327178,0.39578149999327178
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,251,750,0.28319623334542193,0.28319623334542193
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,750,0.30787847386635325,0.30787847386635325
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,750,0.32736445322498314,0.32736445322498314
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,750,0.3910186524631743,0.3910186524631743
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,750,0.40530837065950298,0.40530837065950298
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,750,0.47935509222229683,0.47935509222229683
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,251,750,0.60926162127982986,0.60926162127982986
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,251,1500,0.46434946648975556,0.46434946648975556
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,1500,0.50482029155078934,0.50482029155078934
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,1500,0.53677094291476335,0.53677094291476335
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,1500,0.6411430707037451,0.6411430707037451
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,1500,0.66457354837065929,0.66457354837065929
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,1500,0.78598602355376057,0.78598602355376057
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,251,1500,0.99899036598025404,0.99899036598025404
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,rotated,251,3000,0.4910569876050464,0.4910569876050464
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,3000,0.53385553239631189,0.53385553239631189
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,3000,0.56764385723152144,0.56764385723152144
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,rotated,251,3000,0.6780190516932062,0.6780190516932062
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,3000,0.70279715657235986,0.70279715657235986
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,rotated,251,3000,0.83119279094615639,0.83119279094615639
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,rotated,251,3000,1.056448289847554,1.056448289847554
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,22,0,-0.30025070728620351,-0.30025070728620351
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,22,0,-0.35537118774485615,-0.35537118774485615
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,22,0,-0.36145047610326492,-0.36145047610326492
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,22,0,-0.38509676893245048,-0.38509676893245048
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,22,750,0.94416429137077251,0.94416429137077251
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,22,750,1.1066483377494043,1.1066483377494043
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,22,750,1.1255810393345926,1.1255810393345926
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,22,750,1.1992171820948001,1.1992171820948001
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,22,1500,1.0106342971251385,1.0106342971251385
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,22,1500,1.2028920704862824,1.2028920704862824
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,22,1500,1.2234689113950343,1.2234689113950343
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,22,1500,1.3035089336358314,1.3035089336358314
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,22,3000,1.0186868033542416,1.0186868033542416
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,22,3000,1.1152169267372594,1.1152169267372594
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,22,3000,1.1343065869111464,1.1343065869111464
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,22,3000,1.2085135598866421,1.2085135598866421
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,251,0,0.38095664168193233,0.38095664168193233
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,251,0,0.47190499943464687,0.47190499943464687
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,251,0,0.47997507849786758,0.47997507849786758
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,251,0,0.51137531727810204,0.51137531727810204
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,251,750,1.033117848889354,1.033117848889354
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,251,750,1.2135878704714538,1.2135878704714538
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,251,750,1.2343497568820707,1.2343497568820707
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,251,750,1.315101610136038,1.315101610136038
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,251,1500,0.98880045811070982,0.98880045811070982
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,251,1500,1.0877325700950771,1.0877325700950771
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,251,1500,1.1063510310564659,1.1063510310564659
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,251,1500,1.1787291358919358,1.1787291358919358
+LOFT,odanacatib,odanacatib,odanacatib,2,True,rotated,251,3000,1.4424256034441056,1.4424256034441056
+FPT,teriparatide,teriparatide,teriparatide,2,True,rotated,251,3000,1.1217266576498341,1.1217266576498341
+FREEDOM,denosumab,denosumab,denosumab,2,True,rotated,251,3000,1.140992182703563,1.140992182703563
+NCT00089674,denosumab,denosumab,denosumab,2,True,rotated,251,3000,1.215636531104731,1.215636531104731
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,22,0,0.012180204532551033,0.012180204532551033
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,22,0,0.01888403803496284,0.01888403803496284
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,22,0,0.021905484120556897,0.021905484120556897
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,22,0,0.026154392678423531,0.026154392678423531
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,22,750,0.27591647428928023,0.27591647428928023
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,22,750,0.42777747951826395,0.42777747951826395
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,22,750,0.49622187624118613,0.49622187624118613
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,22,750,0.59247180913279551,0.59247180913279551
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,22,1500,0.29018887339236088,0.29018887339236088
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,22,1500,0.44990523006567579,0.44990523006567579
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,22,1500,0.52189006687618389,0.52189006687618389
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,22,1500,0.62311874364096098,0.62311874364096098
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,22,3000,0.28018434507580275,0.28018434507580275
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,22,3000,0.43439433345085698,0.43439433345085698
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,22,3000,0.50389742680299399,0.50389742680299399
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,22,3000,0.60163615182943675,0.60163615182943675
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,251,0,-0.026856984122125682,-0.026856984122125682
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,251,0,-0.041638735073063073,-0.041638735073063073
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,251,0,-0.048300932684753148,-0.048300932684753148
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,251,0,-0.057669648076192341,-0.057669648076192341
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,251,750,0.28843360718528943,0.28843360718528943
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,251,750,0.44718388710897583,0.44718388710897583
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,251,750,0.51873330904641191,0.51873330904641191
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,251,750,0.61934968364593157,0.61934968364593157
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,251,1500,0.29836947523730867,0.29836947523730867
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,251,1500,0.46258833370125368,0.46258833370125368
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,251,1500,0.53660246709345427,0.53660246709345427
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,251,1500,0.64068484217623634,0.64068484217623634
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,clinical_half,251,3000,0.284424951885556,0.284424951885556
+MORE,raloxifene,raloxifene,arzoxifene,0,True,clinical_half,251,3000,0.44096891765202478,0.44096891765202478
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,clinical_half,251,3000,0.51152394447634864,0.51152394447634864
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,clinical_half,251,3000,0.61074195094805417,0.61074195094805417
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,22,0,0.019881125716857261,0.019881125716857261
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,0,0.021613884380253075,0.021613884380253075
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,0,0.022981851746091873,0.022981851746091873
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,0,0.027450545141165298,0.027450545141165298
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,0,0.028453721209447086,0.028453721209447086
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,0,0.033651997199634534,0.033651997199634534
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,22,0,0.042771779638559881,0.042771779638559881
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,22,750,0.48717259233625132,0.48717259233625132
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,750,0.52963258891601628,0.52963258891601628
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,750,0.56315363884740977,0.56315363884740977
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,750,0.67265573528996159,0.67265573528996159
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,750,0.69723783857298349,0.69723783857298349
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,750,0.82461782831227859,0.82461782831227859
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,22,750,1.0480914945215682,1.0480914945215682
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,22,1500,0.47928200353784695,0.47928200353784695
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,1500,0.52105428824986122,0.52105428824986122
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,1500,0.55403240775934592,0.55403240775934592
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,1500,0.66176093149032988,0.66176093149032988
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,1500,0.68594488579728552,0.68594488579728552
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,1500,0.81126173993332795,0.81126173993332795
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,22,1500,1.0311158699965606,1.0311158699965606
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,22,3000,0.45679203350755726,0.45679203350755726
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,3000,0.49660418321693145,0.49660418321693145
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,3000,0.52803482772433208,0.52803482772433208
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,22,3000,0.63070826644850775,0.63070826644850775
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,3000,0.65375740575393504,0.65375740575393504
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,22,3000,0.77319385488205772,0.77319385488205772
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,22,3000,0.98273148493139606,0.98273148493139606
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,251,0,-0.04383728337900001,-0.04383728337900001
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,0,-0.047657964040472484,-0.047657964040472484
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,0,-0.050674290878477066,-0.050674290878477066
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,0,-0.060527625215958711,-0.060527625215958711
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,0,-0.062739598230495422,-0.062739598230495422
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,0,-0.074201640214912837,-0.074201640214912837
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,251,0,-0.094310485801610111,-0.094310485801610111
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,251,750,0.50688562168094464,0.50688562168094464
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,750,0.55106372632286171,0.55106372632286171
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,750,0.58594117735595419,0.58594117735595419
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,750,0.69987418406405644,0.69987418406405644
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,750,0.72545098148832432,0.72545098148832432
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,750,0.85798529541407575,0.85798529541407575
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,251,750,1.0905016356346926,1.0905016356346926
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,251,1500,0.57580738465198333,0.57580738465198333
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,1500,0.62599243193816523,0.62599243193816523
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,1500,0.66561220611146676,0.66561220611146676
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,1500,0.79503680174425195,0.79503680174425195
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,1500,0.82409130280467324,0.82409130280467324
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,1500,0.97464644466321926,0.97464644466321926
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,251,1500,1.2387782724852301,1.2387782724852301
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,clinical_half,251,3000,0.53998485705438637,0.53998485705438637
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,3000,0.58704775743986037,0.58704775743986037
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,3000,0.62420267879681346,0.62420267879681346
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,clinical_half,251,3000,0.74557542189619386,0.74557542189619386
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,3000,0.77282236422462625,0.77282236422462625
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,clinical_half,251,3000,0.91401106538104826,0.91401106538104826
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,clinical_half,251,3000,1.1617105410940698,1.1617105410940698
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,22,0,0.045074873342323317,0.045074873342323317
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,22,0,0.051994261793995751,0.051994261793995751
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,22,0,0.052883897452067931,0.052883897452067931
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,22,0,0.056343591677904155,0.056343591677904155
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,22,750,1.1246227484300653,1.1246227484300653
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,22,750,1.2972622054259084,1.2972622054259084
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,22,750,1.31945870703966,1.31945870703966
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,22,750,1.4057784355375815,1.4057784355375815
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,22,1500,1.1756882161512687,1.1756882161512687
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,22,1500,1.3561666703850159,1.3561666703850159
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,22,1500,1.3793710430722121,1.3793710430722121
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,22,1500,1.4696102701890861,1.4696102701890861
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,22,3000,1.1029512513844002,1.1029512513844002
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,22,3000,1.2722639434828826,1.2722639434828826
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,22,3000,1.2940327181812592,1.2940327181812592
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,22,3000,1.3786890642305003,1.3786890642305003
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,251,0,-0.09938873804839625,-0.09938873804839625
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,251,0,-0.11464578116986059,-0.11464578116986059
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,251,0,-0.11660740099976315,-0.11660740099976315
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,251,0,-0.12423592256049533,-0.12423592256049533
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,251,750,1.0878169853556081,1.0878169853556081
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,251,750,1.2548064348619512,1.2548064348619512
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,251,750,1.2762765069413384,1.2762765069413384
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,251,750,1.3597712316945103,1.3597712316945103
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,251,1500,1.1109671425678365,1.1109671425678365
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,251,1500,1.2815103442778113,1.2815103442778113
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,251,1500,1.3034373273548083,1.3034373273548083
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,251,1500,1.388708928209796,1.388708928209796
+LOFT,odanacatib,odanacatib,odanacatib,2,True,clinical_half,251,3000,1.1180154194618031,1.1180154194618031
+FPT,teriparatide,teriparatide,teriparatide,2,True,clinical_half,251,3000,1.2896405935019921,1.2896405935019921
+FREEDOM,denosumab,denosumab,denosumab,2,True,clinical_half,251,3000,1.3117066873071597,1.3117066873071597
+NCT00089674,denosumab,denosumab,denosumab,2,True,clinical_half,251,3000,1.3975192743272542,1.3975192743272542
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,22,0,-0.083596751951516557,-0.083596751951516557
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,22,0,-0.12960736736669234,-0.12960736736669234
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,22,0,-0.15034454614536308,-0.15034454614536308
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,22,0,-0.17950620380286886,-0.17950620380286886
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,22,750,0.29926495860332997,0.29926495860332997
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,22,750,0.46397668000516273,0.46397668000516273
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,22,750,0.53821294880598869,0.53821294880598869
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,22,750,0.64260770180715032,0.64260770180715032
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,22,1500,0.28761316479388604,0.28761316479388604
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,22,1500,0.44591188340137367,0.44591188340137367
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,22,1500,0.51725778474559336,0.51725778474559336
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,22,1500,0.61758795851090242,0.61758795851090242
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,22,3000,0.29117078172226019,0.29117078172226019
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,22,3000,0.45142756856164368,0.45142756856164368
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,22,3000,0.52365597953150655,0.52365597953150655
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,22,3000,0.62522718245787634,0.62522718245787634
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,251,0,0.11088925454493445,0.11088925454493445
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,251,0,0.17192132487586734,0.17192132487586734
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,251,0,0.19942873685600612,0.19942873685600612
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,251,0,0.23811103495307626,0.23811103495307626
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,251,750,0.28961814552597193,0.28961814552597193
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,251,750,0.4490203806604216,0.4490203806604216
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,251,750,0.520863641566089,0.520863641566089
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,251,750,0.62189322721468376,0.62189322721468376
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,251,1500,0.29284387224443792,0.29284387224443792
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,251,1500,0.45402150735571772,0.45402150735571772
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,251,1500,0.52666494853263246,0.52666494853263246
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,251,1500,0.62881978768766889,0.62881978768766889
+BZA,bazedoxifene,bazedoxifene,arzoxifene,0,True,target_half,251,3000,0.29377518142860704,0.29377518142860704
+MORE,raloxifene,raloxifene,arzoxifene,0,True,target_half,251,3000,0.45546539756373178,0.45546539756373178
+GENERATIONS,arzoxifene,arzoxifene,arzoxifene,0,True,target_half,251,3000,0.52833986117392884,0.52833986117392884
+PEARL,lasofoxifene,lasofoxifene,arzoxifene,0,True,target_half,251,3000,0.6308195756257684,0.6308195756257684
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,22,0,-0.13635358972723244,-0.13635358972723244
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,0,-0.14823761818969763,-0.14823761818969763
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,0,-0.15761974592322278,-0.15761974592322278
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,0,-0.1882680298527383,-0.1882680298527383
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,0,-0.19514825685732343,-0.19514825685732343
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,0,-0.23080034224471904,-0.23080034224471904
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,22,0,-0.2933478604682202,-0.2933478604682202
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,22,750,0.50394420897227743,0.50394420897227743
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,750,0.54786595195609988,0.54786595195609988
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,750,0.5825410122064858,0.5825410122064858
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,750,0.6958128756910803,0.6958128756910803
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,750,0.72124125320803012,0.72124125320803012
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,750,0.85300648215949704,0.85300648215949704
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,22,750,1.0841735504954044,1.0841735504954044
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,22,1500,0.502555775809719,0.502555775809719
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,1500,0.54635650856377704,0.54635650856377704
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,1500,0.58093603442224384,0.58093603442224384
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,1500,0.69389581889323571,0.69389581889323571
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,1500,0.71925413785611148,0.71925413785611148
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,1500,0.85065633611828562,0.85065633611828562
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,22,1500,1.0811865085080652,1.0811865085080652
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,22,3000,0.46521670835122642,0.46521670835122642
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,3000,0.5057631187121131,0.5057631187121131
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,3000,0.53777344268123406,0.53777344268123406
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,22,3000,0.64234050098036288,0.64234050098036288
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,3000,0.66581473855771844,0.66581473855771844
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,22,3000,0.7874539696403785,0.7874539696403785
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,22,3000,1.0008561294345191,1.0008561294345191
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,251,0,0.18064964323639229,0.18064964323639229
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,0,0.1963943369129586,0.1963943369129586
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,0,0.20882435823656356,0.20882435823656356
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,0,0.24942909456033976,0.24942909456033976
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,0,0.25854444353098344,0.25854444353098344
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,0,0.30577852456068233,0.30577852456068233
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,251,0,0.38864533338471552,0.38864533338471552
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,251,750,0.56142011713096307,0.56142011713096307
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,750,0.61035122825705612,0.61035122825705612
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,750,0.64898105283028751,0.64898105283028751
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,750,0.77517181310284333,0.77517181310284333
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,750,0.80350035112321305,0.80350035112321305
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,750,0.95029368450149232,0.95029368450149232
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,251,750,1.2078258483230353,1.2078258483230353
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,251,1500,0.54447516912788452,0.54447516912788452
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,1500,0.59192942698765427,0.59192942698765427
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,1500,0.62939331477168292,0.62939331477168292
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,1500,0.7517753481995102,0.7517753481995102
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,1500,0.77924886590779796,0.77924886590779796
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,1500,0.92161163948710723,0.92161163948710723
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,251,1500,1.1713708913806324,1.1713708913806324
+VERT-NA,risedronic acid,risedronic acid,alendronic acid,1,True,target_half,251,3000,0.4679797411561874,0.4679797411561874
+IBAN-IV,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,3000,0.50876696630282758,0.50876696630282758
+MEN,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,3000,0.54096740720806979,0.54096740720806979
+BONE,ibandronic acid,ibandronic acid,alendronic acid,1,True,target_half,251,3000,0.64615551416519446,0.64615551416519446
+FIT-CF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,3000,0.66976917082903875,0.66976917082903875
+FIT-VF,alendronic acid,alendronic acid,alendronic acid,1,True,target_half,251,3000,0.79213084626895935,0.79213084626895935
+HORIZON-PFT,zoledronic acid,zoledronic acid,alendronic acid,1,True,target_half,251,3000,1.0068004523039078,1.0068004523039078
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,22,0,0.045074873342323317,0.045074873342323317
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,22,0,0.051994261793995751,0.051994261793995751
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,22,0,0.052883897452067931,0.052883897452067931
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,22,0,0.056343591677904155,0.056343591677904155
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,22,750,1.1246227484300653,1.1246227484300653
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,22,750,1.2972622054259084,1.2972622054259084
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,22,750,1.31945870703966,1.31945870703966
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,22,750,1.4057784355375815,1.4057784355375815
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,22,1500,1.1756882161512687,1.1756882161512687
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,22,1500,1.3561666703850159,1.3561666703850159
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,22,1500,1.3793710430722121,1.3793710430722121
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,22,1500,1.4696102701890861,1.4696102701890861
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,22,3000,1.1029512513844002,1.1029512513844002
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,22,3000,1.2722639434828826,1.2722639434828826
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,22,3000,1.2940327181812592,1.2940327181812592
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,22,3000,1.3786890642305003,1.3786890642305003
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,251,0,-0.09938873804839625,-0.09938873804839625
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,251,0,-0.11464578116986059,-0.11464578116986059
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,251,0,-0.11660740099976315,-0.11660740099976315
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,251,0,-0.12423592256049533,-0.12423592256049533
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,251,750,1.0878169853556081,1.0878169853556081
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,251,750,1.2548064348619512,1.2548064348619512
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,251,750,1.2762765069413384,1.2762765069413384
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,251,750,1.3597712316945103,1.3597712316945103
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,251,1500,1.1109671425678365,1.1109671425678365
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,251,1500,1.2815103442778113,1.2815103442778113
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,251,1500,1.3034373273548083,1.3034373273548083
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,251,1500,1.388708928209796,1.388708928209796
+LOFT,odanacatib,odanacatib,odanacatib,2,True,target_half,251,3000,1.1180154194618031,1.1180154194618031
+FPT,teriparatide,teriparatide,teriparatide,2,True,target_half,251,3000,1.2896405935019921,1.2896405935019921
+FREEDOM,denosumab,denosumab,denosumab,2,True,target_half,251,3000,1.3117066873071597,1.3117066873071597
+NCT00089674,denosumab,denosumab,denosumab,2,True,target_half,251,3000,1.3975192743272542,1.3975192743272542
