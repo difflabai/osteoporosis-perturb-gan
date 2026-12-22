@@ -1,0 +1,9 @@
+read,parent,drug,trial,family,outcome,hit,miss,unknown,large,flag,gap,extra_exit,unknown_exit,any_flag,second_trial,second,yes2,miss2,unknown2,absent2,both,both_large,flag2,exit2,studies,positive,negative,unresolved,low,high
+original,CHEMBL1550,phylloquinone,NCT00150969,CHEMBL1550,unknown,0,0,1,0,0,1,0,0,0,,absent,0,0,0,1,0,0,0,0,1,0,0,1,0.0,1.0
+original,CHEMBL481611,odanacatib,NCT00529373,CHEMBL481611,pass,1,0,0,1,1,0,0,0,1,,absent,0,0,0,1,0,0,0,0,1,1,0,0,1.0,1.0
+original,CHEMBL923,risedronate,NCT00619957,CHEMBL923,fail,0,1,0,0,0,1,0,0,0,NCT00869622,pass,1,0,0,0,0,0,0,0,2,1,1,0,0.5,0.5
+original,CHEMBL924,zoledronic_acid,NCT00439647,CHEMBL923,pass,1,0,0,1,0,1,0,0,0,NCT02589600,fail,0,1,0,0,0,0,0,0,2,1,1,0,0.5,0.5
+updated,CHEMBL1550,phylloquinone,NCT00150969,CHEMBL1550,unknown,0,0,1,0,0,1,0,0,0,,absent,0,0,0,1,0,0,0,0,1,0,0,1,0.0,1.0
+updated,CHEMBL481611,odanacatib,NCT00529373,CHEMBL481611,pass,1,0,0,1,1,0,0,0,1,,absent,0,0,0,1,0,0,0,0,1,1,0,0,1.0,1.0
+updated,CHEMBL923,risedronate,NCT00619957,CHEMBL923,fail,0,1,0,0,0,1,0,0,0,NCT00869622,pass,1,0,0,0,0,0,0,0,2,1,1,0,0.5,0.5
+updated,CHEMBL924,zoledronic_acid,NCT00439647,CHEMBL923,pass,1,0,0,1,0,1,0,0,0,NCT02589600,fail,0,1,0,0,0,0,0,0,2,1,1,0,0.5,0.5

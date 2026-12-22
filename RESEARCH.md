@@ -16,6 +16,12 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ![Adverse-event exits per 100. For teriparatide we estimate 1.2 more than risedronate and 5.6 more than alendronate. Against placebo, abaloparatide had 4.35 more and romosozumab had virtually no difference.](docs/completion.svg)
 
+### Did the new search pick zoledronic acid?
+
+**No. It ranked third for two places.** In a separate test of four drugs, ParticleGAN kept both starting picks. Odanacatib reduced fractures but increased strokes. Risedronate’s result was uncertain. We also checked a vitamin K1 trial. A single unreported first fracture could erase the smallest apparent benefit. [Compare all four and check the vitamin K1 counts](research/treatment/current_v17/RANK_TRANSFER.md).
+
+![Odanacatib and risedronate stayed first and second. Zoledronic acid, which reduced spine fractures, stayed third. Vitamin K1 stayed fourth and its result remains unclear.](docs/rank-transfer.svg)
+
 ### Did the weekly tablet prevent more fractures?
 
 **We couldn’t tell.** We checked fracture counts behind the scan results. More women gained spine density on weekly risedronate after breakfast than on the daily tablet before breakfast. The gap was uncertain. **Two women in each group** had a new spine fracture at one year. ParticleGAN got the direction right on nine density comparisons, but a simple curve came closer on size. [Check the schedules and fractures](research/treatment/current_v17/RESPONDERS.md).
@@ -4170,6 +4176,41 @@ Active Shn3 response with both checks clear. We repeated the same four-round sea
 | ParticleGAN 0.19.1 shuffled | 2 / 20 | 0 |
 | First logistic | 1 / 20 | 0 |
 | Stack logistic | 1 / 20 | 0 |
+
+### Can other diseases help us rank drugs for fractures in osteoporosis?
+
+A reported favorable statistical comparison for fractures in osteoporosis in the first eligible study. Larger benefits, repeat evidence and harms are separate checks. Retrospective. We chose 16 weights on the other two diseases. ParticleGAN tried to improve on 64 starting rules in 1,200 updates. The distance and precision changes are separate software checks. [Source](research/treatment/current_v17/RANK_TRANSFER_PLAN.md) · [Registered lists](research/rounds/2026-12-22-ranking-transfer/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Ridge regression | 2 / 2 | 0 |
+| Trial size | 2 / 2 | 0 |
+| 1,024 tokens · compressed tissue | 1 / 2 | 0 |
+| 1,024 tokens · generated tissue | 1 / 2 | 0 |
+| 8,192 tokens · compressed tissue | 1 / 2 | 0 |
+| 8,192 tokens · generated tissue | 1 / 2 | 0 |
+| 8,192 tokens · measured tissue | 1 / 2 | 0 |
+| Average difference | 1 / 2 | 1 |
+| Average of the top 24 | 1 / 2 | 0 |
+| Best starting rule | 1 / 2 | 0 |
+| Both changes | 1 / 2 | 0 |
+| Both directions · compressed tissue | 1 / 2 | 1 |
+| Both directions · generated tissue | 1 / 2 | 1 |
+| Both directions · measured tissue | 1 / 2 | 1 |
+| Equal weights | 1 / 2 | 0 |
+| First position minus reference on generated tissue | 1 / 2 | 0 |
+| First position · compressed tissue | 1 / 2 | 1 |
+| First position · generated tissue | 1 / 2 | 1 |
+| First position · measured tissue | 1 / 2 | 1 |
+| Initial distance change | 1 / 2 | 0 |
+| ParticleGAN 0.19.1 | 1 / 2 | 0 |
+| Precision change | 1 / 2 | 0 |
+| Random proposals | 1 / 2 | 0 |
+| Small changes to the best 24 | 1 / 2 | 0 |
+| Target · compressed tissue | 1 / 2 | 0 |
+| Target · generated tissue | 1 / 2 | 0 |
+| Target · measured tissue | 1 / 2 | 0 |
+| 1,024 tokens · measured tissue | 0 / 2 | 1 |
 
 <!-- end follow-ups -->
 

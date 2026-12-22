@@ -1,0 +1,48 @@
+{
+  "diagnostic": {
+    "base": "release",
+    "changed": {
+      "particlegan/_unified_v17/prior.py": "31f70966f16cb0013fe895fa59e4d787a12bdaebba6cace52e99c4242973fbe0"
+    },
+    "published": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+    "script": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "spacing": null,
+    "upstream": "9c9a921a7fc020174b9a49524e2d2862ef46d862"
+  },
+  "examples": "126f22e0888c9565cbab788dd6c8c6467d3bcf7f2a82b5eeb7a160a5481b8499",
+  "pairs": 6,
+  "records": [
+    {
+      "draws": "070d3bed522d1a331a9b317f6ffce458d678f4d5baad0fd9035a76595c42c403",
+      "params": "5b86cd6470beaa53b0fccccfce8152c093b4e464a9f2d1c9d461d6e9f9de95cf",
+      "step": 0
+    },
+    {
+      "draws": "d1a54bc98a1bda722d5c63898dcc07b1965a38ec5c1151082a0ff6c2382e5fcd",
+      "params": "7928787273ece188a5c1afc08a2ee8bd3d66aa2068c1188982c23ce8e182bb93",
+      "step": 300
+    },
+    {
+      "draws": "23081d6e8f8485f2cc11736ac3fca450255b1d7d76c5cc23835478ab2d11a10f",
+      "params": "0cdd7225440d1521b0614bd7c4810573799e0ecf87e64e7103e9856e01023151",
+      "step": 750
+    },
+    {
+      "draws": "92ff63b5148ee639c495fd2881f3377ddae406a0bab237c60e3b964ba95f14b7",
+      "params": "4c8dcdc09852843544ae363d3532761372e7577f9d27107500355e3de278800b",
+      "step": 1200
+    },
+    {
+      "draws": "0bcfcbd3c1e6170df08d8d69abde958f95c2173c993c148fe6a809751e62ac21",
+      "params": "e71bd4d8ad15a00325372a778a1714a540f7976ea745e3333a92b34bf8841722",
+      "step": 3000
+    }
+  ],
+  "scope": "copd",
+  "seed": 251,
+  "source": {
+    "rank_transfer_fit.py": "c9ac7867ca113f3013d26b912d7c70f436bac3398ae2594091a208a28977bcf4",
+    "sources.json": "0aa96b6260ffd8d77eb11d2956641bedac692ad69bf8a7b129ae3739ac778f3f"
+  },
+  "status": "ok"
+}
