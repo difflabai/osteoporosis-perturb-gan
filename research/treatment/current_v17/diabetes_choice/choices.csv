@@ -1,0 +1,321 @@
+arm,method,trials,first,second,primary,first_score,second_score,margin,preferred
+old,balanced,0,bexagliflozin,linagliptin,False,0.041845224079045888,0.053583285933318292,-0.011738061854272404,linagliptin
+old,balanced,0,bexagliflozin,saxagliptin,False,0.041845224079045888,0.032337812554456814,0.0095074115245890739,bexagliflozin
+old,balanced,1,bexagliflozin,sitagliptin,False,0.041845224079045888,0.073400342024170853,-0.031555117945124965,sitagliptin
+old,balanced,0,canagliflozin,linagliptin,False,0.044207148023437955,0.053583285933318292,-0.0093761379098803374,linagliptin
+old,balanced,0,canagliflozin,saxagliptin,False,0.044207148023437955,0.032337812554456814,0.01186933546898114,canagliflozin
+old,balanced,3,canagliflozin,sitagliptin,False,0.044207148023437955,0.073400342024170853,-0.029193194000732899,sitagliptin
+old,balanced,0,dapagliflozin,linagliptin,False,0.056131757633688828,0.053583285933318292,0.0025484717003705359,dapagliflozin
+old,balanced,2,dapagliflozin,saxagliptin,False,0.056131757633688828,0.032337812554456814,0.023793945079232014,dapagliflozin
+old,balanced,1,dapagliflozin,sitagliptin,False,0.056131757633688828,0.073400342024170853,-0.017268584390482025,sitagliptin
+old,balanced,1,empagliflozin,linagliptin,False,0.069347913668583588,0.053583285933318292,0.015764627735265296,empagliflozin
+old,balanced,0,empagliflozin,saxagliptin,False,0.069347913668583588,0.032337812554456814,0.037010101114126774,empagliflozin
+old,balanced,1,empagliflozin,sitagliptin,True,0.069347913668583588,0.073400342024170853,-0.0040524283555872648,sitagliptin
+old,balanced,0,ertugliflozin,linagliptin,False,0.035716298915316594,0.053583285933318292,-0.017866987018001698,linagliptin
+old,balanced,0,ertugliflozin,saxagliptin,False,0.035716298915316594,0.032337812554456814,0.0033784863608597795,ertugliflozin
+old,balanced,2,ertugliflozin,sitagliptin,False,0.035716298915316594,0.073400342024170853,-0.037684043108854259,sitagliptin
+old,balanced,11,SGLT2,DPP4,False,0.049449668464014572,0.053107146837315322,-0.0036574783733007502,DPP4
+direct,balanced,0,bexagliflozin,linagliptin,False,0.044004416727480705,0.059897339818726816,-0.015892923091246111,linagliptin
+direct,balanced,0,bexagliflozin,saxagliptin,False,0.044004416727480705,0.056062243145230721,-0.012057826417750016,saxagliptin
+direct,balanced,1,bexagliflozin,sitagliptin,False,0.044004416727480705,0.072939094190098946,-0.028934677462618241,sitagliptin
+direct,balanced,0,canagliflozin,linagliptin,False,0.05430657173098806,0.059897339818726816,-0.0055907680877387567,linagliptin
+direct,balanced,0,canagliflozin,saxagliptin,False,0.05430657173098806,0.056062243145230721,-0.0017556714142426613,saxagliptin
+direct,balanced,3,canagliflozin,sitagliptin,False,0.05430657173098806,0.072939094190098946,-0.018632522459110887,sitagliptin
+direct,balanced,0,dapagliflozin,linagliptin,False,0.075021686547797645,0.059897339818726816,0.015124346729070828,dapagliflozin
+direct,balanced,2,dapagliflozin,saxagliptin,False,0.075021686547797645,0.056062243145230721,0.018959443402566924,dapagliflozin
+direct,balanced,1,dapagliflozin,sitagliptin,False,0.075021686547797645,0.072939094190098946,0.0020825923576986982,dapagliflozin
+direct,balanced,1,empagliflozin,linagliptin,False,0.082185244987909772,0.059897339818726816,0.022287905169182956,empagliflozin
+direct,balanced,0,empagliflozin,saxagliptin,False,0.082185244987909772,0.056062243145230721,0.026123001842679051,empagliflozin
+direct,balanced,1,empagliflozin,sitagliptin,True,0.082185244987909772,0.072939094190098946,0.0092461507978108259,empagliflozin
+direct,balanced,0,ertugliflozin,linagliptin,False,0.030508986270999856,0.059897339818726816,-0.02938835354772696,linagliptin
+direct,balanced,0,ertugliflozin,saxagliptin,False,0.030508986270999856,0.056062243145230721,-0.025553256874230865,saxagliptin
+direct,balanced,2,ertugliflozin,sitagliptin,False,0.030508986270999856,0.072939094190098946,-0.04243010791909909,sitagliptin
+direct,balanced,11,SGLT2,DPP4,False,0.057205381253035203,0.062966225718018826,-0.0057608444649836221,DPP4
+projected,balanced,0,bexagliflozin,linagliptin,False,0.049290303278080448,0.056417018202128535,-0.0071267149240480873,linagliptin
+projected,balanced,0,bexagliflozin,saxagliptin,False,0.049290303278080448,0.056234900241521397,-0.0069445969634409493,saxagliptin
+projected,balanced,1,bexagliflozin,sitagliptin,False,0.049290303278080448,0.085489004034938837,-0.036198700756858389,sitagliptin
+projected,balanced,0,canagliflozin,linagliptin,False,0.052881882661343686,0.056417018202128535,-0.0035351355407848492,linagliptin
+projected,balanced,0,canagliflozin,saxagliptin,False,0.052881882661343686,0.056234900241521397,-0.0033530175801777112,saxagliptin
+projected,balanced,3,canagliflozin,sitagliptin,False,0.052881882661343686,0.085489004034938837,-0.032607121373595151,sitagliptin
+projected,balanced,0,dapagliflozin,linagliptin,False,0.081130346497816114,0.056417018202128535,0.024713328295687578,dapagliflozin
+projected,balanced,2,dapagliflozin,saxagliptin,False,0.081130346497816114,0.056234900241521397,0.024895446256294716,dapagliflozin
+projected,balanced,1,dapagliflozin,sitagliptin,False,0.081130346497816114,0.085489004034938837,-0.0043586575371227232,sitagliptin
+projected,balanced,1,empagliflozin,linagliptin,False,0.10323043745595588,0.056417018202128535,0.046813419253827343,empagliflozin
+projected,balanced,0,empagliflozin,saxagliptin,False,0.10323043745595588,0.056234900241521397,0.046995537214434481,empagliflozin
+projected,balanced,1,empagliflozin,sitagliptin,True,0.10323043745595588,0.085489004034938837,0.017741433421017042,empagliflozin
+projected,balanced,0,ertugliflozin,linagliptin,False,0.05331191260110154,0.056417018202128535,-0.0031051056010269959,linagliptin
+projected,balanced,0,ertugliflozin,saxagliptin,False,0.05331191260110154,0.056234900241521397,-0.0029229876404198579,saxagliptin
+projected,balanced,2,ertugliflozin,sitagliptin,False,0.05331191260110154,0.085489004034938837,-0.032177091433837297,sitagliptin
+projected,balanced,11,SGLT2,DPP4,False,0.067968976498859537,0.066046974159529592,0.0019220023393299451,SGLT2
+old,uncached,0,bexagliflozin,linagliptin,False,-0.0055914460228455171,0.017574445193347395,-0.023165891216192912,linagliptin
+old,uncached,0,bexagliflozin,saxagliptin,False,-0.0055914460228455171,0.007733484400714411,-0.013324930423559929,saxagliptin
+old,uncached,1,bexagliflozin,sitagliptin,False,-0.0055914460228455171,0.0072467571615534038,-0.012838203184398921,sitagliptin
+old,uncached,0,canagliflozin,linagliptin,False,0.025738753631134537,0.017574445193347395,0.0081643084377871419,canagliflozin
+old,uncached,0,canagliflozin,saxagliptin,False,0.025738753631134537,0.007733484400714411,0.018005269230420125,canagliflozin
+old,uncached,3,canagliflozin,sitagliptin,False,0.025738753631134537,0.0072467571615534038,0.018491996469581135,canagliflozin
+old,uncached,0,dapagliflozin,linagliptin,False,0.011279698475197194,0.017574445193347395,-0.0062947467181502011,linagliptin
+old,uncached,2,dapagliflozin,saxagliptin,False,0.011279698475197194,0.007733484400714411,0.0035462140744827826,dapagliflozin
+old,uncached,1,dapagliflozin,sitagliptin,False,0.011279698475197194,0.0072467571615534038,0.0040329413136437897,dapagliflozin
+old,uncached,1,empagliflozin,linagliptin,False,0.0010609787154166838,0.017574445193347395,-0.01651346647793071,linagliptin
+old,uncached,0,empagliflozin,saxagliptin,False,0.0010609787154166838,0.007733484400714411,-0.006672505685297727,saxagliptin
+old,uncached,1,empagliflozin,sitagliptin,True,0.0010609787154166838,0.0072467571615534038,-0.0061857784461367199,sitagliptin
+old,uncached,0,ertugliflozin,linagliptin,False,0.0051878396809994691,0.017574445193347395,-0.012386605512347926,linagliptin
+old,uncached,0,ertugliflozin,saxagliptin,False,0.0051878396809994691,0.007733484400714411,-0.0025456447197149418,saxagliptin
+old,uncached,2,ertugliflozin,sitagliptin,False,0.0051878396809994691,0.0072467571615534038,-0.0020589174805539347,sitagliptin
+old,uncached,11,SGLT2,DPP4,False,0.0075351648959804726,0.010851562251871736,-0.0033163973558912631,DPP4
+direct,uncached,0,bexagliflozin,linagliptin,False,-0.012727384976631293,0.023789957580207997,-0.036517342556839291,linagliptin
+direct,uncached,0,bexagliflozin,saxagliptin,False,-0.012727384976631293,0.0066395899534612106,-0.019366974930092505,saxagliptin
+direct,uncached,1,bexagliflozin,sitagliptin,False,-0.012727384976631293,0.0075908507891876377,-0.02031823576581893,sitagliptin
+direct,uncached,0,canagliflozin,linagliptin,False,0.026947509761802289,0.023789957580207997,0.0031575521815942927,canagliflozin
+direct,uncached,0,canagliflozin,saxagliptin,False,0.026947509761802289,0.0066395899534612106,0.020307919808341079,canagliflozin
+direct,uncached,3,canagliflozin,sitagliptin,False,0.026947509761802289,0.0075908507891876377,0.019356658972614651,canagliflozin
+direct,uncached,0,dapagliflozin,linagliptin,False,0.011747481319242047,0.023789957580207997,-0.01204247626096595,linagliptin
+direct,uncached,2,dapagliflozin,saxagliptin,False,0.011747481319242047,0.0066395899534612106,0.005107891365780836,dapagliflozin
+direct,uncached,1,dapagliflozin,sitagliptin,False,0.011747481319242047,0.0075908507891876377,0.0041566305300544089,dapagliflozin
+direct,uncached,1,empagliflozin,linagliptin,False,-0.0042052200749670837,0.023789957580207997,-0.02799517765517508,linagliptin
+direct,uncached,0,empagliflozin,saxagliptin,False,-0.0042052200749670837,0.0066395899534612106,-0.010844810028428294,saxagliptin
+direct,uncached,1,empagliflozin,sitagliptin,True,-0.0042052200749670837,0.0075908507891876377,-0.011796070864154722,sitagliptin
+direct,uncached,0,ertugliflozin,linagliptin,False,0.005064013275236391,0.023789957580207997,-0.018725944304971605,linagliptin
+direct,uncached,0,ertugliflozin,saxagliptin,False,0.005064013275236391,0.0066395899534612106,-0.0015755766782248196,saxagliptin
+direct,uncached,2,ertugliflozin,sitagliptin,False,0.005064013275236391,0.0075908507891876377,-0.0025268375139512467,sitagliptin
+direct,uncached,11,SGLT2,DPP4,False,0.0053652798609364703,0.012673466107618948,-0.0073081862466824778,DPP4
+projected,uncached,0,bexagliflozin,linagliptin,False,-0.020243468827739301,0.026041457730077995,-0.046284926557817296,linagliptin
+projected,uncached,0,bexagliflozin,saxagliptin,False,-0.020243468827739301,0.0023400925821093388,-0.02258356140984864,saxagliptin
+projected,uncached,1,bexagliflozin,sitagliptin,False,-0.020243468827739301,0.0050103000037459381,-0.025253768831485238,sitagliptin
+projected,uncached,0,canagliflozin,linagliptin,False,0.03060975517577114,0.026041457730077995,0.0045682974456931445,canagliflozin
+projected,uncached,0,canagliflozin,saxagliptin,False,0.03060975517577114,0.0023400925821093388,0.028269662593661801,canagliflozin
+projected,uncached,3,canagliflozin,sitagliptin,False,0.03060975517577114,0.0050103000037459381,0.0255994551720252,canagliflozin
+projected,uncached,0,dapagliflozin,linagliptin,False,0.016612131168128215,0.026041457730077995,-0.0094293265619497801,linagliptin
+projected,uncached,2,dapagliflozin,saxagliptin,False,0.016612131168128215,0.0023400925821093388,0.014272038586018877,dapagliflozin
+projected,uncached,1,dapagliflozin,sitagliptin,False,0.016612131168128215,0.0050103000037459381,0.011601831164382277,dapagliflozin
+projected,uncached,1,empagliflozin,linagliptin,False,-0.012794468373162216,0.026041457730077995,-0.038835926103240215,linagliptin
+projected,uncached,0,empagliflozin,saxagliptin,False,-0.012794468373162216,0.0023400925821093388,-0.015134560955271555,saxagliptin
+projected,uncached,1,empagliflozin,sitagliptin,True,-0.012794468373162216,0.0050103000037459381,-0.017804768376908156,sitagliptin
+projected,uncached,0,ertugliflozin,linagliptin,False,0.0089204508117567884,0.026041457730077995,-0.017121006918321205,linagliptin
+projected,uncached,0,ertugliflozin,saxagliptin,False,0.0089204508117567884,0.0023400925821093388,0.0065803582296474501,ertugliflozin
+projected,uncached,2,ertugliflozin,sitagliptin,False,0.0089204508117567884,0.0050103000037459381,0.0039101508080108503,ertugliflozin
+projected,uncached,11,SGLT2,DPP4,False,0.0046208799909509251,0.011130616771977757,-0.0065097367810268321,DPP4
+old,adjusted,0,bexagliflozin,linagliptin,False,-0.010866443691172421,-0.021437005433382027,0.010570561742209605,bexagliflozin
+old,adjusted,0,bexagliflozin,saxagliptin,False,-0.010866443691172421,-0.044370962938123648,0.033504519246951227,bexagliflozin
+old,adjusted,1,bexagliflozin,sitagliptin,False,-0.010866443691172421,-0.014675030006414871,0.0038085863152424494,bexagliflozin
+old,adjusted,0,canagliflozin,linagliptin,False,-0.038076343668595219,-0.021437005433382027,-0.016639338235213193,linagliptin
+old,adjusted,0,canagliflozin,saxagliptin,False,-0.038076343668595219,-0.044370962938123648,0.0062946192695284287,canagliflozin
+old,adjusted,3,canagliflozin,sitagliptin,False,-0.038076343668595219,-0.014675030006414871,-0.023401313662180349,sitagliptin
+old,adjusted,0,dapagliflozin,linagliptin,False,5.7971565101982885e-05,-0.021437005433382027,0.02149497699848401,dapagliflozin
+old,adjusted,2,dapagliflozin,saxagliptin,False,5.7971565101982885e-05,-0.044370962938123648,0.044428934503225631,dapagliflozin
+old,adjusted,1,dapagliflozin,sitagliptin,False,5.7971565101982885e-05,-0.014675030006414871,0.014733001571516854,dapagliflozin
+old,adjusted,1,empagliflozin,linagliptin,False,-0.013011190816710235,-0.021437005433382027,0.008425814616671792,empagliflozin
+old,adjusted,0,empagliflozin,saxagliptin,False,-0.013011190816710235,-0.044370962938123648,0.031359772121413415,empagliflozin
+old,adjusted,1,empagliflozin,sitagliptin,True,-0.013011190816710235,-0.014675030006414871,0.001663839189704636,empagliflozin
+old,adjusted,0,ertugliflozin,linagliptin,False,-0.008692000588669823,-0.021437005433382027,0.012745004844712204,ertugliflozin
+old,adjusted,0,ertugliflozin,saxagliptin,False,-0.008692000588669823,-0.044370962938123648,0.035678962349453822,ertugliflozin
+old,adjusted,2,ertugliflozin,sitagliptin,False,-0.008692000588669823,-0.014675030006414871,0.0059830294177450477,ertugliflozin
+old,adjusted,11,SGLT2,DPP4,False,-0.014117601440009142,-0.02682766612597352,0.012710064685964377,SGLT2
+direct,adjusted,0,bexagliflozin,linagliptin,False,-0.032305548274329451,-0.02883866818096972,-0.0034668800933597317,linagliptin
+direct,adjusted,0,bexagliflozin,saxagliptin,False,-0.032305548274329451,-0.039943878429962443,0.0076383301556329913,bexagliflozin
+direct,adjusted,1,bexagliflozin,sitagliptin,False,-0.032305548274329451,-0.028654021755715808,-0.0036515265186136438,sitagliptin
+direct,adjusted,0,canagliflozin,linagliptin,False,-0.043321759049891079,-0.02883866818096972,-0.014483090868921359,linagliptin
+direct,adjusted,0,canagliflozin,saxagliptin,False,-0.043321759049891079,-0.039943878429962443,-0.003377880619928636,saxagliptin
+direct,adjusted,3,canagliflozin,sitagliptin,False,-0.043321759049891079,-0.028654021755715808,-0.014667737294175271,sitagliptin
+direct,adjusted,0,dapagliflozin,linagliptin,False,0.0056251222190429632,-0.02883866818096972,0.034463790400012684,dapagliflozin
+direct,adjusted,2,dapagliflozin,saxagliptin,False,0.0056251222190429632,-0.039943878429962443,0.045569000649005403,dapagliflozin
+direct,adjusted,1,dapagliflozin,sitagliptin,False,0.0056251222190429632,-0.028654021755715808,0.034279143974758772,dapagliflozin
+direct,adjusted,1,empagliflozin,linagliptin,False,-0.015836418871853514,-0.02883866818096972,0.013002249309116205,empagliflozin
+direct,adjusted,0,empagliflozin,saxagliptin,False,-0.015836418871853514,-0.039943878429962443,0.024107459558108928,empagliflozin
+direct,adjusted,1,empagliflozin,sitagliptin,True,-0.015836418871853514,-0.028654021755715808,0.012817602883862293,empagliflozin
+direct,adjusted,0,ertugliflozin,linagliptin,False,-0.026562927897729842,-0.02883866818096972,0.0022757402832398778,ertugliflozin
+direct,adjusted,0,ertugliflozin,saxagliptin,False,-0.026562927897729842,-0.039943878429962443,0.013380950532232601,ertugliflozin
+direct,adjusted,2,ertugliflozin,sitagliptin,False,-0.026562927897729842,-0.028654021755715808,0.0020910938579859657,ertugliflozin
+direct,adjusted,11,SGLT2,DPP4,False,-0.022480306374952186,-0.032478856122215995,0.0099985497472638088,SGLT2
+projected,adjusted,0,bexagliflozin,linagliptin,False,-0.031605986142857638,-0.031094169286785631,-0.00051181685607200669,linagliptin
+projected,adjusted,0,bexagliflozin,saxagliptin,False,-0.031605986142857638,-0.053165855965869237,0.021559869823011599,bexagliflozin
+projected,adjusted,1,bexagliflozin,sitagliptin,False,-0.031605986142857638,-0.027833125082845515,-0.0037728610600121226,sitagliptin
+projected,adjusted,0,canagliflozin,linagliptin,False,-0.052574625686651659,-0.031094169286785631,-0.021480456399866028,linagliptin
+projected,adjusted,0,canagliflozin,saxagliptin,False,-0.052574625686651659,-0.053165855965869237,0.00059123027921757776,canagliflozin
+projected,adjusted,3,canagliflozin,sitagliptin,False,-0.052574625686651659,-0.027833125082845515,-0.024741500603806144,sitagliptin
+projected,adjusted,0,dapagliflozin,linagliptin,False,0.0052318327132124167,-0.031094169286785631,0.036326001999998046,dapagliflozin
+projected,adjusted,2,dapagliflozin,saxagliptin,False,0.0052318327132124167,-0.053165855965869237,0.058397688679081655,dapagliflozin
+projected,adjusted,1,dapagliflozin,sitagliptin,False,0.0052318327132124167,-0.027833125082845515,0.033064957796057934,dapagliflozin
+projected,adjusted,1,empagliflozin,linagliptin,False,0.014960889842196829,-0.031094169286785631,0.046055059128982459,empagliflozin
+projected,adjusted,0,empagliflozin,saxagliptin,False,0.014960889842196829,-0.053165855965869237,0.068126745808066061,empagliflozin
+projected,adjusted,1,empagliflozin,sitagliptin,True,0.014960889842196829,-0.027833125082845515,0.042794014925042347,empagliflozin
+projected,adjusted,0,ertugliflozin,linagliptin,False,-0.017621002888334656,-0.031094169286785631,0.013473166398450975,ertugliflozin
+projected,adjusted,0,ertugliflozin,saxagliptin,False,-0.017621002888334656,-0.053165855965869237,0.035544853077534577,ertugliflozin
+projected,adjusted,2,ertugliflozin,sitagliptin,False,-0.017621002888334656,-0.027833125082845515,0.010212122194510859,ertugliflozin
+projected,adjusted,11,SGLT2,DPP4,False,-0.016321778432486941,-0.037364383445166793,0.021042605012679853,SGLT2
+score_only,balanced,0,bexagliflozin,linagliptin,False,0.041435431398616947,0.052980426238611031,-0.011544994839994084,linagliptin
+score_only,balanced,0,bexagliflozin,saxagliptin,False,0.041435431398616947,0.032610085358756813,0.0088253460398601338,bexagliflozin
+score_only,balanced,1,bexagliflozin,sitagliptin,False,0.041435431398616947,0.072446361166890016,-0.03101092976827307,sitagliptin
+score_only,balanced,0,canagliflozin,linagliptin,False,0.04380300538568925,0.052980426238611031,-0.0091774208529217804,linagliptin
+score_only,balanced,0,canagliflozin,saxagliptin,False,0.04380300538568925,0.032610085358756813,0.011192920026932437,canagliflozin
+score_only,balanced,3,canagliflozin,sitagliptin,False,0.04380300538568925,0.072446361166890016,-0.028643355781200766,sitagliptin
+score_only,balanced,0,dapagliflozin,linagliptin,False,0.05633123366366348,0.052980426238611031,0.0033508074250524489,dapagliflozin
+score_only,balanced,2,dapagliflozin,saxagliptin,False,0.05633123366366348,0.032610085358756813,0.023721148304906667,dapagliflozin
+score_only,balanced,1,dapagliflozin,sitagliptin,False,0.05633123366366348,0.072446361166890016,-0.016115127503226537,sitagliptin
+score_only,balanced,1,empagliflozin,linagliptin,False,0.068710935118793767,0.052980426238611031,0.015730508880182736,empagliflozin
+score_only,balanced,0,empagliflozin,saxagliptin,False,0.068710935118793767,0.032610085358756813,0.036100849760036954,empagliflozin
+score_only,balanced,1,empagliflozin,sitagliptin,True,0.068710935118793767,0.072446361166890016,-0.0037354260480962492,sitagliptin
+score_only,balanced,0,ertugliflozin,linagliptin,False,0.036782227278370792,0.052980426238611031,-0.016198198960240238,linagliptin
+score_only,balanced,0,ertugliflozin,saxagliptin,False,0.036782227278370792,0.032610085358756813,0.0041721419196139795,ertugliflozin
+score_only,balanced,2,ertugliflozin,sitagliptin,False,0.036782227278370792,0.072446361166890016,-0.035664133888519224,sitagliptin
+score_only,balanced,11,SGLT2,DPP4,False,0.049412566569026858,0.05267895758808596,-0.003266391019059102,DPP4
+score_only,uncached,0,bexagliflozin,linagliptin,False,-0.0057497738722630861,0.017233053130363607,-0.022982827002626695,linagliptin
+score_only,uncached,0,bexagliflozin,saxagliptin,False,-0.0057497738722630861,0.0075248184981199567,-0.013274592370383042,saxagliptin
+score_only,uncached,1,bexagliflozin,sitagliptin,False,-0.0057497738722630861,0.0066710774501939725,-0.012420851322457058,sitagliptin
+score_only,uncached,0,canagliflozin,linagliptin,False,0.025179620034824716,0.017233053130363607,0.0079465669044611088,canagliflozin
+score_only,uncached,0,canagliflozin,saxagliptin,False,0.025179620034824716,0.0075248184981199567,0.017654801536704758,canagliflozin
+score_only,uncached,3,canagliflozin,sitagliptin,False,0.025179620034824716,0.0066710774501939725,0.018508542584630742,canagliflozin
+score_only,uncached,0,dapagliflozin,linagliptin,False,0.011096722798217228,0.017233053130363607,-0.0061363303321463787,linagliptin
+score_only,uncached,2,dapagliflozin,saxagliptin,False,0.011096722798217228,0.0075248184981199567,0.0035719043000972716,dapagliflozin
+score_only,uncached,1,dapagliflozin,sitagliptin,False,0.011096722798217228,0.0066710774501939725,0.0044256453480232558,dapagliflozin
+score_only,uncached,1,empagliflozin,linagliptin,False,0.00088275627015147308,0.017233053130363607,-0.016350296860212134,linagliptin
+score_only,uncached,0,empagliflozin,saxagliptin,False,0.00088275627015147308,0.0075248184981199567,-0.0066420622279684833,saxagliptin
+score_only,uncached,1,empagliflozin,sitagliptin,True,0.00088275627015147308,0.0066710774501939725,-0.0057883211800424991,sitagliptin
+score_only,uncached,0,ertugliflozin,linagliptin,False,0.0049909864790302167,0.017233053130363607,-0.012242066651333389,linagliptin
+score_only,uncached,0,ertugliflozin,saxagliptin,False,0.0049909864790302167,0.0075248184981199567,-0.00253383201908974,saxagliptin
+score_only,uncached,2,ertugliflozin,sitagliptin,False,0.0049909864790302167,0.0066710774501939725,-0.0016800909711637557,sitagliptin
+score_only,uncached,11,SGLT2,DPP4,False,0.0072800623419921094,0.010476316359559179,-0.0031962540175670693,DPP4
+score_only,adjusted,0,bexagliflozin,linagliptin,False,-0.01116100757576682,-0.021918977924281786,0.010757970348514966,bexagliflozin
+score_only,adjusted,0,bexagliflozin,saxagliptin,False,-0.01116100757576682,-0.044364516965140384,0.033203509389373567,bexagliflozin
+score_only,adjusted,1,bexagliflozin,sitagliptin,False,-0.01116100757576682,-0.015595636085174995,0.0044346285094081749,bexagliflozin
+score_only,adjusted,0,canagliflozin,linagliptin,False,-0.038222381605474122,-0.021918977924281786,-0.016303403681192336,linagliptin
+score_only,adjusted,0,canagliflozin,saxagliptin,False,-0.038222381605474122,-0.044364516965140384,0.006142135359666262,canagliflozin
+score_only,adjusted,3,canagliflozin,sitagliptin,False,-0.038222381605474122,-0.015595636085174995,-0.022626745520299127,sitagliptin
+score_only,adjusted,0,dapagliflozin,linagliptin,False,0.0003514298285384605,-0.021918977924281786,0.022270407752820246,dapagliflozin
+score_only,adjusted,2,dapagliflozin,saxagliptin,False,0.0003514298285384605,-0.044364516965140384,0.044715946793678844,dapagliflozin
+score_only,adjusted,1,dapagliflozin,sitagliptin,False,0.0003514298285384605,-0.015595636085174995,0.015947065913713455,dapagliflozin
+score_only,adjusted,1,empagliflozin,linagliptin,False,-0.013410195692546912,-0.021918977924281786,0.0085087822317348738,empagliflozin
+score_only,adjusted,0,empagliflozin,saxagliptin,False,-0.013410195692546912,-0.044364516965140384,0.030954321272593472,empagliflozin
+score_only,adjusted,1,empagliflozin,sitagliptin,True,-0.013410195692546912,-0.015595636085174995,0.0021854403926280831,empagliflozin
+score_only,adjusted,0,ertugliflozin,linagliptin,False,-0.0077146708930313033,-0.021918977924281786,0.014204307031250482,ertugliflozin
+score_only,adjusted,0,ertugliflozin,saxagliptin,False,-0.0077146708930313033,-0.044364516965140384,0.036649846072109082,ertugliflozin
+score_only,adjusted,2,ertugliflozin,sitagliptin,False,-0.0077146708930313033,-0.015595636085174995,0.0078809651921436918,ertugliflozin
+score_only,adjusted,11,SGLT2,DPP4,False,-0.014031365187656139,-0.027293043658199057,0.013261678470542918,SGLT2
+prompt_only,balanced,0,bexagliflozin,linagliptin,False,0.043770430921865618,0.060379873528887219,-0.016609442607021602,linagliptin
+prompt_only,balanced,0,bexagliflozin,saxagliptin,False,0.043770430921865618,0.037708200494649513,0.0060622304272161046,bexagliflozin
+prompt_only,balanced,1,bexagliflozin,sitagliptin,False,0.043770430921865618,0.062728792196650673,-0.018958361274785056,sitagliptin
+prompt_only,balanced,0,canagliflozin,linagliptin,False,0.039585995482141055,0.060379873528887219,-0.020793878046746164,linagliptin
+prompt_only,balanced,0,canagliflozin,saxagliptin,False,0.039585995482141055,0.037708200494649513,0.001877794987491542,canagliflozin
+prompt_only,balanced,3,canagliflozin,sitagliptin,False,0.039585995482141055,0.062728792196650673,-0.023142796714509618,sitagliptin
+prompt_only,balanced,0,dapagliflozin,linagliptin,False,0.050428859056320711,0.060379873528887219,-0.0099510144725665078,linagliptin
+prompt_only,balanced,2,dapagliflozin,saxagliptin,False,0.050428859056320711,0.037708200494649513,0.012720658561671198,dapagliflozin
+prompt_only,balanced,1,dapagliflozin,sitagliptin,False,0.050428859056320711,0.062728792196650673,-0.012299933140329962,sitagliptin
+prompt_only,balanced,1,empagliflozin,linagliptin,False,0.068937815348967355,0.060379873528887219,0.0085579418200801352,empagliflozin
+prompt_only,balanced,0,empagliflozin,saxagliptin,False,0.068937815348967355,0.037708200494649513,0.031229614854317841,empagliflozin
+prompt_only,balanced,1,empagliflozin,sitagliptin,True,0.068937815348967355,0.062728792196650673,0.0062090231523166811,empagliflozin
+prompt_only,balanced,0,ertugliflozin,linagliptin,False,0.02583023486708886,0.060379873528887219,-0.03454963866179836,linagliptin
+prompt_only,balanced,0,ertugliflozin,saxagliptin,False,0.02583023486708886,0.037708200494649513,-0.011877965627560653,saxagliptin
+prompt_only,balanced,2,ertugliflozin,sitagliptin,False,0.02583023486708886,0.062728792196650673,-0.036898557329561814,sitagliptin
+prompt_only,balanced,11,SGLT2,DPP4,False,0.045710667135276717,0.053605622073395802,-0.0078949549381190851,DPP4
+prompt_only,uncached,0,bexagliflozin,linagliptin,False,-0.0078708891729321172,0.016281777852973644,-0.024152667025905759,linagliptin
+prompt_only,uncached,0,bexagliflozin,saxagliptin,False,-0.0078708891729321172,0.0066813783506382259,-0.014552267523570344,saxagliptin
+prompt_only,uncached,1,bexagliflozin,sitagliptin,False,-0.0078708891729321172,0.0065517176577143772,-0.014422606830646494,sitagliptin
+prompt_only,uncached,0,canagliflozin,linagliptin,False,0.025096837726211275,0.016281777852973644,0.0088150598732376316,canagliflozin
+prompt_only,uncached,0,canagliflozin,saxagliptin,False,0.025096837726211275,0.0066813783506382259,0.01841545937557305,canagliflozin
+prompt_only,uncached,3,canagliflozin,sitagliptin,False,0.025096837726211275,0.0065517176577143772,0.018545120068496897,canagliflozin
+prompt_only,uncached,0,dapagliflozin,linagliptin,False,0.0068285909541278209,0.016281777852973644,-0.009453186898845823,linagliptin
+prompt_only,uncached,2,dapagliflozin,saxagliptin,False,0.0068285909541278209,0.0066813783506382259,0.00014721260348959497,dapagliflozin
+prompt_only,uncached,1,dapagliflozin,sitagliptin,False,0.0068285909541278209,0.0065517176577143772,0.00027687329641344367,dapagliflozin
+prompt_only,uncached,1,empagliflozin,linagliptin,False,0.0021870506704403866,0.016281777852973644,-0.014094727182533257,linagliptin
+prompt_only,uncached,0,empagliflozin,saxagliptin,False,0.0021870506704403866,0.0066813783506382259,-0.0044943276801978392,saxagliptin
+prompt_only,uncached,1,empagliflozin,sitagliptin,True,0.0021870506704403866,0.0065517176577143772,-0.0043646669872739905,sitagliptin
+prompt_only,uncached,0,ertugliflozin,linagliptin,False,0.0018537702722626532,0.016281777852973644,-0.014428007580710991,linagliptin
+prompt_only,uncached,0,ertugliflozin,saxagliptin,False,0.0018537702722626532,0.0066813783506382259,-0.0048276080783755723,saxagliptin
+prompt_only,uncached,2,ertugliflozin,sitagliptin,False,0.0018537702722626532,0.0065517176577143772,-0.0046979473854517236,sitagliptin
+prompt_only,uncached,11,SGLT2,DPP4,False,0.0056190720900220039,0.009838291287108749,-0.0042192191970867451,DPP4
+prompt_only,adjusted,0,bexagliflozin,linagliptin,False,-0.011239085571506501,-0.017622116316296531,0.0063830307447900296,bexagliflozin
+prompt_only,adjusted,0,bexagliflozin,saxagliptin,False,-0.011239085571506501,-0.039948659946201046,0.028709574374694544,bexagliflozin
+prompt_only,adjusted,1,bexagliflozin,sitagliptin,False,-0.011239085571506501,-0.023542837354337466,0.012303751782830965,bexagliflozin
+prompt_only,adjusted,0,canagliflozin,linagliptin,False,-0.04176851789333054,-0.017622116316296531,-0.024146401577034009,linagliptin
+prompt_only,adjusted,0,canagliflozin,saxagliptin,False,-0.04176851789333054,-0.039948659946201046,-0.001819857947129494,saxagliptin
+prompt_only,adjusted,3,canagliflozin,sitagliptin,False,-0.04176851789333054,-0.023542837354337466,-0.018225680538993073,sitagliptin
+prompt_only,adjusted,0,dapagliflozin,linagliptin,False,-0.0090844346890021424,-0.017622116316296531,0.0085376816272943884,dapagliflozin
+prompt_only,adjusted,2,dapagliflozin,saxagliptin,False,-0.0090844346890021424,-0.039948659946201046,0.030864225257198903,dapagliflozin
+prompt_only,adjusted,1,dapagliflozin,sitagliptin,False,-0.0090844346890021424,-0.023542837354337466,0.014458402665335324,dapagliflozin
+prompt_only,adjusted,1,empagliflozin,linagliptin,False,-0.0085821260852923052,-0.017622116316296531,0.0090399902310042256,empagliflozin
+prompt_only,adjusted,0,empagliflozin,saxagliptin,False,-0.0085821260852923052,-0.039948659946201046,0.031366533860908742,empagliflozin
+prompt_only,adjusted,1,empagliflozin,sitagliptin,True,-0.0085821260852923052,-0.023542837354337466,0.014960711269045161,empagliflozin
+prompt_only,adjusted,0,ertugliflozin,linagliptin,False,-0.02356408987658697,-0.017622116316296531,-0.0059419735602904387,linagliptin
+prompt_only,adjusted,0,ertugliflozin,saxagliptin,False,-0.02356408987658697,-0.039948659946201046,0.016384570069614076,ertugliflozin
+prompt_only,adjusted,2,ertugliflozin,sitagliptin,False,-0.02356408987658697,-0.023542837354337466,-2.1252522249503442e-05,sitagliptin
+prompt_only,adjusted,11,SGLT2,DPP4,False,-0.018847650823143693,-0.027037871205611682,0.0081902203824679894,SGLT2
+new,balanced,0,bexagliflozin,linagliptin,False,0.04336296820276337,0.059856297221890752,-0.016493329019127381,linagliptin
+new,balanced,0,bexagliflozin,saxagliptin,False,0.04336296820276337,0.038277939384233878,0.0050850288185294926,bexagliflozin
+new,balanced,1,bexagliflozin,sitagliptin,False,0.04336296820276337,0.061955751522494745,-0.018592783319731375,sitagliptin
+new,balanced,0,canagliflozin,linagliptin,False,0.039172308075009592,0.059856297221890752,-0.02068398914688116,linagliptin
+new,balanced,0,canagliflozin,saxagliptin,False,0.039172308075009592,0.038277939384233878,0.00089436869077571396,canagliflozin
+new,balanced,3,canagliflozin,sitagliptin,False,0.039172308075009592,0.061955751522494745,-0.022783443447485154,sitagliptin
+new,balanced,0,dapagliflozin,linagliptin,False,0.050405334442165668,0.059856297221890752,-0.0094509627797250834,linagliptin
+new,balanced,2,dapagliflozin,saxagliptin,False,0.050405334442165668,0.038277939384233878,0.01212739505793179,dapagliflozin
+new,balanced,1,dapagliflozin,sitagliptin,False,0.050405334442165668,0.061955751522494745,-0.011550417080329077,sitagliptin
+new,balanced,1,empagliflozin,linagliptin,False,0.068299507774789089,0.059856297221890752,0.0084432105528983378,empagliflozin
+new,balanced,0,empagliflozin,saxagliptin,False,0.068299507774789089,0.038277939384233878,0.030021568390555212,empagliflozin
+new,balanced,1,empagliflozin,sitagliptin,True,0.068299507774789089,0.061955751522494745,0.0063437562522943441,empagliflozin
+new,balanced,0,ertugliflozin,linagliptin,False,0.026021894455342903,0.059856297221890752,-0.033834402766547853,linagliptin
+new,balanced,0,ertugliflozin,saxagliptin,False,0.026021894455342903,0.038277939384233878,-0.012256044928890975,saxagliptin
+new,balanced,2,ertugliflozin,sitagliptin,False,0.026021894455342903,0.061955751522494745,-0.035933857067151839,sitagliptin
+new,balanced,11,SGLT2,DPP4,False,0.045452402590014124,0.053363329376206463,-0.0079109267861923391,DPP4
+new,uncached,0,bexagliflozin,linagliptin,False,-0.0080324998760253168,0.015900204712615121,-0.023932704588640438,linagliptin
+new,uncached,0,bexagliflozin,saxagliptin,False,-0.0080324998760253168,0.0064648281871006732,-0.014497328063125991,saxagliptin
+new,uncached,1,bexagliflozin,sitagliptin,False,-0.0080324998760253168,0.0059854651313496331,-0.01401796500737495,sitagliptin
+new,uncached,0,canagliflozin,linagliptin,False,0.024529312879588813,0.015900204712615121,0.0086291081669736917,canagliflozin
+new,uncached,0,canagliflozin,saxagliptin,False,0.024529312879588813,0.0064648281871006732,0.018064484692488138,canagliflozin
+new,uncached,3,canagliflozin,sitagliptin,False,0.024529312879588813,0.0059854651313496331,0.018543847748239181,canagliflozin
+new,uncached,0,dapagliflozin,linagliptin,False,0.0066341417915130015,0.015900204712615121,-0.0092660629211021202,linagliptin
+new,uncached,2,dapagliflozin,saxagliptin,False,0.0066341417915130015,0.0064648281871006732,0.00016931360441232828,dapagliflozin
+new,uncached,1,dapagliflozin,sitagliptin,False,0.0066341417915130015,0.0059854651313496331,0.00064867666016336836,dapagliflozin
+new,uncached,1,empagliflozin,linagliptin,False,0.0019975819068299787,0.015900204712615121,-0.013902622805785142,linagliptin
+new,uncached,0,empagliflozin,saxagliptin,False,0.0019975819068299787,0.0064648281871006732,-0.0044672462802706949,saxagliptin
+new,uncached,1,empagliflozin,sitagliptin,True,0.0019975819068299787,0.0059854651313496331,-0.003987883224519654,sitagliptin
+new,uncached,0,ertugliflozin,linagliptin,False,0.0016162919397275947,0.015900204712615121,-0.014283912772887526,linagliptin
+new,uncached,0,ertugliflozin,saxagliptin,False,0.0016162919397275947,0.0064648281871006732,-0.0048485362473730783,saxagliptin
+new,uncached,2,ertugliflozin,sitagliptin,False,0.0016162919397275947,0.0059854651313496331,-0.0043691731916220382,sitagliptin
+new,uncached,11,SGLT2,DPP4,False,0.0053489657283268136,0.0094501660103551433,-0.0041012002820283297,DPP4
+new,adjusted,0,bexagliflozin,linagliptin,False,-0.011525259274820916,-0.018050544217382662,0.0065252849425617467,bexagliflozin
+new,adjusted,0,bexagliflozin,saxagliptin,False,-0.011525259274820916,-0.039745348465112011,0.028220089190291096,bexagliflozin
+new,adjusted,1,bexagliflozin,sitagliptin,False,-0.011525259274820916,-0.024343544906893517,0.012818285632072601,bexagliflozin
+new,adjusted,0,canagliflozin,linagliptin,False,-0.041916438804724378,-0.018050544217382662,-0.023865894587341716,linagliptin
+new,adjusted,0,canagliflozin,saxagliptin,False,-0.041916438804724378,-0.039745348465112011,-0.0021710903396123665,saxagliptin
+new,adjusted,3,canagliflozin,sitagliptin,False,-0.041916438804724378,-0.024343544906893517,-0.017572893897830861,sitagliptin
+new,adjusted,0,dapagliflozin,linagliptin,False,-0.0089874442927942305,-0.018050544217382662,0.0090630999245884317,dapagliflozin
+new,adjusted,2,dapagliflozin,saxagliptin,False,-0.0089874442927942305,-0.039745348465112011,0.030757904172317781,dapagliflozin
+new,adjusted,1,dapagliflozin,sitagliptin,False,-0.0089874442927942305,-0.024343544906893517,0.015356100614099286,dapagliflozin
+new,adjusted,1,empagliflozin,linagliptin,False,-0.0090101018404286845,-0.018050544217382662,0.0090404423769539777,empagliflozin
+new,adjusted,0,empagliflozin,saxagliptin,False,-0.0090101018404286845,-0.039745348465112011,0.030735246624683327,empagliflozin
+new,adjusted,1,empagliflozin,sitagliptin,True,-0.0090101018404286845,-0.024343544906893517,0.015333443066464832,empagliflozin
+new,adjusted,0,ertugliflozin,linagliptin,False,-0.023364175045441169,-0.018050544217382662,-0.0053136308280585069,linagliptin
+new,adjusted,0,ertugliflozin,saxagliptin,False,-0.023364175045441169,-0.039745348465112011,0.016381173419670842,ertugliflozin
+new,adjusted,2,ertugliflozin,sitagliptin,False,-0.023364175045441169,-0.024343544906893517,0.00097936986145234772,ertugliflozin
+new,adjusted,11,SGLT2,DPP4,False,-0.018960683851641874,-0.027379812529796061,0.008419128678154187,SGLT2
+always SGLT2,balanced,0,bexagliflozin,linagliptin,False,,,,bexagliflozin
+always SGLT2,balanced,0,bexagliflozin,saxagliptin,False,,,,bexagliflozin
+always SGLT2,balanced,1,bexagliflozin,sitagliptin,False,,,,bexagliflozin
+always SGLT2,balanced,0,canagliflozin,linagliptin,False,,,,canagliflozin
+always SGLT2,balanced,0,canagliflozin,saxagliptin,False,,,,canagliflozin
+always SGLT2,balanced,3,canagliflozin,sitagliptin,False,,,,canagliflozin
+always SGLT2,balanced,0,dapagliflozin,linagliptin,False,,,,dapagliflozin
+always SGLT2,balanced,2,dapagliflozin,saxagliptin,False,,,,dapagliflozin
+always SGLT2,balanced,1,dapagliflozin,sitagliptin,False,,,,dapagliflozin
+always SGLT2,balanced,1,empagliflozin,linagliptin,False,,,,empagliflozin
+always SGLT2,balanced,0,empagliflozin,saxagliptin,False,,,,empagliflozin
+always SGLT2,balanced,1,empagliflozin,sitagliptin,True,,,,empagliflozin
+always SGLT2,balanced,0,ertugliflozin,linagliptin,False,,,,ertugliflozin
+always SGLT2,balanced,0,ertugliflozin,saxagliptin,False,,,,ertugliflozin
+always SGLT2,balanced,2,ertugliflozin,sitagliptin,False,,,,ertugliflozin
+always SGLT2,balanced,11,SGLT2,DPP4,False,,,,SGLT2
+always DPP4,balanced,0,bexagliflozin,linagliptin,False,,,,linagliptin
+always DPP4,balanced,0,bexagliflozin,saxagliptin,False,,,,saxagliptin
+always DPP4,balanced,1,bexagliflozin,sitagliptin,False,,,,sitagliptin
+always DPP4,balanced,0,canagliflozin,linagliptin,False,,,,linagliptin
+always DPP4,balanced,0,canagliflozin,saxagliptin,False,,,,saxagliptin
+always DPP4,balanced,3,canagliflozin,sitagliptin,False,,,,sitagliptin
+always DPP4,balanced,0,dapagliflozin,linagliptin,False,,,,linagliptin
+always DPP4,balanced,2,dapagliflozin,saxagliptin,False,,,,saxagliptin
+always DPP4,balanced,1,dapagliflozin,sitagliptin,False,,,,sitagliptin
+always DPP4,balanced,1,empagliflozin,linagliptin,False,,,,linagliptin
+always DPP4,balanced,0,empagliflozin,saxagliptin,False,,,,saxagliptin
+always DPP4,balanced,1,empagliflozin,sitagliptin,True,,,,sitagliptin
+always DPP4,balanced,0,ertugliflozin,linagliptin,False,,,,linagliptin
+always DPP4,balanced,0,ertugliflozin,saxagliptin,False,,,,saxagliptin
+always DPP4,balanced,2,ertugliflozin,sitagliptin,False,,,,sitagliptin
+always DPP4,balanced,11,SGLT2,DPP4,False,,,,DPP4

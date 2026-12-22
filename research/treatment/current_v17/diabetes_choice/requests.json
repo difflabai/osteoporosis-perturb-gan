@@ -1,0 +1,28 @@
+{
+  "disease": "osteo",
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "DIABETES_CHOICE_PLAN.md": "f9a9ff8e8566b8a129e7604d26d0b3f8b962b126e39323b98a85775d82ab87b8",
+    "additional/diagnostics.csv": "feab6aeabb691f4c75022439f0f4452366552693597f9951745b41a82fbc887a",
+    "additional/panel.csv": "03fbc0be51adacf2bf9832ff5b4a1c297a316e4b538f9598de00c2f823ce1a3c",
+    "additional/predictions.json": "cfd9e5f7fc3a860c28257cc4d8aef241bb49155dd168976a24a4e5cdf00724fa",
+    "additional/scores.csv": "c1b1adb6d27a8203e438e0bf5294841f50f300ac7687d265c7090721097ac852",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "diabetes_choice/prompts.csv": "a909fbfe7637ffe11737c9737b5303dc3e7a13739a5d54e36aa6322a80a40098",
+    "diabetes_infer.py": "66bd875ff7a1eb6e165109d4501633999501ad3e30abd3c5e76dc67c708fc349",
+    "formulation_check/profiles.json": "032d7ffb192673d5e8cc477e7a6dfc3d01eef7aec5eca39851f1aeaf816a7247",
+    "formulation_infer.py": "26ee9a2ae697587cd88eabbbf3c7ac3c9f67ba7fbb66698eba78d9aa50325842",
+    "metabolic/diagnostics.csv": "78116f732436d084264710b2ab81858a6ee06291db4a32e1587806a1077b4d92",
+    "metabolic/panel.csv": "1ed80be679fa72ad786434559f34e3606618a0e8579dbb3508ea543cc1812750",
+    "metabolic/predictions.json": "1e8961d2ab97f6ec3688fc6330e99b07be20f6ebae96215deaaf830c72b22d22",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30"
+  },
+  "tissue": "bone"
+}

@@ -76,6 +76,16 @@ class ReportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(chart.results([r for r in chart.data() if r["arm"] != "new"]))
 
+    def test_diabetes_choice_chart(self):
+        from treatment.current_v17 import diabetes_choice_chart as chart
+        figure = chart.render()
+        self.assertEqual((ROOT / "docs/diabetes-choice.svg").read_text(), figure)
+        self.assertEqual(ET.fromstring(figure).findtext("{*}title"), chart.TITLE)
+        self.assertIn("docs/diabetes-choice.svg", (ROOT / "research/treatment/current_v17/DIABETES_CHOICE.md").read_text())
+        self.assertEqual(len(list(chart.results(chart.data()))), 11)
+        with self.assertRaises(ValueError):
+            list(chart.results([r for r in chart.data() if r["trial"] != "NCT01177813"]))
+
     def test_matched_evidence(self):
         chart = matched_evidence_chart
         site = (ROOT / "docs/index.html").read_text()
@@ -187,8 +197,10 @@ class ReportTests(unittest.TestCase):
         last_bar = max(float(r.get("y")) + float(r.get("height")) for r in bars)
         self.assertGreater(float(nodes[-3].get("y")) - last_bar, 35)
         site = (ROOT / "docs/index.html").read_text()
-        self.assertEqual(site.count('src="metabolic.svg"'), 1)
-        self.assertLess(site.index('src="metabolic.svg"'), site.index('id="trial-question"'))
+        self.assertIn("docs/metabolic.svg", (ROOT / "research/treatment/current_v17/METABOLIC.md").read_text())
+        self.assertIn("current_v17/DIABETES_CHOICE.md", site)
+        self.assertEqual(site.count('src="diabetes-choice.svg"'), 1)
+        self.assertLess(site.index('src="diabetes-choice.svg"'), site.index('id="trial-question"'))
 
     def test_notation_chart(self):
         self.assertIn("current_v17/NOTATION.md", (ROOT / "docs/index.html").read_text())
