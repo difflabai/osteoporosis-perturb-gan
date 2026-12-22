@@ -1,0 +1,433 @@
+trial,key,drug,family,fold,arm,step,seeds,pred,line,support,outside,x_outside,score_outside
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule,0,2,0.0031355813730996746,0.07095071565249829,1543.3546093286257,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,0,2,0.001852724597669231,0.012992006544379292,2330.2760955495846,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule,0,2,0.0038167381863022714,0.06418264470023148,2416.743448982895,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,0,2,0.002342235996126412,0.022227077925604216,2087.5206571154,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,0,2,0.004447890744489071,0.07284052412012983,2288.0428721099242,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,0,2,0.005024640070087368,0.0810655095690333,2099.5790456545383,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule,0,2,0.005623146464713618,0.10642018930659307,1394.957035848212,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule,750,2,0.4192092384081205,0.3712300101836038,353.2692993204424,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,750,2,0.47244783325168427,0.5981751393881309,911.4151786753724,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule,750,2,0.4846517408069097,0.4832309253841307,660.6792028448556,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,750,2,0.4892929134296619,0.7423345297324511,927.5628093122939,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,750,2,0.511216733334672,0.6183803538319309,574.226938694101,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,750,2,0.5276422208197189,0.7467723108573411,539.5727536926261,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule,750,2,0.49741232649906597,0.9388783506127347,312.5669867899695,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule,1500,2,0.35336419650160666,0.32055457396280523,357.3168239852741,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,1500,2,0.4408682936631251,0.6013069152437679,921.9898204134751,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule,1500,2,0.4535545587815968,0.4408401864849088,902.9773515873509,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,1500,2,0.45830111004135954,0.7411137528615566,915.7009130357053,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,1500,2,0.48888596400113726,0.5719090967515856,900.7349919145165,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,1500,2,0.5117770518400278,0.6964245615049287,905.084492862178,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule,1500,2,0.4885870385816723,0.8718129265357415,391.3496840290722,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule,3000,2,0.4436705632263074,0.3113914622711176,404.3371254724827,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,3000,2,0.4847171554111366,0.5613712737035226,909.5722652604446,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule,3000,2,0.5173534232773789,0.42191420577159056,622.8007108983328,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule,3000,2,0.5049094667896601,0.6930698925211913,917.6178251375196,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,3000,2,0.5581980896450698,0.5453816609131552,608.5143240701422,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule,3000,2,0.5889050589562053,0.6626757432976413,638.0969914878195,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule,3000,2,0.5702728577514082,0.8305002346347772,408.29998694023607,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule,0,2,-0.0008175363346143213,-0.045956917454943805,724.1004604165436,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule,0,2,0.0019470837801271327,0.01141976139535869,3141.7370077386163,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule,0,2,-0.0006777373360945162,-0.03817830494994272,493.77617487669426,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule,0,2,0.004617589537140407,0.08045984789062102,2418.966863082719,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule,750,2,0.17181926383095653,0.13057362372077222,420.20594417590365,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule,750,2,0.23415707615294332,0.4139991152819277,1232.20097051224,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule,750,2,0.2058044882227545,0.3486388158968102,390.99917183899635,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule,750,2,0.3301332592685452,0.7388152055746333,924.8220073848022,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule,1500,2,0.3593793682762056,0.13252928611961926,354.8938974588527,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule,1500,2,0.4647972071786327,0.3846924548771413,1043.7890349982351,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule,1500,2,0.4251538356310153,0.33475932012956866,309.0624123763604,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule,1500,2,0.5931194782915198,0.6729386101600111,963.3567592904333,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule,3000,2,0.3644833994260658,0.10819824282350526,374.2762603383194,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule,3000,2,0.508260190523816,0.3699454685587313,980.7421712826598,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule,3000,2,0.4197595938650799,0.30336090709298696,340.4972836545803,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule,3000,2,0.6555287335701954,0.6704795101417347,1057.2620451211847,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule,0,2,0.005076723764571111,0.07089051694293283,1845.1876488787584,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule,750,2,0.011277848189307072,0.7585522188389052,3393.6292470259814,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule,1500,2,0.5711354967761684,0.9620149983453522,989.9501352316767,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule,3000,2,0.6531069746615985,1.0163793931278309,894.61051228101,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical,0,2,-0.0005115434111611643,-0.011397928451573022,3211.015418186272,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,0,2,-0.0005427682912465827,-0.012391325885425714,3099.430589995099,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical,0,2,-0.0005651082880159658,-0.013175587017414683,3010.3566933962265,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,0,2,-0.0006224412849989702,-0.015737506715245306,2718.24726978482,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,0,2,-0.0006317663924529683,-0.016312631545370562,2653.2302454520845,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,0,2,-0.0006572558596349984,-0.019292823846928635,2325.2863136879755,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical,0,2,-0.0006015580933524836,-0.024521231393521775,1758.5237133038327,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical,750,2,0.4663648133265351,0.46718522757088743,1951.4040987375463,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,750,2,0.4741036175434858,0.5079032061206437,1951.00548083795,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical,750,2,0.4796095623486659,0.5400489786599247,1938.7379428728277,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,750,2,0.4959911923200663,0.6450585022882436,1908.0711967391376,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,750,2,0.49959635681513537,0.6686320688170498,1902.158730042156,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,750,2,0.5191727942876212,0.7907860044663186,1785.7141159410608,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical,750,2,0.5584390729984021,1.0050911547281935,1162.0452112867285,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical,1500,2,0.4396253839804315,0.4259236754200776,1816.2585030245045,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,1500,2,0.44548982185545327,0.4630454636447632,1837.216208768716,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical,1500,2,0.44972662530886887,0.49235213855898863,1855.3372725219235,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,1500,2,0.4630363850380334,0.5880872766121253,1906.4779127484553,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,1500,2,0.46615183140936445,0.6095788382158908,1900.2686214202524,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,1500,2,0.48426643335686376,0.7209442028899478,1868.947544847389,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical,1500,2,0.5247079725622097,0.9163220356514513,1293.2813544250107,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical,3000,2,0.44280858993408956,0.43511762712437263,1819.1129474856657,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,3000,2,0.44933613204236045,0.47304072306640504,1838.0633859707539,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical,3000,2,0.45403646919281504,0.5029800093364306,1855.0639563717639,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical,3000,2,0.46864153550641624,0.6007816778185144,1885.7317363531033,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,3000,2,0.47202607000984587,0.6227371544165332,1876.0265149500042,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical,3000,2,0.4915642024657796,0.7365064422426306,1827.8233855158123,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical,3000,2,0.5347701713534471,0.9361016840428016,1260.2676818945135,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical,0,2,-0.0003523290529613934,-0.0071073566318346475,3811.147190918988,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical,0,2,-0.0005264881582773869,-0.011019157568735883,3553.469080596788,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical,0,2,-0.000597188914290414,-0.012782222779733624,3420.021062073531,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical,0,2,-0.000686322487928848,-0.015261533232699201,3220.7030298959708,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical,750,2,0.42192127566056303,0.25293823029394114,2189.8037457457076,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical,750,2,0.5114834772092092,0.3921522950293661,2015.4347054885204,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical,750,2,0.5332045912050184,0.4548966622340646,1976.8053356994772,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical,750,2,0.5535032680127321,0.543130928615672,1932.2415030250684,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical,1500,2,0.415263320365472,0.2554957308337025,2247.454641183196,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical,1500,2,0.5104111648191001,0.3961174121452752,2004.072475758307,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical,1500,2,0.5346737028650501,0.45949619808851916,1942.908503942315,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical,1500,2,0.5582064174432276,0.5486226158212061,1881.7168226151255,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical,3000,2,0.40653825039884217,0.250095265843169,2285.609708919798,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical,3000,2,0.5019656273474483,0.38774459820646345,2034.621637914391,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical,3000,2,0.526851311249604,0.4497837339194976,1982.8061141941098,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical,3000,2,0.5514055596777913,0.5370262685159519,1931.0769649696933,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical,0,2,-0.0006980877230531595,-0.02720196817071765,1821.282227300016,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical,750,2,0.5759706092144576,1.0059261493561715,1374.2563115170192,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical,1500,2,0.6075869867378891,0.9862457138651861,1377.2965010510181,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical,3000,2,0.6187670346725129,0.9345244871601127,1238.1290369420956,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,direct,0,2,0.0031347299985380428,0.07097112393526545,1541.7610794528246,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,0,2,0.0026985185732628734,0.027011267861721096,3124.933738029855,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,direct,0,2,0.003566841183701321,0.07323956619705688,1759.453076487675,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,0,2,0.0032919795432685755,0.03624633924294601,2779.9769633316087,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,direct,0,2,0.004150815343220045,0.08189744561695524,1746.1891007328777,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,direct,0,2,0.004710852167759339,0.09012243106585872,1688.7721036751425,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,direct,0,2,0.005867449733944743,0.10124259192179277,1529.45182908192,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,direct,750,2,0.0002983195820773847,0.15793176839310719,4002.463313256814,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,750,2,0.005958821167877322,0.49563382891371793,3856.0442292571092,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,direct,750,2,0.0013468133928298842,0.23941387551914087,3997.276720193615,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,750,2,0.007295562910218152,0.6169378078451149,3753.281730701799,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,direct,750,2,0.002662837137982859,0.3531363557673257,3968.3771458301717,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,direct,750,2,0.0039035593587101614,0.4611727120031013,3929.5262560582955,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,direct,750,2,0.0064050548394236845,0.6720903096252282,3789.1049988582095,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,direct,1500,2,0.21037055281612965,0.21637163334253215,245.2933289727419,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,1500,2,0.478112789709187,0.551397572910379,1651.510259817462,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,direct,1500,2,0.27207000033975726,0.3056046779717506,241.54600956074816,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,1500,2,0.50639425992299,0.6880608359876856,1553.7596675432644,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,direct,1500,2,0.3380455516956503,0.4337264871067258,196.36989543924474,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,direct,1500,2,0.3804177451335202,0.555442205784952,161.77738005381107,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,direct,1500,2,0.44971636129785647,0.7898458912997405,167.73308309111155,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,direct,3000,2,0.39472128813560103,0.284435819925338,395.4687667999436,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,3000,2,0.5250994118214961,0.4996165134118387,1369.8606166626148,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,direct,3000,2,0.4058428525213115,0.3622106170133845,393.7974417863883,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,direct,3000,2,0.5595612098177798,0.6271649495581355,1447.5577674731899,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,direct,3000,2,0.42624972137071426,0.4817872759005377,373.58722280850134,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,direct,3000,2,0.4384277148559361,0.5953851018433332,377.9971032862762,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,direct,3000,2,0.5037238220341608,0.8072454561759299,510.4325707059742,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,direct,0,2,-0.0010814294770846822,-0.05755890747679295,443.2777991048942,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,direct,0,2,-0.00028095543812348914,-0.03172266826072119,800.4521765991254,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,direct,0,2,-0.0007466801808160908,-0.03971330545267403,464.91234857393033,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,direct,0,2,0.0042641895662386894,0.0940575694602361,1621.2769018644592,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,direct,750,2,-0.05002557308641527,-0.11945559848283444,2200.220844714538,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,direct,750,2,-0.027579785329559056,0.11733282622101038,2720.6923978464947,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,direct,750,2,-0.03339203305999452,0.12077305252301275,2349.1747914933303,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,direct,750,2,0.08636936367764375,0.888354992562399,2098.1442988766457,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,direct,1500,2,0.37326146853383757,0.07748476747343723,411.59996251062853,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,direct,1500,2,0.39697347589144594,0.26073413128327544,458.5353611386982,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,direct,1500,2,0.41737674444024275,0.2953255975918132,405.2617426370795,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,direct,1500,2,0.5844843316927756,0.698453730750151,773.8676918790027,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,direct,3000,2,0.3782680977173431,0.06451917816367715,428.257273152094,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,direct,3000,2,0.4231840078995053,0.25165238965420983,501.57242357001763,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,direct,3000,2,0.43157883757164894,0.28423226682873814,431.81343201438165,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,direct,3000,2,0.6032920573040346,0.7123148063882614,916.6367484090587,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,direct,0,2,0.004633729476682025,0.06553333724847873,1823.2857433907216,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,direct,750,2,0.0190903264938148,0.9293722619953237,3084.1936190224915,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,direct,1500,2,0.5928780008275463,1.0193543638826803,831.6468274627485,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,direct,3000,2,0.5990221300586918,1.0290176819950707,780.4440014217496,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,projected,0,2,0.0033332938032409262,0.06521386140832869,2002.9800814078856,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,0,2,0.002876662502492095,0.030301952743640857,3227.13024168165,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,projected,0,2,0.0038494109885867426,0.06075495375677054,2626.7592493133593,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,0,2,0.003491170186339488,0.039537024124865774,2870.2791371481885,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,projected,0,2,0.0044884923066181,0.06941283317666891,2448.3355204351537,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,projected,0,2,0.005061866514364456,0.0776378186255724,2211.022720202584,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,projected,0,2,0.005428971582380508,0.10935915849840688,1297.129199220407,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,projected,750,2,0.2545887090595338,0.21333125718230128,244.82283447269788,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,750,2,0.4528047063193623,0.5125392949895584,1636.4726676454256,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,projected,750,2,0.3688974759761796,0.34773114461756244,551.2984883864401,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,750,2,0.4693460495198525,0.6436728157284006,1402.804751355816,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,projected,750,2,0.4187259437090806,0.47066882031022717,539.2482450496522,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,projected,750,2,0.44452021097013583,0.5874596122182584,537.3730133813037,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,projected,750,2,0.42722895617984225,0.6728291251329503,167.38979386224167,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,projected,1500,2,0.3055039470022704,0.15624290542647185,314.48029974804416,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,1500,2,0.4573009151452454,0.49368010585794486,1386.6081952492066,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,projected,1500,2,0.41264598763380145,0.2973092377600789,596.4152030431712,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,1500,2,0.4966979445458461,0.6186009555495369,1345.4963370192922,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,projected,1500,2,0.47456262199212274,0.4144225343459465,631.5292735716683,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,projected,1500,2,0.5164567957893366,0.5256801661025207,666.8860459820464,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,projected,1500,2,0.4931718038311416,0.5829395197366334,288.86510932110485,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,projected,3000,2,0.34238148949615765,0.25342620738015353,389.3146903997387,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,3000,2,0.4941341707654937,0.4993796794424037,1152.469290528492,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,projected,3000,2,0.43042603055999795,0.37362819714667017,598.8263943390708,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,projected,3000,2,0.5394997998664037,0.6284305203892031,1143.82563926068,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,projected,3000,2,0.5228937323793201,0.49461336053429483,640.7700832035666,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,projected,3000,2,0.5862740425823211,0.6095492657525382,618.6555949693526,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,projected,3000,2,0.4896925688695646,0.7158365944089946,381.0498535710984,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,projected,0,2,-0.001122697745665824,-0.06092820520842009,387.2739141870689,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,projected,0,2,-0.001088611712679871,-0.07127911419820956,188.2824121880536,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,projected,0,2,-1.2755333044595953e-05,-0.02519092224256167,837.9139489170348,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,projected,0,2,0.004097208181896652,0.09798829790086122,1395.6341686930923,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,projected,750,2,0.3660598134286315,0.041751520273879135,179.8632542172296,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,projected,750,2,0.4231163453569101,0.12831493007301337,143.5625792451272,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,projected,750,2,0.5114384593088446,0.3065291609550163,373.01167178835544,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,projected,750,2,0.5681492628991736,0.7172261888756404,761.0556794517839,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,projected,1500,2,0.3874713131270374,0.06427032752732334,394.5015727213244,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,projected,1500,2,0.41116359539226505,0.16250117754805243,292.5506880098576,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,projected,1500,2,0.4392108361442778,0.34438320877774925,502.63335573610783,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,projected,1500,2,0.5359922533013388,0.7584086612532941,689.6363576172903,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,projected,3000,2,0.36105301736549605,0.025619709384596352,385.9141922699337,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,projected,3000,2,0.37832978926255706,0.10926089978712619,344.0314931086442,True,False,True
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,projected,3000,2,0.4230681680932946,0.2991982841773131,484.9587437718437,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,projected,3000,2,0.6379051741531846,0.741377572717623,707.4219260761955,True,False,True
+LOFT,odanacatib,odanacatib,cathepsin-K,2,projected,0,2,0.005032431753313683,0.07034263913547154,1843.5077689773423,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,projected,750,2,0.02786192206073891,0.8123006825508348,2365.6544057760316,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,projected,1500,2,0.5529960315133651,0.9217849340769176,918.9287848514833,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,projected,3000,2,0.6060131591548819,1.0507095341321881,785.6616794293992,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,rotated,0,2,0.0031355813730996746,0.07095071565249829,1543.3546093286257,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,0,2,0.001852724597669231,0.012992006544379292,2330.2760955495846,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,rotated,0,2,0.0038167381863022714,0.06418264470023148,2416.743448982895,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,0,2,0.002342235996126412,0.022227077925604216,2087.5206571154,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,0,2,0.004447890744489071,0.07284052412012983,2288.0428721099242,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,0,2,0.005024640070087368,0.0810655095690333,2099.5790456545383,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,rotated,0,2,0.005623146464713618,0.10642018930659307,1394.957035848212,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,rotated,750,2,0.028600236154368252,0.42086683030391137,3137.355427033316,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,750,2,0.03935069690109974,0.5717223411911005,2928.2006572325085,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,rotated,750,2,0.03531350770217198,0.5182509683478356,3005.8707442299974,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,750,2,0.04719348030139337,0.7159179295844045,2614.224721190173,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,750,2,0.04328849064522384,0.6534343324665581,2690.6689771486544,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,750,2,0.05011276739728575,0.7818585283793444,2423.072677284277,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,rotated,750,2,0.05924862842701088,0.9877177062446602,2039.3410748504225,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,rotated,1500,2,0.507778653161268,0.4747632018865145,441.21118941542954,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,1500,2,0.4571214485629621,0.5613823230309187,972.1249493671866,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,rotated,1500,2,0.5227503317296435,0.5613872758323676,877.8886279943221,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,1500,2,0.46999235579435583,0.7089401212886379,920.093510300077,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,1500,2,0.5476919818766436,0.6997227116989795,789.4490199352438,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,1500,2,0.5641175644653642,0.8311413757722607,637.7918665477667,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,rotated,1500,2,0.6250200711944682,1.0539949501360164,149.3689196420712,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,rotated,3000,2,0.5783289162949606,0.3582659115663216,590.4208122892799,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,3000,2,0.45278839491002815,0.5272500160535427,944.4042399505036,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,rotated,3000,2,0.5394613086877351,0.452443929615459,1125.1091789247246,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,rotated,3000,2,0.4589702663766706,0.6573305490264771,844.6600399331717,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,3000,2,0.6052497673819194,0.5743944292775851,938.3387160473434,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,rotated,3000,2,0.6551791599942229,0.6902474039566049,723.4271563465609,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,rotated,3000,2,0.7602879790999717,0.8700348237102866,353.6581458374492,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,rotated,0,2,-0.0008175363346143213,-0.045956917454943805,724.1004604165436,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,rotated,0,2,0.0019470837801271327,0.01141976139535869,3141.7370077386163,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,rotated,0,2,-0.0006777373360945162,-0.03817830494994272,493.77617487669426,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,rotated,0,2,0.004617589537140407,0.08045984789062102,2418.966863082719,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,rotated,750,2,-0.08826784440971276,-0.1355616582971058,1805.2567034220274,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,rotated,750,2,0.024569225956513376,0.23440136239641768,3528.7293680841794,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,rotated,750,2,-0.07626405768306907,-0.004641216268568081,2018.807667324975,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,rotated,750,2,0.12422364171932622,0.672275785721498,1262.34715330537,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,rotated,1500,2,-0.2413237308588316,-0.07098523680525612,764.8797948421868,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,rotated,1500,2,0.266443423065858,0.2804311209356808,1247.491263847989,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,rotated,1500,2,-0.022743133337645285,0.08239910264754703,533.0628831040497,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,rotated,1500,2,0.6689334659576998,0.6937329452943862,1052.5593499051795,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,rotated,3000,2,0.3012739853165232,0.022752284886007283,397.78600575454914,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,rotated,3000,2,0.361096165421144,0.3363976606764317,1020.8665626817447,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,rotated,3000,2,0.46513175403678353,0.20290836057806488,169.11387270268534,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,rotated,3000,2,0.7528804310407515,0.7013702708021339,1072.774228240255,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,rotated,0,2,0.005076723764571111,0.07089051694293283,1845.1876488787584,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,rotated,750,2,0.4641517971062711,0.8848050069730511,1200.916850839355,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,rotated,1500,2,0.46893639562100725,0.898060283770073,1107.4217958828895,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,rotated,3000,2,0.525212340826352,0.9795402114374043,905.0046886268549,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0005115434111611643,-0.011397928451573022,3211.015418186272,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0005427682912465827,-0.012391325885425714,3099.430589995099,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0005651082880159658,-0.013175587017414683,3010.3566933962265,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0006224412849989702,-0.015737506715245306,2718.24726978482,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0006317663924529683,-0.016312631545370562,2653.2302454520845,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0006572558596349984,-0.019292823846928635,2325.2863136879755,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_smooth,0,2,-0.0006015580933524836,-0.024521231393521775,1758.5237133038327,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_smooth,750,2,0.48309828602556215,0.41912573955577215,1381.3438032793656,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,750,2,0.4941324690741137,0.45565504713173394,1363.7793190505872,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,750,2,0.5019971001488961,0.484493974165388,1354.350789087178,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,750,2,0.5259141234113364,0.5787011358086578,1331.5408202101237,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,750,2,0.5313857482479898,0.5998496823000041,1323.980427793605,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,750,2,0.5627929113621941,0.7094376050278894,1225.0206459108174,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_smooth,750,2,0.6294228494122791,0.9016971185855833,759.626685036274,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.4776160848057018,0.4152467930029863,1383.870240462498,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.48824871685272275,0.45143802725554005,1368.2033194863238,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.4958150059535891,0.48001005429703,1359.682863373749,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.5187955683395726,0.5733453426325635,1335.704942853784,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.5240577771445731,0.5942981624629895,1326.9148118345981,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.5544233600464112,0.7028718652206509,1217.3841830236893,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_smooth,1500,2,0.6202453643119258,0.8933520454972503,748.8261075474725,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.48795883758945124,0.4193942689332184,1366.678949881824,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.49838628685604347,0.45594698044574655,1355.9713917222728,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.505825092782755,0.48480438427142675,1350.8199970424466,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.5286152610895112,0.5790719034353152,1336.7342205756963,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.5338811933135965,0.6002339995741475,1330.4834204330373,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.5645250616686387,0.7098921341117319,1240.5799495978563,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_smooth,3000,2,0.6317385225949528,0.9022748262829332,798.4997971639639,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_smooth,0,2,-0.0003523290529613934,-0.0071073566318346475,3811.147190918988,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_smooth,0,2,-0.0005264881582773869,-0.011019157568735883,3553.469080596788,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_smooth,0,2,-0.000597188914290414,-0.012782222779733624,3420.021062073531,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_smooth,0,2,-0.000686322487928848,-0.015261533232699201,3220.7030298959708,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_smooth,750,2,0.43335090808616494,0.2654425533736351,1754.7897590241826,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_smooth,750,2,0.5534673009175803,0.4115388424397443,1653.6856220580557,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_smooth,750,2,0.5907842061346724,0.4773850572301034,1663.0147923509758,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_smooth,750,2,0.6339794724531704,0.5699812967790459,1689.7305271831005,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_smooth,1500,2,0.4227081690208291,0.258638467301742,1757.1604801696901,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_smooth,1500,2,0.5396612180115892,0.4009898717856466,1646.185495968019,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_smooth,1500,2,0.5761220415217985,0.46514825127135,1653.7933269288292,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_smooth,1500,2,0.6186254411730354,0.5553709724231205,1681.1323389321306,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_smooth,3000,2,0.4286869882664559,0.26389068335719557,1727.8336600664059,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_smooth,3000,2,0.5479290978039708,0.4091328424142566,1632.3789794209913,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_smooth,3000,2,0.5849854929313172,0.4745940972005377,1645.6516339814518,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_smooth,3000,2,0.6279033785590298,0.5666489867437454,1679.1268320666616,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_smooth,0,2,-0.0006980877230531595,-0.02720196817071765,1821.282227300016,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_smooth,750,2,0.7105828445137021,0.9858492692609364,1002.2817075067818,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_smooth,1500,2,0.7078803593899027,0.9867771131868319,987.3987022315401,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_smooth,3000,2,0.7062053506810395,1.0005321491786483,925.4726744699954,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_smooth,0,2,0.0031355813730996746,0.07095071565249829,1543.3546093286257,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,0,2,0.001852724597669231,0.012992006544379292,2330.2760955495846,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,0,2,0.0038167381863022714,0.06418264470023148,2416.743448982895,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,0,2,0.002342235996126412,0.022227077925604216,2087.5206571154,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,0,2,0.004447890744489071,0.07284052412012983,2288.0428721099242,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,0,2,0.005024640070087368,0.0810655095690333,2099.5790456545383,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_smooth,0,2,0.005623146464713618,0.10642018930659307,1394.957035848212,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_smooth,750,2,0.407118442760342,0.30289925945281115,455.4702487818225,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,750,2,0.48826834680747677,0.5118469505077459,938.1196308782196,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,750,2,0.45377203461090965,0.40089500057119376,805.901460676547,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,750,2,0.5100448626831731,0.6337692051314935,918.6051549719085,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,750,2,0.5048612170834353,0.5151971142809574,785.9055959298918,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,750,2,0.5406455742139346,0.6237841223052327,777.0087368147906,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_smooth,750,2,0.48080684636596666,0.783195656754748,422.0303388609215,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.40016306134999874,0.2986173799947349,463.4851068782094,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.48954796071119494,0.514176728858988,933.2634956773813,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.4541796926967184,0.3978873291419394,844.6372178527463,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.5116972434302469,0.6361045102337413,917.9524522885265,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.5084664997076656,0.5121946241807707,829.1910345387839,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.5466051188596266,0.6207865544676602,815.3232305204888,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_smooth,1500,2,0.48228164758538034,0.7790170505529027,424.1151105251502,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.4011120212669306,0.3035900210528254,473.519871059319,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.48664087967763847,0.5112852493097304,924.1392676767872,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.44532688436782375,0.401328529906568,819.6245743578087,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.5083017251451674,0.6331730166229335,904.1901040277253,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.49427278543637954,0.5155983117626957,797.6608092390485,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.5297193133088136,0.6241546045260171,789.2889723977432,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_smooth,3000,2,0.47291421158016145,0.7837358286682058,419.3379497678654,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_smooth,0,2,-0.0008175363346143213,-0.045956917454943805,724.1004604165436,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_smooth,0,2,0.0019470837801271327,0.01141976139535869,3141.7370077386163,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_smooth,0,2,-0.0006777373360945162,-0.03817830494994272,493.77617487669426,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_smooth,0,2,0.004617589537140407,0.08045984789062102,2418.966863082719,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_smooth,750,2,0.35414092491859006,0.08870638068788098,331.2543305745211,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_smooth,750,2,0.5603220615118623,0.3596222590267123,885.9701428630416,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_smooth,750,2,0.4230389493866985,0.2790092558843677,302.85482893281596,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_smooth,750,2,0.6896131209436734,0.6717398855242802,893.9061710467895,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_smooth,1500,2,0.3436995926909182,0.09712795169020491,389.8036622021527,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_smooth,1500,2,0.5374898771758829,0.3473981142492172,908.8954203379802,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_smooth,1500,2,0.4059867691794997,0.28055515395657676,357.4373507409644,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_smooth,1500,2,0.6585754634550334,0.6350413797739549,902.0183177791622,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_smooth,3000,2,0.34212535735881566,0.10273772107241869,372.866449305397,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_smooth,3000,2,0.5013718422763549,0.3580611685934453,919.8570636079407,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_smooth,3000,2,0.4068410339940751,0.2917015133445541,331.5005843500736,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_smooth,3000,2,0.6536885231485612,0.6513467958508519,889.3595955816379,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_smooth,0,2,0.005076723764571111,0.07089051694293283,1845.1876488787584,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_smooth,750,2,0.6561650029439735,0.9969782368500593,671.6228814365694,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_smooth,1500,2,0.6559198196955425,1.013979764563275,667.3996961573722,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_smooth,3000,2,0.6535156120556062,0.9970486005849768,676.3419214070387,False,False,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_half,0,2,-0.0004421607335121022,0.1188309614275667,149.92098847867666,True,False,True
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,0,2,0.0012357431104828634,0.0018981464504901902,1654.6675728394532,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,0,2,0.0021705172603963757,0.1008226882760048,483.897038917197,True,False,True
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,0,2,0.0016774936108997548,0.011348330427996114,1509.1189813103385,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,0,2,0.0025062598485902894,0.10968223575491659,506.4437513762482,True,False,True
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,0,2,0.0028727539926359505,0.11809880585988282,531.0478904639513,True,False,True
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_half,0,2,0.0005571725084814842,0.15441527958563567,174.3436455277508,True,True,True
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_half,750,2,0.02407759398640106,0.49635811152622533,2607.229147993251,True,False,True
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,750,2,0.006379287439813612,0.5760320675662303,3796.827418947589,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,750,2,0.022782447811166534,0.5842250972899496,2878.8660185081294,True,False,True
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,750,2,0.009614776975786755,0.7290282758439415,3722.4342980869656,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,750,2,0.02543057401315406,0.727659042550304,2749.4114371298756,True,False,True
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,750,2,0.027851922714990818,0.8639212905476406,2630.925913698917,True,False,True
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_half,750,2,0.03407525189154925,1.0968129580687442,2182.696635656391,True,True,True
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_half,1500,2,-0.3342312582651714,0.10451924385567424,437.0641523838313,True,False,True
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,1500,2,0.41092765547182586,0.6132526764333036,634.2974369048418,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,1500,2,0.19708544798759348,0.26424944137386125,1286.8265662573394,True,False,True
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,1500,2,0.4179903594416897,0.7437758271603929,618.9143076560581,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,1500,2,0.4391548183489757,0.38661489518050746,978.8752066031169,True,False,True
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,1500,2,0.5743086526575748,0.5028620762968214,824.8252242548742,True,False,True
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_half,1500,2,0.6311604692620321,0.6222164956255347,433.71661444820165,True,True,True
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,molecule_half,3000,2,-0.35899444620583965,0.17674547181957073,702.0521932794289,True,False,True
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,3000,2,0.4271402882272577,0.5983393936429264,661.7309431545231,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,3000,2,0.18819468944931456,0.32091771017177073,1774.242340927719,True,False,True
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,molecule_half,3000,2,0.43482624327352404,0.7313958013880393,648.776440883489,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,3000,2,0.45838588144317477,0.44565809243281407,1707.392819379747,True,False,True
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,molecule_half,3000,2,0.6175226859636723,0.5641614555808053,1387.807982619514,True,False,True
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,molecule_half,3000,2,0.6796504997312657,0.7032928544902071,973.6580136053464,True,True,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_half,0,2,-0.0003441348406741729,-0.03279426924158308,1598.762028620905,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_half,0,2,0.0026684509681468797,0.026325198903997905,3714.786192131058,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_half,0,2,0.00014706292038361123,-0.025768936133325662,1101.664852301221,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_half,0,2,0.004381574351643097,0.09755171234464527,1655.1834045352884,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_half,750,2,0.035824057470330996,0.2025878653185231,2414.850820870113,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_half,750,2,0.013807571183933966,0.2702219030926708,3679.8212837464503,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_half,750,2,0.04300997846981116,0.34546543402558916,2016.0672315394963,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_half,750,2,-0.01838324553956211,0.33952912688165277,3293.255000173331,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_half,1500,2,0.3223058997779101,0.12971678368076123,658.9003925475826,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_half,1500,2,0.6075201487669003,0.38019200178660495,1308.001578482337,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_half,1500,2,0.3851146107602219,0.3103569787682888,641.7198993386233,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_half,1500,2,0.6242754356549285,0.6683362137024806,554.8189611854057,True,False,True
+BZA,bazedoxifene,bazedoxifene,SERM,1,molecule_half,3000,2,0.3178381658631215,0.07038628897890739,659.156611655993,True,False,True
+MORE,raloxifene,raloxifene,SERM,1,molecule_half,3000,2,0.6508437915958738,0.3764421162330085,1074.1244813236876,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,molecule_half,3000,2,0.381746299773411,0.2416264127838928,615.9125603538953,True,False,True
+PEARL,lasofoxifene,lasofoxifene,SERM,1,molecule_half,3000,2,0.9522447502620337,0.7329946750850997,658.6978509366262,True,False,True
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_half,0,2,0.0050442341310714504,0.08115189947313789,1061.892897536063,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_half,750,2,0.5234639291577255,1.1397536875890402,860.4345560838875,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_half,1500,2,0.5110807447644856,1.069374466593814,863.6055497784577,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,molecule_half,3000,2,0.535356638885437,1.040126349973006,793.1777316663716,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_half,0,2,-0.0005306613330205369,-0.011663420496001341,3278.3385481615164,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,0,2,-0.0005646375905919046,-0.012679957144735403,3173.9483465401636,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,0,2,-0.0005893306500265778,-0.013482486077946505,3090.287779101895,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,0,2,-0.0006555359742444178,-0.01610408059310276,2813.8188796294644,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,0,2,-0.0006671118364429364,-0.01669260181079091,2751.832678178226,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,0,2,-0.0007058043945986944,-0.019742211756993092,2436.583432628548,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_half,0,2,-0.0006788652190767319,-0.025092404645067106,1902.0472513368097,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_half,750,2,0.2179103305603526,0.6132480217088028,1824.1645790463008,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,750,2,0.2238410825389459,0.6666962437843407,1770.4282728791056,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,750,2,0.2277328560857165,0.7088922085808178,1736.5653232515951,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,750,2,0.23687328633041627,0.8467323602493102,1662.293826140384,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,750,2,0.23836797773987947,0.8776760677667268,1651.0106626977074,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,750,2,0.24409108173715113,1.0380207339933403,1610.8441688913374,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_half,750,2,0.24984993844080203,1.3193271659698556,1575.972850831676,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_half,1500,2,0.1707625676273497,0.5750780431195726,2245.65981142512,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,1500,2,0.1792592529736205,0.6251995239419207,2093.032503767548,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,1500,2,0.1851145782126276,0.6647691140648271,1993.3377965929965,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,1500,2,0.19973222472897914,0.7940297751329877,1764.689611835079,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,1500,2,0.2022174246493229,0.8230474745564524,1728.6943957527906,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,1500,2,0.21173503611913713,0.9734119170234965,1598.3442544207057,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_half,1500,2,0.22033201282567708,1.2372091845095392,1489.6512720063936,True,True,False
+VERT-NA,risedronic acid,risedronic acid,bisphosphonate,0,clinical_half,3000,2,0.28604228320854586,0.5262139527387296,1705.4434113193793,False,False,False
+IBAN-IV,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,3000,2,0.29518859380716445,0.5720766366930226,1653.745403207766,False,False,False
+MEN,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,3000,2,0.30148499189410854,0.6082840187622012,1621.5834247237053,False,False,False
+BONE,ibandronic acid,ibandronic acid,bisphosphonate,0,clinical_half,3000,2,0.31776978717532556,0.7265614668548512,1549.5231116668954,False,False,False
+FIT-CF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,3000,2,0.3207223754465918,0.7531135470389156,1537.6944068951143,False,False,False
+FIT-VF,alendronic acid,alendronic acid,bisphosphonate,0,clinical_half,3000,2,0.33309371863628895,0.8907015989017946,1488.1789254543887,False,False,False
+HORIZON-PFT,zoledronic acid,zoledronic acid,bisphosphonate,0,clinical_half,3000,2,0.34678425235502286,1.1320841460296522,1416.9523043038014,True,True,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_half,0,2,-0.0003450833612099486,-0.0069210982813627635,3858.0220265240896,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_half,0,2,-0.0005200869840267183,-0.01073038493234537,3646.9010354871443,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_half,0,2,-0.0005930662736064252,-0.012447246521520629,3536.088290672661,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_half,0,2,-0.000687890415166822,-0.014861583131298334,3368.3629076606367,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_half,750,2,0.3346169288040186,0.2485703994693857,2696.666634295918,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_half,750,2,0.43206978055457956,0.38538046429362127,2289.777395087334,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_half,750,2,0.4594607760538796,0.44704133858060063,2187.150637323618,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_half,750,2,0.4863189322978929,0.5337519430466655,2089.157673176722,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_half,1500,2,0.38736015125013673,0.2417304076479589,2340.242123396227,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_half,1500,2,0.5030995091753854,0.37477582581078894,2182.943189789173,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_half,1500,2,0.5355463157174987,0.4347399579405152,2131.7856268956707,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_half,1500,2,0.5672331786644629,0.5190645187479427,2067.592587641868,False,False,False
+BZA,bazedoxifene,bazedoxifene,SERM,1,clinical_half,3000,2,0.46645461233226215,0.26081329081129095,2013.8977769642281,False,False,False
+MORE,raloxifene,raloxifene,SERM,1,clinical_half,3000,2,0.5990495028289918,0.404361691180296,2054.756717826257,False,False,False
+GENERATIONS,arzoxifene,arzoxifene,SERM,1,clinical_half,3000,2,0.6378399564739148,0.4690595617691434,2054.167371165289,False,False,False
+PEARL,lasofoxifene,lasofoxifene,SERM,1,clinical_half,3000,2,0.6787331877004799,0.5600409422847099,1997.1001923042263,False,False,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_half,0,2,-0.0003092034673983931,-0.027332833799984767,1181.5055648204773,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_half,750,2,0.4711192391348539,1.1093736828102738,1654.707382283135,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_half,1500,2,0.5093448102230924,1.1484525421190717,1552.2273278867722,True,True,False
+LOFT,odanacatib,odanacatib,cathepsin-K,2,clinical_half,3000,2,0.49424611265603513,1.1091539724821793,1573.300923116197,True,True,False

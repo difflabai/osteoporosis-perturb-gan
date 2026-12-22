@@ -1,0 +1,54 @@
+{
+  "arm": "molecule_half",
+  "center": 0.0018820521186290332,
+  "drugs": 4,
+  "fold": 2,
+  "held": "osteo",
+  "matrix": "104369fb2a142d2ec595323a6e02d42b1271bcfe27f7e95b277d926c1fcd07ed",
+  "records": [
+    {
+      "draws": "374066e6b5970ff70dfdf413596cf6aa5a0c11c328841c2a0763c2464bc0b936",
+      "params": "f3076cb6e8cb48ef2491668c98e8d4f6a76a047306ebd2d770843d25ca6fa4db",
+      "step": 0
+    },
+    {
+      "draws": "8985d24e1c156da6d330544184a58e8dc5b8e3dfe095bf3819867f449d38d74d",
+      "params": "3f5c1ef63eecf151d4a9262a97f2788a7f247c9b46bd429619e2649d4137b66a",
+      "step": 750
+    },
+    {
+      "draws": "68c3bde0162ffb0b1904e5b76089fc457e40a16eb0f6e2aed37e38beb6abb06c",
+      "params": "87f979207c648bcee53d2e2a54bac6b07f15604fb268f6c64a2a1458c130258d",
+      "step": 1500
+    },
+    {
+      "draws": "ee45c1d69e5c6c14949e57979dc608ceff9798289514c3a96d284345de78aa18",
+      "params": "85f8f6bcd891bf30da549f949bb89ec661f72a2ac09155e91aa561c66f5f669f",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.1632960962383305,
+    0.013821428450920579,
+    0.4987568920748237
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "GENERATIONS",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "65c5345153d2f48b057ce282be27f774447677c4afb9cde391a88c6bd1acdb29"
+}

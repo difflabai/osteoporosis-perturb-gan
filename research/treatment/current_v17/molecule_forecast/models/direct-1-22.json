@@ -1,0 +1,58 @@
+{
+  "arm": "direct",
+  "center": 0.005540161865709712,
+  "drugs": 5,
+  "fold": 1,
+  "held": "osteo",
+  "matrix": "e2b435b74945a3a3c2fb3f6cb61f606248a16e852b656b8e8a32c1984b2885d0",
+  "records": [
+    {
+      "draws": "374066e6b5970ff70dfdf413596cf6aa5a0c11c328841c2a0763c2464bc0b936",
+      "params": "f3076cb6e8cb48ef2491668c98e8d4f6a76a047306ebd2d770843d25ca6fa4db",
+      "step": 0
+    },
+    {
+      "draws": "63585f165c9baa88007d9837f2acde085a7792f87025ed37d93c6147fc9be53d",
+      "params": "90272646c3780039ab395317dd2cc85790f89d1c922d4efdb6a0e70cbb213f99",
+      "step": 750
+    },
+    {
+      "draws": "f375131ba249ca5d4207322a3f1380f5d09e2a61f93afcc6624e5a2d5fb248dc",
+      "params": "c64bb877d8b67e403687ab9d9c72e350b4b851617c702ca387fbe0dac6c48332",
+      "step": 1500
+    },
+    {
+      "draws": "fbb63c240415d8b39923f1e24c83848636328e73a9f6e9be494e4e2cbebef9c0",
+      "params": "62ea3c758d4d8ce4b21c94c65a5ad93c8458ca59177c7334a48122e4f3047548",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    3.5994694053429597,
+    0.00871690825186897,
+    0.7627988149823135
+  ],
+  "seed": 22,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "e591a01dd14c90010739ddc75284506e53cd8934bcd827908887d29dde322fb5"
+}
