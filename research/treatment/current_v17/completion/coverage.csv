@@ -1,0 +1,13 @@
+scope,measure,threshold,with_counts,large,already_flagged,missed,missed_trials
+registry,Estimate,1,18,5,3,2,NCT00433160|NCT03512262
+registry,Estimate,2,18,1,1,0,
+registry,Estimate,5,18,1,1,0,
+registry,Lower limit,1,18,0,0,0,
+registry,Lower limit,2,18,0,0,0,
+registry,Lower limit,5,18,0,0,0,
+with reports,Estimate,1,20,6,3,3,NCT00433160|NCT01343004|NCT03512262
+with reports,Estimate,2,20,2,1,1,NCT01343004
+with reports,Estimate,5,20,1,1,0,
+with reports,Lower limit,1,20,1,0,1,NCT01343004
+with reports,Lower limit,2,20,0,0,0,
+with reports,Lower limit,5,20,0,0,0,

@@ -2,6 +2,8 @@
 
 **It missed twice.** It chose risedronate in one trial and alendronate in the other. Both trials favored teriparatide. The same two targets drove the decisions, so this is one repeated mistake. No new use for a medicine emerged.
 
+**Did the fracture advantage come with more people leaving?** More people on teriparatide left for adverse events in both studies. The differences were uncertain. [Compare the counts and see the correction to the risedronate safety dates](COMPLETION.md).
+
 ![Teriparatide had fewer fractures than the model pick in each trial. 5.4% versus 12.0% on risedronate and 1.7% versus 7.7% on alendronate.](../../../docs/comparators.svg)
 
 [Model choices](comparators/pairs.csv) · [Counts and tests](comparators/results.csv) · [Serious events and deaths](comparators/harms.csv) · [Who was studied](comparators/population.csv)

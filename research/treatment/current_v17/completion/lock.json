@@ -1,0 +1,39 @@
+{
+  "outputs": {
+    "baselines": "36033bcb98f095af8d74204b6d2b793a10ce5141406d0c75b871544ecb01b202",
+    "forecasts": "28cbbbc590f4d8a8f7b6a55aceaad429f2fdd4f85f0137943516827c89f8356c",
+    "runs": "db4d7674b39a1fa4398fcece56c255081ca883a2b605d62983a534a0bf8786d5"
+  },
+  "source": {
+    "inputs": {
+      "completion/inputs.json": "1788f0b8b478935531ad1c655abb25cbe25db8a039d86e793147cd0c340d002d",
+      "completion_fit.py": "a7426ba1d940ca1cab7eb808e7c94b5006bd679071c42e78f67a7c75acef3eee",
+      "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+      "linked_repair.py": "5afce6f9480902df5f497e64e5b9dac4ef8254803f768cbf0e9b58b38fc6fbd1",
+      "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812"
+    },
+    "original": {
+      "release": "0.19.1",
+      "sha256": {
+        "../formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+        "LINKED_PLAN.md": "8ce809a4886e14adcb8f6b864ae33c3058bb7f45e1beb155f10a44d45617a0c3",
+        "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+        "iteration_scope.py": "9405baf3fb2861fd2bbe4093ce66a6bd10dc56f71ea7e1bda785146e9cc868e0",
+        "linked/input.json": "e384cb89103e470cebc09037ff85de889e832d2fc0bb286283b6b551af9f4696",
+        "linked/pairs.csv": "b11ccadd1ea71ae0565446b370ade45dab3a564f66b0f8c0ef8ca4383bfd1124",
+        "linked/review.csv": "dc4e1bbe5dafa0a97ad48549817063b08a9d7f24a039b2f24e88fe82772f6600",
+        "linked_data.py": "5c6aa5da4791bcda2c1d02e3874139d63872dbf0631d31021c584fe074da1119",
+        "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7"
+      },
+      "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+    },
+    "selection": {
+      "completion_data.py": "a5ccf7401722aa96b957a9f0bcff2ceb7ede5e1eedacf9ab448e5153cea4964c",
+      "outcomes.csv": "51a7d5c7879f90cb503b59f27137bcf7362a3a4593c6b8e92a3a8e41f0ad81c3",
+      "pairs.csv": "b9a76ed0ecd4f283ef602d548b3bcb8079e5f499e0533da009ac6f02c1859063",
+      "reasons.csv": "695201378c22f6e4564c32158fae577e8f5cc7706968c4c34f47ee5799b718da",
+      "review.csv": "a6e0fe088d5ab9602cac526d6f36fab8bfb31e2d99389b20cf5fe8a172f3a507",
+      "sources.json": "1d88b2afe9da0ab9df5221fc2b4c3594f415a4b3bbf7176a944ef75ddbfb780f"
+    }
+  }
+}

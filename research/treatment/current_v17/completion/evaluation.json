@@ -1,0 +1,87 @@
+{
+  "code": {
+    "completion_eval.py": "16dac6c36db9f37e5cf2aa3b1b50d04038362e1e6233322f0a1919e6c36cbcf7"
+  },
+  "fit": "1dd42ff0375232d087101ac604cff26ac969a9376dd46154bcd50cd9d7bc6586",
+  "outcomes": "b9a76ed0ecd4f283ef602d548b3bcb8079e5f499e0533da009ac6f02c1859063",
+  "scopes": {
+    "full": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 1.66429044146903,
+      "groups": 7,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 1.512840738587687,
+      "trials": 7
+    },
+    "half": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 2.4443820667039815,
+      "groups": 7,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 1.512840738587687,
+      "trials": 7
+    },
+    "narrow": {
+      "direction": 2,
+      "direction_tie": 0,
+      "error": 2.648433317257991,
+      "groups": 3,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 2.6212218736638166,
+      "trials": 3
+    },
+    "other_windows": {
+      "direction": 3,
+      "direction_tie": 0,
+      "error": 0.9261832846273093,
+      "groups": 4,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 0.6815548872805899,
+      "trials": 4
+    },
+    "outside": {
+      "direction": 0,
+      "direction_tie": 0,
+      "error": 1.9618072351805775,
+      "groups": 1,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 1.5224191866527637,
+      "trials": 1
+    },
+    "within": {
+      "direction": 5,
+      "direction_tie": 0,
+      "error": 1.6147043091837723,
+      "groups": 6,
+      "holds_each_omission": false,
+      "observed_excess": 0,
+      "passes": false,
+      "reference": "zero",
+      "reference_error": 1.5112443305768408,
+      "trials": 6
+    }
+  },
+  "tables": {
+    "by_group": "e89b7b35f710b40d85977b0c0318097ccd0bc73ba2bb90c06df30a84f339c8c3",
+    "errors": "9f23c49e99e6202ae174f44df930521f5089ca733f1b6ca0f4011939b4f86340",
+    "graded": "c20f779e0b5d6eeaed9d750f7a5d243e738a5612c16f244a38fe9f097730e351",
+    "omission": "4753a3c803a531e30a8a1dc0bf1319a54060929a1e2acc5cde96ee0a02665876"
+  }
+}
