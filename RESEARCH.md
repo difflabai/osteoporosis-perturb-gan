@@ -16,6 +16,12 @@
 
 ![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](docs/blood-pressure.svg)
 
+### We found more hip fractures under other names.
+
+**We still can’t say which drug prevents more broken hips.** Looking for fractures at the neck of the thigh bone helped us compare eight trials, up from three. The largest comparison favored linagliptin over glimepiride. A smaller one went the other way. [Check the 30 trials](research/treatment/current_v17/MATCHED_REPORTS.md)
+
+![Of 18 drug pairs, six had a lower rate of serious hip fracture reports on one drug. Changing one case could change all six results, one pair at a time.](docs/matched-reports.svg)
+
 ### We missed the better drug in both fracture trials.
 
 Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug. [A separate trial of two blood pressure drugs](research/treatment/current_v17/PRESSURE.md) recorded too few hip fractures to tell which was better.

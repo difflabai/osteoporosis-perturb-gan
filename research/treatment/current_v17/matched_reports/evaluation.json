@@ -1,0 +1,26 @@
+{
+  "files": {
+    "matched_reports/accuracy.csv": "f6a5390ac4074af190730ff51c14143486596edfbb18060bbb7cdf2f6a21ffa0",
+    "matched_reports/bridge.csv": "85b4a8162f3634d7e8de8fb9bae17eecf87521bd6829122ebbfbec268f751f7b",
+    "matched_reports/controls.csv": "3bb707333989e2dffdcc040d13af1094697e3d99cfb0097f17f8ec5459140743",
+    "matched_reports/counts.json": "1aa90e252dc9d5f7a252e6ecd5d0867234c7f997917999c717a3c0542185c8bb",
+    "matched_reports/omissions.csv": "45b8613355744fd66acae8c506daa8d4df10aeb77d5b6e7761adbd2ca35377df",
+    "matched_reports/pairs.csv": "abe769655e4efe4822e6c5f2d9a37d3cb335b62a00ff05fc5094a80833f03a1d",
+    "matched_reports/predictions.csv": "a01f86328348f16aab707c445dea079b78b99ef95af06a587a25ad08ba953b5e",
+    "matched_reports/predictions.json": "0491cfc5811797a8ea741c69533036596038d198d2226e2c1af1188a0323f7bd",
+    "matched_reports/recovery.csv": "e567ff298d84f81d50bfb20cd5b3d4260b6803fd5943e3d6bdba7f71683b1ba8",
+    "matched_reports/trial_errors.csv": "96ce9f68310961d64da4a63740ae2ed916b15843c02f770f3af3e1b763b4f282",
+    "matched_reports/within.csv": "0bc473a2602f992f2534462f03052b4725f3e3467e38d8ea1a44d8d6f8c4f3bd",
+    "matched_reports_eval.py": "f603e2a6cfe05f31702f52fa4d0be8016ff64fca392cf26be4e092816e0738b2",
+    "metabolic_math.py": "8f30c2ebef62cdb5d917a127b0265b6ff4f421824cc37e48360bd0fb8a166319"
+  },
+  "summary": {
+    "beats": false,
+    "choices": 30,
+    "disease": "osteo",
+    "omissions": false,
+    "pairs": 18,
+    "ready_for_clinical_review": false,
+    "repeated": 0
+  }
+}
