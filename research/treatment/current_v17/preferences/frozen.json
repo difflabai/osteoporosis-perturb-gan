@@ -1,0 +1,93 @@
+{
+  "checkpoints": {
+    "precision": {
+      "first-alz-22.json": "939b71ba8ce0923b71e2c40355c609b05996abc32572e2e09cba5251a0c059c5",
+      "first-alz-251.json": "0e8b94514a374035a00fe3777897c71bf8c9e87b10cb05ba6d6a8576cbd2293f",
+      "permuted-alz-22.json": "cc8dc30517474ea2ded364daf0320d291e97d1cc6ca715a042258399d542d6fe",
+      "permuted-alz-251.json": "9179f1731607d1d938ed480868f62e3ed6e84a7603721635fca8d206b666a459",
+      "synthetic-alz-22.json": "38b2ead2d20336801e046d6f19c8038edbcd8941479e8d91879cce01d7365e32",
+      "synthetic-alz-251.json": "2157968b7bc2fa265c08bf98301a6c89b7e5dc66220d3de90bf7b032257421c8",
+      "synthetic-alz_tanh-22.json": "3afcc2326956b0b489c4d8814914254e05310582887cf4df1bdc9248a654f24f",
+      "synthetic-alz_tanh-251.json": "bb7caa8bdb42fdd097e498a187fa91d6777a2d27383ce520dfdbb5dccf3680a8"
+    },
+    "release": {
+      "first-alz-22.json": "a0887d31b16f8d26b74b3cdeb241fd55dbf64f971c2ac321ffb540cde3a10b85",
+      "first-alz-251.json": "16911b4391e85ffef55e7481ed71ed09699872c4af48a14d6604ff3b5b3a3583",
+      "first-controller-22.json": "0a024c1f13739d7dada3f2777191c7cd4105c6ae3b9ee9cdef43a65cb03743b1",
+      "first-controller-251.json": "72cdd53d887b5400c983d2d96cea5e7b14869d5b6a93ae1d8dda73652c614a9e",
+      "magnitude-alz-22.json": "14540bf0ae9d058d60aa1e09276cae8c92432afa9148ff77ac28a1c7b87533f1",
+      "magnitude-alz-251.json": "b8cc1165bb44df0e88ae966cd58dc826c5bd6557c8f82dcdfb1a08b3b5cc502c",
+      "magnitude-controller-22.json": "6850ff8aee25b566e2151f3b1f79b40a8683c0b4ffa5133f16ce46cf75e71d54",
+      "magnitude-controller-251.json": "929aa3cf39281db6923e7f5eaa7ab618916e4113c6dcec9f74033e21089870df",
+      "magnitude_measured-controller-22.json": "4763e340a51615c3ab9f46f527a27eeee2e47051a3104638f7eae6f094dace47",
+      "magnitude_measured-controller-251.json": "7751ad6a876589910af9c5585afb4bbf2ba8fa37039342f69c9cc24a4b374d8a",
+      "original-alz-22.json": "6b6467acd3af24ea6e055172a9b5ecabdaa13bcfc7ff6422e59614fd082138d9",
+      "original-alz-251.json": "7581dabac2726c2f20f2392fca364419eda5532e0b317d6310a0b763d35f003c",
+      "original-alz_tanh-22.json": "3f876d53ae9f07a9202c4be2d4a6fd1b50f743ff6a1316202e7fb5fce92fcbb9",
+      "original-alz_tanh-251.json": "32e43ad01a3499ddc5bebe516a8136091c7402280c3ee2d5bb0291df2d51afa7",
+      "original-controller-22.json": "ffcefade4b1d6fd7b3dab2fd6609126abcf7b6a0af84537c0c55681e2c6c203b",
+      "original-controller-251.json": "81778602766231138b5c40ad6da146337418711066f861b1678c4799df0046b9",
+      "original-controller_linear-22.json": "4eec0d80ed8e23b2d3f313b6f02bf5731b0918fefc6f3d6d4e70656a4961b91a",
+      "original-controller_linear-251.json": "815384bdfd7ec583c1906dceb0fa4fac354106fa856f1cc6248d9b5469c8883c",
+      "original_measured-controller-22.json": "cf64b8e67edb637663c452011822cfd45c4d02b2043a477acb4ca9c2b19f741a",
+      "original_measured-controller-251.json": "cefb774324ca9c791d543d38a7c61dff6dde90745acebe2abb8abd154f800580",
+      "permuted-alz-22.json": "76ecbbf16d3d870e472a6815ba4d838707b581bfdcd3f31cad2765b9f0712531",
+      "permuted-alz-251.json": "29a32f8640b8c7df0ecaa386043aa950d735bc20ee6aa022e448084831477689",
+      "permuted-controller-22.json": "0a64a9cbd2c2acf973f760c6be48368ca7112f97f0a63c234f578275df28e478",
+      "permuted-controller-251.json": "4b921da8363711a54daf893c5ae4142a136ed8b4e20ff4bfee40094c150f33b0",
+      "soft-alz-22.json": "45a4bbe54b0e098b1faabbcb4c426dea68292ae81b0ac5fbe3ea6c144acf7699",
+      "soft-alz-251.json": "49ea3393ef2ca68e9df763b3652155bdbead92fe6efd589c7c0f636cea8bf674",
+      "soft-controller-22.json": "1ad0f2adb6d117119c8af7d0a81060855431b15c9029f32b1da9fd24ed6fa036",
+      "soft-controller-251.json": "0468d98225b8949576db4f6823b7b9a4be7a778d2171a8783de11230ba6c0363",
+      "soft_first-alz-22.json": "bc14668b990d967b25e14b21cc3691a5040f25a19d5216c507cfb6f987fcb9c9",
+      "soft_first-alz-251.json": "c002f4075c3bb7da4d9f26e327c92de9f4e2fbeef46a11eae0cc9a1dd07ed2ca",
+      "soft_first-controller-22.json": "86b7270258a0f7b83ee134b2b1307aabf6b4232f3ed66b38871f10871104399e",
+      "soft_first-controller-251.json": "b9f7d6a5d0322753dfdfc5d02be13f319e59f4fe821fd0a4535d0e6ad7930a1a",
+      "soft_measured-controller-22.json": "33487ff8da6ce22f630761f2b8e9297cc2d4201a918c251cd7b96d323a2281ab",
+      "soft_measured-controller-251.json": "84a820beeb9d68470086939f2513b4caa63c3379cfb837032241576f281a9ed0",
+      "soft_permuted-alz-22.json": "73da80e435ef74289cb4dbc64c51d4d18f3bdec2561683c4eeb66a1037392549",
+      "soft_permuted-alz-251.json": "0f21edb5c42baca3fdbfe35852ea0d92e33285589cff37032ae9003996e52a25",
+      "soft_permuted-controller-22.json": "7b25da7024780376c79ca657432fc080299cd9d919501ef8ec3689487fa2bec1",
+      "soft_permuted-controller-251.json": "8fcb8fba238e8e96fb0efe4536c36f13c66fab66e0499523c8e9a5a57b34f5cf",
+      "synthetic-alz-22.json": "38090ade636b753c79da7b61efce04dc0df14c0eac0eb8a671d13491a1dc24ee",
+      "synthetic-alz-251.json": "42587630eba5ab20e44cc7e4a89475e0f5f6ca47372f1df2954ba0cb24852fb3",
+      "synthetic-alz_tanh-22.json": "8dd5ae120896a9288816616718ace1a9cf56e005bf8887d20eb15fbd39cc0698",
+      "synthetic-alz_tanh-251.json": "96c0cfe2aa961ea8d692a92ee4e5d175dacf5207a15e88d1a101106f9678ec16",
+      "synthetic-controller-22.json": "ff27a2560a662599554fb57c89ee17bb98204af6b796a60e814a890db9e9b6d3",
+      "synthetic-controller-251.json": "dfdad6486456cde8d93e16d1b5c3341740aae4f05b69e46af7d65dc10ad7c8e0",
+      "synthetic-controller_linear-22.json": "0238a40f9a3e3a94abe1fafe0492799477d647f120634740c236e59575bb4f50",
+      "synthetic-controller_linear-251.json": "7c63317b8c0e9472d7d8b0a9710de2eebac18fb404315367b3c4b89b263fbecc"
+    }
+  },
+  "diagnostic": {
+    "base": "release",
+    "changed": {
+      "particlegan/_unified_v17/prior.py": "31f70966f16cb0013fe895fa59e4d787a12bdaebba6cace52e99c4242973fbe0"
+    },
+    "published": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+    "script": "5048992ded406610c0623271d22409f1b1ca34e930507470a75d3861a27b7849",
+    "spacing": null,
+    "upstream": "9c9a921a7fc020174b9a49524e2d2862ef46d862"
+  },
+  "held": "osteo",
+  "inputs": {
+    "frozen.json": "4eeb00861efabeb8d60efc7118ff38da327a7d7203ec5241e96ac3611afbc8d0",
+    "preference_fit.py": "f639abdc4c7afee94c6d96d9927bd9031463c4c42d72527496ddec7016f628de",
+    "preference_precision.py": "99c56bcba79af506c8f16fc9dd089a009bbaf037f2caa8f73c3adbfff9d18bbb",
+    "preference_rank.py": "ac83101cd2610f6ab4be5c9cacea3b30bf95de6025f57cc4d1cd9185b3600903",
+    "preference_round.py": "b0bf6d76862e4d0fb19bb548b1ff56832289d4cf6d675542d821c128b576b49c",
+    "source.json": "206b4866f57fe493d3f21e8c63287559869452cb88295475356b7f2d0d00df90"
+  },
+  "lists": {
+    "diversity.csv": "96580697a5d72ad7550b3bcba1d321a559d3cdac305b5c8d17adaed899df7e74",
+    "opportunities.csv": "6f94e0228abdfc2205e6460618728714551ba6ae36085c7a41f87e66a1039f0c",
+    "predictions.csv": "7b7e68a6c16ca8e6cb29a74f6d7065c7e986472830b41fd341e5a0152f6f4b99",
+    "preferences.csv": "5584db5f827f6e89ebfbe427b7cb613f519fc23f8b611031fbcd47818b73123f",
+    "proposals.csv": "4663dc2578099350dc2b1c12767c4fff4045f1fd8cee2778d535d5bda7b10eb5",
+    "runs.csv": "caed719b6c69a7d7e6a92626e8615620ae9b922a4c7d338d9afaf374c136281f",
+    "starts.csv": "b15386f2f5fa307a87701ba1b0e071e491ee6a7ce5c10f591ff78637734afd36",
+    "synthetic.csv": "5da340e6c03561d9d31c796913f46f9295236f40901cbf6085f76edce3f9af71",
+    "training_pairs.csv": "ca3a75c965d22da052d58f59cbd1c0d7b7f52b7fd8b8a7bcd3ff1563f1f037e9"
+  },
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}
