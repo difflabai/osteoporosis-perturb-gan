@@ -1,0 +1,35 @@
+{
+  "files": {
+    "target_evaluate.py": "2af47f690e03a58daa0efcf5be679bfe8f76ac0936380d4bb4a5d2bd1215f5c3",
+    "target_forecast/added.csv": "e5915c57e9660d961a0948758804890255390961f6a8cbc25ee06d6241f81dfe",
+    "target_forecast/by_seed.csv": "3b7465ddbe53497ed60d44a090d328aecd5382f730dea9f861550c061adf0aa4",
+    "target_forecast/comparisons.csv": "20cb09da905d7f84ca580486a87c9b47af9b1022208dc63f8b06d547e5e784d9",
+    "target_forecast/conditional.csv": "5721d0697c5f23a979819561c62acd86b02e32ab7cb9a5f31907e1f167852438",
+    "target_forecast/errors.csv": "935a04b416c20e47d36ee0f6c9c27523c2b465827ae05da776b82d9387c9366c",
+    "target_forecast/inputs.json": "a17cedd302020d2c0b42f82e93d6a03faff5ccc05deeaa6c5f15fa7066144f8d",
+    "target_forecast/learning.csv": "64069286de2e7168dcc8509e69c5ed7b168b9cf9a3cc01db3009f2268ecad0bd",
+    "target_forecast/omissions.csv": "56b5458ee894b88606f348ac036196d585a71c2dd4a2fdb5134e1b27974c504e",
+    "target_forecast/per_drug.csv": "699baed7565d96318e0df7b54e7f7fd75b4fd944033c48c2d1c828736c6ff921",
+    "target_forecast/predictions.json": "fa62d6f349998fdc36fe50648d73ee57bcd6b7f020d2f9740444cb4643f47f95"
+  },
+  "summary": {
+    "advance": false,
+    "closer": 5,
+    "closest": "compressed",
+    "comparisons": 14,
+    "covered": 14,
+    "disease": "osteo",
+    "drugs": 11,
+    "fallback_runs": 2,
+    "families": 5,
+    "new": 2,
+    "new_drugs": 2,
+    "overlap_closer": true,
+    "primary_complete": true,
+    "scored_drugs": 11,
+    "shared": 12,
+    "target_families": 5,
+    "union": 14,
+    "union_drugs": 11
+  }
+}
