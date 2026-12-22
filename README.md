@@ -8,6 +8,29 @@
 
 ![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
 
+<!-- treatment guide -->
+
+## We found no new use for a medicine.
+
+### What we’d check next
+
+For people with diabetes at high risk of fracture, we’d compare **linagliptin** with **glimepiride**. We found fewer serious reports of low blood sugar with linagliptin. We couldn’t confirm fewer falls or broken hips. [Compare the diabetes drugs](research/treatment/current_v17/METABOLIC.md)
+
+### What could change the decision?
+
+**Teriparatide** prevented more spine fractures than risedronate in one trial and alendronate in another. More people left after adverse events on teriparatide, though chance could explain those differences. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
+
+### Did the model help?
+
+We recovered zoledronic acid by counting how many fractures a treatment prevented. For 6 of 9 medicines, hip density alone predicted benefit more closely than our combined **ParticleGAN and Google CellGemma** model. [See where the model missed](research/treatment/current_v17/MOLECULE_FORECAST.md)
+
+<!-- end treatment guide -->
+
+[Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](STUDY_GUIDE.md)
+
+<details>
+<summary>What did the other fracture trials find?</summary>
+
 ## What happened in the two head-to-head trials?
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
@@ -62,9 +85,14 @@ Only sometimes. In 30 women, a score using six genes picked up the expected diff
 
 [Open the report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 
+</details>
+
 ## Did the lab screen find a lead?
 
 **No reliable lab lead. The growth tests disagreed.** Of **329 medicines**, 160 fell short and 168 lacked enough data. **Azacitidine** looked promising in one test, but cells grew poorly in two others. We’d set it aside.
+
+<details>
+<summary>How we checked the lab results</summary>
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](docs/decision.svg)
 
@@ -85,9 +113,14 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **Atenolol fell short at both concentrations.** A separate trial of 420 women found an early advantage in hip density that was no longer clear at two years. [Compare our predictions with the measurements](research/treatment/missing_reports/README.md)
 
+</details>
+
 ## What did ParticleGAN add?
 
 **ParticleGAN 0.19.1 reproduced all 22 current fits.** For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+<details>
+<summary>Compare the model tests and all earlier rankings</summary>
 
 **The latest release fixed the crash and kept all 20 picks.** With every training family available, 6 passed all three bone lab tests. A simpler rule found 9. [Check the ParticleGAN 0.19.1 replay](research/treatment/current_v17/RIDGE.md)
 
@@ -132,8 +165,13 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
-## Explore the evidence
+</details>
+
+<details>
+<summary>Explore the evidence and earlier studies</summary>
 
 [When do bone scans predict fractures?](research/treatment/fractures/README.md) · [What happened with azacitidine?](research/treatment/growth_panels/README.md)
 
 [All comparisons](RESEARCH.md) · [Treatment studies](research/treatment/README.md) · [Study guide](STUDY_GUIDE.md) · [Clinical evidence](STATUS.md#clinical-evidence-reviewed-separately)
+
+</details>
