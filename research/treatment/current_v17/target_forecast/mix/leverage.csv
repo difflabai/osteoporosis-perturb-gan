@@ -1,0 +1,168 @@
+key,model_error,control_error,family,drug,trials,delta,panel,method,control
+alendronic acid,0.23056556017712926,0.20926985877099916,alendronic acid,alendronic acid,3,0.021295701406130102,target,target,origin
+arzoxifene,0.0099894282553134595,0.028498124194137775,arzoxifene,arzoxifene,1,-0.018508695938824316,target,target,origin
+bazedoxifene,0.16104615034463349,0.17133762351751425,arzoxifene,bazedoxifene,1,-0.010291473172880761,target,target,origin
+denosumab,0.084465678412685596,0.014164692532454781,denosumab,denosumab,1,0.070300985880230815,target,target,origin
+ibandronic acid,0.18896284982880546,0.1593253560865649,alendronic acid,ibandronic acid,2,0.029637493742240562,target,target,origin
+lasofoxifene,0.17176116431164629,0.14966241959158449,arzoxifene,lasofoxifene,1,0.022098744720061791,target,target,origin
+odanacatib,0.058795581670879393,0.23378623734239135,odanacatib,odanacatib,1,-0.17499065567151195,target,target,origin
+raloxifene,0.11587468209573221,0.13183045445678759,arzoxifene,raloxifene,1,-0.015955772361055387,target,target,origin
+risedronic acid,0.12746062541550379,0.094995849845319558,alendronic acid,risedronic acid,1,0.032464775570184234,target,target,origin
+teriparatide,0.0032952998264839106,0.072467110127560685,teriparatide,teriparatide,1,-0.069171810301076775,target,target,origin
+zoledronic acid,0.066920980930697205,0.13676492470324964,alendronic acid,zoledronic acid,1,-0.06984394377255243,target,target,origin
+alendronic acid,0.23056556017712926,0.17412204827864772,alendronic acid,alendronic acid,3,0.056443511898481541,target,target,nearby
+arzoxifene,0.0099894282553134595,0.14593630397683766,arzoxifene,arzoxifene,1,-0.1359468757215242,target,target,nearby
+bazedoxifene,0.16104615034463349,0.022184420946093797,arzoxifene,bazedoxifene,1,0.13886172939853969,target,target,nearby
+denosumab,0.084465678412685596,0.32226960981204889,denosumab,denosumab,1,-0.23780393139936329,target,target,nearby
+ibandronic acid,0.18896284982880546,0.1838463612809107,alendronic acid,ibandronic acid,2,0.0051164885478947597,target,target,nearby
+lasofoxifene,0.17176116431164629,0.28602708701602225,arzoxifene,lasofoxifene,1,-0.11426592270437597,target,target,nearby
+odanacatib,0.058795581670879393,0.047847516503123244,odanacatib,odanacatib,1,0.010948065167756149,target,target,nearby
+raloxifene,0.11587468209573221,0.061154404339798574,arzoxifene,raloxifene,1,0.054720277755933633,target,target,nearby
+risedronic acid,0.12746062541550379,0.15341584868113906,alendronic acid,risedronic acid,1,-0.025955223265635263,target,target,nearby
+teriparatide,0.0032952998264839106,0.40264284179442977,teriparatide,teriparatide,1,-0.39934754196794586,target,target,nearby
+zoledronic acid,0.066920980930697205,0.28134527722892189,alendronic acid,zoledronic acid,1,-0.21442429629822468,target,target,nearby
+alendronic acid,0.23056556017712926,0.23240535549695809,alendronic acid,alendronic acid,3,-0.0018397953198288353,target,target,measured
+arzoxifene,0.0099894282553134595,0.0053519932677896787,arzoxifene,arzoxifene,1,0.0046374349875237808,target,target,measured
+bazedoxifene,0.16104615034463349,0.15846757658001898,arzoxifene,bazedoxifene,1,0.0025785737646145113,target,target,measured
+denosumab,0.084465678412685596,0.084512821086963674,denosumab,denosumab,1,-4.7142674278077834e-05,target,target,measured
+ibandronic acid,0.18896284982880546,0.19242372354232978,alendronic acid,ibandronic acid,2,-0.0034608737135243262,target,target,measured
+lasofoxifene,0.17176116431164629,0.17729810177519817,arzoxifene,lasofoxifene,1,-0.0055369374635518831,target,target,measured
+odanacatib,0.058795581670879393,0.057688826308247454,odanacatib,odanacatib,1,0.0011067553626319393,target,target,measured
+raloxifene,0.11587468209573221,0.11187689331338418,arzoxifene,raloxifene,1,0.0039977887823480218,target,target,measured
+risedronic acid,0.12746062541550379,0.13026534835062759,alendronic acid,risedronic acid,1,-0.0028047229351237934,target,target,measured
+teriparatide,0.0032952998264839106,0.0032539255343129181,teriparatide,teriparatide,1,4.1374292170992533e-05,target,target,measured
+zoledronic acid,0.066920980930697205,0.060886966909720064,alendronic acid,zoledronic acid,1,0.0060340140209771409,target,target,measured
+alendronic acid,0.23056556017712926,0.21270993961243248,alendronic acid,alendronic acid,3,0.017855620564696778,target,target,line_generated
+arzoxifene,0.0099894282553134595,0.014380116079059979,arzoxifene,arzoxifene,1,-0.0043906878237465197,target,target,line_generated
+bazedoxifene,0.16104615034463349,0.16348752417766493,arzoxifene,bazedoxifene,1,-0.0024413738330314461,target,target,line_generated
+denosumab,0.084465678412685596,0.016408430876358349,denosumab,denosumab,1,0.068057247536327248,target,target,line_generated
+ibandronic acid,0.18896284982880546,0.15855554778638403,alendronic acid,ibandronic acid,2,0.030407302042421425,target,target,line_generated
+lasofoxifene,0.17176116431164629,0.16651883445312127,arzoxifene,lasofoxifene,1,0.0052423298585250189,target,target,line_generated
+odanacatib,0.058795581670879393,0.21518675965396483,odanacatib,odanacatib,1,-0.15639117798308544,target,target,line_generated
+raloxifene,0.11587468209573221,0.11965975780585847,arzoxifene,raloxifene,1,-0.0037850757101262622,target,target,line_generated
+risedronic acid,0.12746062541550379,0.10024016889030168,alendronic acid,risedronic acid,1,0.027220456525202108,target,target,line_generated
+teriparatide,0.0032952998264839106,0.070258006232252868,teriparatide,teriparatide,1,-0.066962706405768957,target,target,line_generated
+zoledronic acid,0.066920980930697205,0.12548242180372338,alendronic acid,zoledronic acid,1,-0.058561440873026172,target,target,line_generated
+alendronic acid,0.23056556017712926,0.24483105914889317,alendronic acid,alendronic acid,3,-0.014265498971763907,target,target,clinical
+arzoxifene,0.0099894282553134595,0.11723627372127726,arzoxifene,arzoxifene,1,-0.1072468454659638,target,target,clinical
+bazedoxifene,0.16104615034463349,0.22067909459079443,arzoxifene,bazedoxifene,1,-0.059632944246160946,target,target,clinical
+denosumab,0.084465678412685596,0.075857280975787589,denosumab,denosumab,1,0.0086083974368980076,target,target,clinical
+ibandronic acid,0.18896284982880546,0.2157979492931727,alendronic acid,ibandronic acid,2,-0.02683509946436724,target,target,clinical
+lasofoxifene,0.17176116431164629,0.043712128992370369,arzoxifene,lasofoxifene,1,0.12804903531927592,target,target,clinical
+odanacatib,0.058795581670879393,0.15705722814658096,odanacatib,odanacatib,1,-0.09826164647570157,target,target,clinical
+raloxifene,0.11587468209573221,0.20832885922156308,arzoxifene,raloxifene,1,-0.092454177125830872,target,target,clinical
+risedronic acid,0.12746062541550379,0.14920802944238881,alendronic acid,risedronic acid,1,-0.02174740402688502,target,target,clinical
+teriparatide,0.0032952998264839106,0.16097469529641217,teriparatide,teriparatide,1,-0.15767939546992826,target,target,clinical
+zoledronic acid,0.066920980930697205,0.020134134652673996,alendronic acid,zoledronic acid,1,0.046786846278023209,target,target,clinical
+alendronic acid,0.21816626351549015,0.21270993961243248,alendronic acid,alendronic acid,3,0.0054563239030576693,target,limited,observed_limited
+arzoxifene,0.013427332710890139,0.014380116079059979,arzoxifene,arzoxifene,1,-0.00095278336816984055,target,limited,observed_limited
+bazedoxifene,0.16295774377036371,0.16348752417766493,arzoxifene,bazedoxifene,1,-0.000529780407301228,target,limited,observed_limited
+denosumab,0.10687165733862658,0.13022280345766002,denosumab,denosumab,1,-0.023351146119033439,target,limited,observed_limited
+ibandronic acid,0.16563829876600195,0.15855554778638403,alendronic acid,ibandronic acid,2,0.0070827509796179133,target,limited,observed_limited
+lasofoxifene,0.16765642494011707,0.16651883445312127,arzoxifene,lasofoxifene,1,0.0011375904869957987,target,limited,observed_limited
+odanacatib,0.2368111674036586,0.23298754964866464,odanacatib,odanacatib,1,0.0038236177549939576,target,limited,observed_limited
+raloxifene,0.11883839283329845,0.11965975780585847,arzoxifene,raloxifene,1,-0.00082136497256002361,target,limited,observed_limited
+risedronic acid,0.10855820113412401,0.10024016889030168,alendronic acid,risedronic acid,1,0.0083180322438223264,target,limited,observed_limited
+teriparatide,0.17356303183729893,0.19691417795633237,teriparatide,teriparatide,1,-0.023351146119033439,target,limited,observed_limited
+zoledronic acid,0.10758720564614288,0.12548242180372338,alendronic acid,zoledronic acid,1,-0.017895216157580496,target,limited,observed_limited
+alendronic acid,0.1894560390211654,0.19565568735198491,alendronic acid,alendronic acid,3,-0.0061996483308195127,union,both_mixed,both_original
+arzoxifene,0.05008448934739268,0.048365537119604285,arzoxifene,arzoxifene,1,0.0017189522277883951,union,both_mixed,both_original
+bazedoxifene,0.18322763169706607,0.18227183498420091,arzoxifene,bazedoxifene,1,0.00095579671286516454,union,both_mixed,both_original
+denosumab,0.044082057646749995,0.084465678412685596,denosumab,denosumab,1,-0.040383620765935602,union,both_mixed,both_original
+ibandronic acid,0.1687536013681793,0.18041587689958105,alendronic acid,ibandronic acid,2,-0.011662275531401756,union,both_mixed,both_original
+lasofoxifene,0.13613265369645849,0.13818502338222299,arzoxifene,lasofoxifene,1,-0.0020523696857644991,union,both_mixed,both_original
+odanacatib,0.17273871188805257,0.098718456698362989,odanacatib,odanacatib,1,0.074020255189689577,union,both_mixed,both_original
+raloxifene,0.13889032158184045,0.1374084662130573,arzoxifene,raloxifene,1,0.0014818553687831471,union,both_mixed,both_original
+risedronic acid,0.073991200682526792,0.083442412823216683,alendronic acid,risedronic acid,1,-0.0094512121406898908,union,both_mixed,both_original
+teriparatide,0.043027240637335984,0.0032952998264839106,teriparatide,teriparatide,1,0.039731940810852073,union,both_mixed,both_original
+zoledronic acid,0.18234644037546621,0.16201332801774337,alendronic acid,zoledronic acid,1,0.020333112357722838,union,both_mixed,both_original
+alendronic acid,0.1894560390211654,0.18672787706963656,alendronic acid,alendronic acid,3,0.0027281619515288347,union,both_mixed,both_real
+arzoxifene,0.05008448934739268,0.0505608810314776,arzoxifene,arzoxifene,1,-0.00047639168408492027,union,both_mixed,both_real
+bazedoxifene,0.18322763169706607,0.18349252190071669,arzoxifene,bazedoxifene,1,-0.000264890203650614,union,both_mixed,both_real
+denosumab,0.044082057646749995,0.016408430876358349,denosumab,denosumab,1,0.027673626770391646,union,both_mixed,both_real
+ibandronic acid,0.1687536013681793,0.16362160441040824,alendronic acid,ibandronic acid,2,0.0051319969577710567,union,both_mixed,both_real
+lasofoxifene,0.13613265369645849,0.13556385845296054,arzoxifene,lasofoxifene,1,0.00056879524349795485,union,both_mixed,both_real
+odanacatib,0.17273871188805257,0.23570962736078527,odanacatib,odanacatib,1,-0.062970915472732703,union,both_mixed,both_real
+raloxifene,0.13889032158184045,0.1393010040681204,arzoxifene,raloxifene,1,-0.00041068248627995629,union,both_mixed,both_real
+risedronic acid,0.073991200682526792,0.069832184560615629,alendronic acid,risedronic acid,1,0.0041590161219111632,union,both_mixed,both_real
+teriparatide,0.043027240637335984,0.070258006232252868,teriparatide,teriparatide,1,-0.027230765594916884,union,both_mixed,both_real
+zoledronic acid,0.18234644037546621,0.19129404845425657,alendronic acid,zoledronic acid,1,-0.0089476080787903589,union,both_mixed,both_real
+alendronic acid,0.1894560390211654,0.1894560390211654,alendronic acid,alendronic acid,3,0,union,both_limited,both_mixed
+arzoxifene,0.05008448934739268,0.05008448934739268,arzoxifene,arzoxifene,1,0,union,both_limited,both_mixed
+bazedoxifene,0.18322763169706607,0.18322763169706607,arzoxifene,bazedoxifene,1,0,union,both_limited,both_mixed
+denosumab,0.10687165733862658,0.044082057646749995,denosumab,denosumab,1,0.062789599691876585,union,both_limited,both_mixed
+ibandronic acid,0.1687536013681793,0.1687536013681793,alendronic acid,ibandronic acid,2,0,union,both_limited,both_mixed
+lasofoxifene,0.13613265369645849,0.13613265369645849,arzoxifene,lasofoxifene,1,0,union,both_limited,both_mixed
+odanacatib,0.24652183123563187,0.17273871188805257,odanacatib,odanacatib,1,0.073783119347579307,union,both_limited,both_mixed
+raloxifene,0.13889032158184045,0.13889032158184045,arzoxifene,raloxifene,1,0,union,both_limited,both_mixed
+risedronic acid,0.073991200682526792,0.073991200682526792,alendronic acid,risedronic acid,1,0,union,both_limited,both_mixed
+teriparatide,0.17356303183729893,0.043027240637335984,teriparatide,teriparatide,1,0.13053579119996295,union,both_limited,both_mixed
+zoledronic acid,0.18234644037546621,0.18234644037546621,alendronic acid,zoledronic acid,1,0,union,both_limited,both_mixed
+alendronic acid,0.1894560390211654,0.17412204827864772,alendronic acid,alendronic acid,3,0.015333990742517678,union,both_limited,nearby
+arzoxifene,0.05008448934739268,0.14593630397683766,arzoxifene,arzoxifene,1,-0.095851814629444976,union,both_limited,nearby
+bazedoxifene,0.18322763169706607,0.022184420946093797,arzoxifene,bazedoxifene,1,0.16104321075097228,union,both_limited,nearby
+denosumab,0.10687165733862658,0.32226960981204889,denosumab,denosumab,1,-0.2153979524734223,union,both_limited,nearby
+ibandronic acid,0.1687536013681793,0.1838463612809107,alendronic acid,ibandronic acid,2,-0.015092759912731402,union,both_limited,nearby
+lasofoxifene,0.13613265369645849,0.28602708701602225,arzoxifene,lasofoxifene,1,-0.14989443331956376,union,both_limited,nearby
+odanacatib,0.24652183123563187,0.047847516503123244,odanacatib,odanacatib,1,0.19867431473250863,union,both_limited,nearby
+raloxifene,0.13889032158184045,0.061154404339798574,arzoxifene,raloxifene,1,0.077735917242041874,union,both_limited,nearby
+risedronic acid,0.073991200682526792,0.15341584868113906,alendronic acid,risedronic acid,1,-0.079424647998612263,union,both_limited,nearby
+teriparatide,0.17356303183729893,0.40264284179442977,teriparatide,teriparatide,1,-0.22907980995713084,union,both_limited,nearby
+zoledronic acid,0.18234644037546621,0.28134527722892189,alendronic acid,zoledronic acid,1,-0.098998836853455674,union,both_limited,nearby
+alendronic acid,0.1894560390211654,0.20926985877099916,alendronic acid,alendronic acid,3,-0.019813819749833761,union,both_limited,origin_limited
+arzoxifene,0.05008448934739268,0.028498124194137775,arzoxifene,arzoxifene,1,0.021586365153254905,union,both_limited,origin_limited
+bazedoxifene,0.18322763169706607,0.17133762351751425,arzoxifene,bazedoxifene,1,0.011890008179551825,union,both_limited,origin_limited
+denosumab,0.10687165733862658,0.13206511398406162,denosumab,denosumab,1,-0.025193456645435042,union,both_limited,origin_limited
+ibandronic acid,0.1687536013681793,0.1593253560865649,alendronic acid,ibandronic acid,2,0.0094282452816144002,union,both_limited,origin_limited
+lasofoxifene,0.13613265369645849,0.14966241959158449,arzoxifene,lasofoxifene,1,-0.013529765895126,union,both_limited,origin_limited
+odanacatib,0.24652183123563187,0.23378623734239135,odanacatib,odanacatib,1,0.012735593893240527,union,both_limited,origin_limited
+raloxifene,0.13889032158184045,0.13183045445678759,arzoxifene,raloxifene,1,0.0070598671250528544,union,both_limited,origin_limited
+risedronic acid,0.073991200682526792,0.094995849845319558,alendronic acid,risedronic acid,1,-0.021004649162792766,union,both_limited,origin_limited
+teriparatide,0.17356303183729893,0.19875648848273397,teriparatide,teriparatide,1,-0.025193456645435042,union,both_limited,origin_limited
+zoledronic acid,0.18234644037546621,0.13676492470324964,alendronic acid,zoledronic acid,1,0.045581515672216577,union,both_limited,origin_limited
+alendronic acid,0.1894560390211654,0.18672787706963656,alendronic acid,alendronic acid,3,0.0027281619515288347,union,both_limited,both_observed_limited
+arzoxifene,0.05008448934739268,0.0505608810314776,arzoxifene,arzoxifene,1,-0.00047639168408492027,union,both_limited,both_observed_limited
+bazedoxifene,0.18322763169706607,0.18349252190071669,arzoxifene,bazedoxifene,1,-0.000264890203650614,union,both_limited,both_observed_limited
+denosumab,0.10687165733862658,0.13022280345766002,denosumab,denosumab,1,-0.023351146119033439,union,both_limited,both_observed_limited
+ibandronic acid,0.1687536013681793,0.16362160441040824,alendronic acid,ibandronic acid,2,0.0051319969577710567,union,both_limited,both_observed_limited
+lasofoxifene,0.13613265369645849,0.13556385845296054,arzoxifene,lasofoxifene,1,0.00056879524349795485,union,both_limited,both_observed_limited
+odanacatib,0.24652183123563187,0.24461002235813512,odanacatib,odanacatib,1,0.0019118088774967568,union,both_limited,both_observed_limited
+raloxifene,0.13889032158184045,0.1393010040681204,arzoxifene,raloxifene,1,-0.00041068248627995629,union,both_limited,both_observed_limited
+risedronic acid,0.073991200682526792,0.069832184560615629,alendronic acid,risedronic acid,1,0.0041590161219111632,union,both_limited,both_observed_limited
+teriparatide,0.17356303183729893,0.19691417795633237,teriparatide,teriparatide,1,-0.023351146119033439,union,both_limited,both_observed_limited
+zoledronic acid,0.18234644037546621,0.19129404845425657,alendronic acid,zoledronic acid,1,-0.0089476080787903589,union,both_limited,both_observed_limited
+alendronic acid,0.1894560390211654,0.21816626351549015,alendronic acid,alendronic acid,3,-0.028710224494324754,union,both_limited,limited
+arzoxifene,0.05008448934739268,0.013427332710890139,arzoxifene,arzoxifene,1,0.036657156636502541,union,both_limited,limited
+bazedoxifene,0.18322763169706607,0.16295774377036371,arzoxifene,bazedoxifene,1,0.020269887926702368,union,both_limited,limited
+denosumab,0.10687165733862658,0.10687165733862658,denosumab,denosumab,1,0,union,both_limited,limited
+ibandronic acid,0.1687536013681793,0.16563829876600195,alendronic acid,ibandronic acid,2,0.00311530260217735,union,both_limited,limited
+lasofoxifene,0.13613265369645849,0.16765642494011707,arzoxifene,lasofoxifene,1,-0.031523771243658572,union,both_limited,limited
+odanacatib,0.24652183123563187,0.2368111674036586,odanacatib,odanacatib,1,0.0097106638319732763,union,both_limited,limited
+raloxifene,0.13889032158184045,0.11883839283329845,arzoxifene,raloxifene,1,0.020051928748542003,union,both_limited,limited
+risedronic acid,0.073991200682526792,0.10855820113412401,alendronic acid,risedronic acid,1,-0.034567000451597218,union,both_limited,limited
+teriparatide,0.17356303183729893,0.17356303183729893,teriparatide,teriparatide,1,0,union,both_limited,limited
+zoledronic acid,0.18234644037546621,0.10758720564614288,alendronic acid,zoledronic acid,1,0.074759234729323332,union,both_limited,limited
+denosumab,0.084465678412685596,0.014164692532454781,denosumab,denosumab,1,0.070300985880230815,added,target,origin
+teriparatide,0.0032952998264839106,0.072467110127560685,teriparatide,teriparatide,1,-0.069171810301076775,added,target,origin
+denosumab,0.044082057646749995,0.016408430876358349,denosumab,denosumab,1,0.027673626770391646,added,mixed,line_generated
+teriparatide,0.043027240637335984,0.070258006232252868,teriparatide,teriparatide,1,-0.027230765594916884,added,mixed,line_generated
+denosumab,0.10687165733862658,0.13022280345766002,denosumab,denosumab,1,-0.023351146119033439,added,limited,observed_limited
+teriparatide,0.17356303183729893,0.19691417795633237,teriparatide,teriparatide,1,-0.023351146119033439,added,limited,observed_limited
+alendronic acid,0.23056556017712926,0.21832472208392747,alendronic acid,alendronic acid,3,0.012240838093201784,shared,target,structure_line
+arzoxifene,0.0099894282553134595,0.086741645983895166,arzoxifene,arzoxifene,1,-0.076752217728581706,shared,target,structure_line
+bazedoxifene,0.16104615034463349,0.20349751962376841,arzoxifene,bazedoxifene,1,-0.042451369279134926,shared,target,structure_line
+ibandronic acid,0.18896284982880546,0.17186890397035665,alendronic acid,ibandronic acid,2,0.017093945858448811,shared,target,structure_line
+lasofoxifene,0.17176116431164629,0.10460888245279992,arzoxifene,lasofoxifene,1,0.067152281858846363,shared,target,structure_line
+odanacatib,0.058795581670879393,0.25623249506760559,odanacatib,odanacatib,1,-0.1974369133967262,shared,target,structure_line
+raloxifene,0.11587468209573221,0.1589422503303824,arzoxifene,raloxifene,1,-0.043067568234650189,shared,target,structure_line
+risedronic acid,0.12746062541550379,0.039424200230929574,alendronic acid,risedronic acid,1,0.088036425184574219,shared,target,structure_line
+zoledronic acid,0.066920980930697205,0.25710567510478977,alendronic acid,zoledronic acid,1,-0.19018469417409256,shared,target,structure_line
+alendronic acid,0.21832472208392747,0.18238542103992736,alendronic acid,alendronic acid,3,0.035939301044000116,shared,structure_line,structure_origin
+arzoxifene,0.086741645983895166,0.052369573235181821,arzoxifene,arzoxifene,1,0.034372072748713345,shared,structure_line,structure_origin
+bazedoxifene,0.20349751962376841,0.18461097233774992,arzoxifene,bazedoxifene,1,0.01888654728601849,shared,structure_line,structure_origin
+ibandronic acid,0.17186890397035665,0.16534145404037121,alendronic acid,ibandronic acid,2,0.0065274499299854405,shared,structure_line,structure_origin
+lasofoxifene,0.10460888245279992,0.12116073258999299,arzoxifene,lasofoxifene,1,-0.016551850137193069,shared,structure_line,structure_origin
+odanacatib,0.25623249506760559,0.23378623734239135,odanacatib,odanacatib,1,0.022446257725214247,shared,structure_line,structure_origin
+raloxifene,0.1589422503303824,0.15240928983699803,arzoxifene,raloxifene,1,0.0065329604933843655,shared,structure_line,structure_origin
+risedronic acid,0.039424200230929574,0.054011182535014246,alendronic acid,risedronic acid,1,-0.014586982304084672,shared,structure_line,structure_origin
+zoledronic acid,0.25710567510478977,0.22493836033872305,alendronic acid,zoledronic acid,1,0.032167314766066712,shared,structure_line,structure_origin
