@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import formulation_chart
 from treatment.current_v17 import blood_pressure_mobility_chart
 from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, formation_chart, second_gene_chart
 
@@ -480,7 +481,12 @@ def feature(name, body, path, chart, title, models):
         summary_text, question, alt, rest = models.split("\n\n", 3)
         before = render("\n\n".join([summary_text, question]))
         order = chart_html(alt, "order.svg", rank_figure.chart())
-        extra = f'<div id="what-did-the-models-add">{before}{order}{render(rest)}</div>'
+        replay = (
+            '<p id="recipe-check"><strong>Zoledronic acid in the cell screen.</strong> '
+            'The same ParticleGAN settings we used for Alzheimer’s moved zoledronic acid from third to fourth. The two biggest trials would have kept it. One of those trials also highlights a stroke concern with a different drug. '
+            f'<a href="{URL}/blob/main/research/treatment/current_v17/FORMULATION_CHECK.md">See all five rankings</a></p>'
+        )
+        extra = f'<div id="what-did-the-models-add">{before}{order}{replay}{render(rest)}</div>'
     return f"""
 <section id="{anchor}">
   <h2>{headline}</h2>
@@ -609,6 +615,7 @@ def build():
         ROOT / "docs/completion.svg": completion_chart.render(),
         ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
         ROOT / "docs/mobility.svg": blood_pressure_mobility_chart.render(),
+        ROOT / "docs/formulation-check.svg": formulation_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),

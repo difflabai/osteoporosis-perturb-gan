@@ -37,6 +37,10 @@ We recovered zoledronic acid by counting how many fractures a treatment prevente
 
 ![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](../../docs/blood-pressure.svg)
 
+## Did the cell scores alone pick zoledronic acid?
+
+The same ParticleGAN settings we used for Alzheimer’s moved zoledronic acid from third to fourth. The two biggest trials would have kept it. One of those trials also highlights a stroke concern with a different drug. [See all five rankings](current_v17/FORMULATION_CHECK.md)
+
 ## What happened in the two head-to-head trials?
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
