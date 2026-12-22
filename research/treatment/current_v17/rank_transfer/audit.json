@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "RANK_TRANSFER_EVIDENCE.md": "d4d5491ce996d2d9cc8cf099f47d69ca39a2c8e0719bf48b845133eeafc1711e",
+    "completion/review_queue.csv": "3e18695c5ead98215a9e126aadfd981c9131eb79a18eaaed341deb80830db9ee",
+    "completion_data.py": "a5ccf7401722aa96b957a9f0bcff2ceb7ede5e1eedacf9ab448e5153cea4964c",
+    "everyday/results.csv": "605b6aa6179a6d33b743a8f51dd38f7050403efdde0a9cb4225e078ffbffd0ca",
+    "full_decoder/graded.csv.gz": "ec14a84eff806d987f8ea5864f82eb73e9fde86906735bc91252b59366382857",
+    "rank_transfer/additional_sources.csv": "7ca9fef9821ec342b5ec75e224eb95d96d44be0cdce6016907df8f4dd7f24917",
+    "rank_transfer/frozen.json": "4eeb00861efabeb8d60efc7118ff38da327a7d7203ec5241e96ac3611afbc8d0",
+    "rank_transfer_eval.py": "cfe0296c4249dbbc7819fb8f49e3e8ba0f49a21893a9c3cbf429a0a2076b6742",
+    "recovery/pairs.csv": "769994d8d60b8cf856e35aeeb65fb91d23412f621fc12be64824af8b568f8c6c",
+    "recovery/trials.csv": "bd642b5d231a98377122744ce0cf8f2b592e408dbbc9bdb88bb2c5beefae350d"
+  },
+  "outputs": {
+    "decision": "1baadf1152a6284b717ff03ffbebad4213717267408990fc7dc6e0cfa9509b92",
+    "differences": "3ccbfc21de53448d5482bd2555348fb5175319685ccf4110870c2f2d343dbfe1",
+    "parents": "163501d03115aa6be242fc864eb7dc358b636a0bbaf71728a5b0ea899a6eb7c4",
+    "review": "06690cf6c4c4f1c177e6e4216f681965bc5828e70ba7e9f4f3c5a5d5487caed0",
+    "scores": "a995097d3815821769f6bd002fb332bb4dccbc89b6386a7842f7277ba7a0ca9b",
+    "trials": "6ba17c7989e1d6f7dbdb6fd4ab36c8a5a7393d604869b4ce231d1d8b340261f5"
+  },
+  "panel": "osteo"
+}
