@@ -1,0 +1,17 @@
+rule,first,second,primary,pick,point,supported,vs_point,vs_supported
+users,amlodipine,chlorthalidone,False,amlodipine,unknown,unknown,unavailable,unavailable
+users,amlodipine,hydrochlorothiazide,False,amlodipine,amlodipine,unknown,agrees,unavailable
+users,amlodipine,lisinopril,False,lisinopril,amlodipine,unknown,opposes,unavailable
+users,amlodipine,losartan,False,amlodipine,losartan,unknown,opposes,unavailable
+users,amlodipine,valsartan,False,amlodipine,unknown,unknown,unavailable,unavailable
+users,chlorthalidone,hydrochlorothiazide,False,hydrochlorothiazide,unknown,unknown,unavailable,unavailable
+users,chlorthalidone,lisinopril,True,lisinopril,unknown,unknown,unavailable,unavailable
+users,chlorthalidone,losartan,False,losartan,unknown,unknown,unavailable,unavailable
+users,chlorthalidone,valsartan,False,valsartan,unknown,unknown,unavailable,unavailable
+users,hydrochlorothiazide,lisinopril,False,lisinopril,lisinopril,unknown,agrees,unavailable
+users,hydrochlorothiazide,losartan,False,losartan,losartan,unknown,agrees,unavailable
+users,hydrochlorothiazide,valsartan,False,hydrochlorothiazide,unknown,unknown,unavailable,unavailable
+users,lisinopril,losartan,False,lisinopril,losartan,unknown,opposes,unavailable
+users,lisinopril,valsartan,False,lisinopril,unknown,unknown,unavailable,unavailable
+users,losartan,valsartan,False,losartan,unknown,unknown,unavailable,unavailable
+prior,chlorthalidone,lisinopril,True,chlorthalidone,unknown,unknown,unavailable,unavailable

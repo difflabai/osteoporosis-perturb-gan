@@ -8,6 +8,35 @@
 
 ![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](../../docs/same-question.svg)
 
+<!-- treatment guide -->
+
+## We found no new use for a medicine.
+
+### What we’d check next
+
+For people with diabetes at high risk of fracture, we’d compare **linagliptin** with **glimepiride**. We found fewer serious reports of low blood sugar with linagliptin. We couldn’t confirm fewer falls or broken hips. [Compare the diabetes drugs](current_v17/METABOLIC.md)
+
+### What could change the decision?
+
+**Teriparatide** prevented more spine fractures than risedronate in one trial and alendronate in another. More people left after adverse events on teriparatide, though chance could explain those differences. [Compare the two trials](current_v17/COMPARATORS.md)
+
+### Did the model help?
+
+We recovered zoledronic acid by counting how many fractures a treatment prevented. For 6 of 9 medicines, hip density alone predicted benefit more closely than our combined **ParticleGAN and Google CellGemma** model. [See where the model missed](current_v17/MOLECULE_FORECAST.md)
+
+<!-- end treatment guide -->
+
+[Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](../../STUDY_GUIDE.md)
+
+<details>
+<summary>What did the other fracture trials find?</summary>
+
+## Did a blood pressure medicine help prevent fractures?
+
+**We couldn’t confirm fewer fractures.** Comparing people on the same other blood pressure medicines gave us nine usable comparisons, up from six. We saw higher hip density with hydrochlorothiazide and with valsartan than with amlodipine. Our model had picked amlodipine both times. People taking valsartan also reported less new trouble with stairs. We couldn’t confirm a difference in walking. [See the scans, fractures and mobility results](current_v17/BLOOD_PRESSURE.md)
+
+![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](../../docs/blood-pressure.svg)
+
 ## What happened in the two head-to-head trials?
 
 **We missed the better drug in both fracture trials.** Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug.
@@ -36,7 +65,7 @@
 
 ## Did hip density predict fewer spine fractures?
 
-**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use.
+**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use. **Could the cell model help?** We tested nine medicines by leaving out each drug class in turn. Combining ParticleGAN and CellGemma underestimated the benefit of zoledronic acid. [Hip density alone was more accurate](current_v17/MOLECULE_FORECAST.md).
 
 ![By year three, 3.86% on placebo had a new spine fracture. With denosumab, ParticleGAN predicted 1.62%, similar trials predicted 1.59% and X-rays showed 1.47%.](../../docs/outside.svg)
 
@@ -62,9 +91,14 @@ Only sometimes. In 30 women, a score using six genes picked up the expected diff
 
 [Open the report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up 329 medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 
+</details>
+
 ## Did the lab screen find a lead?
 
 **No reliable lab lead. The growth tests disagreed.** Of **329 medicines**, 160 fell short and 168 lacked enough data. **Azacitidine** looked promising in one test, but cells grew poorly in two others. We’d set it aside.
+
+<details>
+<summary>How we checked the lab results</summary>
 
 ![Osteoporosis. Of 329 medicines, 1 depends on the study, 160 fell short and 168 had too little data.](../../docs/decision.svg)
 
@@ -83,9 +117,14 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
+</details>
+
 ## What did ParticleGAN add?
 
 **ParticleGAN 0.19.1 reproduced all 22 current fits.** For donors left out of training, the default model had 7.1% more error than a simple average when predicting the difference between bone cell groups. [What we fixed](current_v17/LABELS.md) · [See the errors and repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+<details>
+<summary>Compare the model tests and all earlier rankings</summary>
 
 **The latest release fixed the crash and kept all 20 picks.** With every training family available, 6 passed all three bone lab tests. A simpler rule found 9. [Check the ParticleGAN 0.19.1 replay](current_v17/RIDGE.md)
 
@@ -130,7 +169,10 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
-## Check the evidence
+</details>
+
+<details>
+<summary>Check the evidence and earlier studies</summary>
 
 [When do bone scans predict fractures?](fractures/README.md) · [What happened with azacitidine?](growth_panels/README.md)
 
@@ -139,3 +181,5 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 [Drug levels](levels/README.md) · [Growth tests](growth_transfer/README.md) · [Patient comparisons](trial_effects/TRIALS.md) · [Comparing models](transfer/README.md)
 
 [How to run the studies](../../STUDY_GUIDE.md) · [All comparisons](../../RESEARCH.md) · [Earlier pull requests](previous.csv)
+
+</details>

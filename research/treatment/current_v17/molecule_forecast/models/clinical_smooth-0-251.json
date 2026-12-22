@@ -1,0 +1,54 @@
+{
+  "arm": "clinical_smooth",
+  "center": null,
+  "drugs": 5,
+  "fold": 0,
+  "held": "osteo",
+  "matrix": "e7d6a5402a4ca1dcfda1cceb383a3fc05e50a9681d1d78c8114b922dc4d3c599",
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "8eb4f70aec6f62373f532b32ecf411c672c71a55af4543aecf58457c71d5b8d5",
+      "params": "593a795474d224b920db46d64fe66a1f90b22dbd274cc3352b792aed50bc3799",
+      "step": 750
+    },
+    {
+      "draws": "503382d669d141c7e54eda33b0f61000c3d348ba510d594408669d11b7faafcc",
+      "params": "06c32d165b3c8a324eccbbc33a72e62b065124d000f348cc66d2aac4c47cb691",
+      "step": 1500
+    },
+    {
+      "draws": "a6972fc0c2e4f0d8709155d7eb1b8d6859ea6d31df97605b7997e3d8e5c1dc23",
+      "params": "afb125e35d66a3a3a7a62810db41d99d0efef0781e3d0f62de8ceaf8a6afe780",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    2.8111563457054465,
+    0.5653371932730635
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BZA",
+    "GENERATIONS",
+    "LOFT",
+    "MORE",
+    "PEARL"
+  ],
+  "weights": "aec75911cfd21467e2b1c9f8bb3fc0dc65c630ff5f47af89c9410c1e04ad6804"
+}

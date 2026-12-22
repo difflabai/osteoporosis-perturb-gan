@@ -1,0 +1,57 @@
+{
+  "arm": "clinical_smooth",
+  "center": null,
+  "drugs": 5,
+  "fold": 1,
+  "held": "osteo",
+  "matrix": "5cb94554c19cba500eede30e06a3807c420868434a22b5ffbd13a6d291a90e4d",
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "44334b3a4e824471c84d339f816dfef8ebdc151ac9c723ed7c6bd2efa3ccff86",
+      "params": "6293163051b0de3c47719e2ef50b8c3b2edb608c8210790f9db8afe1f8ea65c0",
+      "step": 750
+    },
+    {
+      "draws": "e9555cbffe79348ad1677410d817dabeaf884e85777f85bce985c878b4121e61",
+      "params": "7148292dbae7ebd088d5692c7b02ccaa16f4028df1c123a85b9d74ca4caede12",
+      "step": 1500
+    },
+    {
+      "draws": "7687e204df9d1491e10ab1a07fcfa4330f1ec40c07aae648fe487bd1704a873a",
+      "params": "cd78e0e95f0792c3c7a73f9d78894d2acc238f4680a62e98df736de71ac06800",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    3.5994694053429597,
+    0.7627988149823135
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "f0b8f4f478a2e5b5b5d9409388148a87b2122967f6a3dbac692ac8358109b812",
+    "sources.json": "e4f5a481c6ab881fbfd00770f6b13cbd5e6df7824bf8b26a70dc4d863b5a2092"
+  },
+  "status": "ok",
+  "train": [
+    "BONE",
+    "FIT-CF",
+    "FIT-VF",
+    "HORIZON-PFT",
+    "IBAN-IV",
+    "LOFT",
+    "MEN",
+    "VERT-NA"
+  ],
+  "weights": "e591a01dd14c90010739ddc75284506e53cd8934bcd827908887d29dde322fb5"
+}

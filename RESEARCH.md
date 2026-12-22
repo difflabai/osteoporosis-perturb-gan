@@ -10,6 +10,12 @@
 
 ![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
 
+### Did a blood pressure medicine help prevent fractures?
+
+**We couldn’t confirm fewer fractures.** Comparing people on the same other blood pressure medicines gave us nine usable comparisons, up from six. We saw higher hip density with hydrochlorothiazide and with valsartan than with amlodipine. Our model had picked amlodipine both times. People taking valsartan also reported less new trouble with stairs. We couldn’t confirm a difference in walking. [See the scans, fractures and mobility results](research/treatment/current_v17/BLOOD_PRESSURE.md)
+
+![We could compare nine pairs for fractures and ten for hip density. Two density differences passed the checks. No fracture comparison did.](docs/blood-pressure.svg)
+
 ### We missed the better drug in both fracture trials.
 
 Our model picked **risedronate** in one trial and **alendronate** in another. In both, fewer people on **teriparatide** had a new spine fracture on scans. We found no new use for a drug. [A separate trial of two blood pressure drugs](research/treatment/current_v17/PRESSURE.md) recorded too few hip fractures to tell which was better.
@@ -38,7 +44,7 @@ Our model picked **risedronate** in one trial and **alendronate** in another. In
 
 ### Did hip density predict fewer spine fractures?
 
-**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](research/treatment/current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use.
+**Yes, in one more trial.** We kept denosumab out of training. Given the hip result and the placebo fracture rate, ParticleGAN predicted **1.62%** with denosumab. Similar trials suggested **1.59%**. [X-rays showed 1.47%](research/treatment/current_v17/OUTSIDE.md) in men on hormone therapy for prostate cancer. Both estimates came close. This is an established use. **Could the cell model help?** We tested nine medicines by leaving out each drug class in turn. Combining ParticleGAN and CellGemma underestimated the benefit of zoledronic acid. [Hip density alone was more accurate](research/treatment/current_v17/MOLECULE_FORECAST.md).
 
 ![By year three, 3.86% on placebo had a new spine fracture. With denosumab, ParticleGAN predicted 1.62%, similar trials predicted 1.59% and X-rays showed 1.47%.](docs/outside.svg)
 

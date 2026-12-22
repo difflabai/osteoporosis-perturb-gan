@@ -1,0 +1,30 @@
+{
+  "decision": {
+    "assessment": "unavailable",
+    "beats_prior_and_tissues": false,
+    "choice": "lisinopril",
+    "independent_confirmation": "required",
+    "larger_group": "lisinopril",
+    "point_only": "unavailable",
+    "primary": [
+      "chlorthalidone",
+      "lisinopril"
+    ],
+    "primary_prior": "chlorthalidone",
+    "stable": false,
+    "survey_comparable": 6,
+    "survey_stable": 7,
+    "survey_supported": 0
+  },
+  "disease": "osteo",
+  "files": {
+    "blood_pressure/accuracy.csv": "084e63e9bc76cda47667564477aed8d8c119f79f6db5c6c175d8be22b807aa80",
+    "blood_pressure/changes.csv": "dad50fc2f9537fecb97fddf8fdbb3643734c06b75a3396460a65c79ed92c310f",
+    "blood_pressure/compared.csv": "342f55a1c7e163eb162d808cab8521417db85f0148888dab7a4da26f3e02f1ed",
+    "blood_pressure/controls.csv": "cc1650606a396efea7f0e0a5a5eebd2a28f33b54f97c66c55e358f304538a22c",
+    "blood_pressure/rank.json": "d4593c835ae2e49f3d19812c2758d0bad977d51bda4bd38a2b079ffc3c091243",
+    "blood_pressure/selections.csv": "58726520f852de77d105c775a9797cde7a0857b0f1d24bbe246745de32dcfa57",
+    "blood_pressure/survey.json": "eaf0b5004b9773ae2d70ce747a2c7189e2a1a49225fd3c0313b22128975d29f3",
+    "blood_pressure_eval.py": "4bf255356be96f4a875439d99d235a1ea4aa60d4a9a7f83941596a89fa3f5e14"
+  }
+}

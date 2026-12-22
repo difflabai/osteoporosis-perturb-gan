@@ -1,0 +1,106 @@
+kind,first,second,check,first_start,first_n,second_start,second_n,decision,df,first_clusters,second_clusters,first_effective,second_effective,before,after,worst,first_events,second_events,unadjusted,first_pct,second_pct,difference,low,high,se,p,across_all,available_only
+common,amlodipine,chlorthalidone,early,494,441,<10,<10,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,late,676,617,27,24,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,sustained,947,862,27,26,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,limb,1170,1058,34,31,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,women,675,610,21,20,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,women_bone,35,35,<10,<10,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,chlorthalidone,stairs,819,799,25,24,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,early,494,441,255,240,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,late,676,617,255,246,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,sustained,947,862,432,413,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,limb,1170,1058,510,486,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,women,675,610,327,313,comparable,195,368,231,301.67723614650072,178.9718315871423,0.29883718811821314,0.0030858614099102,years_on_unknown,20,10,-0.1100786414508183,4.1164764305834511,4.7116342104249647,-0.59515777984151352,-4.23909451679752,3.048778957114493,1.84764691798356,0.74770941085297715,1,1.0
+common,amlodipine,hydrochlorothiazide,women_bone,35,35,15,13,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,hydrochlorothiazide,stairs,819,799,402,398,comparable,237,429,259,381.18231644038565,252.16230273296907,0.29102555050441242,0.0024310329515114999,RACEWX_3,111,39,3.7366680692390104,11.926845873134768,9.7994377404406379,2.1274081326941303,-1.9780223326776225,6.2328385980658831,2.0839494562976535,0.3083645390886714,1,1.0
+common,amlodipine,lisinopril,early,494,441,890,809,comparable,151,224,290,257.37325560085736,452.12847125115553,0.35830231876150742,0.0031864697678062001,age,12,19,-0.383271728069567,2.09372390805538,2.7553117152617217,-0.66158780720634214,-2.7914216731046197,1.468246058691935,1.0779608391489601,0.54031055212598178,1,1.0
+common,amlodipine,lisinopril,late,676,617,1051,987,comparable,241,307,390,368.75158506935901,593.91685767624483,0.34144333507008839,0.0012101192973502,years_on,16,23,0.66750780710776514,2.7265040301925789,2.2931777966273148,0.43332623356526412,-1.3167076833629303,2.1833601504934586,0.88840693332768983,0.62616576588986894,1,1.0
+common,amlodipine,lisinopril,sustained,947,862,1647,1527,comparable,345,451,550,501.1542536179943,890.34324183117576,0.30362330545114613,0.00087860222062319997,age,24,37,0.3286746909277154,2.4653734877713167,2.4522608102814885,0.0131126774898282,-1.390336428854025,1.4165617838336817,0.71354662618335329,0.98534891242636835,1,1.0
+common,amlodipine,lisinopril,limb,1170,1058,1941,1796,comparable,359,487,570,617.7851509582099,1095.7743787226505,0.30489367130803602,0.00083445555842270001,age,23,29,0.57042287934159663,2.1600234880414968,1.9952372922944055,0.1647861957470915,-1.11485994705285,1.444432338547033,0.65069159333025073,0.80022171120462127,1,1.0
+common,amlodipine,lisinopril,women,675,610,929,867,comparable,284,368,439,348.29497789880674,526.29929673663651,0.33323177391902675,0.0019823591655318,age,20,27,0.79146582436947854,3.8276537580945855,3.2030472504352647,0.6246065076593208,-1.6914555840199923,2.9406685993386334,1.1766502664925504,0.59594836016540431,1,1.0
+common,amlodipine,lisinopril,women_bone,35,35,47,46,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,lisinopril,stairs,819,799,1484,1451,comparable,341,429,543,474.32725057943321,854.4361492893546,0.32507110403940626,0.001055470900018,age,111,180,2.5702425582429864,14.144485280508087,11.356709247399168,2.7877760331089192,-0.50446213109142046,6.080014197309259,1.6737824126932803,0.096720523896290295,1,1.0
+common,amlodipine,losartan,early,494,441,228,212,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,losartan,late,676,617,654,610,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,losartan,sustained,947,862,729,680,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,losartan,limb,1170,1058,882,822,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,losartan,women,675,610,487,458,comparable,236,368,305,312.81334091897349,247.40203738779684,0.3103408804670425,0.0022782865185978999,year_2014,20,10,2.1780562991418488,3.9164713163224145,1.5883380378928489,2.328133278429565,0.059616325661720801,4.5966502311974091,1.1514923715390302,0.044321495531813797,1,0.7534654240408345
+common,amlodipine,losartan,women_bone,35,35,17,17,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,losartan,stairs,819,799,661,648,comparable,276,429,359,443.25345943027713,395.92585717199387,0.27402305926058507,0.0011426152373660999,ADLHLP1,111,67,5.1716479998403848,11.954053465032622,9.5689634144051539,2.3850900506274684,-0.95482046457258163,5.7250005658275178,1.6965948986035169,0.16090528908233981,1,1.0
+common,amlodipine,valsartan,early,494,441,170,161,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,late,676,617,87,80,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,sustained,947,862,215,203,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,limb,1170,1058,257,241,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,women,675,610,152,138,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,women_bone,35,35,11,11,few people,,,,,,,,,,,,,,,,,,,,
+common,amlodipine,valsartan,stairs,819,799,176,174,comparable,205,429,146,261.05606831842766,113.19172234981353,0.38433709116422166,0.0088885792550828999,year_2019,111,18,7.8398117733474306,14.346427565349495,6.063115641769075,8.2833119235804187,3.5254214104908481,13.041202436669993,2.4132085963883538,0.00072342854944349995,0.075959997691567499,0.01446857098887
+common,chlorthalidone,hydrochlorothiazide,early,<10,<10,255,240,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,late,27,24,255,246,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,sustained,27,26,432,413,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,limb,34,31,510,486,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,women,21,20,327,313,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,women_bone,<10,<10,15,13,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,hydrochlorothiazide,stairs,25,24,402,398,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,early,<10,<10,890,809,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,late,27,24,1051,987,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,sustained,27,26,1647,1527,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,limb,34,31,1941,1796,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,women,21,20,929,867,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,women_bone,<10,<10,47,46,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,lisinopril,stairs,25,24,1484,1451,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,early,<10,<10,228,212,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,late,27,24,654,610,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,sustained,27,26,729,680,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,limb,34,31,882,822,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,women,21,20,487,458,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,women_bone,<10,<10,17,17,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,losartan,stairs,25,24,661,648,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,early,<10,<10,170,161,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,late,27,24,87,80,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,sustained,27,26,215,203,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,limb,34,31,257,241,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,women,21,20,152,138,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,women_bone,<10,<10,11,11,few people,,,,,,,,,,,,,,,,,,,,
+common,chlorthalidone,valsartan,stairs,25,24,176,174,few people,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,early,255,240,890,809,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,late,255,246,1051,987,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,sustained,432,413,1647,1527,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,limb,510,486,1941,1796,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,women,327,313,929,867,comparable,233,231,439,179.94475892996141,438.41701694761889,0.40911989675209692,0.0038690419240771999,RACEBX_1,10,27,0.90154446582029601,4.4469542844700554,3.1268669402902574,1.3200873441797971,-1.9091902676613164,4.5493649560209111,1.6390628095004092,0.4214148944738515,1,1.0
+common,hydrochlorothiazide,lisinopril,women_bone,15,13,47,46,few people,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,lisinopril,stairs,402,398,1484,1451,comparable,301,259,543,261.2665550653972,691.06535643311884,0.38481407591575717,0.0025088903994108002,RACEBX_1,39,180,-1.1664255109960209,10.054626657203745,9.3401197045712312,0.71450695263251163,-2.9329952003260118,4.3620091055910351,1.8535218520930328,0.70014956776236881,1,1.0
+common,hydrochlorothiazide,losartan,early,255,240,228,212,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,losartan,late,255,246,654,610,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,losartan,sustained,432,413,729,680,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,losartan,limb,510,486,882,822,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,losartan,women,327,313,487,458,comparable,177,231,305,143.56023616491359,215.35758714470859,0.4863064021798596,0.0049810797215468997,diabetes,10,10,2.2881349405926672,4.3450476582501754,1.8944415885137076,2.4506060697364669,-0.9927759456957852,5.8939880851687194,1.7448475764555242,0.1619279078237835,1,1.0
+common,hydrochlorothiazide,losartan,women_bone,15,13,17,17,few people,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,losartan,stairs,402,398,661,648,comparable,204,259,359,209.2994217263242,281.40920562211244,0.44106421236501758,0.0029390958036484001,RACEWX_3,39,67,1.4349799306013755,8.9998093177108967,8.567209347302402,0.4325999704084928,-3.1922338790434375,4.0574338198604236,1.8384671871167784,0.81420828564457315,1,1.0
+common,hydrochlorothiazide,valsartan,early,255,240,170,161,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,late,255,246,87,80,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,sustained,432,413,215,203,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,limb,510,486,257,241,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,women,327,313,152,138,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,women_bone,15,13,11,11,few people,,,,,,,,,,,,,,,,,,,,
+common,hydrochlorothiazide,valsartan,stairs,402,398,176,174,comparable,117,259,146,173.48771435409324,97.973312096684552,0.46473170532263497,0.016715067049873002,RACEWX_2,39,18,4.1031437041084233,9.3453244703157523,7.3289133070036545,2.0164111633120978,-3.4640011794788839,7.4968235061030786,2.7672594551491954,0.46766127011940922,1,1.0
+common,lisinopril,losartan,early,890,809,228,212,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,losartan,late,1051,987,654,610,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,losartan,sustained,1647,1527,729,680,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,losartan,limb,1941,1796,882,822,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,losartan,women,929,867,487,458,comparable,268,439,305,468.97828375040797,272.06530565502402,0.26027868296317452,0.0026237225138676002,age,27,10,1.3865904747723703,3.273707653129291,1.9269416882188528,1.3467659649104382,-0.48697724369383932,3.1805091735147162,0.93137536645547248,0.14934647123347861,1,1.0
+common,lisinopril,losartan,women_bone,47,46,17,17,few people,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,losartan,stairs,1484,1451,661,648,comparable,326,543,359,799.90904991385639,403.23954915229353,0.21522273052676288,0.00093121243971200005,years_on,180,67,2.6014054415974002,10.251196982979362,9.1042341170446726,1.1469628659346911,-1.7792834471772965,4.0732091790466791,1.4874674033915576,0.44121542819108373,1,1.0
+common,lisinopril,valsartan,early,890,809,170,161,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,late,1051,987,87,80,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,sustained,1647,1527,215,203,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,limb,1941,1796,257,241,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,women,929,867,152,138,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,women_bone,47,46,11,11,few people,,,,,,,,,,,,,,,,,,,,
+common,lisinopril,valsartan,stairs,1484,1451,176,174,comparable,283,543,146,477.62177729938378,112.05850046792673,0.33204740712335357,0.0076936443491626002,year_2019,180,18,5.2695692151044442,10.435531053125883,5.9578031394787416,4.4777279136471444,0.58545294024211125,8.3700028870521752,1.977398251361107,0.0243027766435348,1,0.4617527562271612
+common,losartan,valsartan,early,228,212,170,161,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,late,654,610,87,80,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,sustained,729,680,215,203,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,limb,882,822,257,241,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,women,487,458,152,138,few outcomes,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,women_bone,17,17,11,11,few people,,,,,,,,,,,,,,,,,,,,
+common,losartan,valsartan,stairs,661,648,176,174,comparable,183,359,146,217.87975807251485,104.74774915816175,0.48180298836194402,0.0164559740594236,year_2019,67,18,2.6681637735070494,10.764783739194629,6.0381806456120648,4.726603093582562,0.49406749062175143,8.9591386965433735,2.1452154295156323,0.028820333973576799,1,0.5187660115243824
