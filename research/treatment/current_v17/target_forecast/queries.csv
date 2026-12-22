@@ -1,0 +1,15 @@
+trial,key,x,drug,targets,used,manual,prior,bone,covered,structure,generated,direct,projected,family,fold
+BZA,bazedoxifene,1.29,bazedoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+MORE,raloxifene,2,raloxifene,ESR1|ESR2,ESR1|ESR2,,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+VERT-NA,risedronic acid,2.1800000000000002,risedronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+GENERATIONS,arzoxifene,2.3199999999999998,arzoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+IBAN-IV,ibandronic acid,2.3700000000000001,ibandronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+MEN,alendronic acid,2.52,alendronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+PEARL,lasofoxifene,2.77,lasofoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+BONE,ibandronic acid,3.0099999999999998,ibandronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+FIT-CF,alendronic acid,3.1200000000000001,alendronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+FIT-VF,alendronic acid,3.6899999999999999,alendronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+LOFT,odanacatib,4.5599999999999996,odanacatib,CTSK,CTSK,,cathepsin-K,cathepsin-K,True,True,4.6058620733023545,4.5220181733847378,4.5199504676290401,odanacatib,2
+HORIZON-PFT,zoledronic acid,4.6900000000000004,zoledronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+FPT,teriparatide,5.2599999999999998,teriparatide,PTH1R,PTH1R,,,PTH,True,False,5.711843173148819e-05,5.7311021827585462e-05,5.545332337894914e-05,teriparatide,2
+FREEDOM,denosumab,5.3499999999999996,denosumab,TNFSF11,TNFSF11,,,RANKL,True,False,0.0006625671750990856,0.00059805730336424121,0.00059556789936534042,denosumab,2

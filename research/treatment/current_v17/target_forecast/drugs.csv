@@ -1,0 +1,12 @@
+key,drug,targets,used,manual,prior,bone,covered,structure,generated,direct,projected,family,fold
+bazedoxifene,bazedoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+raloxifene,raloxifene,ESR1|ESR2,ESR1|ESR2,,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+risedronic acid,risedronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+arzoxifene,arzoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+ibandronic acid,ibandronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+alendronic acid,alendronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+lasofoxifene,lasofoxifene,ESR1|ESR2,ESR1|ESR2,family proxy,SERM,SERM,True,True,0.027868139433947073,0.027906718013756757,0.027333614789700058,arzoxifene,0
+odanacatib,odanacatib,CTSK,CTSK,,cathepsin-K,cathepsin-K,True,True,4.6058620733023545,4.5220181733847378,4.5199504676290401,odanacatib,2
+zoledronic acid,zoledronic acid,FDPS,FDPS,,bisphosphonate,bisphosphonate,True,True,0.60117096585773588,0.59248808827721333,0.60061198309115837,alendronic acid,1
+teriparatide,teriparatide,PTH1R,PTH1R,,,PTH,True,False,5.711843173148819e-05,5.7311021827585462e-05,5.545332337894914e-05,teriparatide,2
+denosumab,denosumab,TNFSF11,TNFSF11,,,RANKL,True,False,0.0006625671750990856,0.00059805730336424121,0.00059556789936534042,denosumab,2
