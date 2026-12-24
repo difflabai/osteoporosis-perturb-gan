@@ -1,0 +1,27 @@
+cohort,primary,people,genes,phase,pool,method,budget,pointing_toward,cosine,lower,upper
+GSE185951,True,5,947,predicted,screen,ParticleGAN,5,2,-0.01370603,-0.03609921,0.021296161
+GSE185951,True,5,947,predicted,screen,Observed mean,5,2,-0.023348812,-0.047173732,0.015640719
+GSE185951,True,5,947,predicted,screen,Observed population,5,2,-0.023348812,-0.047173732,0.015640719
+GSE185951,True,5,947,predicted,screen,Projected population,5,2,-0.023348812,-0.047173732,0.015640719
+GSE185951,True,5,947,predicted,screen,ParticleGAN mean,5,2,-0.01370603,-0.03609921,0.021296161
+GSE185951,True,5,947,predicted,screen,Three neighbors and observed mean,5,1,-0.039606466,-0.083420636,0.023218089
+GSE185951,True,5,947,predicted,screen,Opposite step in ParticleGAN,5,0,-0.035357723,-0.110276617,0.050921704
+GSE185951,True,5,947,predicted,peak,ParticleGAN,3,3,0.040366293,-0.013338506,0.076422436
+GSE185951,True,5,947,predicted,peak,Observed mean,3,3,0.040366293,-0.013338506,0.076422436
+GSE185951,True,5,947,predicted,peak,Observed population,3,3,0.040366293,-0.013338506,0.076422436
+GSE185951,True,5,947,predicted,peak,Projected population,3,3,0.040366293,-0.013338506,0.076422436
+GSE185951,True,5,947,predicted,peak,ParticleGAN mean,3,3,0.040366293,-0.013338506,0.076422436
+GSE185951,True,5,947,predicted,peak,Three neighbors and observed mean,3,1,0.00681252,-0.004862273,0.016182233
+GSE185951,True,5,947,predicted,peak,Opposite step in ParticleGAN,3,0,-0.039723661,-0.113752804,0.045215061
+GSE185951,True,5,947,measured,screen,ParticleGAN,5,2,0.003221592,-0.028868846,0.032135999
+GSE185951,True,5,947,measured,screen,Observed mean,5,1,-0.01128664,-0.046399086,0.021334258
+GSE185951,True,5,947,measured,screen,Observed population,5,1,-0.01128664,-0.046399086,0.021334258
+GSE185951,True,5,947,measured,screen,Projected population,5,1,-0.01128664,-0.046399086,0.021334258
+GSE185951,True,5,947,measured,screen,ParticleGAN mean,5,2,0.003221592,-0.028868846,0.032135999
+GSE185951,True,5,947,measured,screen,Opposite step in ParticleGAN,5,1,-0.021113643,-0.04227849,0.01009858
+GSE185951,True,5,947,measured,peak,ParticleGAN,3,3,0.070167154,0.040148927,0.085052065
+GSE185951,True,5,947,measured,peak,Observed mean,3,3,0.070167154,0.040148927,0.085052065
+GSE185951,True,5,947,measured,peak,Observed population,3,3,0.070167154,0.040148927,0.085052065
+GSE185951,True,5,947,measured,peak,Projected population,3,3,0.070167154,0.040148927,0.085052065
+GSE185951,True,5,947,measured,peak,ParticleGAN mean,3,3,0.070167154,0.040148927,0.085052065
+GSE185951,True,5,947,measured,peak,Opposite step in ParticleGAN,3,0,-0.039834905,-0.058257496,-0.009149399
