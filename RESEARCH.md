@@ -4277,6 +4277,12 @@ A favorable statistical comparison for fractures in osteoporosis in the largest 
 
 ## Evidence and reproduction
 
+### Can low-cost medicines prevent another fracture?
+
+**About four to five fewer people per 100 had a new clinical fracture** in two high-risk groups. One trial tested oral alendronate after a spine fracture. The other tested infused zoledronic acid after hip fracture repair. Each compared treatment with placebo.
+
+[Compare the two high-risk groups](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html) · [View the chart](docs/clinical-fractures.svg) · [Sources and limitations](research/treatment/evidence_update/README.md)
+
 Run `python3 -B research/build.py --check` from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. [Machine-readable leaderboard](docs/leaderboard.json) · [Round adapter](research/round.py) · [How to score the next round](research/PROTOCOL.md#replay-or-open-a-round)
 
 [Full catalogue study](results/catalog_screen/REPORT.md) · [Trained networks](STATUS.md#trained-networks) · [Reproduce the underlying screens](STUDY_GUIDE.md#searching-approved-drugs)

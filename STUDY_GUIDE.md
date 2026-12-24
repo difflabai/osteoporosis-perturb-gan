@@ -4,6 +4,8 @@
 
 [Drug screen](#searching-approved-drugs) · [Reproduce the pilot](#reproduce-the-pilot) · [Data sources](#data-and-model-attribution)
 
+[24 December 2026 · Clinical fractures after spine or hip fracture](research/treatment/evidence_update/README.md) · [Illustrated update](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
+
 ## Setup
 
 Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.19.1](https://pypi.org/project/particlegan/0.19.1/) with [the same ALZ settings](research/treatment/formulation.active.json) as the other two projects. The donor comparison defaults to Unified v21. Use `--recipe unified_v17` for the original ALZ recipe. The [archived ALZ specification](research/treatment/formulation.source.json) preserves the original release metadata. The active file differs only in release and wheel hash. [The current donor and tissue refits](research/treatment/current_v17/RELEASE.md) matched the previous release exactly. For earlier experiments tied to 0.19.0 use the [archived environment](research/treatment/requirements-0.19.0.txt). Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.

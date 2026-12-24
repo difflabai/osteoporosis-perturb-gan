@@ -1,6 +1,8 @@
 # Osteoporosis research status
 
-**Existing medicines · 22 December 2026**
+**Existing medicines · 24 December 2026**
+
+**24 December 2026** · **About four to five fewer people per 100 had a new clinical fracture** in two high-risk groups. One trial tested oral alendronate after a spine fracture. The other tested infused zoledronic acid after hip fracture repair. Each compared treatment with placebo. [Compare the two high-risk groups](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
 
 **22 December 2026** · **Zoledronic acid helped in all three trials we matched.** About 3 to 6 fewer people in 100 had a new spine fracture on X-ray over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first. We matched results in men, women and a mostly female group in Japan. One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
 

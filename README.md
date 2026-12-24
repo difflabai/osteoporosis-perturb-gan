@@ -14,7 +14,7 @@
 
 ### What we’d check next
 
-For older people with diabetes who are at risk of falling, we’d compare **linagliptin** with **glimepiride**. We found fewer serious low blood sugar reports with linagliptin. Two trials disagreed about broken hips. [What the two trials showed](research/treatment/current_v17/MATCHED_REPORTS.md)
+**Alendronate and zoledronic acid** each reduced clinical fractures compared with placebo in separate trials. Which treatment can more people complete safely? [Check both trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
 
 ### What could change the decision?
 
