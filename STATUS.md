@@ -2,11 +2,11 @@
 
 **Existing medicines · 24 December 2026**
 
-**About 4 to 5 fewer people in 100 had another fracture.** One trial tested alendronate after a spine fracture. Another tested zoledronic acid after hip surgery. Both compared treatment with placebo. [How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
+**About 4 to 5 fewer people in 100 had another fracture.** In separate trials, alendronate after a spine fracture and zoledronic acid after hip surgery each beat placebo. [How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
 
-**Which works better?** Different groups and follow-up times make a direct comparison unreliable. [Compare the two trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
+**Which works better?** Different groups and study lengths limit a direct comparison. [Compare the two trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
 
-**What’s next?** Compare the tablet and infusion over the same period. Track safe treatment completion, fractures and mobility.
+**What’s next?** Compare the tablet and infusion over the same period. Track safety, completion, fractures and mobility.
 
 **22 December 2026** · **Zoledronic acid helped in all three trials we matched.** About 3 to 6 fewer people in 100 had a new spine fracture on X-ray over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first. We matched results in men, women and a mostly female group in Japan. One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
 
