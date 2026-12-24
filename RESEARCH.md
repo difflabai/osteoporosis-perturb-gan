@@ -1,4 +1,15 @@
-# Can an existing drug prevent spine fractures in osteoporosis?
+# Osteoporosis · Can treatment prevent another fracture?
+
+**About 4 to 5 fewer people in 100 had another fracture.** One trial tested alendronate after a spine fracture. Another tested zoledronic acid after hip surgery. Both compared treatment with placebo. [How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
+
+| Medicine and study period | Fewer people with a fracture per 100 |
+|:--|--:|
+| Alendronate · 3 years | 4.61 |
+| Zoledronic acid · median 1.9 years | 4.45 |
+
+**Which works better?** Different groups and follow-up times make a direct comparison unreliable. [Compare the two trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
+
+**What’s next?** Compare the tablet and infusion over the same period. Track safe treatment completion, fractures and mobility.
 
 ## Drug search
 

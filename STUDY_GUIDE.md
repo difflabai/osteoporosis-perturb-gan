@@ -4,7 +4,7 @@
 
 [Drug screen](#searching-approved-drugs) · [Reproduce the pilot](#reproduce-the-pilot) · [Data sources](#data-and-model-attribution)
 
-[24 December 2026 · Clinical fractures after spine or hip fracture](research/treatment/evidence_update/README.md) · [Illustrated update](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
+[24 December 2026 · Clinical fractures after spine or hip fracture](research/treatment/evidence_update/README.md) · [How we compared fracture outcomes](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
 
 ## Setup
 

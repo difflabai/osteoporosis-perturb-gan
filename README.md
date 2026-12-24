@@ -1,12 +1,19 @@
-# Can an existing drug prevent spine fractures in osteoporosis?
+# Osteoporosis · Can treatment prevent another fracture?
 
-**Zoledronic acid helped in all three trials we matched.**
+**About 4 to 5 fewer people in 100 had another fracture.** One trial tested alendronate after a spine fracture. Another tested zoledronic acid after hip surgery. Both compared treatment with placebo. [How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
 
-**About 3 to 6 fewer people in 100 had a new spine fracture on X-ray** over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first.
+| Medicine and study period | Fewer people with a fracture per 100 |
+|:--|--:|
+| Alendronate · 3 years | 4.61 |
+| Zoledronic acid · median 1.9 years | 4.45 |
 
-**We matched results in men, women and a mostly female group in Japan.** One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+**Which works better?** Different groups and follow-up times make a direct comparison unreliable. [Compare the two trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
 
-![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
+**What’s next?** Compare the tablet and infusion over the same period. Track safe treatment completion, fractures and mobility.
+
+<!-- end overview -->
+
+24 December 2026 · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](STUDY_GUIDE.md)
 
 <!-- treatment guide -->
 
@@ -14,28 +21,34 @@
 
 ### What we’d check next
 
-**Alendronate and zoledronic acid** each reduced clinical fractures compared with placebo in separate trials. Which treatment can more people complete safely? [Check both trials](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
+Who can finish treatment? The **tablet** has rules about food and timing. An **infusion** requires a clinic visit. Both choices depend on kidney function. [Check the practical limits](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#what-could-change-the-choice)
 
 ### What could change the decision?
 
-**Teriparatide** prevented more spine fractures than risedronate in one trial and alendronate in another. More people left after adverse events on teriparatide, though chance could explain those differences. [Compare the two trials](research/treatment/current_v17/COMPARATORS.md)
+We’d look for fewer fractures and better mobility with tolerable side effects among people eligible for both options. Lower cost alone cannot settle the choice. [See what the prices cover](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/available_medicines/ACCESS.md)
 
 ### Did the model help?
 
-Hip density alone beat **ParticleGAN and Google’s CellGemma** for 6 of 9 drugs. [See our first forecasts](research/treatment/current_v17/MOLECULE_FORECAST.md)
+The fracture counts came from patients. In an earlier prediction test, hip bone density alone beat **ParticleGAN and Google’s CellGemma** for 6 of 9 drugs. [Check our predictions](research/treatment/current_v17/MOLECULE_FORECAST.md)
 
 <!-- end treatment guide -->
 
-[Open the illustrated report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](STUDY_GUIDE.md)
+<details>
+<summary>Earlier drug comparisons and model results</summary>
+
+## Zoledronic acid helped in all three trials we matched.
+
+**About 3 to 6 fewer people in 100 had a new spine fracture on X-ray** over two years compared with placebo. Our first ranking of four drugs missed zoledronic acid. Giving more weight to the size of the benefit put it first.
+
+**We matched results in men, women and a mostly female group in Japan.** One trial found more serious heart rhythm problems. A simple estimate beat ParticleGAN. [Check the scans, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+
+![Over two years, about 3.3 fewer men per 100, 5.5 fewer women per 100 and 5.8 fewer people per 100 in Japan had a new spine fracture on X-ray with zoledronic acid. All three intervals favor treatment.](docs/same-question.svg)
 
 ## Could we predict the drop in spine fractures?
 
 **We came close for teriparatide and denosumab.** Drug targets took us from 12 to all 14 comparisons. Hip density alone did just as well for these two and won overall after we removed one discontinued drug and trained again. [See the fracture rates and the failed retest](research/treatment/current_v17/TARGET_FORECAST.md)
 
 ![Lower spine fracture odds. Teriparatide forecast 70.9%, revised 69.7%, observed 71%. Denosumab forecast 71.5%, revised 70.3%, observed 69%.](docs/target-forecast.svg)
-
-<details>
-<summary>See more drug comparisons and model results</summary>
 
 ## Did a blood pressure medicine help prevent fractures?
 

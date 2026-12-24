@@ -11,7 +11,7 @@ SOURCE = "evidence_update/events.csv"
 
 SLUG = "clinical-fractures"
 TOPIC = "Osteoporosis · Treatment evidence"
-LINK = "Compare the fracture counts and delivery risks"
+LINK = "How many people had another fracture?"
 TITLE = "Who had a new clinical fracture?"
 SUBTITLE = "Separate trials with different follow-up periods"
 LIMIT = 0.20
