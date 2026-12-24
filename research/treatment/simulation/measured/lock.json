@@ -1,0 +1,45 @@
+{
+  "study": "osteo",
+  "recipe": "unified_v17",
+  "trained_on": "0.19.1",
+  "inference_stack": {
+    "particlegan": "0.20.0",
+    "numpy": "1.26.4",
+    "pandas": "1.5.3",
+    "torch": "2.14.1+cu130",
+    "rdkit": "2025.9.6",
+    "scipy": "1.16.0",
+    "scikit-learn": "1.4.2"
+  },
+  "model_archive": "current_v17/formulation_check",
+  "inputs": {
+    "simulation/screen.py": "b3e1237fded9638ade272b1da90292561472d0f6b936bdc0fb28ca9155ce8949",
+    "simulation/populations.py": "7db269a5a9641ec2ca326a735b1b678bb4dc3b3717bd4251fc9fb7e416669965",
+    "simulation/simulate.py": "0db97489aaa8d622f0f750470d0fd4e6ab8ed1ace65d38c9d0bf0dff5b622187",
+    "simulation/PLAN.md": "a832d187c2dc90b777b590df21d3d917c8ccd86b551de958185bf8e268e1cc7b",
+    "formation_library/compounds.csv": "d72babb86513b29174a4fc1624883ed14ce66944d61cdbd1759b61af2e21cc39",
+    "formation_library/amounts.csv": "0e53ef90afb232cfd4288ef02b8402c858ef6bb36da9cd3840c77f9da9489d71",
+    "formation_library/vectors.csv.gz": "453fdd656b18bafd50fe092592ff361b33b3070544686ac08361a103dfa5268a",
+    "extended/enrolled.csv": "59dc0802abde238e6dc4b11c090ed0e8a4d20cb594fab10292ddec266d817d13",
+    "extended/products.csv": "dbd78bc0d91fc2a2d59c92a6e91bb84310d31b3d7084bc4ec72dcf95ca3ee40f",
+    "repurpose/products.csv": "a11984b140f42ddf2075745609b89fde319678fe657864166f75d5ed14f81b12",
+    "repurpose/freeze.json": "f1b86499b744255225fa11513cdba69a483d477716984ba728cce849bd35721a",
+    "current_v17/v17.py": "c130786641cfc059fc6c84eb9dd3f19ed2bb4c9b18d09320eb1684e91a17194b",
+    "current_v17/context_data.py": "198ff8f73e12f35a6ae4b693afe5d8240e90e4306c6af311028c815ac9fe3258",
+    "current_v17/reconstruct.py": "1340fc75ef817dcdfa9621904e2e5d7321a397d6a3a4de6abb4dd08c315c3526",
+    "current_v17/formulation_check/profiles.json": "032d7ffb192673d5e8cc477e7a6dfc3d01eef7aec5eca39851f1aeaf816a7247",
+    "current_v17/formation_fit.py": "28380a15ba5140da3f987adcb8ee0d359d1a38c31ecb17bc68ae123952dcf65b",
+    "current_v17/formation/profile_map.csv.gz": "84b74662a7e9c67a08cb27dcf27b5e5b3532db559709b51b1d7bac915e0e8395"
+  },
+  "profiles": {
+    "observed": "21e0eed87990546ae1569ebc41c048991d96fb734c16efe1db65aad89b224883"
+  },
+  "outputs": {
+    "models.csv": "89e49f83ab6f2dd4021713d2eba6a0b70eb38fd1a15d8e5ee56bb95f71d7eafe",
+    "genes.csv": "d39bb3ff1df587481f89f6894c57fb9df47949f5a4712563ddf375ad6cdb6ded",
+    "runs.csv.gz": "2dbb2a2c875e1b9ff22fc718e5aab69ecd2bfd810dfc21ba9c9e5a2e3b28f61f",
+    "ranks.csv": "8194375e7bb4b911baba5157d448b517a754310c38475b1d25004e9e6ff0b642",
+    "screen_picks.json": "ea21519428a8bc90b1caab24ae3f085bc5976337b04dc873e59ac9bf3637c979",
+    "peak_picks.json": "f2e163d37cf854de5ff7e5a320bfc5f62ad1a2590dfdfb211a788d6d1d423392"
+  }
+}
