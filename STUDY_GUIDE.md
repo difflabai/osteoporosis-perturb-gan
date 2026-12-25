@@ -1,6 +1,8 @@
 # Osteoporosis studies, models and reproduction steps
 
-**Which existing medicines might prevent fractures and keep people mobile?** To guide our search, we use machine learning models to simulate gene activity in cells that break down bone.
+**Which existing medicines might prevent fractures and keep people mobile?** Our machine learning models simulate gene activity in cells that break down bone.
+
+[Simulated medicine rankings](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html) · [What changed the decision](research/treatment/simulation/README.md) · [Reproduce both tests](research/treatment/simulation/REPLAY.md)
 
 [Project overview](README.md) · [Treatment studies](research/treatment/NOTES.md) · [Full report](RESEARCH.md)
 

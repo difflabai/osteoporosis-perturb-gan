@@ -2,9 +2,15 @@
 
 **Osteoporosis · Which existing medicines might prevent fractures and keep people mobile?**
 
-To guide our search, we use machine learning models to simulate gene activity in cells that break down bone.
+Our machine learning models simulate gene activity in cells that break down bone.
 
-**Existing medicines · 24 December 2026**
+**Simulation results · 24 December 2026**
+
+Our [161-medicine simulation](research/treatment/simulation/README.md) found six shifts at both concentrations. None survived a larger assumed shift. The [formation comparison](research/treatment/simulation/comparison/assay.csv) gave leflunomide the same second place as an average when we used measured drug RNA.
+
+**What’s next?** Measure bone loss, formation and cell survival together. [Explore the results](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html)
+
+**Separate clinical review · 24 December 2026**
 
 **About 4 to 5 fewer people in 100 had another fracture.** In separate trials, alendronate after a spine fracture and zoledronic acid after hip surgery beat placebo. [Trial counts](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
 

@@ -1,0 +1,27 @@
+phase,pool,method,n,families,available_hits,hits,budget,unknown,yield_min,yield_max,hit_families,shared_with_particles,shared_with_mean,warnings,unknown_warnings,hits_with_peak,random_at_least,average_precision,gain_over_mean,lower,upper,draws_without_hit
+predicted,screen,ParticleGAN,76,55,1,0,5,0,0,0,0,5,4,0,5,0,1,0.1,-0.025,-0.22499999999999998,0.0,1813
+predicted,screen,Observed mean,76,55,1,0,5,0,0,0,0,4,5,0,5,0,1,0.125,0,0.0,0.0,1813
+predicted,screen,Observed population,76,55,1,0,5,0,0,0,0,4,5,0,5,0,1,0.125,0,0.0,0.0,1813
+predicted,screen,Projected population,76,55,1,0,5,0,0,0,0,4,5,0,5,0,1,0.125,0,0.0,0.0,1813
+predicted,screen,ParticleGAN mean,76,55,1,0,5,0,0,0,0,5,4,0,5,0,1,0.111111111,-0.013888889,-0.15685425685425683,0.0,1813
+predicted,screen,Three neighbors and observed mean,76,55,1,0,5,0,0,0,0,2,2,0,5,0,1,0.125,0,-0.30946969696969684,0.15000000000000002,1813
+predicted,screen,Opposite step in ParticleGAN,76,55,1,0,5,0,0,0,0,0,0,0,5,0,1,0.014925373,-0.110074627,-0.5137033674109943,-0.05591397849462365,1813
+predicted,peak,ParticleGAN,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+predicted,peak,Observed mean,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+predicted,peak,Observed population,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+predicted,peak,Projected population,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+predicted,peak,ParticleGAN mean,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+predicted,peak,Three neighbors and observed mean,12,10,0,0,3,0,0,0,0,1,1,0,3,0,1,,,,,5000
+predicted,peak,Opposite step in ParticleGAN,12,10,0,0,3,0,0,0,0,0,0,0,3,0,1,,,,,5000
+measured,screen,ParticleGAN,76,55,1,1,5,0,0.2,0.2,1,5,4,0,5,0,0.065789474,0.5,0,0.0,0.0,1813
+measured,screen,Observed mean,76,55,1,1,5,0,0.2,0.2,1,4,5,0,5,0,0.065789474,0.5,0,0.0,0.0,1813
+measured,screen,Observed population,76,55,1,1,5,0,0.2,0.2,1,4,5,0,5,0,0.065789474,0.5,0,0.0,0.0,1813
+measured,screen,Projected population,76,55,1,1,5,0,0.2,0.2,1,4,5,0,5,0,0.065789474,0.5,0,0.0,0.0,1813
+measured,screen,ParticleGAN mean,76,55,1,1,5,0,0.2,0.2,1,5,4,0,5,0,0.065789474,0.5,0,0.0,0.0,1813
+measured,screen,Opposite step in ParticleGAN,76,55,1,0,5,0,0,0,0,0,0,0,5,0,1,0.013333333,-0.486666667,-0.989247311827957,-0.23550724637681159,1813
+measured,peak,ParticleGAN,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+measured,peak,Observed mean,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+measured,peak,Observed population,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+measured,peak,Projected population,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+measured,peak,ParticleGAN mean,12,10,0,0,3,0,0,0,0,3,3,0,3,0,1,,,,,5000
+measured,peak,Opposite step in ParticleGAN,12,10,0,0,3,0,0,0,0,0,0,0,3,0,1,,,,,5000

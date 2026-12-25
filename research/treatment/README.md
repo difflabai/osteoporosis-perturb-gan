@@ -1,25 +1,47 @@
 # Osteoporosis · Which existing medicines might prevent fractures and keep people mobile?
 
-To guide our search, we use machine learning models to simulate gene activity in cells that break down bone.
+Our machine learning models simulate gene activity in cells that break down bone.
 
-**About 4 to 5 fewer people in 100 had another fracture.** In separate trials, alendronate after a spine fracture and zoledronic acid after hip surgery beat placebo. [Trial counts](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
+**Six medicines shifted simulated cells toward an earlier stage at both concentrations.** We tested 161 of 329. Doubling the simulated shift erased all six signals. [Explore the simulation](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore)
 
-| Medicine and study period | Fewer people with a fracture per 100 |
+| Concentration | Moved closer |
 |:--|--:|
-| Alendronate (3 years) | 4.61 |
-| Zoledronic acid (median 1.9 years) | 4.45 |
+| Higher | 21 of 161 |
+| Lower | 18 of 161 |
+| Both | 6 of 161 |
 
-**Why no direct comparison?** [The groups and study lengths differed.](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
+Two raised a cell growth warning. Four lacked complete growth data. We cannot infer fracture risk. [How we checked](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
 
-**What’s next?** Compare tablets and infusions over the same period. Track safety, completion, fractures and mobility.
+**What’s next?** Measure bone loss, formation and cell survival together.
 
 <!-- end overview -->
 
-24 December 2026 · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](../../STUDY_GUIDE.md)
+24 December 2026 · [Simulation and code](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html) · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/osteoporosis-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/osteoporosis-perturb-gan/#medicines) · [Study guide](../../STUDY_GUIDE.md)
 
 <!-- treatment guide -->
 
 ## We found no new use for a medicine.
+
+### Did the model help?
+
+We also simulated how 76 medicines might affect cells that form bone. Both ParticleGAN and a simple average missed the only medicine on a mouse study’s follow-up list. [See both rankings](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist)
+
+### What changed the ranking?
+
+When we used measured drug responses, leflunomide rose from 10th to 2nd. A simple average also put it second. Inclusion on a follow-up list tells us little about bone strength. [Check its ranks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#misses)
+
+### What we’d check next
+
+Check the model against actual mineral deposition in human cells. An apparent drop in bone breakdown can also mean that cells died. [Read the decision](simulation/README.md#next-test)
+
+<!-- end treatment guide -->
+
+<details>
+<summary>Earlier drug comparisons and model results</summary>
+
+[Previous comparison in patients](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html)
+
+## Earlier clinical plan
 
 ### What we’d check next
 
@@ -32,11 +54,6 @@ We’d look for fewer fractures and better mobility with tolerable side effects 
 ### Did the model help?
 
 The fracture counts came from patients. In an earlier prediction test, hip bone density alone beat **ParticleGAN and Google’s CellGemma** for 6 of 9 drugs. [Check our predictions](current_v17/MOLECULE_FORECAST.md)
-
-<!-- end treatment guide -->
-
-<details>
-<summary>Earlier drug comparisons and model results</summary>
 
 ## Zoledronic acid helped in all three trials we matched.
 

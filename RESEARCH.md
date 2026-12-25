@@ -1,17 +1,18 @@
 # Osteoporosis · Which existing medicines might prevent fractures and keep people mobile?
 
-To guide our search, we use machine learning models to simulate gene activity in cells that break down bone.
+Our machine learning models simulate gene activity in cells that break down bone.
 
-**About 4 to 5 fewer people in 100 had another fracture.** In separate trials, alendronate after a spine fracture and zoledronic acid after hip surgery beat placebo. [Trial counts](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
+**Six medicines shifted simulated cells toward an earlier stage at both concentrations.** We tested 161 of 329. Doubling the simulated shift erased all six signals. [Explore the simulation](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore)
 
-| Medicine and study period | Fewer people with a fracture per 100 |
+| Concentration | Moved closer |
 |:--|--:|
-| Alendronate (3 years) | 4.61 |
-| Zoledronic acid (median 1.9 years) | 4.45 |
+| Higher | 21 of 161 |
+| Lower | 18 of 161 |
+| Both | 6 of 161 |
 
-**Why no direct comparison?** [The groups and study lengths differed.](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#oral-alendronate-after-a-spine-fracture)
+Two raised a cell growth warning. Four lacked complete growth data. We cannot infer fracture risk. [How we checked](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
 
-**What’s next?** Compare tablets and infusions over the same period. Track safety, completion, fractures and mobility.
+**What’s next?** Measure bone loss, formation and cell survival together.
 
 ## Drug search
 
@@ -4285,6 +4286,57 @@ A favorable statistical comparison for fractures in osteoporosis in the largest 
 | Target · generated tissue | 1 / 2 | 0 |
 | Target · measured tissue | 1 / 2 | 0 |
 | 1,024 tokens · measured tissue | 0 / 2 | 1 |
+
+### Did population simulation identify more lab results for osteoporosis? Blood peak subset
+
+Membership in the reported follow-up list from a mouse bone formation screen at 10 µM. Unlisted drugs lack individual activity measurements. Retrospective comparison of 12 listed medicines. The first lists used predicted RNA. The diagnostic lists used recorded drug RNA. The exposure subset uses an estimated blood peak. Tissue levels remain unknown. [Source](research/treatment/simulation/PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-peak/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN · predicted RNA | 0 / 3 | 0 |
+| Observed mean · predicted RNA | 0 / 3 | 0 |
+| Observed population · predicted RNA | 0 / 3 | 0 |
+| Projected population · predicted RNA | 0 / 3 | 0 |
+| ParticleGAN mean · predicted RNA | 0 / 3 | 0 |
+| Three neighbors and observed mean · predicted RNA | 0 / 3 | 0 |
+| Opposite step in ParticleGAN · predicted RNA | 0 / 3 | 0 |
+| ParticleGAN · measured RNA | 0 / 3 | 0 |
+| Observed mean · measured RNA | 0 / 3 | 0 |
+| Observed population · measured RNA | 0 / 3 | 0 |
+| Projected population · measured RNA | 0 / 3 | 0 |
+| ParticleGAN mean · measured RNA | 0 / 3 | 0 |
+| Opposite step in ParticleGAN · measured RNA | 0 / 3 | 0 |
+
+### Did population simulation identify more lab results for osteoporosis?
+
+Membership in the reported follow-up list from a mouse bone formation screen at 10 µM. Unlisted drugs lack individual activity measurements. Retrospective comparison of 76 listed medicines. The first lists used predicted RNA. The diagnostic lists used recorded drug RNA. [Source](research/treatment/simulation/PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-screen/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN · measured RNA | 1 / 5 | 0 |
+| Observed mean · measured RNA | 1 / 5 | 0 |
+| Observed population · measured RNA | 1 / 5 | 0 |
+| Projected population · measured RNA | 1 / 5 | 0 |
+| ParticleGAN mean · measured RNA | 1 / 5 | 0 |
+| ParticleGAN · predicted RNA | 0 / 5 | 0 |
+| Observed mean · predicted RNA | 0 / 5 | 0 |
+| Observed population · predicted RNA | 0 / 5 | 0 |
+| Projected population · predicted RNA | 0 / 5 | 0 |
+| ParticleGAN mean · predicted RNA | 0 / 5 | 0 |
+| Three neighbors and observed mean · predicted RNA | 0 / 5 | 0 |
+| Opposite step in ParticleGAN · predicted RNA | 0 / 5 | 0 |
+| Opposite step in ParticleGAN · measured RNA | 0 / 5 | 0 |
+
+### Did gene activity point the same way at two concentrations for osteoporosis?
+
+Agreement of the two drug responses with each other and with the external tissue reference. Retrospective. Pick three from 161 medicines using only the higher concentration. The other concentration and growth warnings were checked separately. [Source](research/treatment/simulation/LEVEL_PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-two-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN | 0 / 3 | 0 |
+| Observed mean | 0 / 3 | 0 |
+| Projected population | 0 / 3 | 0 |
+| Opposite step in ParticleGAN | 0 / 3 | 0 |
 
 <!-- end follow-ups -->
 
