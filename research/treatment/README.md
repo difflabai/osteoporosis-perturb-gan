@@ -2,17 +2,39 @@
 
 Our machine learning models simulate gene activity in cells that break down bone.
 
-**Six medicines shifted simulated cells toward an earlier stage at both concentrations.** We tested 161 of 329. Doubling the simulated shift erased all six signals. [Explore the simulation](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore)
+**161 of 329 medicines** had two lab readings within estimated blood levels. We counted medicines that shifted gene activity toward an earlier stage of normal development. [How it works](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explained)
 
-| Concentration | Moved closer |
+| Concentration | Closer on average |
 |:--|--:|
 | Higher | 21 of 161 |
 | Lower | 18 of 161 |
 | Both | 6 of 161 |
 
-Two raised a cell growth warning. Four lacked complete growth data. We cannot infer fracture risk. [How we checked](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
+With gemcitabine and pralatrexate, the gap narrowed at both concentrations in all six runs. Both raised a cell growth warning. [See gemcitabine’s runs](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL888&runs=1#explore)
 
-**What’s next?** Measure bone loss, formation and cell survival together.
+We averaged six simulations using drug responses from leukemia cells. We didn’t measure bone loss or fractures.
+
+## Results by medicine
+
+We chose the first three medicines using only the higher concentration. The remaining rows include every other medicine whose average gap narrowed at both concentrations.
+
+The percentages show the average change in the gap between simulated gene patterns. A plus sign means closer and a minus sign means farther apart.
+
+| Medicine | Higher | Lower | Runs closer at both | Cell growth |
+|:--|--:|--:|--:|:--|
+| 1. [Hydroxyurea](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL467&runs=1#explore) | +0.4153% | −0.2402% | 0 of 6 | No warning |
+| 2. [Gemcitabine](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL888&runs=1#explore) | +0.3563% | +0.4062% | 6 of 6 | Warning |
+| 3. [Penicillin V](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL615&runs=1#explore) | +0.3446% | +0.0130% | 2 of 6 | Incomplete |
+| 4. [Pralatrexate](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL1201746&runs=1#explore) | +0.2925% | +0.2532% | 6 of 6 | Warning |
+| 7. [Duvelisib](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL3039502&runs=1#explore) | +0.1732% | +0.4195% | 4 of 6 | Incomplete |
+| 11. [Labetalol](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL429&runs=1#explore) | +0.1160% | +0.0167% | 3 of 6 | Incomplete |
+| 13. [Thioridazine](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL479&runs=1#explore) | +0.1123% | +0.0410% | 4 of 6 | Incomplete |
+
+The six runs used overlapping training samples. The cell growth check cannot establish safety.
+
+Lab measurements told us which genes rose or fell. We kept both concentrations fixed and varied how far the model moved in that direction. At 5% of the distance between the two observed group averages, 11 of 161 medicines moved closer at both levels. At the planned 10% shift, the count was 6. At 20%, it was 0.
+
+[Original ranking](https://github.com/difflabai/osteoporosis-perturb-gan/blob/0a281b6d0cdc3a37627e580dc05450fa66762d66/research/treatment/simulation/levels/high/ranks.csv) · [Compare all medicines](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore) · [View the model checks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
 
 <!-- end overview -->
 
@@ -20,19 +42,19 @@ Two raised a cell growth warning. Four lacked complete growth data. We cannot in
 
 <!-- treatment guide -->
 
-## We found no new use for a medicine.
+## What else we checked
 
-### Did the model help?
+### A comparison with group averages
 
-We also simulated how 76 medicines might affect cells that form bone. Both ParticleGAN and a simple average missed the only medicine on a mouse study’s follow-up list. [See both rankings](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist)
+Five of the six medicines also moved closer with group averages. The exception was penicillin V. The only two ParticleGAN runs in which it moved closer at both levels used the same training samples. Duvelisib was the only one of the six to match the separate gene pattern check. [See the comparisons](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
 
-### What changed the ranking?
+### A separate test of 76 medicines
 
-When we used measured drug responses, leflunomide rose from 10th to 2nd. A simple average also put it second. Inclusion on a follow-up list tells us little about bone strength. [Check its ranks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#misses)
+We also modeled cells that form bone. The first five picks missed leflunomide, the only medicine on an earlier mouse study’s follow-up list. Using measured gene responses moved it from 10th to 2nd. A simple average also placed it second. [See the first list](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist) · [Follow leflunomide](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#misses)
 
-### What we’d check next
+### What’s still open?
 
-Check the model against actual mineral deposition in human cells. An apparent drop in bone breakdown can also mean that cells died. [Read the decision](simulation/README.md#next-test)
+Would cells remove less bone while new bone still forms? We would measure breakdown and mineral deposits alongside survival. Fewer living cells could also explain a drop in breakdown. [What we would measure](simulation/README.md#next-test)
 
 <!-- end treatment guide -->
 

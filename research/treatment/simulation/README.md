@@ -2,7 +2,7 @@
 
 Our machine learning models simulate gene activity in cells that break down bone.
 
-**Six medicines shifted simulated cells toward an earlier stage at both concentrations.** We could compare two concentrations for 161 of 329 listed medicines. No medicine cleared the checks we set before scoring.
+**161 of 329 medicines** had two usable lab readings. Six medicines moved closer at both levels on average. Two raised a cell growth warning. The other four had incomplete growth data.
 
 [Explore every medicine in this test](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore) · [Simulation code](levels.py) · [Reproduce the numbers](REPLAY.md)
 
@@ -75,6 +75,8 @@ The labels warn of [serious infections with duvelisib](https://dailymed.nlm.nih.
 [Full benchmark](comparison/methods.csv) · [Original test rules](PLAN.md) · [Scoring code](assays.py)
 
 ## Next test
+
+None of the medicines met all the criteria we set for this simulation. The next question needs a measurement of cell function.
 
 Measure actual bone breakdown, new mineral deposits and survival together in human cells from independent donors. Keep only changes that preserve formation without harming the cells. To establish benefit for people we need fewer fractures with acceptable harms.
 
